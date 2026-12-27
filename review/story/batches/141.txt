@@ -1,0 +1,300 @@
+## speech_list_judge_main_c13
+1 r571#4
+ E: Are you really that scared of him?
+ R: вы действительно так его боитесь?
+2 r571#6
+ E: There's no doubt in your mind?\nYou're that scared of Ichinose?
+ R: вы ни капли не сомневаетесь?\nвы так боитесь итиносе?
+3 r572#4
+ E: Of course. Losing my job is a much more appealing\nproposal than losing my life.
+ R: конечно. потерять работу куда более привлекательная\nперспектива, чем потерять жизнь.
+4 r572#6
+ E: Of course. I can accept losing my job, if I must...\nI still want to live, though.
+ R: конечно. я могу смириться с потерей работы, если придётся...\nно я всё ещё хочу жить.
+5 r573#4
+ E: Nobody's dying if we can help it.\nWe can protect you.
+ R: никто не умрёт, если мы сможем это предотвратить.\nмы можем защитить вас.
+6 r573#6
+ E: Nobody's dying if we can help it.\nWe'll protect you.
+ R: никто не умрёт, если мы сможем это предотвратить.\nмы защитим вас.
+7 r574#4
+ E: Don't you understand?\nNo matter what I say, you can't win this trial!
+ R: вы что, не понимаете?\nчто бы я ни сказал, вам не выиграть этот процесс!
+8 r574#6
+ E: I told you, you can't win this trial!\nMy testimony won't do a thing!
+ R: я же сказал, вам не выиграть этот процесс!\nмои показания ничего не изменят!
+9 r575#4
+ E: But if I open my mouth... I'll have to live the rest of my\nlife in fear. Until the day they finally finish the job.
+ R: но если я открою рот... мне придётся прожить остаток своей\nжизни в страхе. пока они, наконец, не закончат начатое.
+10 r575#6
+ E: But if I open my mouth... I'll have to live the rest of my life\nin fear. Until they eventually catch up.
+ R: но если я открою рот... мне придётся прожить остаток своей жизни\nв страхе. пока они, наконец, не настигнут меня.
+11 r576#4
+ E: How can we change your mind?\nYou're in the middle of this whole AD-9 mess.
+ R: как нам изменить ваше решение?\nвы в центре всей этой заварушки с ад-9.
+12 r576#6
+ E: How can we change your mind?\nYou're at the heart of AD-9 itself.
+ R: как нам изменить ваше решение?\nвы в самом сердце ад-9.
+13 r577#4
+ E: But you never actually killed anyone yourself.\nWe might be able to argue for a lighter sentence.
+ R: но вы сами никого не убивали.\nвозможно, нам удастся добиться смягчения приговора.
+14 r577#6
+ E: But you never killed anyone yourself.\nMaybe we can get you a lighter sentence.
+ R: но ты сам никого не убивал.\nможет, нам удастся добиться для тебя более мягкого приговора.
+15 r578
+ E4: Absolutely not! You can't convince me\nto sign my own death warrant!
+ E6: Absolutely not! You can't convince me to\nsign my own death warrant!
+ R: ни в коем случае! тебе не удастся убедить меня\nподписать себе смертный приговор!
+16 r579#4
+ E: Did you talk to Ichinose after Kuroiwa\nrescued you from the arcade?
+ R: ты говорил с ичиносе после того, как куроива\nспас тебя из игрового центра?
+17 r579#6
+ E: Did you talk to Ichinose?\nAfter Kuroiwa saved you from Charles?
+ R: ты говорил с ичиносе?\nпосле того, как куроива спас тебя от шарля?
+18 r580#4
+ E: I have nothing to say about that.\nNow leave me alone.
+ R: мне нечего сказать по этому поводу.\nа теперь оставь меня в покое.
+19 r580#6
+ E: I have nothing to say about that.\nNow... please leave me alone.
+ R: мне нечего сказать по этому поводу.\nа теперь... пожалуйста, оставь меня в покое.
+20 r581
+ E: Dammit, we're not getting anywhere.
+ R: чёрт, мы никуда не продвигаемся.
+21 r582#4
+ E: You shouldn't fight a battle you can't win. I would never\nhave gotten where I am today without that bit of advice.
+ R: не стоит ввязываться в битву, которую не можешь выиграть. я бы никогда\nне добился того, что имею сегодня, без этого совета.
+22 r582#6
+ E: Take it from me. Don't fight battles you can't win.\nIf I hadn't followed that advice... I wouldn't be where I am now.
+ R: поверь мне. не ввязывайся в битвы, которые не можешь выиграть.\nесли бы я не следовал этому совету... я бы не был там, где я сейчас.
+23 r583#4
+ E: So you don't think we can beat him?
+ R: так ты не думаешь, что мы \n сможем победить его?
+24 r583#6
+ E: So... you don't think we can beat him?
+ R: так... ты не думаешь, что мы \n сможем победить его?
+25 r584#4
+ E: Do you even have a shred of evidence?
+ R: у тебя есть хоть капля доказательств?
+26 r584#6
+ E: How? Do you have even a shred\nof evidence?
+ R: как? у тебя есть хоть капля\nдоказательств?
+27 r585#4
+ E: Oh, I suppose you did... but Ichinose-san\ntook it right out of your hands.
+ R: о, полагаю, что было... но ичиносе-сан\nвырвала его прямо из твоих рук.
+28 r585#6
+ E: Oh, I suppose you did...\nbut Ichinose-san took it right out of your hands.
+ R: о, полагаю, что было...\nно ичиносе-сан вырвала его прямо из твоих рук.
+29 r586#4
+ E: Can't you see how weak you are\ncompared to him!?
+ R: неужели ты не видишь, насколько ты слаб\nпо сравнению с ним!?
+30 r586#6
+ E: Didn't that make it clear?\nYou're nothing compared to him!
+ R: разве это не прояснило ситуацию?\nты ничто по сравнению с ним!
+31 r587#4
+ E: You don't have a chance in hell\nof winning this case!
+ R: у тебя нет ни единого шанса\nвыиграть это дело!
+32 r587#6
+ E: You can't win this case!\nYou don't have a chance in hell!
+ R: ты не можешь выиграть это дело!\nу тебя нет ни единого шанса!
+33 r588#4
+ E: Yagami-san. Can you give Okubo\na message for me?
+ R: ягами-сан. можешь передать окубо\nсообщение от меня?
+34 r588#6
+ E: Hold on, Yagami-san. When you see Okubo,\ncan you pass along a message?
+ R: погоди, ягами-сан. когда увидишь окубо,\nсможешь передать ему сообщение?
+35 r589
+ E: Sure, what's up?
+ R: конечно, что такое?
+36 r590#4
+ E: Once he gets out...\nI wanna go visit Emi's grave with him.
+ R: как только он выйдет...\nя хочу пойти с ним на могилу эми.
+37 r590#6
+ E: One day, I wanna go visit Emi's grave\nwith him.
+ R: когда-нибудь я хочу пойти с ним\nна могилу эми.
+38 r591#4
+ E: That's a pretty big deal.
+ R: это довольно серьёзно.
+39 r591#6
+ E: That's a pretty big deal, isn't it?
+ R: это довольно серьёзно, не так ли?
+40 r592#4
+ E: There's a lot we have to take care of before\nwe can even get to that, though.
+ R: нам ещё многое предстоит сделать, прежде чем\nмы сможем до этого добраться.
+41 r592#6
+ E: Before we can make that happen...\nWe've got a lot of work left to do.
+ R: прежде чем мы сможем это сделать...\nу нас ещё много работы.
+42 r593
+ E: Yeah. Otherwise Okubo'll get executed,\nand never have his name cleared...
+ R: да. иначе окубо казнят,\nи его имя никогда не будет очищено...
+43 r594#4
+ E: We'll fix it.\nDon't worry.
+ R: мы всё исправим.\nне волнуйся.
+44 r594#6
+ E: We'll fix this. Promise.
+ R: мы всё исправим. обещаю.
+45 r595#4
+ E: I hope you're right.\nWe can't let him die in there.
+ R: надеюсь, ты прав.\nмы не можем позволить ему умереть там.
+46 r595#6
+ E: Yagami-san... Help Okubo. For my sake.
+ R: ягами-сан... помоги окубо. ради меня.
+47 r596#4
+ E: Agreed.\nI'll give him the message.
+ R: договорились.\nя передам ему сообщение.
+48 r596#6
+ E: I will.\nAnd I'll give him your message.
+ R: я помогу.\nи я передам ему твоё сообщение.
+49 r597#4
+ E: I don't believe this...\nYou're serious?
+ R: невероятно...\nты серьёзно?
+50 r597#6
+ E: What...? I don't believe this...\nYou're serious?
+ R: что...? невероятно...\nты серьёзно?
+51 r598
+ E4: Yeah. He told us his name\nwas Sugiura at first.
+ E6: Yeah. He told us his name was\nSugiura at first.
+ R: да. сначала он сказал нам, что его зовут\nсугиура.
+52 r599#4
+ E: Fumiya-kun... You know,\nI only met him once before Emi's death.
+ R: фумия-кун... знаешь,\nя встречался с ним лишь однажды до смерти эми.
+53 r599#6
+ E: Fumiya-kun... I see. You know, I...\nonly met him once before Emi's death.
+ R: фумия-кун... понятно. знаешь, я...\nвстречался с ним лишь однажды до смерти эми.
+54 r600#4
+ E: Both of us were a little shy,\nthough, so we didn't really talk.
+ R: мы оба немного стеснялись,\nправда, поэтому толком не разговаривали.
+55 r600#6
+ E: Both of us were a little shy, though...\nso we didn't really talk.
+ R: мы оба немного стеснялись, правда...\nпоэтому толком не разговаривали.
+56 r602#4
+ E: I can still remember...\nHow he glared at me during the trial...
+ R: я до сих пор помню...\nкак он смотрел на меня во время суда...
+57 r602#6
+ E: And then, at the trial... He was there.\nI still remember the hate in his eyes.
+ R: а потом, на суде... он был там.\nя до сих пор помню ненависть в его глазах.
+58 r603#4
+ E: And how I couldn't even\nlook him in the eye.
+ R: и как я даже не мог\nпосмотреть ему в глаза.
+59 r603#6
+ E: And... how I couldn't even\nlook back at him.
+ R: и... как я даже не мог\nпосмотреть ему в глаза.
+60 r604
+ E: By the way, he told me\nto tell you something.
+ R: кстати, он велел мне\nкое-что тебе передать.
+61 r605
+ E: Huh?
+ R: а?
+62 r606#4
+ E: He said he wanted...
+ R: он сказал, что хотел...
+63 r606#6
+ E: He wanted you to know...
+ R: он хотел, чтобы ты знала...
+64 r607#4
+ E: He wants to go out\non the town with you.
+ R: он хочет пойти\nпогулять с тобой по городу.
+65 r607#6
+ E: He wants to go out on\nthe town with you.
+ R: он хочет пойти погулять\nс тобой по городу.
+66 r608#4
+ E: Huh? Me and Fumiya-kun?\nIn Kamurocho?
+ R: а? я и фумия-кун?\nв камурочо?
+67 r608#6
+ E: Huh? In Kamurocho...?\nMe and Fumiya-kun?
+ R: а? в камурочо...?\nя и фумия-кун?
+68 r609#4
+ E: Yeah. I can show you guys\nsome good spots.
+ R: да. я могу показать вам, ребята,\nнесколько хороших мест.
+69 r609#6
+ E: I can show you guys some good spots.
+ R: я могу показать вам, ребята, несколько \n хороших мест.
+70 r610#4
+ E: It's probably been pretty lonely in here these past three years.\nKamurocho's full of places that'll give you "company", if you get me.
+ R: наверное, здесь было довольно одиноко последние три года.\nв камурочо полно мест, где можно найти "компанию", если ты понимаешь, о чём я.
+71 r610#6
+ E: I figure, it's been lonely in here these past three years.\nBut you can always find "company" in Kamurocho.
+ R: я думаю, здесь было одиноко последние три года.\nно в камурочо всегда можно найти "компанию".
+72 r611#4
+ E: Don't worry, just leave it\nto good old Yagami.
+ R: не волнуйся, просто оставь это\nстарому доброму ягами.
+73 r611#6
+ E: Don't worry. I gotcha.
+ R: не волнуйся. я всё устрою.
+74 r612#4
+ E: Er... Something about that...\nSounds a little off...  I don't...
+ R: эм... что-то в этом...\nзвучит немного странно... я не...
+75 r612#6
+ E: Er... even if Fumiya specifically\nasked for that, I'm not sure...
+ R: эм... даже если фумия специально\nпопросил об этом, я не уверена...
+76 r613#4
+ E: Is that really what he\nwanted to say?
+ R: это действительно то, что он\nхотел сказать?
+77 r613#6
+ E: Is that really what he wanted to say?
+ R: это действительно то, что он хотел \n сказать?
+78 r614#4
+ E: Well, not exactly.\nHe really said...
+ R: ну, не совсем.\nна самом деле он сказал...
+79 r614#6
+ E: Well, not exactly. He really said...
+ R: ну, не совсем. на самом деле \n он сказал...
+80 r615
+ E: He wants to kick back\nwith you sometime.
+ R: он хочет как-нибудь\nрасслабиться с тобой.
+81 r616#4
+ E: Um, what?\nWas he really that casual about it?
+ R: эм, что?\nон действительно так небрежно сказал об этом?
+82 r616#6
+ E: Um, what? Really...?\nWas he actually that casual about it?
+ R: эм, что? правда...?\nон действительно так небрежно сказал об этом?
+83 r617#4 [кальк]
+ E: I mean, you two were almost\nbrothers-in-law.
+ R: я имею в виду, вы двое были почти\nкак зять и шурин.
+84 r617#6 [кальк]
+ E: I mean... you two were\nalmost brothers-in-law, right?
+ R: я имею в виду... вы двое были\nпочти как зять и шурин, верно?
+85 r618#4
+ E: I barely ever talked to him, though...
+ R: но я почти не разговаривала с \n ним...
+86 r618#6
+ E: I barely ever talked to Fumiya-kun, though.
+ R: но я почти не разговаривала с \n фумией-куном.
+87 r619
+ E: Is that really what he wanted to say?
+ R: это действительно то, что он хотел \n сказать?
+88 r620
+ E: He wants to visit Emi's grave with you.
+ R: он хочет навестить могилу эми вместе \n с тобой.
+89 r621#4
+ E: I see. He really wants\nto do that... With me?
+ R: понятно. он действительно хочет\nсделать это... со мной?
+90 r621#6
+ E: I see.\nFumiya-kun really... said that?
+ R: понятно.\nфумия-кун действительно... сказал это?
+91 r622
+ E: Yeah.
+ R: да.
+92 r623#4
+ E: I'd like to take him up on that...
+ R: я бы хотела принять его предложение...
+93 r623#6
+ E: I hope I can take\nhim up on that...
+ R: я надеюсь, что смогу принять\nего предложение...
+94 r624
+ E: Ayabe's trial is coming up.
+ R: скоро суд над аябе.
+95 r625#4 [кальк]
+ E: We're gonna snare the guy behind AD-9. A man from\nthe Ministry of Health by the name of Ichinose.
+ R: мы собираемся поймать парня, стоящего за ад-9. человека из\nминистерства здравоохранения по имени ичиносе.
+96 r625#6 [кальк]
+ E: We're gonna snare the guy behind AD-9.\nA man from the Ministry of Health by the name of Ichinose.
+ R: мы собираемся поймать парня, стоящего за ад-9.\nчеловека из министерства здравоохранения по имени ичиносе.
+97 r626#4
+ E: Can you do it, though? For real?
+ R: но ты сможешь это сделать? в \n самом деле?
+98 r626#6
+ E: Can you really do that?\nOn your own?
+ R: но ты действительно сможешь это сделать?\nв одиночку?
+99 r627#4
+ E: Yeah. The prosecutor's on my side,\ntoo. Ichinose won't stand a chance.
+ R: да. прокурор тоже на моей стороне,\nу ичиносе не будет ни единого шанса.

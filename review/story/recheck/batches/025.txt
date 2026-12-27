@@ -1,0 +1,163 @@
+## speech_list_judge_main_c01
+1 r1746#6 [калька; калька]
+ -1 Are you above your own "credibility"? | а ваши-то слова заслуживают "доверия"?
+ E: You've already lied outright\nin a court of law.
+ O: вы уже солгали прямо\nв зале суда.
+ N: вы уже откровенно солгали\nв зале суда.
+ W: «lied outright» → «солгали прямо» двусмысленно
+ +1 Unfortunately for you, there is only one man in this court\nwho still believes the defendant is guilty... | к несчастью для вас, в этом зале есть только один человек,\nкоторый всё ещё верит, что подсудимый виновен...
+## speech_list_judge_main_c02
+2 r1#4 [калька; калька]
+ -1 Three bodies have turned up in Kamurocho,\neach of them missing both eyes. | в камурочо было обнаружено три тела,\nу каждого из которых отсутствовали оба глаза.
+ E: Every one a Kyorei man.\nKume's the most recent.
+ O: все - члены клана кёрэй.\nкумэ - самый последний.
+ N: все — члены клана кёрэй.\nкумэ — последний из них.
+ W: «the most recent» → не «самый последний»; тире вместо дефиса
+ +1 And the guy who killed 'em all\nwas your "Mole," huh? | и парень, который убил их всех, —\nэто был ваш "крот", да?
+3 r1#6 [калька; калька]
+ -1 Three bodies have turned up in Kamurocho,\neach of them missing both eyes. | в камурочо было обнаружено три тела,\nу каждого из которых отсутствовали оба глаза.
+ E: Every one a Kyorei Clan man.\nKume's the most recent.
+ O: все - члены клана кёрэй.\nкумэ - самый последний.
+ N: все — члены клана кёрэй.\nкумэ — последний из них.
+ W: «the most recent» → не «самый последний»; тире вместо дефиса
+ +1 And the guy who killed 'em—\nthat was your "Mole," huh? | и парень, который убил их всех,\n— это был ваш "крот", да?
+4 r9#6 [калька; калька]
+ -1 Agreed. We've gotta go all out\nif we wanna win. | согласен. мы должны выложиться по полной,\nесли хотим победить.
+ E: Would be nice to get paid, though.
+ O: впрочем, было бы неплохо получать деньги.
+ N: хотя было бы неплохо, если бы нам ещё и платили.
+ W: «would be nice to get paid» → не «неплохо получать деньги»
+ +1 Don't be like that. | да брось.
+5 r10#6 [калька; калька]
+ -1 Would be nice to get paid, though. | хотя было бы неплохо, если бы нам ещё и платили.
+ E: Don't be like that.
+ O: не будь таким.
+ N: да брось.
+ W: «don't be like that» → не «не будь таким»
+ +1 I don't get it. Why would the captain\nprotect the Mole anyways? | я не понимаю. зачем капитану\nзащищать крота?
+6 r12#4 [калька; калька]
+ -1 I don't get it. Why would the captain\nwanna protect the Mole anyways? | я не понимаю. зачем капитану\nзащищать крота?
+ E: He could've gotten life in the slammer\nif things went south.
+ O: он мог получить пожизненное,\nесли бы дела пошли плохо.
+ N: он мог получить пожизненное,\nесли бы всё вскрылось.
+ W: «if things went south» → не «если бы дела пошли плохо»
+ +1 Hard to say with what we know now. First things first,\nwe need to figure out who the Mole is. | с тем, что мы знаем, сложно сказать. перво-наперво\nнужно выяснить, кто такой крот.
+7 r12#6 [калька; калька]
+ -1 I don't get it. Why would the captain\nprotect the Mole anyways? | я не понимаю. зачем капитану\nзащищать крота?
+ E: He could've gotten life in the slammer\nif things went south.
+ O: он мог получить пожизненное,\nесли бы дела пошли плохо.
+ N: он мог получить пожизненное,\nесли бы всё вскрылось.
+ W: «if things went south» → не «если бы дела пошли плохо»
+ +1 Who knows? We don't have all the pieces yet.\nFirst, we need to figure out who the Mole is. | кто знает? у нас пока нет\nвсех частей головоломки. сначала нам нужно выяснить, кто такой крот.
+8 r13#4 [калька; калька]
+ -1 He could've gotten life in the slammer\nif things went south. | он мог получить пожизненное,\nесли бы всё вскрылось.
+ E: Hard to say with what we know now. First things first,\nwe need to figure out who the Mole is.
+ O: сложно сказать, зная то, что мы \n знаем сейчас. перво-наперво, нужно выяснить, кто такой крот.
+ N: с тем, что мы знаем, сложно сказать. перво-наперво\nнужно выяснить, кто такой крот.
+ W: «with what we know now» → не «зная то, что мы знаем сейчас»
+ +1 That's why we're here, remember? | вот зачем мы здесь, помнишь?
+9 r15#6 [калька; калька]
+ -1 That's why we're here, remember? | вот зачем мы здесь, помнишь?
+ E: It's where they found the Mole's first victim.\nRight in this very alley.
+ O: именно здесь они нашли первую жертву \n крота. прямо в этом переулке.
+ N: именно здесь нашли первую жертву\nкрота. прямо в этом переулке.
+ W: безличное «they found» → не «они нашли»
+ +1 Yeah. This first one\nwas back in August. | ага. этот первый случай был еще\nв августе.
+10 r18#4 [калька; калька]
+ -1 Kenkichi Mashiba. A Kyorei guy, 27.\nPretty small time. Even lower rank than Kume. | кенкити машиба. парень из кёрей, 27\nлет. мелкая сошка. даже ниже по рангу, чем куме.
+ E: Body got reported in the morning,\neyes gouged clean outta his skull.
+ O: тело было обнаружено утром, глаза выколоты \n из черепа.
+ N: тело обнаружили утром, глаза\nбыли начисто выколоты.
+ W: «gouged clean outta his skull» → «выколоты из черепа» — калька
+ +1 <color=ｍonologue>(So the corpse was found\npretty much the same way as Kume.) | <color=ｍonologue>(значит, труп был найден примерно так\nже, как и куме.)
+11 r18#6 [калька; калька]
+ -1 Small-time Kyorei guy. Kenkichi Mashiba, age 27.\nEven lower rank than Kume. | мелкая сошка из кёрей. кенкити машиба,\n27 лет. даже ниже по рангу, чем куме.
+ E: Body got reported in the morning,\neyes gouged clean outta his skull.
+ O: тело было обнаружено утром, глаза выколоты \n из черепа.
+ N: тело обнаружили утром, глаза\nбыли начисто выколоты.
+ W: «gouged clean outta his skull» → «выколоты из черепа» — калька
+ +1 <color=ｍonologue>(So the corpse was found\npretty much the same way as Kume.) | <color=ｍonologue>(значит, труп был найден примерно так\nже, как и куме.)
+12 r20#6 [калька; калька]
+ -1 <color=ｍonologue>(So the corpse was found\npretty much the same way as Kume.) | <color=ｍonologue>(значит, труп был найден примерно так\nже, как и куме.)
+ E: Is there anything on Mashiba's location,\nhow he was positioned...?
+ O: есть ли что-нибудь о местонахождении машибы, \n о том, как он лежал...?
+ N: известно, где именно лежал машиба,\nв какой позе...?
+ W: «is there anything on Mashiba's location» → не «есть ли что-нибудь о местонахождении»
+ +1 Nope. They don't really\npublish those details. | нет. они не особо публикуют такие\nдетали.
+13 r22#4 [смысл; смысл]
+ -1 Not sure. Cops don't really\npublish those kindsa details. | не уверен. копы не особо публикуют\nтакие детали.
+ E: Well, guess we'll have\nto do one better, then.
+ O: ну, значит, нам придется постараться лучше.
+ N: ну, значит, придётся\nразузнать самим.
+ W: «do one better» — выяснить больше полиции, а не «постараться лучше»
+ +1 Hold up a sec. The cops already did their whole\nsong and dance searchin' for the Mole. | погоди-ка. копы уже провели свое расследование\nв поисках крота.
+14 r25#4 [калька; калька]
+ -1 But they couldn't turn up a damn thing. | но ни черта не смогли найти.
+ E: Why do you think we can do any better?
+ O: почему ты думаешь, что у нас \n получится лучше?
+ N: с чего ты взял, что у нас\nполучится лучше?
+ W: «why do you think» → не «почему ты думаешь»
+ +1 Don't worry, we got this. | не волнуйся, мы справимся.
+15 r25#6 [калька; калька]
+ -1 But they couldn't turn up a damn thing. | но ни черта не смогли найти.
+ E: Why do you think we'd do any better?
+ O: почему ты думаешь, что у нас \n получится лучше?
+ N: с чего ты взял, что у нас\nполучится лучше?
+ W: «why do you think» → не «почему ты думаешь»
+ +1 Don't worry.\nWe've got this. | не волнуйся. мы с этим разберемся.
+16 r29#4 [калька; калька]
+ -1 If anyone's gonna know\nabout the Mole, it's Hamura. | если кто и знает о кроте,\nтак это хамура.
+ E: And who has better access to him\nthan anyone else? We do. Right?
+ O: а у кого есть к нему \n доступ лучше, чем у кого-либо еще? у нас. верно?
+ N: а у кого к нему доступ\nлучше, чем у всех? у нас. верно?
+ W: «better access than anyone else» → не «лучше, чем у кого-либо еще»
+ +1 ...Guess you got a point. | ...пожалуй, ты прав.
+17 r36#4 [калька; калька]
+ -1 Hamura made us look like fools,\nand I'm not about to stand for that. | хамура выставил нас дураками, и я\nне собираюсь это терпеть.
+ E: Look, I'm doing this whether you like it or not.\nIf you're gonna complain, do it somewhere else.
+ O: слушай, я сделаю это, нравится тебе \n это или нет. если собираешься жаловаться, делай это в другом месте.
+ N: слушай, я сделаю это, нравится тебе это или нет.\nесли собираешься жаловаться, жалуйся где-нибудь ещё.
+ W: «do it somewhere else» → не «делай это в другом месте»
+ +1 Well, aren't you just a\nconfident sonuvabitch. | ну ты и самоуверенный\nсукин сын.
+18 r37#4 [калька; калька]
+ -1 Look, I'm doing this whether you like it or not.\nIf you're gonna complain, do it somewhere else. | слушай, я сделаю это, нравится тебе это или нет.\nесли собираешься жаловаться, жалуйся где-нибудь ещё.
+ E: Well, aren't you just a\nconfident sonuvabitch.
+ O: ну, разве ты не самоуверенный сукин \n сын.
+ N: ну ты и самоуверенный\nсукин сын.
+ W: «aren't you just a...» → не «разве ты не...»
+ +1 You really think we can do this, huh? | ты действительно думаешь, что у нас\nполучится, да?
+19 r40#4 [калька; калька]
+ -1 Maybe. If we stay positive. | может быть. если будем мыслить позитивно.
+ E: Anyways, the next victim was in,\nuh... October.
+ O: в любом случае, следующая жертва была \n в... э-э... октябре.
+ N: так вот, следующая жертва была\nв... э-э... октябре.
+ W: «anyways» → не «в любом случае»
+ +1 Found in an alley off Tenkaichi Street. | найдена в переулке на улице тенкаичи.
+20 r40#6 [калька; калька]
+ -1 Maybe, if we stay positive. | может быть, если будем мыслить позитивно.
+ E: Anyways, the second victim after that\nwas in, uh... October.
+ O: в любом случае, вторая жертва после этого\nбыла в, э-э... октябре.
+ N: так вот, вторую жертву нашли\nв, э-э... октябре.
+ W: то же; «вторая жертва после этого была в октябре» — калька
+ +1 Looks like... he was found in\nan alley off Tenkaichi. | похоже... его нашли в\nпереулке на тенкаичи.
+21 r42#6 [калька; калька]
+ -1 Looks like... he was found in\nan alley off Tenkaichi. | похоже... его нашли в\nпереулке на тенкаичи.
+ E: Wanna check it out?
+ O: хочешь проверить?
+ N: проверим?
+ W: «wanna check it out?» → не «хочешь проверить?»
+ +1 Actually, I think I'm gonna\nhead over alone. | вообще-то, я, пожалуй, схожу\nодин.
+22 r44#4 [калька; калька]
+ -1 I'm actually gonna head over\nalone if you don't mind. | вообще-то, я собираюсь пойти\nодин, если ты не против.
+ E: Think you can get in touch with\nthat informant in the meantime?
+ O: думаешь, пока что можешь связаться с\nтем информатором?
+ N: сможешь пока связаться\nс тем информатором?
+ W: «think you can...» → не «думаешь, пока что можешь»
+ +1 Huh? Why Ayabe? | а? почему аябэ?
+23 r46#4 [калька; калька]
+ -1 Huh? Why Ayabe? | а? почему аябэ?
+ E: <color=ｍonologue>(If we're going to use Kaito's connections to a dirty cop,\nnow's the time.)</color>
+ O: <color=ｍonologue>(если мы собираемся использовать связи кайто с грязным копом,\nто сейчас самое время.)</color>
+ N: <color=ｍonologue>(если мы собираемся использовать связи кайто с продажным копом,\nто сейчас самое время.)</color>
+ W: «dirty cop» → «продажный коп», как в c01
+ +1 Didn't you say something about\nhim selling police info? | разве ты не говорил, что он\nпродаёт полицейскую информацию?

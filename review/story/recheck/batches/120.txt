@@ -1,0 +1,169 @@
+## speech_list_judge_main_c09
+1 r443#6 [калька; калька]
+ -1 Listen to me.\nYou didn't do anything wrong. | послушай меня.\nты не сделал ничего плохого.
+ E: I hear what you're saying, sensei.
+ O: я слышу, что ты говоришь, сенсей.
+ N: я понимаю, о чём ты, сенсей.
+ W: «I hear what you're saying» → не «я слышу, что ты говоришь»
+ +1 But... thanks to my defense, an innocent girl\nburned to death. How am I <font_kind=yakuza_italic>supposed</font_kind> to feel? | но... благодаря моей защите невинная девушка\nсгорела заживо. что я должен чувствовать?
+2 r446#4 [калька; калька]
+ -1 What? | что?
+ E: It's easy to sit back and tell me I did nothing\nwrong, but put yourself in my shoes.
+ O: легко сидеть сложа руки и говорить мне, что я ничего\nне сделал неправильно, но поставь себя на мое место.
+ N: легко сидеть и говорить, что я ни в чём\nне виноват, но поставь себя на моё место.
+ W: «ничего не сделал неправильно»; «сидеть сложа руки» — не тот смысл
+ +1 Could you say you did the right thing? | мог бы ты сказать, что поступил\nправильно?
+3 r449#4 [калька; калька]
+ -1 That's enough! How long are you gonna\nlet this dominate your life!? | довольно! как долго ты будешь\nпозволять этому управлять твоей жизнью!?
+ E: ...For as long as I live.
+ O: ...до конца моей жизни.
+ N: ...до конца жизни.
+ W: «for as long as I live» → не «до конца моей жизни»
+ +1 Yagami speaking. | ягами слушает.
+4 r449#6 [калька; калька]
+ -1 That's enough! Dammit...\nHow long are you gonna let this dominate your life!? | довольно! черт возьми...\nкак долго ты будешь позволять этому управлять твоей жизнью!?
+ E: ...For as long as I live.
+ O: ...до конца моей жизни.
+ N: ...до конца жизни.
+ W: «for as long as I live» → не «до конца моей жизни»
+ +1 It's Yagami. | это ягами.
+5 r457#4 [калька; калька]
+ -1 I've said all I wanted to say.\nIt's fine. | я сказал все, что хотел сказать.\nвсе в порядке.
+ E: I half knew you weren't\ngonna listen anyway.
+ O: я наполовину знал, что ты все равно не\nбудешь слушать.
+ N: я так и думал, что ты всё равно\nне послушаешь.
+ W: «I half knew» → не «я наполовину знал»
+ +1 Genda-sensei. | генда-сенсей.
+6 r457#6 [калька; калька]
+ -1 I said my piece.\nNothing more to say. | я высказался.\nбольше нечего сказать.
+ E: Knew you weren't gonna\nlisten anyway.
+ O: знал, что ты все равно не\nбудешь слушать.
+ N: так и думал, что ты всё равно\nне послушаешь.
+ W: то же
+ +1 Genda-sensei. | генда-сенсей.
+7 r462#4 [грамматика; ты/вы, род, склонение]
+ -1 Over here, Yagami-san! | здесь, ягами-сан!
+ E: We're finally going to see Okubo...\nGo ahead and get in, Yagami-san.
+ O: мы наконец-то увидим окубо...\nсадитесь, ягами-сан.
+ N: мы наконец-то увидим окубо...\nсадись, ягами-сан.
+ W: хошино говорит ягами «ты»
+ +1 The prosecution had more than enough evidence\nto convict you for Emi's murder. | у обвинения было более чем достаточно доказательств,\nчтобы осудить тебя за убийство эми.
+8 r464#4 [калька; калька]
+ -1 The prosecution had more than enough evidence\nto convict you for Emi's murder. | у обвинения было более чем достаточно доказательств,\nчтобы осудить тебя за убийство эми.
+ E: It was an open and shut case.\nThere was nothing we could do.
+ O: это было очевидное дело.\nмы ничего не могли сделать.
+ N: дело было ясным с самого начала.\nмы ничего не могли сделать.
+ W: «open and shut case» → не «это было очевидное дело»
+ +1 Of course not. How am I gonna win when my own\nlawyer doesn't believe I'm innocent? | конечно, нет. как я могу выиграть, когда мой собственный\nадвокат не верит в мою невиновность?
+9 r467#4 [смысл; смысл]
+ -1 Of course not. How am I gonna win when my own\nlawyer doesn't believe I'm innocent? | конечно, нет. как я могу выиграть, когда мой собственный\nадвокат не верит в мою невиновность?
+ E: Don't think I couldn't tell.
+ O: не думай, что я не мог \n сказать.
+ N: не думай, что я не\nзамечал.
+ W: «couldn't tell» — не замечал, а не «не мог сказать»
+ +1 Every time you went up there and tried to clear my\nname... you looked like you were gonna puke. | каждый раз, когда ты выходил и пытался меня оправдать...\nу тебя был такой вид, будто тебя сейчас стошнит.
+10 r468#4 [калька; калька]
+ -1 Don't think I couldn't tell. | не думай, что я не\nзамечал.
+ E: Every time you went up there and tried to clear my\nname... you looked like you were gonna puke.
+ O: каждый раз, когда ты поднимался туда и пытался очистить мое\nимя... ты выглядел так, будто тебя сейчас стошнит.
+ N: каждый раз, когда ты выходил и пытался меня оправдать...\nу тебя был такой вид, будто тебя сейчас стошнит.
+ W: «clear my name» → не «очистить мое имя»
+ +1 So, um... Okubo-san.\nYou really didn't do it either time? | итак, эм... окубо-сан.\nвы правда не виноваты ни в том, ни в другом случае?
+11 r470#4 [калька; калька]
+ -1 Every time you went up there and tried to clear my\nname... you looked like you were gonna puke. | каждый раз, когда ты выходил и пытался меня оправдать...\nу тебя был такой вид, будто тебя сейчас стошнит.
+ E: So, um... Okubo-san.\nYou really didn't do it either time?
+ O: итак, эм... окубо-сан.\nвы действительно не делали этого ни в один из раз?
+ N: итак, эм... окубо-сан.\nвы правда не виноваты ни в том, ни в другом случае?
+ W: «ни в один из раз» — неграмотно
+ +1 That's what I've been saying all along. | я это с самого начала\nтвержу.
+12 r471#4 [калька; калька]
+ -1 So, um... Okubo-san.\nYou really didn't do it either time? | итак, эм... окубо-сан.\nвы правда не виноваты ни в том, ни в другом случае?
+ E: That's what I've been saying all along.
+ O: это то, что я говорил все \n это время.
+ N: я это с самого начала\nтвержу.
+ W: «это то, что я говорил все это время» — дословно
+ +1 My name is Hoshino,\nfrom the Genda Law office. | меня зовут хошино,\nя из юридической фирмы "генда".
+13 r473#6 [грамматика; ты/вы, род, склонение]
+ -1 My name is Hoshino,\nfrom the Genda Law office. | меня зовут хошино,\nя из юридической фирмы "генда".
+ E: Yagami-san and I... We're working on a theory.\nOne that concerns the case at the ADDC.
+ O: мы с ягами-сан… работаем над одной теорией.\nона касается дела в addc.
+ N: мы с ягами-саном… работаем над одной теорией.\nона касается дела в addc.
+ W: «с ягами-сан» не склонено
+ +1 And?\nIt doesn't have anything to do with me. | и?\nэто не имеет ко мне никакого отношения.
+14 r479#4 [калька; калька]
+ -1 I remember him. | я его помню.
+ E: But... You're saying... he did it?\nWhy though?
+ O: но… вы говорите… он это сделал?\nно зачем?
+ N: но… хотите сказать… это он?\nно зачем?
+ W: «you're saying» → не «вы говорите»
+ +1 Here, let me explain. | позвольте мне объяснить.
+15 r483#4 [калька; калька]
+ -1 Waku-san's death was an AD-9 related accident.\nThat's our theory, at least. | смерть ваку-сана была несчастным случаем, связанным с ad-9.\nпо крайней мере, такова наша теория.
+ E: The drug must have killed him on the spot.\nShono panicked, searching for a place to hide the body.
+ O: препарат, должно быть, убил его на месте.\nшоно запаниковал, ища место, чтобы спрятать тело.
+ N: препарат, должно быть, убил его на месте.\nшоно запаниковал и стал искать, где спрятать тело.
+ W: «запаниковал, ища место» — деепричастие не к месту
+ +1 Which led him to my truck, huh? | и тут ему подвернулся мой грузовик?
+16 r484#4 [калька; калька]
+ -1 The drug must have killed him on the spot.\nShono panicked, searching for a place to hide the body. | препарат, должно быть, убил его на месте.\nшоно запаниковал и стал искать, где спрятать тело.
+ E: Which led him to my truck, huh?
+ O: что привело его к моему грузовику?
+ N: и тут ему подвернулся мой грузовик?
+ W: «which led him to my truck» → не «что привело его к моему грузовику»
+ +1 Yeah. It must've been the only option\nhe could think of. | да. должно быть, ничего другого\nему в голову не пришло.
+17 r485#4 [калька; калька]
+ -1 Which led him to my truck, huh? | и тут ему подвернулся мой грузовик?
+ E: Yeah. It must've been the only option\nhe could think of.
+ O: да. должно быть, это был единственный вариант,\nкоторый он мог придумать.
+ N: да. должно быть, ничего другого\nему в голову не пришло.
+ W: «the only option he could think of» → не «единственный вариант, который он мог придумать»
+ +1 Things may have turned out differently\nhad you actually reported finding Waku-san's body. | все могло бы сложиться иначе,\nесли бы вы сообщили о находке тела ваку-сана.
+18 r485#6 [калька; калька]
+ -1 So he went to my truck?\nThat's why this happened? | значит, он пошел к моему грузовику?\nвот почему это случилось?
+ E: Yup. It must've been the only option\nShono could think of.
+ O: ага. должно быть, это был единственный вариант,\nкоторый мог придумать шоно.
+ N: ага. должно быть, ничего другого\nшоно в голову не пришло.
+ W: то же
+ +1 Makes me think. If you'd reported finding the body,\nthings might have turned out pretty differently. | знаете, если бы вы сообщили о находке тела,\nвсё могло бы сложиться совсем иначе.
+19 r486#6 [калька; калька]
+ -1 Yup. It must've been the only option\nShono could think of. | ага. должно быть, ничего другого\nшоно в голову не пришло.
+ E: Makes me think. If you'd reported finding the body,\nthings might have turned out pretty differently.
+ O: заставляет задуматься. если бы вы сообщили о находке тела,\nвсе могло бы сложиться совсем иначе.
+ N: знаете, если бы вы сообщили о находке тела,\nвсё могло бы сложиться совсем иначе.
+ W: «makes me think» → не «заставляет задуматься»
+ +1 <color=ｍonologue>(Maybe the police would have actually\nsuspected Shono instead.)</color> | <color=ｍonologue>(может быть, полиция бы тогда\nзаподозрила шоно.)</color>
+20 r488#4 [калька; калька]
+ -1 <color=ｍonologue>(Maybe the police would have actually\nsuspected Shono instead.)</color> | <color=ｍonologue>(может быть, полиция бы тогда\nзаподозрила шоно.)</color>
+ E: But as we both know,\nthat's not what happened.
+ O: но, как мы оба знаем,\nэто не то, что произошло.
+ N: но, как мы оба знаем,\nвсё вышло иначе.
+ W: «that's not what happened» → не «это не то, что произошло»
+ +1 So all this...\nwas because I buried the body? | так что все это…\nиз-за того, что я закопал тело?
+21 r488#6 [калька; калька]
+ -1 <color=ｍonologue>(Maybe the police would have actually\nsuspected Shono instead.)</color> | <color=ｍonologue>(может быть, полиция бы тогда\nзаподозрила шоно.)</color>
+ E: But... we both know that's\nnot what happened.
+ O: но… мы оба знаем, что это\nне то, что произошло.
+ N: но… мы оба знаем, что всё\nвышло иначе.
+ W: то же
+ +1 So all this... was because\nI buried the body? | так что все это… из-за того, что\nя закопал тело?
+22 r491#4 [калька; калька]
+ -1 It was a better stroke of luck\nthan Shono could have ever asked for. | о такой удаче шоно\nне мог и мечтать.
+ E: After all,\nthe cops never even suspected him.
+ O: в конце концов,\nполиция даже не подозревала его.
+ N: ведь полиция\nего даже не подозревала.
+ W: «after all» → «ведь», не «в конце концов»
+ +1 Yagami-san. | ягами-сан.
+23 r491#6 [калька; калька]
+ -1 It was a better stroke of luck\nthan Shono could ever have asked for. | о такой удаче шоно\nне мог и мечтать.
+ E: After all, the cops never\neven suspected him.
+ O: в конце концов, полиция даже\nне подозревала его.
+ N: ведь полиция его даже\nне подозревала.
+ W: то же
+ +1 Yagami-san. | ягами-сан.
+24 r497#4 [грамматика; ты/вы, род, склонение]
+ -1 I think maybe I'll swing by Tender. | думаю, может, загляну в "тендер".
+ E: ...I could use a drink.
+ O: …не помешал бы выпить.
+ N: …не помешало бы выпить.
+ W: «не помешал бы выпить» — неверный род
+ +1 Yagami-san... | ягами-сан…

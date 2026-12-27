@@ -1,0 +1,245 @@
+## speech_list_judge_main_c13
+1 r863
+ E4: Oh come now.\nWhy not indulge him?
+ E6: Oh, come now.\nWhy not indulge him?
+ R: о, ну что вы.\nпочему бы не пойти ему навстречу?
+2 r864
+ E: What...?
+ R: что...?
+3 r865#4
+ E: Think back to 2002.\nThe year the Medical Institute was founded.
+ R: вспомните 2002 год.\nгод основания медицинского института.
+4 r865#6
+ E: Think back to 2002. The year that the\nMedical Institute was founded.
+ R: вспомни 2002 год. год, когда был основан\nмедицинский институт.
+5 r866#4
+ E: I hear you spearheaded that whole operation.
+ R: я слышал, ты стоял во главе \n всей этой операции.
+6 r866#6
+ E: I hear you spearheaded\nthat whole operation.
+ R: я слышал, ты стоял во главе\nвсей этой операции.
+7 r867#4
+ E: As a result, many new organizations\ncame into being. The ADDC included.
+ R: в результате появилось много новых организаций,\nвключая центр по разработке лекарств от деменции.
+8 r867#6
+ E: As a result, the ADDC came into being,\nalong with quite a few other organizations.
+ R: в результате появился центр по разработке лекарств от деменции,\nа также несколько других организаций.
+9 r868#4
+ E: Naturally, many Ministry of Health officials\nwelcomed this move because...
+ R: естественно, многие чиновники министерства здравоохранения\nприветствовали этот шаг, потому что...
+10 r868#6
+ E: Naturally, many Ministry of Health officials\nwelcomed this move. Because...
+ R: естественно, многие чиновники министерства здравоохранения\nприветствовали этот шаг. потому что...
+11 r869#4
+ E: You gave the Ministry more presence in the public mindshare.\nIt's no wonder they thought highly of you, Ichinose-san.
+ R: ты повысил авторитет министерства в глазах общественности.\nнеудивительно, что они были о тебе высокого мнения, ичиносэ-сан.
+12 r869#6
+ E: Thanks to you, the Ministry had more presence in the public mindshare.\nIt's no wonder they thought highly of you, Ichinose-san.
+ R: благодаря тебе министерство стало более узнаваемым.\nнеудивительно, что они были о тебе высокого мнения, ичиносэ-сан.
+13 r870#4
+ E: You gave hope to a nation of aspiring doctors and researchers.\nIt's truly incredible how you shot up the ranks.
+ R: ты дал надежду целому поколению начинающих врачей и исследователей.\nпоистине невероятно, как ты взлетел по карьерной лестнице.
+14 r870#6
+ E: You gave hope to a nation of aspiring doctors and researchers.\nIt's no wonder you shot up the ranks, Ichinose-san.
+ R: ты дал надежду целому поколению начинающих врачей и исследователей.\nнеудивительно, что ты взлетел по карьерной лестнице, ичиносэ-сан.
+15 r871
+ E: Hm? You have a point there, but...
+ R: хм? в этом есть смысл, но...
+16 r872#4
+ E: What are you getting at?
+ R: к чему ты клонишь?
+17 r872#6
+ E: Hrm? What are you getting at?
+ R: хм? к чему ты клонишь?
+18 r873
+ E: Huh?
+ R: а?
+19 r874
+ E: Um, this is no time\nto be stroking his ego.
+ R: эм, сейчас не время\nгладить его эго.
+20 r876#4
+ E: You made numerous new positions\nfor senior executives to retire into.
+ R: ты создал множество новых должностей,\nна которые могли уйти на покой высокопоставленные чиновники.
+21 r876#6
+ E: You opened up positions for executives\nto retire into.
+ R: ты создал множество должностей,\nна которые могли уйти на покой высокопоставленные чиновники.
+22 r877#4
+ E: Thanks to you, they'd have a stable\nincome well into old age.
+ R: благодаря тебе у них был бы стабильный\nдоход до самой старости.
+23 r877#6
+ E: Thanks to you, they'd have a stable income,\nwell into old age.
+ R: благодаря тебе у них был бы стабильный доход\nдо самой старости.
+24 r878#4
+ E: Is this really the place\nto be discussing such accusations?
+ R: неужели это действительно то место,\nгде стоит обсуждать подобные обвинения?
+25 r878#6
+ E: Now, is this really the place\nto make such accusations?
+ R: неужели это действительно то место,\nгде стоит выдвигать подобные обвинения?
+26 r879#4
+ E: This center, that lab,\nwho-cares-what hospital.
+ R: этот центр, та лаборатория,\nда любая больница.
+27 r879#6
+ E: This center, that lab,\nany random hospital would do.
+ R: этот центр, та лаборатория,\nда любая больница сгодится.
+28 r880#4
+ E: Consultancy positions sprung up\nfor those facilities left and right.
+ R: консультационные должности\nпоявлялись в этих учреждениях направо и налево.
+29 r880#6
+ E: "Consultancy" positions sprung up\nfor those facilities left and right.
+ R: "консультационные" должности\nпоявлялись в этих учреждениях направо и налево.
+30 r881#4
+ E: And who better to fill them than former Ministry of Health\nexecs? They'd never have to worry about finding employment again.
+ R: и кто лучше всего подходил на эти должности, как не бывшие чиновники\nминздрава? им больше не нужно было беспокоиться о поиске работы.
+31 r881#6
+ E: Because of you, the Ministry of Health execs had security.\nTheir futures were guaranteed.
+ R: благодаря тебе у чиновников минздрава была безопасность,\nих будущее было гарантировано.
+32 r882
+ E: It was a crafty move, Ichinose-san.
+ R: это был хитрый ход, ичиносэ-сан.
+33 r883
+ E: One I'm sure the Ministry leadership loved you for.\nI can see why you ended up vice minister.
+ R: уверен, что руководство министерства тебя за это полюбило.\nпонятно, почему ты в итоге стал вице-министром.
+34 r884#4
+ E: However...\nThe good times didn't last forever.
+ R: однако...\nхорошие времена не длились вечно.
+35 r884#6
+ E: However... nothing lasts forever.
+ R: однако... ничто не длится вечно.
+36 r885#4
+ E: In the months and years after its founding, people slowly\ncaught on to the Medical Institute's total lack of output.
+ R: в течение нескольких месяцев и лет после его основания люди постепенно\nначали осознавать полное отсутствие результатов у медицинского института.
+37 r885#6
+ E: Eventually, people caught on to the\nMedical Institute's total lack of output.
+ R: в конце концов, люди начали осознавать полное отсутствие\nрезультатов у медицинского института.
+38 r886#4
+ E: And with the country in a recession,\nthey started zeroing in on the Institute's funding.
+ R: и когда страна оказалась в рецессии,\nони начали обращать пристальное внимание на финансирование института.
+39 r886#6
+ E: When the recession hit, they started\nzeroing in on the Institute's funding.
+ R: когда наступила рецессия, они начали\nобращать пристальное внимание на финансирование института.
+40 r887#4
+ E: The vast amounts of money being poured into supporting\nit seemed like nothing more than a waste.
+ R: огромные суммы денег, вливаемые в его поддержку,\nказались не более чем пустой тратой.
+41 r887#6
+ E: The vast amounts of money being poured into it\nseemed practically wasteful.
+ R: огромные суммы денег, вливаемые в его поддержку,\nказались пустой тратой.
+42 r889
+ E: Before long, closing the Institute outright didn't seem out of the question.\nPlans were even set in motion to redevelop the land once it was gone.
+ R: вскоре закрытие института уже не казалось невозможным.\nбыли даже запущены планы по перестройке земли после его закрытия.
+43 r890#4
+ E: Rumor had it that Minister Kazami had\nactually approved those plans internally.
+ R: ходили слухи, что министр казами\nлично одобрил эти планы.
+44 r890#6
+ E: I hear Minister Kazami gave the okay\non those plans personally.
+ R: я слышал, министр казами лично\nодобрил эти планы.
+45 r891#4
+ E: Hmph. Are all your arguments\ngoing to be based on hearsay?
+ R: хм. все твои аргументы\nбудут основаны на слухах?
+46 r891#6
+ E: Hmph. Is that your argument?\nAll of this is based on hearsay?
+ R: хм. это и есть твой аргумент?\nвсё это основано на слухах?
+47 r892#4
+ E: Speaking of hearsay. Kamurocho's been buzzing with talk\nof this murderer who gouges people's eyes out.
+ R: кстати о слухах. камурочо полнится слухами\nоб этом убийце, который выкалывает людям глаза.
+48 r892#6
+ E: Let's talk about hearsay. Kamurocho's been buzzing about\nthis murderer who gouges people's eyes out.
+ R: кстати о слухах. камурочо полнится слухами об этом убийце,\nкоторый выкалывает людям глаза.
+49 r893
+ E: That killer is an assassin\nI've termed "the Mole."
+ R: этот убийца — наёмник,\nкоторого я прозвал "кротом".
+50 r894#4
+ E: But the truth of it is, those murders are the result of human experiments\nfor AD-9, carried out in a secret lab in the heart of the city.
+ R: но правда в том, что эти убийства — результат экспериментов над людьми\nради ад-9, проводимых в секретной лаборатории в самом центре города.
+51 r894#6
+ E: In truth, those murders are the result of human\nexperiments for AD-9. Carried out in a secret lab in Kamurocho.
+ R: правда в том, что эти убийства — результат\nэкспериментов над людьми ради ад-9. проводимых в секретной лаборатории в камурочо.
+52 r895#4
+ E: This is all purely gossip.
+ R: всё это чистой воды сплетни.
+53 r895#6
+ E: This is tabloid sensationalism.
+ R: всё это бульварная желтуха.
+54 r896#4
+ E: Members of the jury. AD-9's development is about\nto enter the clinical trial phase.
+ R: господа присяжные. разработка ад-9\nвступает в фазу клинических испытаний.
+55 r896#6 [кальк]
+ E: AD-9's pretty far along now.\nThey're about to enter the clinical trial phase.
+ R: ад-9 уже довольно далеко продвинулся.\nони собираются вступить в фазу клинических испытаний.
+56 r897
+ E: However, ADDC researchers...
+ R: однако исследователи црлд...
+57 r898#4
+ E: ...Have already carried out clinical trials behind\nclosed doors. Several people have died as a result.
+ R: ...уже проводили клинические испытания втайне.\nв результате несколько человек погибли.
+58 r898#6
+ E: ...have already carried out closed door clinical trials.\nAs a result, several have died.
+ R: ...уже проводили тайные клинические испытания.\nв результате несколько человек погибли.
+59 r899
+ E: What!?
+ R: что!?
+60 r900#4
+ E: Of course, they tried to keep that a secret...\nBut it eventually found its way out.
+ R: конечно, они пытались сохранить это в секрете...\nно информация в конце концов просочилась наружу.
+61 r900#6
+ E: Of course, that was top secret.\nBut... the truth is starting to leak to outsiders.
+ R: конечно, это было строжайшим секретом.\nно... правда начинает просачиваться наружу.
+62 r901#4
+ E: And I have the evidence to prove it.
+ R: и у меня есть доказательства.
+63 r901#6
+ E: And I have evidence to prove that.\nRight here, in this courtroom.
+ R: и у меня есть доказательства этого.\nпрямо здесь, в этом зале суда.
+64 r902
+ E: <color=ｍonologue>(The ADDC's secrets were leaked to an outsider.\nWhat evidence shows that?)</color>
+ R: <color=ｍonologue>(секреты црлд просочились наружу.\nкакие есть доказательства?)</color>
+65 r903#6
+ E: The victim in this case, Shintani-sensei,\nwas inching ever closer to the truth.
+ R: жертва по этому делу, синьсэй синтани,\nвсё ближе подбирался к правде.
+66 r904
+ E: Take a look at this.
+ R: взгляните сюда.
+67 r905#4
+ E: The victim in this case, Shintani-sensei,\nwas inching ever closer to the truth.
+ R: жертва по этому делу, синьсэй синтани,\nвсё ближе подбирался к правде.
+68 r905#6
+ E: The victim in this case, Shintani-sensei, came across a piece of info\nconnected to the top secret human experiments.
+ R: жертва по этому делу, синьсэй синтани, наткнулся на информацию,\nсвязанную с секретными экспериментами над людьми.
+69 r906#4
+ E: That's why he called the ADDC.\nIsn't that right, Ichinose-san?
+ R: вот почему он позвонил в addc.\nверно, итиносэ-сан?
+70 r906#6
+ E: That's why the ADDC appears in his call history.\nAm I wrong, Ichinose-san?
+ R: вот почему в истории его звонков есть addc.\nя не прав, итиносэ-сан?
+71 r907#4
+ E: Not long before his death, Shintani-sensei was told a secret by Captain\nHamura of the Matsugane Family. A secret that led him right to the ADDC.
+ R: незадолго до своей смерти синьсэй синтани узнал секрет от капитана\nхамуры из семьи мацуганэ. секрет, который привёл его прямо в addc.
+72 r907#6
+ E: Shintani-sensei heard a secret, from a yakuza\nnamed Hamura of the Matsugane Family.
+ R: синьсэй синтани узнал секрет от якудза\nпо имени хамура из семьи мацуганэ.
+73 r908
+ E: <color=ｍonologue>(The secret Shintani heard\nfrom Hamura was...)</color>
+ R: <color=ｍonologue>(секрет, который синтани узнал\nот хамуры, был...)</color>
+74 r909#4
+ E: It was a secret about the death of Hashiki,\nthe former vice director of the ADDC.
+ R: это был секрет о смерти хасики,\nбывшего заместителя директора addc.
+75 r909#6
+ E: What Shintani-sensei heard was about the murder\nof Hashiki-san, the vice-director of the ADDC...?
+ R: что услышал синьсэй синтани, так это об убийстве\nхасики-сан, заместителя директора addc...?
+76 r910#4
+ E: At least, I think it was.
+ R: по крайней мере, я так думаю.
+77 r910#6
+ E: I think it was, at least.
+ R: я думаю, что так, по крайней \n мере.
+78 r911
+ E: <color=ｍonologue>(Wait, is that how it went?)</color>
+ R: <color=ｍonologue>(подождите, так ли всё было?)</color>
+79 r912
+ E: <color=ｍonologue>(I messed up. I have to start from the beginning.)</color>
+ R: <color=ｍonologue>(я облажался. придётся начать с самого \n начала.)</color>
+80 r913#4
+ E: Apologies.\nIf you'll allow me to start again.
+ R: прошу прощения.\nесли позволите, я начну сначала.
+81 r913#6
+ E: My apologies. Let me start over.
+ R: прошу прощения. позвольте мне начать сначала.

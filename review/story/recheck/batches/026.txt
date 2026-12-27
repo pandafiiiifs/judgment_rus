@@ -1,0 +1,113 @@
+## speech_list_judge_main_c02
+1 r46#6 [калька; калька]
+ -1 What, you mean Ayabe? | что, ты про аябэ?
+ E: <color=ｍonologue>(If we're going to use Kaito's connections to a dirty cop,\nnow's the time.)</color>
+ O: <color=ｍonologue>(если мы собираемся использовать связи кайто с грязным копом,\nто сейчас самое время.)</color>
+ N: <color=ｍonologue>(если мы собираемся использовать связи кайто с продажным копом,\nто сейчас самое время.)</color>
+ W: «dirty cop» → «продажный коп», как в c01
+ +1 Didn't you say something about him\nselling police info? | разве ты не говорил, что он\nпродаёт полицейскую информацию?
+2 r54#4 [калька; калька]
+ -1 <color=ｍonologue>(If I recall, the body was found\nin the garbage dump. So, around here?)</color> | <color=ｍonologue>(если я правильно помню, тело было найдено\nна свалке. значит, где-то здесь?)</color>
+ E: <color=ｍonologue>(This investigation is my top priority right now.\nTenkaichi Alley should be a good place to start.)</color>
+ O: <color=ｍonologue>(это расследование сейчас для меня в приоритете.\nпереулок тенкаичи должен стать хорошей отправной точкой.)</color>
+ N: <color=ｍonologue>(это расследование сейчас для меня в приоритете.\nдля начала стоит осмотреть переулок тенкаичи.)</color>
+ W: «should be a good place to start» → не «должен стать хорошей отправной точкой»
+ +1 <color=ｍonologue>(That alleyway is pretty narrow.\nNo chance a car could fit through.)</color> | <color=ｍonologue>(этот переулок довольно узкий.\nмашина здесь точно не проедет.)</color>
+3 r54#6 [калька; калька]
+ -1 <color=ｍonologue>(If I recall, the body was found\nin the garbage dump. So, around here?)</color> | <color=ｍonologue>(если я правильно помню, тело было найдено\nна свалке. значит, где-то здесь?)</color>
+ E: <color=ｍonologue>(This investigation is my top priority right now.\nTenkaichi Alley should be a good place to start.)</color>
+ O: <color=ｍonologue>(это расследование сейчас для меня в приоритете.\nпереулок тенкаичи должен стать хорошей отправной точкой.)</color>
+ N: <color=ｍonologue>(это расследование сейчас для меня в приоритете.\nдля начала стоит осмотреть переулок тенкаичи.)</color>
+ W: «should be a good place to start» → не «должен стать хорошей отправной точкой»
+ +1 <color=ｍonologue>(That alleyway is pretty narrow.\nNo chance a car could fit through.)</color> | <color=ｍonologue>(этот переулок довольно узкий.\nмашина здесь точно не проедет.)</color>
+4 r56#4 [грамматика; ты/вы, род, склонение]
+ -1 <color=ｍonologue>(That alleyway is pretty narrow.\nNo chance a car could fit through.)</color> | <color=ｍonologue>(этот переулок довольно узкий.\nмашина здесь точно не проедет.)</color>
+ E: <color=ｍonologue>(The victim must have walked here on his own.\nOr did the Mole bring him here after killing him?)</color>
+ O: <color=ｍonologue>(жертва, должно быть, пришла сюда сама.\nили крот принёс его сюда после того, как убил?)</color>
+ N: <color=ｍonologue>(жертва, должно быть, пришла сюда сама.\nили крот притащил тело сюда после убийства?)</color>
+ W: «жертва... принёс его» — несогласование рода
+ +1 <color=ｍonologue>(There isn't enough evidence here\nto say either way.)</color> | <color=ｍonologue>(здесь недостаточно улик,\nчтобы сказать наверняка.)</color>
+5 r56#6 [грамматика; ты/вы, род, склонение]
+ -1 <color=ｍonologue>(That alleyway is pretty narrow.\nNo chance a car could fit through.)</color> | <color=ｍonologue>(этот переулок довольно узкий.\nмашина здесь точно не проедет.)</color>
+ E: <color=ｍonologue>(The victim must have walked here on his own.\nOr did the Mole bring him here after killing him?)</color>
+ O: <color=ｍonologue>(жертва, должно быть, пришла сюда сама.\nили крот принёс его сюда после того, как убил?)</color>
+ N: <color=ｍonologue>(жертва, должно быть, пришла сюда сама.\nили крот притащил тело сюда после убийства?)</color>
+ W: «жертва... принёс его» — несогласование рода
+ +1 <color=ｍonologue>(There isn't enough evidence here\nto say either way.)</color> | <color=ｍonologue>(здесь недостаточно улик,\nчтобы сказать наверняка.)</color>
+6 r59#4 [калька; калька]
+ -1 <color=ｍonologue>(I think this goes out to\nTaihei Boulevard.)</color> | <color=ｍonologue>(кажется, отсюда есть выход на\nбульвар тайхэй.)</color>
+ E: <color=ｍonologue>(If they know their way through all these back alleys,\nthe Mole must be pretty familiar with Kamurocho.)</color>
+ O: <color=ｍonologue>(если он знает путь через все эти переулки,\nкрот, должно быть, хорошо знаком с камурочо.)</color>
+ N: <color=ｍonologue>(раз крот знает все эти закоулки,\nон, должно быть, хорошо знаком с камурочо.)</color>
+ W: «if they know their way through» → не «если он знает путь через»
+ +1 <color=ｍonologue>(It's a dumpster.)</color> | <color=ｍonologue>(это мусорный бак.)</color>
+7 r59#6 [калька; калька]
+ -1 <color=ｍonologue>(I think this goes out to\nTaihei Boulevard.)</color> | <color=ｍonologue>(кажется, отсюда есть выход на\nбульвар тайхэй.)</color>
+ E: <color=ｍonologue>(If they know their way through all these back alleys,\nthe Mole must be pretty familiar with Kamurocho.)</color>
+ O: <color=ｍonologue>(если он знает путь через все эти переулки,\nкрот, должно быть, хорошо знаком с камурочо.)</color>
+ N: <color=ｍonologue>(раз крот знает все эти закоулки,\nон, должно быть, хорошо знаком с камурочо.)</color>
+ W: «if they know their way through» → не «если он знает путь через»
+ +1 <color=ｍonologue>(It's a dumpster.)</color> | <color=ｍonologue>(это мусорный бак.)</color>
+8 r62#4 [калька; калька]
+ -1 <color=ｍonologue>(I'd think that if the body had been found in here,\nI would have heard about it by now.)</color> | <color=ｍonologue>(думаю, если бы тело нашли здесь,\nя бы уже об этом услышал.)</color>
+ E: <color=ｍonologue>(Probably safe to say\nit wasn't in the trash.)</color>
+ O: <color=ｍonologue>(пожалуй, можно с уверенностью сказать, что\nв мусоре этого не было.)</color>
+ N: <color=ｍonologue>(пожалуй, можно с уверенностью сказать,\nчто тело было не в мусоре.)</color>
+ W: «it wasn't in the trash» — «этого не было» неясно
+ +1 <color=ｍonologue>(This is where they take out the garbage, right?\nThe corpse must have been lying around here.)</color> | <color=ｍonologue>(сюда же выносят мусор, верно?\nзначит, тело должно было лежать где-то здесь.)</color>
+9 r62#6 [калька; калька]
+ -1 <color=ｍonologue>(I'd think that if the body had been found in here,\nI would have heard about it by now.)</color> | <color=ｍonologue>(думаю, если бы тело нашли здесь,\nя бы уже об этом услышал.)</color>
+ E: <color=ｍonologue>(Probably safe to say\nit wasn't in the trash.)</color>
+ O: <color=ｍonologue>(пожалуй, можно с уверенностью сказать, что\nв мусоре этого не было.)</color>
+ N: <color=ｍonologue>(пожалуй, можно с уверенностью сказать,\nчто тело было не в мусоре.)</color>
+ W: «it wasn't in the trash» — «этого не было» неясно
+ +1 <color=ｍonologue>(This is where they take out the garbage, right?\nThe corpse must have been lying around here.)</color> | <color=ｍonologue>(сюда же выносят мусор, верно?\nзначит, тело должно было лежать где-то здесь.)</color>
+10 r64#4 [калька; калька]
+ -1 <color=ｍonologue>(This is where they take out the garbage, right?\nThe corpse must have been lying around here.)</color> | <color=ｍonologue>(сюда же выносят мусор, верно?\nзначит, тело должно было лежать где-то здесь.)</color>
+ E: <color=ｍonologue>(This case happened months ago, though.\nDon't suppose there are any traces of the body left...)</color>
+ O: <color=ｍonologue>(хотя это дело произошло несколько месяцев назад.\nвряд ли остались какие-то следы тела...)</color>
+ N: <color=ｍonologue>(хотя всё это было несколько месяцев назад.\nвряд ли остались какие-то следы тела...)</color>
+ W: «this case happened» → не «дело произошло»
+ +1 <color=ｍonologue>(I should take a little closer look.)</color> | <color=ｍonologue>(нужно осмотреться повнимательнее.)</color>
+11 r64#6 [калька; калька]
+ -1 <color=ｍonologue>(This is where they take out the garbage, right?\nThe corpse must have been lying around here.)</color> | <color=ｍonologue>(сюда же выносят мусор, верно?\nзначит, тело должно было лежать где-то здесь.)</color>
+ E: <color=ｍonologue>(This case happened months ago, though.\nDon't suppose there are any traces of the body left...)</color>
+ O: <color=ｍonologue>(хотя это дело произошло несколько месяцев назад.\nвряд ли остались какие-то следы тела...)</color>
+ N: <color=ｍonologue>(хотя всё это было несколько месяцев назад.\nвряд ли остались какие-то следы тела...)</color>
+ W: «this case happened» → не «дело произошло»
+ +1 <color=ｍonologue>(I should take a little closer look.)</color> | <color=ｍonologue>(нужно осмотреться повнимательнее.)</color>
+12 r70#4 [калька; калька]
+ -1 <color=ｍonologue>(Too much time has passed since all these cases.\nIt's gonna be pretty tough to search for the Mole now.)</color> | <color=ｍonologue>(с момента всех этих дел прошло слишком много времени.\nтеперь будет довольно сложно искать крота.)</color>
+ E: <color=ｍonologue>(I bet the Mole is a Kamurocho expert.\nSomeone who can just blend into the crowd...)</color>
+ O: <color=ｍonologue>(готов поспорить, крот - эксперт по камурочо.\nкто-то, кто может просто слиться с толпой...)</color>
+ N: <color=ｍonologue>(готов поспорить, крот знает камурочо как свои пять пальцев.\nкто-то, кто может просто слиться с толпой...)</color>
+ W: «a Kamurocho expert» → не «эксперт по камурочо»; тире вместо дефиса
+ +1 (There's really not much I can do without the police reports.\nI guess coming here was a waste of time...) | (без полицейских отчётов мне особо нечего делать.\nпохоже, я зря сюда пришёл...)
+13 r70#6 [калька; калька]
+ -1 <color=ｍonologue>(Too much time has passed since all these cases.\nIt's gonna be pretty tough to search for the Mole now.)</color> | <color=ｍonologue>(с момента всех этих дел прошло слишком много времени.\nтеперь будет довольно сложно искать крота.)</color>
+ E: <color=ｍonologue>(I bet the Mole is a Kamurocho expert.\nSomeone who can just blend into the crowd...)</color>
+ O: <color=ｍonologue>(готов поспорить, крот - эксперт по камурочо.\nкто-то, кто может просто слиться с толпой...)</color>
+ N: <color=ｍonologue>(готов поспорить, крот знает камурочо как свои пять пальцев.\nкто-то, кто может просто слиться с толпой...)</color>
+ W: «a Kamurocho expert» → не «эксперт по камурочо»; тире вместо дефиса
+ +1 (There's really not much I can do without the police reports.\nI guess coming here was a waste of time...) | (без полицейских отчётов мне особо нечего делать.\nпохоже, я зря сюда пришёл...)
+14 r77#6 [калька; калька]
+ -1 Hey. I didn't realize\nit had been that long. | привет. я и не заметил, что\nпрошло столько времени.
+ E: I'm sure. As it happens,\nwe were just talking about you.
+ O: конечно. так уж вышло, что\nмы как раз говорили о тебе.
+ N: ну-ну. кстати,\nмы как раз говорили о тебе.
+ W: ироничное «I'm sure» → не «конечно»; «as it happens» → не «так уж вышло»
+ +1 Do you have a minute, Yagami-san? | у тебя есть минутка, ягами-сан?
+15 r83#4 [калька; калька]
+ -1 I did back when I was a kid, yeah.\nThe rest has been more of a learn-by-doing thing. | да, когда я был ребёнком.\nвсё остальное я освоил на практике.
+ E: I like to think of it as...\nKamurocho style.
+ O: мне нравится думать об этом как...\nо стиле камурочо.
+ N: я бы назвал это...\nстилем камурочо.
+ W: «I like to think of it as» → не «мне нравится думать об этом как»
+ +1 Because you trained yourself\non the streets? | потому что ты учился сам\nна улицах?
+16 r83#6 [калька; калька]
+ -1 Yeah, I took some lessons when I was a kid.\nBeyond that, it's mostly self-taught. | да, я брал уроки, когда был ребёнком.\nа так, я в основном самоучка.
+ E: If I had to give it a name, I guess it'd be...\nKamurocho style?
+ O: если бы мне пришлось дать ему название, я бы назвал его...\nстиль камурочо?
+ N: если уж давать ему название, то, наверное...\nстиль камурочо?
+ W: «if I had to give it a name» → не «если бы мне пришлось дать ему название»
+ +1 Because the streets of Kamurocho\ntaught you everything, right? | потому что улицы камурочо\nнаучили тебя всему, верно?

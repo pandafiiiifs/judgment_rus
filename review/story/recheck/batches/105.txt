@@ -1,0 +1,183 @@
+## speech_list_judge_main_c08
+1 r296#4 [калька; калька]
+ -1 What's that? | что такое?
+ E: But there's no way.\nNot now that I defied the boss.
+ O: но теперь это невозможно. \nне после того, как я бросил вызов боссу.
+ N: но теперь это невозможно.\nне после того, как я пошёл против босса.
+ W: «defied the boss» → не «бросил вызов боссу»
+ +1 Guess there's no turning back, though.\nMight as well see this through to the end. | пути назад, похоже, нет.\nтак что доведём дело до конца.
+2 r296#6 [калька; калька]
+ -1 Hm? Where's this coming from? | хм? к чему это ты?
+ E: Just, you know. Now I defied the boss,\nI got no chance.
+ O: просто, знаешь. теперь, когда я бросил вызов боссу, \nу меня нет шансов.
+ N: просто, знаешь. теперь, когда я пошёл против босса,\nу меня нет шансов.
+ W: то же
+ +1 Guess there's no turning back, though.\nMight as well see this through to the end. Right? | пути назад, похоже, нет.\nтак что доведём дело до конца. верно?
+3 r297#4 [калька; калька]
+ -1 But there's no way.\nNot now that I defied the boss. | но теперь это невозможно.\nне после того, как я пошёл против босса.
+ E: Guess there's no turning back, though.\nMight as well see this through to the end.
+ O: думаю, пути назад нет. \nстоит довести это до конца.
+ N: пути назад, похоже, нет.\nтак что доведём дело до конца.
+ W: «might as well see this through» → не «стоит довести это до конца»
+ +1 Gotcha. | понял.
+4 r297#6 [калька; калька]
+ -1 Just, you know. Now I defied the boss,\nI got no chance. | просто, знаешь. теперь, когда я пошёл против босса,\nу меня нет шансов.
+ E: Guess there's no turning back, though.\nMight as well see this through to the end. Right?
+ O: думаю, пути назад нет. \nстоит довести это до конца. правда?
+ N: пути назад, похоже, нет.\nтак что доведём дело до конца. верно?
+ W: то же
+ +1 ...Right. | ...да.
+5 r298#6 [калька; калька]
+ -1 Guess there's no turning back, though.\nMight as well see this through to the end. Right? | пути назад, похоже, нет.\nтак что доведём дело до конца. верно?
+ E: ...Right.
+ O: ...правда.
+ N: ...да.
+ W: «...Right.» в ответ на «Right?» → не «...правда.»
+ +1 Okay... Time to find this Tashiro-kun,\nand strip him down. | ладно... пора найти этого таширо-куна\nи раздеть его.
+6 r302#4 [калька; калька]
+ -1 Sup? | что?
+ E: Do you, uh, have any idea\nwhere Tashiro-kun is?
+ O: у тебя есть идеи, \nгде может быть таширо-кун?
+ N: ты не знаешь,\nгде может быть таширо-кун?
+ W: «any idea» → не «у тебя есть идеи»
+ +1 Lemme think... | дай подумать...
+7 r303#4 [грамматика; ты/вы, род, склонение]
+ -1 Do you, uh, have any idea\nwhere Tashiro-kun is? | ты не знаешь,\nгде может быть таширо-кун?
+ E: Lemme think...
+ O: дайте подумать...
+ N: дай подумать...
+ W: кайто и ягами на «ты»
+ +1 Last I heard he was working at a cabaret.\nLookin' there might be our best bet. | я слышал, он работал в кабаре.\nлучше всего поискать там.
+8 r303#6 [грамматика; ты/вы, род, склонение]
+ -1 Where do I find this Tashiro-kun?\nAny clues? | где мне найти этого таширо-куна?\nесть зацепки?
+ E: Lemme think...
+ O: дайте подумать...
+ N: дай подумать...
+ W: кайто и ягами на «ты»
+ +1 Last I heard he was working at a cabaret.\nLookin' there might be our best bet. | я слышал, он работал в кабаре.\nлучше всего поискать там.
+9 r304#4 [калька; калька]
+ -1 Lemme think... | дай подумать...
+ E: Last I heard he was working at a cabaret.\nLookin' there might be our best bet.
+ O: последнее, что я слышал, он работал в кабаре. \nпоискать там — наш лучший вариант.
+ N: я слышал, он работал в кабаре.\nлучше всего поискать там.
+ W: «last I heard... our best bet» → не «последнее, что я слышал... наш лучший вариант»
+ +1 Which club? | в каком клубе?
+10 r304#6 [калька; калька]
+ -1 Lemme think... | дай подумать...
+ E: Last I heard he was working at a cabaret.\nLookin' there might be our best bet.
+ O: последнее, что я слышал, он работал в кабаре. \nпоискать там — наш лучший вариант.
+ N: я слышал, он работал в кабаре.\nлучше всего поискать там.
+ W: «last I heard... our best bet» → не «последнее, что я слышал... наш лучший вариант»
+ +1 A cabaret club? Which? | в кабаре? в каком?
+11 r307#4 [калька; калька]
+ -1 Think it was called Emerald Hills.\nOver on Shichifuku Street. | кажется, он назывался "изумрудные холмы".\nна улице шичифуку.
+ E: Sounds like we have our next stop, then.
+ O: похоже, у нас есть следующая остановка.
+ N: значит, туда мы и отправимся.
+ W: «sounds like we have our next stop» → не «у нас есть следующая остановка»
+ +1 I mean, I'm no judge of fashion or anything...\nBut this dude really never takes off his shades? | я, конечно, не знаток моды...\nно этот чувак вообще снимает свои очки?
+12 r307#6 [калька; калька]
+ -1 Think it was called Emerald Hills.\nOver on Shichifuku Street. | кажется, он назывался "изумрудные холмы".\nна улице шичифуку.
+ E: Okay, sounds like we have\nour next stop.
+ O: хорошо, похоже, у нас есть \nследующая остановка.
+ N: хорошо, значит, туда\nмы и отправимся.
+ W: то же
+ +1 I don't want to sound all judgey...\nBut he <font_kind=yakuza_italic>never</font_kind> takes the shades off? | не хочу никого осуждать...\nно он вообще снимает очки?
+13 r308#6 [смысл; смысл]
+ -1 Okay, sounds like we have\nour next stop. | хорошо, значит, туда\nмы и отправимся.
+ E: I don't want to sound all judgey...\nBut he <font_kind=yakuza_italic>never</font_kind> takes the shades off?
+ O: я не хочу показаться занудой... \nно он вообще снимает очки?
+ N: не хочу никого осуждать...\nно он вообще снимает очки?
+ W: «judgey» — осуждать, а не «показаться занудой»
+ +1 Excuse me, do you have a second? | извините, у вас есть минутка?
+14 r316#4 [смысл; смысл]
+ -1 Tashiro? | таширо?
+ E: Flashy jacket, always wears his sunglasses.\nYou've gotta know the guy.
+ O: яркая куртка, всегда в солнцезащитных очках. \nвы должны знать этого парня.
+ N: яркая куртка, всегда в солнцезащитных очках.\nвы наверняка его знаете.
+ W: «you've gotta know» — наверняка, а не «вы должны»
+ +1 Oh, him! | о, он!
+15 r319#4 [калька; калька]
+ -1 There you go.\nI knew you'd know him. | вот видите.\nя знал, что вы его знаете.
+ E: Any idea where he is?
+ O: есть идеи, где он?
+ N: не знаете, где он?
+ W: «any idea where he is?» → не «есть идеи, где он?»
+ +1 Actually, he was in the club\njust a second ago. | вообще-то, он только что\nбыл в клубе.
+16 r319#6 [калька; калька]
+ -1 Yeah, there you go.\nI knew you'd know him. | ага, вот видите.\nя знал, что вы его знаете.
+ E: Any idea where he is?
+ O: есть идеи, где он?
+ N: не знаете, где он?
+ W: «any idea where he is?» → не «есть идеи, где он?»
+ +1 Actually, he was in the club\njust a second ago. | вообще-то, он только что\nбыл в клубе.
+17 r320#4 [калька; калька]
+ -1 Any idea where he is? | не знаете, где он?
+ E: Actually, he was in the club\njust a second ago.
+ O: вообще-то, он был в клубе \nвсего секунду назад.
+ N: вообще-то, он только что\nбыл в клубе.
+ W: «just a second ago» → не «всего секунду назад»
+ +1 A customer was giving us some trouble, though...\nSo he saw them out personally. | один клиент доставлял нам неприятности...\nпоэтому он лично проводил его.
+18 r320#6 [калька; калька]
+ -1 Any idea where he is? | не знаете, где он?
+ E: Actually, he was in the club\njust a second ago.
+ O: вообще-то, он был в клубе \nвсего секунду назад.
+ N: вообще-то, он только что\nбыл в клубе.
+ W: «just a second ago» → не «всего секунду назад»
+ +1 A customer was giving us some trouble, though...\nso he saw them out personally. | один клиент доставлял нам неприятности...\nпоэтому он лично проводил его.
+19 r322#4 [калька; калька]
+ -1 A customer was giving us some trouble, though...\nSo he saw them out personally. | один клиент доставлял нам неприятности...\nпоэтому он лично проводил его.
+ E: I'm guessin' they didn't go out for drinks.
+ O: полагаю, они не пошли выпить.
+ N: дай угадаю: не выпить они пошли.
+ W: «I'm guessin' they didn't go out for drinks» → не «полагаю, они не пошли выпить»
+ +1 Where did Tashiro take him? | куда таширо его повёл?
+20 r322#6 [калька; калька]
+ -1 A customer was giving us some trouble, though...\nso he saw them out personally. | один клиент доставлял нам неприятности...\nпоэтому он лично проводил его.
+ E: Ya don't say. Well, guessin' they didn't\ngo out for drinks.
+ O: ну да, конечно. полагаю, они не пошли \nвыпить.
+ N: ну да, конечно. и, думаю, не выпить\nони пошли.
+ W: то же
+ +1 Where did Tashiro take him? | куда таширо его повёл?
+21 r327#4 [калька; калька]
+ -1 Sometimes I think you kinda\nmiss doing that shit. | иногда мне кажется, что ты\nскучаешь по этому дерьму.
+ E: ...Anyway, let's get movin'.
+ O: ...в любом случае, пойдём.
+ N: ...короче, пошли.
+ W: «anyway» → не «в любом случае»
+ +1 Right. Thanks, pal. | хорошо. спасибо, приятель.
+22 r327#6 [калька; калька]
+ -1 Talking from experience? | говоришь по своему опыту?
+ E: ...Anyway, let's get movin', Tak.
+ O: ...в любом случае, пойдём, так.
+ N: ...короче, пошли, так.
+ W: то же
+ +1 Right. Thanks, pal. | хорошо. спасибо, приятель.
+23 r332#4 [калька; калька]
+ -1 Please, I never touched anyone! | пожалуйста, я никого не трогал!
+ E: Huh? Bullshit you didn't!\nThe girls know all about your pervy ass!
+ O: а? врёшь! \nдевочки всё знают о твоей извращённой заднице!
+ N: а? врёшь!\nдевочки всё про тебя, извращенца, знают!
+ W: «your pervy ass» → не «о твоей извращённой заднице»
+ +1 There he is!\nTashiro-kun! | вот он!\nташиро-кун!
+24 r332#6 [калька; калька]
+ -1 No, please, I never touched anyone! | нет, пожалуйста, я никого не трогал!
+ E: What!? Bullshit you didn't!\nThe girls won't shut up about your pervy ass!
+ O: что!? врёшь! \nдевочки без умолку трещат о твоей извращённой заднице!
+ N: что!? врёшь!\nдевочки только и трещат о том, какой ты извращенец!
+ W: то же
+ +1 There he is! Tashiro-kun! | вот он! таширо-кун!
+25 r344#4 [калька; калька]
+ -1 Guy like that wouldn't cop a feel\neven if your girl wanted him to. | такой парень не стал бы лапать,\nдаже если бы твоя девушка сама захотела.
+ E: Huh? The fuck do you know!?
+ O: а? какого чёрта ты знаешь!?
+ N: а? да что ты, блин, знаешь!?
+ W: «the fuck do you know» → не «какого чёрта ты знаешь»
+ +1 Hm, sounds like you were\nright on the money. | хм, похоже, ты был\nабсолютно прав.
+26 r344#6 [калька; калька]
+ -1 Guy like that wouldn't cop a feel\neven if your girl wanted him to. | такой парень не стал бы лапать,\nдаже если бы твоя девушка сама захотела.
+ E: Huh? The hell do you know!?
+ O: а? какого чёрта ты знаешь!?
+ N: а? да что ты, блин, знаешь!?
+ W: «the fuck do you know» → не «какого чёрта ты знаешь»
+ +1 Huh. Sounds pretty defensive.\nMust've guessed right. | хм, что-то он слишком рьяно оправдывается.\nзначит, угадал.

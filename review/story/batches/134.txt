@@ -1,0 +1,314 @@
+## speech_list_judge_main_c13
+1 r58#4
+ E: But now it's lookin' more and more\nlikely Okubo was framed.
+ R: но сейчас всё больше и больше\nпохоже, что окубо подставили.
+2 r58#6
+ E: But now... it's lookin' more and more likely\nOkubo was framed.
+ R: но сейчас... всё больше и больше похоже,\nчто окубо подставили.
+3 r59#4
+ E: And I never would've known if I hadn't\nteamed up with you. Ironic, huh?
+ R: и я бы никогда не узнал, если бы не\nобъединился с тобой. ирония, да?
+4 r59#6
+ E: And I never would've known if I hadn't\nteamed up with you. Talk about irony, huh?
+ R: и я бы никогда не узнал, если бы не\nобъединился с тобой. вот уж ирония, да?
+5 r60
+ E: <color=ｍonologue>(So Sugiura was still doubting me\neven as we worked together.)</color>
+ R: <color=ｍonologue>(так сугиура всё ещё сомневался во мне,\nдаже когда мы работали вместе.)</color>
+6 r61#4
+ E: Three years later,\nthe real killer's finally clear.
+ R: три года спустя,\nнастоящий убийца наконец-то ясен.
+7 r61#6
+ E: Three years later, the real killer's finally clear.
+ R: три года спустя, наконец-то ясно, кто \n настоящий убийца.
+8 r62#4
+ E: And now it turns out... Shono...
+ R: и теперь оказывается... сёно...
+9 r62#6
+ E: And now I know... Shono...
+ R: и теперь я знаю... сёно...
+10 r63
+ E: He's the one leading the charge\nto cure Alzheimer's!
+ R: он тот, кто возглавляет\nборьбу за излечение болезни альцгеймера!
+11 r64#4
+ E: He gets to go down\nin history as a hero!?
+ R: он войдёт\nв историю как герой!?
+12 r64#6
+ E: He gets to live out his days loved\nby the whole goddamn world.
+ R: он проживёт остаток дней, любимый\nвсем чёртовым миром.
+13 r65#4
+ E: For what? Stabbing my sister to death!?\nBurning her body!?
+ R: за что? зарезал мою сестру до смерти!?\nсжёг её тело!?
+14 r65#6
+ E: Emi Terasawa's dead! He stabbed her to death\nand burned her body!
+ R: эми терасава мертва! он зарезал её до смерти\nи сжёг её тело!
+15 r66#4
+ E: Don't worry. Everyone'll see him for who\nhe really is once the truth gets out.
+ R: не волнуйся. все увидят, кто\nон на самом деле, как только правда выйдет наружу.
+16 r66#6
+ E: Don't worry. Once the truth gets out,\neveryone'll see who he really is.
+ R: не волнуйся. как только правда выйдет наружу,\nвсе увидят, кто он на самом деле.
+17 r67#4
+ E: You weren't there today.\nThe whole fucking system is protecting him.
+ R: тебя сегодня там не было.\nвся чёртова система защищает его.
+18 r67#6
+ E: No...You weren't there today.\nThe whole fucking system is protecting him.
+ R: нет... тебя сегодня там не было.\nвся чёртова система защищает его.
+19 r68#4
+ E: They bent the truth. Suppressed evidence.\nRight in front of me.
+ R: они исказили правду. скрыли улики.\nпрямо передо мной.
+20 r68#6
+ E: They bent the truth, and suppressed evidence.\nRight in front of me!
+ R: они исказили правду и скрыли улики.\nпрямо передо мной!
+21 r69#4
+ E: What's the point of fighting that\nkinda battle, huh!? It's bullshit!
+ R: какой смысл бороться с\nтакой битвой, а!? это бред!
+22 r69#6
+ E: So now what!? We can't fight that kind of battle!\nIt's bullshit!
+ R: и что теперь!? мы не можем бороться с такой битвой!\nэто бред!
+23 r70#4
+ E: You saw it too, right,\nYagami-san? Right!?
+ R: ты ведь тоже это видел,\nягами-сан? верно!?
+24 r70#6 [кальк]
+ E: You know I'm right!\nYagami-san, you saw it!
+ R: ты знаешь, что я прав!\nягами-сан, ты же видел!
+25 r71#4
+ E: Look, Sugiura. Ever since Emi-chan died...\nI've been running away from the truth.
+ R: послушай, сугиура. с тех пор, как умерла эми-тян...\nя убегал от правды.
+26 r71#6
+ E: Look, Sugiura... I've been doing a lot of running.\nEver since Emi-chan died... I've been running from the truth.
+ R: послушай, сугиура... я много бегал.\nс тех пор, как умерла эми-тян... я убегал от правды.
+27 r72#4
+ E: I was worried. Worried I wasn't gonna like what I found.\nThat maybe I was responsible for her death.
+ R: я волновался. волновался, что мне не понравится то, что я найду.\nчто, возможно, я был ответственен за её смерть.
+28 r72#6
+ E: I was worried. Wondered if maybe I <font_kind=yakuza_italic>was</font_kind> responsible\nfor her death.
+ R: я волновался. думал, что, возможно, я был ответственен\nза её смерть.
+29 r73#4
+ E: It was killing me.\nI couldn't bring myself to face it all.
+ R: это убивало меня.\nя не мог заставить себя встретиться с этим.
+30 r73#6
+ E: It was killing me. I just couldn't\nbring myself to face that.
+ R: это убивало меня. я просто не мог\nзаставить себя встретиться с этим.
+31 r74
+ E: Tak...
+ R: так...
+32 r75#4
+ E: If you ask me... everyone has something they're\ntrying to hide from themselves.
+ R: как по мне... у каждого есть что-то, что он\nпытается скрыть от себя.
+33 r75#6
+ E: If you ask me... it's the same for everybody.\nWe all have something we're trying to hide from ourselves.
+ R: как по мне... так у всех.\nу всех нас есть что-то, что мы пытаемся скрыть от себя.
+34 r76#4
+ E: But sometimes facing your fears\nis the only way forward.
+ R: но иногда единственный путь вперёд –\nэто встретиться со своими страхами.
+35 r76#6
+ E: But sometimes there's only one way forward.\nYou have to face what you fear most.
+ R: но иногда есть только один путь вперёд.\nты должен встретиться с тем, чего боишься больше всего.
+36 r78#4
+ E: The real reason you came to me is because,\ndeep down, you wanted to know the truth.
+ R: настоящая причина, по которой ты пришёл ко мне, заключается в том, что\nв глубине души ты хотел знать правду.
+37 r78#6
+ E: I think I know the real reason you came to me.\nDeep down in your heart, you wanted to know the truth.
+ R: думаю, я знаю настоящую причину, по которой ты пришёл ко мне.\nв глубине души ты хотел знать правду.
+38 r79
+ E: That sound about right?
+ R: похоже на правду?
+39 r81
+ E4: If that's still true...\nWe have our work cut out for us.
+ E6: If that's still true...\nwe've got our work cut out for us.
+ R: если это всё ещё так...\nу нас полно работы.
+40 r82#4
+ E: We're gonna chase the truth as far\nas we can. Even if it's in vain.
+ R: мы будем преследовать правду так далеко,\nкак сможем. даже если это напрасно.
+41 r82#6
+ E: No matter what they throw at us,\nin vain or not, we're gonna chase the truth.
+ R: что бы они ни бросили нам навстречу,\nнапрасно или нет, мы будем преследовать правду.
+42 r83#4
+ E: Yeah but...\nAll our paths are blocked.
+ R: да, но...\nвсе наши пути заблокированы.
+43 r83#6
+ E: But all our paths are blocked...
+ R: но все наши пути заблокированы...
+44 r84#4
+ E: Who the hell cares?\nWe'll blaze our own path then.
+ R: какого чёрта?\nтогда мы проложим свой собственный путь.
+45 r84#6
+ E: Who the hell cares?\nWe'll cut our own path.
+ R: какого чёрта?\nмы проложим свой собственный путь.
+46 r85
+ E: Right, Tak?
+ R: верно, так?
+47 r86
+ E: Yeah.
+ R: да.
+48 r87#4
+ E: You guys're outta your goddamn minds.
+ R: да вы оба не в своём \n уме.
+49 r87#6
+ E: Damn, you're both nuts.
+ R: чёрт, вы оба чокнутые.
+50 r88
+ E: It's Mafuyu.
+ R: это мафую.
+51 r89#4
+ E: What's up, Mafuyu?
+ R: что случилось, мафую?
+52 r89#6
+ E: What's up?
+ R: что случилось?
+53 r90#4
+ E: I need to speak with you about Morita.
+ R: мне нужно поговорить с вами о \n морите.
+54 r90#6
+ E: I need to speak with you\nabout Morita.
+ R: мне нужно поговорить с вами\nо морите.
+55 r91#4
+ E: Wait, you're still here in town?
+ R: подожди, ты всё ещё здесь, в \n городе?
+56 r91#6
+ E: Wait... you're still in Kamurocho?
+ R: подожди... ты всё ещё в камурочо?
+57 r92
+ E: Yes. I'm waiting at Tender.
+ R: да. я жду в "тендере".
+58 r93#4
+ E: Do you think you could come meet me\nhere? I... I think I'm being followed.
+ R: не могли бы вы приехать и встретиться со мной\nздесь? я... кажется, за мной следят.
+59 r93#6
+ E: Just... do you think you could meet me here?\nI... I think I'm being followed.
+ R: просто... не могли бы вы встретиться со мной здесь?\nя... кажется, за мной следят.
+60 r94
+ E: What!?
+ R: что!?
+61 r95#4
+ E: It felt like someone was watching me all the way\nto the bar. I don't believe I'm imagining it.
+ R: казалось, что кто-то наблюдал за мной всю дорогу\nдо бара. я уверена, что мне не кажется.
+62 r95#6
+ E: Yes. It felt like someone was watching me\nall the way here. I'm almost certain.
+ R: да. казалось, что кто-то наблюдал за мной\nвсю дорогу сюда. я почти уверена.
+63 r96#4
+ E: More of those bums\nthe Ministry of Health hired?
+ R: ещё те бомжи,\nнанятые министерством здравоохранения?
+64 r96#6
+ E: More homeless guys the\nMinistry of Health hired?
+ R: ещё те бездомные,\nнанятые министерством здравоохранения?
+65 r97#4
+ E: Or maybe one of the chief prosecutor's men.
+ R: или, может быть, один из людей \n главного прокурора.
+66 r97#6
+ E: Could be... or maybe one of the\nchief prosecutor's men.
+ R: может быть... или, может быть, один из людей\nглавного прокурора.
+67 r98#4
+ E: All right.\nI'll be right over.
+ R: ладно.\nя сейчас буду.
+68 r98#6
+ E: All right. I'll be right over.
+ R: ладно. я сейчас буду.
+69 r99
+ E: Thank you.
+ R: спасибо.
+70 r100#4
+ E: I'm comin' with. Higashi,\nkeep an eye on Sugiura while we're gone.
+ R: я иду с вами. хигаси,\nприсмотри за сугиурой, пока нас не будет.
+71 r100#6
+ E: I heard everything. I'm comin' with.\nHigashi, keep an eye on Sugiura.
+ R: я всё слышал. я иду с вами.\nхигаши, присмотри за сугиурой.
+72 r101#4
+ E: Huh? Why do...\nAw, fine.
+ R: а? почему...\nладно, хорошо.
+73 r101#6
+ E: Huh? Wh— Hey!
+ R: а? что... эй!
+74 r102
+ E: Thanks for coming.
+ R: спасибо, что пришли.
+75 r103
+ E: How did it look outside?\nDid you see anyone suspicious?
+ R: что там снаружи?\nвидели кого-нибудь подозрительного?
+76 r104
+ E: Not particularly.\nSeemed fine to me.
+ R: ничего особенного.\nвсё вроде спокойно.
+77 r105
+ E: Mind if I sit?
+ R: можно присесть?
+78 r106#4
+ E: What happened to your face?
+ R: что у тебя с лицом?
+79 r106#6
+ E: Oh... What happened to your face?
+ R: о... что у тебя с лицом?
+80 r107#4
+ E: What, this?\nIt's nothing.
+ R: что, это?\nничего страшного.
+81 r107#6
+ E: Eh, it's nothing.
+ R: да так, ничего.
+82 r108#4
+ E: You said you wanted to talk\nto me about Morita?
+ R: ты хотела поговорить со мной\nнасчёт мориты?
+83 r108#6
+ E: You said you wanted to talk about Morita?\nWe talking about that here?
+ R: ты хотела поговорить насчёт мориты?\nмы будем обсуждать это здесь?
+84 r109
+ E4: Yes. Specifically about\nhow he acted tonight.
+ E6: Yes. Specifically about how\nhe acted tonight.
+ R: да. конкретно о том,\nкак он вёл себя сегодня.
+85 r110#4
+ E: It's hard to imagine the Morita I know doing that.\nIt's almost like he's a different person.
+ R: трудно представить, чтобы морита, которого я знаю, так поступил.\nон как будто другой человек.
+86 r110#6
+ E: It's hard to imagine the Morita I know doing that.\nIt's not like him.
+ R: трудно представить, чтобы морита, которого я знаю, так поступил.\nэто не похоже на него.
+87 r111
+ E4: Almost like... he cared more about\npolitics than the law.
+ E6: As though... he cared more about\npolitics than the law.
+ R: как будто... ему важнее политика,\nчем закон.
+88 r112#4
+ E: Not surprising. He's right\nin the middle of this AD-9 mess.
+ R: неудивительно. он же в самом\nцентре заварушки с ад-9.
+89 r112#6
+ E: Yeah. He's right in the middle of\nthis AD-9 mess.
+ R: да. он же в самом\nцентре заварушки с ад-9.
+90 r115#4
+ E: The thing is... Morita is the reason\nI decided to become a prosecutor.
+ R: дело в том... что морита — причина,\nпо которой я решила стать прокурором.
+91 r115#6
+ E: The thing is... he's the reason\nI decided to become a prosecutor.
+ R: дело в том... что он — причина,\nпо которой я решила стать прокурором.
+92 r116
+ E4: When my mother was killed in a hit-and-run,\nhe was there to give me courage. Show me a way forward.
+ E6: When my mom was killed in a hit-and-run,\nhe was there to give me courage. Show me a way forward.
+ R: когда мою маму насмерть сбила машина,\nон дал мне мужество. показал путь вперёд.
+93 r117
+ E: <color=ｍonologue>(Right, Morita was Mafuyu's first love...)</color>
+ R: <color=ｍonologue>(верно, морита был первой любовью мафую...)</color>
+94 r118
+ E: I've heard.
+ R: я слышал.
+95 r119#4
+ E: That said... As for why he has\nan interest in protecting AD-9...
+ R: но... насчёт того, почему он заинтересован\nв защите ад-9...
+96 r119#6
+ E: So... as for why he'd be\nprotecting AD-9...
+ R: так... насчёт того, почему он\nзащищает ад-9...
+97 r120
+ E: I... might have an idea.
+ R: у меня... возможно, есть догадка.
+98 r121
+ E: Hm?
+ R: хм?
+99 r122#4
+ E: About ten years ago...\nsomething happened to his family.
+ R: около десяти лет назад...\nкое-что случилось с его семьёй.
+100 r122#6
+ E: About ten years ago... something happened\nto his family.
+ R: около десяти лет назад... кое-что случилось\nс его семьёй.
+101 r123#4
+ E: Perhaps that's what changed him.\nMade him look the other way on this.
+ R: возможно, это изменило его.\nзаставило закрыть глаза на это дело.
+102 r123#6
+ E: Perhaps...\nthe aftermath of that really changed him.
+ R: возможно...\nпоследствия этого действительно изменили его.
+103 r124
+ E: What happened?
+ R: что случилось?

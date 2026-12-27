@@ -1,0 +1,316 @@
+## speech_list_judge_main_c01
+1 r1225#6
+ E: What, you kiddin'? Of course they helped.\nWe all busted our way into Amour.
+ R: ты чё, шутишь? конечно, они помогли.\nмы все вместе ворвались в амур.
+2 r1226#4
+ E: But I thought nobody else\nwent in or out of Amour.
+ R: но я думал, что никто больше\nне входил и не выходил из амура.
+3 r1226#6
+ E: Wait. I thought nobody else\nwent in or out of Amour.
+ R: постой. я думал, что никто больше\nне входил и не выходил из амура.
+4 r1227#4
+ E: What, you mean 'cause the camera\ndidn't see anyone?
+ R: что, ты имеешь в виду, потому что камера\nникого не зафиксировала?
+5 r1227#6
+ E: What, you mean 'cause the camera\ndidn't see anyone?
+ R: ты чё, про то, что камера\nникого не увидела?
+6 r1228#4
+ E: Heh. Funny thing, that. Turns out you can't\nget seen if the camera's broken.
+ R: хех. забавно, да. оказывается, тебя не видно,\nесли камера сломана.
+7 r1228#6
+ E: See, we didn't go in the front way. We went round\nthe back where the camera was broken.
+ R: слушай, мы не пошли через парадный вход. мы обошли\nс тыла, где камера была сломана.
+8 r1229#4
+ E: The back alley was our ticket in.
+ R: чёрный ход был нашим билетом внутрь.
+9 r1229#6
+ E: That was our ticket into Amour.
+ R: это и был наш билет в \n амур.
+10 r1230#4
+ E: So you really went inside?
+ R: то есть вы действительно заходили внутрь?
+11 r1230#6
+ E: Through the back alley?\nYou were in Amour?
+ R: через чёрный ход?\nвы были в амуре?
+12 r1231
+ E: Yup. Not a soul in the house, though.\nTrust me, we searched the whole damn joint.
+ R: ага. там ни души не было, правда.\nповерь мне, мы обыскали всё это чёртово заведение.
+13 r1232
+ E: And when was that?
+ R: и когда это было?
+14 r1233#4
+ E: Just after midnight, I suppose.
+ R: сразу после полуночи, полагаю.
+15 r1233#6
+ E: Just after midnight.
+ R: сразу после полуночи.
+16 r1234#4
+ E: Right when the prosecution says\nHamura was laying into Kume.
+ R: как раз в то время, когда, по словам обвинения,\nхамура избивал кумэ.
+17 r1234#6
+ E: According to the prosecution, that's when Hamura\nwas kicking Kume around in Amour.
+ R: по версии обвинения, именно тогда хамура\nпинал кумэ в амуре.
+18 r1235#4
+ E: If you're telling the truth,\nthat's a clear contradiction.
+ R: если ты говоришь правду,\nэто явное противоречие.
+19 r1235#6
+ E: If you're telling the truth,\ntheir story doesn't hold up.
+ R: если ты говоришь правду,\nих версия не выдерживает критики.
+20 r1236
+ E: Hmph. Who gives a shit\nwhat the prosecution says?
+ R: хм. да насрать,\nчто там говорит обвинение.
+21 r1237#4
+ E: Hamura killed Kume, and that's that.\nAin't no other way!
+ R: хамура убил кумэ, и всё тут.\nпо-другому и быть не может!
+22 r1237#6
+ E: I told you. Hamura killed Kume!\nAin't no other way!
+ R: я же говорил. хамура убил кумэ!\nпо-другому и быть не может!
+23 r1238#4
+ E: Maybe so. But the police\nstill need to hear your story.
+ R: может быть. но полиции\nвсё равно нужно выслушать твою историю.
+24 r1238#6
+ E: Maybe so. Still, if they want the truth,\nthe police need to hear your story.
+ R: может и так. но если они хотят знать правду,\nполиции нужно выслушать твою историю.
+25 r1239#4
+ E: If you could just testify to that...
+ R: если бы ты мог просто дать \n показания...
+26 r1239#6
+ E: So if you wouldn't mind taking the stand...
+ R: так что, если ты не против \n дать показания...
+27 r1240#4
+ E: You gotta be kidding me.\nWhy the fuck would I do that, huh?
+ R: да ты издеваешься.\nс какого хрена мне это делать, а?
+28 r1240#6
+ E: You fuckin' kiddin'?\nWhy the fuck would I do that, huh?
+ R: ты чё, прикалываешься?\nс какого хрена мне это делать, а?
+29 r1241
+ E: <color=ｍonologue>(Can't force him to testify.\nNothing I can do about that.)</color>
+ R: <color=monologue>(нельзя заставить его дать показания.\nтут ничего не поделаешь.)</color>
+30 r1242
+ E: ...It was worth a try.
+ R: ...попытка не пытка.
+31 r1243#4
+ E: Heh. Nice work.
+ R: хех. отличная работа.
+32 r1243#6
+ E: I think I get it.
+ R: кажется, я понял.
+33 r1244#4
+ E: So Murase busts into Amour,\nand who does he find? Absolutely nobody.
+ R: итак, мурасэ врывается в "амур",\nи кого же он там находит? абсолютно никого.
+34 r1244#6
+ E: So Murase and his crew... They bust into Amour\naround midnight, and find nobody.
+ R: итак, мурасэ и его команда... они врываются в "амур"\nоколо полуночи и никого там не находят.
+35 r1245#4
+ E: Yup. Captain Hamura said he kicked Kume out,\nthen hit the sauna right around midnight.
+ R: ага. капитан хамура сказал, что выгнал кумэ,\nа затем отправился в сауну примерно в полночь.
+36 r1245#6
+ E: Yup. Captain Hamura said he kicked Kume out,\nthen went for a quick steam right around midnight.
+ R: ага. капитан хамура сказал, что выгнал кумэ,\nа затем пошёл попариться примерно в полночь.
+37 r1246
+ E: The stories match up.
+ R: истории совпадают.
+38 r1247#4
+ E: You really think he's innocent?
+ R: ты правда думаешь, что он невиновен?
+39 r1247#6
+ E: So Captain Hamura's clear?\nYou think he's really innocent?
+ R: значит, капитан хамура чист?\nдумаешь, он правда невиновен?
+40 r1248#4
+ E: Not sure. Our next step is finding\nproof he was at that sauna.
+ R: не уверен. наш следующий шаг — найти\nдоказательства того, что он был в той сауне.
+41 r1248#6
+ E: Can't say until we have proof\nthat he was at the sauna.
+ R: не могу сказать, пока у нас нет доказательств\nтого, что он был в сауне.
+42 r1249#4
+ E: Guess that's that. Well, I'm pooped.\nHow 'bout we call it here for tonight?
+ R: полагаю, на этом всё. я вымотан.\nкак насчёт того, чтобы закончить на сегодня?
+43 r1249#6
+ E: Well, guess that's it for tonight, then.\nI think we better call it here. More tomorrow?
+ R: что ж, полагаю, на сегодня всё.\nдумаю, нам лучше закончить. продолжим завтра?
+44 r1250#4
+ E: Good call.
+ R: хорошая мысль.
+45 r1250#6
+ E: Sounds good.
+ R: звучит неплохо.
+46 r1251#4
+ E: I'll see you tomorrow, Kaito-san.
+ R: до завтра, кайто-сан.
+47 r1251#6
+ E: Okay...\nI'll see you tomorrow, Kaito-san.
+ R: ладно...\nдо завтра, кайто-сан.
+48 r1252#4
+ E: Murase saw your face, yeah?\nYou should be careful 'round town.
+ R: мурасэ видел твоё лицо, да?\nтебе стоит быть осторожнее в городе.
+49 r1252#6
+ E: One more thing. Murase saw your face, yeah?\nYou should be careful 'round town.
+ R: и ещё кое-что. мурасэ видел твоё лицо, да?\nтебе стоит быть осторожнее в городе.
+50 r1253
+ E: (I got all I need from Murase.\nI should probably report back to Shintani.)
+ R: (я получил всё, что нужно, от мурасэ.\nнаверное, стоит доложить синтани.)
+51 r1254#4
+ E: Hey, you find anything?
+ R: эй, ты что-нибудь нашёл?
+52 r1254#6
+ E: Hey. You find anything?
+ R: эй. ты что-нибудь нашёл?
+53 r1255#4
+ E: Sure did. Murase spilled the beans over\nat the Kyorei hideout. Place called KJ Art.
+ R: конечно. мурасэ раскололся\nв убежище кёрэй. место называется "кей джей арт".
+54 r1255#6
+ E: Managed to find Murase at the Kyorei's hideout.\nIt's in the KJ Art building, on the upper floors.
+ R: смог найти мурасэ в убежище кёрэй.\nоно в здании "кей джей арт", на верхних этажах.
+55 r1256#4
+ E: And you made it out of there\nin one piece? Incredible.
+ R: и ты выбрался оттуда\nцелым и невредимым? невероятно.
+56 r1256#6
+ E: And you made it out of there in one piece?\nYou sure you're okay?
+ R: и ты выбрался оттуда целым и невредимым?\nты точно в порядке?
+57 r1257
+ E: All in a day's work...\nShintani-sensei.
+ R: обычное дело...\nсинтани-сэнсэй.
+58 r1258#4
+ E: So. According to Murase,\nAmour was empty at midnight on the 3rd.
+ R: итак. по словам мурасэ,\n"амур" был пуст в полночь 3-го числа.
+59 r1258#6
+ E: So at midnight on the 3rd, Murase's account says\nAmour was totally empty.
+ R: итак, в полночь 3-го числа, по словам мурасэ,\n"амур" был совершенно пуст.
+60 r1259#4
+ E: That directly contradicts the prosecution's assertion\nthat Hamura was beating Kume to death at the time.
+ R: это прямо противоречит утверждению обвинения,\nчто хамура в то время избивал кумэ до смерти.
+61 r1259#6
+ E: That's a direct contradiction. The prosecution asserts\nthat Hamura was beating Kume to death at the time.
+ R: это прямое противоречие. обвинение утверждает,\nчто хамура в то время избивал кумэ до смерти.
+62 r1260#4
+ E: Wow, that's a helluva find.\nBut is Murase gonna testify?
+ R: ого, вот это находка.\nно будет ли мурасэ давать показания?
+63 r1260#6
+ E: Wow, what a find...\nSo, then? Is Murase gonna testify?
+ R: ого, вот это находка...\nтак что? мурасэ будет давать показания?
+64 r1261#4
+ E: It's not that easy.
+ R: всё не так просто.
+65 r1261#6
+ E: Nah, it's not that easy.
+ R: не-а, всё не так просто.
+66 r1262
+ E: ...It never is.
+ R: ...никогда не бывает просто.
+67 r1263#4 [кальк]
+ E: Either way, Murase's telling the truth.\nI found something that backs his story up.
+ R: в любом случае, мурасэ говорит правду.\nя нашёл кое-что, что подтверждает его слова.
+68 r1263#6
+ E: But it's clear Murase's telling the truth.\nHis story lines up with what we found.
+ R: но ясно, что мурасэ говорит правду.\nего история сходится с тем, что мы нашли.
+69 r1264
+ E: Hm?
+ R: хм?
+70 r1265#4
+ E: This is Amour, three hours after\nHamura took Kume. Midnight.
+ R: это "амур", через три часа после того, как\nхамура забрал кумэ. полночь.
+71 r1265#6
+ E: This is Amour, three hours after Hamura took Kume.\nJust around midnight.
+ R: это "амур", через три часа после того, как хамура забрал кумэ.\nкак раз около полуночи.
+72 r1266#4
+ E: Take a good look at\nthe edge of the screen.
+ R: взгляни хорошенько на\nкрай экрана.
+73 r1266#6
+ E: Watch the bottom of the screen.\nShouldn't take long.
+ R: посмотри на нижнюю часть экрана.\nэто не займёт много времени.
+74 r1267#4
+ E: <color=ｍonologue>(So they saw the camera,\nthen headed to the back door.)</color>
+ R: <color=monologue>(итак, они увидели камеру,\nа затем направились к чёрному ходу.)</color>
+75 r1267#6
+ E: <color=ｍonologue>(So they saw the camera,\nthen headed to the back door.)</color>
+ R: <color=monologue>(значит, они увидели камеру\nи направились к чёрному входу.)</color>
+76 r1268#4
+ E: You don't see any of 'em go inside,\nso I thought nothing of it.
+ R: ты не видел, чтобы кто-то из них заходил внутрь,\nпоэтому я не придал этому значения.
+77 r1268#6
+ E: They don't go into Amour from here,\nso I figured it was useless.
+ R: они не заходят в "амур" отсюда,\nпоэтому я решил, что это бесполезно.
+78 r1269
+ E: But the stories match up. Murase and his guys\nwent to Amour to take Kume back.
+ R: но истории совпадают. мурасэ и его люди\nотправились в "амур", чтобы забрать кумэ.
+79 r1270
+ E: And they left empty-handed.
+ R: и ушли с пустыми руками.
+80 r1271#4
+ E: Sounds like we need to talk to Captain Hamura.\nThere are too many unanswered questions.
+ R: похоже, нам нужно поговорить с капитаном хамурой.\nслишком много вопросов без ответов.
+81 r1271#6
+ E: Sounds like we need to talk to Captain Hamura.\nIt's about time we got some answers.
+ R: похоже, нам нужно поговорить с капитаном хамурой.\nнам давно пора получить ответы.
+82 r1272
+ E: Agreed.\nI'll set up another visit.
+ R: согласен.\nя договорюсь о ещё одном визите.
+83 r1273
+ E: Give me a call once you do.
+ R: позвони мне, как только сделаешь это.
+84 r1274
+ E: Yagami-san.\nYou spoke to Mafuyu, yes?
+ R: ягами-сан.\nвы говорили с мафую, да?
+85 r1275#4
+ E: Huh? Yeah, why do you ask?
+ R: а? да, а почему ты спрашиваешь?
+86 r1275#6
+ E: Hm...? Yeah, why?
+ R: хм...? да, а почему?
+87 r1276#4
+ E: She seemed happy.\nIt had been a while since she last saw you.
+ R: она казалась счастливой.\nона давно вас не видела.
+88 r1276#6
+ E: Mafuyu... seemed happy.\nIt's been a while since she saw you.
+ R: мафую... казалась счастливой.\nона давно тебя не видела.
+89 r1277#4
+ E: Oh. Cool?
+ R: о. круто?
+90 r1277#6
+ E: Guess so.
+ R: наверное.
+91 r1278
+ E: But she looked sad, too.
+ R: но она также выглядела грустной.
+92 r1279#4
+ E: Sad? Wonder why.
+ R: грустной? интересно, почему.
+93 r1279#6
+ E: Huh? Why?
+ R: а? почему?
+94 r1280#4
+ E: As do I.\nSee you later.
+ R: мне тоже.\nдо встречи.
+95 r1280#6
+ E: Why indeed.\nSee you.
+ R: действительно, почему.\nувидимся.
+96 r1281#4
+ E: Hey, Hamura's ready for us.\nTake a cab over to the Kamurocho Police Station.
+ R: эй, хамура готов нас принять.\nпоезжай на такси в полицейский участок камурочо.
+97 r1281#6
+ E: It's Shintani. Hamura's ready for us.\nTake a cab over to the Kamurocho Police Station.
+ R: это синтани. хамура готов нас принять.\nпоезжай на такси в полицейский участок камурочо.
+98 r1282
+ E: Will do. Thanks.
+ R: сделаю. спасибо.
+99 r1283
+ E: When the fuck am I\ngetting outta here, Tak?
+ R: когда, блядь, я\nвыберусь отсюда, так?
+100 r1284
+ E: Don't ask me.\nShintani-sensei's your lawyer, remember?
+ R: не спрашивай меня.\nсинтани-сэнсэй твой адвокат, помнишь?
+101 r1285
+ E: Hamura-san.\nI've got something to show you.
+ R: хамура-сан.\nу меня есть кое-что, что я хочу вам показать.
+102 r1286
+ E: December 3rd. 11:55 PM.
+ R: 3 декабря. 23:55.
+103 r1287
+ E: A Kyorei man by the name of Murase\ncomes to Amour to rescue Kume.
+ R: человек из кёрэй по имени мурасэ\nприходит в "амур", чтобы спасти кумэ.
+104 r1288
+ E: Not wanting to be seen by the cameras,\nhe goes in through the back.
+ R: не желая быть замеченным камерами,\nон заходит через чёрный ход.
+105 r1289
+ E: And?
+ R: и?

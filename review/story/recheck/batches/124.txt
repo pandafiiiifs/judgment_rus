@@ -1,0 +1,141 @@
+## speech_list_judge_main_c09
+1 r694#6 [калька; калька]
+ -1 Hey, I think they got the point. | эй, думаю, они поняли.
+ E: Whaddya mean?\nThey're the only reason we got in so easy.
+ O: что ты имеешь в виду? \nтолько благодаря им мы так легко проникли внутрь.
+ N: ты о чём?\nтолько благодаря им мы так легко проникли внутрь.
+ W: «whaddya mean?» → не «что ты имеешь в виду?»
+ +1 True. Though I gotta say,\nthe vice minister was a big help. | правда. хотя, должен сказать,\nвице-министр очень помог.
+2 r695#4 [калька; калька]
+ -1 Whaddya mean?\nThey're the only reason we got in so easy. | ты о чём?\nтолько благодаря им мы так легко проникли внутрь.
+ E: True. Though ultimately, we have\nthe vice minister to thank for that.
+ O: правда. хотя, в конечном счете, мы должны\nпоблагодарить за это вице-министра.
+ N: правда. хотя, по сути, спасибо за это\nнужно сказать вице-министру.
+ W: «в конечном счете, мы должны поблагодарить» — дословно
+ +1 So? How's it look?\nAny different from three years ago? | ну? как тут?\nчто-нибудь изменилось за три года?
+3 r696#4 [калька; калька]
+ -1 True. Though ultimately, we have\nthe vice minister to thank for that. | правда. хотя, по сути, спасибо за это\nнужно сказать вице-министру.
+ E: So? How's it look?\nAny different from three years ago?
+ O: ну? как выглядит? \nесть отличия от трехлетней давности?
+ N: ну? как тут?\nчто-нибудь изменилось за три года?
+ W: «any different from three years ago» → не «есть отличия от трехлетней давности»
+ +1 Not even a little bit. | ни капельки.
+4 r696#6 [калька; калька]
+ -1 True. Though I gotta say,\nthe vice minister was a big help. | правда. хотя, должен сказать,\nвице-министр очень помог.
+ E: Well? How's it look?\nAny different from three years ago?
+ O: ну? как выглядит? \nесть отличия от трехлетней давности?
+ N: ну? как тут?\nчто-нибудь изменилось за три года?
+ W: «any different from three years ago» → не «есть отличия от трехлетней давности»
+ +1 Nope. Not a bit. | нет. ничуть.
+5 r702#4 [грамматика; ты/вы, род, склонение]
+ -1 Huh... | хм...
+ E: Yagami-san. Have you decided\nhow you're gonna approach Shono?
+ O: ягами-сан. вы решили,\nкак будете действовать с шоно?
+ N: ягами-сан. ты решил,\nкак будешь говорить с шоно?
+ W: сугиура говорит ягами «ты»
+ +1 We just have to confront him head on.\nWhere we go from there depends on his response. | нам просто нужно поговорить с ним напрямую.\nдальнейшие действия зависят от его ответа.
+6 r706#4 [калька; калька]
+ -1 I doubt we have the time for that. | сомневаюсь, что у нас на это\nесть время.
+ E: After all, this is probably the only chance\nwe'll get to talk to Shono before Ayabe's trial.
+ O: в конце концов, это, вероятно, единственный шанс\nпоговорить с шоно до суда над аябе.
+ N: ведь это, наверное, наш единственный шанс\nпоговорить с шоно до суда над аябе.
+ W: «after all» → «ведь», не «в конце концов»
+ +1 ...Guess so, huh. | ...наверное, так.
+7 r706#6 [калька; калька]
+ -1 Nah. I doubt we have\nthe time for that. | неа. сомневаюсь, что у нас\nна это есть время.
+ E: After all, this is probably the only chance we'll get\nto talk to Shono before Ayabe's trial.
+ O: в конце концов, это, вероятно, единственный шанс\nпоговорить с шоно до суда над аябе.
+ N: ведь это, наверное, наш единственный шанс\nпоговорить с шоно до суда над аябе.
+ W: «after all» → «ведь», не «в конце концов»
+ +1 ...Guess so. | ...наверное.
+8 r710#4 [калька; калька]
+ -1 Gotcha. | понял.
+ E: Speakin' of Shono,\nI actually had an idea.
+ O: кстати, о шоно,\nу меня на самом деле есть идея.
+ N: кстати, о шоно,\nу меня тут возникла мысль.
+ W: «I actually had an idea» → не «у меня на самом деле есть идея»
+ +1 What's that? | что за идея?
+9 r710#6 [калька; калька]
+ -1 Right. | верно.
+ E: Though, ah... speakin' of Shono,\nI actually had an idea.
+ O: хотя, э... кстати, о шоно,\nу меня на самом деле есть идея.
+ N: хотя, э... кстати, о шоно,\nу меня тут возникла мысль.
+ W: то же
+ +1 Hm? What's that? | хм? что за идея?
+10 r713#6 [калька; калька]
+ -1 The murder at the ADDC\nthree years ago... | убийство в addc\nтри года назад...
+ E: Shono was behind it. He even framed Okubo\nfor that whole thing, right?
+ O: шоно стоял за этим. он даже подставил окубо\nво всей этой истории, верно?
+ N: за этим стоял шоно. он ведь даже\nподставил окубо, верно?
+ W: «подставил окубо во всей этой истории» — дословно
+ +1 Right. | верно.
+11 r716#4 [калька; калька]
+ -1 But you defended Okubo, and won. | но ты защищал окубо и выиграл.
+ E: Wouldn't the cops've started looking for the real killer\nonce they realized Okubo wasn't their guy?
+ O: разве копы не начали бы искать настоящего убийцу\nпосле того, как поняли, что окубо не их парень?
+ N: разве копы не начали бы искать настоящего убийцу,\nкогда поняли, что окубо ни при чём?
+ W: «окубо не их парень» — калька
+ +1 I'm sure they did. | уверен, что начали.
+12 r718#4 [калька; калька]
+ -1 I'm sure they did. | уверен, что начали.
+ E: But... it wasn't long\nuntil Okubo killed again.
+ O: но... прошло совсем немного времени\nдо того, как окубо снова убил.
+ N: но... вскоре окубо\nснова убил.
+ W: «прошло совсем немного времени до того, как» — дословно
+ +1 They didn't have much reason\nto keep searching, I would imagine. | у них не было особых причин\nпродолжать поиски, я полагаю.
+13 r719#6 [калька; калька]
+ -1 But... it wasn't long until Okubo killed again.\nThe next murder changed everything. | но... вскоре окубо снова убил.\nи это убийство всё изменило.
+ E: Thanks to that... I figure they didn't bother\ndoing much searching.
+ O: благодаря этому... я думаю, они не стали\nзаморачиваться с поисками.
+ N: из-за этого... думаю, они особо\nи не искали.
+ W: «благодаря этому» — неуместно о плохом; «заморачиваться с поисками»
+ +1 <color=ｍonologue>(And thanks to that, Shono's escaped consequences\nfor what he did.)</color> | <color=ｍonologue>(и из-за этого шоно так и не\nответил за содеянное.)</color>
+14 r720#4 [калька; калька]
+ -1 They didn't have much reason\nto keep searching, I would imagine. | у них не было особых причин\nпродолжать поиски, я полагаю.
+ E: <color=ｍonologue>(And thanks to that, Shono's escaped consequences\nfor what he did.)</color>
+ O: <color=ｍonologue>(и благодаря этому шоно избежал последствий\nза то, что он сделал.)</color>
+ N: <color=ｍonologue>(и из-за этого шоно так и не\nответил за содеянное.)</color>
+ W: «благодаря этому шоно избежал последствий за то, что он сделал» — дословно
+ +1 Exactly. | именно.
+15 r720#6 [калька; калька]
+ -1 Thanks to that... I figure they didn't bother\ndoing much searching. | из-за этого... думаю, они особо\nи не искали.
+ E: <color=ｍonologue>(And thanks to that, Shono's escaped consequences\nfor what he did.)</color>
+ O: <color=ｍonologue>(и благодаря этому шоно избежал последствий\nза то, что он сделал.)</color>
+ N: <color=ｍonologue>(и из-за этого шоно так и не\nответил за содеянное.)</color>
+ W: «благодаря этому шоно избежал последствий за то, что он сделал» — дословно
+ +1 Got that right. | всё верно.
+16 r723#4 [грамматика; ты/вы, род, склонение]
+ -1 Everyone pegged him as the murderer. | все считали его убийцей.
+ E: Makes sense they'd think he's\nthe one responsible for Waku-san, too.
+ O: логично, что они думали, что он\nвиновен и в смерти ваку-сан.
+ N: логично, что его сочли\nвиновным и в смерти ваку-сана.
+ W: «ваку-сан» не склонено
+ +1 But... don't you think that's kinda convenient?\nFor one person in particular, I mean. | но... тебе не кажется, что это слишком уж кстати?\nдля одного конкретного человека.
+17 r723#6 [грамматика; ты/вы, род, склонение]
+ -1 Everyone pinned him as a murderer. | все считали его убийцей.
+ E: After that, no wonder they thought he killed\nWaku-san, too. Anyone would believe that.
+ O: после этого неудивительно, что они думали, что он убил\nваку-сан. любой бы так подумал.
+ N: после этого неудивительно, что его сочли\nубийцей и ваку-сана. любой бы так подумал.
+ W: «ваку-сан» не склонено; первая строка была слишком длинной
+ +1 But that's exactly it. It seems a little too convenient...\nfor one guy in particular. | но в этом-то и дело. всё как-то слишком кстати...\nдля одного конкретного человека.
+18 r724#4 [калька; калька]
+ -1 Makes sense they'd think he's\nthe one responsible for Waku-san, too. | логично, что его сочли\nвиновным и в смерти ваку-сана.
+ E: But... don't you think that's kinda convenient?\nFor one person in particular, I mean.
+ O: но... не кажется ли тебе, что это слишком удобно?\nдля одного конкретного человека, я имею в виду.
+ N: но... тебе не кажется, что это слишком уж кстати?\nдля одного конкретного человека.
+ W: «convenient» → не «удобно»; «I mean» → не «я имею в виду»
+ +1 Huh? | а?
+19 r724#6 [калька; калька]
+ -1 After that, no wonder they thought he killed\nWaku-san, too. Anyone would believe that. | после этого неудивительно, что его сочли\nубийцей и ваку-сана. любой бы так подумал.
+ E: But that's exactly it. It seems a little too convenient...\nfor one guy in particular.
+ O: но в этом-то и дело. это кажется слишком удобным...\nдля одного конкретного человека.
+ N: но в этом-то и дело. всё как-то слишком кстати...\nдля одного конкретного человека.
+ W: то же
+ +1 Hm? | хм?
+20 r731#6 [калька; калька]
+ -1 With all he had to lose... don't you think\nShono had a motive? | учитывая всё, что он мог потерять... не думаешь,\nчто у шоно был мотив?
+ E: I dunno about you, but that sounds like\na damn clear motive to me.
+ O: не знаю как ты, но для меня это звучит как\nчертовски явный мотив.
+ N: не знаю как ты, а по-моему,\nэто чертовски явный мотив.
+ W: «для меня это звучит как» — дословно
+ +1 Then... that's why Emi-chan had to die? | тогда... вот почему эми-тян должна была\nумереть?

@@ -1,0 +1,423 @@
+## speech_list_judge_main_c13
+1 r125#4
+ E: Hold on. I'm not entirely sure my theory is correct.\nIt wouldn't be fair if I misrepresented the facts.
+ R: погоди. я не совсем уверена, что моя теория верна.\nбыло бы нечестно, если бы я исказила факты.
+2 r125#6
+ E: Hold on. I'm not even sure my theory is correct.\nIt wouldn't be fair if I misrepresented the facts.
+ R: погоди. я даже не уверена, что моя теория верна.\nбыло бы нечестно, если бы я исказила факты.
+3 r126#4
+ E: However, I just spoke to a former police\ndetective who handled that case.
+ R: однако я только что говорила с бывшим\nдетективом полиции, который вёл то дело.
+4 r126#6
+ E: However... I just spoke to a former police detective.\nThe one who handled that case.
+ R: однако... я только что говорила с бывшим детективом полиции.\nтем, кто вёл то дело.
+5 r127#4 [кальк]
+ E: I'm about to get\nthe case file from him.
+ R: я собираюсь получить\nу него материалы дела.
+6 r127#6 [кальк]
+ E: I'm about to get the case file from him.
+ R: я собираюсь получить у него материалы \n дела.
+7 r128
+ E: Where?
+ R: где?
+8 r129#4
+ E: We're meeting at the Children's Park.
+ R: мы встречаемся в детском парке.
+9 r129#6
+ E: The Children's Park in Kamurocho.
+ R: в детском парке в камурочо.
+10 r130
+ E4: But it felt like I was being followed...\nSo I didn't want to go alone.
+ E6: But it felt like I was being followed...\nso I didn't want to go alone.
+ R: но мне казалось, что за мной следят...\nпоэтому я не хотела идти одна.
+11 r131
+ E: So that's our job here?\nWe're your bodyguards?
+ R: так это наша работа?\nмы твои телохранители?
+12 r132#4
+ E: Yes, at least, that was the plan.\nBut seeing what already happened to you...
+ R: да, по крайней мере, таков был план.\nно видя, что с тобой уже случилось...
+13 r132#6
+ E: Yes. At least, that was the plan.\nBut seeing you like this...
+ R: да. по крайней мере, таков был план.\nно видя тебя таким...
+14 r133#4
+ E: You think a couple o' scratches are gonna\nslow me down? We'll do it! Right, Tak?
+ R: думаешь, пара царапин меня\nостановит? мы сделаем это! верно, так?
+15 r133#6
+ E: You think a couple scratches can slow me down?\nWe'll do it! Right, Tak?
+ R: думаешь, пара царапин меня остановит?\nмы сделаем это! верно, так?
+16 r134#4
+ E: If you let us see the case file.\nWhat do you say to that?
+ R: если ты дашь нам взглянуть на материалы дела.\nчто скажешь?
+17 r134#6
+ E: We'll help out, if we can get\na look at that case file.
+ R: мы поможем, если нам дадут\nвзглянуть на материалы дела.
+18 r135
+ E: Of course.
+ R: конечно.
+19 r136#4
+ E: It's a deal then.\nWe'll be your escorts.
+ R: договорились.\nмы будем твоим эскортом.
+20 r136#6
+ E: All right.\nThen you've got an escort.
+ R: ладно.\nтогда у тебя есть эскорт.
+21 r137#4
+ E: That's cold. Extorting the poor girl?\nGuess chivalry's dead, Mafuyu-chan.
+ R: как холодно. шантажируешь бедную девушку?\nпохоже, рыцарство умерло, мафую-тян.
+22 r137#6
+ E: Hey, come on. You're extorting her now?\nGuess chivalry's dead, Mafuyu-chan.
+ R: эй, ну хватит. ты сейчас её шантажируешь?\nпохоже, рыцарство умерло, мафую-тян.
+23 r138#4
+ E: Are you ready?\nThe detective is waiting for us.
+ R: ты готова?\nдетектив нас ждёт.
+24 r138#6
+ E: Ready to escort me?\nThe detective is waiting for us.
+ R: готовы меня сопровождать?\nдетектив нас ждёт.
+25 r139
+ E: Yeah, let's do it.
+ R: да, пошли.
+26 r140
+ E: Thank you.
+ R: спасибо.
+27 r141
+ E: Well? Do you see anyone?
+ R: ну? видишь кого-нибудь?
+28 r142
+ E: Not yet.
+ R: пока нет.
+29 r143#4
+ E: There. Guess you were right\non the money, Mafuyu-chan.
+ R: вот. похоже, ты была права, мафую-тян.
+30 r143#6
+ E: There. Guess you've got\na nose for this, Mafuyu-chan.
+ R: вот. похоже, у тебя\nнюх на такие дела, мафую-тян.
+31 r144#4
+ E: Looks like they wanna fight, too.
+ R: похоже, они тоже хотят драться.
+32 r144#6
+ E: Looks like they mean business.
+ R: похоже, у них серьёзные намерения.
+33 r145#4
+ E: Yup. Those aren't\n"let's chat over some coffee" faces.
+ R: ага. у них не такие лица,\nкак будто они хотят "поболтать за чашечкой кофе".
+34 r145#6
+ E: Yup. No need to get so close\nif they're just watchin'.
+ R: ага. незачем подходить так близко,\nесли они просто наблюдают.
+35 r146#4 [кальк]
+ E: So what, are they gonna follow us\nthe whole way like that?
+ R: и что, они собираются следовать за нами\nвсю дорогу вот так?
+36 r146#6
+ E: This how it's gonna be\nall the way to the park?
+ R: так будет всю дорогу\nдо парка?
+37 r147#4
+ E: What should we do?
+ R: что нам делать?
+38 r147#6
+ E: I... What should we do?
+ R: я... что нам делать?
+39 r148#4
+ E: You back off a bit.\nWe'll take care of 'em.
+ R: ты отойди немного.\nмы с ними разберёмся.
+40 r148#6
+ E: Hang back a bit.\nWe'll take care of 'em.
+ R: отойди немного.\nмы с ними разберёмся.
+41 r149
+ E: Let's go, Kaito-san!
+ R: вперёд, кайто-сан!
+42 r150
+ E4: We're going the wrong way.
+ E6: This isn't the right way.
+ R: мы идём не туда.
+43 r151#4
+ E: There's a shorter route!
+ R: есть путь короче!
+44 r151#6
+ E: We should take a more direct route.
+ R: надо выбрать более прямой путь.
+45 r152#4
+ E: Back off!
+ R: отойди!
+46 r152#6
+ E: Get away from me!
+ R: отойдите от меня!
+47 r153
+ E: Stay back!
+ R: назад!
+48 r154
+ E: Yagami-kun!
+ R: ягами-кун!
+49 r155
+ E: Kaito-san!
+ R: кайто-сан!
+50 r157#4
+ E: Stop it!
+ R: прекратите!
+51 r157#6
+ E: No!
+ R: нет!
+52 r158
+ E: Let me go!
+ R: отпустите меня!
+53 r160
+ E: Get him, Yagami-kun!
+ R: достань его, ягами-кун!
+54 r161#4
+ E: On it!
+ R: уже!
+55 r161#6
+ E: Got it!
+ R: понял!
+56 r162#4
+ E: Good job, Yagami-kun!
+ R: хорошая работа, ягами-кун!
+57 r162#6
+ E: Yagami-kun! Now!
+ R: ягами-кун! давай!
+58 r163#4
+ E: Thanks!
+ R: спасибо!
+59 r163#6
+ E: Right!
+ R: так точно!
+60 r164#4
+ E: Hang in there, Yagami-kun!
+ R: держись, ягами-кун!
+61 r164#6
+ E: Yagami-kun, hang in there!
+ R: ягами-кун, держись!
+62 r165#4
+ E: I'm okay!
+ R: я в порядке!
+63 r165#6
+ E: Yeah!
+ R: да!
+64 r166#4
+ E: Are you okay, Yagami-kun!?
+ R: ты в порядке, ягами-кун!?
+65 r166#6
+ E: Yagami-kun, are you okay!?
+ R: ягами-кун, ты в порядке!?
+66 r167
+ E: What, you worried about me?
+ R: что, беспокоишься обо мне?
+67 r168
+ E: Fine, forget I asked!
+ R: ладно, забудь, что я спросила!
+68 r169
+ E: Heh, I can keep going!
+ R: хех, я могу продолжать!
+69 r170
+ E4: Let's keep going.
+ E6: Let's continue.
+ R: продолжим.
+70 r171
+ E: You're so strong!
+ R: ты такой сильный!
+71 r172
+ E4: You okay?
+ E6: Are you okay?
+ R: ты в порядке?
+72 r173
+ E: I think that's all of them.
+ R: думаю, это все.
+73 r174#4
+ E: Don't overdo it, Yagami-kun.
+ R: не перенапрягайся, ягами-кун.
+74 r174#6
+ E: Don't overdo it...
+ R: не перенапрягайся...
+75 r175#4
+ E: We're almost to the park, guys.
+ R: мы почти у парка, ребята.
+76 r175#6
+ E: Keep it together. Almost there.
+ R: держитесь. почти пришли.
+77 r176#4
+ E: You're doing great so far.
+ R: пока что ты отлично справляешься.
+78 r176#6
+ E: You can do this.
+ R: ты сможешь.
+79 r177#4
+ E: Don't worry about me, Yagami-kun.\nI'm fine.
+ R: не беспокойся обо мне, ягами-кун.\nя в порядке.
+80 r177#6
+ E: Don't worry about me.\nI'm fine.
+ R: не беспокойся обо мне.\nя в порядке.
+81 r178
+ E: That was close...
+ R: это было близко...
+82 r179#4
+ E: That was close...
+ R: это было близко...
+83 r179#6
+ E: I'm not feeling so good...
+ R: я не очень хорошо себя чувствую...
+84 r180
+ E: More of them?
+ R: их ещё больше?
+85 r181#4
+ E: Why won't they stop!?
+ R: почему они не остановятся!?
+86 r181#6
+ E: They just won't stop!
+ R: они просто не останавливаются!
+87 r182#4
+ E: Get out of our way!
+ R: прочь с нашей дороги!
+88 r182#6
+ E: Get out of my way!
+ R: прочь с моей дороги!
+89 r183
+ E: We were so close...!
+ R: мы были так близко...!
+90 r184
+ E: This is the place.\nHe should already be here...
+ R: это то самое место.\nон уже должен быть здесь...
+91 r185#4
+ E: You said he's an ex-detective, right?
+ R: ты говорила, что он бывший детектив, \n верно?
+92 r185#6
+ E: You said he's an ex-detective?
+ R: ты говорила, что он бывший детектив?
+93 r186
+ E: Yes.
+ R: да.
+94 r187
+ E: Uzawa-san, yes?
+ R: узава-сан, да?
+95 r188
+ E4: Yup, that's me.
+ E6: Yup. That's me.
+ R: ага, это я.
+96 r189
+ E4: Huh?
+ E6: Hm?
+ R: хм?
+97 r190#4
+ E: Huh?
+ R: хм?
+98 r190#6
+ E: Wait...
+ R: подождите...
+99 r191
+ E: Uhh...
+ R: эээ...
+100 r192#4
+ E: You're the detective from before!
+ R: вы тот самый детектив!
+101 r192#6
+ E: You're that detective!
+ R: вы тот детектив!
+102 r193#4
+ E: Oh shit! Yagami!
+ R: черт! ягами!
+103 r193#6
+ E: You're from Yagami Detective Agency!
+ R: ты из детективного агентства ягами!
+104 r194#4
+ E: You used to be on the force!?\nHow'd you end up so scruffy?
+ R: ты раньше служил в полиции!?\nкак ты докатился до такого потрёпанного вида?
+105 r194#6
+ E: You used to be on the force!?\nHow'd you end up so scruffy-looking?
+ R: ты раньше служил в полиции!?\nкак ты докатился до такого?
+106 r195
+ E: I could ask you the same thing!
+ R: я мог бы спросить тебя о \n том же!
+107 r196#4
+ E: You two... know each other?
+ R: вы двое... знаете друг друга?
+108 r196#6
+ E: You two know each other?
+ R: вы двое знаете друг друга?
+109 r197#4
+ E: Why'd you bring these\nchowderheads along?
+ R: зачем ты привела этих\nболванов?
+110 r197#6
+ E: Prosecutor, why'd you bring\nthese clowns along...?
+ R: прокурор, зачем ты привела\nэтих клоунов...?
+111 r198
+ E: Well, Yagami-kun, he's...
+ R: ну, ягами-кун, он...
+112 r199
+ E: He's sort of my boyfriend...
+ R: он вроде как мой парень...
+113 r200
+ E: Wha!? Since when!?
+ R: что!? с каких пор!?
+114 r201
+ E: It's not like that!
+ R: это не так!
+115 r202#4
+ E: Then why are you blushing!?
+ R: тогда почему ты краснеешь!?
+116 r202#6
+ E: Someone's blushing!
+ R: кто-то тут краснеет!
+117 r203#4
+ E: It's comedy hour over here...
+ R: у нас тут комедийное шоу...
+118 r203#6
+ E: What a goddamn circus...
+ R: что за чертов цирк...
+119 r204#4
+ E: So? What do we have on the case?
+ R: итак? что у нас есть по \n делу?
+120 r204#6
+ E: So? What can you tell us?
+ R: итак? что ты можешь нам рассказать?
+121 r205
+ E4: Ten years ago, Chief Prosecutor Morita's\nolder brother... strangled their mom to death.
+ E6: Ten years ago, Chief Prosecutor Morita's older brother...\nstrangled their mom to death.
+ R: десять лет назад старший брат главного прокурора мориты...\nзадушил их мать.
+122 r206
+ E: But why?
+ R: но почему?
+123 r207#4
+ E: A caretaker murder...
+ R: убийство при уходе...
+124 r207#6
+ E: It was a caretaker murder.
+ R: это было убийство при уходе.
+125 r208
+ E: <color=ｍonologue>(His brother murdered his own mother?)</color>
+ R: <color=ｍonologue>(его брат убил свою собственную мать?)</color>
+126 r209
+ E: Their mother was over 70 at the time...\nafflicted with a severe case of Alzheimer's.
+ R: их матери было за 70...\nона страдала от тяжелой формы болезни альцгеймера.
+127 r210#4
+ E: And they were taking care of her.
+ R: и они ухаживали за ней.
+128 r210#6
+ E: ...And they were taking care of her.
+ R: ...и они ухаживали за ней.
+129 r211#4
+ E: Yeah. It's hard to say what a dementia patient'll do\nif you take your eye off 'em even for a second.
+ R: да. трудно сказать, что может сделать пациент с деменцией,\nесли спустить с него глаз хоть на секунду.
+130 r211#6
+ E: Yup. It's hard to say what a dementia patient'll do\nif you take your eye off them for even a second.
+ R: ага. трудно сказать, что может сделать пациент с деменцией,\nесли спустить с него глаз хоть на секунду.
+131 r212#4
+ E: She apparently used to leave the stove on after she cooked.\nOr wander out in the middle of the night.
+ R: она, по-видимому, оставляла плиту включенной после готовки.\nили бродила посреди ночи.
+132 r212#6
+ E: She apparently used to leave the stove on.\nOr wander out in the middle of the night.
+ R: она, по-видимому, оставляла плиту включенной.\nили бродила посреди ночи.
+133 r213
+ E: None of the homes had any\nopenings for her, either.
+ R: и ни в одном доме для престарелых\nдля неё не было мест.
+134 r214
+ E4: Ultimately, Morita's brother took care\nof their mom by himself.
+ E6: Ultimately, Morita's brother took care of\ntheir mom by himself.
+ R: в конце концов, брат мориты взял на себя\nзаботу о матери в одиночку.
+135 r215
+ E: It seems he put the burden\nentirely on his own back.
+ R: похоже, он взвалил это бремя\nцеликом на свои плечи.
+136 r216#4
+ E: He quit his job and moved in with their mother, all to ensure\nMorita was free to do his duty as chief prosecutor.
+ R: он бросил работу и переехал к матери, чтобы\nморита мог свободно выполнять свой долг главного прокурора.
+137 r216#6
+ E: He quit his job and moved in with their mother,\nall to ensure Morita was free to work as chief prosecutor.
+ R: он бросил работу и переехал к матери,\nчтобы морита мог свободно работать главным прокурором.
+138 r217
+ E: He barely took breaks, barely slept.\nFor seven whole years before the incident.
+ R: он почти не отдыхал, почти не спал.\nсемь долгих лет до инцидента.

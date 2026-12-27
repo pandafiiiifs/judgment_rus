@@ -1,0 +1,162 @@
+## speech_list_judge_main_c07
+1 r1138#4 [грамматика; ты/вы, род, склонение]
+ -1 Do you have an alibi for that evening? | у вас есть алиби на тот\nвечер?
+ E: You heard of a company called KJ Art? The place is\na front for some Kansai yakuza. The Kyorei Clan.
+ O: вы слышали о компании под названием kj art? это место\nприкрытие для якудза из кансай. клан кёрей.
+ N: вы слышали о компании под названием kj art? это\nприкрытие для кансайской якудза. клан кёрей.
+ W: «для якудза из кансай» — не склонено; «это место прикрытие» — без тире
+ +1 On the night of the crime,\nI was near there with their captain, Shioya. | в ночь преступления\nя был рядом с их капитаном, шиоей.
+2 r1142#4 [калька; калька]
+ -1 Then care to explain why Shintani-sensei's\ncorpse was found in your office? | тогда объясните, почему тело синтани-сенсея\nбыло найдено в вашем офисе?
+ E: I was hoping you could tell me.
+ O: я надеялся, что вы сможете мне \n это сказать.
+ N: я надеялся услышать\nэто от вас.
+ W: «I was hoping you could tell me» → не «я надеялся, что вы сможете мне это сказать»
+ +1 Maybe the real killer\ncould answer that for you. | может быть, настоящий убийца\nсмог бы ответить на этот вопрос.
+3 r1142#6 [калька; калька]
+ -1 Then, care to explain why Shintani-sensei's corpse\nwas found in your office? | тогда объясните, почему тело синтани-сенсея\nбыло найдено в вашем офисе?
+ E: That's what I'd like to know.
+ O: вот что я хотел бы знать.
+ N: я и сам хотел бы знать.
+ W: «that's what I'd like to know» → не «вот что я хотел бы знать»
+ +1 You should be asking the killer that. | вам следует спросить об этом убийцу.
+4 r1150#4 [калька; калька]
+ -1 Go right ahead, Morita-san. | конечно, морита-сан.
+ E: Yagami-san. You stole a look at Shintani-sensei's\ncall history before the police arrived, yes?
+ O: ягами-сан. вы взглянули на историю звонков синтани-сенсея\nдо прибытия полиции, да?
+ N: ягами-сан. вы тайком просмотрели историю звонков синтани-сенсея\nдо прибытия полиции, да?
+ W: «stole a look» → не «взглянули»
+ +1 Not long before his death, he placed a call\nto the Advanced Drug Development Center. | незадолго до смерти он позвонил\nв центр передовой разработки лекарств.
+5 r1150#6 [калька; калька]
+ -1 Your floor, Prosecutor Morita. | вам слово, прокурор морита.
+ E: Yagami-san. You stole a look at\nShintani-sensei's call history, yes?
+ O: ягами-сан. вы взглянули на\nисторию звонков синтани-сенсея, да?
+ N: ягами-сан. вы тайком просмотрели\nисторию звонков синтани-сенсея, да?
+ W: то же, вариант #6
+ +1 Not long before Shintani-san's death, he placed a call\nto the Advanced Drug Development Center. | незадолго до смерти синтани-сан позвонил\nв центр передовой разработки лекарств.
+6 r1152#4 [грамматика; ты/вы, род, склонение]
+ -1 Not long before his death, he placed a call\nto the Advanced Drug Development Center. | незадолго до смерти он позвонил\nв центр передовой разработки лекарств.
+ E: Knowing that, you barged into the Center\nand interrogated both Kido-san and Shono-san.
+ O: зная это, вы ворвались в центр\nи допросили кидо-сан и шоно-сан.
+ N: зная это, вы ворвались в центр\nи допросили кидо-сана и шоно-сана.
+ W: «кидо-сан и шоно-сан» — не склонено
+ +1 Why would you do such a thing? | зачем вы это сделали?
+7 r1157#4 [калька; калька]
+ -1 I couldn't leave it to them,\nor the prosecution. | я не мог оставить это им\nили прокуратуре.
+ E: After all, you guys have a bad habit of going\nafter the wrong guy. Kinda like right now.
+ O: в конце концов, у вас, ребята, есть плохая привычка преследовать\nне того парня. как сейчас, например.
+ N: у вас, ребята, ведь дурная привычка\nхватать не того. как сейчас, например.
+ W: «after all, you guys have a bad habit» → не «в конце концов, у вас есть плохая привычка преследовать»
+ +1 I see. So you mean to imply\nsomeone else killed Shintani-sensei. | понятно. значит, вы хотите сказать,\nчто синтани-сенсея убил кто-то другой.
+8 r1158#6 [калька; калька]
+ -1 You guys tend to chase down the wrong guys.\nKinda like right now. | у вас, ребята, есть привычка ловить не тех.\nпрямо как сейчас.
+ E: I see.\nYou're saying someone else killed him?
+ O: понятно.\nвы говорите, что его убил кто-то другой?
+ N: понятно.\nвы хотите сказать, что его убил кто-то другой?
+ W: «you're saying» → не «вы говорите, что»
+ +1 Can you prove that claim? | можете ли вы доказать это утверждение?
+9 r1160#6 [калька; калька]
+ -1 Can you prove that claim? | можете ли вы доказать это утверждение?
+ E: If that's what you want.\nI'll do it.
+ O: если это то, что вам нужно.\nя сделаю это.
+ N: раз вам это нужно —\nпожалуйста.
+ W: «if that's what you want. I'll do it» → не «если это то, что вам нужно. я сделаю это»
+ +1 This better not be a waste of time. | надеюсь, это не будет пустой тратой\nвремени.
+10 r1163#4 [калька; калька]
+ -1 Funny, I could have said the same thing\nwhen you dragged me in here. | забавно, я мог бы сказать то же самое,\nкогда вы притащили меня сюда.
+ E: ...Yes. Please begin.
+ O: ...да. пожалуйста, начните.
+ N: ...да. прошу, начинайте.
+ W: «please begin» → не «пожалуйста, начните»
+ +1 The burden of proof rests\non the prosecution. | бремя доказывания лежит\nна обвинении.
+11 r1164#4 [калька; калька]
+ -1 ...Yes. Please begin. | ...да. прошу, начинайте.
+ E: The burden of proof rests\non the prosecution.
+ O: бремя доказательства лежит\nна обвинении.
+ N: бремя доказывания лежит\nна обвинении.
+ W: юридический термин — «бремя доказывания»
+ +1 It's not my place to take on such\na heavy responsibility. | не мое дело брать на себя такую\nтяжелую ответственность.
+12 r1164#6 [калька; калька]
+ -1 ...Fine, go ahead. You can begin. | ...хорошо, продолжайте. можете начинать.
+ E: That sounds an awful lot like\nwhat you should be doing.
+ O: звучит очень похоже на то,\nчем вы должны заниматься.
+ N: по-моему, это как раз\nваша работа.
+ W: «sounds an awful lot like what you should be doing» — громоздкая калька
+ +1 The burden of proof is far\ntoo heavy for me to bear. | бремя доказывания слишком\nтяжело для меня.
+13 r1165#6 [калька; калька]
+ -1 That sounds an awful lot like\nwhat you should be doing. | по-моему, это как раз\nваша работа.
+ E: The burden of proof is far\ntoo heavy for me to bear.
+ O: бремя доказательства слишком\nтяжело для меня.
+ N: бремя доказывания слишком\nтяжело для меня.
+ W: термин — «бремя доказывания»
+ +1 There's no need to be like that.\nAs we said, this isn't a courtroom. | не стоит так.\nкак мы уже говорили, это не зал суда.
+14 r1166#4 [калька; калька]
+ -1 It's not my place to take on such\na heavy responsibility. | не мое дело брать на себя такую\nтяжелую ответственность.
+ E: There's no need to be like that, Yagami-san.\nAs we said before, this isn't a courtroom.
+ O: нет необходимости так себя вести, ягами-сан.\nкак мы уже говорили, это не зал суда.
+ N: не стоит так, ягами-сан.\nкак мы уже говорили, это не зал суда.
+ W: «there's no need to be like that» → не «нет необходимости так себя вести»
+ +1 It'd be an honor to hear your\nthoughts on the matter. | для меня будет честью услышать ваши\nмысли по этому поводу.
+15 r1166#6 [калька; калька]
+ -1 The burden of proof is far\ntoo heavy for me to bear. | бремя доказывания слишком\nтяжело для меня.
+ E: There's no need to be like that.\nAs we said, this isn't a courtroom.
+ O: нет необходимости так себя вести.\nкак мы уже говорили, это не зал суда.
+ N: не стоит так.\nкак мы уже говорили, это не зал суда.
+ W: то же, вариант #6
+ +1 I would be honored to hear your thoughts\non the matter. | для меня будет честью услышать ваши мысли\nпо этому поводу.
+16 r1168#4 [калька; калька]
+ -1 It'd be an honor to hear your\nthoughts on the matter. | для меня будет честью услышать ваши\nмысли по этому поводу.
+ E: Yeah? How about someone says please?
+ O: да? а как насчет того, чтобы \n кто-нибудь сказал "пожалуйста"?
+ N: да? а "пожалуйста" где?
+ W: «how about someone says please?» → не «а как насчет того, чтобы кто-нибудь сказал»
+ +1 ...Please. | ...пожалуйста.
+17 r1176#4 [калька; калька]
+ -1 The prosecution's proven unreliable, after all.\nI've been working my ass off 'cause of you guys. | в конце концов, прокуратура оказалась ненадежной.\nя надрываюсь из-за вас, ребята.
+ E: Now, can we begin?
+ O: теперь мы можем начать?
+ N: ну что, начнём?
+ W: «now, can we begin?» → не «теперь мы можем начать?»
+ +1 Yes, you have the floor, Yagami. | да, вам слово, ягами.
+18 r1176#6 [калька; калька]
+ -1 The prosecution's proven unreliable, after all.\nYou guys are making me work my ass off. | в конце концов, прокуратура оказалась ненадежной.\nвы, ребята, заставляете меня надрываться.
+ E: Shall I get started?
+ O: можно мне начать?
+ N: мне начинать?
+ W: «shall I get started?» → не «можно мне начать?»
+ +1 Yes, do enlighten us. | да, просветите нас.
+19 r1180#4 [единообразие; единообразие]
+ -1 Before we get to Shintani's murder,\nthere are a few things I need to cover. | прежде чем мы перейдем к убийству синтани,\nмне нужно кое-что прояснить.
+ E: One year ago, the ADDC published a research paper\non a new drug they were developing called AD-9. 
+ O: год назад addc опубликовала исследовательскую работу\nо новом разрабатываемом ими препарате под названием ad-9.
+ N: год назад addc опубликовал исследовательскую работу\nо новом разрабатываемом препарате под названием ad-9.
+ W: название центра — «addc», как в словаре
+ +1 This drug has gained global recognition as\nthe thing that may finally cure Alzheimer's disease. | этот препарат получил мировое признание как\nсредство, которое наконец-то может излечить болезнь альцгеймера.
+20 r1180#6 [единообразие; единообразие]
+ -1 Now, there are a couple things I need to cover\nbefore we get to Shintani's murder. | прежде чем мы перейдем к убийству синтани,\nмне нужно кое-что прояснить.
+ E: One year ago, the ADDC published a research paper\non a new drug they were developing called AD-9.
+ O: год назад addc опубликовала исследовательскую работу\nо новом разрабатываемом ими препарате под названием ad-9.
+ N: год назад addc опубликовал исследовательскую работу\nо новом разрабатываемом препарате под названием ad-9.
+ W: название центра — «addc», как в словаре
+ +1 This drug has gained global recognition\nas a potential end to Alzheimer's disease. | этот препарат получил мировое признание\nкак потенциальное лекарство от болезни альцгеймера.
+21 r1181#4 [калька; калька]
+ -1 One year ago, the ADDC published a research paper\non a new drug they were developing called AD-9.  | год назад addc опубликовал исследовательскую работу\nо новом разрабатываемом препарате под названием ad-9.
+ E: This drug has gained global recognition as\nthe thing that may finally cure Alzheimer's disease.
+ O: этот препарат получил мировое признание как\nто, что может наконец-то вылечить болезнь альцгеймера.
+ N: этот препарат получил мировое признание как\nсредство, которое наконец-то может излечить болезнь альцгеймера.
+ W: «as the thing that may finally cure» → не «как то, что может»
+ +1 What hasn't gained recognition is the fact\nthat someone from the ADDC was murdered six months ago. | что не получило признания, так это тот факт,\nчто шесть месяцев назад кто-то из addc был убит.
+22 r1207#4 [калька; калька]
+ -1 ...It's the first I've heard of it. | ...впервые слышу об этом.
+ E: Understandable.\nIt didn't make many headlines.
+ O: понятно.\nэто не попало в заголовки газет.
+ N: понятно.\nоб этом почти не писали.
+ W: «it didn't make many headlines» → не «это не попало в заголовки газет»
+ +1 Incidentally, this Hashiki guy\nhad a pretty big secret. | кстати, у этого хашики\nбыл довольно большой секрет.
+23 r1207#6 [калька; калька]
+ -1 Actually, it's the first I've heard of it. | вообще-то, впервые слышу об этом.
+ E: Understandable, considering it didn't\nreally make headlines.
+ O: понятно, учитывая, что это не особо\nпопало в заголовки газет.
+ N: понятно, учитывая, что об этом\nпочти не писали.
+ W: то же, вариант #6
+ +1 Incidentally, this Hashiki guy\nhad a pretty big secret. | кстати, у этого хашики\nбыл довольно большой секрет.

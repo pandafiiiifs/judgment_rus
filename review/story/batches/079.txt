@@ -1,0 +1,303 @@
+## speech_list_judge_main_c07
+1 r639#4
+ E: You have the job!
+ R: ты принята!
+2 r639#6
+ E: You're hired, you're so hired!
+ R: ты принята, определённо принята!
+3 r640
+ E: You're like a freaking angel.\nCome work for us, please!
+ R: ты как ангел.\nпожалуйста, работай у нас!
+4 r641
+ E: I'm Shirosaki.\nNice to meet you.
+ R: я широсаки.\nприятно познакомиться.
+5 r642
+ E: I think she's still kinda nervous,\nbut she'll warm up soon enough.
+ R: думаю, она ещё немного нервничает,\nно скоро освоится.
+6 r643
+ E: No, she's perfect.\nI'm loving that I-don't-care vibe.
+ R: нет, она идеальна.\nмне нравится эта её отстранённость.
+7 r644
+ E: Huh!?
+ R: а!?
+8 r645
+ E: I've never really entertained\nanyone before, but...
+ R: я никогда раньше никого не\nразвлекала, но...
+9 r646
+ E: Not a problem, not a problem at all!\nWith looks like that, who needs experience!?
+ R: не проблема, совсем не проблема!\nс такой внешностью опыт не нужен!
+10 r647
+ E: Let's get you situated.\nRight this way, beautiful.
+ R: давайте устроим вас.\nсюда, красавица.
+11 r648#4
+ E: This is the first and last time, Yagami-san.
+ R: это первый и последний раз, ягами-сан.
+12 r648#6
+ E: This is the only time, Yagami-san.
+ R: это единственный раз, ягами-сан.
+13 r649#4
+ E: I know. We just have to figure out\nwhat Hashiki and Shono were talking about.
+ R: я знаю. нам просто нужно выяснить,\nо чём говорили хашики и шоно.
+14 r649#6
+ E: We just have to figure out what Hashiki\nand Shono were talking about.
+ R: нам просто нужно выяснить, о чём говорили\nхашики и шоно.
+15 r650#4
+ E: The hostess they were with should know.
+ R: хостесс, с которой они были, должна \n знать.
+16 r650#6
+ E: The hostess they were with\nshould know.
+ R: хостесс, с которой они были,\nдолжна знать.
+17 r651#4
+ E: Okay, I'll track her down somehow.\nI'll call you once I do.
+ R: хорошо, я как-нибудь её найду.\nпозвоню, как только что-то узнаю.
+18 r651#6
+ E: I'll track her down somehow.\nI'll call you if I find any leads.
+ R: хорошо, я как-нибудь её найду.\nпозвоню, если найду зацепки.
+19 r652#4
+ E: Saori-san, was it?\nFollow me.
+ R: саори-сан, верно?\nследуйте за мной.
+20 r652#6
+ E: Saori-san, was it?\nThis way. Follow me.
+ R: саори-сан, верно?\nсюда. следуйте за мной.
+21 r653#4
+ E: Hey girl, what club you work for?
+ R: эй, красотка, где работаешь?
+22 r653#6
+ E: Hey, honey, what club\nyou workin' for?
+ R: эй, детка, в каком клубе\nработаешь?
+23 r654#4
+ E: You got a gig tonight, babe?\nWe'll pay you double!
+ R: занята сегодня вечером, крошка?\nмы заплатим тебе вдвое!
+24 r654#6
+ E: You wanna join us instead?\nWe'll double their offer!
+ R: хочешь к нам?\nмы удвоим их предложение!
+25 r655#4
+ E: Hey, smile for me, beautiful!
+ R: эй, улыбнись, красавица!
+26 r655#6
+ E: Fuck, she's hot!
+ R: чёрт, она горячая!
+27 r656#4
+ E: Whoa, she's a knockout...
+ R: вау, какая красотка...
+28 r656#6
+ E: Whoa, she's beautiful...
+ R: вау, какая красавица...
+29 r657#4
+ E: I'll knock you out.
+ R: я тебе сейчас врежу.
+30 r657#6
+ E: You think I didn't see you\nchecking that girl out!?
+ R: думаешь, я не видел, как ты\nпялился на ту девушку!?
+31 r658#4
+ E: O-Oh, no, I meant her dress!\nJust her dress!
+ R: о-о, нет, я имел в виду её платье!\nтолько её платье!
+32 r658#6
+ E: O-Oh, uh... sorry!\nI'm real sorry!
+ R: о-о, э... извини!\nочень извиняюсь!
+33 r659#4
+ E: Hey, where's she work?\nThat's where I wanna be!
+ R: эй, где она работает?\nя туда хочу!
+34 r659#6
+ E: Hey, what club's that girl from?\nThat's where I wanna go!
+ R: эй, из какого клуба эта девушка?\nя туда хочу!
+35 r660
+ E: Huh? Well, um...
+ R: а? ну, это...
+36 r661#4
+ E: Now, you said you don't\nhave much experience.
+ R: итак, ты сказала, что у тебя не\nочень много опыта.
+37 r661#6
+ E: Now. You said you don't have\nmuch experience.
+ R: итак. ты сказала, что у тебя немного\nопыта.
+38 r662
+ E: But honestly, you seem okay to me.\nYour responses have been spot-on.
+ R: но, честно говоря, ты кажешься мне подходящей.\nтвои ответы были точными.
+39 r663
+ E: Do you mean that?
+ R: вы серьёзно?
+40 r664#4
+ E: See? That humility is key! Young girls\nlike you are way too casual nowadays.
+ R: видишь? вот это смирение — ключ к успеху!\nсовременные девушки слишком развязны.
+41 r664#6
+ E: See? That politeness is key!\nYoung girls like you are way too casual nowadays.
+ R: видишь? вот эта вежливость — ключ к успеху!\nсовременные девушки слишком развязны.
+42 r665
+ E4: I'm not even that young...
+ E6: I'm not that young...
+ R: я не такая уж и молодая...
+43 r666
+ E: We're on the high end of Kamurocho clubs, you see.\nNaturally, our customers are of a higher status as well.
+ R: мы один из лучших клубов камурочо, понимаешь?\nестественно, и наши клиенты имеют более высокий статус.
+44 r667#4
+ E: Executives from massive corporations will come here to\nentertain guests, or celebrities will come to throw parties.
+ R: руководители крупных корпораций приходят сюда, чтобы\nразвлечь гостей, или знаменитости устраивают вечеринки.
+45 r667#6
+ E: Executives from massive corporations come to entertain\nguests, or celebrities will come to throw parties.
+ R: руководители крупных корпораций приходят сюда, чтобы развлечь\nгостей, или знаменитости устраивают вечеринки.
+46 r668#4
+ E: Given their social standing, it's important\nto be as polite as possible. Understand?
+ R: учитывая их социальное положение, важно\nбыть максимально вежливой. понятно?
+47 r668#6
+ E: Given their social standing,\nit's important to be as polite as possible. Okay?
+ R: учитывая их социальное положение,\nважно быть максимально вежливой. понятно?
+48 r669#4
+ E: Yes. Other than that, is there anything\nin particular I should be aware of?
+ R: да. кроме этого, есть ли что-то,\nо чём мне следует знать?
+49 r669#6
+ E: I understand. But...\nis there anything I should be careful of?
+ R: понятно. но... есть ли что-то,\nна что мне следует обратить внимание?
+50 r670
+ E4: Number one is, try to stay engaged, no matter what.\nAct like you're having fun, and toss out tons of compliments.
+ E6: Number one: try to stay engaged, no matter what.\nAct like you're having fun, and toss out tons of compliments.
+ R: номер один: старайся поддерживать разговор, несмотря ни на что.\nделай вид, что тебе весело, и делай много комплиментов.
+51 r671#4
+ E: So I should kill them with kindness.
+ R: то есть, убивать их добротой.
+52 r671#6
+ E: I see. So, kill them with kindness.
+ R: понятно. то есть, убивать их добротой.
+53 r672#4
+ E: And once they drain their glass, get them\nto order another. Ask for one for yourself, too.
+ R: и как только они опустошат свой бокал, заставь их\nзаказать ещё. и себе тоже закажи.
+54 r672#6
+ E: Once they drain their glass, get them to order another.\nAsk for one for yourself, too.
+ R: как только они опустошат свой бокал, заставь их заказать ещё.\nи себе тоже закажи.
+55 r673
+ E4: You're saying I need to beg?
+ E6: You're saying I should beg?
+ R: вы хотите сказать, чтобы я умоляла?
+56 r674#4
+ E: Oh yeah. These guys'll do anything you want\nif you just ask nice and rub up on 'em!
+ R: о да. эти парни сделают всё, что ты захочешь,\nесли ты просто мило попросишь и приластишься к ним!
+57 r674#6
+ E: Oh yeah. Just have to ask nice and rub up on 'em,\nand these old men do whatever you want!
+ R: о да. стоит только мило попросить и приластиться к ним,\nи эти старики сделают всё, что ты захочешь!
+58 r675#4
+ E: I'm not doing that.
+ R: я этого делать не буду.
+59 r675#6
+ E: ...I'm not doing that.
+ R: ...я этого делать не буду.
+60 r676#4 [кальк]
+ E: Either way, you're not gonna\nbe the only girl at the table.
+ R: в любом случае, ты не будешь\nединственной девушкой за столом.
+61 r676#6 [кальк]
+ E: Either way, you won't be alone out there.\nI'll have other girls at your table.
+ R: в любом случае, ты не будешь там одна.\nза твоим столиком будут и другие девушки.
+62 r677#4
+ E: Just do it like the other hostesses do.\nThat's how everyone learns coming in.
+ R: просто делай, как другие хостесс.\nтак все учатся.
+63 r677#6
+ E: Just do it like the other hostesses do, and you'll be fine.\nThat's how everyone learns coming in.
+ R: просто делай, как другие хостесс, и все будет хорошо.\nтак все учатся.
+64 r678#4
+ E: I'll see what I can do.
+ R: посмотрю, что можно сделать.
+65 r678#6
+ E: ...I'll try.
+ R: ...попробую.
+66 r679
+ E: <color=ｍonologue>(I'm not really here to score brownie points\nas a hostess... This is still an investigation.)</color>
+ R: <color=ｍonologue>(я здесь не для того, чтобы зарабатывать очки,\nкак хостесс... это все еще расследование.)</color>
+67 r680
+ E: <color=ｍonologue>(I have to find the girl who was with Hashiki\nwithout blowing my cover.)</color>
+ R: <color=ｍonologue>(я должна найти девушку, которая была с хашики,\nне раскрывая себя.)</color>
+68 r681
+ E: <color=ｍonologue>(It may not be easy, but I can do this.\nIf they need this info, then I'll get it!)</color>
+ R: <color=ｍonologue>(это может быть непросто, но я справлюсь.\nесли им нужна эта информация, я ее добуду!)</color>
+69 r682#4
+ E: Okay, it's almost time for opening! You'll be\nstarting on the floor, Saori-san. Good luck!
+ R: хорошо, скоро открытие! ты начнёшь\nработать в зале, саори-сан. удачи!
+70 r682#6
+ E: Okay, it's almost time for opening!\nYou'll be starting on the floor, Saori-san!
+ R: хорошо, скоро открытие!\nты начнёшь работать в зале, саори-сан!
+71 r683
+ E: Hi, I'm Sumire.
+ R: привет, я сумирэ.
+72 r684
+ E: Hiya, I'm Mika!
+ R: привет, я мика!
+73 r685
+ E4: Hey, I'm Saori.
+ E6: Hi, I'm Saori.
+ R: привет, я саори.
+74 r686
+ E: Another pretty girl to round out the trio.\nCome, come! Take a seat.
+ R: еще одна красотка, чтобы дополнить трио.\nидёмте, идёмте! присаживайтесь.
+75 r687#4
+ E: Pardon me.
+ R: прошу прощения.
+76 r687#6
+ E: Excuse us.
+ R: простите нас.
+77 r688
+ E: Please call me Saori, sir.
+ R: пожалуйста, зовите меня саори, сэр.
+78 r689
+ E4: Oh, what a beautiful, elegant woman!\nCome, take a seat!
+ E6: Oh, such a beautiful, elegant woman!\nCome, take a seat!
+ R: о, какая красивая, элегантная женщина!\nпрошу, присаживайтесь!
+79 r690
+ E: If it's all right with you, sir.
+ R: если вы не против, сэр.
+80 r691
+ E: Hiya, I'm Saori!
+ R: привет, я саори!
+81 r692#4
+ E: Oh, I wasn't expecting such enthusiasm.\nEh, oh well. Come take a seat.
+ R: хм, я не ожидал такого энтузиазма.\nну да ладно. присаживайтесь.
+82 r692#6
+ E: Hm? I wasn't expecting such enthusiasm.\nEh, oh well. Come take a seat.
+ R: хм? я не ожидал такого энтузиазма.\nну да ладно. присаживайтесь.
+83 r693
+ E: Don't mind if I do.
+ R: не откажусь.
+84 r694#4
+ E: ...And so, as the young blood in the company,\nI was called on to make a sacrifice for the greater good.
+ R: ...и вот, будучи молодой кровью в компании,\nменя призвали принести жертву ради общего блага.
+85 r694#6
+ E: ...And so, as the greenest guy in the company,\nI was called on to make a sacrifice for the greater good.
+ R: ...и вот, будучи самым зелёным в компании,\nменя призвали принести жертву ради общего блага.
+86 r695
+ E: A sacrifice? They're working you to the bone!\nIt's a shame how much some places impose on their workers.
+ R: жертву? они тебя до костей загоняют!\nпозор, как некоторые компании эксплуатируют своих работников.
+87 r696
+ E: <color=ｍonologue>(I suppose every industry\nhas its share of problems...)</color>
+ R: <color=ｍonologue>(полагаю, в каждой отрасли\nесть свои проблемы...)</color>
+88 r698
+ E: <color=ｍonologue>(She's totally checked out. Not that I blame her.\nI'm not especially interested in this sob story, either.)</color>
+ R: <color=ｍonologue>(она совершенно отключилась. не то чтобы я ее виню.\nменя тоже не особо интересует эта слезливая история.)</color>
+89 r699#4
+ E: But you'll persevere in the end.\nI just know it!
+ R: но ты в конце концов добьешься своего.\nя просто знаю это!
+90 r699#6
+ E: But you'll persevere in the end,\nI just know it!
+ R: но ты в конце концов добьешься своего,\nя просто знаю это!
+91 r700#4
+ E: Oh! You can tell?
+ R: о! вы так думаете?
+92 r700#6
+ E: You can tell?
+ R: вы так думаете?
+93 r701#4
+ E: Of course. I get the feeling you're super reliable,\nlike you'll do whatever needs to be done!
+ R: конечно. у меня такое чувство, что на тебя можно положиться,\nчто ты сделаешь все, что нужно!
+94 r701#6
+ E: Of course. I get the feeling you're super reliable,\nlike you'll do whatever needs to be done!
+ R: конечно. у меня такое чувство, что на тебя можно положиться,\nчто ты сделаешь всё, что нужно!
+95 r702
+ E: <color=ｍonologue>(She's just making things up...)</color>
+ R: <color=ｍonologue>(она просто выдумывает...)</color>
+96 r703
+ E: A feeling, huh?\nThat just means you don't know for sure!
+ R: чувство, да?\nэто значит, что вы не уверены!
+97 r704#4
+ E: No, no, no, she can see how valuable I really am!\nNow she just has to convince my boss!
+ R: нет, нет, нет, она видит, насколько я ценен!\nтеперь ей просто нужно убедить моего начальника!
+98 r704#6
+ E: No, no! She can see how valuable I really am!\nNow she just has to convince my boss!
+ R: нет, нет! она видит, насколько я ценен!\nтеперь ей просто нужно убедить моего начальника!
+99 r705
+ E: Hehehe!
+ R: хе-хе-хе!

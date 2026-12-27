@@ -1,0 +1,352 @@
+## speech_list_judge_main_c12
+1 r735#4
+ E: Get movin'. We'll have Kido make the call\nwhen you get to the Millennium Tower.
+ R: двигайтесь. мы скажем кидо позвонить,\nкогда вы доберётесь до башни тысячелетия.
+2 r735#6
+ E: Get movin'. When you reach the Millennium Tower,\nwe'll have Kido make the call.
+ R: двигайтесь. когда вы доберётесь до башни тысячелетия,\nмы скажем кидо позвонить.
+3 r736
+ E: That'll lure Ishimatsu out no problem.
+ R: это без проблем выманит ишимацу.
+4 r737
+ E: Ugh, he's really on guard.
+ R: чёрт, он действительно настороже.
+5 r738
+ E: A gray suit, gloves... That's him!
+ R: серый костюм, перчатки... это он!
+6 r739#4
+ E: Yeah. Thankfully that makes\nhim stand out even more.
+ R: ага. к счастью, это делает\nего ещё более заметным.
+7 r739#6
+ E: Yup. Thankfully that makes him\nstand out even more.
+ R: ага. к счастью, это делает его\nещё более заметным.
+8 r740
+ E: He'll get suspicious if we stay too close.\nLet's back off a bit.
+ R: он начнёт подозревать, если мы будем слишком близко.\nдавай немного отойдём.
+9 r741#4
+ E: How 'bout we switch for now? You go around\nand see if you can head where he's goin'.
+ R: как насчёт того, чтобы поменяться на время? ты обойди\nи посмотри, сможешь ли ты направиться туда, куда он идёт.
+10 r741#6
+ E: Okay, how 'bout we switch for now?\nYou see if you can head where he's goin'.
+ R: ладно, как насчёт того, чтобы поменяться на время?\nты посмотри, сможешь ли ты направиться туда, куда он идёт.
+11 r742
+ E: Sounds good.
+ R: звучит неплохо.
+12 r743#4
+ E: There he is.\nComing right towards me.
+ R: вот он.\nидёт прямо ко мне.
+13 r743#6
+ E: Ishimatsu's right there.\nComing right toward me.
+ R: ишимацу прямо там.\nидёт прямо ко мне.
+14 r744
+ E: All right. It's all on you now.
+ R: ладно. теперь всё зависит от тебя.
+15 r745
+ E: Yup.
+ R: ага.
+16 r746
+ E: (Is that Ishimatsu...? Nah.)
+ R: (это ишимацу?.. не-а.)
+17 r747
+ E: ...Monsieur Lee?
+ R: ...мсье ли?
+18 r748#4
+ E: It's a love hotel that closed down years ago.\nPerfect place to set up a mad scientist's lab.
+ R: это отель для свиданий, который закрылся много лет назад.\nидеальное место для лаборатории безумного учёного.
+19 r748#6
+ E: It's a love hotel that closed down years ago.\nPerfect place for some secret experiments.
+ R: это отель для свиданий, который закрылся много лет назад.\nидеальное место для каких-нибудь секретных экспериментов.
+20 r749#4
+ E: Kaito-san, it's me.
+ R: кайто-сан, это я.
+21 r749#6
+ E: It's me, Kaito-san.
+ R: это я, кайто-сан.
+22 r750#4
+ E: You find the place?
+ R: нашёл место?
+23 r750#6
+ E: Hey. You find the place?
+ R: эй. нашёл место?
+24 r751#4
+ E: We've got a building that looks the part,\nat least. We're gonna head in.
+ R: у нас есть здание, которое выглядит подходящим,\nпо крайней мере. мы собираемся войти.
+25 r751#6
+ E: A building that looks the part, at least.\nWe're gonna head in.
+ R: здание, которое выглядит подходящим, по крайней мере.\nмы собираемся войти.
+26 r752
+ E: Be careful, man.
+ R: будь осторожен, мужик.
+27 r753#4
+ E: Yup, let's do it.
+ R: ага, давай сделаем это.
+28 r753#6
+ E: Yeah. We're going in.
+ R: ага. мы входим.
+29 r754
+ E: Right.
+ R: верно.
+30 r755
+ E: Geez, it's dark.\nWhat's the deal with this place...?
+ R: чёрт, как темно.\nчто за фигня с этим местом?..
+31 r756
+ E: Hey, you think this counts\nas trespassing?
+ R: эй, как думаешь, это считается\nнезаконным проникновением?
+32 r757
+ E: ...More or less.
+ R: ...более или менее.
+33 r758
+ E: Huh? Who the hell are you!?
+ R: а? ты ещё кто такой!?
+34 r759#4
+ E: Yagami-san!\nWhat do we do?
+ R: ягами-сан! что нам делать?
+35 r759#6
+ E: What's the plan, Yagami-san!?
+ R: какой план, ягами-сан!?
+36 r760#4
+ E: Only one thing to do.\nWe fight!
+ R: есть только один выход.\nбудем драться!
+37 r760#6
+ E: I say we tear through 'em!
+ R: я говорю, что мы прорвёмся через \n них!
+38 r761#4
+ E: I bet those weren't the last of 'em, Yagami-san.\nIf anything that was just the welcoming party.
+ R: бьюсь об заклад, это были не последние из них, ягами-сан.\nесли уж на то пошло, это была просто приветственная вечеринка.
+39 r761#6
+ E: Well, I bet those weren't the last of 'em.\nIf anything, that was just the welcoming party.
+ R: ну, держу пари, это были не последние из них.\nесли уж на то пошло, это была просто приветственная вечеринка.
+40 r762#4
+ E: They'll know we're here, too. Probably have\nweapons next time. Guns, worst case scenario.
+ R: они тоже будут знать, что мы здесь. наверняка в следующий раз у них будет\nоружие. в худшем случае - пистолеты.
+41 r762#6
+ E: They'll know we're here, too.\nThey'll be armed. Maybe even with guns.
+ R: они тоже будут знать, что мы здесь.\nони будут вооружены. может быть, даже пистолетами.
+42 r763
+ E: Who are these guys anyway?
+ R: кто вообще эти парни?
+43 r764#4
+ E: Bums off the street, if I had to guess.\nIchinose must've offered them a lot to do this...
+ R: если бы мне пришлось угадывать, то бродяги с улицы.\nичиносэ, должно быть, предложил им много, чтобы они это сделали...
+44 r764#6
+ E: If I had to guess... the homeless of Kamurocho.\nProbably offered big payouts from Ichinose's pocket.
+ R: если бы мне пришлось угадывать... бездомные из камурочо.\nвероятно, им предложили большие выплаты из кармана ичиносэ.
+45 r765#4
+ E: Yo, you guys okay in there?
+ R: эй, вы там в порядке?
+46 r765#6
+ E: Yo, you okay in there, Tak?
+ R: эй, ты там в порядке, так?
+47 r766
+ E: Yup, we're right on track.
+ R: да, мы прямо по курсу.
+48 r767
+ E: They've got guards, too.\nThere's gotta be something here.
+ R: у них тоже есть охрана.\nздесь точно что-то есть.
+49 r768#4
+ E: Something like a secret lab, maybe?
+ R: что-то вроде секретной лаборатории, может быть?
+50 r768#6
+ E: Shono's secret lab? 
+ R: секретная лаборатория сёно?
+51 r769#4 [кальк]
+ E: It'd be the perfect place.
+ R: это было бы идеальным местом.
+52 r769#6 [кальк]
+ E: There's even a car here.\nIt'd be the perfect place.
+ R: здесь даже есть машина.\nэто было бы идеальным местом.
+53 r770#4
+ E: It's so dark, you could carry a corpse\nin here and nobody'd ever know.
+ R: здесь так темно, что можно пронести\nтруп, и никто никогда не узнает.
+54 r770#6
+ E: It's dark enough that you could\ncarry a corpse through unnoticed.
+ R: здесь так темно, что можно\nпронести труп незамеченным.
+55 r771#4
+ E: Think you two can handle\nit on your own?
+ R: думаешь, вы двое справитесь\nсами?
+56 r771#6
+ E: Think you two can handle it?
+ R: думаешь, вы двое справитесь?
+57 r772
+ E: <color=ｍonologue>(Are the two of us going to be able to\nget evidence of the secret lab by ourselves?)</color>
+ R: <color=ｍonologue>(сможем ли мы вдвоём\nдобыть доказательства существования секретной лаборатории?)</color>
+58 r773
+ E: Actually...
+ R: вообще-то...
+59 r774#4
+ E: I just thought of something. Can you call\nMafuyu for me? Get her over here.
+ R: я только что кое-что придумал. можешь позвонить\nмафую? приведи её сюда.
+60 r774#6
+ E: Here's a thought... Can you call Mafuyu for me,\nand send her over?
+ R: у меня есть идея... можешь позвонить мафую\nи отправить её сюда?
+61 r775#4
+ E: And tell her to bring the cops.
+ R: и скажи ей, чтобы привела копов.
+62 r775#6
+ E: Tell her to bring the cops.
+ R: скажи ей, чтобы привела копов.
+63 r776#4
+ E: Huh? Why?
+ R: а? зачем?
+64 r776#6
+ E: Huh? Sure that's wise?
+ R: а? уверен, что это разумно?
+65 r777#4
+ E: Well think about it.\nWe're trespassing, yeah?
+ R: ну, подумай сам.\nмы же незаконно проникли, да?
+66 r777#6
+ E: I figure we're trespassing, yeah?
+ R: я думаю, мы же незаконно проникли, \n да?
+67 r778#4
+ E: Even if we do stumble on Shono's secret lab,\nthe court would never accept evidence found illegally.
+ R: даже если мы наткнёмся на секретную лабораторию сёно,\nсуд никогда не примет доказательства, найденные незаконно.
+68 r778#6
+ E: Even if we're right, and we do stumble on Shono's lab,\nthe court would never accept evidence found illegally.
+ R: даже если мы правы и наткнёмся на лабораторию сёно,\nсуд никогда не примет доказательства, найденные незаконно.
+69 r779#4
+ E: And calling the cops...\nmakes it all fuckin' better?
+ R: и вызов копов...\nвсё, блин, исправит?
+70 r779#6
+ E: And you think... calling the cops is gonna help?
+ R: и ты думаешь... вызов копов поможет?
+71 r780#4
+ E: Not exactly. Even they can't\ninvestigate without a warrant.
+ R: не совсем. даже они не могут\nпроводить расследование без ордера.
+72 r780#6
+ E: Not exactly. Even they can't investigate\nwithout a warrant.
+ R: не совсем. даже они не могут проводить расследование\nбез ордера.
+73 r781#4
+ E: Then why the hell're you tryin'\nto get Mafuyu-chan over there?
+ R: тогда какого чёрта ты пытаешься\nпритащить сюда мафую-тян?
+74 r781#6
+ E: That's my point. So why the hell're you\ntryin' to get Mafuyu-chan over there?
+ R: в этом-то и дело. так какого чёрта ты пытаешься\nпритащить сюда мафую-тян?
+75 r782#4
+ E: I've got an idea.
+ R: у меня есть идея.
+76 r782#6
+ E: I think I've got a workaround.
+ R: думаю, у меня есть обходной путь.
+77 r783
+ E: Just talk to Mafuyu for me, okay?\nWe'll keep looking for the lab.
+ R: просто поговори с мафую, ладно?\nмы продолжим искать лабораторию.
+78 r784#4
+ E: Got it.
+ R: понял.
+79 r784#6
+ E: Sure thing.
+ R: конечно.
+80 r785
+ E: Ugh, it's dark.
+ R: тьфу, темно как.
+81 r786
+ E: Hold on. We shouldn't go in there\nwithout a light.
+ R: погоди. нам не стоит идти туда\nбез света.
+82 r787#4
+ E: Who knows what's gonna be in here.\nLet's be careful.
+ R: кто знает, что там будет.\nдавай будем осторожны.
+83 r787#6
+ E: Who knows what's gonna be in here.\nWatch your step.
+ R: кто знает, что там будет.\nсмотри под ноги.
+84 r788#4
+ E: Dammit, I stepped in a puddle.
+ R: чёрт, я наступил в лужу.
+85 r788#6
+ E: Gah, how come there's puddles in here?
+ R: блин, откуда здесь лужи?
+86 r789#4
+ E: ...For a door that doesn't even open.
+ R: ...перед дверью, которая даже не открывается.
+87 r789#6
+ E: In front of doors that don't open no less!
+ R: перед дверью, которая даже не открывается!
+88 r790#4
+ E: Didn't I tell you to be careful?
+ R: разве я не говорил тебе быть \n осторожным?
+89 r790#6
+ E: I warned you, didn't I?
+ R: я предупреждал тебя, разве нет?
+90 r791#4
+ E: I really like these shoes, too...
+ R: мне очень нравились эти туфли...
+91 r791#6
+ E: Dammit, I really liked these shoes...
+ R: чёрт, мне очень нравились эти туфли...
+92 r792
+ E: (A mechanized door... Might be able to short it out\nif I run electricity through this puddle.)
+ R: (механическая дверь... может быть, удастся её закоротить,\nесли пустить ток через эту лужу.)
+93 r793
+ E: (They're sparking. Gotta be careful\nif I don't wanna to get shocked.)
+ R: (они искрят. надо быть осторожным,\nесли не хочу получить удар током.)
+94 r794
+ E: Whoa!
+ R: ого!
+95 r795#4
+ E: Keep it down, Sugiura.\nYou're gonna give me a heart attack.
+ R: тише, сугиура.\nу меня из-за тебя сердечный приступ случится.
+96 r795#6
+ E: Could you keep the outbursts to a minimum!?\nYou're gonna give me a heart attack.
+ R: можешь поменьше орать!?\nу меня из-за тебя сердечный приступ случится.
+97 r796
+ E: Sorry, sorry.
+ R: извини, извини.
+98 r797
+ E: Sugiura!
+ R: сугиура!
+99 r798#4
+ E: The hell? Can't you see I'm tryin'\nto have some fun here!?
+ R: какого чёрта? не видишь, я тут \n развлекаюсь!?
+100 r798#6
+ E: I'm tryin' to have some fun here!\nDon't interrupt!
+ R: я тут развлекаюсь!\nне мешай!
+101 r800#4
+ E: I give him three minutes.\nThen he's just another body!
+ R: даю ему три минуты.\nпотом он просто ещё один труп!
+102 r800#6
+ E: I give him about three minutes...\n'til he's just another body!
+ R: даю ему минуты три...\nпока он не станет просто ещё одним трупом!
+103 r801#4
+ E: Aww, only two more minutes\n'til the pain's over!
+ R: о, всего две минуты,\nпока боль не закончится!
+104 r801#6
+ E: I give him about two minutes...\n'til he's just another body!
+ R: даю ему минуты две...\nпока он не станет просто ещё одним трупом!
+105 r802#4
+ E: Tick tock! One minute to live!
+ R: тик-так! одна минута до смерти!
+106 r802#6
+ E: I give him about one minute...\n'til he's just another body!
+ R: даю ему минуту...\nпока он не станет просто ещё одним трупом!
+107 r803
+ E: (I can't abandon Sugiura!)
+ R: (я не могу бросить сугиуру!)
+108 r804#4
+ E: Sugiura! Are you okay!?
+ R: сугиура! ты в порядке!?
+109 r804#6
+ E: Are you okay!?
+ R: ты в порядке!?
+110 r806#4
+ E: ...Yeah, somehow.\nI owe you one, man.
+ R: ...да, каким-то образом.\nя твой должник, чувак.
+111 r806#6
+ E: ...Yeah, somehow.\nI owe you one.
+ R: ...да, каким-то образом.\nя твой должник.
+112 r807#4
+ E: Don't mention it.\nC'mon, let's keep going.
+ R: не стоит благодарности.\nпошли, продолжаем.
+113 r807#6
+ E: Good... Let's keep going.
+ R: хорошо... пошли дальше.
+114 r808
+ E: How do you like this!?
+ R: как тебе такое!?
+115 r809#4
+ E: Now's my chance!
+ R: сейчас мой шанс!
+116 r809#6
+ E: There... Now's our chance.
+ R: вот... теперь наш шанс.
+117 r810#4
+ E: Yagami-san!\nThat didn't even leave a scratch!
+ R: ягами-сан!\nэто даже царапины не оставило!

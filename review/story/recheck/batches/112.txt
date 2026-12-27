@@ -1,0 +1,141 @@
+## speech_list_judge_main_c09
+1 r52#4 [калька; калька]
+ -1 I thought the day would never come. | я думал, этот день никогда не\nнастанет.
+ E: Can you not?
+ O: можно этого не делать?
+ N: давай без этого.
+ W: «can you not?» → не «можно этого не делать?»
+ +1 Heh. Relax, Yagami-san. | хех. расслабься, ягами-сан.
+2 r55#4 [калька; калька]
+ -1 Are you still working for Kajihira? | ты всё ещё работаешь на кадзихиру?
+ E: I'm not sure I'd go that far.
+ O: не уверен, что зашел бы так \n далеко.
+ N: ну, это громко сказано.
+ W: «I'm not sure I'd go that far» → не «не уверен, что зашел бы так далеко»
+ +1 He just calls me in for favors every now and again. | он просто просит меня об услугах\nвремя от времени.
+3 r55#6 [калька; калька]
+ -1 So? You still working for Chairman Kajihira? | так что? ты всё ещё работаешь\nна председателя кадзихиру?
+ E: I'm not sure I'd go that far.
+ O: не уверен, что зашел бы так \n далеко.
+ N: ну, это громко сказано.
+ W: «I'm not sure I'd go that far» → не «не уверен, что зашел бы так далеко»
+ +1 He just calls me in for favors\nevery now and again. | он просто просит меня об услугах\nвремя от времени.
+4 r60#4 [калька; калька]
+ -1 It'd be nice to be close with you too, Yagami-san. | было бы неплохо сблизиться и с\nтобой, ягами-сан.
+ E: I heard you were the one who discovered\nShintani-sensei's corpse, after all.
+ O: я слышал, что это ты обнаружил\nтело синтани-сенсея, в конце концов.
+ N: я ведь слышал, что это ты\nобнаружил тело синтани-сенсея.
+ W: «after all» → «ведь», не «в конце концов»
+ +1 I'm here to talk AD-9. | я пришёл поговорить об ad-9.
+5 r60#6 [калька; калька]
+ -1 It'd be nice to be close\nwith you too, Yagami-san. | было бы неплохо сблизиться\nи с тобой, ягами-сан.
+ E: After all... I heard about Shintani-sensei's death.\nHow you were the one who found him.
+ O: в конце концов... я слышал о смерти синтани-сенсея.\nо том, что это ты его нашел.
+ N: я ведь слышал о смерти синтани-сенсея.\nи о том, что это ты его нашёл.
+ W: то же
+ +1 I thought you called me here\nto talk about AD-9. | я думал, ты позвал меня сюда,\nчтобы поговорить об ad-9.
+6 r61#4 [калька; калька]
+ -1 I heard you were the one who discovered\nShintani-sensei's corpse, after all. | я ведь слышал, что это ты\nобнаружил тело синтани-сенсея.
+ E: I'm here to talk AD-9.
+ O: я здесь, чтобы поговорить об ad-9.
+ N: я пришёл поговорить об ad-9.
+ W: «I'm here to talk» → не «я здесь, чтобы поговорить»
+ +1 If that's not what this is about,\nI'm not sticking around. | если это не об этом,\nя не останусь.
+7 r69#4 [калька; калька]
+ -1 They then test its effects on animals,\nafter which the drug heads to clinical trials. | затем они проверяют его действие на животных,\nпосле чего препарат направляется на клинические испытания.
+ E: Which is a nicer way of saying\nhuman experimentation, by the way.
+ O: что, кстати, является более приятным способом сказать\n"эксперименты на людях".
+ N: что, кстати, всего лишь вежливое название\nдля экспериментов на людях.
+ W: «является более приятным способом сказать» — дословно
+ +1 As for the process... | что касается процесса...
+8 r75#4 [калька; калька]
+ -1 None can cure it completely. | ни одно из них не может\nполностью вылечить.
+ E: But Director Kido's AD-9 proved remarkably\neffective at doing just that when tested on mice.
+ O: но ad-9 директора кидо оказался удивительно\nэффективным в этом, когда его испытали на мышах.
+ N: но ad-9 директора кидо в испытаниях на мышах\nсправился с этим на удивление хорошо.
+ W: «оказался удивительно эффективным в этом, когда его испытали» — дословно
+ +1 If it can work on humans as well...\nMaybe we can finally kiss Alzheimer's goodbye. | если он подействует и на людях...\nможет, мы наконец-то забудем об альцгеймере.
+9 r75#6 [калька; калька]
+ -1 None of them have been able to\ncure it completely. | ни одно из них не могло\nполностью вылечить.
+ E: But then Director Kido's AD-9 turned up.\nAnd it's worked perfectly in tests on mice, at least.
+ O: но тут появился ad-9 директора кидо.\nи он отлично сработал в тестах на мышах, по крайней мере.
+ N: но тут появился ad-9 директора кидо.\nи, по крайней мере, на мышах он отлично сработал.
+ W: «по крайней мере» в конце фразы — порядок слов английского
+ +1 If it can work on humans as well...\nmaybe we can finally kiss Alzheimer's goodbye. | если он подействует и на людях...\nможет, мы наконец-то забудем об альцгеймере.
+10 r77#6 [калька; калька]
+ -1 If it can work on humans as well...\nmaybe we can finally kiss Alzheimer's goodbye. | если он подействует и на людях...\nможет, мы наконец-то забудем об альцгеймере.
+ E: That was the thesis of the paper, anyway...\nThe one you found, published a year ago.
+ O: по крайней мере, это был тезис статьи...\nтой, которую ты нашел, опубликованной год назад.
+ N: во всяком случае, так утверждалось в статье...\nкоторую ты нашёл. её опубликовали год назад.
+ W: «это был тезис статьи... опубликованной» — дословно
+ +1 I see. | понятно.
+11 r80#4 [калька; калька]
+ -1 Yagami-san! | ягами-сан!
+ E: In this country, one in four people\nover the age of eighty is affected by dementia.
+ O: в этой стране каждый четвертый человек\nстарше восьмидесяти лет страдает деменцией.
+ N: в нашей стране каждый четвёртый человек\nстарше восьмидесяти лет страдает деменцией.
+ W: «in this country» → «в нашей стране»
+ +1 Hm? | хм?
+12 r80#6 [калька; калька]
+ -1 Yagami-san. | ягами-сан.
+ E: In this country, one in four people\nover the age of eighty is affected by dementia.
+ O: в этой стране каждый четвертый человек\nстарше восьмидесяти лет страдает деменцией.
+ N: в нашей стране каждый четвёртый человек\nстарше восьмидесяти лет страдает деменцией.
+ W: «in this country» → «в нашей стране»
+ +1 Hm? | хм?
+13 r85#4 [калька; калька]
+ -1 And the odds that one member of that couple will\ndevelop it themselves is 50-50. | а вероятность того, что один из членов этой пары\nзаболеет сам, составляет 50 на 50.
+ E: No matter how you look at it,\ndementia is an inescapable issue.
+ O: как ни посмотри,\nдеменция - это неизбежная проблема.
+ N: как ни посмотри,\nот деменции никуда не деться.
+ W: «an inescapable issue» → не «неизбежная проблема»; дефис вместо тире
+ +1 If I ever experienced symptoms myself,\nI'd go to the doctor straight away. | если бы у меня когда-нибудь появились симптомы,\nя бы сразу пошел к врачу.
+14 r85#6 [калька; калька]
+ -1 And the odds that one member of that couple\nwill develop it themselves...? 50-50. | а вероятность того, что один из членов этой пары\nзаболеет сам...? 50 на 50.
+ E: There's no denying that dementia\nis an inescapable issue.
+ O: нельзя отрицать, что деменция\nявляется неизбежной проблемой.
+ N: что ни говори, а от деменции\nникуда не деться.
+ W: «нельзя отрицать, что деменция является» — канцелярит
+ +1 If I ever experienced symptoms myself...\nI'd go straight to the doctor. | если бы у меня когда-нибудь появились симптомы...\nя бы сразу пошел к врачу.
+15 r89#4 [смысл; смысл]
+ -1 In some cases, they can slow the progress\nenough that you can even keep working. | в некоторых случаях они могут замедлить прогрессирование\nнастолько, что вы даже сможете продолжать работать.
+ E: I guess my point is, dementia's not something\nto fear. It's a possibility to prepare for.
+ O: я хочу сказать, что деменция - это не то,\nчего стоит бояться. это возможность подготовиться.
+ N: я хочу сказать, что деменции не нужно бояться.\nк ней нужно быть готовым.
+ W: «a possibility to prepare for» — к ней надо готовиться, а не «это возможность подготовиться»
+ +1 Our biggest enemy is ignorance and apathy.\nKinda reminds me of someone. | наш главный враг — невежество и апатия.\nчем-то напоминает мне кое-кого.
+16 r91#4 [калька; калька]
+ -1 Our biggest enemy is ignorance and apathy.\nKinda reminds me of someone. | наш главный враг — невежество и апатия.\nчем-то напоминает мне кое-кого.
+ E: ...If you say so.
+ O: ...если ты так говоришь.
+ N: ...как скажешь.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 Good. I'd like to give you a rundown of what\nexactly Alzheimer's is, then. You interested? | хорошо. тогда я хотел бы вкратце рассказать тебе о том,\nчто такое болезнь альцгеймера. тебе интересно?
+17 r103#4 [грамматика; ты/вы, род, склонение]
+ -1 Your memory is impaired. | твоя память ухудшается.
+ E: Let me explain. There are three processes\ninvolved in memory: encoding, storage, and retrieval.
+ O: позвольте объяснить. в памяти участвуют три процесса:\nкодирование, хранение и извлечение.
+ N: давай объясню. в памяти участвуют три процесса:\nкодирование, хранение и извлечение.
+ W: хаттори говорит ягами «ты»
+ +1 Alzheimer's impairs the first step, encoding.\nThis makes it near impossible to remember new things. | болезнь альцгеймера нарушает первый этап — кодирование.\nиз-за этого почти невозможно запомнить что-то новое.
+18 r104#4 [калька; калька]
+ -1 Let me explain. There are three processes\ninvolved in memory: encoding, storage, and retrieval. | давай объясню. в памяти участвуют три процесса:\nкодирование, хранение и извлечение.
+ E: Alzheimer's impairs the first step, encoding.\nThis makes it near impossible to remember new things.
+ O: болезнь альцгеймера нарушает первый этап — кодирование.\nэто делает практически невозможным запоминание новых вещей.
+ N: болезнь альцгеймера нарушает первый этап — кодирование.\nиз-за этого почти невозможно запомнить что-то новое.
+ W: «это делает практически невозможным запоминание новых вещей» — дословно
+ +1 I'll give you an example\nthat's stuck with me. | приведу пример,\nкоторый мне запомнился.
+19 r104#6 [калька; калька]
+ -1 Let me explain. There are three processes involved\nin memory: encoding, storage, and retrieval. | давай объясню. в памяти задействованы три процесса:\nкодирование, хранение и воспроизведение.
+ E: Usually the disease impairs the first step, encoding.\nThis makes it near impossible to remember new things.
+ O: обычно болезнь поражает первый этап — кодирование.\nэто делает практически невозможным запоминание новых вещей.
+ N: обычно болезнь поражает первый этап — кодирование.\nиз-за этого почти невозможно запомнить что-то новое.
+ W: то же
+ +1 I'll give you an example\nthat stuck with me. | приведу пример,\nкоторый засел у меня в голове.
+20 r107#4 [калька; калька]
+ -1 When doctors asked a dementia patient the date,\nthey had no problem producing the correct answer. | когда врачи спросили пациента с деменцией о дате,\nтот без труда дал правильный ответ.
+ E: But when asked the year, the patient said "1952."\nTheir mind was stuck decades in the past.
+ O: но когда его спросили о годе, пациент ответил: "1952".\nего разум застрял в прошлом на десятилетия.
+ N: но на вопрос о годе пациент ответил: "1952".\nего сознание застряло на десятки лет в прошлом.
+ W: «его разум застрял в прошлом на десятилетия» — дословно
+ +1 You see, dementia not only inhibits new memories,\nbut jumbles the ones you already have as well. | видишь ли, деменция не только мешает новым воспоминаниям,\nно и путает уже имеющиеся.

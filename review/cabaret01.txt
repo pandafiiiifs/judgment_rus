@@ -1,0 +1,212 @@
+dress.bin|dress_01:name|платье ампир
+dress.bin|dress_01:explanation|элегантное платье свободно спускается от груди до самых ног и подчёркивает женственность.
+dress.bin|dress_02:name|костюм
+dress.bin|dress_02:explanation|соблазнительный костюм с короткой юбкой. некоторые аксессуары с ним не отображаются.
+dress.bin|dress_03:name|короткие рукава
+dress.bin|dress_03:explanation|это платье выделяется крупным украшением на груди.
+dress.bin|dress_04:name|мини без бретелей
+dress.bin|dress_04:explanation|соблазнительное платье с короткой юбкой и открытой грудью.
+dress.bin|dress_05:name|узкое платье
+dress.bin|dress_05:explanation|изящное платье с вытянутым силуэтом. придаёт спокойный и зрелый вид.
+dress.bin|dress_06:name|коктейльное платье
+dress.bin|dress_06:explanation|полуофициальное платье, которое подойдёт и для непринуждённой встречи. отличный выбор для вечеринки.
+dress.bin|dress_07:name|платье-русалка
+dress.bin|dress_07:explanation|необычное платье с подолом, похожим на хвост русалки.
+dress.bin|dress_08:name|одно открытое плечо
+dress.bin|dress_08:explanation|открытое плечо придаёт образу соблазнительность.
+dress.bin|dress_09:name|открытый лиф
+dress.bin|dress_09:explanation|классическое платье с открытым лифом подчёркивает фигуру.
+dress.bin|dress_10:name|платье с мини-юбкой
+dress.bin|dress_10:explanation|очень откровенное платье на тонких бретелях.
+dress.bin|dress_11:name|милое платье
+dress.bin|dress_11:explanation|полупрозрачное кружево подчёркивает женственность.
+dress.bin|dress_12:name|открытый лиф с поясом
+dress.bin|dress_12:explanation|простой фасон, который подчёркивает зрелую женственность.
+dress.bin|dress_13:name|длинное с лямкой
+dress.bin|dress_13:explanation|элегантное платье придаёт образу сдержанность и шик.
+dress.bin|dress_14:name|ципао
+dress.bin|dress_14:explanation|экзотическое и притягательное платье.
+dress.bin|dress_15:name|костюм с подплечниками
+dress.bin|dress_15:explanation|костюм, модный в конце прошлого века. у него весьма... своеобразный вид.
+dress.bin|dress_16:name|облегающее
+dress.bin|dress_16:explanation|узкое платье повторяет изгибы тела. от открытого декольте трудно отвести взгляд.
+dress.bin|dress_17:name|платье по фигуре
+dress.bin|dress_17:explanation|лаконичное платье подчёркивает силуэт без лишних деталей.
+dress.bin|dress_18:name|костюм идола
+dress.bin|dress_18:explanation|сценический наряд, который хоть раз мечтала надеть каждая девушка.
+dress.bin|dress_19:name|длинная униформа
+dress.bin|dress_19:explanation|старомодная униформа с длинной юбкой.
+dress.bin|dress_20:name|легенда
+dress.bin|dress_20:explanation|говорят, это платье носила легендарная хостес из осаки. в нём есть что-то восхитительное, хотя трудно сказать что именно.
+dress.bin|dress_26:name|юката
+dress.bin|dress_26:explanation|традиционный японский наряд для праздников.
+dress.bin|dress_27:name|бикини
+dress.bin|dress_27:explanation|наряд для особых мероприятий. внимание вам обеспечено.
+dress.bin|dress_28:name|наряд горничной
+dress.bin|dress_28:explanation|наряд для особых мероприятий. ошибку всегда можно исправить, наклонившись и прибрав за собой.
+dress.bin|dress_29:name|спортивная форма
+dress.bin|dress_29:explanation|наряд для особых мероприятий. легендарная форма, которую ради блага человечества пора вернуть в моду.
+dress.bin|dress_30:name|школьная форма
+dress.bin|dress_30:explanation|наряд для школьных мероприятий. воплощение милой формы. не волнуйтесь, все девушки совершеннолетние.
+dress.bin|dress_31:name|обычный
+dress.bin|dress_31:explanation|повседневная одежда саори. неприметная, зато удобная.
+hair_style.bin|style_01:name|растрёпанная
+hair_style.bin|style_01:explanation|причёска для скромниц, которые хотят скрыть лицо. возможно, вас удивит, кто прячется за очками.
+hair_style.bin|style_02:name|плетёное каре
+hair_style.bin|style_02:explanation|популярная причёска, сочетающая аккуратное каре с плетением.
+hair_style.bin|style_03:name|низкий хвост
+hair_style.bin|style_03:explanation|простая причёска подчёркивает красоту зрелой женщины. лёгкие волны выделяют профиль.
+hair_style.bin|style_04:name|мягкий «волк»
+hair_style.bin|style_04:explanation|волосы средней длины с коротко подстриженным затылком. мягкий образ нравится парням.
+hair_style.bin|style_05:name|классические прямые волосы
+hair_style.bin|style_05:explanation|образцовый женский выбор! чистый и элегантный стиль, который никогда не выйдет из моды.
+hair_style.bin|style_06:name|два хвоста
+hair_style.bin|style_06:explanation|хвосты завязаны на уровне ушей. это не только мило, но и придаёт образу утончённость.
+hair_style.bin|style_07:name|пышная
+hair_style.bin|style_07:explanation|на первый взгляд причёска кажется тяжёлой, но локоны смягчают образ. милый, естественный и популярный стиль.
+hair_style.bin|style_08:name|уложенные локоны
+hair_style.bin|style_08:explanation|классическая укладка, подчёркивающая красоту девушки.
+hair_style.bin|style_09:name|для хостес
+hair_style.bin|style_09:explanation|роскошная и элегантная причёска, особенно популярная среди хостес.
+hair_style.bin|style_10:name|короткая
+hair_style.bin|style_10:explanation|свежая и популярная стрижка создаёт дружелюбный образ.
+hair_style.bin|style_11:name|средняя
+hair_style.bin|style_11:explanation|любимая многими причёска помогает выглядеть как милая соседка.
+hair_style.bin|style_12:name|два высоких хвоста
+hair_style.bin|style_12:explanation|невинный образ, который некоторым особенно нравится.
+hair_style.bin|style_13:name|конский хвост
+hair_style.bin|style_13:explanation|вневременной стиль. может напомнить посетителям школьную любовь.
+hair_style.bin|style_14:name|длинные прямые
+hair_style.bin|style_14:explanation|классическая причёска, воплощающая женственность и красоту.
+hair_style.bin|style_15:name|локоны принцессы
+hair_style.bin|style_15:explanation|зрелый образ, который нравится и молодым девушкам.
+hair_style.bin|style_16:name|косы
+hair_style.bin|style_16:explanation|традиционная причёска с невинным видом. словно первая любовь вернулась.
+hair_style.bin|style_17:name|стрижка идола
+hair_style.bin|style_17:explanation|причёска известной певицы. многие школьницы пытаются ей подражать.
+hair_style.bin|style_18:name|модные длинные
+hair_style.bin|style_18:explanation|причёска с характерной чёлкой, которая была на пике моды в восьмидесятых.
+hair_style.bin|style_19:name|два пучка
+hair_style.bin|style_19:explanation|милая причёска с ярким силуэтом.
+hair_style.bin|style_20:name|тиара
+hair_style.bin|style_20:explanation|современный взгляд на старую классику.
+hair_style.bin|style_21:name|полусобранная
+hair_style.bin|style_21:explanation|просто, но изысканно.
+hair_style.bin|style_22:name|вверх
+hair_style.bin|style_22:explanation|милая и женственная укладка, популярная у молодых девушек.
+hair_style.bin|style_23:name|набок
+hair_style.bin|style_23:explanation|подчёркивает женственность. элегантность с ноткой игривости.
+accessory_bracelet.bin|bracelet_01:name|ониксовый браслет
+accessory_bracelet.bin|bracelet_01:explanation|стильный браслет с ярким украшением из оникса.
+accessory_bracelet.bin|bracelet_02:name|золотой браслет
+accessory_bracelet.bin|bracelet_02:explanation|блестящий браслет отлично сочетается с эффектными нарядами.
+accessory_bracelet.bin|bracelet_03:name|жемчужный браслет
+accessory_bracelet.bin|bracelet_03:explanation|браслет, придающий образу зрелость.
+accessory_bracelet.bin|bracelet_04:name|цветочный браслет
+accessory_bracelet.bin|bracelet_04:explanation|легендарный браслет с уникальным цветочным узором.
+accessory_bracelet.bin|bracelet_05:name|простой
+accessory_bracelet.bin|bracelet_05:explanation|приятный на вид браслет на каждый день.
+accessory_bracelet.bin|bracelet_06:name|кожаный браслет
+accessory_bracelet.bin|bracelet_06:explanation|кожаный браслет придаёт образу уверенности.
+accessory_earrings.bin|earrings_01:name|круги
+accessory_earrings.bin|earrings_01:explanation|любимый многими классический дизайн подойдёт к любому наряду.
+accessory_earrings.bin|earrings_02:name|крупные кольца
+accessory_earrings.bin|earrings_02:explanation|броские серьги-кольца были на пике моды в конце восьмидесятых.
+accessory_earrings.bin|earrings_03:name|сердечки
+accessory_earrings.bin|earrings_03:explanation|классические серьги дополняют милый образ.
+accessory_earrings.bin|earrings_04:name|кресты
+accessory_earrings.bin|earrings_04:explanation|золотые серьги для выразительного образа.
+accessory_earrings.bin|earrings_05:name|жемчуг
+accessory_earrings.bin|earrings_05:explanation|простые, но роскошные серьги из отборного жемчуга.
+accessory_earrings.bin|earrings_06:name|подвижные сердца
+accessory_earrings.bin|earrings_06:explanation|новая модель с украшением в форме сердца.
+accessory_earrings.bin|earrings_07:name|звёзды
+accessory_earrings.bin|earrings_07:explanation|элегантные серьги помогут сиять, как звезда.
+accessory_glasses.bin|glasses_01:name|очки в оправе
+accessory_glasses.bin|glasses_01:explanation|обычные очки для интеллектуального образа.
+accessory_glasses.bin|glasses_02:name|очки без оправы
+accessory_glasses.bin|glasses_02:explanation|классическая модель придаёт лицу открытость.
+accessory_glasses.bin|glasses_03:name|импортные солнечные очки
+accessory_glasses.bin|glasses_03:explanation|такие импортные очки носит иностранная знаменитость. и вы сможете стать звездой!
+accessory_glasses.bin|glasses_04:name|круглые очки
+accessory_glasses.bin|glasses_04:explanation|толстые линзы обеспечивают отличное зрение. для любительниц учиться.
+accessory_glasses.bin|glasses_05:name|обычные очки
+accessory_glasses.bin|glasses_05:explanation|очки, которые саори носит каждый день. они ей нравятся.
+accessory_hair.bin|hair_01:name|тиара
+accessory_hair.bin|hair_01:explanation|элегантность, достойная принцессы.
+accessory_hair.bin|hair_02:name|ободок
+accessory_hair.bin|hair_02:explanation|этот популярный ободок гарантирует, что образ будет милым!
+accessory_hair.bin|hair_03:name|кроличьи ушки
+accessory_hair.bin|hair_03:explanation|соблазнительный аксессуар для гостей казино.
+accessory_hair.bin|hair_04:name|корсаж
+accessory_hair.bin|hair_04:explanation|классическое украшение с изящным цветком.
+accessory_hair.bin|hair_05:name|чепчик
+accessory_hair.bin|hair_05:explanation|такой головной убор носят горничные.
+accessory_nail.bin|nail_01:name|красный
+accessory_nail.bin|nail_01:explanation|страстный красный цвет выглядит соблазнительно.
+accessory_nail.bin|nail_02:name|розовый
+accessory_nail.bin|nail_02:explanation|розовый лак идеально завершает милый образ.
+accessory_nail.bin|nail_03:name|чёрный
+accessory_nail.bin|nail_03:explanation|чёрные ногти придают образу холодную утончённость.
+accessory_nail.bin|nail_04:name|радуга
+accessory_nail.bin|nail_04:explanation|яркий необычный маникюр обязательно привлечёт внимание.
+accessory_nail.bin|nail_05:name|блёстки
+accessory_nail.bin|nail_05:explanation|сверкающий маникюр нравится мужчинам во всём мире. сейчас он особенно популярен.
+accessory_necklace.bin|necklace_01:name|изящное
+accessory_necklace.bin|necklace_01:explanation|элегантное ожерелье придаёт образу утончённость.
+accessory_necklace.bin|necklace_02:name|цепочка
+accessory_necklace.bin|necklace_02:explanation|золотая цепочка подчёркивает соблазнительность.
+accessory_necklace.bin|necklace_03:name|тройное ожерелье
+accessory_necklace.bin|necklace_03:explanation|простое ожерелье, которое подойдёт к любому наряду.
+accessory_necklace.bin|necklace_04:name|блеск
+accessory_necklace.bin|necklace_04:explanation|популярное простое ожерелье делает образ милее.
+accessory_necklace.bin|necklace_05:name|жемчуг
+accessory_necklace.bin|necklace_05:explanation|искусные мастера отобрали для него лучший жемчуг.
+accessory_necklace.bin|necklace_06:name|оникс
+accessory_necklace.bin|necklace_06:explanation|необычный цвет и блеск сразу привлекают внимание.
+accessory_perfume.bin|perfume_01:name|бель
+accessory_perfume.bin|perfume_01:explanation|популярные духи поднимают настроение.
+accessory_perfume.bin|perfume_02:name|миньон
+accessory_perfume.bin|perfume_02:explanation|яркий аромат помогает сохранять спокойствие в любой ситуации.
+accessory_ring.bin|ring_01:name|кольцо с сердцем
+accessory_ring.bin|ring_01:explanation|классическое кольцо подчёркивает женственность.
+accessory_ring.bin|ring_02:name|изящное кольцо
+accessory_ring.bin|ring_02:explanation|утончённое кольцо с сияющим камнем.
+accessory_ring.bin|ring_03:name|цветочное кольцо
+accessory_ring.bin|ring_03:explanation|милое кольцо с узором, вдохновлённым цветами.
+accessory_watches.bin|watches_04:name|простые часы
+accessory_watches.bin|watches_04:explanation|простые милые часы делают образ естественным.
+accessory_watches.bin|watches_05:name|роскошные часы
+accessory_watches.bin|watches_05:explanation|роскошные золотые часы обязательно привлекут внимание.
+accessory_watches.bin|watches_06:name|дизайнерские часы
+accessory_watches.bin|watches_06:explanation|часы известного дизайнера. обратите внимание на бриллианты и тонкую работу.
+makeup_cheek.bin|cheek_01:name|вкл.
+makeup_color_contact.bin|color_contacts_01:name|показать
+makeup_color_contact.bin|color_contacts_01:explanation|сменить цвет контактных линз.
+makeup_eyebrows.bin|eyebrows_01:name|обычные
+makeup_eyebrows.bin|eyebrows_01:explanation|брови по умолчанию.
+makeup_eyebrows.bin|eyebrows_02:name|ровные
+makeup_eyebrows.bin|eyebrows_02:explanation|удачное сочетание ширины и формы.
+makeup_eyebrows.bin|eyebrows_03:name|тонкие
+makeup_eyebrows.bin|eyebrows_03:explanation|тонкие брови с чётким изгибом.
+makeup_eyebrows.bin|eyebrows_04:name|густые
+makeup_eyebrows.bin|eyebrows_04:explanation|слегка густые брови смягчают образ.
+makeup_eyelashes.bin|eyelashes_01:name|обычные
+makeup_eyelashes.bin|eyelashes_01:explanation|ресницы по умолчанию.
+makeup_eyelashes.bin|eyelashes_02:name|раскрытые
+makeup_eyelashes.bin|eyelashes_02:explanation|глаза кажутся больше.
+makeup_eyelashes.bin|eyelashes_03:name|выразительные
+makeup_eyelashes.bin|eyelashes_03:explanation|подчёркивают форму глаз.
+makeup_eyeline.bin|eyeline_01:name|обычная
+makeup_eyeline.bin|eyeline_01:explanation|подводка по умолчанию.
+makeup_eyeline.bin|eyeline_02:name|чёткая
+makeup_eyeline.bin|eyeline_02:explanation|подводка сверху и снизу выделяет форму глаз.
+makeup_eyeline.bin|eyeline_03:name|кошачьи глаза
+makeup_eyeline.bin|eyeline_03:explanation|мурчательная подводка для глаз.
+makeup_eyeline.bin|eyeline_04:name|опущенные
+makeup_eyeline.bin|eyeline_04:explanation|подчёркивает нижнее веко.
+makeup_eyeline.bin|eyeline_05:name|акцент
+makeup_eyeline.bin|eyeline_05:explanation|выделяет уголки глаз.
+makeup_eyeshadow.bin|eyeshadow_01:name|вкл.
+makeup_lip.bin|lip_01:name|вкл.
+makeup_lip.bin|lip_01:explanation|сменить цвет губ.

@@ -1,0 +1,162 @@
+## speech_list_judge_main_c04
+1 r172#6 [калька; калька]
+ -1 Come on. | пойдемте.
+ E: Take it outside if you're going to fight.\nI'd feel bad if Hoshino-kun had to clean up your mess.
+ O: выйдите на улицу, если собираетесь драться.\nмне будет жаль, если хошино-куну придется убирать ваш беспорядок.
+ N: выйдите на улицу, если собираетесь драться.\nне хочу, чтобы хошино-куну пришлось за вами убирать.
+ W: «I'd feel bad if» → не «мне будет жаль, если»
+ +1 What's going on?\nShintani-sensei sounds serious... | что происходит?\nу шинтани-сенсея такой серьёзный голос...
+2 r173#6 [калька; калька]
+ -1 Take it outside if you're going to fight.\nI'd feel bad if Hoshino-kun had to clean up your mess. | выйдите на улицу, если собираетесь драться.\nне хочу, чтобы хошино-куну пришлось за вами убирать.
+ E: What's going on?\nShintani-sensei sounds serious...
+ O: что происходит?\nшинтани-сенсей говорит серьезно...
+ N: что происходит?\nу шинтани-сенсея такой серьёзный голос...
+ W: «sounds serious» → не «говорит серьезно»
+ +1 Hey, you boys play nice, okay?\nBusiness hasn't been booming like this for years. | эй, ребята, ведите себя хорошо, ладно?\nбизнес так не процветал уже много лет.
+3 r175#6 [калька; калька]
+ -1 Hey, you boys play nice, okay?\nBusiness hasn't been booming like this for years. | эй, ребята, ведите себя хорошо, ладно?\nбизнес так не процветал уже много лет.
+ E: Sounds like Hamura's not too happy.\nSpecifically with you.
+ O: похоже, хамура не очень доволен.\nв частности тобой.
+ N: похоже, хамура не очень доволен.\nи именно тобой.
+ W: «specifically with you» → не «в частности тобой»
+ +1 Hm? | хм?
+4 r182#4 [смысл; смысл]
+ -1 You heard me. I was the lawyer.\nMy victory. | ты меня слышал. я был адвокатом.\nмоя победа.
+ E: And thanks to that,\nwork's been just flooding in.
+ O: и благодаря этому,\nработа просто валится из рук.
+ N: и благодаря этому\nработы теперь хоть отбавляй.
+ W: «work's been flooding in» — работы много; «валится из рук» значит обратное
+ +1 It's over, Yagami.\nLet it die. | все кончено, ягами.\nоставь это.
+5 r182#6 [смысл; смысл]
+ -1 You heard me.\nI was the lawyer who won that case. | ты меня слышал.\nя был адвокатом, который выиграл это дело.
+ E: And thanks to that,\nwork's been just flooding in.
+ O: и благодаря этому,\nработа просто валится из рук.
+ N: и благодаря этому\nработы теперь хоть отбавляй.
+ W: «work's been flooding in» — работы много; «валится из рук» значит обратное
+ +1 It's over, so just let it die. | все кончено, так что просто оставь\nэто.
+6 r185#6 [калька; калька]
+ -1 Your work might be over in the courtroom,\nbut the murderer is still out there. | твоя работа в суде, может, и закончилась,\nно убийца все еще на свободе.
+ E: Hmph. And <font_kind=yakuza_italic>you're</font_kind> gonna catch this "Mole"?
+ O: хмпф. и ты собираешься поймать этого \n "крота"?
+ N: хмпф. и это ты-то собираешься поймать\nэтого "крота"?
+ W: выделенное «you're» не передано
+ +1 Time to back the fuck off!\nYou playing detective helps nobody! | пора отвалить!\nтвои игры в детектива никому не помогают!
+7 r187#4 [калька; калька]
+ -1 This "Mole" you're dying to catch? | этот "крот", которого ты так хочешь\nпоймать?
+ E: Well fuck right off! Your little detective\ngame has done enough damage!
+ O: да пошёл ты! твоя маленькая детективная\nигра уже натворила достаточно бед!
+ N: да пошёл ты! твои игры в детектива\nуже натворили достаточно бед!
+ W: «your little detective game» → не «твоя маленькая детективная игра»
+ +1 Why don't you just leave this alone!?\nHuh!? | да оставь ты это дело в покое!\nа!?
+8 r188#4 [калька; калька]
+ -1 Well fuck right off! Your little detective\ngame has done enough damage! | да пошёл ты! твои игры в детектива\nуже натворили достаточно бед!
+ E: Why don't you just leave this alone!?\nHuh!?
+ O: почему бы тебе просто не оставить это дело!?\nа!?
+ N: да оставь ты это дело в покое!\nа!?
+ W: «why don't you just leave this alone» → не «почему бы тебе просто не оставить»
+ +1 Hamura knows who the murderer is.\nHe hid it from us the whole trial. | хамура знает, кто убийца.\nон скрывал это от нас весь процесс.
+9 r188#6 [калька; калька]
+ -1 Time to back the fuck off!\nYou playing detective helps nobody! | пора отвалить!\nтвои игры в детектива никому не помогают!
+ E: Why won't you just leave this alone?\nHuh!?
+ O: почему ты просто не оставишь это дело!?\nа!?
+ N: почему ты никак не оставишь это дело в покое!?\nа!?
+ W: то же, вариант #6
+ +1 This whole time, Hamura's known the real murderer.\nHe hid it from us the whole trial. | всё это время хамура знал настоящего убийцу.\nон скрывал это от нас весь процесс.
+10 r190#4 [калька; калька]
+ -1 Hamura knows who the murderer is.\nHe hid it from us the whole trial. | хамура знает, кто убийца.\nон скрывал это от нас весь процесс.
+ E: And that "innocent" verdict\nmade fools of us all.
+ O: и этот "оправдательный" приговор\nсделал дураками нас всех.
+ N: и этот "оправдательный" приговор\nвыставил нас всех дураками.
+ W: «made fools of us all» → не «сделал дураками нас всех»
+ +1 Maybe you're okay with that,\nbut I'm not about to give this up. | может, тебя это устраивает,\nно я не собираюсь сдаваться.
+11 r190#6 [калька; калька]
+ -1 This whole time, Hamura's known the real murderer.\nHe hid it from us the whole trial. | всё это время хамура знал настоящего убийцу.\nон скрывал это от нас весь процесс.
+ E: He made fools of us\nwith that verdict.
+ O: он сделал из нас дураков\nэтим приговором.
+ N: он выставил нас дураками\nэтим приговором.
+ W: то же, вариант #6
+ +1 Maybe that doesn't bother you...\nbut I'm not about to give this up. | может, тебя это не беспокоит...\nно я не собираюсь сдаваться.
+12 r192#6 [калька; калька]
+ -1 Maybe that doesn't bother you...\nbut I'm not about to give this up. | может, тебя это не беспокоит...\nно я не собираюсь сдаваться.
+ E: Hah! You can certainly talk a big game,\nbut all you're doing is running from him.
+ O: ха! ты, конечно, можешь болтать,\nно всё, что ты делаешь, это бегаешь от него.
+ N: ха! ты, конечно, мастер громких слов,\nно всё, что ты делаешь, — это бегаешь от него.
+ W: «talk a big game» → не «ты, конечно, можешь болтать»
+ +1 Last I heard,\nHamura's the one in hiding. | насколько я знаю,\nхамура сейчас скрывается.
+13 r193#4 [калька; калька]
+ -1 Hah! You talk big, but you're just a mouse,\nand Hamura's a hungry fucking cat. | ха! ты много говоришь, но ты всего лишь мышь,\nа хамура — голодный чёртов кот.
+ E: Funny, he's the one in hiding.
+ O: забавно, это он скрывается.
+ N: забавно, но скрывается-то как раз он.
+ W: «funny, he's the one in hiding» → не «забавно, это он скрывается»
+ +1 The Kyorei are gunning for him.\nThat's what the shooting was about. | кёрей охотятся за ним.\nвот из-за чего была стрельба.
+14 r196#4 [грамматика; ты/вы, род, склонение]
+ -1 The Kyorei are gunning for him.\nThat's what the shooting was about. | кёрей охотятся за ним.\nвот из-за чего была стрельба.
+ E: You know, Shintani-sensei has been talking\nto Hamura-san quite often lately.
+ O: знаешь, шинтани-сенсей довольно часто\nразговаривал с хамурой-сан в последнее время.
+ N: знаешь, шинтани-сенсей в последнее время\nдовольно часто разговаривал с хамурой-саном.
+ W: «хамурой-сан» — не склонено
+ +1 About what exactly? | о чём именно?
+15 r196#6 [грамматика; ты/вы, род, склонение]
+ -1 The Kyorei are gunning for him.\nThat's what the shooting was about. | кёрей охотятся за ним.\nвот из-за чего была стрельба.
+ E: You know, Shintani-sensei has been talking\nto Hamura-san quite often lately.
+ O: знаешь, шинтани-сенсей довольно часто\nразговаривал с хамурой-сан в последнее время.
+ N: знаешь, шинтани-сенсей в последнее время\nдовольно часто разговаривал с хамурой-саном.
+ W: «хамурой-сан» — не склонено
+ +1 About what? | о чём?
+16 r203#4 [калька; калька]
+ -1 You think Shintani-sensei knows something\nabout the Mole that he's keeping from us? | думаешь, шинтани-сенсей знает о кроте\nчто-то, что скрывает от нас?
+ E: Nah, probably not.\nHe'd never shut up about it if he did.
+ O: неа, наверное, нет.\nон бы никогда не молчал об этом, если бы знал.
+ N: неа, наверное, нет.\nесли бы знал, все уши бы нам прожужжал.
+ W: «he'd never shut up about it» → не «он бы никогда не молчал об этом»
+ +1 Hello? | алло?
+17 r207#4 [калька; калька]
+ -1 Looking into the shooting? | расследуешь стрельбу?
+ E: Yup. Place is absolutely swarming with cops.\nKuroiwa's runnin' the investigation.
+ O: ага. место просто кишит копами.\nкуроива руководит расследованием.
+ N: ага. тут всё кишит копами.\nкуроива руководит расследованием.
+ W: «place is swarming» → не «место просто кишит»
+ +1 Kuroiwa, Kuroiwa...\nYou mean Ayabe's boss? | куроива, куроива...\nначальник аябе, что ли?
+18 r208#4 [калька; калька]
+ -1 Yup. Place is absolutely swarming with cops.\nKuroiwa's runnin' the investigation. | ага. тут всё кишит копами.\nкуроива руководит расследованием.
+ E: Kuroiwa, Kuroiwa...\nYou mean Ayabe's boss?
+ O: куроива, куроива...\nты имеешь в виду начальника аябе?
+ N: куроива, куроива...\nначальник аябе, что ли?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 That's him.\nSpeaking of, Ayabe's here too. | он самый.\nкстати, аябе тоже здесь.
+19 r208#6 [калька; калька]
+ -1 Yup. The place is like a big, blue swarm.\nKuroiwa's runnin' the investigation. | ага. тут как в большом синем улье.\nкуроива руководит расследованием.
+ E: Kuroiwa...?\nOh yeah, you mean Ayabe's boss?
+ O: куроива...?\nа, точно, ты имеешь в виду начальника аябе?
+ N: куроива...?\nа, точно, начальник аябе?
+ W: то же, вариант #6
+ +1 That's him.\nAyabe's actually here too. | он самый.\nаябе тоже здесь.
+20 r213#4 [калька; калька]
+ -1 I was actually thinking\nI'd invite him over to Tender. | я как раз думал\nпригласить его в "тендер".
+ E: Try and get my hands on that\njuicy police info, y'know?
+ O: попробовать добыть эту\nсочную полицейскую информацию, понимаешь?
+ N: чтобы разжиться свежими\nсведениями из полиции, понимаешь?
+ W: «juicy police info» → не «сочную полицейскую информацию»; продолжение предыдущей реплики
+ +1 You mind coming along? | не хочешь пойти со мной?
+21 r216#4 [калька; калька]
+ -1 Not at all.\nSee you over there. | конечно.\nувидимся там.
+ E: You must be making a killing with the state this\ncity's in. Ain't that right, Ayabe?
+ O: должно быть, ты гребёшь деньги лопатой в таком\nсостоянии города. не так ли, аябе?
+ N: при том, что сейчас творится в городе, ты, должно быть,\nгребёшь деньги лопатой. а, аябе?
+ W: «with the state this city's in» → не «в таком состоянии города»
+ +1 And it's all thanks to you. | и всё благодаря тебе.
+22 r221#4 [калька; калька]
+ -1 But hey, I thought you got Higashi\nfor all your Matsugane needs now. | но, послушай, я думал, у тебя теперь есть хигаши\nдля всех твоих дел с мацугане.
+ E: ...Word travels fast.\nWho told you that?
+ O: ...слухи быстро распространяются.\nкто тебе это сказал?
+ N: ...быстро же слухи расходятся.\nкто тебе это сказал?
+ W: «word travels fast» → не «слухи быстро распространяются»
+ +1 Kaito, just now. | кайто, только что.
+23 r221#6 [калька; калька]
+ -1 But hey, I thought you had Higashi\nfor all your Matsugane needs now. | но, послушай, я думал, у тебя есть хигаши\nдля всех твоих дел с мацугане.
+ E: ...Word travels fast.\nWho told you that?
+ O: ...слухи быстро распространяются.\nкто тебе это сказал?
+ N: ...быстро же слухи расходятся.\nкто тебе это сказал?
+ W: «word travels fast» → не «слухи быстро распространяются»
+ +1 That'd be... Kaito, just now. | это был... кайто, только что.

@@ -1,0 +1,190 @@
+## speech_list_judge_main_c13
+1 r73#6 [калька; калька]
+ -1 I was worried. Wondered if maybe I <font_kind=yakuza_italic>was</font_kind> responsible\nfor her death. | я боялся. думал, что, может, это я\nвиноват в её смерти.
+ E: It was killing me. I just couldn't\nbring myself to face that.
+ O: это убивало меня. я просто не мог\nзаставить себя встретиться с этим.
+ N: это убивало меня. я просто не мог\nзаставить себя посмотреть правде в глаза.
+ W: то же
+ +1 Tak... | так...
+2 r79#4 [калька; калька]
+ -1 The real reason you came to me is because,\ndeep down, you wanted to know the truth. | на самом деле ты пришёл ко мне потому, что\nв глубине души хотел знать правду.
+ E: That sound about right?
+ O: похоже на правду?
+ N: я прав?
+ W: «that sound about right» → не «похоже на правду?»
+ +1 If that's still true...\nWe have our work cut out for us. | если это всё ещё так...\nу нас полно работы.
+3 r79#6 [калька; калька]
+ -1 I think I know the real reason you came to me.\nDeep down in your heart, you wanted to know the truth. | думаю, я знаю, зачем ты на самом деле пришёл ко мне.\nв глубине души ты хотел знать правду.
+ E: That sound about right?
+ O: похоже на правду?
+ N: я прав?
+ W: «that sound about right» → не «похоже на правду?»
+ +1 If that's still true...\nwe've got our work cut out for us. | если это всё ещё так...\nу нас полно работы.
+4 r82#4 [калька; калька]
+ -1 If that's still true...\nWe have our work cut out for us. | если это всё ещё так...\nу нас полно работы.
+ E: We're gonna chase the truth as far\nas we can. Even if it's in vain.
+ O: мы будем преследовать правду так далеко,\nкак сможем. даже если это напрасно.
+ N: мы будем докапываться до правды,\nсколько сможем. даже если всё напрасно.
+ W: «преследовать правду» — дословно
+ +1 Yeah but...\nAll our paths are blocked. | да, но...\nвсе наши пути заблокированы.
+5 r82#6 [калька; калька]
+ -1 If that's still true...\nwe've got our work cut out for us. | если это всё ещё так...\nу нас полно работы.
+ E: No matter what they throw at us,\nin vain or not, we're gonna chase the truth.
+ O: что бы они ни бросили нам навстречу,\nнапрасно или нет, мы будем преследовать правду.
+ N: что бы они ни выкинули,\nнапрасно или нет, мы будем докапываться до правды.
+ W: то же
+ +1 But all our paths are blocked... | но все наши пути заблокированы...
+6 r84#4 [смысл; смысл]
+ -1 Yeah but...\nAll our paths are blocked. | да, но...\nвсе наши пути заблокированы.
+ E: Who the hell cares?\nWe'll blaze our own path then.
+ O: какого чёрта?\nтогда мы проложим свой собственный путь.
+ N: да плевать!\nзначит, проложим свой собственный путь.
+ W: «who the hell cares?» — «плевать», а не «какого чёрта?»
+ +1 Right, Tak? | верно, так?
+7 r84#6 [смысл; смысл]
+ -1 But all our paths are blocked... | но все наши пути заблокированы...
+ E: Who the hell cares?\nWe'll cut our own path.
+ O: какого чёрта?\nмы проложим свой собственный путь.
+ N: да плевать!\nмы проложим свой собственный путь.
+ W: то же
+ +1 Right, Tak? | верно, так?
+8 r89#6 [калька; калька]
+ -1 It's Mafuyu. | это мафую.
+ E: What's up?
+ O: что случилось?
+ N: как жизнь?
+ W: приветствие «what's up?» → не «что случилось?» (тот же текст и оригинал, что у speech_list_judge_main_c03:table/#166:#4)
+ +1 I need to speak with you\nabout Morita. | мне нужно поговорить с тобой\nо морите.
+9 r90#4 [грамматика; ты/вы, род, склонение]
+ -1 What's up, Mafuyu? | что случилось, мафую?
+ E: I need to speak with you about Morita.
+ O: мне нужно поговорить с вами о \n морите.
+ N: мне нужно поговорить с тобой\nо морите.
+ W: мафую говорит ягами «ты»
+ +1 Wait, you're still here in town? | подожди, ты всё ещё здесь, в\nгороде?
+10 r116#4 [калька; калька]
+ -1 The thing is... Morita is the reason\nI decided to become a prosecutor. | дело в том... что морита — причина,\nпо которой я решила стать прокурором.
+ E: When my mother was killed in a hit-and-run,\nhe was there to give me courage. Show me a way forward.
+ O: когда мою маму насмерть сбила машина,\nон дал мне мужество. показал путь вперёд.
+ N: когда мою маму насмерть сбила машина,\nон поддержал меня. показал, как жить дальше.
+ W: «дал мне мужество. показал путь вперёд» — дословно
+ +1 <color=ｍonologue>(Right, Morita was Mafuyu's first love...)</color> | <color=ｍonologue>(верно, морита был первой любовью мафую...)</color>
+11 r116#6 [калька; калька]
+ -1 The thing is... he's the reason\nI decided to become a prosecutor. | дело в том... что он — причина,\nпо которой я решила стать прокурором.
+ E: When my mom was killed in a hit-and-run,\nhe was there to give me courage. Show me a way forward.
+ O: когда мою маму насмерть сбила машина,\nон дал мне мужество. показал путь вперёд.
+ N: когда мою маму насмерть сбила машина,\nон поддержал меня. показал, как жить дальше.
+ W: «дал мне мужество. показал путь вперёд» — дословно
+ +1 <color=ｍonologue>(Right, Morita was Mafuyu's first love...)</color> | <color=ｍonologue>(верно, морита был первой любовью мафую...)</color>
+12 r127#4 [калька; калька]
+ -1 However, I just spoke to a former police\ndetective who handled that case. | однако я только что говорила с бывшим\nдетективом полиции, который вёл то дело.
+ E: I'm about to get\nthe case file from him.
+ O: я собираюсь получить\nу него материалы дела.
+ N: сейчас я должна забрать\nу него материалы дела.
+ W: «I'm about to get» → не «я собираюсь получить»
+ +1 Where? | где?
+13 r127#6 [калька; калька]
+ -1 However... I just spoke to a former police detective.\nThe one who handled that case. | однако... я только что говорила с бывшим детективом полиции.\nтем, кто вёл то дело.
+ E: I'm about to get the case file from him.
+ O: я собираюсь получить у него материалы \n дела.
+ N: сейчас я должна забрать у него материалы\nдела.
+ W: то же
+ +1 Where? | где?
+14 r133#4 [калька; калька]
+ -1 Yes, at least, that was the plan.\nBut seeing what already happened to you... | да, по крайней мере, таков был план.\nно, увидев, что с тобой уже случилось...
+ E: You think a couple o' scratches are gonna\nslow me down? We'll do it! Right, Tak?
+ O: думаешь, пара царапин меня\nостановит? мы сделаем это! верно, так?
+ N: думаешь, пара царапин меня\nостановит? справимся! верно, так?
+ W: «we'll do it» → не «мы сделаем это»
+ +1 If you let us see the case file.\nWhat do you say to that? | если ты дашь нам взглянуть на материалы дела.\nчто скажешь?
+15 r133#6 [калька; калька]
+ -1 Yes. At least, that was the plan.\nBut seeing you like this... | да. по крайней мере, таков был план.\nно, видя тебя таким...
+ E: You think a couple scratches can slow me down?\nWe'll do it! Right, Tak?
+ O: думаешь, пара царапин меня остановит?\nмы сделаем это! верно, так?
+ N: думаешь, пара царапин меня остановит?\nсправимся! верно, так?
+ W: то же
+ +1 We'll help out, if we can get\na look at that case file. | мы поможем, если нам дадут\nвзглянуть на материалы дела.
+16 r136#4 [смысл; смысл]
+ -1 Of course. | конечно.
+ E: It's a deal then.\nWe'll be your escorts.
+ O: договорились.\nмы будем твоим эскортом.
+ N: договорились.\nмы тебя проводим.
+ W: «escorts» — проводить; «эскорт» в русском двусмыслен
+ +1 That's cold. Extorting the poor girl?\nGuess chivalry's dead, Mafuyu-chan. | жёстко. шантажируешь бедную девушку?\nпохоже, рыцари перевелись, мафую-тян.
+17 r136#6 [смысл; смысл]
+ -1 Of course. | конечно.
+ E: All right.\nThen you've got an escort.
+ O: ладно.\nтогда у тебя есть эскорт.
+ N: ладно.\nтогда мы тебя проводим.
+ W: то же
+ +1 Hey, come on. You're extorting her now?\nGuess chivalry's dead, Mafuyu-chan. | эй, ну ты что. теперь ты её шантажируешь?\nпохоже, рыцари перевелись, мафую-тян.
+18 r137#4 [калька; калька]
+ -1 It's a deal then.\nWe'll be your escorts. | договорились.\nмы тебя проводим.
+ E: That's cold. Extorting the poor girl?\nGuess chivalry's dead, Mafuyu-chan.
+ O: как холодно. шантажируешь бедную девушку?\nпохоже, рыцарство умерло, мафую-тян.
+ N: жёстко. шантажируешь бедную девушку?\nпохоже, рыцари перевелись, мафую-тян.
+ W: «that's cold» → не «как холодно»; «рыцарство умерло» — дословно
+ +1 Are you ready?\nThe detective is waiting for us. | ты готова?\nдетектив нас ждёт.
+19 r137#6 [калька; калька]
+ -1 All right.\nThen you've got an escort. | ладно.\nтогда мы тебя проводим.
+ E: Hey, come on. You're extorting her now?\nGuess chivalry's dead, Mafuyu-chan.
+ O: эй, ну хватит. ты сейчас её шантажируешь?\nпохоже, рыцарство умерло, мафую-тян.
+ N: эй, ну ты что. теперь ты её шантажируешь?\nпохоже, рыцари перевелись, мафую-тян.
+ W: то же
+ +1 Ready to escort me?\nThe detective is waiting for us. | готовы меня сопровождать?\nдетектив нас ждёт.
+20 r146#4 [калька; калька]
+ -1 Yup. Those aren't\n"let's chat over some coffee" faces. | ага. с такими лицами\nне зовут "поболтать за чашечкой кофе".
+ E: So what, are they gonna follow us\nthe whole way like that?
+ O: и что, они собираются следовать за нами\nвсю дорогу вот так?
+ N: и что, они так и будут\nтащиться за нами всю дорогу?
+ W: «собираются следовать за нами» — дословно
+ +1 What should we do? | что нам делать?
+21 r160#4 [калька; калька]
+ -1 Let me go! | отпустите меня!
+ E: Get him, Yagami-kun!
+ O: достань его, ягами-кун!
+ N: врежь ему, ягами-кун!
+ W: «get him» → не «достань его»
+ +1 On it! | уже!
+22 r160#6 [калька; калька]
+ -1 Let me go! | отпустите меня!
+ E: Get him, Yagami-kun!
+ O: достань его, ягами-кун!
+ N: врежь ему, ягами-кун!
+ W: «get him» → не «достань его»
+ +1 Got it! | понял!
+23 r162#4 [калька; калька]
+ -1 On it! | уже!
+ E: Good job, Yagami-kun!
+ O: хорошая работа, ягами-кун!
+ N: молодец, ягами-кун!
+ W: «good job» → не «хорошая работа»
+ +1 Thanks! | спасибо!
+24 r178#4 [калька; калька]
+ -1 Don't worry about me, Yagami-kun.\nI'm fine. | не беспокойся обо мне, ягами-кун.\nя в порядке.
+ E: That was close...
+ O: это было близко...
+ N: чуть не попались...
+ W: «that was close» → не «это было близко»
+ +1 That was close... | чуть не попались...
+25 r178#6 [калька; калька]
+ -1 Don't worry about me.\nI'm fine. | не беспокойся обо мне.\nя в порядке.
+ E: That was close...
+ O: это было близко...
+ N: чуть не попались...
+ W: «that was close» → не «это было близко»
+ +1 I'm not feeling so good... | я не очень хорошо себя чувствую...
+26 r179#4 [калька; калька]
+ -1 That was close... | чуть не попались...
+ E: That was close...
+ O: это было близко...
+ N: чуть не попались...
+ W: то же
+ +1 More of them? | их ещё больше?
+27 r207#4 [калька; калька]
+ -1 But why? | но почему?
+ E: A caretaker murder...
+ O: убийство при уходе...
+ N: убийство из-за ухода за больной...
+ W: «caretaker murder» → не «убийство при уходе»
+ +1 <color=ｍonologue>(His brother murdered his own mother?)</color> | <color=ｍonologue>(его брат убил свою собственную мать?)</color>

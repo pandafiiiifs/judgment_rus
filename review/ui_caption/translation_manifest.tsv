@@ -1,0 +1,81 @@
+entry	group	width	height	en	ru	line1	line2
+en/texture/bc_eb_ayashii_man.dds	battle_end	800	100	Suspicious Man	подозрительный человек	ПОДОЗРИТЕЛЬНЫЙ МУЖЧИНА	
+en/texture/bc_eb_bomber.dds	battle_end	800	100	Bomber	подрывник	ПОДРЫВНИК	
+en/texture/bc_eb_chinpira.dds	battle_end	800	100	Street Thugs	уличные головорезы	УЛИЧНЫЕ БАНДИТЫ	
+en/texture/bc_eb_chinpira_solo.dds	battle_end	800	100			УЛИЧНЫЙ БАНДИТ	
+en/texture/bc_eb_crow.dds	battle_end	800	100	Crow	ворона	ВОРОН	
+en/texture/bc_eb_debagame.dds	battle_end	800	100	Judge Creep 'n Peep	судья ползает и подглядывает	ПОДГЛЯДЫВАЮЩИЙ СУДЬЯ	
+en/texture/bc_eb_gamo.dds	battle_end	800	100	Tatsuya Gamo	тацуя гамо	ТАЦУЯ ГАМО	
+en/texture/bc_eb_garawaru_man.dds	battle_end	800	100	Rude Man	грубый человек	УГРОЖАЮЩИЙ МУЖЧИНА	
+en/texture/bc_eb_garawaru_men.dds	battle_end	800	100	Rude Men	грубые люди	УГРОЖАЮЩИЕ МУЖЧИНЫ	
+en/texture/bc_eb_honda.dds	battle_end	800	100	Keihin Gang Honda Crew	команда кэйхин ган хонда	БАНДА ХОНДЫ	
+en/texture/bc_eb_ishikawa.dds	battle_end	800	100	Shinzaburo Ishikawa	синдзабуро исикава	СИНДЗАБУРО ИСИКАВА	
+en/texture/bc_eb_kaito.dds	battle_end	800	100	Masaharu Kaito	масахару кайто	МАСАХАРУ КАЙТО	
+en/texture/bc_eb_kamuro_people.dds	battle_end	800	100	Citizens of Kamurocho	жители камурочо	МЕСТНЫЕ ЖИТЕЛИ	
+en/texture/bc_eb_kasai.dds	battle_end	800	100	Keihin Gang Kasai Crew	команда кэйхин ган касаи	БАНДА КАСАИ	
+en/texture/bc_eb_keihin_chinpira.dds	battle_end	800	100	Keihin Gang Thug	головорез из банды кэйхин	БАНДА КЭЙХИН	
+en/texture/bc_eb_koga.dds	battle_end	800	100	Keihin Gang Koga Crew	команда кэйхин ган кога	БАНДА КОГИ	
+en/texture/bc_eb_kyourei.dds	battle_end	800	100	Kyorei Clan Members	члены клана киореи	КЛАН КЁРЕЙ	
+en/texture/bc_eb_matsukane.dds	battle_end	800	100	Tojo Clan Matsugane Family Members	члены семьи тодзе из клана мацугане	СЕМЬЯ МАЦУГАНЭ	
+en/texture/bc_eb_nazo_men.dds	battle_end	800	100	Mysterious Men	таинственные люди	ТАИНСТВЕННЫЕ ЛЮДИ	
+en/texture/bc_eb_oshiri.dds	battle_end	800	100	Ass Catchem	ловим за задницу	ЛОВЕЦ ЗАДНИЦ	
+en/texture/bc_eb_panty.dds	battle_end	800	100	Panty Professor	профессор в трусиках	ПРОФЕССОР ТРУСИКОВ	
+en/texture/bc_eb_ryan.dds	battle_end	800	100	Ryan Acosta	райан акоста	РАЙАН АКОСТА	
+en/texture/bc_eb_ryuzenji.dds	battle_end	800	100	Daichi Ryuzenji	даичи рюзенджи	ДАИЧИ РЮЗЕНДЗИ	
+en/texture/bc_eb_sakakiba.dds	battle_end	800	100	Keihin Gang Sakakiba Crew	команда кэйхин ган сакакиба	БАНДА САКАКИБЫ	
+en/texture/bc_eb_settodan.dds	battle_end	800	100	The Burglary Ring	банда грабителей	ГРАБИТЕЛИ	
+en/texture/bc_eb_sugoroku01.dds	battle_end	800	100	Battle Mission	боевая миссия	БОЕВАЯ МИССИЯ	
+en/texture/bc_eb_sugoroku02.dds	battle_end	800	100	Bonus Mission	бонусная миссия	БОНУСНАЯ МИССИЯ	
+en/texture/bc_eb_sugoroku03.dds	battle_end	800	100	Special Mission	специальная миссия	ОСОБАЯ МИССИЯ	
+en/texture/bc_eb_tachiwaru_man.dds	battle_end	800	100	Asshole	мудак	АГРЕССИВНЫЙ МУЖЧИНА	
+en/texture/bc_eb_tachiwaru_men.dds	battle_end	800	100	Assholes	придурки	АГРЕССИВНЫЕ МУЖЧИНЫ	
+en/texture/bc_eb_tanago.dds	battle_end	800	100	Kenji Tanago	кэндзи танаго	КЭНДЗИ ТАНАГО	
+en/texture/bc_eb_yakuza.dds	battle_end	800	100	Yakuza	якудза	ЯКУДЗА	
+en/texture/bc_sb_adtec9.dds	battle_start	1000	200	AD-9 Research Team	исследовательская группа аб-9	ИССЛЕДОВАТЕЛИ AD-9	
+en/texture/bc_sb_amon.dds	battle_start	1000	200	Shin Amon	шин амон	ШИН АМОН	
+en/texture/bc_sb_chinpira.dds	battle_start	1000	200	Street Thugs	уличные бандиты	УЛИЧНЫЕ БАНДИТЫ	
+en/texture/bc_sb_hamura.dds	battle_start	1000	200	Kyohei Hamura, Tojo Clan Matsugane Family Captain	кехэй хамура, глава клана тодзе мацугане	КАПИТАН СЕМЬИ МАЦУГАНЭ	КЁХЕЙ ХАМУРА
+en/texture/bc_sb_higashi.dds	battle_start	1000	200	Toru Higashi, Tojo Clan Matsugane Family	тору хигаси, член клана тодзе, семья мацугане	СЕМЬЯ МАЦУГАНЭ, КЛАН ТОДЗЁ	ТОРУ ХИГАСИ
+en/texture/bc_sb_homeless.dds	battle_start	1000	200	Homeless Man	бездомный человек	БЕЗДОМНЫЕ	
+en/texture/bc_sb_honda.dds	battle_start	1000	200	Renji Honda, Keihin Gang Leader	ренджи хонда, лидер банды кэйхин	ГЛАВАРЬ БАНДЫ КЭЙХИН	РЕНДЗИ ХОНДА
+en/texture/bc_sb_kasai.dds	battle_start	1000	200	Kenta Kasai, Keihin Gang Leader	кента касаи, главарь банды кэйхин	ГЛАВАРЬ БАНДЫ КЭЙХИН	КЭНТА КАСАИ
+en/texture/bc_sb_kido.dds	battle_start	1000	200	Ryusuke Kido, Director of Advanced Drug Development Center	рюсуке кидо, директор центра передовых разработок лекарств	ДИРЕКТОР ЦЕНТРА РАЗРАБОТКИ ЛЕКАРСТВ	РЮСУКЭ КИДО
+en/texture/bc_sb_koga.dds	battle_start	1000	200	Matsuhisa Koga, Keihin Gang Leader	мацухиса кога, лидер банды кэйхин	ГЛАВАРЬ БАНДЫ КЭЙХИН	МАЦУХИСА КОГА
+en/texture/bc_sb_kousei.dds	battle_start	1000	200	Assassin from Ministry of Health, Labor, and Welfare	убийца из министерства здравоохранения, труда и социального обеспечения	НАЁМНЫЕ УБИЙЦЫ МИНЗДРАВА	
+en/texture/bc_sb_kuroiwa.dds	battle_start	1000	200	Mitsuru Kuroiwa, Tokyo PD Kamuro Police Organized Crime Division	мицуру куроива, отдел по борьбе с организованной преступностью токийской полиции камуро.	ОТДЕЛ ОРГПРЕСТУПНОСТИ ТОКИЙСКОЙ ПОЛИЦИИ	МИЦУРУ КУРОИВА
+en/texture/bc_sb_kyourei.dds	battle_start	1000	200	Kyorei Clan Members	члены клана киорей	КЛАН КЁРЕЙ	
+en/texture/bc_sb_mashiko.dds	battle_start	1000	200	Mashiko, Advanced Drug Development Center Security Guard	машико, охранник центра разработки передовых лекарств	ОХРАННИК ЦЕНТРА РАЗРАБОТКИ ЛЕКАРСТВ	МАШИКО
+en/texture/bc_sb_matsukane.dds	battle_start	1000	200	Tojo Clan Matsugane Family Members	члены семьи тодзе клана мацугане	СЕМЬЯ МАЦУГАНЭ	
+en/texture/bc_sb_murase.dds	battle_start	1000	200	Akira Murase, Kyorei Clan Lieutenant	акира мурасе, лейтенант клана киорей	ЛЕЙТЕНАНТ КЛАНА КЁРЕЙ	АКИРА МУРАСЭ
+en/texture/bc_sb_nazo.dds	battle_start	1000	200	Mysterious Attacker	таинственный злоумышленник	ТАИНСТВЕННЫЙ НАПАДАВШИЙ	
+en/texture/bc_sb_nazos.dds	battle_start	1000	200			ТАИНСТВЕННЫЕ НАПАДАВШИЕ	
+en/texture/bc_sb_ozaki.dds	battle_start	1000	200	Kojiro Ozaki, Tojo Clan Matsugane Family Lieutenant	кодзиро одзаки, лейтенант клана тодзе мацугане	ЛЕЙТЕНАНТ СЕМЬИ МАЦУГАНЭ	КОДЗИРО ОДЗАКИ
+en/texture/bc_sb_police.dds	battle_start	1000	200	Police	полиция	ПОЛИЦИЯ	
+en/texture/bc_sb_sakakiba.dds	battle_start	1000	200	Kaito Sakakiba, Keihin Gang Leader	кайто сакакиба, лидер банды кэйхин	ГЛАВАРЬ БАНДЫ КЭЙХИН	КАЙТО САКАКИБА
+en/texture/bc_sb_sharuru.dds	battle_start	1000	200	Charles Employee	чарльз - сотрудник	СОТРУДНИК «ЧАРЛЬЗА»	
+en/texture/bc_sb_shioya.dds	battle_start	1000	200	Satoshi Shioya, Kyorei Clan Captain	сатоши шиоя, капитан клана киорей	КАПИТАН КЛАНА КЁРЕЙ	САТОСИ СИОЯ
+en/texture/bc_sb_tashiro.dds	battle_start	1000	200	Tashiro, Tojo Clan Matsugane Family	таширо, глава клана тодзе мацугане	СЕМЬЯ МАЦУГАНЭ, КЛАН ТОДЗЁ	ТАСИРО
+en/texture/bc_sb_umazuki.dds	battle_start	1000	200	Horseplayer Detective	детектив-наездник	ДЕТЕКТИВ-ИГРОК	
+en/texture/caption_character_ayabe.dds	character	1000	360	Kazuya Ayabe	казуя аябе	КАЗУЯ АЯБЕ	ДЕТЕКТИВ ОТДЕЛА ОРГПРЕСТУПНОСТИ ТОКИЙСКОЙ ПОЛИЦИИ
+en/texture/caption_character_genda.dds	character	800	360	Ryuzo Genda	рюдзо генда	РЮДЗО ГЕНДА	ГЛАВА ЮРИДИЧЕСКОЙ КОНТОРЫ ГЭНДЫ
+en/texture/caption_character_hamura.dds	character	1000	360	Kyohei Hamura	кехей хамура	КЁХЕЙ ХАМУРА	КАПИТАН СЕМЬИ МАЦУГАНЭ КЛАНА ТОДЗЁ
+en/texture/caption_character_hattori.dds	character	800	360	Ko Hattori	ко хаттори	КО ХАТТОРИ	ВНЕШТАТНЫЙ ЖУРНАЛИСТ
+en/texture/caption_character_higashi.dds	character	1000	360	Toru Higashi	тору хигаси	ТОРУ ХИГАСИ	ЧЛЕН СЕМЬИ МАЦУГАНЭ КЛАНА ТОДЗЁ
+en/texture/caption_character_hoshino.dds	character	800	360	Issei Hoshino	иссей хосино	ИССЕЙ ХОСИНО	ЮРИСТ В КОНТОРЕ ГЭНДЫ
+en/texture/caption_character_ichinose.dds	character	800	360	Kaoru Ichinose	каору ичиносе	КАОРУ ИЧИНОСЕ	ЗАМЕСТИТЕЛЬ МИНИСТРА ЗДРАВООХРАНЕНИЯ
+en/texture/caption_character_izumida.dds	character	800	360	Keigo Izumida	кейго изумида	КЕЙГО ИЗУМИДА	ПРОКУРОР
+en/texture/caption_character_kaitou.dds	character	800	360	Masaharu Kaito	масахару кайто	МАСАХАРУ КАЙТО	ДЕТЕКТИВ АГЕНТСТВА ЯГАМИ
+en/texture/caption_character_kajihira.dds	character	800	360	Shigeru Kajihira	сигеру каджихира	СИГЕРУ КАДЖИХИРА	ГЛАВА ХОЛДИНГА КАДЖИХИРА
+en/texture/caption_character_kido.dds	character	800	360	Ryusuke Kido	рюсукэ кидо	РЮСУКЭ КИДО	ДИРЕКТОР ЦЕНТРА РАЗРАБОТКИ ЛЕКАРСТВ
+en/texture/caption_character_kuroiwa.dds	character	1000	360	Mitsuru Kuroiwa	мицуру куроива	МИЦУРУ КУРОИВА	ДЕТЕКТИВ ОТДЕЛА ОРГПРЕСТУПНОСТИ ТОКИЙСКОЙ ПОЛИЦИИ
+en/texture/caption_character_mafuyu.dds	character	800	360	Mafuyu Fujii	мафую фудзии	МАФУЮ ФУДЗИИ	ПРОКУРОР
+en/texture/caption_character_matsukane.dds	character	1000	360	Mitsugu Matsugane	мицугу мацугане	МИЦУГУ МАЦУГАНЭ	ГЛАВА СЕМЬИ МАЦУГАНЭ КЛАНА ТОДЗЁ
+en/texture/caption_character_morita.dds	character	800	360	Kunihiko Morita	кунихико морита	КУНИХИКО МОРИТА	ГЛАВНЫЙ ПРОКУРОР
+en/texture/caption_character_murase.dds	character	800	360	Akira Murase	акира мурасе	АКИРА МУРАСЕ	ЛЕЙТЕНАНТ КЛАНА КЁРЕЙ
+en/texture/caption_character_ookubo.dds	character	800	360	Shinpei Okubo	шинпей окубо	ШИНПЕЙ ОКУБО	ОБВИНЯЕМЫЙ ПО ДЕЛУ ОБ УБИЙСТВЕ В ЦПРЛ
+en/texture/caption_character_saori.dds	character	800	360	Saori Shirosaki	саори широсаки	САОРИ ШИРОСАКИ	ЮРИСТ В КОНТОРЕ ГЭНДЫ
+en/texture/caption_character_shintani.dds	character	800	360	Masamichi Shintani	масамичи синтани	МАСАМИЧИ СИНТАНИ	ЮРИСТ В КОНТОРЕ ГЭНДЫ
+en/texture/caption_character_shioya.dds	character	800	360	Satoshi Shioya	сатоси сиоя	САТОСИ СИОЯ	КАПИТАН КЛАНА КЁРЕЙ
+en/texture/caption_character_shouno.dds	character	800	360	Yoji Shono	едзи шоно	ЁДЗИ ШОНО	ИССЛЕДОВАТЕЛЬ ЦЕНТРА РАЗРАБОТКИ ЛЕКАРСТВ
+en/texture/caption_character_sugiura.dds	character	800	360	Fumiya Sugiura	фумия сугиура	ФУМИЯ СУГИУРА	БЫВШИЙ ВОР
+en/texture/caption_character_yagami.dds	character	800	360	Takayuki Yagami	такаюки ягами	ТАКАЮКИ ЯГАМИ	ЮРИСТ В КОНТОРЕ ГЭНДЫ

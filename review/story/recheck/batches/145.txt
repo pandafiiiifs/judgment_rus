@@ -1,0 +1,155 @@
+## speech_list_judge_main_c12
+1 r616#4 [смысл; смысл]
+ -1 You and Shono didn't like that too much. | тебе и шоно это не очень\nпонравилось.
+ E: But you needed some help\nto take care of him.
+ O: но вам нужна была помощь, чтобы \n позаботиться о нём.
+ N: но, чтобы с ним разобраться,\nвам нужна была помощь.
+ W: «take care of him» — разобраться, а не «позаботиться о нём»
+ +1 Someone else who wanted to protect AD-9.\nThat person was... | кто-то ещё, кто хотел защитить ад-9.\nэтот человек был...
+2 r616#6 [смысл; смысл]
+ -1 You and Shono didn't like that\ntoo much. | тебе и шоно это не очень\nпонравилось.
+ E: But... you needed some help\nto take care of him.
+ O: но... вам нужна была помощь, чтобы \n позаботиться о нём.
+ N: но... чтобы с ним разобраться,\nвам нужна была помощь.
+ W: то же
+ +1 Someone else who wanted to protect AD-9,\nand profit off of it. That person was... | кто-то ещё, кто хотел защитить ад-9\nи нажиться на нём. этот человек был...
+3 r626#4 [единообразие; единообразие, имя/термин]
+ -1 Ichinose from the Ministry of Health. | ичиносе из министерства здравоохранения.
+ E: The guy who founded the ADDC. Made it a place all\nthe old-guard Ministry execs could retire to.
+ O: парень, который основал аирц. сделал его \n местом, куда могли уйти на покой все чиновники министерства старой гвардии.
+ N: основатель addc. он сделал его местом,\nкуда уходят на покой старые кадры министерства.
+ W: «аирц» — ошибочная аббревиатура; addc — по словарю; строка была слишком длинной
+ +1 Yes. Shono and I went to Ichinose-san\nand pleaded with him to help us. | да. шоно и я пошли к\nичиносе-сану и умоляли его помочь нам.
+4 r626#6 [единообразие; единообразие, имя/термин]
+ -1 Ichinose from the Ministry of Health. | ичиносе из министерства здравоохранения.
+ E: The ADDC's founder. The one who made it a place\nall the old guard Ministry execs could retire to.
+ O: основатель аирц. тот, кто сделал его \n местом, куда могли уйти на покой все чиновники министерства старой гвардии.
+ N: основатель addc. тот, кто сделал его местом,\nкуда уходят на покой старые кадры министерства.
+ W: то же
+ +1 ...Yes. Shono and I... We went to Ichinose-san\nand pleaded with him to help us. | ...да. шоно и я... мы пошли\nк ичиносе-сану и умоляли его помочь нам.
+5 r628#4 [калька; калька]
+ -1 Yes. Shono and I went to Ichinose-san\nand pleaded with him to help us. | да. шоно и я пошли к\nичиносе-сану и умоляли его помочь нам.
+ E: After all, he's known for being well-versed\nin political matters... both aboveboard and otherwise.
+ O: в конце концов, он известен тем, \n что хорошо разбирается в политических делах... как в законных, так и в незаконных.
+ N: ведь он известен как знаток политики...\nкак законной, так и закулисной.
+ W: «after all» → не «в конце концов»; строка была слишком длинной
+ +1 So... we told him everything. About Waku-san dying\nin the experiment, about Emi Terasawa... | итак... мы рассказали ему всё. о\nсмерти ваку-сана в эксперименте, об эми терасаве...
+6 r628#6 [калька; калька]
+ -1 ...Yes. Shono and I... We went to Ichinose-san\nand pleaded with him to help us. | ...да. шоно и я... мы пошли\nк ичиносе-сану и умоляли его помочь нам.
+ E: After all, he's known for being well-versed in political matters...\nboth aboveboard and otherwise.
+ O: в конце концов, он известен тем, \n что хорошо разбирается в политических делах... как в законных, так и в незаконных.
+ N: ведь он известен как знаток политики...\nкак законной, так и закулисной.
+ W: «after all» → не «в конце концов»; строка была слишком длинной
+ +1 We told him everything. About the patient dying\nin the experiment, about Emi Terasawa... | мы рассказали ему всё. о смерти\nпациента в эксперименте, об эми терасаве...
+7 r630#4 [калька; калька]
+ -1 So... we told him everything. About Waku-san dying\nin the experiment, about Emi Terasawa... | итак... мы рассказали ему всё. о\nсмерти ваку-сана в эксперименте, об эми терасаве...
+ E: Every last detail.
+ O: каждую деталь.
+ N: всё до последней детали.
+ W: «every last detail» → не «каждую деталь»
+ +1 Without hesitation, Ichinose-san agreed\nto help us with the coverup. | без колебаний ичиносе-сан согласился помочь нам\nс сокрытием.
+8 r630#6 [калька; калька]
+ -1 We told him everything. About the patient dying\nin the experiment, about Emi Terasawa... | мы рассказали ему всё. о смерти\nпациента в эксперименте, об эми терасаве...
+ E: Every last detail.
+ O: каждую деталь.
+ N: всё до последней детали.
+ W: «every last detail» → не «каждую деталь»
+ +1 And Ichinose-san, well... he agreed without hesitation\nto help us with the coverup. | и ичиносе-сан, ну... он согласился без\nколебаний помочь нам с сокрытием.
+9 r635#4 [калька; калька]
+ -1 Ichinose-san knew he was Kajihira's spy\nfrom the start... and acted accordingly. | ичиносе-сан с самого начала знал, что\nон шпион каджихиры... и действовал соответственно.
+ E: Meanin' he's the one who first dragged Hamura\nn' Kuroiwa into this bullshit.
+ O: значит, он первый, кто втянул хамуру \n и куроиву в это дерьмо.
+ N: значит, это он втянул хамуру\nи куроиву в это дерьмо.
+ W: «он первый, кто втянул» — дословно
+ +1 Real barrel of fucking monkeys. | вот уж весёлая, блин, компания.
+10 r636#4 [смысл; смысл]
+ -1 Meanin' he's the one who first dragged Hamura\nn' Kuroiwa into this bullshit. | значит, это он втянул хамуру\nи куроиву в это дерьмо.
+ E: Real barrel of fucking monkeys.
+ O: чёртов обезьянник.
+ N: вот уж весёлая, блин, компания.
+ W: «real barrel of fucking monkeys» — ирония («весёлая компания»), а не «обезьянник»
+ +1 With Hashiki out of the way... all that was left\nfor us to do was complete AD-9. | когда хашики не стало... всё, что\nнам оставалось делать, это завершить ад-9.
+11 r636#6 [смысл; смысл]
+ -1 So it started with Ichinose. He dragged\nHamura n' Kuroiwa into this bullshit. | значит, всё началось с ичиносе. он\nвтянул хамуру и куроиву в это дерьмо.
+ E: Damn... Real barrel of fucking monkeys.
+ O: чёрт... настоящий обезьянник.
+ N: чёрт... вот уж весёлая, блин, компания.
+ W: то же
+ +1 With Hashiki out of the way... all that was left\nfor us to do was complete AD-9. | когда хашики не стало... всё, что\nнам оставалось делать, это завершить ад-9.
+12 r639#4 [единообразие; единообразие, имя/термин]
+ -1 But we realized something. If we entered clinical trials\nand another patient died... our dream too would be dead. | но мы кое-что поняли. если на клинических испытаниях\nумрёт ещё один пациент... умрёт и наша мечта.
+ E: The ADDC would be no more... and all our sacrifices\nwould have been for nothing.
+ O: аирц придёт конец... и все наши \n жертвы будут напрасны.
+ N: addc придёт конец... и все наши\nжертвы будут напрасны.
+ W: «аирц» — ошибочная аббревиатура; addc — по словарю
+ +1 <font_kind=yakuza_italic>Your</font_kind> sacrifices?\nHow can you say that with a straight face? | ваши жертвы?\nкак у тебя язык поворачивается такое говорить?
+13 r639#6 [единообразие; единообразие, имя/термин]
+ -1 But we realized something. If we entered clinical trials and\nanother patient died... Our dream would die too. | но мы кое-что поняли. если на клинических испытаниях\nумрёт ещё один пациент... умрёт и наша мечта.
+ E: The ADDC would be no more... and all our sacrifices\nwould have been for nothing.
+ O: аирц придёт конец... и все наши \n жертвы будут напрасны.
+ N: addc придёт конец... и все наши\nжертвы будут напрасны.
+ W: «аирц» — ошибочная аббревиатура; addc — по словарю
+ +1 <font_kind=yakuza_italic>Your</font_kind> sacrifices? How can you say that\nwith a straight face? | ваши жертвы? как у тебя язык\nповорачивается такое говорить?
+14 r640#4 [калька; калька]
+ -1 The ADDC would be no more... and all our sacrifices\nwould have been for nothing. | addc придёт конец... и все наши\nжертвы будут напрасны.
+ E: <font_kind=yakuza_italic>Your</font_kind> sacrifices?\nHow can you say that with a straight face?
+ O: ваши жертвы?\nкак ты можешь говорить это с невозмутимым лицом?
+ N: ваши жертвы?\nкак у тебя язык поворачивается такое говорить?
+ W: «with a straight face» → не «с невозмутимым лицом»
+ +1 You're not the ones who died\nfor some bullshit drug! | не вы же умерли ради какого-то\nдерьмового лекарства!
+15 r640#6 [калька; калька]
+ -1 The ADDC would be no more... and all our sacrifices\nwould have been for nothing. | addc придёт конец... и все наши\nжертвы будут напрасны.
+ E: <font_kind=yakuza_italic>Your</font_kind> sacrifices? How can you say that\nwith a straight face?
+ O: ваши жертвы? как ты можешь говорить \n это с невозмутимым лицом?
+ N: ваши жертвы? как у тебя язык\nповорачивается такое говорить?
+ W: то же
+ +1 You're not the ones who died\nfor some bullshit drug! | не вы же умерли ради какого-то\nдерьмового лекарства!
+16 r645#4 [калька; калька]
+ -1 Through all my hesitation,\nShono kept pushing. | несмотря на все мои колебания, шоно\nпродолжал настаивать.
+ E: Aggressive to a damn fault.
+ O: агрессивный до чёртиков.
+ N: напористый до безобразия.
+ W: «aggressive to a damn fault» → не «агрессивный до чёртиков»
+ +1 He said we couldn't be afraid of failure\nif we really wanted to finish AD-9. | он сказал, что мы не должны\nбояться неудачи, если действительно хотим закончить ад-9.
+17 r645#6 [калька; калька]
+ -1 Even through all my hesitation...\nShono kept pushing. | даже несмотря на все мои колебания...\nшоно продолжал настаивать.
+ E: Aggressive to a damn fault.
+ O: агрессивный до чёртиков.
+ N: напористый до безобразия.
+ W: «aggressive to a damn fault» → не «агрессивный до чёртиков»
+ +1 He said we couldn't be afraid of failure,\nif we really wanted to finish AD-9. | он сказал, что мы не должны\nбояться неудачи, если действительно хотим закончить ад-9.
+18 r652#4 [калька; калька]
+ -1 Why? | почему?
+ E: Think about it. If we could hide the fact\nthat our subjects were dying...
+ O: подумай об этом. если бы мы могли скрыть тот факт, \n, что наши субъекты умирали...
+ N: подумай сам. если бы мы могли скрыть,\nчто наши испытуемые умирают...
+ W: «субъекты» — калька; «скрыть тот факт, что» — канцелярит
+ +1 ...We could continue experimenting,\ndespite the risks. | ...мы могли бы продолжать экспериментировать,\nнесмотря на риски.
+19 r652#6 [калька; калька]
+ -1 Why? | почему?
+ E: If we could hide the fact that AD-9's subjects\nwere dying, whatever that took...
+ O: если бы мы могли скрыть тот факт, что субъекты ад-9 \n, умирали, чего бы это ни стоило...
+ N: если бы мы могли любой ценой скрыть,\nчто испытуемые ад-9 умирают...
+ W: то же
+ +1 ...then we could continue experimenting\ndespite the risks. | ...тогда мы могли бы продолжать экспериментировать,\nнесмотря на риски.
+20 r657#4 [смысл; смысл]
+ -1 And those test subjects...\nwere the Kyorei Clan men. | и этими испытуемыми...\nбыли люди клана кёрэй.
+ E: Ichinose-san listened to every single one\nof Shono's requests.
+ O: ичиносэ-сан выслушал каждую \n, просьбу сёно.
+ N: ичиносэ-сан выполнял\nвсе просьбы сёно.
+ W: «listened to every request» — выполнял, а не «выслушал»
+ +1 My only role in all of this was obtaining\nthe funds required. | моя роль во всём этом сводилась\nк добыванию нужных средств.
+21 r657#6 [смысл; смысл]
+ -1 And your test subjects were\nthe Kyorei Clan men. | и вашими испытуемыми были\nлюди клана кёрэй.
+ E: Ichinose-san, he... listened to every\nsingle one of Shono's requests.
+ O: ичиносэ-сан, он... выслушал каждую \n, просьбу сёно.
+ N: ичиносэ-сан, он... выполнял\nвсе просьбы сёно.
+ W: то же
+ +1 All I did... was keep the cash flowing in\nfor their endeavors. | я лишь... обеспечивал\nденьгами их затеи.
+22 r658#6 [калька; калька]
+ -1 Ichinose-san, he... listened to every\nsingle one of Shono's requests. | ичиносэ-сан, он... выполнял\nвсе просьбы сёно.
+ E: All I did... was keep the cash flowing in\nfor their endeavors.
+ O: всё, что я делал... это поддерживал поток наличных \n, для их начинаний.
+ N: я лишь... обеспечивал\nденьгами их затеи.
+ W: «поддерживал поток наличных для их начинаний» — дословно
+ +1 Money flowed into the ADDC,\ndirect from the Ministry of Health. | деньги шли в addc\nпрямо из министерства здравоохранения.

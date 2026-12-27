@@ -1,0 +1,654 @@
+{
+  "ok": true,
+  "source_ui_sha256": "7040f4ebd1cc976a6d43626d7591c2224252f7e904f7a6d394ea18b3becfb74d",
+  "built_ui_sha256": "690c6302402c4c7e8348902c92452953a267e31d6c1b43977f07ed62638495ee",
+  "unchanged_entries": 4539,
+  "entries_total": 4619,
+  "placement": {
+    "en/texture/bc_eb_ayashii_man.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16583,
+      "original_compressed": 35866,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_bomber.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 14067,
+      "original_compressed": 24820,
+      "slot": 26624,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_chinpira.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15126,
+      "original_compressed": 30479,
+      "slot": 30720,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_chinpira_solo.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15378,
+      "original_compressed": 29082,
+      "slot": 30720,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_crow.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 12622,
+      "original_compressed": 21758,
+      "slot": 22528,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_debagame.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16945,
+      "original_compressed": 41123,
+      "slot": 43008,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_gamo.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 13769,
+      "original_compressed": 33417,
+      "slot": 34816,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_garawaru_man.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16506,
+      "original_compressed": 32829,
+      "slot": 34816,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_garawaru_men.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16912,
+      "original_compressed": 33095,
+      "slot": 34816,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_honda.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 14893,
+      "original_compressed": 50981,
+      "slot": 51200,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_ishikawa.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 17363,
+      "original_compressed": 43379,
+      "slot": 45056,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_kaito.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16784,
+      "original_compressed": 35728,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_kamuro_people.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15344,
+      "original_compressed": 22598,
+      "slot": 24576,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_kasai.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 14504,
+      "original_compressed": 48581,
+      "slot": 49152,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_keihin_chinpira.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15425,
+      "original_compressed": 30058,
+      "slot": 30720,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_koga.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 14168,
+      "original_compressed": 49306,
+      "slot": 51200,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_kyourei.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 14138,
+      "original_compressed": 30672,
+      "slot": 30720,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_matsukane.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15888,
+      "original_compressed": 37849,
+      "slot": 38912,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_nazo_men.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15736,
+      "original_compressed": 35888,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_oshiri.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 14834,
+      "original_compressed": 30120,
+      "slot": 30720,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_panty.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 17493,
+      "original_compressed": 38564,
+      "slot": 38912,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_ryan.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 14916,
+      "original_compressed": 31301,
+      "slot": 32768,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_ryuzenji.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16010,
+      "original_compressed": 35861,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_sakakiba.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15646,
+      "original_compressed": 50404,
+      "slot": 51200,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_settodan.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 13327,
+      "original_compressed": 21400,
+      "slot": 22528,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_sugoroku01.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16107,
+      "original_compressed": 33073,
+      "slot": 34816,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_sugoroku02.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16731,
+      "original_compressed": 34076,
+      "slot": 34816,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_sugoroku03.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15977,
+      "original_compressed": 34838,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_tachiwaru_man.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 17112,
+      "original_compressed": 35838,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_tachiwaru_men.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 16236,
+      "original_compressed": 36211,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_tanago.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 15414,
+      "original_compressed": 31337,
+      "slot": 32768,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_eb_yakuza.dds": {
+      "size": 80128,
+      "original_size": 80128,
+      "compressed": 13703,
+      "original_compressed": 22063,
+      "slot": 22528,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_adtec9.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 32113,
+      "original_compressed": 55613,
+      "slot": 57344,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_amon.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 28618,
+      "original_compressed": 41482,
+      "slot": 43008,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_chinpira.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 31412,
+      "original_compressed": 44971,
+      "slot": 45056,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_hamura.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 35734,
+      "original_compressed": 72617,
+      "slot": 73728,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_higashi.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 36044,
+      "original_compressed": 65571,
+      "slot": 67584,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_homeless.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 29777,
+      "original_compressed": 33865,
+      "slot": 34816,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_honda.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 34732,
+      "original_compressed": 59035,
+      "slot": 59392,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_kasai.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 34761,
+      "original_compressed": 56040,
+      "slot": 57344,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_kido.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 38002,
+      "original_compressed": 60789,
+      "slot": 61440,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_koga.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 36347,
+      "original_compressed": 64671,
+      "slot": 65536,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_kousei.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 31702,
+      "original_compressed": 61158,
+      "slot": 61440,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_kuroiwa.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 38509,
+      "original_compressed": 77595,
+      "slot": 77824,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_kyourei.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 29848,
+      "original_compressed": 44980,
+      "slot": 45056,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_mashiko.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 35465,
+      "original_compressed": 53590,
+      "slot": 55296,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_matsukane.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 31872,
+      "original_compressed": 52634,
+      "slot": 53248,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_murase.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 35134,
+      "original_compressed": 61761,
+      "slot": 63488,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_nazo.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 30565,
+      "original_compressed": 56729,
+      "slot": 57344,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_nazos.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 29945,
+      "original_compressed": 58545,
+      "slot": 59392,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_ozaki.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 37497,
+      "original_compressed": 71266,
+      "slot": 71680,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_police.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 28124,
+      "original_compressed": 36675,
+      "slot": 36864,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_sakakiba.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 36315,
+      "original_compressed": 62453,
+      "slot": 63488,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_sharuru.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 32424,
+      "original_compressed": 53104,
+      "slot": 53248,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_shioya.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 34521,
+      "original_compressed": 62926,
+      "slot": 63488,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_tashiro.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 33947,
+      "original_compressed": 55904,
+      "slot": 57344,
+      "placement": "на старом месте"
+    },
+    "en/texture/bc_sb_umazuki.dds": {
+      "size": 200128,
+      "original_size": 200128,
+      "compressed": 31278,
+      "original_compressed": 60986,
+      "slot": 61440,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_ayabe.dds": {
+      "size": 360128,
+      "original_size": 360128,
+      "compressed": 55940,
+      "original_compressed": 86316,
+      "slot": 88064,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_genda.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 47252,
+      "original_compressed": 72058,
+      "slot": 73728,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_hamura.dds": {
+      "size": 360128,
+      "original_size": 360128,
+      "compressed": 58139,
+      "original_compressed": 90455,
+      "slot": 92160,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_hattori.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 45274,
+      "original_compressed": 62590,
+      "slot": 63488,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_higashi.dds": {
+      "size": 360128,
+      "original_size": 360128,
+      "compressed": 57071,
+      "original_compressed": 91579,
+      "slot": 92160,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_hoshino.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 47398,
+      "original_compressed": 68079,
+      "slot": 69632,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_ichinose.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 48143,
+      "original_compressed": 70005,
+      "slot": 71680,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_izumida.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 45074,
+      "original_compressed": 66960,
+      "slot": 67584,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_kaitou.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 48734,
+      "original_compressed": 77657,
+      "slot": 77824,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_kajihira.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 48091,
+      "original_compressed": 72571,
+      "slot": 73728,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_kido.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 48098,
+      "original_compressed": 65364,
+      "slot": 65536,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_kuroiwa.dds": {
+      "size": 360128,
+      "original_size": 360128,
+      "compressed": 58558,
+      "original_compressed": 90176,
+      "slot": 92160,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_mafuyu.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 45704,
+      "original_compressed": 62528,
+      "slot": 63488,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_matsukane.dds": {
+      "size": 360128,
+      "original_size": 360128,
+      "compressed": 58295,
+      "original_compressed": 95897,
+      "slot": 96256,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_morita.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 47686,
+      "original_compressed": 69032,
+      "slot": 69632,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_murase.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 46234,
+      "original_compressed": 67135,
+      "slot": 67584,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_ookubo.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 47095,
+      "original_compressed": 72346,
+      "slot": 73728,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_saori.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 47775,
+      "original_compressed": 69878,
+      "slot": 71680,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_shintani.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 45759,
+      "original_compressed": 74041,
+      "slot": 75776,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_shioya.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 46078,
+      "original_compressed": 68222,
+      "slot": 69632,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_shouno.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 45687,
+      "original_compressed": 64535,
+      "slot": 65536,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_sugiura.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 45086,
+      "original_compressed": 65778,
+      "slot": 67584,
+      "placement": "на старом месте"
+    },
+    "en/texture/caption_character_yagami.dds": {
+      "size": 288128,
+      "original_size": 288128,
+      "compressed": 47045,
+      "original_compressed": 73216,
+      "slot": 73728,
+      "placement": "на старом месте"
+    }
+  },
+  "data_sha256": {
+    "data\\db.judge.en.par": "c4c834ff01a50149360ed0102186a6d440f5ff9327da6ac70ae61a570d55e932",
+    "data\\ui.judge.en.par": "690c6302402c4c7e8348902c92452953a267e31d6c1b43977f07ed62638495ee",
+    "data\\font.judge\\en\\meta_ot_cond_book.dds": "656e1cd2b541b90626811b727f7b0dce71d062b9a270773e2fced91187f6cf9a"
+  }
+}

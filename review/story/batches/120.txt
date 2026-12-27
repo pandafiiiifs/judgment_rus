@@ -1,0 +1,364 @@
+## speech_list_judge_main_c11
+1 r314#6
+ E: No. I'm taking him to a hospital.
+ R: нет. я отвезу его в больницу.
+2 r315#4 *
+ E: He looks fine to me.\nI'll watch after him otherwise.
+ R: по мне, так он в порядке.\nа если что, я за ним присмотрю.
+3 r315#6
+ E: Looks fine to me.\nWhy bother a doctor?
+ R: по мне, так он в порядке.\nзачем беспокоить врача?
+4 r316#4
+ E: Are you a doctor now?\nHe needs professional attention.
+ R: ты теперь врач?\nему нужна профессиональная помощь.
+5 r316#6
+ E: I'd rather he get an opinion\nfrom a professional.
+ R: я бы предпочёл, чтобы он получил заключение\nот профессионала.
+6 r317#4
+ E: Enough protesting.\nHe'll be just fine with me.
+ R: хватит протестовать.\nсо мной он будет в порядке.
+7 r317#6
+ E: I don't think that'll be necessary.\nI'll see to it he stays safe.
+ R: не думаю, что это необходимо.\nя прослежу, чтобы он был в безопасности.
+8 r318#4
+ E: You don't even have a reason!
+ R: у вас даже нет причины!
+9 r318#6
+ E: But how can you do that!?
+ R: но как вы можете так поступать!?
+10 r319#4
+ E: It's okay. I'll go with you.\nI'm sure I'll be fine.
+ R: всё в порядке. я пойду с вами.\nуверен, со мной всё будет хорошо.
+11 r319#6
+ E: It's okay. I can go with him.\nI'll be fine.
+ R: всё в порядке. я могу пойти с ним.\nя буду в порядке.
+12 r321#4
+ E: (I'm... exhausted.\nI just want to crash.)
+ R: (я... измотан.\nя просто хочу отключиться.)
+13 r321#6
+ E: (I'm... exhausted.\nI just want to crash.)
+ R: (я... валюсь с ног.\nхочу просто отрубиться.)
+14 r322#4 [кальк]
+ E: Hiya, mister!\nAre you Yagami?
+ R: привет, мистер!\nвы ягами?
+15 r322#6 [кальк]
+ E: Hiya, mister! Are you Yagami?
+ R: привет, мистер! вы ягами?
+16 r323#4
+ E: Yeah? Who's asking?
+ R: да? а кто спрашивает?
+17 r323#6
+ E: ...Hm? Who's asking?
+ R: ...хм? а кто спрашивает?
+18 r324#4
+ E: I have a present for you.
+ R: у меня для вас подарок.
+19 r324#6
+ E: Here, take it!
+ R: вот, возьмите!
+20 r325
+ E: ...What is it?
+ R: ...что это?
+21 r326#4
+ E: I dunno! Some guy told me to give\nit to you. He said he was a friend.
+ R: не знаю! какой-то парень велел передать\nэто вам. сказал, что он друг.
+22 r326#6
+ E: I dunno! Some guy told me to give it to you.\nHe said he was a friend.
+ R: не знаю! какой-то парень велел передать это вам.\nсказал, что он друг.
+23 r327#4
+ E: Oh, and he said to open\nit right away!
+ R: да, и ещё он сказал, чтобы вы открыли\nэто сразу же!
+24 r327#6
+ E: He said to open it right away!
+ R: сказал открыть это сразу же!
+25 r328#4
+ E: What!?
+ R: что!?
+26 r328#6
+ E: What the!
+ R: какого!
+27 r329#4
+ E: Wonderful, Yagami-san! Such stunning reflexes!\nYou even avoided doing any property damage!
+ R: прекрасно, ягами-сан! какие поразительные рефлексы!\nвы даже избежали порчи имущества!
+28 r329#6
+ E: Wonderful, Yagami-san! Such stunning reflexes!\nYou even avoided damaging the nearby buildings!
+ R: прекрасно, ягами-сан! какие поразительные рефлексы!\nвы даже избежали повреждения ближайших зданий!
+29 r330#4
+ E: Well? Did you enjoy my present?
+ R: ну что? понравился мой подарок?
+30 r330#6
+ E: Did you enjoy my present?
+ R: понравился мой подарок?
+31 r331
+ E: It was given to me as a gift,\nby an old business partner of mine.
+ R: его мне подарил\nмой старый деловой партнёр.
+32 r332
+ E: Who the hell are you?
+ R: ты, чёрт возьми, кто такой?
+33 r333
+ E: Oh, pardon my rudeness.
+ R: о, прошу прощения за мою грубость.
+34 r334
+ E: This is my card.
+ R: вот моя визитка.
+35 r335
+ E: Koga?
+ R: кога?
+36 r336#4
+ E: Oh, you don't know me?
+ R: о, вы меня не знаете?
+37 r336#6
+ E: Hm? Have you not heard of me?
+ R: хм? вы обо мне не слышали?
+38 r337#4
+ E: Hm, I see, I see...
+ R: хм, ясно, ясно...
+39 r337#6
+ E: Hm... I see, I see.
+ R: хм... ясно, ясно.
+40 r338#4
+ E: In that case, perhaps I should start over.\nMy name is Matsuhisa Koga... one of the Keihin Four.
+ R: в таком случае, возможно, мне стоит начать сначала.\nменя зовут мацухиса кога... один из четвёрки кейхин.
+41 r338#6
+ E: I am Matsuhisa Koga... one of the Keihin Four.\nDoes that clarify the matter?
+ R: я мацухиса кога... один из четвёрки кейхин.\nэто проясняет дело?
+42 r340#4
+ E: I came to see what all\nthe fuss is about.
+ R: я пришёл посмотреть, из-за чего\nвся эта суета.
+43 r340#6
+ E: Tonight, I'm just here to\nevaluate you.
+ R: сегодня я здесь просто, чтобы\nоценить вас.
+44 r341#4
+ E: And introduce you to my\nway of doing things.
+ R: и познакомить вас со своим\nметодом ведения дел.
+45 r341#6
+ E: And introduce you to my methods.
+ R: и познакомить вас со своими методами.
+46 r342#4
+ E: You know, our reputation has taken\nquite a hit thanks to your antics.
+ R: знаете, наша репутация изрядно пострадала\nиз-за ваших выходок.
+47 r342#6
+ E: Thanks to your antics, our organization's reputation\nhas taken quite a hit.
+ R: из-за ваших выходок репутация нашей организации\nизрядно пострадала.
+48 r343#4
+ E: That being the case,\nit falls to me to put a stop to this farce.
+ R: в таком случае,\nя должен положить конец этому фарсу.
+49 r343#6
+ E: It's quite embarrassing. I'm afraid I cannot\nallow this farce to continue.
+ R: это весьма прискорбно. боюсь, я не могу\nпозволить этому фарсу продолжаться.
+50 r344#4
+ E: You guys are the farce...
+ R: фарс — это вы...
+51 r344#6
+ E: You're embarrassing yourselves.
+ R: вы сами себя позорите.
+52 r345#4
+ E: Hmph. Enough talk.\nShow me what you can do, Yagami-san!
+ R: хм. довольно разговоров.\nпокажите, на что вы способны, ягами-сан!
+53 r345#6
+ E: Well, that's enough talk.\nShow me what you can do, Yagami-san!
+ R: что ж, довольно разговоров.\nпокажите, на что вы способны, ягами-сан!
+54 r346#4
+ E: Ngh, you're as strong as they said you'd be.\nIt seems fortune is not on my side today.
+ R: нгх, вы и правда сильны, как о вас говорят.\nпохоже, сегодня удача не на моей стороне.
+55 r346#6
+ E: Ngh... you're as strong as they say.\nWhat a shame... Fortune wasn't on my side.
+ R: нгх... вы и правда сильны, как о вас говорят.\nкак жаль... удача не на моей стороне.
+56 r347
+ E: I surrender. You win.
+ R: я сдаюсь. вы победили.
+57 r348
+ E: Huh? Already...?
+ R: а? уже...?
+58 r349#4
+ E: In the business world,\none must always know when to withdraw.
+ R: в деловом мире нужно\nвсегда знать, когда отступить.
+59 r349#6
+ E: In the business world, one must always know\nwhen to withdraw.
+ R: в деловом мире нужно всегда знать,\nкогда отступить.
+60 r350
+ E4: If Matsuhisa Koga lost to some thug on the street,\nour reputation would be in tatters.
+ E6: If <font_kind=yakuza_italic>the</font_kind> Matsuhisa Koga lost to some thug\non the street, our reputation would be in tatters.
+ R: если мацухиса кога проиграет какому-то уличному головорезу,\nнаша репутация будет в клочьях.
+61 r351
+ E: My business partners would never\ntake me seriously again.
+ R: мои деловые партнёры никогда больше\nне будут воспринимать меня всерьёз.
+62 r352#4
+ E: I don't know why they\nwould to begin with.
+ R: не знаю, почему они вообще\nдолжны это делать.
+63 r352#6
+ E: You're the street thug here.
+ R: это вы здесь уличный головорез.
+64 r353#4
+ E: Now, I must retire.\nUntil the day I get revenge.
+ R: что ж, мне пора уйти.\nдо того дня, когда я отомщу.
+65 r353#6 [кальк]
+ E: At any rate, I must retire.\nMy revenge will come another day.
+ R: в любом случае, мне пора уйти.\nмоя месть свершится в другой день.
+66 r354#4
+ E: Farewell, Yagami-san.
+ R: прощайте, ягами-сан.
+67 r354#6
+ E: For now, though, farewell.
+ R: а пока, прощайте.
+68 r355#4
+ E: Can't these guys just leave me alone?
+ R: могут эти парни просто оставить меня \n в покое?
+69 r355#6
+ E: Can't these guys just leave me alone...?
+ R: могут эти парни просто оставить меня \n в покое...?
+70 r356
+ E: Sugiura...
+ R: сугиура...
+71 r357#4
+ E: What happened with Kaito-san?\nIs he okay?
+ R: что случилось с кайто-саном?\nс ним всё в порядке?
+72 r357#6
+ E: Where's Kaito-san?\nIs he okay?
+ R: где кайто-сан?\nс ним всё в порядке?
+73 r358
+ E: Doctor said he'll be back on his feet in a few days.\nWe took him to some back-alley joint. Hush hush, y'know.
+ R: доктор сказал, что он встанет на ноги через несколько дней.\nмы отвезли его в какую-то подпольную богадельню. тише воды, ниже травы, сам понимаешь.
+74 r359#4
+ E: Didn't realize you had\nthose kinds of connections.
+ R: не знал, что у тебя есть\nтакого рода связи.
+75 r359#6
+ E: Didn't realize you had those\nkinds of connections.
+ R: не знал, что у тебя есть такого\nрода связи.
+76 r360
+ E: Actually, he was a friend of Kaito-san's.\nSounded like they go way back.
+ R: вообще-то, он друг кайто-сана.\nпохоже, они давно знакомы.
+77 r361#4
+ E: Couldn't you have just gone to a hospital?
+ R: разве нельзя было просто пойти в \n больницу?
+78 r361#6
+ E: Couldn't you have just\ngone to a hospital?
+ R: разве нельзя было просто\nпойти в больницу?
+79 r362
+ E4: That's what I thought.\nKaito-san was pretty insistent, though.
+ E6: That's what I thought.\nKaito-san wasn't having it, though.
+ R: я тоже так подумал.\nно кайто-сан был непреклонен.
+80 r363#4
+ E: Said he didn't have time to deal\nwith a bullet in the gut.
+ R: сказал, что у него нет времени возиться\nс пулей в животе.
+81 r363#6
+ E: Said this is no time\nto be lyin' around.
+ R: сказал, что сейчас не время\nлежать без дела.
+82 r364#4
+ E: That's Kaito.
+ R: это кайто.
+83 r364#6
+ E: 'Course he did.
+ R: ещё бы.
+84 r365#4
+ E: How'd everything go with you?\nI heard that Kyorei club burned down.
+ R: как всё прошло у тебя?\nя слышал, что клуб "кёрэй" сгорел.
+85 r365#6
+ E: How'd everything go with you?\nI heard that Kyorei cabaret burned down.
+ R: как всё прошло у тебя?\nя слышал, что кабаре "кёрэй" сгорело.
+86 r366#4
+ E: Yeah. Things were... tough.
+ R: да. всё было... тяжело.
+87 r366#6
+ E: Yeah. I wouldn't say it went well.
+ R: да. я бы не сказал, что \n всё прошло хорошо.
+88 r367#4
+ E: Sounds like you could\nuse some rest, then.
+ R: похоже, тебе не помешало\nбы отдохнуть.
+89 r367#6
+ E: Sounds like you could use\nsome rest, then.
+ R: похоже, тебе не помешало бы\nотдохнуть.
+90 r368#4
+ E: Heading out then?
+ R: тогда уходишь?
+91 r368#6
+ E: Not sticking around?
+ R: не останешься?
+92 r369#4
+ E: I just figured I'd stop by\nto tell you about Kaito-san.
+ R: я просто зашёл\nрассказать тебе о кайто-сане.
+93 r369#6
+ E: Nah, I just came to tell you\nabout Kaito-san.
+ R: не, я просто зашёл рассказать тебе\nо кайто-сане.
+94 r370#4
+ E: Now that I know you're safe, too...\nI'm gonna go pass out at home.
+ R: теперь, когда я знаю, что ты тоже в безопасности...\nя пойду отрублюсь дома.
+95 r370#6
+ E: Now that I know you're safe, too...\nI'm gonna go pass out for a bit.
+ R: теперь, когда я знаю, что ты тоже в безопасности...\nя пойду отрублюсь ненадолго.
+96 r371
+ E4: You do that. G'night.
+ E6: You do that. Night.
+ R: давай. спокойной ночи.
+97 r372#4
+ E: Hello?
+ R: алло?
+98 r372#6
+ E: ...What?
+ R: ...что?
+99 r373#4
+ E: Yagami-kun? It's Mafuyu.\nDid I wake you up?
+ R: ягами-кун? это мафую.\nя тебя разбудила?
+100 r373#6
+ E: Oh, ah... It's Mafuyu.\nDid I wake you up?
+ R: о, а... это мафую.\nя тебя разбудила?
+101 r374
+ E: You need something?
+ R: что-то нужно?
+102 r375
+ E: The Mole's claimed another victim.\nAnother Kyorei Clan yakuza.
+ R: у крота новая жертва.\nещё один якудза из клана кёрэй.
+103 r376
+ E: What!?
+ R: что!?
+104 r377#4
+ E: Head to the Matsugane Family\noffice if you can.
+ R: отправляйся в офис\nсемьи мацугане, если можешь.
+105 r377#6
+ E: He was found... just outside\nthe Matsugane office.
+ R: его нашли... прямо возле\nофиса мацугане.
+106 r378#4
+ E: All right.\nI'll be right over.
+ R: хорошо.\nя сейчас же буду.
+107 r378#6
+ E: All right. I'll be right over.
+ R: хорошо. я сейчас же буду.
+108 r379#4
+ E: They've already ID'ed the victim.
+ R: они уже опознали жертву.
+109 r379#6
+ E: They've already ID'ed the victim.\nI'll tell you...
+ R: они уже опознали жертву.\nя скажу тебе...
+110 r380
+ E: Mafuyu...
+ R: мафую...
+111 r381#4
+ E: Satoshi Shioya. Captain of the Kyorei Clan.\nYou knew him, yes?
+ R: сатоши шиоя. капитан клана кёрэй.\nты ведь его знал?
+112 r381#6
+ E: It was a Kyorei Clan captain, Shioya.\nYou knew him, right?
+ R: это был капитан клана кёрэй, шиоя.\nты ведь его знал?
+113 r382#4
+ E: Mhm. If it was really the Mole...\nThat means his eyes have been gouged out?
+ R: мгм. если это действительно был крот...\nзначит, у него выколоты глаза?
+114 r382#6
+ E: Mhm. Then if it was really the Mole...\nhis eyes were...?
+ R: мгм. тогда если это действительно был крот...\nу него были...?
+115 r383#4
+ E: So I hear.\nI haven't confirmed it for myself.
+ R: насколько я слышала.\nсама я не проверяла.
+116 r383#6
+ E: Yes. Though I haven't confirmed it\nfor myself.
+ R: да. хотя сама я не проверяла\nэто.
+117 r384
+ E: Better that you don't.
+ R: лучше и не надо.
+118 r386
+ E: Who's handling the case?\nKuroiwa again?
+ R: кто ведёт дело?\nснова куроива?
+119 r387
+ E: Yes. He's right over there.
+ R: да. он прямо там.
+120 r388#4
+ E: Speaking of which, Yagami-kun.\nWhat happened last night? With the interrogation.
+ R: кстати, ягами-кун.\nчто случилось прошлой ночью? с допросом.

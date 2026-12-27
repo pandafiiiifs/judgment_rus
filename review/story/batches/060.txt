@@ -1,0 +1,259 @@
+## speech_list_judge_main_c05
+1 r849#4
+ E: After which the killer could have waited until\nmorning to plant the body in the defendant's truck.
+ R: после чего убийца мог дождаться утра, чтобы\nподбросить тело в грузовик подсудимого.
+2 r849#6
+ E: After which, the killer could have waited until the morning\nto plant the body in the defendant's truck.
+ R: после чего убийца мог дождаться утра,\nчтобы подбросить тело в грузовик подсудимого.
+3 r850#4
+ E: In other words, the defense establishes that\nthere is reasonable doubt that Okubo-san is the killer.
+ R: другими словами, защита утверждает, что\nсуществуют разумные сомнения в том, что окубо-сан — убийца.
+4 r850#6
+ E: In other words, it's entirely possible that Waku-san was murdered\nby someone other than Okubo-san here.
+ R: другими словами, вполне возможно, что ваку-сана убил\nкто-то другой, а не окубо-сан.
+5 r851
+ E: Rendering the prosecution's\ncentral argument unsound.
+ R: что делает основной аргумент обвинения несостоятельным.
+6 r853#4
+ E: Your Honor. Taking this new testimony into account, I'd like\nto call Shono-san back to the stand for cross-examination.
+ R: ваша честь. принимая во внимание эти новые показания, я хотел бы\nснова вызвать шоно-сана на допрос.
+7 r853#6
+ E: Your Honor. Taking this new testimony into account,\nI'd like to recall Shono-san to the stand for cross-examination.
+ R: ваша честь. принимая во внимание эти новые показания,\nя хотел бы повторно вызвать шоно-сана для перекрёстного допроса.
+8 r854
+ E: Shono-san.
+ R: шоно-сан.
+9 r855
+ E: Yes?
+ R: да?
+10 r856
+ E: <color=ｍonologue>(Let's see how Shono responds with that evidence\nand Terasawa-san's testimony out in the open.)</color>
+ R: <color=ｍonologue>(посмотрим, как шоно отреагирует на эти улики\nи показания терасавы-сан.)</color>
+11 r857#4
+ E: I'll get right to the point.
+ R: я сразу перейду к делу.
+12 r857#6
+ E: Allow me to get right to the point.
+ R: позвольте мне перейти сразу к делу.
+13 r858
+ E: On the day of the crime, what did you see\nwhen you looked into Waku-san's room?
+ R: в день преступления, что вы увидели,\nкогда заглянули в комнату ваку-сана?
+14 r859#4
+ E: I saw Waku-san asleep in his bed...\nI think.
+ R: я видел ваку-сана спящим в своей кровати...\nкажется.
+15 r859#6
+ E: I believe... I saw Waku-san\nasleep in his bed.
+ R: мне кажется... я видел ваку-сана\nспящим в своей постели.
+16 r860#4
+ E: And did you get a clear look\nat his face?
+ R: а вы хорошо рассмотрели\nего лицо?
+17 r860#6
+ E: And did you get a clear look\nat Waku-san's face?
+ R: а вы хорошо рассмотрели\nлицо ваку-сана?
+18 r861
+ E: I don't remember.
+ R: я не помню.
+19 r862#4
+ E: So it's possible that it could have been\nsomeone other than Waku-san in that bed?
+ R: значит, возможно, что в кровати мог быть\nкто-то другой, а не ваку-сан?
+20 r862#6
+ E: So it's possible that the person in the bed\nwas someone else entirely.
+ R: значит, возможно, что в кровати был\nсовсем другой человек?
+21 r863#4
+ E: Or maybe even a pillow that you mistook\nto be Waku-san's body?
+ R: или, может быть, даже подушка, которую вы приняли\nза тело ваку-сана?
+22 r863#6
+ E: Or maybe even a pillow\nthat you mistook to be Waku-san's body.
+ R: или, может быть, даже подушка,\nкоторую вы приняли за тело ваку-сана?
+23 r864
+ E: Isn't that right?
+ R: не так ли?
+24 r865#4
+ E: Objection!\nThe defense is leading the witness.
+ R: возражение!\nзащита наводит свидетеля.
+25 r865#6
+ E: Objection!\nCouncil is leading the witness.
+ R: возражение!\nзащита наставляет свидетеля.
+26 r866
+ E: Sustained.\nPlease rephrase the question.
+ R: принято.\nперефразируйте вопрос.
+27 r867#4
+ E: Shono-san. Can you say without a doubt that Waku-san\nwas in that bed when you checked on him?
+ R: шоно-сан. можете ли вы без сомнения сказать, что ваку-сан\nбыл в той кровати, когда вы его проверяли?
+28 r867#6
+ E: Can you say beyond a reasonable doubt\nthat Waku-san was in that bed?
+ R: можете ли вы сказать вне всяких разумных сомнений,\nчто ваку-сан был в той кровати?
+29 r869#4
+ E: I... don't think I can, no.
+ R: я... не думаю, что могу.
+30 r869#6
+ E: I'm afraid I... can't say for sure.
+ R: боюсь, что я... не могу сказать \n точно.
+31 r870#4
+ E: Then the defense rests.
+ R: защита свои вопросы закончила.
+32 r870#6
+ E: No further questions.
+ R: вопросов больше нет.
+33 r871#4
+ E: But, I do have a quick remark\nfor the prosecution.
+ R: но у меня есть небольшое замечание\nк обвинению.
+34 r871#6
+ E: But I'd like to address the prosecution,\nif you don't mind.
+ R: но я хотел бы обратиться к обвинению,\nесли вы не возражаете.
+35 r872#4
+ E: Huh?
+ R: а?
+36 r872#6
+ E: ...Huh?
+ R: ...а?
+37 r873
+ E: <color=ｍonologue>(The prosecution's argument has fallen apart.\nNow to go in for the kill!)</color>
+ R: <color=ｍonologue>(аргументы обвинения развалились.\nвремя для решающего удара!)</color>
+38 r874#4
+ E: The charges against my client stem from your assertion\nthat he's the only possible suspect...
+ R: обвинения против моего клиента основаны на вашем утверждении,\nчто он единственный возможный подозреваемый...
+39 r874#6
+ E: Charges were brought against my client based\non the assumption of a given timeframe.
+ R: обвинения против моего подзащитного были выдвинуты, исходя\nиз предполагаемых временных рамок.
+40 r875#4
+ E: Assuming the crime took place\nwithin the stated time frame.
+ R: предполагая, что преступление произошло\nв указанный промежуток времени.
+41 r875#6
+ E: The defendant was considered\nthe only possible suspect.
+ R: подсудимый считался\nединственным возможным подозреваемым.
+42 r876#4
+ E: However, the defense has proven without a doubt that Shono-san's\ntestimony is unreliable, establishing reasonable doubt for my client.
+ R: однако защита без сомнения доказала, что показания шоно-сана\nненадёжны, что создаёт разумные сомнения в виновности моего клиента.
+43 r876#6
+ E: However, Shono-san's testimony has been proven unreliable,\nmeaning that another person could have committed the crime.
+ R: однако показания шоно-сана оказались ненадёжными,\nа значит, преступление мог совершить другой человек.
+44 r877#4
+ E: I would suggest, then...
+ R: я бы предложил тогда...
+45 r877#6
+ E: Therefore...
+ R: следовательно...
+46 r878#4
+ E: That you withdraw the charges\nagainst my client.
+ R: снять обвинения\nс моего клиента.
+47 r878#6
+ E: I suggest you drop the charges.
+ R: я предлагаю снять обвинения.
+48 r879#4
+ E: With such inconclusive evidence,\nyou'll only be wasting the court's precious time.
+ R: с такими неубедительными доказательствами\nвы только потратите драгоценное время суда.
+49 r879#6
+ E: With such inconclusive evidence,\nyou'll only waste the court's time if you proceed.
+ R: с такими неубедительными доказательствами\nвы только зря потратите время суда.
+50 r880
+ E: The prosecution does not consider\nthe witness's testimony inconclusive.
+ R: обвинение не считает\nпоказания свидетеля неубедительными.
+51 r881#4
+ E: His memory of the incident may be fuzzy, yes,\nbut that doesn't change that he saw the victim.
+ R: его воспоминания о происшествии могут быть смутные, да,\nно это не меняет того факта, что он видел жертву.
+52 r881#6
+ E: His memory may be fuzzy, yes,\nbut that doesn't change that he saw the victim.
+ R: его воспоминания могут быть смутные, да,\nно это не меняет того факта, что он видел жертву.
+53 r882#4
+ E: So your whole case\nis based on a "fuzzy" memory?
+ R: то есть всё ваше дело\nосновано на "смутных" воспоминаниях?
+54 r882#6
+ E: Is a "fuzzy memory" accurate enough\nfor testimony?
+ R: "смутные воспоминания" достаточно точны\nдля показаний?
+55 r883#4
+ E: This promising young man's future is at stake, and you're\nwilling to throw that away on unreliable testimony?
+ R: на кону будущее этого многообещающего молодого человека, и вы\nготовы пожертвовать им ради ненадежных показаний?
+56 r883#6
+ E: Are you sure you can completely trust the witness,\nwith this young man's promising future at stake?
+ R: вы уверены, что можете полностью доверять свидетелю,\nкогда на кону будущее этого молодого человека?
+57 r884#4
+ E: Dr. Shono is a bright\nand diligent researcher.
+ R: доктор шоно — блестящий\nи усердный исследователь.
+58 r884#6
+ E: The witness, Dr. Shono,\nis a devoted researcher.
+ R: свидетель, доктор шоно,\n— преданный своему делу исследователь.
+59 r885#4
+ E: After watching his own grandmother develop dementia,\nhe vowed to create a drug that could cure the disease.
+ R: после того, как он наблюдал, как у его бабушки развивается деменция,\nон поклялся создать лекарство, которое могло бы вылечить эту болезнь.
+60 r885#6
+ E: After watching his own grandmother develop dementia,\nhe vowed to create a cure.
+ R: после того, как он наблюдал, как у его бабушки развивается деменция,\nон поклялся найти лекарство.
+61 r886#4
+ E: After paying his own way through medical school,\nhe went on to become the head researcher at the ADDC.
+ R: оплатив своё обучение в медицинском институте,\nон стал ведущим исследователем в addc.
+62 r886#6
+ E: He paid his own way through medical school\nand went on to become the ADDC's head researcher.
+ R: он сам оплатил своё обучение в медицинском институте\nи стал ведущим исследователем addc.
+63 r887#4
+ E: Day after day, Dr. Shono visits his sick\npatients out of the kindness of his heart.
+ R: день за днём доктор шоно навещает своих больных\nпациентов из доброты душевной.
+64 r887#6
+ E: Day after day, Dr. Shono visits his patients\nout of the kindness of his heart.
+ R: день за днём доктор шоно навещает своих пациентов\nиз доброты душевной.
+65 r888#4
+ E: Leading to his valiant testimony here today.
+ R: что привело к его доблестным показаниям \n здесь сегодня.
+66 r888#6
+ E: Leading to the testimony we heard today.
+ R: что привело к показаниям, которые мы \n услышали сегодня.
+67 r889#4
+ E: If you want to know whether I trust this man,\nthen my answer is a resounding yes!
+ R: если вы хотите знать, доверяю ли я этому человеку,\nто мой ответ — однозначное да!
+68 r889#6
+ E: If you want to know whether I trust this man,\nthen my answer is a resounding yes.
+ R: если вы хотите знать, доверяю ли я этому человеку,\nто мой ответ — однозначное да.
+69 r890#4
+ E: In other words, because he's such a great researcher, his testimony\nis infallible? His own admission that he's not sure is somehow overlooked?
+ R: другими словами, поскольку он такой замечательный исследователь, его показания\nнепогрешимы?  его собственное признание в том, что он не уверен, каким-то образом игнорируется?
+70 r890#6
+ E: So what you're saying is that no matter his claims,\nthe prosecution believes him with blind faith.
+ R: то есть вы хотите сказать, что, несмотря на его заявления,\nобвинение слепо верит ему.
+71 r891#4
+ E: Is that the sum of it?
+ R: в этом всё дело?
+72 r891#6
+ E: Does that sum it up?
+ R: это всё?
+73 r893#4
+ E: Because from here, it sounds like you're putting\nyour faith in Shono-san's title, not his testimony today.
+ R: потому что со стороны кажется, что вы верите\nдолжности шоно-сана, а не его сегодняшним показаниям.
+74 r893#6
+ E: If you ask me, it sounds like you're putting your faith\nin Shono-san's title, not his testimony.
+ R: если вы спросите меня, то мне кажется, что вы верите\nдолжности шоно-сана, а не его показаниям.
+75 r894#4
+ E: The prosecution is not as easily\nswayed as you think!
+ R: обвинение не так легко\nсбить с толку, как вы думаете!
+76 r894#6
+ E: The prosecution would not be swayed\nby something so petty.
+ R: обвинение не поддастся\nтаким мелким уловкам.
+77 r895#4
+ E: And you want to talk reputation,\nwhat of your client's history of domestic abuse?
+ R: и вы говорите о репутации,\nа как насчёт истории домашнего насилия вашего клиента?
+78 r895#6
+ E: Moreover... the courtroom judges all equally,\neven a defendant with a history of domestic abuse. 
+ R: более того... суд судит всех одинаково,\nдаже подсудимого с историей домашнего насилия.
+79 r896 [кальк]
+ E: <color=ｍonologue>(Uh oh. He's gonna bring up Okubo's record...)</color>
+ R: <color=ｍonologue>(о нет. он собирается поднять дело \n окубо...)</color>
+80 r898
+ E: Six years ago, the defendant broke his girlfriend's finger.\nThe poor girl is still suffering from the effects.
+ R: шесть лет назад подсудимый сломал палец своей девушке.\nбедная девушка до сих пор страдает от последствий.
+81 r899#4
+ E: And the cause?\nA minor drunken disagreement.
+ R: и причина?\nнезначительная пьяная ссора.
+82 r899#6
+ E: And the cause?\nNothing more than a minor drunken disagreement.
+ R: и причина?\nвсего лишь мелкая пьяная ссора.
+83 r900#4
+ E: Now, fast forward to what occurred\na few days prior to the crime.
+ R: теперь перенесемся в то, что произошло\nза несколько дней до преступления.
+84 r900#6
+ E: Now, let us revisit the days\nbefore this murder.
+ R: теперь давайте вернемся к дням\nперед этим убийством.
+85 r901#4
+ E: Waku-san, suspecting the defendant of stealing his wallet,\nlashed out and punched the defendant in the face.
+ R: ваку-сан, подозревая обвиняемого в краже своего кошелька,\nнабросился и ударил обвиняемого по лицу.
+86 r901#6
+ E: Waku-san suspected the defendant of stealing his wallet.\nHe lashed out and punched him.
+ R: ваку-сан подозревал обвиняемого в краже своего кошелька.\nон набросился и ударил его.

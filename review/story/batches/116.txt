@@ -1,0 +1,298 @@
+## speech_list_judge_main_c11
+1 r54#4
+ E: You know, I personally funded his time at law school.\nHe never would've passed the bar without me.
+ R: знаешь, я лично оплачивал его обучение на юриста.\nон бы никогда не сдал экзамен без меня.
+2 r54#6
+ E: You know, I funded his law school degree.\nHelped him pass the bar, too.
+ R: знаешь, я оплачивал его обучение на юриста.\nи помог ему сдать экзамен.
+3 r55#4
+ E: No shit? I'd say you made a good investment.\nPayin' off in spades.
+ R: да ладно? я бы сказал, ты сделал хорошее вложение.\nоно окупается с лихвой.
+4 r55#6
+ E: Whoa, no shit?\nLooks like you made a good investment.
+ R: да ладно?\nпохоже, ты сделал хорошее вложение.
+5 r56#4
+ E: Do you mind? I'm kinda in the middle\nof something here.
+ R: не возражаешь? я тут как бы \n занят.
+6 r56#6
+ E: Do you mind?\nI'm in the middle of something.
+ R: не возражаешь?\nя тут занят.
+7 r57#4
+ E: Sorry!
+ R: извини!
+8 r57#6
+ E: Sorry.
+ R: извини.
+9 r58#4
+ E: Sorry!
+ R: извини!
+10 r58#6
+ E: Sorry.
+ R: извини.
+11 r60#4
+ E: You're doing good, Yagami.\nJust lemme know if you need the instruments.
+ R: ты хорошо справляешься, ягами.\nпросто дай мне знать, если понадобятся инструменты.
+12 r60#6
+ E: You're doin' good, Yagami. Remember, just say the word...\nand I'll bring out some of my favorite toys.
+ R: ты хорошо справляешься, ягами. помни, просто скажи слово...\nи я принесу кое-какие из моих любимых игрушек.
+13 r61#4 [кальк]
+ E: Tak. What are you going to ask next?
+ R: так. что ты собираешься спросить дальше?
+14 r61#6
+ E: Tak. What are you going to\nask Hamura next?
+ R: так. что ты собираешься\nспросить у хамуры дальше?
+15 r62#4
+ E: Who the Mole is. Hamura's the only one\nwho knows his true identity.
+ R: кто такой крот. хамура — единственный, кто\nзнает его настоящее имя.
+16 r62#6
+ E: Who the Mole is. The only one who knows\nhis identity... is Hamura himself.
+ R: кто такой крот. единственный, кто знает\nего настоящее имя... это сам хамура.
+17 r63#4
+ E: So. Where's your friend?
+ R: итак. где твой друг?
+18 r63#6
+ E: So where's the Mole?
+ R: итак, где крот?
+19 r64#4
+ E: No clue... but he'll be here soon enough.\nAll three of you are dead where you stand.
+ R: понятия не имею... но скоро он будет здесь.\nвы все трое — покойники.
+20 r64#6
+ E: No clue... but he'll be here soon enough.\nYou three are dead men walking.
+ R: понятия не имею... но он скоро будет здесь.\nвы трое — ходячие мертвецы.
+21 r65
+ E: He says the Mole's on his way here.
+ R: говорит, что крот уже в пути.
+22 r66#4
+ E: Oh is he now!? I'd love to have\na "chat" with the lad...
+ R: да неужели!? я бы с удовольствием\n"поболтал" с этим парнем...
+23 r66#6
+ E: Heh, let him come.\nI could use a new punching bag.
+ R: хех, пусть приходит.\nмне не помешает новая боксёрская груша.
+24 r67
+ E: Keep dreaming, pal. He'd wipe the floor\nwith your backcountry ass.
+ R: мечтай, приятель. он бы вытер пол\nтвоей деревенской задницей.
+25 r68#4
+ E: Enough, Hamura. Tell us who the Mole is.\nAnd how you started working with him.
+ R: хватит, хамура. расскажи нам, кто такой крот.\nи как ты начал с ним работать.
+26 r68#6
+ E: Tell us who the Mole is. Is he just a killer?\nHow did you start working with him?
+ R: расскажи нам, кто такой крот. он просто убийца?\nкак ты начал с ним работать?
+27 r70
+ E4: Have those instruments handy?
+ E6: Got those instruments?
+ R: инструменты под рукой?
+28 r71
+ E: Comin' right up!
+ R: сейчас принесу!
+29 r72#4
+ E: All right, all right!\nI'll talk!
+ R: ладно, ладно!\nя всё расскажу!
+30 r72#6
+ E: Fine, I'll talk! Calm down...
+ R: ладно, я всё расскажу! успокойся...
+31 r73#4
+ E: That's almost a shame!\nI like when it's tool time.
+ R: а жаль!\nмне нравится, когда приходит время инструментов.
+32 r73#6
+ E: Aw, caved already?\nOver before it began!
+ R: а, уже сдался?\nне успело начаться, а уже конец!
+33 r74
+ E: Now, who is the Mole?
+ R: итак, кто такой крот?
+34 r75#4
+ E: ...At first, he was just an informant feeding\noff the chaos that breeds in Kamurocho like flies.
+ R: ...сначала он был просто информатором, кормящимся\nот хаоса, который плодится в камурочо, как мухи.
+35 r75#6
+ E: The Mole... At first, he was just an informant.\nFeeding off the chaos that is Kamurocho.
+ R: крот... сначала он был просто информатором,\nкормящимся от хаоса камурочо.
+36 r76
+ E: An informant?
+ R: информатором?
+37 r77#4
+ E: Yup. And he was trained by one\nof the best in the business.
+ R: ага. и он был обучен одним\nиз лучших в этом деле.
+38 r77#6
+ E: Yup. A good one. Trained by\none of the best in the business.
+ R: ага. хороший информатор. обучен\nодним из лучших в этом деле.
+39 r78#4
+ E: Rose to prominence after the cops busted his mentor,\nand that made the Mole the top guy in the biz.
+ R: поднялся после того, как копы повязали его наставника,\nи это сделало крота главным в этом бизнесе.
+40 r78#6
+ E: But the cops finally busted his mentor.\nAnd the Mole filled the gap when he was gone.
+ R: но копы в конце концов повязали его наставника.\nи крот занял его место, когда тот ушёл.
+41 r80#4
+ E: One of those situations where the student surpassed\nthe master. Nobody could beat his intel.
+ R: одна из тех ситуаций, когда ученик превзошёл\nучителя. никто не мог сравниться с его разведданными.
+42 r80#6
+ E: Turns out, the student had become the master.\nThe guy had the best info in town.
+ R: оказалось, что ученик стал мастером.\nу парня была лучшая информация в городе.
+43 r81#4
+ E: Could get his hands on anything you needed, too.\nGuns, forged documents, you name it.
+ R: мог достать всё, что тебе нужно.\nоружие, поддельные документы, что угодно.
+44 r81#6
+ E: Guns, forged documents, you name it.\nHe could supply whatever you wanted.
+ R: оружие, поддельные документы, что угодно.\nон мог предоставить всё, что ты пожелаешь.
+45 r82#4
+ E: Before long we'd formed a nice little partnership.\nStarted making a name for ourselves.
+ R: вскоре мы заключили неплохое партнёрство.\nначали делать себе имя.
+46 r82#6
+ E: Before long, we'd formed a nice little partnership\nand made a name for ourselves.
+ R: вскоре мы заключили неплохое партнёрство\nи сделали себе имя.
+47 r83#4
+ E: Thinking about it...\nIt's been about 20 years now.
+ R: если подумать...\nпрошло уже около 20 лет.
+48 r83#6
+ E: Think it's been about...\ntwenty years now.
+ R: думаю, прошло около...\nдвадцати лет.
+49 r84#4
+ E: And?\nKeep talking, or it's tools.
+ R: и?\nпродолжай говорить, или в ход пойдут инструменты.
+50 r84#6
+ E: Yeah? Keep going.
+ R: да? продолжай.
+51 r85#4
+ E: Once I got the gig as captain of the Matsugane Family,\nI started relying on him even more.
+ R: как только я получил должность капитана семьи мацуганэ,\nя стал ещё больше полагаться на него.
+52 r85#6
+ E: Once I got the gig as Matsugane Family captain,\nI relied on the Mole even more.
+ R: как только я получил должность капитана семьи мацуганэ,\nя стал ещё больше полагаться на крота.
+53 r86#4
+ E: Lemme tell you, the guy could dispose of a corpse\nlike it was the easiest damn thing in the world.
+ R: скажу тебе, этот парень мог избавиться от трупа\nтак, будто это было самой лёгкой чертовщиной в мире.
+54 r86#6
+ E: Lemme tell you, guy could dispose of a corpse fast.\nLike it was the easiest damn thing in the world.
+ R: скажу тебе, этот парень мог быстро избавиться от трупа.\nбудто это было самой лёгкой чертовщиной в мире.
+55 r87
+ E4: He had nerves of steel.\nAnd he's never even sworn up.
+ E6: He had nerves of steel.\nAnd he never even swore up.
+ R: у него были стальные нервы.\nи он никогда не давал клятву.
+56 r88#4
+ E: Flash forward to a couple years ago.\nHe said he was ready to start doing hits.
+ R: перенесёмся на пару лет назад.\nон сказал, что готов начать убивать.
+57 r88#6
+ E: Then, couple years ago.\nHe said he was ready to do hits.
+ R: затем, пару лет назад.\nон сказал, что готов убивать.
+58 r89#4
+ E: That was when my big chance finally came.
+ R: именно тогда у меня наконец появился \n большой шанс.
+59 r89#6
+ E: So I figured...\nIt was time to go big.
+ R: так что я решил...\nчто пора играть по-крупному.
+60 r90
+ E: <color=ｍonologue>(So it was the Mole who brought\nassassinations to the table.)</color>
+ R: <color=ｍonologue>(значит, именно крот предложил\nзаняться убийствами.)</color>
+61 r91
+ E: <color=ｍonologue>(Who's the real yakuza here?)</color>
+ R: <color=ｍonologue>(кто тут настоящий якудза?)</color>
+62 r92#4
+ E: Honestly, I wasn't that big\non the whole murder thing.
+ R: честно говоря, я не был в восторге\nот всей этой темы с убийствами.
+63 r92#6
+ E: If I'm bein' honest,\nhits weren't my thing.
+ R: если честно,\nубийства были не по моей части.
+64 r93#4
+ E: But the dangerous shit's\nwhat really brings in the cash.
+ R: но опасные дела\nдействительно приносят деньги.
+65 r93#6
+ E: But... that dangerous shit\nbrings in the real cash.
+ R: но... опасные дела\nприносят реальные деньги.
+66 r94#4
+ E: So, I started touting his "services"\naround the darker side of Kamurocho.
+ R: итак, я начал рекламировать его "услуги"\nсреди тёмной стороны камурочо.
+67 r94#6
+ E: So, I started spreading his "services"\naround the darker side of Kamurocho.
+ R: итак, я начал распространять его "услуги"\nсреди тёмной стороны камурочо.
+68 r95#4
+ E: Felt like I'd added a new dish to my menu.
+ R: почувствовал, что добавил новое блюдо в \n своё меню.
+69 r95#6
+ E: Felt like I'd added a new dish\nto my menu.
+ R: почувствовал, что добавил новое блюдо\nв своё меню.
+70 r96
+ E: This is no time for jokes, you fool.
+ R: сейчас не время для шуток, дурак.
+71 r97
+ E: What, you don't approve of my methods?
+ R: что, ты не одобряешь мои методы?
+72 r98#4
+ E: This city'll swallow you whole\nif you don't got the cash.
+ R: этот город проглотит тебя целиком,\nесли у тебя нет денег.
+73 r98#6
+ E: Cash is how you survive in this city.\nOr Kamurocho'll open wide and swallow you whole.
+ R: деньги — это способ выжить в этом городе.\nиначе камурочо откроет пасть и проглотит тебя целиком.
+74 r99#4
+ E: And protecting the family name\ndoesn't come cheap.
+ R: а защита имени семьи\nобходится недёшево.
+75 r99#6
+ E: And I had to protect the family name.\nThat ain't cheap.
+ R: и мне нужно было защищать имя семьи.\nэто недешёвое удовольствие.
+76 r100#4
+ E: You think Kaito could have toughed it out\nwith all his swagger? We'd've vanished by now.
+ R: думаешь, кайто смог бы выжить\nсо всей своей бравадой? мы бы уже исчезли.
+77 r100#6
+ E: If all we'd had was Kaito's "swagger,"\nthe family would be dust.
+ R: если бы у нас была только "бравада" кайто,\nсемья бы уже превратилась в пыль.
+78 r102#4
+ E: But with enough money who knows?\nWe coulda rode it to the top of the Tojo Clan.
+ R: но с достаточным количеством денег, кто знает?\nмы могли бы подняться на вершину клана тодзё.
+79 r102#6
+ E: But with enough money, who knows?\nWe coulda become a direct Tojo Clan family.
+ R: но с достаточным количеством денег, кто знает?\nмы могли бы стать прямой семьёй клана тодзё.
+80 r103#4
+ E: Wasn't that always part of the dream, boss?
+ R: разве это не всегда было частью \n мечты, босс?
+81 r103#6
+ E: Right, boss?\nWasn't that always the dream?
+ R: верно, босс?\nразве это не всегда было мечтой?
+82 r104#4
+ E: It was, yes.\nBut not anymore.
+ R: было, да.\nно больше нет.
+83 r104#6
+ E: It was, yes... but no longer.
+ R: было, да... но больше нет.
+84 r105
+ E: Heh, that so?
+ R: хех, вот как?
+85 r106#4
+ E: That's funny. Because I spent my\nentire life chasing that dream for you!
+ R: забавно. потому что я провёл всю свою\nжизнь, преследуя эту мечту ради тебя!
+86 r106#6
+ E: Funny. 'Cause I... I've spent my whole life\nchasing that dream.
+ R: забавно. потому что я... я провёл всю свою жизнь,\nпреследуя эту мечту.
+87 r107
+ E4: The goal you fucking told me\nto strive for! 
+ E6: The goal you fucking told me\nto strive for!
+ R: цель, к которой ты, блядь, велел мне\nстремиться!
+88 r108#4
+ E: Let's get back on topic, shall we!?
+ R: давай вернёмся к теме, ладно!?
+89 r108#6
+ E: Stick to the answers I ask for!
+ R: придерживайся ответов, о которых я прошу!
+90 r110#4
+ E: Tell me this. You started shopping the Mole's\nservices around. What then? What happened?
+ R: скажи мне вот что. ты начал распространять\nуслуги крота. что дальше? что случилось?
+91 r110#6
+ E: Let's pull it back. So you started shopping\nthe Mole's services around... So? What then?
+ R: давай вернёмся к теме. итак, ты начал распространять\nуслуги крота... и что? что дальше?
+92 r111#4
+ E: Wasn't long 'til we got our first hit.
+ R: вскоре мы получили наш первый заказ.
+93 r111#6
+ E: ...Wasn't long 'til we got our first hit.
+ R: ...вскоре мы получили наш первый заказ.
+94 r112#4
+ E: Our mark was Hashiki.\nVice director of the ADDC.
+ R: нашей целью был хасики.\nвице-директор addc.
+95 r112#6
+ E: The vice director of the ADDC.\nSomeone wanted him dead.
+ R: вице-директор addc.\nкто-то хотел его смерти.
+96 r113#4
+ E: And Shono's the one who hired you?
+ R: и сёно нанял вас?
+97 r113#6
+ E: That someone being... Shono, right?
+ R: этот кто-то... сёно, верно?
+98 r114#4
+ E: So I heard. He always contacted me\nthrough someone else.
+ R: я так слышал. он всегда связывался со мной\nчерез кого-то другого.

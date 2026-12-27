@@ -1,0 +1,334 @@
+## speech_list_judge_main_c01
+1 r932
+ E: <color=ｍonologue>(Right now I need to look for Kaito.)</color>
+ R: <color=ｍonologue>(сейчас мне нужно искать кайто.)</color>
+2 r933#4
+ E: Yo. Helluva view, wouldn't you say?
+ R: йоу. охренительный вид, не находишь?
+3 r933#6
+ E: Yo. Great view of KJ Art, huh?
+ R: йоу. отличный вид на kj art, \n а?
+4 r934#4
+ E: Too bad the place is absolutely\ncrawling with yakuza.
+ R: жаль только, что там буквально кишмя \n кишит якудза.
+5 r934#6
+ E: Take a look at that. Place is absolutely\ncrawling with yakuza.
+ R: взгляни на это. там буквально кишмя \n кишит якудза.
+6 r935
+ E4: Guess this is the Kyorei hideout after all.
+ E6: Guess this is a Kyorei hideout after all.
+ R: похоже, это и правда убежище кёрэй.
+7 r936
+ E: No doubt.
+ R: без сомнения.
+8 r937#4
+ E: And Murase?
+ R: а мурасэ?
+9 r937#6
+ E: And Murase? Is he here?
+ R: а мурасэ? он здесь?
+10 r938
+ E4: Couldn't find him.\nI looked pretty damn hard with the drone, too.
+ E6: Couldn't find him. I looked pretty damn hard\nwith the drone, too.
+ R: не смог его найти. я довольно \n усердно искал с помощью дрона.
+11 r939#4
+ E: You sure it was hard enough?
+ R: ты уверен, что достаточно усердно?
+12 r939#6
+ E: Huh. Did you look hard enough?
+ R: хм. ты достаточно усердно искал?
+13 r940#4
+ E: Uh... Sure?
+ R: э-э... уверен?
+14 r940#6
+ E: Uh... Yeah, Sure.
+ R: э-э... да, уверен.
+15 r941
+ E: Come on, let's try again.\nI'll fly it this time.
+ R: давай попробуем ещё раз. на этот \n раз я буду управлять.
+16 r942#4
+ E: When you want something done,\ndo it yourself, right?
+ R: хочешь, чтобы что-то было сделано хорошо, \n сделай это сам, верно?
+17 r942#6
+ E: Gotta show you how it's done.
+ R: покажу тебе, как надо.
+18 r943#4
+ E: Sure, ya ass.
+ R: конечно, засранец.
+19 r943#6
+ E: Go right ahead.
+ R: давай, вперёд.
+20 r944
+ E: (I need to pick "Flight" to fly the drone.)
+ R: (мне нужно выбрать "полёт", чтобы управлять \n дроном.)
+21 r945
+ E: This here is Murase.
+ R: вот этот - мурасэ.
+22 r946#4
+ E: Wonder if we can just peek through\nthe windows, see if we can find him.
+ R: интересно, можем ли мы просто заглянуть \n в окна, посмотреть, сможем ли мы его найти.
+23 r946#6
+ E: If we want to find Murase in the building,\nwe'd better check all the windows.
+ R: если мы хотим найти мурасэ в \n здании, нам лучше проверить все окна.
+24 r947#4
+ E: You forget we're looking for Murase or something?\nFly that thing back over to KJ Art.
+ R: ты забыл, что мы ищем мурасэ, \n или что? подлети обратно к kj art.
+25 r947#6
+ E: Hey, the hell are you doing? Fly that thing\nback over to KJ Art. We gotta find Murase, and fast.
+ R: эй, какого чёрта ты творишь? подлети \n обратно к kj art. нам нужно найти мурасэ, и быстро.
+26 r948
+ E: What's with the book?\nDon't these guys have anything better to do?
+ R: что с этой книгой?\nу этих парней что, дел других нет?
+27 r949#4
+ E: Hold up, hold up! That's him!
+ R: погоди, погоди! это он!
+28 r949#6
+ E: Hey! That's Murase, right!?
+ R: эй! это же мурасэ, верно!?
+29 r950#4
+ E: Shit, he went inside.\nLet's try and figure out where to.
+ R: чёрт, он зашёл внутрь.\nдавай попробуем выяснить, куда.
+30 r950#6
+ E: Shit. We gotta figure out\nwhere he went.
+ R: чёрт. надо выяснить,\nкуда он пошёл.
+31 r951#4
+ E: Hey, there he is!\nWell fuckin' done man!
+ R: эй, вон он!\nмолодец, мужик!
+32 r951#6
+ E: Hey, there he is! That's Murase, all right!\nNice going, Tak! Well fucking done!
+ R: эй, вон он! это точно мурасэ!\nотлично сработано, так! молодец!
+33 r952
+ E: (This must be the entrance.\nDoesn't look like Murase's here.)
+ R: (это должно быть вход.\nне похоже, что мурасэ здесь.)
+34 r953
+ E: (Just a bunch of desks in here. Is this where\nthe low level grunts do their work?)
+ R: (здесь просто куча столов. это место, где\nработает всякая шелупонь?)
+35 r954
+ E: (I don't see Murase.\nShould check somewhere else.)
+ R: (я не вижу мурасэ.\nнадо поискать в другом месте.)
+36 r955
+ E: (Dammit. The blinds are down and I can't see in.\nGonna have to just look somewhere else.)
+ R: (чёрт. жалюзи опущены, и я ничего не вижу.\nпридётся поискать в другом месте.)
+37 r956
+ E: (Whoa, this is a fancy room.\nDon't see Murase, though.)
+ R: (ого, это шикарная комната.\nно мурасэ не видно.)
+38 r957#4
+ E: Guy has his own office, huh?\nHe must be important.
+ R: у него свой кабинет?\nдолжно быть, он важная шишка.
+39 r957#6
+ E: Guy has his own office, huh? Man. If he's got a place\nall to himself, he must be important.
+ R: у него свой кабинет, да? если у него\nесть собственный кабинет, должно быть, он важная шишка.
+40 r958
+ E: Think they'd let us meet him?
+ R: думаешь, они позволят нам с ним \n встретиться?
+41 r959
+ E: We wouldn't get past the front door.
+ R: нас бы и на порог не \n пустили.
+42 r960#4
+ E: Heh, especially if we told\n'em why we're here.
+ R: хех, особенно если бы мы сказали\nим, зачем мы здесь.
+43 r960#6
+ E: Heh, especially if we told 'em we're defending Hamura.\nThey'd hunt us down.
+ R: хех, особенно если бы мы сказали, что защищаем хамуру.\nони бы нас прикончили.
+44 r961#4
+ E: We'll need to find another way in if we\nwant to put the squeeze on Murase.
+ R: нам нужно найти другой способ попасть внутрь,\nесли мы хотим надавить на мурасэ.
+45 r961#6
+ E: If we want to put the squeeze on Murase,\nwe'll need to find another way in.
+ R: если мы хотим надавить на мурасэ,\nнам нужно найти другой способ попасть внутрь.
+46 r962
+ E: Agreed. What're you thinking?
+ R: согласен. что ты думаешь?
+47 r963
+ E: Well, there's a few options on the table.
+ R: ну, есть несколько вариантов.
+48 r964
+ E: As for the best one...
+ R: что касается лучшего...
+49 r965
+ E4: I could try scaling the side of the building,\nthen climbing in through an open window.
+ E6: I could try scaling the side of the building,\nthen climb in through an open window.
+ R: я мог бы попробовать взобраться по стене здания,\nа затем залезть через открытое окно.
+50 r966#4
+ E: Do you even know how to scale a building?\nBesides, people'd see you doing it.
+ R: ты вообще знаешь, как лазать по стенам?\nк тому же, люди увидят, как ты это делаешь.
+51 r966#6
+ E: You even know <font_kind=yakuza_italic>how</font_kind> to scale a building?\nBesides, if you tried that, people'd see you doing it.
+ R: ты вообще знаешь, как лазать по стенам?\nк тому же, если ты попробуешь, люди тебя заметят.
+52 r967#4
+ E: Not to mention the bloodbath\nif someone spotted you...
+ R: не говоря уже о кровавой бане,\nесли тебя кто-то заметит...
+53 r967#6
+ E: And if you climb through into a horde of thugs,\nyou'd never make it out.
+ R: а если ты залезешь в толпу головорезов,\nтебе ни за что не выбраться.
+54 r968
+ E: ...Guess so, yeah.
+ R: ...пожалуй, да.
+55 r969#4
+ E: Let's kill that idea, then.\nYou got a plan B?
+ R: тогда давай забудем об этой идее.\nу тебя есть план б?
+56 r969#6
+ E: That can't be all you got, right?\nYou got a plan B or something?
+ R: это не всё, что у тебя есть, верно?\nу тебя есть план б или что-то в этом роде?
+57 r970
+ E: Maybe I could go undercover.
+ R: может, мне стоит поработать под прикрытием.
+58 r971
+ E: Oh yeah? Who as?
+ R: о да? и кем же?
+59 r972
+ E: I was thinking pizza delivery.
+ R: я думал о доставке пиццы.
+60 r973
+ E: ...You ever seen a pizza guy\nget invited inside?
+ R: ...ты когда-нибудь видел, чтобы доставщика пиццы\nприглашали внутрь?
+61 r974#4
+ E: Right, forget the pizza.\nWhat about some kind of repairman?
+ R: ладно, забудь о пицце.\nкак насчёт какого-нибудь ремонтника?
+62 r974#6
+ E: Okay, let's lose the pizza.\nWhat about a maintenance guy?
+ R: ладно, давай забудем о пицце.\nкак насчёт ремонтника?
+63 r975#4
+ E: Now you're talking my language.\nThey've got jumpsuits over at Don Quijote.
+ R: вот это уже другой разговор.\nу них есть комбинезоны в "дон кихоте".
+64 r975#6
+ E: Whoa... Now you're talking my language.\nThey've got jumpsuits over at Don Quijote.
+ R: ого... вот это уже другой разговор.\nу них есть комбинезоны в "дон кихоте".
+65 r976#4
+ E: Still, you can't show up and expect 'em\nto just let you stroll on in there.
+ R: и всё же, ты не можешь просто прийти и ожидать, что они\nпозволят тебе вот так запросто войти.
+66 r976#6
+ E: Still, you won't be able to stroll on in.\nYou'll need a plan.
+ R: и всё же, ты не сможешь просто так войти.\nтебе нужен план.
+67 r977#4
+ E: True, huh...
+ R: и то верно...
+68 r977#6
+ E: What a shame.
+ R: вот досада.
+69 r978#4
+ E: I think I've got it.
+ R: кажется, я понял.
+70 r978#6
+ E: Maybe that's our ticket in though?
+ R: может, это и есть наш пропуск?
+71 r979
+ E: Huh?
+ R: а?
+72 r980
+ E: What would they do\nif the heater broke?
+ R: что бы они сделали,\nесли бы сломался обогреватель?
+73 r981#4
+ E: Call a repairman, obviously.\nAre you suggesting we just wait 'til it breaks?
+ R: вызвали бы мастера, очевидно.\nты предлагаешь просто подождать, пока он сломается?
+74 r981#6
+ E: Call a repairman, obviously.\nSo what, we wait 'til it breaks?
+ R: вызвали бы мастера, очевидно.\nи что, мы будем ждать, пока он сломается?
+75 r982#4
+ E: I dunno, maybe we could speed things up a bit.
+ R: не знаю, может, мы могли бы \n немного ускорить процесс.
+76 r982#6
+ E: Maybe we could speed things up a bit.
+ R: может, мы могли бы немного ускорить \n процесс.
+77 r983#4
+ E: Never thought I'd see the day\nyou came up with a plan like that.
+ R: никогда бы не подумал, что увижу день,\nкогда ты придумаешь такой план.
+78 r983#6
+ E: Aha... I get ya.
+ R: ага... я тебя понял.
+79 r984#4
+ E: Who are you and where'd\nyou bury Tak's body?
+ R: кто ты такой и где ты закопал\nтело така?
+80 r984#6
+ E: Listen to you, all devious and shit!\nWhat did you do with the real Tak?
+ R: слушай себя, весь такой коварный и всё такое!\nчто ты сделал с настоящим таком?
+81 r985#4
+ E: If I told you I'd have to kill you.
+ R: если бы я сказал тебе, мне \n пришлось бы тебя убить.
+82 r985#6
+ E: Don't know what you're\ntalking about.
+ R: не знаю, о чём ты\nговоришь.
+83 r986#4 *
+ E: Anyway, I'm gonna make things a little chilly\nfor these KJ guys. You keep watch, okay?
+ R: короче, я устрою этим парням из kj холодок.\nа ты стой на стрёме, ладно?
+84 r986#6 [кальк]
+ E: Now, I'm gonna make things a little chilly\nfor these guys. Kaito-san, you keep watch, okay?
+ R: в общем, я собираюсь устроить этим парням небольшой холодок.\nкайто-сан, ты присматривай, ладно?
+85 r987#4
+ E: Sounds good.\nLet's do this shit!
+ R: звучит неплохо.\nдавай сделаем это дерьмо!
+86 r987#6
+ E: Yeah. Come on, let's do this shit!
+ R: ага. давай, сделаем это дерьмо!
+87 r988
+ E: I'll force my way in.\nJust kick down the door and go.
+ R: я прорвусь силой.\nпросто вышибу дверь и зайду.
+88 r989#4
+ E: Dude, they're the yakuza, not you.\nHow bout you put a little more thought into this?
+ R: чувак, это же якудза, а не ты.\nможет, подумаешь ещё немного?
+89 r989#6
+ E: Dude, that should be our last resort, not our Plan A.\nWe've got time, so let's use it, huh?
+ R: чувак, это должно быть нашим последним средством, а не планом а.\nу нас есть время, так давай используем его, а?
+90 r990#4
+ E: I thought you liked things quick and dirty.
+ R: я думал, тебе нравится всё делать \n быстро и грязно.
+91 r990#6
+ E: Kaito-san, I thought you liked things\nquick and dirty.
+ R: кайто-сан, я думал, тебе нравится всё делать\nбыстро и грязно.
+92 r991#4 [кальк]
+ E: Pretty sure that's you, Tak.\nAnyway, you have any other ideas?
+ R: я почти уверен, что это ты, так.\nв любом случае, у тебя есть другие идеи?
+93 r991#6 [кальк]
+ E: Pretty sure that's just you.\nAnyway, got any other ideas?
+ R: я почти уверен, что это ты.\nв любом случае, есть другие идеи?
+94 r992
+ E: (Damn, it's locked.\nGuess I'll just have to pick it.)
+ R: (чёрт, заперто.\nпохоже, придётся взломать.)
+95 r993
+ E: (Huh? Who's texting me?)
+ R: (а? кто мне пишет?)
+96 r994
+ E: (Dammit. Gotta hurry.)
+ R: (чёрт. надо спешить.)
+97 r995#4
+ E: Hey, what are you doing?\nCan I have a few words?
+ R: эй, что ты делаешь?\nможно тебя на пару слов?
+98 r995#6
+ E: Hey, what are you doing?\nLet me talk to you for a bit.
+ R: эй, что ты делаешь?\nдавай поговорим немного.
+99 r996
+ E: (Ugh... Dammit.)
+ R: (тьфу... чёрт.)
+100 r997
+ E: (All right, just have to...)
+ R: (так, просто нужно...)
+101 r998
+ E: (There. No way are they fixing that\nwithout a pro.)
+ R: (вот. теперь им ни за что не починить\nбез мастера.)
+102 r999
+ E: (Now for my disguise.\nDon Quijote, here I come.)
+ R: (теперь маскировка.\nдон кихот, я иду.)
+103 r1000#4
+ E: What's up?
+ R: что такое?
+104 r1000#6
+ E: Hello?
+ R: алло?
+105 r1001#4
+ E: Checkin' in.\nYou get the goods?
+ R: на связи.\nты достал, что нужно?
+106 r1001#6
+ E: Tak! You get the goods?
+ R: так! ты достал, что нужно?
+107 r1002
+ E: Yeah. I'm heading back now.
+ R: ага. я уже возвращаюсь.
+108 r1003#4
+ E: Better hurry, the plan's working.
+ R: поторопись, план работает.
+109 r1003#6
+ E: Good. Better hurry it up.
+ R: хорошо. но поторопись.
+110 r1004#4
+ E: KJ Art's chilling out over here.\nThey just called a repairman.
+ R: в kj art тут холодина.\nони только что вызвали мастера.

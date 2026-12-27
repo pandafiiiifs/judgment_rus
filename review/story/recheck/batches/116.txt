@@ -1,0 +1,162 @@
+## speech_list_judge_main_c09
+1 r269#4 [смысл; смысл]
+ -1 It all started three years ago, when Shono accidentally\nkilled a patient during an AD-9 test. | всё началось три года назад, когда шёно случайно\nубил пациента во время испытания ad-9.
+ E: But those tests are still ongoing.\nThat's why Hamura had all those Kyorei guys killed.
+ O: но эти испытания всё ещё продолжаются.\nвот почему хамура убил всех этих парней из кёрей.
+ N: но эти испытания всё ещё продолжаются.\nвот почему хамура приказал убить всех этих парней из кёрей.
+ W: «had them killed» — приказал убить, а не «убил»
+ +1 But wait. How would a guy like Shono\nget wrapped up with yakuza and assassins? | но подождите. как такой парень, как шёно,\nмог связаться с якудза и убийцами?
+2 r269#6 [смысл; смысл]
+ -1 It all started three years ago, when Shono performed\na test of AD-9... accidentally killing a patient. | всё началось три года назад, когда шёно проводил\nиспытание ad-9... случайно убив пациента.
+ E: But similar tests are still ongoing even now.\nThat's why Hamura had all those Kyorei guys killed.
+ O: но подобные испытания всё ещё продолжаются.\nвот почему хамура убил всех этих парней из кёрей.
+ N: но подобные испытания идут до сих пор.\nвот почему хамура приказал убить всех этих парней из кёрей.
+ W: то же
+ +1 But wait. How would a guy like Shono\nget wrapped up with yakuza and assassins? | но подождите. как такой парень, как шёно,\nмог связаться с якудза и убийцами?
+3 r273#4 [смысл; смысл]
+ -1 But what if someone close to him did? | а что, если они были у кого-то\nиз его окружения?
+ E: Someone Shono knows who's got yakuza ties?\nThe hell could that be?
+ O: кто-то, кого знает шёно, у кого есть связи с якудза?\nчто это, чёрт возьми, может быть?
+ N: кто-то из знакомых шёно со связями в якудза?\nкто это, чёрт возьми, может быть?
+ W: речь о человеке — «кто», а не «что»; первая строка была слишком длинной
+ +1 Shigeru Kajihira, chairman of the Kajihira Group. | шигеру каджихира, председатель группы каджихира.
+4 r273#6 [смысл; смысл]
+ -1 Doesn't have to be Shono himself.\nMaybe someone close to him. | не обязательно сам шёно.\nможет быть, кто-то из его окружения.
+ E: Someone Shono knows who's got yakuza ties?\nThe hell could that be?
+ O: кто-то, кого знает шёно, у кого есть связи с якудза?\nчто это, чёрт возьми, может быть?
+ N: кто-то из знакомых шёно со связями в якудза?\nкто это, чёрт возьми, может быть?
+ W: речь о человеке — «кто», а не «что»; первая строка была слишком длинной
+ +1 The contact between Shono and Hamura must be...\nShigeru Kajihira, chairman of the Kajihira Group. | связующим звеном между шёно и хамурой должен быть...\nшигеру каджихира, председатель группы каджихира.
+5 r274#4 [единообразие; единообразие, имя/термин]
+ -1 Someone Shono knows who's got yakuza ties?\nThe hell could that be? | кто-то из знакомых шёно со связями в якудза?\nкто это, чёрт возьми, может быть?
+ E: Shigeru Kajihira, chairman of the Kajihira Group.
+ O: шигеру каджихира, председатель kajihira group.
+ N: шигеру каджихира, председатель группы каджихира.
+ W: «kajihira group» латиницей; в остальном тексте — «группа каджихира»
+ +1 I'm not so sure about that, Yagami-san. | я не совсем уверен в этом,\nягами-сан.
+6 r274#6 [единообразие; единообразие, имя/термин]
+ -1 Someone Shono knows who's got yakuza ties?\nThe hell could that be? | кто-то из знакомых шёно со связями в якудза?\nкто это, чёрт возьми, может быть?
+ E: The contact between Shono and Hamura must be...\nShigeru Kajihira, chairman of the Kajihira Group.
+ O: связующим звеном между шёно и хамурой должен быть...\nшигеру каджихира, председатель kajihira group.
+ N: связующим звеном между шёно и хамурой должен быть...\nшигеру каджихира, председатель группы каджихира.
+ W: то же
+ +1 No, I'm not so sure... | нет, я не совсем уверен...
+7 r279#4 [калька; калька]
+ -1 Besides, there's no evidence of any\nconnection between him and Shono. | кроме того, нет никаких доказательств какой-либо\nсвязи между ним и шоно.
+ E: I guess you have a point there...
+ O: пожалуй, в этом есть смысл...
+ N: пожалуй, ты прав...
+ W: «you have a point there» → не «в этом есть смысл»
+ +1 Well we can rule Kajihira out.\nWho was Shono's go-between, then? | что ж, мы можем исключить кадзихиру.\nкто тогда был посредником шоно?
+8 r279#6 [калька; калька]
+ -1 Besides, there's no evidence of any connection\nbetween him and Shono. | кроме того, нет никаких доказательств связи\nмежду ним и шоно.
+ E: That's true. I guess you have\na point there...
+ O: это верно. пожалуй, в этом есть\nсмысл...
+ N: это верно. пожалуй, ты\nправ...
+ W: то же
+ +1 Well, there's gotta be some connection between\nShono and Hamura. Question is, who? | должна быть какая-то связь между\nшоно и хамурой. вопрос в том, кто?
+9 r288#4 [калька; калька]
+ -1 Ryusuke Kido, director of the ADDC. | рюсуке кидо, директор addc.
+ E: Oh, I see what you mean!
+ O: о, я понимаю, что ты имеешь \n в виду!
+ N: о, точно!
+ W: «oh, I see what you mean» → не «я понимаю, что ты имеешь в виду»
+ +1 Kido would have access to ADDC funding. | у кидо был бы доступ к финансированию addc.
+10 r289#4 [единообразие; единообразие]
+ -1 Oh, I see what you mean! | о, точно!
+ E: Kido would have access to ADDC funding.
+ O: у кидо был бы доступ к \n финансированию addc.
+ N: у кидо был бы доступ к финансированию addc.
+ W: название центра — «addc», как в словаре
+ +1 There's even been talk of him having\nties to the yakuza somehow, right? | даже ходили слухи, что у него\nесть какие-то связи с якудза, верно?
+11 r289#6 [единообразие; единообразие]
+ -1 ...Interesting. | ...интересно.
+ E: Kido <font_kind=yakuza_italic>would</font_kind> have access to ADDC funding.
+ O: у кидо был бы доступ к \n финансированию addc.
+ N: у кидо был бы доступ к финансированию addc.
+ W: название центра — «addc», как в словаре
+ +1 There's even been talk of him having ties\nto the yakuza somehow, right? | даже ходили слухи, что у него есть связи\nс якудза, верно?
+12 r291#4 [калька; калька]
+ -1 There's even been talk of him having\nties to the yakuza somehow, right? | даже ходили слухи, что у него\nесть какие-то связи с якудза, верно?
+ E: I think you've cracked it,\nYagami-san! It had to be Kido!
+ O: я думаю, ты разгадал это,\nягами-сан! это точно кидо!
+ N: по-моему, ты попал в точку,\nягами-сан! это точно кидо!
+ W: «you've cracked it» → не «ты разгадал это»
+ +1 Uh, I dunno if that's really true. | э-э, что-то я в этом не уверен.
+13 r292#4 [калька; калька]
+ -1 I think you've cracked it,\nYagami-san! It had to be Kido! | по-моему, ты попал в точку,\nягами-сан! это точно кидо!
+ E: Uh, I dunno if that's really true.
+ O: э-э, я не знаю, правда ли \n это.
+ N: э-э, что-то я в этом не уверен.
+ W: «I dunno if that's really true» → не «я не знаю, правда ли это»
+ +1 Why? | почему?
+14 r292#6 [калька; калька]
+ -1 Of course! It had to be Kido! | конечно! это точно кидо!
+ E: Uh, I dunno if that's really true.
+ O: э-э, я не знаю, правда ли \n это.
+ N: э-э, что-то я в этом не уверен.
+ W: «I dunno if that's really true» → не «я не знаю, правда ли это»
+ +1 Why not? | почему нет?
+15 r295#4 [калька; калька]
+ -1 Think back to the AD-9 press conference.\nYou remember the look on Kido's face? | вспомни пресс-конференцию по ad-9.\nпомнишь выражение лица кидо?
+ E: He was so proud. Innocent, even.
+ O: он был так горд. даже невинен.
+ N: он так гордился. словно ни в чём не виноват.
+ W: «innocent, even» → не «даже невинен»
+ +1 But if he knew about all this human experiment\nshit? No way he'd look like that. | но если бы он знал обо всех этих экспериментах\nнад людьми? он бы так не выглядел.
+16 r297#4 [калька; калька]
+ -1 But if he knew about all this human experiment\nshit? No way he'd look like that. | но если бы он знал обо всех этих экспериментах\nнад людьми? он бы так не выглядел.
+ E: Kid's got a point.
+ O: в этом есть смысл.
+ N: а пацан дело говорит.
+ W: «kid's got a point» → не «в этом есть смысл»
+ +1 Hm, then maybe he was only told about the\nexperiments after the conference took place. | хм, тогда, может быть, ему рассказали об\nэкспериментах после конференции.
+17 r297#6 [калька; калька]
+ -1 But if he knew about all this human experiment shit?\nNo way Kido would be so peppy. | но если бы он знал про эти эксперименты над людьми?\nкидо бы так не радовался.
+ E: Kid's got a point.
+ O: в этом есть смысл.
+ N: а пацан дело говорит.
+ W: «kid's got a point» → не «в этом есть смысл»
+ +1 Then... maybe he found out about the experiments\nlater. After the conference took place. | тогда... может быть, он узнал об экспериментах\nпозже. после конференции.
+18 r299#4 [калька; калька]
+ -1 Hm, then maybe he was only told about the\nexperiments after the conference took place. | хм, тогда, может быть, ему рассказали об\nэкспериментах после конференции.
+ E: That would still make sense, right?
+ O: это все еще имело бы смысл, \n верно?
+ N: так ведь тоже всё сходится, да?
+ W: «that would still make sense» → не «это все еще имело бы смысл»
+ +1 Uh... | э-э...
+19 r299#6 [калька; калька]
+ -1 Then... maybe he found out about the experiments\nlater. After the conference took place. | тогда... может быть, он узнал об экспериментах\nпозже. после конференции.
+ E: That would still make sense, right?
+ O: это все еще имело бы смысл, \n верно?
+ N: так ведь тоже всё сходится, да?
+ W: «that would still make sense» → не «это все еще имело бы смысл»
+ +1 Uh... | э-э...
+20 r301#4 [смысл; смысл]
+ -1 Uh... | э-э...
+ E: First, Shono gets Kido to sign off on the AD-9\npaper and publicly gives him all the credit.
+ O: сначала шоно заставляет кидо подписать документы\nпо ad-9 и публично приписывает ему все заслуги.
+ N: сначала шоно получает подпись кидо под статьёй\nоб ad-9 и публично отдаёт ему все лавры.
+ W: «sign off on the paper» — подписать статью, а не «подписать документы»
+ +1 Thrilled about the possibilities, Kido proudly\npresents the research at that press conference. | воодушевленный перспективами, кидо гордо\nпредставляет исследование на пресс-конференции.
+21 r301#6 [смысл; смысл]
+ -1 Uh... | э-э...
+ E: For Shono's first move, he gets Kido to sign off on the\nAD-9 paper, and lets him take the public credit.
+ O: для начала шоно заставляет кидо подписать документы\nпо ad-9 и позволяет ему получить публичное признание.
+ N: первым делом шоно получает подпись кидо под статьёй\nоб ad-9 и позволяет ему пожать лавры.
+ W: то же
+ +1 Thrilled about the possibilities, Kido proudly presents\nthe research at that press conference. | воодушевленный перспективами, кидо гордо представляет\nисследование на пресс-конференции.
+22 r313#4 [калька; калька]
+ -1 When was the Mole's first murder? | когда было первое убийство крота?
+ E: <color=ｍonologue>(The first time Shono actually used an assassin\nwould have to be...)</color>
+ O: <color=ｍonologue>(первый раз, когда шоно действительно использовал убийцу,\nдолжен был быть...)</color>
+ N: <color=ｍonologue>(впервые шоно прибегнул к услугам убийцы...\nскорее всего, это было...)</color>
+ W: «первый раз... должен был быть» — неграмотно
+ +1 Shono murdered a patient, Waku-san, three years ago.\nHe and the Mole may have started working together then. | три года назад шоно убил пациента, ваку-сана.\nвозможно, тогда они с кротом начали работать вместе.
+23 r313#6 [калька; калька]
+ -1 When was the Mole's first murder? | когда было первое убийство крота?
+ E: <color=ｍonologue>(The first time Shono actually used an assassin\nwould have to be...)</color>
+ O: <color=ｍonologue>(первый раз, когда шоно действительно использовал убийцу,\nдолжен был быть...)</color>
+ N: <color=ｍonologue>(впервые шоно прибегнул к услугам убийцы...\nскорее всего, это было...)</color>
+ W: «первый раз... должен был быть» — неграмотно
+ +1 Three years ago, Shono murdered that patient.\nMaybe he got in contact with the Mole around then. | три года назад шоно убил того пациента.\nвозможно, он связался с кротом примерно тогда.

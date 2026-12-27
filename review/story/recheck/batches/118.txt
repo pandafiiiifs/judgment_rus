@@ -1,0 +1,155 @@
+## speech_list_judge_main_c09
+1 r359#4 [калька; калька]
+ -1 Defend him all you want,\nbut the guy's a murderer. | защищай его сколько хочешь,\nно этот парень убийца.
+ E: That's why the whole thing was such a big deal.\nEveryone realized the court made a mistake.
+ O: вот почему все это было таким важным делом.\nвсе поняли, что суд ошибся.
+ N: потому-то и поднялся такой шум.\nвсе поняли, что суд ошибся.
+ W: «вот почему все это было таким важным делом» — дословно
+ +1 It took the death of an innocent girl for them\nto realize that Okubo probably did it after all. | потребовалась смерть невинной девушки, чтобы все\nпоняли: убийца, скорее всего, всё-таки окубо.
+2 r360#4 [калька; калька]
+ -1 That's why the whole thing was such a big deal.\nEveryone realized the court made a mistake. | потому-то и поднялся такой шум.\nвсе поняли, что суд ошибся.
+ E: It took the death of an innocent girl for them\nto realize that Okubo probably did it after all.
+ O: потребовалась смерть невинной девушки, чтобы они\nпоняли, что окубо, вероятно, все-таки сделал это.
+ N: потребовалась смерть невинной девушки, чтобы все\nпоняли: убийца, скорее всего, всё-таки окубо.
+ W: «окубо, вероятно, все-таки сделал это» — дословно
+ +1 Yet here you are, claiming the court\ngot it right. Claiming Okubo's innocent. | и все же ты утверждаешь, что суд\nбыл прав. утверждаешь, что окубо невиновен.
+3 r363#6 [калька; калька]
+ -1 Yet here you are, claiming the court got it right\nand Okubo's innocent. | и все же ты утверждаешь, что суд был прав\nи окубо невиновен.
+ E: But Emi Terasawa's still dead. And you just can't\nface the fact that it was your fault. Right?
+ O: но эми терасава все еще мертва. и ты просто не можешь\nсмириться с тем, что это была твоя вина. верно?
+ N: но эми терасава мертва. и ты просто не можешь\nсмириться с тем, что это твоя вина. верно?
+ W: «still dead» → не «все еще мертва»
+ +1 That's enough, Sugiura!\nLearn to shut the fuck up! | хватит, сугиура!\nнаучись держать язык за зубами!
+4 r366#4 [калька; калька]
+ -1 ...Look, I know I get swept up in\nmy emotions pretty easily sometimes. | ...слушай, я знаю, что иногда\nподдаюсь эмоциям.
+ E: All the same,\nI'm trying to be fair here.
+ O: тем не менее,\nя пытаюсь быть справедливым.
+ N: и всё же\nя стараюсь быть объективным.
+ W: «all the same» → не «тем не менее»
+ +1 Are you? | правда?
+5 r366#6 [калька; калька]
+ -1 ...Look, I get it. I know it's easy for me\nto get swept up in my emotions. | ...слушай, я понимаю. я знаю, что мне легко\nподдаться эмоциям.
+ E: That's why I'm trying\nto be fair here.
+ O: вот почему я пытаюсь\nбыть справедливым.
+ N: вот почему я стараюсь\nбыть объективным.
+ W: «fair» здесь — объективным
+ +1 Say what? | что?
+6 r369#6 [единообразие; единообразие]
+ -1 If we wanna treat Yagami-san's theory\nlike it's the truth... | если мы хотим рассматривать теорию ягами-сана\nкак правду...
+ E: ...Then we'll have to know if Okubo's really innocent.\nOr that he did kill Waku-san back at the ADDC.
+ O: ...тогда нам нужно знать, действительно ли окубо невиновен.\nили он убил ваку-сана в addc.
+ N: ...тогда нужно выяснить, действительно ли окубо невиновен.\nили он всё-таки убил ваку-сана в addc.
+ W: название центра — «addc», как в словаре
+ +1 Just like that?\nWhat're we s'posed to do? | вот так просто?\nи что нам делать?
+7 r370#6 [калька; калька]
+ -1 ...Then we'll have to know if Okubo's really innocent.\nOr that he did kill Waku-san back at the ADDC. | ...тогда нужно выяснить, действительно ли окубо невиновен.\nили он всё-таки убил ваку-сана в addc.
+ E: Just like that?\nWhat're we s'posed to do?
+ O: вот так просто?\nчто мы должны делать?
+ N: вот так просто?\nи что нам делать?
+ W: «what're we s'posed to do» → не «что мы должны делать»
+ +1 We talk to Okubo. | мы поговорим с окубо.
+8 r372#4 [калька; калька]
+ -1 It's simple. | это просто.
+ E: We just go to Okubo\nand ask if he did it.
+ O: мы просто пойдем к окубо\nи спросим, сделал ли он это.
+ N: мы просто пойдём к окубо\nи спросим, он ли это сделал.
+ W: «ask if he did it» → не «спросим, сделал ли он это»
+ +1 You wanna talk to him face-to-face?\nMeeting with a death row inmate isn't that easy. | хочешь поговорить с ним лично?\nвстретиться с приговорённым к смерти не так-то просто.
+9 r374#4 [грамматика; ты/вы, род, склонение]
+ -1 You wanna talk to him face-to-face?\nMeeting with a death row inmate isn't that easy. | хочешь поговорить с ним лично?\nвстретиться с приговорённым к смерти не так-то просто.
+ E: A lawyer like you should have\nno problem setting that up. Right?
+ O: адвокат, вроде тебя, должен\nлегко с этим справиться. верно?
+ N: такой адвокат, как ты, должен\nлегко это устроить. верно?
+ W: «адвокат, вроде тебя,» — неверная пунктуация
+ +1 <color=ｍonologue>(Shinpei Okubo is still in jail.\nI could meet him, but...)</color> | <color=ｍonologue>(синпей окубо всё ещё в тюрьме.\nя мог бы встретиться с ним, но...)</color>
+10 r379#4 [калька; калька]
+ -1 But I... I abandoned him.\nTold him he'd be better off just giving up. | но я... я бросил его.\nсказал ему, что ему лучше просто сдаться.
+ E: Fine, but that's a pretty weak excuse\nfor not going to talk to him now.
+ O: ладно, но это довольно слабая отговорка,\nчтобы не идти с ним разговаривать сейчас.
+ N: ладно, но это довольно слабая отговорка,\nчтобы сейчас с ним не поговорить.
+ W: «чтобы не идти с ним разговаривать сейчас» — порядок слов
+ +1 If you really wanna pursue this case,\nyou don't have a choice, Yagami-san. | если ты действительно хочешь расследовать это дело,\nу тебя нет выбора, ягами-сан.
+11 r379#6 [калька; калька]
+ -1 But I... I abandoned him.\nTold him he should give up. | но я... я бросил его.\nсказал ему сдаться.
+ E: All the same... that's no reason\nnot to talk to him now.
+ O: тем не менее... это не причина\nне говорить с ним сейчас.
+ N: и всё же... это не повод\nне поговорить с ним сейчас.
+ W: «all the same» → не «тем не менее»
+ +1 Yagami-san... If you want to solve this,\nyou don't have a choice. | ягами-сан... если ты хочешь раскрыть это дело,\nу тебя нет выбора.
+12 r384#4 [калька; калька]
+ -1 Yes? | да?
+ E: Let's go talk to Okubo.\nThink you can arrange that for me?
+ O: пойдём поговорим с окубо.\nдумаешь, сможешь это для меня устроить?
+ N: пойдём поговорим с окубо.\nсможешь это устроить?
+ W: «think you can arrange that for me» → не «думаешь, сможешь это для меня устроить»
+ +1 I can try.\nLet me get in touch with the prison. | попробую.\nсейчас свяжусь с тюрьмой.
+13 r385#4 [грамматика; ты/вы, род, склонение]
+ -1 Let's go talk to Okubo.\nThink you can arrange that for me? | пойдём поговорим с окубо.\nсможешь это устроить?
+ E: I can try.\nLet me get in touch with the prison.
+ O: я могу попробовать.\nдайте мне связаться с тюрьмой.
+ N: попробую.\nсейчас свяжусь с тюрьмой.
+ W: хошино говорит ягами «ты»; «дайте мне связаться» — калька
+ +1 Thanks.\nI'll be at Genda's if you wanna find me. | спасибо.\nя буду у генды, если захочешь меня найти.
+14 r385#6 [грамматика; ты/вы, род, склонение]
+ -1 I wanna talk to Shinpei Okubo.\nSo... can you arrange that? | я хочу поговорить с синпеем окубо.\nтак... можешь это устроить?
+ E: I can try.\nLet me get in touch with the prison.
+ O: я могу попробовать.\nдайте мне связаться с тюрьмой.
+ N: попробую.\nсейчас свяжусь с тюрьмой.
+ W: хошино говорит ягами «ты»; «дайте мне связаться» — калька
+ +1 In the meantime, I'm gonna review\nthe Okubo case files again. | тем временем я ещё раз просмотрю\nматериалы дела окубо.
+15 r389#4 [калька; калька]
+ -1 All right. | хорошо.
+ E: Guess I was pretty harsh earlier.\nSorry about that.
+ O: наверное, я был слишком резок раньше.\nизвини за это.
+ N: наверное, я был слишком резок.\nизвини.
+ W: «earlier», «sorry about that» → не «раньше», «извини за это»
+ +1 Goin' to see Okubo, huh?\nWon't be easy for you... but you can do it, man. | идёшь к окубо, да?\nэто будет нелегко для тебя... но ты справишься.
+16 r389#6 [калька; калька]
+ -1 Got it. | понял.
+ E: Guess I was kinda\nharsh earlier... Sorry.
+ O: наверное, я был немного\nрезок раньше... извини.
+ N: наверное, я был немного\nрезок... извини.
+ W: то же
+ +1 Goin' to see Okubo, huh...?\nSounds like it ain't gonna be easy on you. | идёшь к окубо, да...?\nпохоже, тебе будет нелегко.
+17 r393#4 [единообразие; единообразие]
+ -1 Oh, Yagami.\nYou need something? | о, ягами.\nтебе что-то нужно?
+ E: Mind if I look over a case file?\nThe ADDC one, from three years ago.
+ O: не возражаешь, если я посмотрю материалы дела?\nдело addc, трёхлетней давности.
+ N: не возражаешь, если я посмотрю материалы дела?\nдело addc трёхлетней давности.
+ W: название центра — «addc», как в словаре
+ +1 I'm seeing Okubo soon. | я скоро увижусь с окубо.
+18 r393#6 [единообразие; единообразие]
+ -1 Oh... Need something, Yagami? | о... что-то нужно, ягами?
+ E: Mind if I look over a case file?\nThe ADDC one, from three years ago.
+ O: не возражаешь, если я посмотрю материалы дела?\nдело addc, трёхлетней давности.
+ N: не возражаешь, если я посмотрю материалы дела?\nдело addc трёхлетней давности.
+ W: название центра — «addc», как в словаре
+ +1 I'm going to see Shinpei Okubo soon. | я скоро увижусь с синпеем окубо.
+19 r395#4 [калька; калька]
+ -1 I'm seeing Okubo soon. | я скоро увижусь с окубо.
+ E: Huh? What do you mean,\nyou're seeing Okubo?
+ O: а? что ты имеешь в виду,\nты увидишься с окубо?
+ N: а? в смысле,\nты увидишься с окубо?
+ W: «what do you mean» → не «что ты имеешь в виду»
+ +1 Hold on, I'll go pull the documents up. | подожди, я сейчас подниму документы.
+20 r403#4 [калька; калька]
+ -1 Well, er... | ну, э...
+ E: Yagami-san. I think you should look them over\nif you're going to talk to Okubo.
+ O: ягами-сан. я думаю, тебе стоит их просмотреть,\nесли ты собираешься поговорить с окубо.
+ N: ягами-сан. по-моему, тебе стоит их просмотреть,\nесли ты собираешься говорить с окубо.
+ W: «I think you should» → не «я думаю, тебе стоит»
+ +1 If you really don't need them, just leave them here.\nI'll put everything back later.  | если они тебе правда не нужны, просто оставь их здесь.\nя потом всё уберу.
+21 r403#6 [калька; калька]
+ -1 I don't know if... | я не знаю, стоит ли...
+ E: I think you should look them over\nif you're going to see Okubo.
+ O: я думаю, тебе стоит их просмотреть,\nесли ты собираешься увидеться с окубо.
+ N: по-моему, тебе стоит их просмотреть,\nесли ты собираешься увидеться с окубо.
+ W: то же
+ +1 If you really don't need them, just leave them here.\nI'll put everything back later.  | если они тебе правда не нужны, просто оставь их здесь.\nя потом всё уберу.
+22 r410#4 [калька; калька]
+ -1 No ash in her lungs, so she didn't inhale any smoke.\nEmi died before the fire started. | в лёгких нет пепла, значит, она не вдыхала дым.\nэми умерла до начала пожара.
+ E: Shinpei Okubo, the victim's boyfriend and roommate,\nwas found at the scene and arrested.
+ O: синпей окубо, парень и сосед жертвы,\nбыл найден на месте преступления и арестован.
+ N: синпей окубо, парень жертвы, живший с ней,\nбыл задержан на месте преступления.
+ W: «парень и сосед жертвы был найден... и арестован» — дословно
+ +1 Murder weapon is thought to be a kitchen knife.\nIt was covered in Okubo's prints. | орудием убийства считается кухонный нож.\nна нём полно отпечатков окубо.

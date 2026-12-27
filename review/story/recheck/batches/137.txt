@@ -1,0 +1,169 @@
+## speech_list_judge_main_c12
+1 r8#4 [калька; калька]
+ -1 We'll never get anywhere like this. | так мы никогда ни к чему\nне придём.
+ E: You say that, yes. But we're only trying\nto protect the defendant's best interests.
+ O: вы так говорите, да. но мы лишь пытаемся\nзащитить интересы подсудимого.
+ N: это вы так говорите. но мы лишь пытаемся\nзащитить интересы подсудимого.
+ W: «you say that, yes» → не «вы так говорите, да»
+ +1 The rifling marks on the bullet are\nunshakable proof of guilt. | следы нарезов на пуле —\nнеопровержимое доказательство вины.
+2 r8#6 [калька; калька]
+ -1 We'll never get anywhere like this. | так мы никогда ни к чему\nне придём.
+ E: You say that, but we're only trying to protect\nthe defendant's best interests.
+ O: вы так говорите, но мы лишь пытаемся защитить\nинтересы подсудимого.
+ N: это вы так говорите, но мы лишь пытаемся защитить\nинтересы подсудимого.
+ W: то же
+ +1 The rifling marks on the bullet\nare undeniable proof of guilt. | следы нарезов на пуле —\nнеоспоримое доказательство вины.
+3 r9#4 [калька; калька]
+ -1 You say that, yes. But we're only trying\nto protect the defendant's best interests. | это вы так говорите. но мы лишь пытаемся\nзащитить интересы подсудимого.
+ E: The rifling marks on the bullet are\nunshakable proof of guilt.
+ O: следы нарезов на пуле являются\nнеопровержимым доказательством вины.
+ N: следы нарезов на пуле —\nнеопровержимое доказательство вины.
+ W: «являются» — канцелярит
+ +1 You really want to plead innocent\nwith such a severe disadvantage? | вы правда хотите настаивать на невиновности\nв таком невыгодном положении?
+4 r9#6 [калька; калька]
+ -1 You say that, but we're only trying to protect\nthe defendant's best interests. | это вы так говорите, но мы лишь пытаемся защитить\nинтересы подсудимого.
+ E: The rifling marks on the bullet\nare undeniable proof of guilt.
+ O: следы нарезов на пуле являются\nнеоспоримым доказательством вины.
+ N: следы нарезов на пуле —\nнеоспоримое доказательство вины.
+ W: то же
+ +1 You really want to plead innocent\nat that kind of disadvantage? | вы правда хотите настаивать на невиновности\nв таком невыгодном положении?
+5 r10#4 [калька; калька]
+ -1 The rifling marks on the bullet are\nunshakable proof of guilt. | следы нарезов на пуле —\nнеопровержимое доказательство вины.
+ E: You really want to plead innocent\nwith such a severe disadvantage?
+ O: вы действительно хотите признать себя невиновным\nс таким серьёзным недостатком?
+ N: вы правда хотите настаивать на невиновности\nв таком невыгодном положении?
+ W: «признать себя невиновным с таким серьёзным недостатком» — дословно
+ +1 How does the defense respond? You can also bargain\nfor a lesser sentence if you so desire. | что скажет защита? вы также можете поторговаться\nо смягчении приговора, если захотите.
+6 r10#6 [калька; калька]
+ -1 The rifling marks on the bullet\nare undeniable proof of guilt. | следы нарезов на пуле —\nнеоспоримое доказательство вины.
+ E: You really want to plead innocent\nat that kind of disadvantage?
+ O: вы действительно хотите признать себя невиновным\nс таким серьёзным минусом?
+ N: вы правда хотите настаивать на невиновности\nв таком невыгодном положении?
+ W: то же
+ +1 Your response? Remember that you can\nbargain for a lesser sentence. | ваш ответ? помните, что вы можете\nпоторговаться о смягчении приговора.
+7 r20#4 [калька; калька]
+ -1 Back when he was startin' out, his boss on the force\nwas working as a Tojo Clan go-between on the side. | когда он только начинал, его босс в полиции\nподрабатывал посредником у клана тодзё.
+ E: In exchange for kickbacks and whores, of course.\nKinda shit you see every day in Kamurocho.
+ O: в обмен на откаты и шлюх, конечно.\nтакое дерьмо ты видишь каждый день в камурочо.
+ N: в обмен на откаты и шлюх, конечно.\nв камурочо такое дерьмо на каждом шагу.
+ W: «такое дерьмо ты видишь каждый день» — дословно
+ +1 But one day, that boss went and threw himself off a roof.\nRight when they were gonna haul him in, too. | но однажды этот босс взял и выбросился с крыши.\nкак раз когда его собирались арестовать.
+8 r20#6 [калька; калька]
+ -1 Back when Kuroiwa started out, his boss on the force\nhad a side job, too. Workin' as a Tojo Clan go-between. | когда куроива только начинал, его босс в полиции\nтоже подрабатывал. работал посредником у клана тодзё.
+ E: In exchange for kickbacks and whores.\nKinda shit you see every day in Kamurocho.
+ O: в обмен на откаты и шлюх.\nтакое дерьмо ты видишь каждый день в камурочо.
+ N: в обмен на откаты и шлюх.\nв камурочо такое дерьмо на каждом шагу.
+ W: то же
+ +1 But one day, that boss went and threw himself off a roof.\nRight when they were gonna arrest him. | но однажды этот босс взял и выбросился с крыши.\nкак раз когда его собирались арестовать.
+9 r28#4 [калька; калька]
+ -1 What the hell... | какого чёрта...
+ E: From what I've heard, it's possible\nthat hanging was actually a homicide.
+ O: насколько я слышал, возможно,\nчто повешение на самом деле было убийством.
+ N: я слышал, что повешение,\nвозможно, было убийством.
+ W: «насколько я слышал, возможно, что» — громоздко
+ +1 Maybe, just maybe...\nSomeone wanted revenge on the snitch. | и, может быть... кто-то хотел\nотомстить стукачу.
+10 r29#4 [калька; калька]
+ -1 From what I've heard, it's possible\nthat hanging was actually a homicide. | я слышал, что повешение,\nвозможно, было убийством.
+ E: Maybe, just maybe...\nSomeone wanted revenge on the snitch.
+ O: может быть, просто может быть...\nкто-то хотел отомстить стукачу.
+ N: и, может быть... кто-то хотел\nотомстить стукачу.
+ W: «may be, just maybe» → не «может быть, просто может быть»
+ +1 After the dust cleared, a new dirty cop had risen\nfrom the ashes. With his boss's connections, and then some. | когда пыль улеглась, из пепла восстал\nновый продажный коп. со связями своего босса и даже больше.
+11 r29#6 [калька; калька]
+ -1 Some people think the hanging\nwas actually a homicide. | некоторые люди думают, что повешение\nна самом деле было убийством.
+ E: Just maybe... someone wanted revenge\non the snitch.
+ O: просто может быть... кто-то хотел отомстить\nстукачу.
+ N: и, может быть... кто-то хотел отомстить\nстукачу.
+ W: то же
+ +1 After that... a new dirty cop rose from the ashes.\nWith his boss's connections, and then some. | после этого... из пепла восстал новый продажный коп.\nсо связями своего босса и даже больше.
+12 r32#4 [калька; калька]
+ -1 He's been in bed with the yakuza ever since.\nTurns out, this guy's our top detective, too. | с тех пор он в сговоре с якудза.\nоказывается, этот парень ещё и наш лучший детектив.
+ E: And you're saying that's Kuroiwa?
+ O: и ты говоришь, что это куроива?
+ N: и ты хочешь сказать, что это куроива?
+ W: «you're saying» → не «ты говоришь»
+ +1 Hey, I'm just telling you what I heard.\nYou're the one who asked about warning signs. | эй, я просто говорю тебе то, что слышал.\nты же сам спросил о тревожных сигналах.
+13 r32#6 [калька; калька]
+ -1 He's been in bed with the yakuza ever since.\nOn top of being our ace detective, too. | с тех пор он в сговоре с якудза.\nи вдобавок ко всему, он наш лучший детектив.
+ E: And you're saying that's Kuroiwa?
+ O: и ты говоришь, что это куроива?
+ N: и ты хочешь сказать, что это куроива?
+ W: «you're saying» → не «ты говоришь»
+ +1 That's just what I heard.\nYou asked about warning signs. | это просто то, что я слышал.\nты спросил о тревожных сигналах.
+14 r37#4 [калька; калька]
+ -1 Come on, I'll be fine.\nI'm not a little kid. | да ладно, со мной всё будет в порядке.\nя не маленький ребёнок.
+ E: I know that.\nEither way, we're done for today.
+ O: я знаю.\nв любом случае, на сегодня мы закончили.
+ N: я знаю.\nтак или иначе, на сегодня мы закончили.
+ W: «either way» → не «в любом случае»
+ +1 Oh. Okay then.\nI'll see you around, Yagami-san. | ох. хорошо.\nувидимся, ягами-сан.
+15 r37#6 [калька; калька]
+ -1 Come on, I'll be fine.\nI'm not a little kid. | да ладно, со мной всё будет в порядке.\nя не маленький ребёнок.
+ E: I know that. Either way,\nwe're done for today.
+ O: я знаю. в любом случае,\nна сегодня мы закончили.
+ N: я знаю. так или иначе,\nна сегодня мы закончили.
+ W: то же
+ +1 Are we...? Okay... | мы...? хорошо...
+16 r42#4 [калька; калька]
+ -1 Someone's got eyes on your place. | кто-то следит за твоим домом.
+ E: Smells like it does when\na journalist stakes out a shoot.
+ O: пахнет так же, как когда журналист\nвыслеживает съёмку.
+ N: так пахнет, когда журналист\nкараулит кадр.
+ W: «пахнет так же, как когда журналист выслеживает съёмку» — дословно
+ +1 How can you tell? | откуда ты знаешь?
+17 r42#6 [калька; калька]
+ -1 Someone's got eyes on your place. | кто-то следит за твоим домом.
+ E: Smells like it does when a journalist\nstakes out a shoot.
+ O: пахнет так же, как когда журналист\nвыслеживает съёмку.
+ N: так пахнет, когда журналист\nкараулит кадр.
+ W: «пахнет так же, как когда журналист выслеживает съёмку» — дословно
+ +1 How can you tell? | откуда ты знаешь?
+18 r50#6 [калька; калька]
+ -1 ...I bet. | ...ещё бы.
+ E: How about that.
+ O: как тебе такое.
+ N: надо же.
+ W: «how about that» → не «как тебе такое»
+ +1 So the Mole was a police detective\nall along? | так крот всё это время был детективом\nполиции?
+19 r51#4 [смысл; смысл]
+ -1 Heh. Nice work. | хех. неплохая работа.
+ E: A police detective\ncum serial murderer.
+ O: полицейский детектив,\nсерийный убийца.
+ N: полицейский детектив —\nон же серийный убийца.
+ W: «cum» — «он же», а не перечисление через запятую
+ +1 If you're telling the truth... There's a trail\nof death following AD-9 every step of the way. | если ты говоришь правду... за ad-9 тянется\nцелый шлейф смертей.
+20 r54#4 [единообразие; единообразие, имя/термин]
+ -1 It all leads back to the human experiments.\nThe patient Shono killed, Waku-san. Emi Terasawa. | всё сводится к экспериментам над людьми.\nпациент, которого убил сёно, ваку-сан. эми тэрасава.
+ E: Hashiki from the ADDC. Shintani.\nEvery single one of them.
+ O: хасики из цимп. синтани.\nкаждый из них.
+ N: хасики из addc. синтани.\nкаждый из них.
+ W: «цимп» — ошибочная аббревиатура; addc — по словарю
+ +1 Maybe so... but without evidence, this is nothing\nmore than a well-crafted hypothesis. | возможно... но без доказательств это всего лишь\nхорошо продуманная гипотеза.
+21 r56#4 [калька; калька]
+ -1 Maybe so... but without evidence, this is nothing\nmore than a well-crafted hypothesis. | возможно... но без доказательств это всего лишь\nхорошо продуманная гипотеза.
+ E: Believe me, I know that already.
+ O: поверь мне, я это уже знаю.
+ N: поверь, я и сам это знаю.
+ W: «believe me, I know that already» → не «поверь мне, я это уже знаю»
+ +1 All right, I've heard what you have to say.\nBut Chairman Kajihira still wants to meet with you. | хорошо, я выслушал всё, что вы хотели сказать.\nно председатель кадзихира всё ещё хочет встретиться с вами.
+22 r56#6 [калька; калька]
+ -1 But without evidence, all this is just\na well-crafted hypothesis. | но без доказательств всё это лишь\nхорошо продуманная гипотеза.
+ E: Believe me, I know that already.
+ O: поверь мне, я это уже знаю.
+ N: поверь, я и сам это знаю.
+ W: «believe me, I know that already» → не «поверь мне, я это уже знаю»
+ +1 Well, you've made your point. But...\nChairman Kajihira still wants to meet with you. | что ж, вы высказались. но...\nпредседатель кадзихира всё ещё хочет встретиться с вами.
+23 r60#4 [калька; калька]
+ -1 Then you can tell it to him, too. | тогда ты можешь рассказать это и\nему.
+ E: I'm little more than a messenger, after all.
+ O: в конце концов, я всего лишь \n посланник.
+ N: я ведь всего лишь\nпосланник.
+ W: «after all» → «ведь», не «в конце концов»
+ +1 And if I refuse? | а если я откажусь?
+24 r62#6 [калька; калька]
+ -1 And if I refuse? | а если я откажусь?
+ E: You should know he isn't your enemy.
+ O: вы должны знать, что он вам \n не враг.
+ N: знайте: он вам\nне враг.
+ W: «you should know» → не «вы должны знать»
+ +1 He may even help you fill in some details that\nyou wouldn't otherwise be privy to. | возможно, он даже поможет вам узнать детали,\nкоторых у вас нет.

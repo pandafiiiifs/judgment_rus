@@ -1,0 +1,303 @@
+## speech_list_judge_main_c01
+1 r368#6
+ E: Huh?
+ R: а?
+2 r369#4
+ E: I thought it was just a little scuffle, though.\nYou're saying you abducted Kume on a crowded public street?
+ R: но я думал, что это была просто небольшая потасовка...\nты говоришь, что похитил кумэ на людной улице?
+3 r369#6
+ E: But I thought it was just a little scuffle, right...?\nThen, you abducted him? On a crowded public street?
+ R: но я думал, что это была просто небольшая потасовка, верно...?\nтогда ты похитил его? на людной улице?
+4 r370#4
+ E: Yup. Amour's one of the family businesses.
+ R: ага. "амур" — один из семейных \n бизнесов.
+5 r370#6
+ E: Yup. Amour's one of the\nfamily businesses.
+ R: ага. "амур" — один из\nсемейных бизнесов.
+6 r371
+ E: So I went in, kicked the customers out...\nand kicked the crap outta Kume.
+ R: так что я вошел, выгнал всех клиентов...\nи выбил из кумэ всё дерьмо.
+7 r372#4
+ E: Uh huh.
+ R: ага.
+8 r372#6
+ E: I see.
+ R: ясно.
+9 r373#4
+ E: But I'm tellin' you, I didn't kill the guy.\nJust tossed him out the back door when I was done with him.
+ R: но говорю тебе, я не убивал этого парня.\nпросто вышвырнул его через заднюю дверь, когда закончил с ним.
+10 r373#6
+ E: But I didn't kill the guy. Just tossed him\nout the back door when I was done with him.
+ R: но я не убивал этого парня. просто вышвырнул его\nчерез заднюю дверь, когда закончил с ним.
+11 r374
+ E: I left right after, too...\nFew minutes before midnight.
+ R: я тоже сразу ушел...\nза несколько минут до полуночи.
+12 r375#6
+ E: Is there a security camera by the back door?
+ R: есть ли камера наблюдения у задней \n двери?
+13 r376#6
+ E: Yup. Sounds like it's broken, though.
+ R: ага. похоже, она сломана.
+14 r377#4
+ E: So you were seen dragging Kume into the club...\nThen he was found in the morning with his eyes gouged out.
+ R: значит, тебя видели, как ты затаскиваешь кумэ в клуб...\nа утром его нашли с выколотыми глазами.
+15 r377#6
+ E: So you were seen dragging Kume into the club...\nThen he was found with his eyes gouged out.
+ R: значит, тебя видели, как ты затаскиваешь кумэ в клуб...\nа потом его нашли с выколотыми глазами.
+16 r378
+ E: I'd arrest you too if I was a cop.
+ R: я бы тоже тебя арестовал, будь \n я копом.
+17 r380#4
+ E: What do we have on the victim?
+ R: что у нас есть по жертве?
+18 r380#6
+ E: I wanna know some more about the victim.
+ R: я хочу узнать побольше о жертве.
+19 r381
+ E: Toshiro Kume, 34.\nRun-of-the-mill Kyorei grunt.
+ R: тосиро кумэ, 34 года.\nрядовой громила кёрэй.
+20 r382#4
+ E: Was Kume alone when you ran into him?
+ R: кумэ был один, когда ты столкнулся \n с ним?
+21 r382#6
+ E: Was Kume alone in Kamurocho when\nyou ran into him?
+ R: кумэ был один в камуротё, когда\nты столкнулся с ним?
+22 r383#4
+ E: Hard to believe he'd take\nthat kind of risk in hostile territory.
+ R: трудно поверить, что он бы\nпошел на такой риск на вражеской территории.
+23 r383#6
+ E: Hard to believe he'd take that\nrisk in a hostile family's territory.
+ R: трудно поверить, что он пошёл бы на такой\nриск на территории враждебного клана.
+24 r384#4
+ E: It was him and one more. Probably another\nKyorei asshole. Don't know his name, though.
+ R: это был он и ещё один. наверное, ещё один\nмудак из клана кёрэй. но имени его я не знаю.
+25 r384#6
+ E: Mm, it was him and one more.\nProbably another Kyorei asshole. Don't know his name.
+ R: м-м, это был он и ещё один.\nнаверное, ещё один мудак из кёрэй. не знаю, как его зовут.
+26 r385#4
+ E: So there were two of them,\nand how many of you?
+ R: то есть их было двое,\nа сколько было вас?
+27 r385#6
+ E: So two Kyorei Clan members against...?
+ R: то есть двое из клана кёрэй \n против...?
+28 r386#4
+ E: I'd say there was probably five,\nincluding me.
+ R: я бы сказал, что нас было, наверное, пятеро,\nвключая меня.
+29 r386#6
+ E: Including me, five from the Matsugane.
+ R: включая меня, пятеро из клана мацуганэ.
+30 r387#4
+ E: Why didn't you guys take\nKume's friend in, too?
+ R: почему вы не схватили\nи друга кумэ тоже?
+31 r387#6
+ E: Why didn't you guys pull Kume's friend\ninto Amour, too?
+ R: почему вы не затащили друга кумэ\nв "амур" тоже?
+32 r388#4
+ E: We tried. Bastard ran like\nthe goddamn wind, though.
+ R: мы пытались. но этот ублюдок бегал как\nчёртов ветер.
+33 r388#6
+ E: He bolted before we had a chance.\nHeh... Scared out of his goddamn mind.
+ R: он сбежал, прежде чем у нас появился шанс.\nхех... напуган до усрачки.
+34 r389
+ E: Who's the detective in charge of the case?
+ R: кто тот детектив, который ведёт это \n дело?
+35 r390#4
+ E: Kuroiwa, from organized crime.\nShintani-sensei's probably real familiar with him.
+ R: куроива из отдела по борьбе с организованной преступностью.\nсинтани-сэнсэй, наверное, хорошо с ним знаком.
+36 r390#6
+ E: Kuroiwa, from Kamurocho PD's Organized Crime Division.\nShintani-sensei's probably real familiar.
+ R: куроива из отдела по борьбе с организованной преступностью полиции камуро-тё.\nсинтани-сэнсэй наверняка хорошо знаком.
+37 r391#4
+ E: I am. Moreso because he's one\nof those brutes with a badge.
+ R: да. тем более что он один из\nтех громил со значком.
+38 r391#6
+ E: I am. He's not exactly known\nfor a light touch.
+ R: да. он не из тех, кто\nславится мягкостью.
+39 r392#4
+ E: Pretty sure the Kyorei murders are his case.
+ R: почти уверен, что убийства членов кёрэй \n — его дело.
+40 r392#6
+ E: Pretty sure he's in charge of\nall the Kyorei murders.
+ R: уверен, что он отвечает за\nвсе убийства членов кёрэй.
+41 r393#4
+ E: I can't stand him.\nGuy doesn't give a rat's ass about yakuza.
+ R: терпеть его не могу.\nпаршиво мужику плевать на якудза.
+42 r393#6
+ E: He doesn't give a shit about yakuza.\nI can't stand the guy.
+ R: ему плевать на якудза.\nтерпеть не могу этого парня.
+43 r394#4
+ E: You have an alibi?\nWhat time do they think Kume died?
+ R: у тебя есть алиби?\nкак они думают, во сколько умер кумэ?
+44 r394#6
+ E: You have any alibi to work with?\nWhat time do they think Kume died?
+ R: у тебя есть какое-нибудь алиби?\nкак они думают, во сколько умер кумэ?
+45 r395#4
+ E: Apparently between 2 and 3 in the morning.\nThe cops were drilling me real hard about where I was 'round then.
+ R: по-видимому, между 2 и 3 часами ночи.\nкопы очень жёстко меня допрашивали о том, где я был в это время.
+46 r395#6
+ E: Apparently between 2 and 3 in the morning.\nThe cops had a lot of questions, specifically about where I was then.
+ R: по-видимому, между 2 и 3 часами ночи.\nу копов было много вопросов, особенно о том, где я был в это время.
+47 r396#4
+ E: And? Where were you?
+ R: и? где ты был?
+48 r396#6
+ E: So where <font_kind=yakuza_italic>were</font_kind> you?
+ R: так где ты был?
+49 r397#4
+ E: At a sauna. A spot called Sauna Goten.\nSpent the night getting a steam.
+ R: в сауне. место под названием "сауна готэн".\nпровёл ночь, парясь.
+50 r397#6
+ E: A sauna. Place in Kamurocho called Sauna Goten.\nSpent the night steaming.
+ R: в сауне. место в камуро-тё под названием "сауна готэн".\nпровёл ночь, парясь.
+51 r398#4
+ E: But there's no proof you were actually there,\nhuh? Otherwise you wouldn't be in here.
+ R: но нет никаких доказательств, что ты действительно там был,\nверно? иначе ты бы здесь не сидел.
+52 r398#6
+ E: But there's no proof you were actually there. Am I right?\nOtherwise you wouldn't be in here.
+ R: но нет никаких доказательств, что ты действительно там был. я прав?\nиначе ты бы здесь не сидел.
+53 r399#4
+ E: Pretty much.\nSomeone shoulda seen something though.
+ R: в общем, да.\nно кто-то же должен был что-то видеть.
+54 r399#6
+ E: Got that right.\n<font_kind=yakuza_italic>Somebody</font_kind> should've seen me, though.
+ R: верно.\nно кто-то же должен был меня видеть.
+55 r400
+ E: I think I've heard enough for now.
+ R: думаю, пока я услышал достаточно.
+56 r401#4
+ E: We'll get going then.
+ R: тогда мы пойдём.
+57 r401#6
+ E: Okay, good.
+ R: ладно, хорошо.
+58 r402#4
+ E: Yagami. Head over to Sauna Goten for me.
+ R: ягами. сходи в "сауну готэн" за \n меня.
+59 r402#6
+ E: Yagami. Now that we're done,\ngo check out Sauna Goten.
+ R: ягами. раз уж мы закончили,\nсходи проверь "сауну готэн".
+60 r403#4
+ E: See if Hamura's alibi holds water.
+ R: посмотри, выдерживает ли алиби хамуры воду.
+61 r403#6
+ E: Hopefully, someone can verify\nHamura's alibi.
+ R: надеюсь, кто-нибудь сможет подтвердить\nалиби хамуры.
+62 r404#4
+ E: All right.
+ R: хорошо.
+63 r404#6
+ E: Okay.
+ R: ладно.
+64 r405
+ E: If we can prove he was there,\nwe won't even have to go to trial.
+ R: если мы сможем доказать, что он был там,\nнам даже не придётся идти в суд.
+65 r406#4
+ E: I'll give you a ring tomorrow\nfor the report. Later.
+ R: я позвоню тебе завтра\nдля отчёта. до встречи.
+66 r406#6
+ E: Expect a call from me tomorrow.\nSee you later.
+ R: жди от меня звонка завтра.\nдо встречи.
+67 r407
+ E: (Sauna Goten... This is where Hamura says he was\non the night of the crime.)
+ R: ("сауна готэн"... это место, где, по словам хамуры, он был\nв ночь преступления.)
+68 r408
+ E4: Excuse me, you work here?
+ E6: Excuse me, do you work here?
+ R: извините, вы здесь работаете?
+69 r409#4
+ E: Yeah, come on in, friend.
+ R: да, заходи, друг.
+70 r409#6
+ E: Oh, welcome. Go on in.
+ R: о, добро пожаловать. проходи.
+71 r410#4
+ E: Actually, I'm not a customer.\nMind if I ask you a few questions?
+ R: вообще-то я не клиент.\nможно задать вам несколько вопросов?
+72 r410#6
+ E: Actually, I'd like to ask you\na few questions...
+ R: вообще-то я бы хотел задать вам\nнесколько вопросов...
+73 r411#4
+ E: Sure, whaddya need?
+ R: конечно, что тебе нужно?
+74 r411#6
+ E: Mm? What's up?
+ R: м-м? что случилось?
+75 r412
+ E: I'm here about a murder.\nThe yakuza who had his eyes gouged out.
+ R: я здесь по поводу убийства. \n якудза, которому выкололи глаза.
+76 r413
+ E: Oh. A detective came by\nfor the same thing.
+ R: а, детектив приходил \n по тому же делу.
+77 r414
+ E: Wanted to know if their suspect\nwas with us the night of the incident.
+ R: хотел узнать, был ли их подозреваемый \n с нами в ночь происшествия.
+78 r415#4
+ E: And you are...?\nA reporter?
+ R: а вы...? \n репортер?
+79 r415#6
+ E: And you are...? A reporter?
+ R: а вы...? репортер?
+80 r416#4
+ E: Something like that, yeah.
+ R: что-то вроде того, да.
+81 r416#6
+ E: Something like that, yeah. Anyway...
+ R: что-то вроде того, да. и всё \n же...
+82 r417#4
+ E: And this is Hamura, captain of the Matsugane Family.\nDid he come in on the night of the crime?
+ R: а это хамура, капитан семьи мацугане. \n он приходил в ночь преступления?
+83 r417#6
+ E: This is Hamura, captain of the Matsugane Family.\nOn the night of the crime, did he drop by this sauna?
+ R: это хамура, капитан семьи мацугане. \n в ночь преступления он заходил в эту сауну?
+84 r418#4
+ E: I'll tell you the same thing I told the cops.
+ R: я скажу вам то же, что \n сказал копам.
+85 r418#6
+ E: The cops were asking me that too.\nI'll tell you what I told them.
+ R: копы тоже меня об этом спрашивали. \n скажу вам то же, что и им.
+86 r419#4
+ E: I make it a point not to remember\nanyone specific, you know?
+ R: я стараюсь не запоминать \n кого-то конкретно, понимаете?
+87 r419#6
+ E: I don't remember who comes and goes\non <font_kind=yakuza_italic>any</font_kind> given night.
+ R: я не запоминаю, кто приходит и уходит \n в любой из дней.
+88 r420
+ E: <color=ｍonologue>(I see. If this old man had remembered Hamura's face,\nthen he would have had an alibi.)</color>
+ R: <color=ｍonologue>(понятно. если бы этот старик запомнил лицо хамуры, \n то у него было бы алиби.)</color>
+89 r421
+ E: You get a lot of customers in and out, huh?
+ R: у вас много клиентов приходит и \n уходит, да?
+90 r422
+ E4: Up to the last train, at least.\nFrom there it's only "in" 'til morning.
+ E6: Up to the last train, at least.\nFrom there on, it's only "in" 'til morning.
+ R: по крайней мере, до последнего поезда. \n а потом до утра только "входят".
+91 r423#4
+ E: You know how it is. People drop in,\nwait for the trains to start up again.
+ R: ну, вы знаете, как бывает. люди заходят, \n ждут, пока поезда снова не начнут ходить.
+92 r423#6
+ E: Folks drop in for a bath,\nstay until the trains start up again.
+ R: люди заходят помыться, \n остаются, пока поезда снова не начнут ходить.
+93 r424#4
+ E: Same as any other night.
+ R: как и в любую другую ночь.
+94 r424#6
+ E: Same as always.
+ R: как и всегда.
+95 r425#4
+ E: Interesting... So everyone who comes in\nstays 'til morning, huh?
+ R: интересно... значит, все, кто заходят, \n остаются до утра, да?
+96 r425#6
+ E: I see, so... everyone who comes\nin stays 'til morning, huh?
+ R: понятно, значит... все, кто заходят, \n остаются до утра, да?
+97 r426#4
+ E: Then as long as I can prove Hamura\nwas here... we'll have our alibi.
+ R: тогда, если я смогу доказать, что хамура \n был здесь... у нас будет алиби.
+98 r426#6
+ E: In that case... as long as I can prove Hamura\nwas here, we'll have our alibi.
+ R: в таком случае... если я смогу доказать, что хамура \n был здесь, у нас будет алиби.
+99 r427#4
+ E: Oh yeah, the cops mentioned\nsomething kinda similar.
+ R: а, да, копы упоминали \n что-то похожее.
+100 r427#6
+ E: Right, right. The cops said somethin'\nalong those lines.
+ R: точно, точно. копы говорили что-то \n в этом роде.

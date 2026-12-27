@@ -1,0 +1,294 @@
+## speech_list_judge_main_c12
+1 r810#6
+ E: Yagami-san! That didn't even\nleave a scratch!
+ R: ягами-сан! это даже\nцарапины не оставило!
+2 r811
+ E4: Good. Can't say I was thrilled\nabout becoming a murderer.
+ E6: That's fine. Can't say I was thrilled\nabout becoming a murderer.
+ R: и хорошо. не могу сказать, что был в восторге\nот перспективы стать убийцей.
+## speech_list_judge_main_c13
+3 r0#4
+ E: You look worse than I was expecting.\nI hear Kuroiwa paid you a visit.
+ R: выглядишь хуже, чем я ожидал.\nслышал, куроива нанёс тебе визит.
+4 r0#6
+ E: You look worse than I was expecting.\nI hear Kuroiwa paid you a visit?
+ R: выглядишь хуже, чем я ожидал.\nслышал, куроива нанёс тебе визит?
+5 r1#4
+ E: Yup, just him and that baton he's got.\nBeat the shit out of us.
+ R: ага, только он и эта его дубинка. \n. избил нас до полусмерти.
+6 r1#6
+ E: Yup, just him and his blackjack.\nStill beat the shit outta us.
+ R: ага, только он и его дубинка. \n. всё равно избил нас до полусмерти.
+7 r2#4
+ E: He took Kido, too.\nHow'd things go with your stuff?
+ R: он ещё и кидо забрал. \n. как дела с твоими делами?
+8 r2#6
+ E: He took Kido on his way out, too.\nHow'd things go with your stuff?
+ R: он ещё и кидо по пути забрал. \n. как дела с твоими делами?
+9 r3#4
+ E: We found Shono's lab. But the police\nare basically refusing to investigate it.
+ R: мы нашли лабораторию сёно. но полиция \n. фактически отказывается её расследовать.
+10 r3#6
+ E: We found Shono's lab.\nBut... the police refuse to investigate.
+ R: мы нашли лабораторию сёно. \n. но... полиция отказывается её расследовать.
+11 r4
+ E: Why?
+ R: почему?
+12 r5#4
+ E: Chief Prosecutor Morita's\ndefending AD-9.
+ R: главный прокурор морита \n. защищает ад-9.
+13 r5#6
+ E: Chief Prosecutor Morita's defending AD-9.
+ R: главный прокурор морита защищает ад-9.
+14 r6#4
+ E: You for real?
+ R: ты серьёзно?
+15 r6#6
+ E: The hell?
+ R: чёрт возьми?
+16 r7#4
+ E: Whatever evidence was there is\nprobably long gone by now.
+ R: какие бы там ни были улики, \n. они, вероятно, уже давно исчезли.
+17 r7#6
+ E: Whatever evidence <font_kind=yakuza_italic>was</font_kind> there...\nis probably long gone by now.
+ R: какие бы там ни были улики... \n. они, вероятно, уже давно исчезли.
+18 r8
+ E: Yagami-san.
+ R: ягами-сан.
+19 r9#4
+ E: Right. There's something else\nI need to tell you, too.
+ R: верно. есть ещё кое-что, \n. что я тоже должен тебе сказать.
+20 r9#6
+ E: ...There's something else I need to\ntell you, too.
+ R: ...есть ещё кое-что, что я должен \n. тебе сказать.
+21 r10#4
+ E: What is it? This have something\nto do with Sugiura?
+ R: что такое? это как-то связано \n. с сугиурой?
+22 r10#6
+ E: What? Something about Sugiura?
+ R: что? что-то насчёт сугиуры?
+23 r11#4
+ E: Yeah, uh. That's...\nnot actually his name.
+ R: да, э-э. это... \n. на самом деле не его имя.
+24 r11#6
+ E: Yeah. Turns out...\nhis name isn't "Sugiura."
+ R: да. оказывается... \n. его зовут не "сугиура".
+25 r12
+ E: Huh?
+ R: а?
+26 r13#4
+ E: So you're Emi Terasawa's\nlittle brother, huh?
+ R: так ты младший брат \n. эми терасавы, да?
+27 r13#6
+ E: So... you're Emi Terasawa's\nlittle brother, huh?
+ R: так... ты младший брат \n. эми терасавы, да?
+28 r14
+ E: Why'd you keep it a secret?
+ R: почему ты держал это в секрете?
+29 r15#4
+ E: At first... I wanted to make\nYagami-san remember.
+ R: сначала... я хотел заставить \n. ягами-сана вспомнить.
+30 r15#6
+ E: At first... I just wanted to make\nYagami-san remember.
+ R: сначала... я просто хотел заставить \n. ягами-сана вспомнить.
+31 r16
+ E: Remember what?
+ R: вспомнить что?
+32 r17
+ E: How he let my sister suffer.
+ R: как он позволил моей сестре страдать.
+33 r18#4
+ E: In my eyes, he was a scumbag who let a murderer walk.\nThe murderer who then burned Emi to death.
+ R: в моих глазах он был подонком, который отпустил убийцу. \n. убийцу, который затем сжёг эми заживо.
+34 r18#6
+ E: I thought he was a scumbag who let a murderer walk.\nThe murderer who then burned Emi to death.
+ R: я думал, что он подонок, который отпустил убийцу. \n. убийцу, который затем сжёг эми заживо.
+35 r19#4
+ E: Damn. That's heavy.
+ R: чёрт. это тяжело.
+36 r19#6
+ E: Damn...
+ R: чёрт...
+37 r21
+ E: <color=ｍonologue>(From Sugiura's point of view, my\nactions directly led to Emi's death.)</color>
+ R: <color=ｍonologue>(с точки зрения сугиуры, мои \n. действия непосредственно привели к смерти эми.)</color>
+38 r22
+ E: Go on. You don't have to hold back.
+ R: продолжай. тебе не нужно сдерживаться.
+39 r24#4
+ E: Back then, I was just a shut-in fuckup.\nMy life was in shambles.
+ R: тогда я был просто затворником-неудачником. \n. моя жизнь была в руинах.
+40 r24#6
+ E: At the time...\nI was just some shut-in fuckup.
+ R: в то время... \n. я был просто каким-то затворником-неудачником.
+41 r25#4
+ E: Emi was still there for me, though.\nWhen nobody else was.
+ R: но эми всё равно была рядом. \n. когда больше никого не было.
+42 r25#6
+ E: But even when I had nobody,\nI still had Emi in my corner.
+ R: но даже когда у меня никого не было, \n. у меня всё ещё была эми на моей стороне.
+43 r26#4
+ E: And then, somebody murdered her.\nSomeone as nice as Emi, dead, for no reason.
+ R: а потом кто-то убил её. \n. кто-то такой же хороший, как эми, мёртв, без причины.
+44 r26#6
+ E: And then... somebody murdered her.\nSomeone as nice as Emi... dead, for no reason.
+ R: а потом... кто-то убил её. \n. кто-то такой же хороший, как эми... мёртв, без причины.
+45 r28#4
+ E: But the world doesn't stop for that shit. It just\nkeeps turning, and people go about their business.
+ R: но мир не останавливается из-за такого дерьма. он просто \n. продолжает вращаться, и люди занимаются своими делами.
+46 r28#6
+ E: But the world doesn't stop for that shit.\nIt just keeps turning without mercy.
+ R: но мир не останавливается из-за такого дерьма. \n. он просто продолжает вращаться без пощады.
+47 r29
+ E4: Over time I started to hate\nwhat our whole society stood for.
+ E6: Over time, I started to hate\nwhat our society stood for.
+ R: со временем я начал ненавидеть \n. всё, что олицетворяло наше общество.
+48 r30#4
+ E: So I'm guessing... That's what led you\nto start that burglary ring?
+ R: так я полагаю... это то, что привело тебя \n. к созданию той банды грабителей?
+49 r30#6
+ E: And... that's why you turned to crime?
+ R: и... вот почему ты встал на \n путь преступлений?
+50 r31
+ E: Pretty much.
+ R: в значительной степени.
+51 r32
+ E4: At the very least, I didn't wanna keep\nliving my life for other people.
+ E6: At the very least, I didn't wanna keep\nlivin' my life for other people.
+ R: по крайней мере, я не хотел продолжать \n. жить своей жизнью ради других людей.
+52 r33#4
+ E: Y'know, when Emi died... Yagami-san didn't\napologize. Not to me, or to my parents.
+ R: знаешь, когда эми умерла... ягами-сан не \n. извинился. ни передо мной, ни перед моими родителями.
+53 r33#6
+ E: Y'know, when Emi died... Yagami-san\ndidn't apologize. Not to me, or to my parents.
+ R: знаешь, когда эми умерла... ягами-сан \n. не извинился. ни передо мной, ни перед моими родителями.
+54 r34#4
+ E: So that's when you guys first met, huh?
+ R: так вот когда вы, ребята, впервые \n встретились, да?
+55 r34#6
+ E: So... that's when you guys first met?\nBack then?
+ R: так... вот когда вы, ребята, впервые встретились? \n. тогда?
+56 r35
+ E4: Yup. I looked totally different back then, though.\nHad glasses and long hair so you couldn't really see my face.
+ E6: Yup. I looked totally different back then, though.\nHad glasses and long hair, so you couldn't really see my face.
+ R: ага. но тогда я выглядел совсем по-другому. \n. носил очки и длинные волосы, так что моего лица толком не было видно.
+57 r36
+ E: That's why I didn't recognize you.
+ R: вот почему я тебя не узнал.
+58 r37
+ E: "Defending a murderer?\nYou're just as guilty as he is!"
+ R: "защищаешь убийцу? \n. ты такой же виновный, как и он!"
+59 r38#4
+ E: Those words cut deeper than you\nprobably could have imagined.
+ R: эти слова ранили глубже, чем ты, \n. вероятно, мог себе представить.
+60 r38#6
+ E: I remember your words. They hit hard.\nHarder than you might have realized.
+ R: я помню твои слова. они сильно ударили. \n. сильнее, чем ты, возможно, осознавал.
+61 r39#4
+ E: Even so, Okubo insisted\nhe didn't do it.
+ R: несмотря на это, окубо настаивал, \n. что он этого не делал.
+62 r39#6
+ E: Even so, Okubo insisted he didn't do it.
+ R: несмотря на это, окубо настаивал, что \n он этого не делал.
+63 r40#4
+ E: And since I was his lawyer, I couldn't apologize.\nThat would essentially be admitting he was guilty.
+ R: и поскольку я был его адвокатом, я не мог извиниться. \n. это по сути означало бы признание его вины.
+64 r40#6
+ E: And since I was his lawyer, I couldn't apologize.\nIf I had... that would have been admitting Okubo's guilt.
+ R: и поскольку я был его адвокатом, я не мог извиниться. \n. если бы я сделал это... это означало бы признание вины окубо.
+65 r41#4
+ E: What about after the trial?
+ R: а что насчёт после суда?
+66 r41#6
+ E: So, what about after the trial?
+ R: итак, а что насчёт после суда?
+67 r42#4
+ E: I didn't apologize then, either.
+ R: тогда я тоже не извинился.
+68 r42#6
+ E: ...I didn't apologize then, either.
+ R: ...тогда я тоже не извинился.
+69 r43#4
+ E: Instead... I ran away.\nPut it all behind me. 
+ R: вместо этого... я убежал. \n. оставил всё это позади.
+70 r43#6
+ E: Instead... I tried to put it all behind me. 
+ R: вместо этого... я попытался оставить всё \n это позади.
+71 r44#4
+ E: Right. You didn't just walk away.\nYou practically got disbarred.
+ R: верно. ты не просто ушёл. \n. тебя практически лишили адвокатской лицензии.
+72 r44#6
+ E: No denying that. You didn't just leave the courtroom...\nYou practically got disbarred.
+ R: не стану отрицать. ты не просто покинул зал суда... \n. тебя практически лишили адвокатской лицензии.
+73 r45#4
+ E: At least Okubo was getting the death penalty.\nIt didn't feel good, but... I settled for that.
+ R: по крайней мере, окубо грозила смертная казнь. \n. это было нехорошо, но... я с этим смирился.
+74 r45#6
+ E: At least Okubo was getting the death penalty.\nIt didn't feel good... but I settled for that.
+ R: по крайней мере, окубо грозила смертная казнь. \n. это было нехорошо... но я с этим смирился.
+75 r46#4
+ E: Then why'd you start hangin'\naround Tak again?
+ R: тогда почему ты снова начал \n. тусоваться с таком?
+76 r46#6
+ E: Then... why'd you start coming 'round\nTak again?
+ R: тогда... почему ты снова начал \n. приходить к таку?
+77 r47#4
+ E: Because he found his way back to the courtroom\nto deal with all this Mole business.
+ R: потому что он вернулся в зал суда, \n. чтобы разобраться со всем этим делом крота.
+78 r47#6
+ E: Because... Yagami-san was back in court\nfor all this Mole business.
+ R: потому что... ягами-сан вернулся в суд \n. ради всего этого дела крота.
+79 r48
+ E: Even got a yakuza captain off the hook.
+ R: даже вытащил капитана якудза.
+80 r49#4
+ E: Well it's not like I suddenly just\nbecame a lawyer again.
+ R: ну, это не значит, что я вдруг \n. снова стал адвокатом.
+81 r49#6
+ E: I wasn't staging some big comeback.
+ R: я не устраивал какое-то большое возвращение.
+82 r50#4
+ E: Sure seemed that way from my perspective.
+ R: со стороны так казалось.
+83 r50#6
+ E: Sure seemed that way\nfrom my perspective.
+ R: со стороны так \n. казалось.
+84 r51#4
+ E: ...So, I wanted to see where your head was at.\nFind out if you'd forgotten what you did to Emi.
+ R: ...так вот, я хотел посмотреть, что у тебя в голове.\nузнать, не забыл ли ты, что сделал с эми.
+85 r51#6
+ E: ...That's why. I wanted to see where your head was at.\nFind out if you'd forgotten what you did to Emi.
+ R: ...вот почему. я хотел посмотреть, что у тебя в голове.\nузнать, не забыл ли ты, что сделал с эми.
+86 r52#4
+ E: If you were gonna pretend like nothing\nhappened, I'd make you remember.
+ R: если бы ты собирался притворяться, что ничего\nне было, я бы заставил тебя вспомнить.
+87 r52#6
+ E: If you were gonna pretend like nothing happened,\nI'd make you remember what you did.
+ R: если бы ты собирался притворяться, что ничего не было,\nя бы заставил тебя вспомнить, что ты сделал.
+88 r53#4
+ E: And I'd make you pay for it.
+ R: и я бы заставил тебя заплатить \n за это.
+89 r53#6
+ E: ...And make you pay.
+ R: ...и заставил бы тебя заплатить.
+90 r54
+ E: And that's why you approached me.
+ R: и вот почему ты вышел на \n меня.
+91 r55#4
+ E: Yup. I wanted to know what\nOkubo was up to, too.
+ R: да. я хотел знать, что\nзамышлял окубо.
+92 r55#6
+ E: I wanted to know what Okubo\nwas up to, as well.
+ R: я также хотел знать,\nчто окубо замышлял.
+93 r56#4
+ E: Find out if he was as afraid of death\nas he should've been.
+ R: выяснить, боялся ли он смерти так,\nкак должен был.
+94 r56#6
+ E: Make sure he was as scared\nto die as he deserved to be.
+ R: убедиться, что он боится смерти так,\nкак он того заслуживает.
+95 r57#4
+ E: If anyone was gonna go\nsee him, it was you.
+ R: если кто и собирался пойти\nк нему, так это ты.
+96 r57#6
+ E: If anyone was gonna go see him,\nI figured it was you.
+ R: если кто и пойдёт к нему, я решил,\nчто это будешь ты.

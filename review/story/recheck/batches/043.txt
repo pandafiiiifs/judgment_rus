@@ -1,0 +1,176 @@
+## speech_list_judge_main_c04
+1 r8#4 [калька; калька]
+ -1 Yup. Least, that's what\nHigashi told me. | ага. по крайней мере, так\nсказал мне хигаси.
+ E: Oh, you mean the guy who was ready\nto shoot me the other day?
+ O: а, ты имеешь в виду того парня, который был готов\nпристрелить меня на днях?
+ N: а, ты про того парня, который на днях\nчуть меня не пристрелил?
+ W: «you mean the guy who was ready to» → не «ты имеешь в виду... был готов»
+ +1 You still sore about that? | ты всё ещё злишься из-за этого?
+2 r8#6 [калька; калька]
+ -1 Yup. Least, that's what\nHigashi told me. | ага. по крайней мере, так\nсказал мне хигаси.
+ E: Right... You mean, the guy\nwho was ready to shoot me?
+ O: точно... ты имеешь в виду того парня,\nкоторый был готов пристрелить меня?
+ N: точно... ты про того парня,\nкоторый чуть меня не пристрелил?
+ W: то же, вариант #6
+ +1 You still sore 'bout that? | ты всё ещё злишься из-за этого?
+3 r13#4 [калька; калька]
+ -1 Why? | зачем?
+ E: Must be the Kyorei's idea of revenge.
+ O: должно быть, это идея кёрей отомстить.
+ N: видимо, так кёрей понимают месть.
+ W: «the Kyorei's idea of revenge» → не «это идея кёрей отомстить»
+ +1 If things keep going like this though...\nEven the Tojo Clan proper might end up getting involved. | если всё так пойдет и дальше...\nв это может ввязаться даже сам клан тодзё.
+4 r13#6 [смысл; смысл]
+ -1 But why? | но зачем?
+ E: Must be the Kyorei's idea of taking\nrevenge on the Mole.
+ O: должно быть, это идея кёрей отомстить\nза крота.
+ N: видимо, так кёрей понимают\nместь кроту.
+ W: «revenge on the Mole» — месть кроту, а не «за крота»
+ +1 But if this keeps escalating,\nit might go all the way up to the Tojo Clan proper. | но если это будет продолжаться,\nто может дойти и до самого клана тодзё.
+5 r14#4 [калька; калька]
+ -1 Must be the Kyorei's idea of revenge. | видимо, так кёрей понимают месть.
+ E: If things keep going like this though...\nEven the Tojo Clan proper might end up getting involved.
+ O: если всё так пойдет и дальше...\nдаже сам клан тодзё может быть вовлечен.
+ N: если всё так пойдет и дальше...\nв это может ввязаться даже сам клан тодзё.
+ W: «getting involved» → не «может быть вовлечен»
+ +1 So the Kyorei Clan wants a war. | значит, клан кёрей хочет войны.
+6 r22#4 [калька; калька]
+ -1 What? | что?
+ E: Never mind.\nDon't gotta worry about that now.
+ O: неважно.\nне нужно об этом беспокоиться сейчас.
+ N: неважно.\nсейчас об этом можно не беспокоиться.
+ W: «don't gotta worry about that now» — неверный порядок слов
+ +1 He's in no position to be\ncomin' after you anymore. | он больше не в том положении, чтобы\nпреследовать тебя.
+7 r22#6 [калька; калька]
+ -1 Hm? | хм?
+ E: Never mind. Don't gotta\nworry about that now.
+ O: неважно. не нужно\nоб этом беспокоиться сейчас.
+ N: неважно. сейчас об этом\nможно не беспокоиться.
+ W: то же, вариант #6
+ +1 He's in no position to be\ncomin' after you anymore. | он больше не в том положении, чтобы\nпреследовать тебя.
+8 r24#4 [калька; калька]
+ -1 He's in no position to be\ncomin' after you anymore. | он больше не в том положении, чтобы\nпреследовать тебя.
+ E: You mean 'cause of the shooting?
+ O: ты имеешь в виду из-за стрельбы?
+ N: из-за стрельбы?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 Yeah, it really shook him up.\nHe's been MIA ever since that night. | да, это его очень потрясло.\nс той ночи он как сквозь землю провалился.
+9 r24#6 [калька; калька]
+ -1 He's in no position to be\ncomin' after you anymore. | он больше не в том положении, чтобы\nпреследовать тебя.
+ E: You mean 'cause of the shooting?
+ O: ты имеешь в виду из-за стрельбы?
+ N: из-за стрельбы?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 Yup. Ever since it happened,\nthe captain's been totally MIA. | ага. с тех пор, как это случилось,\nкапитан как сквозь землю провалился.
+10 r25#4 [калька; калька]
+ -1 You mean 'cause of the shooting? | из-за стрельбы?
+ E: Yeah, it really shook him up.\nHe's been MIA ever since that night.
+ O: да, это его очень потрясло.\nон пропал без вести с той самой ночи.
+ N: да, это его очень потрясло.\nс той ночи он как сквозь землю провалился.
+ W: «MIA» → не «пропал без вести»
+ +1 Went into hiding even before the cops came. | скрылся ещё до приезда полиции.
+11 r25#6 [калька; калька]
+ -1 You mean 'cause of the shooting? | из-за стрельбы?
+ E: Yup. Ever since it happened,\nthe captain's been totally MIA.
+ O: ага. с тех пор, как это случилось,\nкапитан пропал без вести.
+ N: ага. с тех пор, как это случилось,\nкапитан как сквозь землю провалился.
+ W: то же, вариант #6
+ +1 Went into hiding even\nbefore the cops came. | скрылся ещё\nдо приезда полиции.
+12 r27#4 [калька; калька]
+ -1 Went into hiding even before the cops came. | скрылся ещё до приезда полиции.
+ E: So? Whaddya want?
+ O: так? чего ты хочешь?
+ N: ну? чего тебе?
+ W: «so? whaddya want?» → не «так? чего ты хочешь?»
+ +1 Don't just stand there.\nYou're a guest. Take a seat. | не стой столбом.\nты гость. присаживайся.
+13 r27#6 [калька; калька]
+ -1 Went into hiding even\nbefore the cops came. | скрылся ещё\nдо приезда полиции.
+ E: So?\nWhaddya want?
+ O: так?\nчего ты хочешь?
+ N: ну?\nчего тебе?
+ W: то же, вариант #6
+ +1 It's rude to keep a guest standing.\nSit down, would ya? | невежливо держать гостя на ногах.\nсадись, будь добр.
+14 r29#4 [калька; калька]
+ -1 Don't just stand there.\nYou're a guest. Take a seat. | не стой столбом.\nты гость. присаживайся.
+ E: Didn't you wanna talk about\nsomething? Take a seat.
+ O: разве ты не хотел поговорить о чем-то?\nприсаживайся.
+ N: ты же хотел о чём-то поговорить?\nприсаживайся.
+ W: «didn't you wanna» → не «разве ты не хотел»
+ +1 Higashi was in the office\nwhen the shooting happened. | хигаси был в офисе,\nкогда произошла стрельба.
+15 r29#6 [калька; калька]
+ -1 It's rude to keep a guest standing.\nSit down, would ya? | невежливо держать гостя на ногах.\nсадись, будь добр.
+ E: Didn't you wanna talk about something?\nTake a seat.
+ O: разве ты не хотел поговорить о чем-то?\nприсаживайся.
+ N: ты же хотел о чём-то поговорить?\nприсаживайся.
+ W: «didn't you wanna» → не «разве ты не хотел»
+ +1 Higashi was in the office\nwhen the shooting happened. | хигаси был в офисе,\nкогда произошла стрельба.
+16 r35#4 [калька; калька]
+ -1 Yeah. | да.
+ E: Was it someone you knew?
+ O: это был кто-то, кого ты знал?
+ N: ты его знал?
+ W: «was it someone you knew?» → не «это был кто-то, кого ты знал?»
+ +1 Nah, just a name I'd heard. | нет, только имя слышал.
+17 r35#6 [калька; калька]
+ -1 Yup. | ага.
+ E: Was it someone you knew, Yagami-san?
+ O: это был кто-то, кого ты знал, \n ягами-сан?
+ N: ты его знал, ягами-сан?
+ W: то же, вариант #6
+ +1 No, nobody I'd met. | нет, лично мы не встречались.
+18 r36#4 [калька; калька]
+ -1 Was it someone you knew? | ты его знал?
+ E: Nah, just a name I'd heard.
+ O: нет, просто имя, которое я слышал.
+ N: нет, только имя слышал.
+ W: «just a name I'd heard» → не «просто имя, которое я слышал»
+ +1 Wait, were you actually worried about me? | подожди, ты что, правда обо мне\nбеспокоился?
+19 r40#4 [калька; калька]
+ -1 Great. | отлично.
+ E: You sure you don't wanna start\npracticing again, Yagami?
+ O: ты уверен, что не хочешь снова начать\nпрактиковать, ягами?
+ N: ты точно не хочешь вернуться\nк практике, ягами?
+ W: «start practicing again» → не «снова начать практиковать»
+ +1 Huh? | а?
+20 r40#6 [калька; калька]
+ -1 Oh. Okay. | о. ладно.
+ E: Say, Yagami. You sure you don't\nwanna start practicing again?
+ O: слушай, ягами. ты уверен, что не хочешь\nснова начать практиковать?
+ N: слушай, ягами. ты точно не хочешь\nвернуться к практике?
+ W: то же, вариант #6
+ +1 Huh? | а?
+21 r42#4 [калька; калька]
+ -1 Huh? | а?
+ E: We've had so many new clients lately.\nWe don't have the manpower to deal with them all!
+ O: у нас в последнее время так много новых клиентов.\nу нас не хватает людей, чтобы со всеми ними справиться!
+ N: у нас в последнее время так много новых клиентов.\nне хватает людей, чтобы со всеми управиться!
+ W: повтор «у нас»; «справиться со всеми ними» — калька
+ +1 You think it's 'cause\nShintani won that case? | думаешь, это потому, что\nсинтани выиграл то дело?
+22 r45#4 [калька; калька]
+ -1 Yeah. | да.
+ E: Though that was almost entirely\nbecause of you, Yagami-san.
+ O: хотя это почти полностью\nблагодаря тебе, ягами-сан.
+ N: хотя это почти целиком\nтвоя заслуга, ягами-сан.
+ W: «almost entirely because of you» → не «почти полностью благодаря тебе»
+ +1 Either way, Shintani's reputation\nhas really skyrocketed. | так или иначе, репутация синтани\nвзлетела до небес.
+23 r45#6 [калька; калька]
+ -1 Uh-huh. | ага.
+ E: Though that was almost entirely\nbecause of you, Yagami-san.
+ O: хотя это почти полностью\nблагодаря тебе, ягами-сан.
+ N: хотя это почти целиком\nтвоя заслуга, ягами-сан.
+ W: «almost entirely because of you» → не «почти полностью благодаря тебе»
+ +1 Either way, Shintani-sensei's reputation\nhas skyrocketed since then. | так или иначе, репутация синтани-сенсея\nс тех пор взлетела до небес.
+24 r46#4 [калька; калька]
+ -1 Though that was almost entirely\nbecause of you, Yagami-san. | хотя это почти целиком\nтвоя заслуга, ягами-сан.
+ E: Either way, Shintani's reputation\nhas really skyrocketed.
+ O: в любом случае, репутация синтани\nвзлетела до небес.
+ N: так или иначе, репутация синтани\nвзлетела до небес.
+ W: «either way» → не «в любом случае»
+ +1 Hey, Yagami. | эй, ягами.
+25 r46#6 [калька; калька]
+ -1 Though that was almost entirely\nbecause of you, Yagami-san. | хотя это почти целиком\nтвоя заслуга, ягами-сан.
+ E: Either way, Shintani-sensei's reputation\nhas skyrocketed since then.
+ O: в любом случае, репутация синтани-сенсея\nс тех пор взлетела до небес.
+ N: так или иначе, репутация синтани-сенсея\nс тех пор взлетела до небес.
+ W: то же, вариант #6
+ +1 Hey, Yagami. | эй, ягами.

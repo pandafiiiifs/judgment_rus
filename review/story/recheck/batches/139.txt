@@ -1,0 +1,169 @@
+## speech_list_judge_main_c12
+1 r150#6 [единообразие; единообразие, имя/термин]
+ -1 Well then, what now? | ну и что дальше?
+ E: <color=ｍonologue>(If we want to expose the secrets of AD-9,\nthere's one man we have to chase down.)</color>
+ O: <color=ｍonologue>(если мы хотим раскрыть секреты ал-9, \n есть один человек, за которым мы должны погнаться.)</color>
+ N: <color=ｍonologue>(если мы хотим раскрыть секреты ad-9,\nнужно выйти на одного человека.)</color>
+ W: «ал-9» — опечатка; «за которым мы должны погнаться» — калька
+ +1 I'm gonna keep going after Kuroiwa.\nStay on his tail 'til I get a solid lead. | я продолжу следить за куроивой.\nне отстану, пока не найду надёжную зацепку.
+2 r154#4 [калька; калька]
+ -1 I know. It'll take some time for sure,\nbut there's no other way. | я знаю. это наверняка займёт некоторое время,\nно другого пути нет.
+ E: I'm not sure you have\nthe time you think you do.
+ O: я не уверен, что у вас есть\n время, которое, как вы думаете, у вас есть.
+ N: боюсь, времени у вас\nменьше, чем вы думаете.
+ W: «у вас есть время, которое, как вы думаете, у вас есть» — дословно
+ +1 What do you mean? | в смысле?
+3 r154#6 [калька; калька]
+ -1 I know. It'll take some time for sure,\nbut there's no other way. | я знаю. это наверняка займёт некоторое время,\nно другого пути нет.
+ E: I'm not sure you have the time\nyou think you do.
+ O: я не уверен, что у вас есть время, \n которое, как вы думаете, у вас есть.
+ N: боюсь, времени у вас меньше,\nчем вы думаете.
+ W: то же
+ +1 ...What do you mean? | ...что ты имеешь в виду?
+4 r155#4 [калька; калька]
+ -1 I'm not sure you have\nthe time you think you do. | боюсь, времени у вас\nменьше, чем вы думаете.
+ E: What do you mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «what do you mean?» → не «что ты имеешь в виду?» (тот же текст и оригинал, что у speech_list_judge_main_c09:table/#529:#4)
+ +1 It won't be long until\nShinpei Okubo is executed. | скоро синпэй окубо казнят.
+5 r156#6 [калька; калька]
+ -1 ...What do you mean? | ...что ты имеешь в виду?
+ E: Shinpei Okubo... doesn't have\nmuch time left.
+ O: синпэй окубо... у него не\n осталось много времени.
+ N: синпэй окубо... ему\nосталось недолго.
+ W: «у него не осталось много времени» — дословно
+ +1 Huh? | что?
+6 r158#4 [калька; калька]
+ -1 What? | что?
+ E: So say my connections, at least.
+ O: так говорят мои связи, по крайней \n мере.
+ N: по крайней мере,\nтак говорят мои источники.
+ W: «so say my connections» → не «так говорят мои связи»
+ +1 There's a top-secret list stating which death row\ninmates are potential execution candidates for the near future. | существует совершенно секретный список смертников,\nкого могут казнить в ближайшее время.
+7 r158#6 [калька; калька]
+ -1 Huh? | что?
+ E: So say my connections, at least.
+ O: так говорят мои связи, по крайней \n мере.
+ N: по крайней мере,\nтак говорят мои источники.
+ W: «so say my connections» → не «так говорят мои связи»
+ +1 You see... there's a top-secret list stating which death row inmates\nare potential execution candidates. | видите ли... есть совершенно секретный список\nсмертников — кандидатов на казнь.
+8 r165#4 [калька; калька]
+ -1 Dammit! If I don't do something soon,\nI'm gonna lose my chance forever... | чёрт! если я не сделаю что-нибудь в ближайшее время,\nя потеряю свой шанс навсегда...
+ E: If it were me, I'd try going after\nan easier target than Kuroiwa.
+ O: на твоём месте я бы попробовал пойти за\n более лёгкой целью, чем куроива.
+ N: на твоём месте я бы взялся\nза цель полегче, чем куроива.
+ W: «пойти за более лёгкой целью» — дословно
+ +1 And who would that be? | и кто бы это мог быть?
+9 r165#6 [калька; калька]
+ -1 Dammit!\nThen we have to act now, or... | чёрт!\nтогда мы должны действовать сейчас, или...
+ E: If it were up to me, I'd try going after\nan easier target than Kuroiwa.
+ O: на твоём месте я бы попробовал пойти за\n более лёгкой целью, чем куроива.
+ N: на твоём месте я бы взялся\nза цель полегче, чем куроива.
+ W: «пойти за более лёгкой целью» — дословно
+ +1 And who would that be? | и кто бы это мог быть?
+10 r170#4 [единообразие; единообразие, имя/термин]
+ -1 Kido-san? Really? | кидо-сан? серьёзно?
+ E: His womanizing ways are actually pretty well-known.\nGuess he's really cut loose since they announced AD-9.
+ O: его любвеобильность на самом деле довольно хорошо известна. \n полагаю, он действительно распустился с тех пор, как они объявили об ал-9.
+ N: его любвеобильность ни для кого не секрет.\nа с тех пор, как объявили об ad-9, он совсем распустился.
+ W: «ал-9» — опечатка; строки были слишком длинными
+ +1 Underneath the lab coat he's nothing but a\nshameless pervert. If anything <font_kind=yakuza_italic>he's</font_kind> the one you should be going after. | под халатом он всего лишь бесстыдный\nизвращенец. вот за кем тебе стоит погнаться.
+11 r170#6 [единообразие; единообразие, имя/термин]
+ -1 ...Wait, really? Kido-san? | ...подождите, серьёзно? кидо-сан?
+ E: His womanizing habits are actually pretty well-known.\nGuess he's really cut loose since they announced AD-9.
+ O: его любвеобильность на самом деле довольно хорошо известна. \n полагаю, он действительно распустился с тех пор, как они объявили об ал-9.
+ N: его любвеобильность ни для кого не секрет.\nа с тех пор, как объявили об ad-9, он совсем распустился.
+ W: «ал-9» — опечатка; строки были слишком длинными
+ +1 Underneath the lab coat he's nothing but a shameless horndog.\nKuroiwa's not that vulnerable, but maybe <font_kind=yakuza_italic>he</font_kind> is. | под халатом он всего лишь бесстыдный бабник.\nкуроива не так уязвим, а вот он — возможно.
+12 r172#4 [единообразие; единообразие, имя/термин]
+ -1 Underneath the lab coat he's nothing but a\nshameless pervert. If anything <font_kind=yakuza_italic>he's</font_kind> the one you should be going after. | под халатом он всего лишь бесстыдный\nизвращенец. вот за кем тебе стоит погнаться.
+ E: No way am I getting into\nthe ADDC, though. Not now.
+ O: но я не попаду\n в циал, никак. не сейчас.
+ N: но в addc мне\nсейчас никак не попасть.
+ W: «циал» — ошибочная аббревиатура; addc — по словарю
+ +1 Then you'll just have to lure him out. | тогда тебе просто придётся выманить его.
+13 r172#6 [единообразие; единообразие, имя/термин]
+ -1 Underneath the lab coat he's nothing but a shameless horndog.\nKuroiwa's not that vulnerable, but maybe <font_kind=yakuza_italic>he</font_kind> is. | под халатом он всего лишь бесстыдный бабник.\nкуроива не так уязвим, а вот он — возможно.
+ E: But I can't get back into the ADDC.\nI've played that card already.
+ O: но я не попаду обратно в циал. \n я уже разыграл эту карту.
+ N: но обратно в addc мне не попасть.\nэту карту я уже разыграл.
+ W: то же
+ +1 Well then, Yagami-san, you'll just\nhave to lure him out. | что ж, тогда, ягами-сан, тебе просто\nпридётся выманить его.
+14 r176#4 [грамматика; ты/вы, род, склонение]
+ -1 And how're we gonna do that? | и как мы это сделаем?
+ E: Offer him a delicious meal.\nFor Kido, that would be...
+ O: предложите ему вкусное угощение.\nкидо оценил бы...
+ N: предложите ему лакомое угощение.\nдля кидо это...
+ W: «кидо оценил бы...» — не продолжается репликой «женщина»
+ +1 A woman.\nA beautiful one, ideally. | женщина.\nв идеале красивая.
+15 r180#4 [калька; калька]
+ -1 A woman...? | женщина...?
+ E: Well that was the last place\nI expected to get any good advice.
+ O: ну, это было последнее место,\nгде я ожидал получить хороший совет.
+ N: уж от кого-кого, а от него\nя хорошего совета не ждал.
+ W: «это было последнее место, где я ожидал» — дословно
+ +1 Yeah. He had a point, though.\nKido might be our best bet for evidence. | ага. но он был прав.\nкидо может оказаться нашим лучшим источником улик.
+16 r180#6 [калька; калька]
+ -1 A woman...? | женщина...?
+ E: Weird guy to take advice from.
+ O: странный парень, чтобы у него совета \n спрашивать.
+ N: странный советчик.
+ W: «странный парень, чтобы у него совета спрашивать» — неграмотно
+ +1 Yup. But he might be right about Kido.\nThat could help us get more evidence. | ага. но он мог быть прав насчёт кидо.\nэто могло бы помочь нам получить больше улик.
+17 r183#4 [единообразие; единообразие, имя/термин]
+ -1 Evidence that could reveal\nthe truth about AD-9... | улики, которые могли бы раскрыть\nправду об ad-9...
+ E: We're gonna have to drag\nhim outta the ADDC first.
+ O: нам придётся вытащить\nего из циоз для начала.
+ N: сначала нам придётся вытащить\nего из addc.
+ W: «циоз» — ошибочная аббревиатура; addc — по словарю; «для начала» в конце — калька
+ +1 Hattori suggested seducing\nhim to Kamurocho... | хаттори предложил соблазнить\nего и заманить в камурочо...
+18 r183#6 [единообразие; единообразие, имя/термин]
+ -1 Evidence that could reveal\nthe truth about AD-9... | улики, которые могли бы раскрыть\nправду об ad-9...
+ E: We're gonna have to drag him\noutta the ADDC first.
+ O: сначала нам придётся вытащить\nего из циоз.
+ N: сначала нам придётся вытащить\nего из addc.
+ W: то же
+ +1 Through seduction? Will that\nget him to Kamurocho? | соблазнением? так мы\nзаманим его в камурочо?
+19 r195#4 [калька; калька]
+ -1 Think you can handle it? | думаешь, ты справишься?
+ E: Tell me what "it" is.
+ O: скажи мне, что это.
+ N: сначала скажи, о чём речь.
+ W: «tell me what "it" is» → не «скажи мне, что это»
+ +1 You sure? | ты уверена?
+20 r195#6 [калька; калька]
+ -1 Think you can handle it? | думаешь, ты справишься?
+ E: Tell me what "it" is.
+ O: скажи мне, что это.
+ N: сначала скажи, о чём речь.
+ W: «tell me what "it" is» → не «скажи мне, что это»
+ +1 You sure? | ты уверена?
+21 r203#4 [калька; калька]
+ -1 How could you ask her to do that? | как ты мог просить её об\nэтом?
+ E: You can't be serious.
+ O: ты не можешь говорить серьёзно.
+ N: ты же не всерьёз.
+ W: «you can't be serious» → не «ты не можешь говорить серьёзно»
+ +1 Look, we need to get to Kido somehow. | послушай, нам нужно как-то добраться до\nкидо.
+22 r204#6 [единообразие; единообразие, имя/термин]
+ -1 Hey, seriously? | ты серьёзно?
+ E: Look, we need Kido out of the ADDC.
+ O: послушай, нам нужно вытащить кидо из \n циоз.
+ N: послушай, нам нужно вытащить кидо из\naddc.
+ W: «циоз» — ошибочная аббревиатура; addc — по словарю
+ +1 This is our best shot at\nluring him into Kamurocho. | это наш лучший шанс\nзаманить его в камурочо.
+23 r211#4 [смысл; смысл]
+ -1 You don't have to listen\nto them, Saori-san. | тебе не обязательно\nслушать их, саори-сан.
+ E: I mean, just talking about this\nis practically entrapment!
+ O: я имею в виду, что один разговор об этом\nуже почти ловушка!
+ N: да один такой разговор —\nуже почти провокация!
+ W: «entrapment» — провокация (юр.); «я имею в виду» — калька
+ +1 Not to be rude... but I asked Saori-san,\nnot you. Why do you care so much anyway? | не хочу грубить... но я спросил саори-сан,\nа не тебя. почему тебя это вообще так волнует?
+24 r211#6 [смысл; смысл]
+ -1 Saori-san, you don't have to\nlisten to them. | саори-сан, тебе не обязательно\nслушать их.
+ E: Just talking about this is\npractically entrapment!
+ O: один разговор об этом\nуже почти ловушка!
+ N: один такой разговор —\nуже почти провокация!
+ W: то же
+ +1 Not to be rude... but why are you getting so worked up?\nI asked Saori-san, not you. | не хочу грубить... но почему ты так завёлся?\nя спросил саори-сан, а не тебя.

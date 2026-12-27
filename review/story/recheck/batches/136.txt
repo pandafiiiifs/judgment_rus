@@ -1,0 +1,169 @@
+## speech_list_judge_main_c11
+1 r310#4 [калька; калька]
+ -1 Kuroiwa... | куроива...
+ E: Back at the center of\nthe crime scene, eh, Yagami?
+ O: снова в центре\nместа преступления, а, ягами?
+ N: опять ты в самой гуще,\nа, ягами?
+ W: «back at the center of the crime scene» → не «в центре места преступления»
+ +1 What the hell are you doing here!? | какого чёрта ты здесь делаешь!?
+2 r316#6 [калька; калька]
+ -1 Looks fine to me.\nWhy bother a doctor? | по мне, так он в порядке.\nзачем беспокоить врача?
+ E: I'd rather he get an opinion\nfrom a professional.
+ O: я бы предпочёл, чтобы он получил заключение\nот профессионала.
+ N: я бы предпочёл, чтобы его\nосмотрел специалист.
+ W: «чтобы он получил заключение от профессионала» — дословно
+ +1 I don't think that'll be necessary.\nI'll see to it he stays safe. | не думаю, что это необходимо.\nя прослежу, чтобы он был в безопасности.
+3 r317#4 [калька; калька]
+ -1 Are you a doctor now?\nHe needs professional attention. | ты теперь врач?\nему нужна профессиональная помощь.
+ E: Enough protesting.\nHe'll be just fine with me.
+ O: хватит протестовать.\nсо мной он будет в порядке.
+ N: хватит спорить.\nсо мной он будет в порядке.
+ W: «enough protesting» → не «хватит протестовать»
+ +1 You don't even have a reason! | у вас даже нет оснований!
+4 r318#4 [калька; калька]
+ -1 Enough protesting.\nHe'll be just fine with me. | хватит спорить.\nсо мной он будет в порядке.
+ E: You don't even have a reason!
+ O: у вас даже нет причины!
+ N: у вас даже нет оснований!
+ W: «you don't even have a reason» → не «нет причины»
+ +1 It's okay. I'll go with you.\nI'm sure I'll be fine. | всё в порядке. я пойду с вами.\nуверен, со мной всё будет хорошо.
+5 r319#6 [калька; калька]
+ -1 But how can you do that!? | но как вы можете так поступать!?
+ E: It's okay. I can go with him.\nI'll be fine.
+ O: всё в порядке. я могу пойти с ним.\nя буду в порядке.
+ N: всё в порядке. я могу пойти с ним.\nвсё будет нормально.
+ W: «I'll be fine» → не «я буду в порядке»
+ +1 (I'm... exhausted.\nI just want to crash.) | (я... валюсь с ног.\nхочу просто отрубиться.)
+6 r322#4 [калька; калька]
+ -1 (I'm... exhausted.\nI just want to crash.) | (я... измотан.\nя просто хочу отключиться.)
+ E: Hiya, mister!\nAre you Yagami?
+ O: привет, мистер!\nвы ягами?
+ N: привет, дяденька!\nвы ягами?
+ W: «mister» в речи ребёнка → не «мистер»
+ +1 Yeah? Who's asking? | да? а кто спрашивает?
+7 r322#6 [калька; калька]
+ -1 (I'm... exhausted.\nI just want to crash.) | (я... валюсь с ног.\nхочу просто отрубиться.)
+ E: Hiya, mister! Are you Yagami?
+ O: привет, мистер! вы ягами?
+ N: привет, дяденька! вы ягами?
+ W: то же
+ +1 ...Hm? Who's asking? | ...хм? а кто спрашивает?
+8 r329#4 [калька; калька]
+ -1 What!? | что!?
+ E: Wonderful, Yagami-san! Such stunning reflexes!\nYou even avoided doing any property damage!
+ O: прекрасно, ягами-сан! какие поразительные рефлексы!\nвы даже избежали порчи имущества!
+ N: прекрасно, ягами-сан! какие поразительные рефлексы!\nи даже ничего не повредили!
+ W: «вы даже избежали порчи имущества» — канцелярит
+ +1 Well? Did you enjoy my present? | ну что? понравился мой подарок?
+9 r329#6 [калька; калька]
+ -1 What the! | какого!
+ E: Wonderful, Yagami-san! Such stunning reflexes!\nYou even avoided damaging the nearby buildings!
+ O: прекрасно, ягами-сан! какие поразительные рефлексы!\nвы даже избежали повреждения ближайших зданий!
+ N: прекрасно, ягами-сан! какие поразительные рефлексы!\nвы даже не повредили соседние здания!
+ W: то же
+ +1 Did you enjoy my present? | понравился мой подарок?
+10 r343#4 [калька; калька]
+ -1 You know, our reputation has taken\nquite a hit thanks to your antics. | знаете, наша репутация изрядно пострадала\nиз-за ваших выходок.
+ E: That being the case,\nit falls to me to put a stop to this farce.
+ O: в таком случае,\nя должен положить конец этому фарсу.
+ N: а потому мне придётся\nположить конец этому фарсу.
+ W: «that being the case» → не «в таком случае,»
+ +1 You guys are the farce... | фарс — это вы...
+11 r343#6 [смысл; смысл]
+ -1 Thanks to your antics, our organization's reputation\nhas taken quite a hit. | из-за ваших выходок репутация нашей организации\nизрядно пострадала.
+ E: It's quite embarrassing. I'm afraid I cannot\nallow this farce to continue.
+ O: это весьма прискорбно. боюсь, я не могу\nпозволить этому фарсу продолжаться.
+ N: это весьма неловко. боюсь, я не могу\nпозволить этому фарсу продолжаться.
+ W: «embarrassing» — неловко, а не «прискорбно»
+ +1 You're embarrassing yourselves. | вы сами себя позорите.
+12 r352#4 [калька; калька]
+ -1 My business partners would never\ntake me seriously again. | мои деловые партнёры никогда больше\nне будут воспринимать меня всерьёз.
+ E: I don't know why they\nwould to begin with.
+ O: не знаю, почему они вообще\nдолжны это делать.
+ N: не понимаю, с чего бы им вообще\nвоспринимать тебя всерьёз.
+ W: «не знаю, почему они вообще должны это делать» — дословно
+ +1 Now, I must retire.\nUntil the day I get revenge. | что ж, мне пора уйти.\nдо того дня, когда я отомщу.
+13 r353#6 [калька; калька]
+ -1 You're the street thug here. | это вы здесь уличный головорез.
+ E: At any rate, I must retire.\nMy revenge will come another day.
+ O: в любом случае, мне пора уйти.\nмоя месть свершится в другой день.
+ N: так или иначе, мне пора.\nя отомщу в другой раз.
+ W: «at any rate» → не «в любом случае»; «моя месть свершится в другой день»
+ +1 For now, though, farewell. | а пока прощайте.
+14 r355#4 [калька; калька]
+ -1 Farewell, Yagami-san. | прощайте, ягами-сан.
+ E: Can't these guys just leave me alone?
+ O: могут эти парни просто оставить меня \n в покое?
+ N: неужели эти типы не могут\nпросто оставить меня в покое?
+ W: «могут эти парни просто оставить меня» — дословно
+ +1 Sugiura... | сугиура...
+15 r355#6 [калька; калька]
+ -1 For now, though, farewell. | а пока прощайте.
+ E: Can't these guys just leave me alone...?
+ O: могут эти парни просто оставить меня \n в покое...?
+ N: неужели эти типы не могут\nпросто оставить меня в покое...?
+ W: то же
+ +1 Sugiura... | сугиура...
+16 r358#4 [смысл; смысл]
+ -1 What happened with Kaito-san?\nIs he okay? | что случилось с кайто-саном?\nс ним всё в порядке?
+ E: Doctor said he'll be back on his feet in a few days.\nWe took him to some back-alley joint. Hush hush, y'know.
+ O: доктор сказал, что он встанет на ноги через несколько дней.\nмы отвезли его в какую-то подпольную богадельню. тише воды, ниже травы, сам понимаешь.
+ N: доктор сказал, через пару дней он встанет на ноги.\nего лечат у подпольного врача. всё шито-крыто.
+ W: «back-alley joint» — подпольный врач, а не «богадельня»; вторая строка была слишком длинной
+ +1 Didn't realize you had\nthose kinds of connections. | не знал, что у тебя есть\nтакого рода связи.
+17 r358#6 [смысл; смысл]
+ -1 Where's Kaito-san?\nIs he okay? | где кайто-сан?\nс ним всё в порядке?
+ E: Doctor said he'll be back on his feet in a few days.\nWe took him to some back-alley joint. Hush hush, y'know.
+ O: доктор сказал, что он встанет на ноги через несколько дней.\nмы отвезли его в какую-то подпольную богадельню. тише воды, ниже травы, сам понимаешь.
+ N: доктор сказал, через пару дней он встанет на ноги.\nего лечат у подпольного врача. всё шито-крыто.
+ W: «back-alley joint» — подпольный врач, а не «богадельня»; вторая строка была слишком длинной
+ +1 Didn't realize you had those\nkinds of connections. | не знал, что у тебя есть такого\nрода связи.
+18 r365#4 [смысл; смысл]
+ -1 That's Kaito. | это кайто.
+ E: How'd everything go with you?\nI heard that Kyorei club burned down.
+ O: как всё прошло у тебя?\nя слышал, что клуб "кёрэй" сгорел.
+ N: как всё прошло у тебя?\nя слышал, что клуб кёрэй сгорел.
+ W: «that Kyorei club» — клуб клана кёрэй, а не клуб с таким названием
+ +1 Yeah. Things were... tough. | да. всё было... тяжело.
+19 r365#6 [смысл; смысл]
+ -1 'Course he did. | ещё бы.
+ E: How'd everything go with you?\nI heard that Kyorei cabaret burned down.
+ O: как всё прошло у тебя?\nя слышал, что кабаре "кёрэй" сгорело.
+ N: как всё прошло у тебя?\nя слышал, что кабаре кёрэй сгорело.
+ W: то же
+ +1 Yeah. I wouldn't say it went well. | да. я бы не сказал, что\nвсё прошло хорошо.
+20 r368#4 [калька; калька]
+ -1 Sounds like you could\nuse some rest, then. | похоже, тебе не помешало\nбы отдохнуть.
+ E: Heading out then?
+ O: тогда уходишь?
+ N: уже уходишь?
+ W: «heading out then?» → не «тогда уходишь?»
+ +1 I just figured I'd stop by\nto tell you about Kaito-san. | я просто зашёл\nрассказать тебе о кайто-сане.
+21 r383#4 [калька; калька]
+ -1 Mhm. If it was really the Mole...\nThat means his eyes have been gouged out? | мгм. если это действительно был крот...\nзначит, у него выколоты глаза?
+ E: So I hear.\nI haven't confirmed it for myself.
+ O: насколько я слышала.\nсама я не проверяла.
+ N: так говорят.\nсама я не проверяла.
+ W: «so I hear» → не «насколько я слышала»
+ +1 Better that you don't. | лучше и не надо.
+22 r387#4 [калька; калька]
+ -1 Who's handling the case?\nKuroiwa again? | кто ведёт дело?\nснова куроива?
+ E: Yes. He's right over there.
+ O: да. он прямо там.
+ N: да. вон он.
+ W: «he's right over there» → не «он прямо там»
+ +1 Speaking of which, Yagami-kun.\nWhat happened last night? With the interrogation. | кстати, ягами-кун.\nчто случилось прошлой ночью? с допросом.
+23 r387#6 [калька; калька]
+ -1 Who's handling the case?\nKuroiwa again? | кто ведёт дело?\nснова куроива?
+ E: Yes. He's right over there.
+ O: да. он прямо там.
+ N: да. вон он.
+ W: «he's right over there» → не «он прямо там»
+ +1 Yagami-kun. What happened last night?\nAre you all right? | ягами-кун. что случилось прошлой ночью?\nс тобой всё в порядке?
+24 r399#4 [калька; калька]
+ -1 But eventually he found\nmurder was profitable. | но в конце концов он обнаружил,\nчто убийство может быть прибыльным.
+ E: That's not all. Shono from the ADDC is the one\nwho's been hiring him to do his dirty laundry.
+ O: это ещё не всё. сёно из addc — это тот, кто\nнанимал его для выполнения своей грязной работы.
+ N: это ещё не всё. грязную работу\nему поручал сёно из addc.
+ W: «сёно — это тот, кто нанимал его для выполнения своей грязной работы» — дословно
+ +1 And these corpses with their eyes gouged out?\nHuman experiments, every one of them. All for AD-9. | а эти трупы с выколотыми глазами?\nвсе они — жертвы экспериментов над людьми. всё ради ад-9.

@@ -1,0 +1,141 @@
+## speech_list_judge_main_c13
+1 r777#6 [калька; калька]
+ -1 Day after day, he devoted himself to studying.\nFar more than I ever did. | день за днём он посвящал себя учёбе.\nгораздо больше, чем я.
+ E: Yet ultimately, he never managed\nto pass the bar.
+ O: и всё же, в конечном итоге, ему так и не удалось \n сдать экзамен на адвоката.
+ N: но в итоге он так и не\nсдал экзамен на адвоката.
+ W: то же
+ +1 And when I passed on my first attempt...\nI can only imagine how he felt. | и когда я сдал с первой попытки...\nя могу только представить, что он чувствовал.
+2 r779#6 [калька; калька]
+ -1 And when I passed on my first attempt...\nI can only imagine how he felt. | и когда я сдал с первой попытки...\nя могу только представить, что он чувствовал.
+ E: But even so... he expressed nothing but joy\nfor my success.
+ O: но несмотря на это... он выражал только радость \n за мой успех.
+ N: но даже так... он только радовался\nмоему успеху.
+ W: «выражал только радость за мой успех» — дословно
+ +1 He was... a truly kind person. | он был... по-настоящему добрым человеком.
+3 r781#4 [калька; калька]
+ -1 He was truly... A good man. | он был действительно... хорошим человеком.
+ E: <color=ｍonologue>(His confidence is wavering...\nThis left a lot of scars.)</color>
+ O: <color=ｍonologue>(его уверенность ослабевает...\nэто оставило много шрамов.)</color>
+ N: <color=ｍonologue>(его уверенность пошатнулась...\nэто оставило глубокие шрамы.)</color>
+ W: «уверенность ослабевает... много шрамов» — дословно
+ +1 Please, go on. | пожалуйста, продолжайте.
+4 r781#6 [калька; калька]
+ -1 He was... a truly kind person. | он был... по-настоящему добрым человеком.
+ E: <color=ｍonologue>(His confidence is wavering...\nThis left a lot of scars.)</color>
+ O: <color=ｍonologue>(его уверенность ослабевает...\nэто оставило много шрамов.)</color>
+ N: <color=ｍonologue>(его уверенность пошатнулась...\nэто оставило глубокие шрамы.)</color>
+ W: «уверенность ослабевает... много шрамов» — дословно
+ +1 Go on, please. | продолжайте, пожалуйста.
+5 r784#4 [калька; калька]
+ -1 When we learned that my mother had Alzheimers,\nmy brother was devasted by the news. He took it hard. | когда мы узнали, что у мамы альцгеймер,\nбрат был потрясён. он тяжело это воспринял.
+ E: I, on the other hand...\nwas filled with internal conflict.
+ O: я же, с другой стороны...\nбыл наполнен внутренним конфликтом.
+ N: я же...\nразрывался изнутри.
+ W: «был наполнен внутренним конфликтом» — дословно
+ +1 I was torn between caring for my ailing mother\nand continuing my burgeoning career as a lawyer. | я разрывался между заботой о больной матери\nи продолжением своей многообещающей карьеры юриста.
+6 r784#6 [калька; калька]
+ -1 When we learned of my mother's illness,\nmy brother was genuinely concerned for her. | когда мы узнали о болезни моей матери,\nмой брат искренне беспокоился за нее.
+ E: But I... I was filled with\ninternal conflict.
+ O: но я... я был наполнен\nвнутренним конфликтом.
+ N: а я... меня раздирали\nпротиворечия.
+ W: то же
+ +1 I was torn between caring for my ailing mother,\nand continuing my burgeoning career as a lawyer. | я разрывался между заботой о больной матери\nи продолжением своей многообещающей карьеры юриста.
+7 r786#4 [калька; калька]
+ -1 I was torn between caring for my ailing mother\nand continuing my burgeoning career as a lawyer. | я разрывался между заботой о больной матери\nи продолжением своей многообещающей карьеры юриста.
+ E: But my brother could sense how I felt...\nAnd then he said to me...
+ O: но мой брат чувствовал, что я ощущаю...\nи тогда он сказал мне...
+ N: но брат понял, что я чувствую...\nи тогда он сказал мне...
+ W: «чувствовал, что я ощущаю» — неграмотно
+ +1 Don't worry.\nLeave Mom to me. | не волнуйся.\nоставь маму мне.
+8 r788#4 [калька; калька]
+ -1 Don't worry.\nLeave Mom to me. | не волнуйся.\nоставь маму мне.
+ E: Your success is all that matters.\nAs long as you make it, my dream comes true too.
+ O: твой успех — это все, что имеет значение.\nпока ты добиваешься успеха, моя мечта тоже сбывается.
+ N: главное — чтобы ты добился успеха.\nесли у тебя получится, сбудется и моя мечта.
+ W: «пока ты добиваешься успеха, моя мечта тоже сбывается» — дословно
+ +1 And so, he continued caring for our mother for seven long years,\n24 hours a day. A woman who couldn't even recognize him as her own son. | и вот семь долгих лет он ухаживал за матерью\nкруглые сутки. а она даже не узнавала в нём сына.
+9 r790#6 [калька; калька]
+ -1 "I want to see you succeed... Grasp the dream I couldn't.\nThat's all I need." | я хочу, чтобы ты добился успеха... воплотил мою мечту.\nмне больше ничего не нужно.
+ E: He looked after our mother for seven long years, 24 hours a day.\nA woman who couldn't even recognize her own son.
+ O: он ухаживал за нашей матерью семь долгих лет, 24 часа в сутки.\nза женщиной, которая даже не узнавала своего собственного сына.
+ N: он семь долгих лет круглые сутки ухаживал за матерью.\nа она даже не узнавала собственного сына.
+ W: «24 часа в сутки» — калька
+ +1 Whereas I... kept running. | в то время как я... продолжал\nбежать.
+10 r793#4 [грамматика; ты/вы, род, склонение]
+ -1 But somewhere deep down in my heart, I knew it couldn't\ncontinue that way. That someday he would break. | но где-то глубоко в душе я знал, что так не может\nпродолжаться вечно. что однажды он сломается.
+ E: And the regret you feel, that failure...\nIs what led you to AD-9.
+ O: и сожаление, которое ты чувствуешь, эта неудача...\nэто то, что привело тебя к ад-9.
+ N: и сожаления, это чувство вины...\nвот что привело вас к ад-9.
+ W: ягами говорит морите «вы»; «это то, что привело» — калька
+ +1 When was it? | когда это было?
+11 r794#6 [грамматика; ты/вы, род, склонение]
+ -1 And your regrets about it...\nled you to abet AD-9. | и сожаления об этом...\nсделали вас пособником ад-9.
+ E: When'd you get involved?
+ O: когда ты ввязался?
+ N: когда вы в это ввязались?
+ W: ягами говорит морите «вы»
+ +1 After Shintani-sensei's murder. | после убийства синтани-сенсея.
+12 r797#4 [калька; калька]
+ -1 Not long after, Vice Minister Ichinose\nsummoned me personally to fill me in on the details. | вскоре после этого вице-министр ичиносэ\nлично вызвал меня, чтобы сообщить подробности.
+ E: He did? But why?
+ O: он сделал? но почему?
+ N: он сам? но почему?
+ W: «он сделал?» — калька
+ +1 Ichinose-san predicted that the prosecutors' office\nwould discover the dark truth about AD-9 before long. | ичиносэ-сан предсказал, что прокуратура\nвскоре раскроет темную правду об ад-9.
+13 r797#6 [калька; калька]
+ -1 At that point, Vice Minister Ichinose summoned me personally.\nHe filled me in on the details. | в тот момент вице-министр ичиносэ вызвал меня лично.\nон сообщил мне подробности.
+ E: Ichinose did? Personally?\nBut why?
+ O: ичиносэ сделал? лично?\nно почему?
+ N: ичиносэ? лично?\nно почему?
+ W: «ичиносэ сделал?» — калька
+ +1 Ichinose-san knew. Eventually the prosecutors\nwould discover the truth of AD-9. | ичиносэ-сан знал. в конце концов прокуратура\nраскроет правду об ад-9.
+14 r800#4 [калька; калька]
+ -1 And upon looking into some family histories...\nHe discovered what happened to my mother. | и, изучив историю некоторых семей...\nон узнал, что случилось с моей матерью.
+ E: When he realized the extent of it,\nhe knew I would be sympathetic to their cause.
+ O: когда он осознал всю степень этого,\nон понял, что я буду сочувствовать их делу.
+ N: когда он понял, насколько всё серьёзно,\nон понял, что я посочувствую их делу.
+ W: «осознал всю степень этого» — дословно
+ +1 His proposal was quite clear. | его предложение было довольно ясным.
+15 r800#6 [калька; калька]
+ -1 And upon looking into some family histories...\nhe discovered the case of my mother's Alzheimer's. | и, изучив историю некоторых семей...\nон узнал о случае болезни альцгеймера у моей матери.
+ E: When Ichinose-san discovered the extent of the tragedy...\nhe knew I'd be sympathetic to their cause.
+ O: когда ичиносэ-сан осознал всю степень трагедии...\nон понял, что я буду сочувствовать их делу.
+ N: когда ичиносэ-сан узнал, насколько велика трагедия...\nон понял, что я посочувствую их делу.
+ W: то же
+ +1 His proposal was clear. | его предложение было ясным.
+16 r802#4 [калька; калька]
+ -1 His proposal was quite clear. | его предложение было довольно ясным.
+ E: AD-9 was a groundbreaking new drug, meant to save\ncountless suffering patients and families...
+ O: ад-9 был революционно новым лекарством, призванным спасти\nбесчисленное количество страдающих пациентов и семей...
+ N: ад-9 был революционным лекарством, призванным спасти\nбесчисленное множество страдающих пациентов и семей...
+ W: «революционно новым» — калька
+ +1 But if it was to see the light of day...\nI would have to look the other way for a while. | но чтобы он увидел свет...\nмне пришлось бы какое-то время закрывать глаза.
+17 r802#6 [калька; калька]
+ -1 His proposal was clear. | его предложение было ясным.
+ E: AD-9 was a groundbreaking new drug.\nMeant to save countless suffering patients and families...
+ O: ад-9 был революционно новым лекарством.\nпризванным спасти бесчисленное количество страдающих пациентов и семей...
+ N: ад-9 был революционным лекарством.\nпризванным спасти бесчисленное множество страдающих пациентов и семей...
+ W: то же
+ +1 But if it was to see the light of day...\nI would have to look the other way for a while. | но чтобы он увидел свет...\nмне пришлось бы какое-то время закрывать глаза.
+18 r803#4 [калька; калька]
+ -1 AD-9 was a groundbreaking new drug, meant to save\ncountless suffering patients and families... | ад-9 был революционным лекарством, призванным спасти\nбесчисленное множество страдающих пациентов и семей...
+ E: But if it was to see the light of day...\nI would have to look the other way for a while.
+ O: но если бы он должен был увидеть свет...\nмне пришлось бы некоторое время смотреть в другую сторону.
+ N: но чтобы он увидел свет...\nмне пришлось бы какое-то время закрывать глаза.
+ W: «если бы он должен был увидеть свет... смотреть в другую сторону» — дословно
+ +1 <color=ｍonologue>(And that's how someone with\nthe best intentions gets led astray.)</color> | <color=ｍonologue>(и вот как кого-то с\nлучшими намерениями сбивают с пути.)</color>
+19 r803#6 [калька; калька]
+ -1 AD-9 was a groundbreaking new drug.\nMeant to save countless suffering patients and families... | ад-9 был революционным лекарством.\nпризванным спасти бесчисленное множество страдающих пациентов и семей...
+ E: But if it was to see the light of day...\nI would have to look the other way for a while.
+ O: но если бы он должен был увидеть свет...\nмне пришлось бы некоторое время смотреть в другую сторону.
+ N: но чтобы он увидел свет...\nмне пришлось бы какое-то время закрывать глаза.
+ W: «если бы он должен был увидеть свет... смотреть в другую сторону» — дословно
+ +1 <color=ｍonologue>(And that's how someone with\nthe best intentions gets led astray.)</color> | <color=ｍonologue>(и вот как кого-то с\nлучшими намерениями сбивают с пути.)</color>
+20 r805#4 [калька; калька]
+ -1 <color=ｍonologue>(And that's how someone with\nthe best intentions gets led astray.)</color> | <color=ｍonologue>(и вот как кого-то с\nлучшими намерениями сбивают с пути.)</color>
+ E: Prosecutor Morita.\nHave you heard this saying before?
+ O: прокурор морита.\nвы слышали раньше эту поговорку?
+ N: прокурор морита.\nвы слышали такую поговорку?
+ W: «вы слышали раньше эту поговорку» — дословно
+ +1 Hm? | хм?

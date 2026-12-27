@@ -1,0 +1,310 @@
+## speech_list_judge_main_c01
+1 r1490
+ E: <color=ｍonologue>(Yes! I might be able to prove Hamura's alibi now.)</color>
+ R: <color=ｍonologue>(да! возможно, теперь у меня получится \n доказать алиби хамуры.)</color>
+2 r1491#4
+ E: What time did you run into Hamura?
+ R: во сколько ты столкнулся с хамурой?
+3 r1491#6
+ E: So about your encounter with Hamura.\nWhen was that?
+ R: итак, о вашей встрече с хамурой.\nкогда это было?
+4 r1492#4
+ E: I think around midnight, out in front of\nKyushu No. 1 Star. Not the busiest place.
+ R: думаю, около полуночи, перед\n"кюсю н.1 стар". не самое оживлённое место.
+5 r1492#6
+ E: I think around midnight. In Pink Alley near Kyushu No. 1 Star.\nThat quiet little ramen place. Not exactly busy.
+ R: думаю, около полуночи. в розовом переулке рядом с "кюсю н.1 стар".\nэта тихая раменная. не особо людная.
+6 r1493
+ E: Kyushu No. 1 Star...\nIsn't that near Sauna Goten?
+ R: "кюсю н.1 стар"...\nэто рядом с сауной "готэн"?
+7 r1494#4
+ E: Yeah, it is.
+ R: да, верно.
+8 r1494#6
+ E: Yeah, I think so.
+ R: да, вроде бы.
+9 r1495#4
+ E: Mind telling me more?\nWhy'd he hit you in the first place?
+ R: не расскажете подробнее?\nпочему он вообще вас ударил?
+10 r1495#6
+ E: Mind telling me more?\nWhy'd Hamura hit you in the first place?
+ R: не расскажете подробнее?\nпочему хамура вас вообще ударил?
+11 r1496#4
+ E: Wish I knew.\nThe guy reeked of booze, though.
+ R: хотел бы я знать.\nно от него несло алкоголем.
+12 r1496#6
+ E: I'd like to know that myself.\nGotta say, the guy reeked of booze.
+ R: сам бы хотел знать.\nдолжен сказать, от него несло алкоголем.
+13 r1497#4
+ E: I was just walking down the street\nwhen I noticed him coming towards me.
+ R: я просто шёл по улице,\nкак вдруг заметил, что он идёт в мою сторону.
+14 r1497#6
+ E: I was just walking down the street,\nthen I saw him stumbling my way.
+ R: я просто шёл по улице,\nкак вдруг увидел, что он ковыляет в мою сторону.
+15 r1498#4
+ E: He was like, mumbling to himself\nor something. Kinda scary shit.
+ R: он что-то бормотал себе под нос.\nжутковато.
+16 r1498#6
+ E: He was mumbling to himself, too.\nKind of freaking me out.
+ R: он ещё и бормотал что-то себе под нос.\nнемного пугало.
+17 r1499#4
+ E: I tried to avoid him,\nbut he just barrelled towards me anyway.
+ R: я попытался его обойти,\nно он всё равно попёр прямо на меня.
+18 r1499#6
+ E: I tried moving to the other side of the alleyway,\nbut he followed me anyway.
+ R: я попытался перейти на другую сторону переулка,\nно он всё равно пошёл за мной.
+19 r1500
+ E: And how many times did he hit you?
+ R: и сколько раз он вас ударил?
+20 r1501
+ E: Just the once.
+ R: всего раз.
+21 r1502#4
+ E: It left a fucking nasty bruise, though!\nKnocked one of my fillings clean out, too.
+ R: но синяк остался просто ужасный!\nи ещё пломбу мне выбил.
+22 r1502#6
+ E: But it still left a fucking nasty bruise!\nKnocked one of my fillings clean out.
+ R: но синяк всё равно остался ужасный!\nпломбу мне выбил.
+23 r1503
+ E: A filling, huh?\nDid you go to the dentist?
+ R: пломбу, значит?\nвы ходили к стоматологу?
+24 r1504
+ E: Hm? Yeah, the next day.
+ R: хм? да, на следующий день.
+25 r1505
+ E: Then you'll be in their records.\nThat'll corroborate your testimony.
+ R: значит, о вас должна быть запись.\nэто подтвердит ваши показания.
+26 r1506#4
+ E: Ah, so that's what you were getting at.
+ R: а, так вот к чему вы \n клонили.
+27 r1506#6
+ E: Ah, I see your point.
+ R: а, понятно, к чему вы клоните.
+28 r1507#4
+ E: Moving on.\nWhat did Hamura do after he hit you?
+ R: едем дальше.\nчто сделал хамура после того, как ударил вас?
+29 r1507#6
+ E: Now, after he hit you...\nwhat did Hamura do?
+ R: теперь, после того как он вас ударил...\nчто сделал хамура?
+30 r1508#4
+ E: He stumbled away into a sauna.\nThat Goten place you mentioned.
+ R: он зашёл в сауну.\nв тот самый "готэн", о котором вы говорили.
+31 r1508#6
+ E: Stumbled off. Went into a sauna...\nYeah, I think it was Sauna Goten.
+ R: заковылял прочь. зашёл в сауну...\nда, вроде это была сауна "готэн".
+32 r1509#4
+ E: So just to recap. He hit you around 12,\nand then headed into Sauna Goten.
+ R: итак, подведём итог. он ударил вас около 12,\nа затем направился в сауну "готэн".
+33 r1509#6
+ E: So around 12, after hitting you in an alley,\nHamura wandered into Sauna Goten.
+ R: итак, около 12, после того как он ударил вас в переулке,\nхамура зашёл в сауну "готэн".
+34 r1510#4
+ E: Yes.
+ R: да.
+35 r1510#6
+ E: Mhm.
+ R: мгм.
+36 r1511
+ E: <color=ｍonologue>(The old guy at Sauna Goten said that\nno one left the place until morning.)</color>
+ R: <color=ｍonologue>(старик в сауне "готэн" сказал, что\nникто не покидал заведение до утра.)</color>
+37 r1512#4
+ E: Then as long as I can prove\nHamura was here... we'll have our alibi.
+ R: тогда, если я смогу доказать,\nчто хамура был здесь... у нас будет алиби.
+38 r1512#6
+ E: In that case... as long as I can prove Hamura\nwas here, we'll have our alibi.
+ R: в таком случае... если я смогу доказать, что хамура\nбыл здесь, у нас будет алиби.
+39 r1513#4
+ E: Oh yeah, the cops mentioned\nsomething kinda similar.
+ R: а, да, копы упоминали\nчто-то похожее.
+40 r1513#6
+ E: Right, right. The cops said somethin'\nalong those lines.
+ R: точно, точно. копы говорили что-то\nв этом роде.
+41 r1514#4
+ E: And can I count on your\ntestimony in court?
+ R: и могу ли я рассчитывать на ваши\nпоказания в суде?
+42 r1514#6
+ E: And can I count on that story in court?\nCan you testify?
+ R: и могу ли я рассчитывать на ваши показания в суде?\nвы сможете выступить?
+43 r1515#4
+ E: No problem.
+ R: без проблем.
+44 r1515#6
+ E: Okay, sure.
+ R: да, конечно.
+45 r1516#4
+ E: It'd be nice to have the great Yagami-san owe me a favor.\nMaybe Masuda could give me a few freebies, too.
+ R: было бы неплохо, если бы великий ягами-сан был моим должником.\nможет, масуда тоже подкинет мне пару плюшек.
+46 r1516#6
+ E: It'd be nice having you owe me a favor.\nMaybe Masuda could give me a few freebies, too.
+ R: будет неплохо, если вы будете моим должником.\nможет, масуда тоже подкинет мне пару плюшек.
+47 r1517
+ E: Sure, I'll ask him.
+ R: конечно, я спрошу его.
+48 r1519#4
+ E: Hey, one more thing.
+ R: эй, ещё кое-что.
+49 r1519#6
+ E: Wait! One more thing.
+ R: погоди! ещё кое-что.
+50 r1520
+ E4: Did you see any security cameras around when you ran\ninto Hamura? Video evidence would lock this up for me.
+ E6: When you ran into Hamura, were there cameras around?\nVideo evidence would lock this up for me.
+ R: когда ты столкнулся с хамурой, там были камеры?\nвидеозапись бы мне очень помогла.
+51 r1521#4
+ E: Hm, couldn't say.\nI don't usually look for that stuff.
+ R: хм, не могу сказать.\nя обычно не обращаю на такое внимания.
+52 r1521#6
+ E: Hm... couldn't really say.\nI don't usually look for that stuff.
+ R: хм... не могу сказать.\nя обычно не обращаю на такое внимания.
+53 r1522#4
+ E: Right. Well, thanks anyway.\nI'll be in touch.
+ R: ясно. ну, всё равно спасибо.\nя буду на связи.
+54 r1522#6
+ E: Right... Thanks anyway.\nI'll be in touch.
+ R: ясно... всё равно спасибо.\nя буду на связи.
+55 r1523#4
+ E: Of course. See ya.
+ R: конечно. увидимся.
+56 r1523#6
+ E: Sure. Later.
+ R: конечно. до скорого.
+57 r1524
+ E: <color=ｍonologue>(So, it went down in front of\nKyushu No. 1 Star.)</color>
+ R: <color=ｍonologue>(итак, дело было перед\n"кюсю итибан боси".)</color>
+58 r1525
+ E: <color=ｍonologue>(That's the best lead I've got right now.\nLet's hope they have a camera...)</color>
+ R: <color=ｍonologue>(это лучшая зацепка на данный момент.\nбудем надеяться, у них есть камера...)</color>
+59 r1526
+ E: Hello?
+ R: алло?
+60 r1527#4
+ E: Yo, it's me.\nYou find Ayabe yet?
+ R: это я.\nты уже нашёл аябэ?
+61 r1527#6
+ E: Yo, it's Kaito.\nYou find Ayabe yet?
+ R: это кайто.\nты уже нашёл аябэ?
+62 r1528#4
+ E: Negative. But I did track down someone\nwho had a run-in with Hamura.
+ R: отрицательно. но я нашёл того, кто\nстолкнулся с хамурой.
+63 r1528#6
+ E: Negative. But I did track down a host\nwho had a run-in with Hamura.
+ R: отрицательно. но я нашёл хоста,\nкоторый столкнулся с хамурой.
+64 r1529#4
+ E: Yeah? Is it good news?
+ R: да? и что хорошего?
+65 r1529#6
+ E: Huh? For what?
+ R: а? для чего?
+66 r1530#4
+ E: His alibi might be more\nairtight than we thought.
+ R: его алиби может быть более\nжелезным, чем мы думали.
+67 r1530#6
+ E: Hamura's alibi might be more\nairtight than we thought.
+ R: алиби хамуры может быть более\nжелезным, чем мы думали.
+68 r1531#4
+ E: You're kidding me.
+ R: ты шутишь.
+69 r1531#6
+ E: Seriously?
+ R: серьёзно?
+70 r1532#4
+ E: Just around midnight on the day of the crime, this guy\nSeiya got hit by Hamura, then saw him go to the sauna.
+ R: как раз около полуночи в день преступления этот парень,\nсэйя, был сбит хамурой, а затем видел, как тот пошёл в сауну.
+71 r1532#6
+ E: Just around midnight on the day of the crime,\nthis host Seiya got hit by Hamura, then saw him go to the sauna.
+ R: как раз около полуночи в день преступления\nэтот хост, сэйя, был сбит хамурой, а затем видел, как тот пошёл в сауну.
+72 r1533#4
+ E: It was apparently right by Kyushu No. 1 Star.\nIf they have a security camera, it would've caught everything.
+ R: это было прямо возле "кюсю итибан боси".\nесли у них есть камера наблюдения, она должна была всё заснять.
+73 r1533#6
+ E: It was apparently right by Kyushu No. 1 Star.\nIf they have a security camera... it would've caught everything.
+ R: это было прямо возле "кюсю итибан боси".\nесли у них есть камера наблюдения... она должна была всё заснять.
+74 r1534#4
+ E: I'm heading to check it out now.
+ R: я иду проверить это сейчас.
+75 r1534#6
+ E: I'm heading over now.
+ R: я иду туда.
+76 r1535#4
+ E: Hold up, Isn't that near KJ Art?\nThose Kyorei guys won't be happy to see you.
+ R: погоди, разве это не рядом с kj art?\nэтим ребятам из кёрэй не понравится тебя там видеть.
+77 r1535#6
+ E: Hey... Isn't that near the KJ Art building?\nThose Kyorei guys won't be happy to see you.
+ R: эй... разве это не рядом со зданием kj art?\nэтим ребятам из кёрэй не понравится тебя там видеть.
+78 r1536
+ E: If I was worried about getting seen,\nI'd never leave the office.
+ R: если бы я беспокоился о том, что меня увидят,\nя бы никогда не выходил из офиса.
+79 r1537
+ E: Heh, fair enough.\nLater.
+ R: хех, справедливо.\nпока.
+80 r1538
+ E: <color=ｍonologue>(This is where Seiya got hit.\nA security camera would have caught something...)</color>
+ R: <color=ｍonologue>(здесь сэйя был сбит.\nкамера наблюдения должна была что-то поймать...)</color>
+81 r1539
+ E: <color=ｍonologue>(So there <font_kind=yakuza_italic>is</font_kind> a camera!)</color>
+ R: <color=ｍonologue>(так там есть камера!)</color>
+82 r1540
+ E: <color=ｍonologue>(Let's hope Hamura's on there...)</color>
+ R: <color=ｍonologue>(будем надеяться, хамура там есть...)</color>
+83 r1541
+ E: <color=ｍonologue>(This... has nothing to do with the case.)</color>
+ R: <color=ｍonologue>(это... не имеет отношения к делу.)</color>
+84 r1542
+ E: <color=ｍonologue>(I've dealt with enough of these things for today.)</color>
+ R: <color=ｍonologue>(я уже достаточно с этим навозился \n за сегодня.)</color>
+85 r1543
+ E: <color=ｍonologue>(The place is dingy, but damn if it isn't good.)</color>
+ R: <color=ｍonologue>(место грязное, но, чёрт возьми, оно \n хорошее.)</color>
+86 r1544
+ E: <color=ｍonologue>(Their ramen is a Kamurocho classic.)</color>
+ R: <color=monologue>(их рамэн — классика камуротё.)</color>
+87 r1545
+ E: <color=ｍonologue>(According to Seiya, Hamura punched him\nnear Kyushu No. 1 Star.)</color>
+ R: <color=monologue>(по словам сейи, хамура ударил его\nрядом с "звездой кюсю н.1".)</color>
+88 r1546#4
+ E: Please tell me you found\nsomething. You did, right?
+ R: пожалуйста, скажи, что ты\nчто-то нашёл. нашёл ведь, да?
+89 r1546#6
+ E: Please tell me you found\nsomething, Tak.
+ R: пожалуйста, скажи, что ты\nчто-то нашёл, так.
+90 r1547#4
+ E: Think I did.\nCheck out that camera.
+ R: кажется, да.\nвзгляни на ту камеру.
+91 r1547#6
+ E: Think I did.\nLook, there's a camera.
+ R: кажется, да.\nсмотри, там камера.
+92 r1548#4
+ E: We're in the clear if that thing\nputs Hamura here at midnight.
+ R: мы чисты, если эта штука\nзасекла хамуру здесь в полночь.
+93 r1548#6
+ E: If that captured Hamura's fight with the host,\nhis alibi's solid. We're in the clear.
+ R: если она засняла драку хамуры с хостом,\nего алиби железное. мы чисты.
+94 r1549
+ E4: And if it doesn't?
+ E6: And if it didn't?
+ R: а если нет?
+95 r1550#4
+ E: Let's... Let's try and stay optimistic.
+ R: давай... давай постараемся мыслить оптимистично.
+96 r1550#6
+ E: Well, if it didn't...\nLet's not think about that.
+ R: ну, если нет...\nдавай не будем об этом думать.
+97 r1551#4
+ E: Well, camera.\nYou got good news for us or what?
+ R: ну, камера.\nесть для нас хорошие новости или как?
+98 r1551#6
+ E: Heh. Well, it must've caught <font_kind=yakuza_italic>something</font_kind>.\nGuess we'll see.
+ R: хех. ну, она должна была что-то заснять.\nполагаю, мы увидим.
+99 r1552#4
+ E: What happened in there?
+ R: что там произошло?
+100 r1552#6
+ E: What happened in there, Seiya?
+ R: что там произошло, сейя?
+101 r1553
+ E4: I... I can't do it. I'm so sorry.
+ E6: I... I can't do it.\nI'm so sorry.
+ R: я... я не могу.\nмне очень жаль.
+102 r1554#4
+ E: But why!? You were all ready to go this morning!
+ R: но почему!? ты же был готов \n пойти этим утром!

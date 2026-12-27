@@ -1,0 +1,162 @@
+## speech_list_judge_main_c05
+1 r395#6 [калька; калька]
+ -1 I suppose because it's the heart\nof the Center's operations. | наверное, потому что это сердце\nвсей деятельности центра.
+ E: Heh, sounds like a whole 'nother\nhigh-security world back there.
+ O: хех, похоже, там целый другой\nмир с высоким уровнем безопасности.
+ N: хех, похоже, там совсем другой мир\nпод строжайшей охраной.
+ W: «high-security world» → не «мир с высоким уровнем безопасности»
+ +1 C'mon, Yagami. | давай, ягами.
+2 r403#4 [калька; калька]
+ -1 Alzheimer's is a neurodegenerative disease\nthat leads to dementia, yes. | болезнь альцгеймера — это нейродегенеративное заболевание,\nкоторое приводит к деменции, да.
+ E: In fact, it's the cause of almost\n70% of all dementia cases.
+ O: фактически, это причина почти\n70% всех случаев деменции.
+ N: собственно, это причина почти\n70% всех случаев деменции.
+ W: «in fact» → не «фактически»
+ +1 So they're one in the same kinda? | то есть это одно и то\nже?
+3 r403#6 [калька; калька]
+ -1 Alzheimer's is a neurodegenerative disease\nthat leads to dementia, yes. | болезнь альцгеймера — это нейродегенеративное заболевание,\nкоторое приводит к деменции, да.
+ E: In fact, Alzheimer's is the cause of almost\n70% of all dementia cases.
+ O: фактически, болезнь альцгеймера — причина почти\n70% всех случаев деменции.
+ N: собственно, болезнь альцгеймера — причина почти\n70% всех случаев деменции.
+ W: то же, вариант #6
+ +1 So we're just mincing words, right? | то есть мы просто играем словами,\nда?
+4 r411#4 [калька; калька]
+ -1 So he was murdered here,\nthen carried out. | значит, его убили здесь,\nа потом вынесли.
+ E: I can't say for sure...\nBut it's likely.
+ O: не могу сказать наверняка...\nно это вероятно.
+ N: не могу сказать наверняка...\nно скорее всего.
+ W: «but it's likely» → не «но это вероятно»
+ +1 (Working on that assumption,\nhow was his body carried outside?) | (исходя из этого предположения,\nкак его тело вынесли наружу?)
+5 r411#6 [калька; калька]
+ -1 So he was murdered here,\nthen carried out. | значит, его убили здесь,\nа потом вынесли.
+ E: I can't say for sure...\nbut it's likely.
+ O: не могу сказать наверняка...\nно это вероятно.
+ N: не могу сказать наверняка...\nно скорее всего.
+ W: «but it's likely» → не «но это вероятно»
+ +1 (Working on that assumption,\nhow was his body carried outside?) | (исходя из этого предположения,\nкак его тело вынесли наружу?)
+6 r416#4 [калька; калька]
+ -1 All the rooms have windows\nlike this, right? | во всех палатах\nтакие окна, да?
+ E: It seems like people would notice\nif something was going on in here.
+ O: кажется, люди бы заметили,\nесли бы здесь что-то происходило.
+ N: люди ведь заметили бы,\nесли бы здесь что-то происходило.
+ W: «it seems like people would notice» → не «кажется, люди бы заметили»
+ +1 Well, we only have so many\nemployees in this ward... | ну, у нас не так много\nсотрудников в этом отделении...
+7 r417#6 [грамматика; ты/вы, род, склонение]
+ -1 If something was going on in here,\nsurely someone outside would notice. | если бы здесь что-то происходило,\nкто-нибудь снаружи бы заметил.
+ E: I'm not sure how quickly.\nThis ward has a smaller staff...
+ O: не уверен, насколько быстро.\nв этом отделении меньше персонала...
+ N: не уверена, насколько быстро.\nв этом отделении меньше персонала...
+ W: говорит медсестра терасава — женский род
+ +1 People do walk the halls often,\nbut that's mostly just other dementia patients. | люди часто ходят по коридорам,\nно в основном это другие пациенты с деменцией.
+8 r421#4 [калька; калька]
+ -1 I wonder how well you can see\nin here from the hallway... | интересно, насколько хорошо видно\nсюда из коридора...
+ E: The window's sealed shut. There's no way\nWaku-san could have escaped through here.
+ O: окно запечатано. ваку-сан никак не мог\nсбежать через него.
+ N: окно наглухо закрыто. ваку-сан никак не мог\nсбежать через него.
+ W: «sealed shut» → не «запечатано»
+ +1 You got all you need from here, yeah? | ты всё, что нужно, здесь посмотрел?
+9 r424#4 [единообразие; единообразие]
+ -1 I think so. | думаю, да.
+ E: (Terasawa-san...\nA nurse at the ADDC hospital.)
+ O: (терасава-сан...\nмедсестра в больнице addc.)
+ N: (терасава-сан...\nмедсестра больницы при addc.)
+ W: название центра — «addc», как в словаре
+ +1 (Doesn't look too happy. Probably because Shintani-sensei\nhas been a creep since he laid eyes on her.) | (выглядит не очень довольной. наверное, потому что синтани-сенсей\nведёт себя как придурок с тех пор, как увидел её.)
+10 r424#6 [единообразие; единообразие]
+ -1 Yeah. | да.
+ E: (Terasawa-san...\nA nurse at the ADDC hospital.)
+ O: (терасава-сан...\nмедсестра в больнице addc.)
+ N: (терасава-сан...\nмедсестра больницы при addc.)
+ W: название центра — «addc», как в словаре
+ +1 (Doesn't look too happy. Probably because Shintani-sensei\nhas been a creep since he laid eyes on her.) | (выглядит не очень довольной. наверное, потому что синтани-сенсей\nведёт себя как придурок с тех пор, как увидел её.)
+11 r427#4 [калька; калька]
+ -1 (Or maybe she's just always tense.) | (или, может быть, она всегда такая\nнапряженная.)
+ E: (Is this a standard nurse uniform these days?\nWait... Why am I investigating this?)
+ O: (это стандартная форма медсестры в наши дни?\nподождите... почему я это расследую?)
+ N: (это стандартная форма медсестры в наши дни?\nстоп... что я вообще расследую?)
+ W: «wait» в мыслях → не «подождите»
+ +1 (I... really shouldn't stare like this.) | (мне... правда не стоит так пялиться.)
+12 r427#6 [калька; калька]
+ -1 (Or maybe she's just always tense.) | (или, может быть, она всегда такая\nнапряженная.)
+ E: (Is this a standard nurse uniform these days?\nWait... Why am I investigating this?)
+ O: (это стандартная форма медсестры в наши дни?\nподождите... почему я это расследую?)
+ N: (это стандартная форма медсестры в наши дни?\nстоп... что я вообще расследую?)
+ W: «wait» в мыслях → не «подождите»
+ +1 (I... really shouldn't stare like this.) | (мне... правда не стоит так пялиться.)
+13 r436#6 [единообразие; единообразие, имя/термин]
+ -1 Shintani-sensei, can you\nlay on the bed for me? | синтани-сенсей, не могли бы вы\nлечь на кровать?
+ E: Sure thing.\nYou wanna join me, Terasawa-chan?
+ O: конечно.\nхочешь присоединиться, терасава-чан?
+ N: конечно.\nхочешь присоединиться, терасава-тян?
+ W: суффикс «-тян», как в глоссарии
+ +1 Sure, want me to just take a nap?\nHey, care to join me, Terasawa-chan? | конечно, может, просто вздремнуть?\nэй, не хочешь присоединиться, терасава-тян?
+14 r437#4 [смысл; смысл]
+ -1 Shintani-sensei, can you\nlay on the bed for me? | синтани-сенсей, не могли бы вы\nлечь на кровать?
+ E: Uh, I guess so. Care to join me,\nTerasawa-san? What have you got to lose?
+ O: конечно. хотите присоединиться ко мне,\nтерасава-сан? чего терять?
+ N: ну, пожалуй. не хотите ко мне,\nтерасава-сан? что вы теряете?
+ W: «uh, I guess so» — нехотя, а не «конечно»
+ +1 It was a joke! | это была шутка!
+15 r437#6 [единообразие; единообразие, имя/термин]
+ -1 Sure thing.\nYou wanna join me, Terasawa-chan? | конечно.\nхочешь присоединиться, терасава-тян?
+ E: Sure, want me to just take a nap?\nHey, care to join me, Terasawa-chan?
+ O: конечно, может, просто вздремнуть?\nэй, не хочешь присоединиться, терасава-чан?
+ N: конечно, может, просто вздремнуть?\nэй, не хочешь присоединиться, терасава-тян?
+ W: суффикс «-тян»
+ +1 It was a joke! | это была шутка!
+16 r443#4 [калька; калька]
+ -1 So, was this the collossal waste\nof time I knew it'd be? | ну что, это была колоссальная трата\nвремени, как я и думал?
+ E: Nope. I got something I'd only\nget from being here.
+ O: нет. я получил кое-что, что мог получить\nтолько здесь.
+ N: нет. я узнал то, что мог\nузнать только здесь.
+ W: «I got something I'd only get» → не «я получил кое-что, что мог получить»
+ +1 Does it matter? It's been days.\nThe case is practically closed. | какая разница? прошло много дней.\nдело практически закрыто.
+17 r447#4 [калька; калька]
+ -1 According to him, he's not. | по его словам, нет.
+ E: Well of course that's what he says.\nConsider the facts though, man.
+ O: ну конечно, это то, что он говорит.\nно учти факты, чувак.
+ N: ну конечно, он так говорит.\nно ты взгляни на факты, чувак.
+ W: «of course that's what he says» → не «это то, что он говорит»
+ +1 You wanna review the case? | хочешь пересмотреть дело?
+18 r448#6 [калька; калька]
+ -1 That seems like a pretty long shot,\nconsidering the facts. | это кажется маловероятным,\nучитывая факты.
+ E: So, you wanna review the case?
+ O: итак, ты хочешь пересмотреть дело?
+ N: ну что, хочешь пересмотреть дело?
+ W: «so» → не «итак»
+ +1 Sure, let's go over\nwhat we know so far. | конечно, давай пройдемся\nпо тому, что нам известно.
+19 r451#4 [калька; калька]
+ -1 Whatever you want. | как хочешь.
+ E: You can't see person's face\nfrom the hallway...
+ O: не видно лица человека\nиз коридора...
+ N: из коридора не видно\nлица человека...
+ W: порядок слов калькирован
+ +1 All right, here we go. | ладно, поехали.
+20 r451#6 [калька; калька]
+ -1 Okay, let's run the facts. | хорошо, давай рассмотрим факты.
+ E: You can't see the patient's face\nfrom the hallway...
+ O: не видно лица пациента\nиз коридора...
+ N: из коридора не видно\nлица пациента...
+ W: то же, вариант #6
+ +1 Here we go. | поехали.
+21 r459#4 [калька; калька]
+ -1 You know what a dementia patient's like, though.\nHard to imagine they'd make it outside on their own. | ты же знаешь, что такое пациент с деменцией.\nтрудно представить, что он сам выбрался наружу.
+ E: The only conclusion, then, was that somebody\nmust've taken him out of the hospital.
+ O: единственный вывод, следовательно, был таков, что кто-то\nдолжен был вывезти его из больницы.
+ N: значит, оставался единственный вывод:\nкто-то вывез его из больницы.
+ W: «the only conclusion, then, was that» → не «единственный вывод, следовательно, был таков»
+ +1 After inspecting all the cars that came in and out\nof the Center, they were left with one possible suspect. | после проверки всех машин, въезжавших и выезжавших\nиз центра, у них остался один возможный подозреваемый.
+22 r459#6 [калька; калька]
+ -1 You know what a dementia patient's like, though.\nHard to imagine they'd make it outside. | ты же знаешь, что такое пациент с деменцией.\nтрудно представить, что он сам выбрался.
+ E: With that in mind, the police concluded that\nsomebody must've taken him out of the hospital.
+ O: учитывая это, полиция пришла к выводу, что\nкто-то должен был вывезти его из больницы.
+ N: учитывая это, полиция пришла к выводу, что\nкто-то, должно быть, вывез его из больницы.
+ W: «must've taken» → не «должен был вывезти»
+ +1 After inspecting all cars that came in and out of the Center,\nthey were left with one possible suspect. | после проверки всех машин, въезжавших и выезжавших из центра,\nу них остался один возможный подозреваемый.
+23 r461#4 [калька; калька]
+ -1 After inspecting all the cars that came in and out\nof the Center, they were left with one possible suspect. | после проверки всех машин, въезжавших и выезжавших\nиз центра, у них остался один возможный подозреваемый.
+ E: A laundry man by the name of Shinpei Okubo.
+ O: прачечник по имени шинпей окубо.
+ N: работник прачечной по имени шинпей окубо.
+ W: «laundry man» → не «прачечник»
+ +1 It didn't take much prodding for Okubo to confess\nburying Waku's body out in the mountains. | окубо без особых уговоров признался,\nчто закопал тело ваку в горах.

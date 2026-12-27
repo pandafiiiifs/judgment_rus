@@ -1,0 +1,148 @@
+## speech_list_judge_main_c05
+1 r535#4 [калька; калька]
+ -1 I promised him we'd do\neverything we could. | я обещал ему, что мы сделаем\nвсе возможное.
+ E: Not my problem.\nYou shouldn't make promises you can't keep.
+ O: не моя проблема.\nне стоит давать обещания, которые ты не можешь сдержать.
+ N: это не мои проблемы.\nне стоит давать обещания, которые не можешь сдержать.
+ W: «not my problem» → не «не моя проблема»; лишнее «ты»
+ +1 ...Fine, then I'll do it alone.\nYou don't have to be involved. | ...ладно, тогда я сделаю это сам.\nтебе не обязательно участвовать.
+2 r535#6 [калька; калька]
+ -1 I promised him we'd do\neverything we could. | я обещал ему, что мы сделаем\nвсе возможное.
+ E: Not my problem.\nDon't make promises you can't keep.
+ O: не моя проблема.\nне давай обещания, которые ты не можешь сдержать.
+ N: это не мои проблемы.\nне давай обещаний, которые не можешь сдержать.
+ W: то же, вариант #6
+ +1 Fine, then I'll do it alone!\nYou can sit this one out, Shintani-sensei. | ладно, тогда я сделаю это сам!\nможешь оставаться в стороне, синтани-сенсей.
+3 r537#4 [калька; калька]
+ -1 ...Fine, then I'll do it alone.\nYou don't have to be involved. | ...ладно, тогда я сделаю это сам.\nтебе не обязательно участвовать.
+ E: Even if I'm not...\nThe loss'll hurt Genda-sensei's reputation.
+ O: даже если я не буду...\nпоражение повредит репутации гэнды-сенсея.
+ N: даже если я не буду участвовать...\nпоражение ударит по репутации гэнды-сенсея.
+ W: «even if I'm not...» — оборванное «даже если я не буду...» непонятно
+ +1 I'm sorry, but our client says he's innocent.\nI can't back down from this. | прости, но наш клиент говорит, что он невиновен.\nя не могу отступить.
+4 r537#6 [калька; калька]
+ -1 Fine, then I'll do it alone!\nYou can sit this one out, Shintani-sensei. | ладно, тогда я сделаю это сам!\nможешь оставаться в стороне, синтани-сенсей.
+ E: Even if I did...\nYour loss'll hurt Genda-sensei's reputation.
+ O: даже если я и буду...\nтвое поражение повредит репутации гэнды-сенсея.
+ N: даже если я и буду участвовать...\nтвое поражение ударит по репутации гэнды-сенсея.
+ W: то же, вариант #6
+ +1 I'm sorry? Our client says he's innocent.\nI can't back down from this. | прости? наш клиент говорит, что он невиновен.\nя не могу отступить.
+5 r542#4 [калька; калька]
+ -1 ...Fine.\nI'll be in the lobby. | ...ладно.\nя буду в вестибюле.
+ E: Um, if you like... I could take you\nto see Waku-san's room again.
+ O: эм, если хотите... я могу отвести вас\nснова посмотреть комнату ваку-сана.
+ N: эм, если хотите... я могу ещё раз\nпоказать вам палату ваку-сана.
+ W: «room» в больнице → «палата», как в сцене
+ +1 You don't mind?\nThat would be great. | вы не возражаете?\nбыло бы здорово.
+6 r542#6 [калька; калька]
+ -1 ...Do what you want.\nI'll be in the lobby. | ...делай, что хочешь.\nя буду в вестибюле.
+ E: Um, if you'd like...\nI could take you to see Waku-san's room again.
+ O: эм, если хотите...\nя могу отвести вас снова посмотреть комнату ваку-сана.
+ N: эм, если хотите...\nя могу ещё раз показать вам палату ваку-сана.
+ W: то же, вариант #6
+ +1 You don't mind?\nThat'd be great. | вы не возражаете?\nбыло бы здорово.
+7 r544#4 [калька; калька]
+ -1 You don't mind?\nThat would be great. | вы не возражаете?\nбыло бы здорово.
+ E: <color=ｍonologue>(Here I am again. Don't really see\nanything out of the ordinary, though.)</color>
+ O: <color=ｍonologue>(я снова здесь. не вижу ничего\nнеобычного, правда.)</color>
+ N: <color=ｍonologue>(я снова здесь. правда, ничего\nнеобычного не вижу.)</color>
+ W: «though» в конце → не «правда» после основной фразы
+ +1 Um... Are you finished? | эм... вы закончили?
+8 r544#6 [калька; калька]
+ -1 You don't mind?\nThat'd be great. | вы не возражаете?\nбыло бы здорово.
+ E: <color=ｍonologue>(Here I am again. Don't really see\nanything out of the ordinary, though.)</color>
+ O: <color=ｍonologue>(я снова здесь. не вижу ничего\nнеобычного, правда.)</color>
+ N: <color=ｍonologue>(я снова здесь. правда, ничего\nнеобычного не вижу.)</color>
+ W: «though» в конце → не «правда» после основной фразы
+ +1 Um... Are you finished? | эм... вы закончили?
+9 r548#4 [калька; калька]
+ -1 Yeah, I've seen what I need.\nAnything else you can share? | да, я увидел все, что нужно.\nможете еще что-нибудь рассказать?
+ E: How long will Okubo-san's sentence be?
+ O: какой срок будет у окубо-сана?
+ N: какой срок грозит окубо-сану?
+ W: «how long will his sentence be» → не «какой срок будет у»
+ +1 Huh? | а?
+10 r548#6 [калька; калька]
+ -1 All right, I've seen all I need to see.\nAnything else? | хорошо, я все увидел.\nчто-нибудь еще?
+ E: How long will Okubo-san's sentence be?
+ O: какой срок будет у окубо-сана?
+ N: какой срок грозит окубо-сану?
+ W: «how long will his sentence be» → не «какой срок будет у»
+ +1 Huh? | а?
+11 r552#4 [калька; калька]
+ -1 Probably 10 years, maybe more.\nIt's hard to say for sure. | наверное, 10 лет, может больше.\nтрудно сказать наверняка.
+ E: And what if he confesses?\nWould they shorten his sentence?
+ O: а если он признается?\nсократят ли ему срок?
+ N: а если он признается?\nему сократят срок?
+ W: «would they shorten» → не «сократят ли»
+ +1 At the very least, it'd make a better impression\nthan insisting he didn't do it. | по крайней мере, это произведет лучшее впечатление,\nчем настаивать на своей невиновности.
+12 r552#6 [калька; калька]
+ -1 Ten years...? Maybe more.\nIt's hard to say for sure. | десять лет...? может больше.\nтрудно сказать наверняка.
+ E: And what if he confesses?\nWould they shorten Okubo-san's sentence?
+ O: а если он признается?\nсократят ли окубо-сану срок?
+ N: а если он признается?\nокубо-сану сократят срок?
+ W: то же, вариант #6
+ +1 I'm sure the prosecution would appreciate it.\nMore than pleading innocence, at least. | уверен, обвинение это оценит.\nпо крайней мере, больше, чем отрицание.
+13 r561#4 [калька; калька]
+ -1 Is that so? | вот как?
+ E: Apparently a "smart" lawyer would never even\nconsider an innocent plea in this case.
+ O: видимо, "умный" адвокат никогда бы даже\nне рассматривал заявление о невиновности в этом деле.
+ N: видимо, "умный" адвокат в этом деле\nи не подумал бы настаивать на невиновности.
+ W: «consider an innocent plea» → не «рассматривал заявление о невиновности»
+ +1 Guess it's a good thing that I'm not so smart, then...\nBecause I honestly believe I can win. | что ж, хорошо, что я не такой умный...\nпотому что я искренне верю, что могу выиграть.
+14 r561#6 [калька; калька]
+ -1 Oh, really? | серьезно?
+ E: For this case... I've been told a "smart" lawyer\nwouldn't even think of pleading innocent.
+ O: в этом деле... мне сказали, что "умный" адвокат\nи думать не стал бы о заявлении о невиновности.
+ N: в этом деле... мне сказали, что "умный" адвокат\nи думать не стал бы о том, чтобы настаивать на невиновности.
+ W: то же, вариант #6
+ +1 Guess it's a good thing that I'm not so smart, then...\nBecause I honestly believe I can win. | что ж, хорошо, что я не такой умный...\nпотому что я искренне верю, что могу выиграть.
+15 r565#4 [грамматика; ты/вы, род, склонение]
+ -1 Terasawa-san.\nWere you close to Okubo-kun? | терасава-сан.\nвы были близки с окубо-куном?
+ E: I spoke to him pretty often, yes.\nI would see him around the ward all the time.
+ O: я довольно часто с ним разговаривал, да.\nя постоянно видел его в отделении.
+ N: я довольно часто с ним разговаривала, да.\nя постоянно видела его в отделении.
+ W: говорит медсестра терасава — женский род
+ +1 And what did you think of him? Did he seem like\nthe kinda guy who'd do something like this? | а что вы о нем думаете? он похож на\nчеловека, способного на такое?
+16 r565#6 [грамматика; ты/вы, род, склонение]
+ -1 Terasawa-san.\nWere you close to Okubo-kun? | терасава-сан.\nвы были близки с окубо-куном?
+ E: I spoke to him fairly often, yes.\nI would see him around the ward all the time.
+ O: я довольно часто с ним разговаривал, да.\nя постоянно видел его в отделении.
+ N: я довольно часто с ним разговаривала, да.\nя постоянно видела его в отделении.
+ W: говорит медсестра терасава — женский род
+ +1 So, do you think Okubo's the kind of guy\nwho could do this? | как вы думаете, окубо из тех,\nкто мог бы такое сделать?
+17 r566#6 [калька; калька]
+ -1 I spoke to him fairly often, yes.\nI would see him around the ward all the time. | я довольно часто с ним разговаривала, да.\nя постоянно видела его в отделении.
+ E: So, do you think Okubo's the kind of guy\nwho could do this?
+ O: как вы думаете, окубо тот человек,\nкоторый мог бы это сделать?
+ N: как вы думаете, окубо из тех,\nкто мог бы такое сделать?
+ W: «the kind of guy who could do this» → не «тот человек, который мог бы это сделать»
+ +1 ...I'm sorry.\nThe director told us not to say too much. | ...извините.\nдиректор велел нам не говорить слишком много.
+18 r573#4 [единообразие; единообразие, имя/термин]
+ -1 But I can't do it alone. Just...\ngive it some thought, Terasawa-san. | но я не могу сделать это один. просто...\nподумайте об этом, терасава-сан.
+ E: On the day of the crime,\nyou were in the general ward of the ADDC, yes?
+ O: в день преступления\nвы были в общем отделении ддц, верно?
+ N: в день преступления\nвы были в общем отделении addc, верно?
+ W: «ддц» — ошибочная аббревиатура; в сцене «addc», как в словаре
+ +1 Starting at 8 AM, you went around\nto each room and gathered the linens. | начиная с 8 утра, вы обходили\nкаждую палату и собирали белье.
+19 r573#6 [единообразие; единообразие, имя/термин]
+ -1 But I don't think I can do it alone.\nJust... think about it, Terasawa-san. | но я не думаю, что смогу сделать это один.\nпросто... подумайте об этом, терасава-сан.
+ E: On the day of the crime,\nyou were in the general ward of the ADDC, yes?
+ O: в день преступления\nвы были в общем отделении ддц, верно?
+ N: в день преступления\nвы были в общем отделении addc, верно?
+ W: «ддц» — ошибочная аббревиатура; в сцене «addc», как в словаре
+ +1 Starting at 8 AM, you went to each room\nand gathered the linens. | начиная с 8 утра, вы обходили каждую палату\nи собирали белье.
+20 r578#6 [калька; калька]
+ -1 That's not true. Waku-san wasn't there\nwhen I went into his room. | это неправда. ваку-сана не было\nв палате, когда я зашел.
+ E: I swear, I didn't see Waku-san\nat all that day!
+ O: клянусь, я не видел ваку-сана\nвообще в тот день!
+ N: клянусь, я в тот день\nваку-сана вообще не видел!
+ W: порядок слов калькирован
+ +1 I understand. | я понимаю.
+21 r581#6 [калька; калька]
+ -1 Now, you left the hospital\nin your truck around 10 AM. | итак, вы покинули больницу\nна своем грузовике около 10 утра.
+ E: But when you went to unload\nthe linens from the flatbed...
+ O: итак, когда вы собирались выгрузить\nбелье из кузова...
+ N: но когда вы собрались выгрузить\nбелье из кузова...
+ W: повтор «итак» из предыдущей реплики
+ +1 You realized there was a body\nhidden among them. | вы поняли, что среди белья\nспрятано тело.

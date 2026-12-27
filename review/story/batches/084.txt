@@ -1,0 +1,328 @@
+## speech_list_judge_main_c07
+1 r999
+ E: Yeah, you helped us more than you know.\nBe safe on your way back.
+ R: да, ты помогла нам больше, чем ты думаешь.\nбудь осторожна по дороге обратно.
+2 r1000
+ E4: Thank you.
+ E6: Thanks.
+ R: спасибо.
+3 r1001#4
+ E: What time's your shift\nstart tomorrow, Saori-san?
+ R: во сколько у тебя начинается смена\nзавтра, саори-сан?
+4 r1001#6
+ E: Saori-san, what time's your shift\nstart tomorrow?
+ R: саори-сан, во сколько у тебя начинается смена\nзавтра?
+5 r1002#4
+ E: Sorry.\nI'm not coming back tomorrow.
+ R: извини.\nя завтра не вернусь.
+6 r1002#6
+ E: I'm sorry... I'm not coming back.
+ R: извини... я не вернусь.
+7 r1003
+ E: Huh!?
+ R: а!?
+8 r1004#4
+ E: It was a one-night thing. I got to see\na side of myself I didn't know I had, though.
+ R: это было на одну ночь. но я увидела\nсебя с такой стороны, о которой не знала.
+9 r1004#6
+ E: It was just a one-night thing.\nI... had fun seeing that side of myself, though.
+ R: это было всего лишь на одну ночь.\nмне... понравилось увидеть эту сторону себя.
+10 r1005
+ E: Man, this stinks.
+ R: блин, это отстой.
+11 r1006#4
+ E: You're so pretty, Saori-san.\nAnd I was pumped to learn more from you.
+ R: ты такая красивая, саори-сан.\nи я был рад узнать от тебя больше.
+12 r1006#6
+ E: You're so pretty, Saori-san.\nAnd I was so pumped to learn more from you.
+ R: ты такая красивая, саори-сан.\nи я был так рад узнать от тебя больше.
+13 r1007#4
+ E: I don't think I have much left to teach.
+ R: не думаю, что мне еще есть \n чему тебя учить.
+14 r1007#6
+ E: I don't know that I have\nmuch to teach you...
+ R: не думаю, что мне еще есть\nчему тебя учить...
+15 r1008
+ E: I might be able to help you, though.\nAs a friend.
+ R: но я могу тебе помочь.\nкак друг.
+16 r1009#4
+ E: You're a lawyer...?
+ R: ты адвокат...?
+17 r1009#6
+ E: You're a lawyer?
+ R: ты адвокат?
+18 r1010#4
+ E: Let me know if you ever get into trouble.
+ R: дай мне знать, если у тебя \n будут проблемы.
+19 r1010#6
+ E: If you ever get into trouble,\nlet me know.
+ R: если у тебя будут проблемы,\nдай мне знать.
+20 r1011
+ E4: Wow, I've never been friends with a lawyer before!\nThis is like, super cool!
+ E6: Whoa, I've never had a lawyer friend before!\nThis is so cool!
+ R: вау, у меня никогда раньше не было друга-адвоката!\nэто так круто!
+21 r1013#4
+ E: Thanks so much!\nBye now!
+ R: спасибо большое!\nпока!
+22 r1013#6
+ E: Thanks. Bye!
+ R: спасибо. пока!
+23 r1014#4
+ E: That was amazing, Saori-san.\nYou really pulled through for us.
+ R: это было потрясающе, саори-сан.\nты нас очень выручила.
+24 r1014#6
+ E: Saori-san... That was great.\nYou really pulled through for us.
+ R: саори-сан... это было здорово.\nты нас очень выручила.
+25 r1015#4
+ E: It's fine.
+ R: все в порядке.
+26 r1015#6
+ E: It was nothing.
+ R: пустяки.
+27 r1016#4
+ E: C'mon, I'll walk you back to the office.
+ R: пойдем, я провожу тебя до офиса.
+28 r1016#6
+ E: I'll walk you back to the office.
+ R: я провожу тебя до офиса.
+29 r1017#4
+ E: I wanna review what we learned\nwith Hoshino-kun and the others.
+ R: я хочу обсудить то, что мы узнали,\nс хошино-куном и остальными.
+30 r1017#6
+ E: I'd like to talk to Hoshino-kun,\nand review what we've learned.
+ R: я бы хотел поговорить с хошино-куном\nи обсудить то, что мы узнали.
+31 r1018#4
+ E: Sure.
+ R: конечно.
+32 r1018#6
+ E: You're right.
+ R: ты права.
+33 r1019
+ E: Welcome back!
+ R: с возвращением!
+34 r1020#4
+ E: You're... so beautiful, Saori-san...
+ R: ты... такая красивая, саори-сан...
+35 r1020#6
+ E: You look... beautiful, Saori-san...
+ R: ты выглядишь... прекрасно, саори-сан...
+36 r1021#4
+ E: Like a puppy...
+ R: как щеночек...
+37 r1021#6
+ E: That girl's dangerous.
+ R: эта девушка опасна.
+38 r1022#4
+ E: You should dress like that\nall the time, Saori-kun.
+ R: тебе следует одеваться так\nпостоянно, саори-кун.
+39 r1022#6
+ E: Saori-kun, why don't you dress\nlike this at the office?
+ R: саори-кун, почему бы тебе не одеваться\nтак в офисе?
+40 r1023#4
+ E: Yeah, good luck finding clients.
+ R: ага, удачи найти клиентов.
+41 r1023#6
+ E: You'd never get real clients...
+ R: ты бы никогда не получила настоящих \n клиентов...
+42 r1024
+ E: ...I'm changing.
+ R: ...я переоденусь.
+43 r1025#4
+ E: There's a good chance Hashiki's\nmurder was premeditated.
+ R: есть большая вероятность, что убийство хашики\nбыло преднамеренным.
+44 r1025#6
+ E: There's a good chance Hashiki\nfrom the ADDC was murdered.
+ R: есть большая вероятность, что хашики\nиз addc был убит.
+45 r1026#4
+ E: Just like Chairman Kajihira suspected.
+ R: как и подозревал председатель каджихира.
+46 r1026#6
+ E: Just like Chairman Kajihira suspected.\nGuess his suspicions were well-founded.
+ R: как и подозревал председатель каджихира.\nполагаю, его подозрения были обоснованы.
+47 r1027#4
+ E: That's the conclusion\nyou and Saori-kun reached?
+ R: это тот вывод,\nк которому вы с саори-куном пришли?
+48 r1027#6
+ E: That's the conclusion you and\nSaori-kun reached?
+ R: это тот вывод, к которому вы с\nсаори-куном пришли?
+49 r1028#4
+ E: Yeah. Hashiki thought\nsomething was up with AD-9.
+ R: ага. хашики думал, что\nчто-то не так с ad-9.
+50 r1028#6
+ E: Yeah. Hashiki thought something\nwas up with AD-9.
+ R: ага. хашики думал, что что-то\nне так с ad-9.
+51 r1029#4
+ E: Doubted the authenticity of the research.\nSeemed convinced they had fabricated data.
+ R: сомневался в подлинности исследования.\nказалось, он был убежден, что они сфабриковали данные.
+52 r1029#6
+ E: He doubted the authenticity of the research,\nconvinced they had fabricated data.
+ R: он сомневался в подлинности исследования,\nубежденный, что они сфабриковали данные.
+53 r1030#4
+ E: He was desperately searching\nfor proof before he died.
+ R: он отчаянно искал\nдоказательства перед смертью.
+54 r1030#6
+ E: He was desperately searching for proof\nbefore he died.
+ R: он отчаянно искал доказательства\nперед смертью.
+55 r1031#4
+ E: But, was there anything\nactually wrong with it?
+ R: но было ли в этом что-то\nдействительно неправильное?
+56 r1031#6
+ E: But... was there anything\nactually wrong with it?
+ R: но... было ли в этом что-то\nдействительно неправильное?
+57 r1032#4
+ E: I tried analyzing the paper myself to find out,\nbut it's like it was written in a different language.
+ R: я сам пытался проанализировать статью, чтобы выяснить,\nно это как будто написано на другом языке.
+58 r1032#6
+ E: Well, I tried analyzing their findings myself,\nbut it's like another language...
+ R: ну, я сам пытался проанализировать их выводы,\nно это как будто на другом языке...
+59 r1033#4
+ E: I'm searching for someone\nmore knowledgeable as we speak.
+ R: я ищу кого-нибудь\nболее осведомленного, пока мы говорим.
+60 r1033#6
+ E: I'm looking for a qualified expert.
+ R: я ищу квалифицированного эксперта.
+61 r1034#4
+ E: But nobody seems to suspect any foul play.\nNot even online.
+ R: но никто, кажется, не подозревает о нечестной игре.\nдаже в интернете.
+62 r1034#6
+ E: But even now, nobody seems to suspect foul play.\nNot even online.
+ R: но даже сейчас никто, кажется, не подозревает о нечестной игре.\nдаже в интернете.
+63 r1035#4
+ E: Yet Hashiki was still searching for issues.
+ R: и все же хашики продолжал искать \n проблемы.
+64 r1035#6
+ E: Still... Hashiki was intent on\nsearching for a liability.
+ R: и все же... хашики был намерен\nискать зацепку.
+65 r1036
+ E: And if he had managed to find one...
+ R: и если бы ему удалось найти \n хоть одну...
+66 r1037
+ E: The ADDC would be long gone by now.
+ R: addc давно бы уже не существовало.
+67 r1038#4
+ E: Then they murdered Hashiki\nto keep the secret safe?
+ R: тогда они убили хашики,\nчтобы сохранить секрет в тайне?
+68 r1038#6
+ E: Then... they murdered Hashiki\nto keep the secret safe?
+ R: тогда... они убили хашики,\nчтобы сохранить секрет в тайне?
+69 r1039#4
+ E: Don't be ridiculous. Who would kill a man\njust to protect a research paper?
+ R: не смеши. кто станет убивать человека\nтолько для того, чтобы защитить исследовательскую работу?
+70 r1039#6
+ E: No. Who would kill a man just to\nprotect a research paper?
+ R: нет. кто станет убивать человека только для того,\nчтобы защитить исследовательскую работу?
+71 r1040#4
+ E: It might not be as unlikely as you think.
+ R: это может быть не так уж \n и невероятно, как ты думаешь.
+72 r1040#6
+ E: It might not be that unlikely.
+ R: это может быть не так уж \n и невероятно.
+73 r1041#4
+ E: The ADDC has been bringing in billions of government\nyen ever since they published that paper.
+ R: addc получает миллиарды государственных\nиен с тех пор, как они опубликовали эту статью.
+74 r1041#6
+ E: Ever since their paper on AD-9, the ADDC has been\nbringing in millions of government yen.
+ R: с тех пор, как вышла их статья об ad-9, addc получает\nмиллионы государственных иен.
+75 r1042#4
+ E: With that much cash involved, bumping someone off\nwouldn't be out of the question.
+ R: с таким количеством денег, устранение кого-то\nне будет исключено.
+76 r1042#6
+ E: With that much cash involved,\nbumping someone off wouldn't be out of the question.
+ R: с таким количеством денег,\nустранение кого-то не будет исключено.
+77 r1043
+ E: The question is, who killed Hashiki?
+ R: вопрос в том, кто убил хашики?
+78 r1044
+ E: <color=ｍonologue>(The culprit made it so Hashiki wouldn't die immediately.\nHe had to be pretty skilled.)</color>
+ R: <color=ｍonologue>(преступник сделал так, что хашики не умер сразу.\nон должен был быть довольно опытным.)</color>
+79 r1045#4
+ E: A professional assassin,\nif I had to guess.
+ R: профессиональный убийца,\nесли уж мне нужно предположить.
+80 r1045#6
+ E: If I had to guess,\nI'd say a professional assassin.
+ R: если уж мне нужно предположить,\nя бы сказал, профессиональный убийца.
+81 r1046#4
+ E: The man in the black raincoat.
+ R: человек в черном плаще.
+82 r1046#6
+ E: The man in the black raincoat...
+ R: человек в черном плаще...
+83 r1047#4
+ E: If he was an assassin,\nthat would mean someone hired him.
+ R: если он был убийцей,\nэто значит, что кто-то его нанял.
+84 r1047#6
+ E: If he was an assassin,\nsomeone must have hired him.
+ R: если он был убийцей,\nкто-то должен был его нанять.
+85 r1048
+ E: Yeah. Someone who wanted to protect\nAD-9 and the ADDC.
+ R: да. кто-то, кто хотел защитить\nad-9 и addc.
+86 r1049#4
+ E: But who...?
+ R: но кто...?
+87 r1049#6
+ E: Question is, who...?
+ R: вопрос в том, кто...?
+88 r1050
+ E: Can't begin to imagine.
+ R: даже представить не могу.
+89 r1051#4
+ E: But apparently Kido was out hyping up AD-9.\nRaking in tons of dirty money in the process.
+ R: но, видимо, кидо пиарил ad-9.\nзагребая при этом кучу грязных денег.
+90 r1051#6
+ E: But... apparently Kido was out hyping up AD-9,\nraking in tons of dirty money in the process.
+ R: но... видимо, кидо пиарил ad-9,\nзагребая при этом кучу грязных денег.
+91 r1052
+ E4: Guy might even be\ninvolved with the yakuza.
+ E6: The guy might even be\nin with the yakuza.
+ R: этот парень может быть даже\nсвязан с якудза.
+92 r1053#4
+ E: You're really suspicious\nof him, Yagami-san.
+ R: вы очень подозрительно относитесь\nк нему, ягами-сан.
+93 r1053#6
+ E: You're really suspicious of him,\nYagami-san.
+ R: вы очень подозрительно относитесь к нему,\nягами-сан.
+94 r1054#4 [кальк]
+ E: Well, if it looks like a rat...
+ R: ну, если он выглядит как крыса...
+95 r1054#6
+ E: Where there's dust, there's dirt.
+ R: где пыль, там и грязь.
+96 r1055#4
+ E: Maybe Shintani got too close to the truth...\nand Kido offed him for it.
+ R: может быть, синтани подобрался слишком близко к правде...\nи кидо убрал его за это.
+97 r1055#6
+ E: Maybe it was the same for Shintani. He got too close\nto the truth... and Kido killed him for it.
+ R: может быть, то же самое было и с синтани. он подобрался слишком близко\nк правде... и кидо убил его за это.
+98 r1057
+ E: The thought has crossed my mind.
+ R: эта мысль приходила мне в голову.
+99 r1058#4
+ E: Don't think we can say that for sure without\nlooking more into Kido, though.
+ R: не думаю, что мы можем сказать это наверняка, не\nразобравшись с кидо.
+100 r1058#6
+ E: Still, we can't say that for sure.\nNot without looking deeper into Kido.
+ R: тем не менее, мы не можем сказать это наверняка.\nне разобравшись с кидо.
+101 r1059
+ E: But... judging from our last visit,\nthat won't be as easy as you make it sound.
+ R: но... судя по нашему последнему визиту,\nэто будет не так просто, как вы говорите.
+102 r1060#4
+ E: He's practically a celebrity at this point.
+ R: он сейчас практически знаменитость.
+103 r1060#6
+ E: At this point, he's practically\na celebrity.
+ R: сейчас он практически\nзнаменитость.
+104 r1061#4
+ E: Well... maybe if we can't get him to talk,\nthe prosecutor's office can.
+ R: ну... может быть, если мы не сможем заставить его говорить,\nпрокуратура сможет.
+105 r1061#6
+ E: Yeah. Well... if <font_kind=yakuza_italic>we</font_kind> can't get him to talk,\nmaybe the prosecutor's office can.
+ R: да. ну... если мы не сможем заставить его говорить,\nможет быть, прокуратура сможет.
+106 r1062
+ E: Huh? What do you mean?
+ R: а? что ты имеешь в виду?
+107 r1063#4
+ E: I've got a meeting with Izumida tomorrow.\nThey're calling me in.
+ R: у меня завтра встреча с изумидой.\nони вызывают меня.
+108 r1063#6
+ E: Tomorrow, I've got a meeting\nlined up with Izumida.
+ R: завтра у меня встреча\nс изумидой.

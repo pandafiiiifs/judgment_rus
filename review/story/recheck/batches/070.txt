@@ -1,0 +1,169 @@
+## speech_list_judge_main_c06
+1 r44#4 [калька; калька]
+ -1 That's correct, sir. I should be able to lend\nyou one with the director's approval, though. | верно. но с разрешения директора\nя могу выдать вам карту.
+ E: Just give me a moment to ask.\nCould you tell me your name, sir?
+ O: одну минуту, я спрошу.\nмогли бы вы назвать свое имя?
+ N: одну минуту, я спрошу.\nназовите, пожалуйста, ваше имя.
+ W: «could you tell me your name» → не «могли бы вы назвать свое имя»
+ +1 Actually, uh... never mind.\nKido-san seemed pretty busy earlier. | вообще-то, э... неважно.\nкидо-сан, похоже, был очень занят.
+2 r44#6 [калька; калька]
+ -1 Yes. But I should be able to lend you one\nwith the director's approval. | да. но с одобрения директора\nя могу выдать вам карту.
+ E: Just give me a moment to ask.\nCould you tell me your name, sir?
+ O: одну минуту, я спрошу.\nмогли бы вы назвать свое имя?
+ N: одну минуту, я спрошу.\nназовите, пожалуйста, ваше имя.
+ W: «could you tell me your name» → не «могли бы вы назвать свое имя»
+ +1 Uh, actually... never mind.\nKido-san seemed pretty busy earlier. | эм, на самом деле... неважно.\nкидо-сан, похоже, был очень занят.
+3 r49#6 [калька; калька]
+ -1 There's no way he's\ngonna let us through. | он ни за что нас\nне пропустит.
+ E: Still, at least we know where Shono is.
+ O: тем не менее, по крайней мере, \n мы знаем, где шоно.
+ N: зато теперь мы хотя бы\nзнаем, где шоно.
+ W: «still, at least» → не «тем не менее, по крайней мере»
+ +1 <color=ｍonologue>(The research wing.)</color> | <color=ｍonologue>(исследовательское крыло.)</color>
+4 r61#4 [калька; калька]
+ -1 The research wing.\nShould be able to find Shono here. | исследовательское крыло.\nздесь мы должны найти шоно.
+ E: Some kinda security gate, huh?\nThe research wing must be just past there.
+ O: какие-то ворота безопасности, да?\nисследовательское крыло должно быть сразу за ними.
+ N: какой-то пропускной пункт, да?\nисследовательское крыло должно быть сразу за ним.
+ W: «security gate» → не «ворота безопасности»
+ +1 (I need to figure out where the research wing is\nand how to get there.) | (мне нужно выяснить, где находится исследовательское крыло\nи как туда добраться.)
+5 r61#6 [калька; калька]
+ -1 The research wing.\nSounds like Shono works in that building. | исследовательское крыло.\nпохоже, шоно работает в этом здании.
+ E: A security gate...?\nThe research wing must be just past there.
+ O: ворота безопасности...?\nисследовательское крыло должно быть сразу за ними.
+ N: пропускной пункт...?\nисследовательское крыло должно быть сразу за ним.
+ W: то же, вариант #6
+ +1 (I need to figure out where the research wing is\nand how to get there.) | (мне нужно выяснить, где находится исследовательское крыло\nи как туда добраться.)
+6 r64#4 [калька; калька]
+ -1 Um, excuse me. | эм, извините.
+ E: Yes, ma'am?
+ O: да, мэм?
+ N: да, слушаю вас?
+ W: «ma'am» → не «мэм»
+ +1 This is one of Shono-san's researchers.\nShe was just about to return to the lab. | это одна из сотрудниц шоно-сана.\nона как раз собиралась вернуться в лабораторию.
+7 r65#4 [грамматика; ты/вы, род, склонение]
+ -1 Yes, ma'am? | да, слушаю вас?
+ E: This is one of Shono-san's researchers.\nShe was just about to return to the lab.
+ O: это одна из исследователей шоно-сана.\nона как раз собиралась вернуться в лабораторию.
+ N: это одна из сотрудниц шоно-сана.\nона как раз собиралась вернуться в лабораторию.
+ W: «одна из исследователей» — несогласование рода
+ +1 Oh? | о?
+8 r70#4 [калька; калька]
+ -1 Of course. | конечно.
+ E: Great, we'll take you up on that.
+ O: отлично, мы воспользуемся вашим предложением.
+ N: отлично, с удовольствием.
+ W: «we'll take you up on that» → не «мы воспользуемся вашим предложением»
+ +1 Wonderful. Hashimoto-san just happened\nto be passing through. | замечательно. хашимото-сан как раз\nпроходила мимо.
+9 r70#6 [калька; калька]
+ -1 Yes. | да.
+ E: We'll take you up on that.
+ O: мы воспользуемся вашим предложением.
+ N: с удовольствием.
+ W: то же, вариант #6
+ +1 Wonderful. Lucky for you Hashimoto-san\nwas passing through. | замечательно. к счастью для вас, хашимото-сан\nпроходила мимо.
+10 r74#4 [калька; калька]
+ -1 Right this way. | сюда, пожалуйста.
+ E: I really appreciate this,\nHashimoto-san. I'm Yagami.
+ O: я очень ценю это,\nхашимото-сан. я ягами.
+ N: большое спасибо,\nхашимото-сан. я ягами.
+ W: «I really appreciate this» → не «я очень ценю это»
+ +1 And I'm Hoshino, from the Genda Law Office. | а я хошино, из юридической фирмы\n"генда".
+11 r74#6 [калька; калька]
+ -1 Right this way. | сюда, пожалуйста.
+ E: I really appreciate this.\nThe name's Yagami.
+ O: я очень ценю это.\nменя зовут ягами.
+ N: большое спасибо.\nменя зовут ягами.
+ W: то же, вариант #6
+ +1 And I'm Hoshino from the\nGenda Law Office. | а я хошино из\nюридической фирмы "генда".
+12 r76#4 [калька; калька]
+ -1 And I'm Hoshino, from the Genda Law Office. | а я хошино, из юридической фирмы\n"генда".
+ E: Thank you for doing this.
+ O: спасибо вам за это.
+ N: спасибо вам.
+ W: «thank you for doing this» → не «спасибо вам за это»
+ +1 Oh, don't mention it. I'm glad to help\na guest of Director Kido's. | о, не стоит благодарности. я рада помочь\nгостю директора кидо.
+13 r76#6 [калька; калька]
+ -1 And I'm Hoshino from the\nGenda Law Office. | а я хошино из\nюридической фирмы "генда".
+ E: Thank you for doing this.
+ O: спасибо вам за это.
+ N: спасибо вам.
+ W: «thank you for doing this» → не «спасибо вам за это»
+ +1 Of course. I'm glad to help\na guest of the Director's. | конечно. я рада помочь\nгостю директора.
+14 r80#6 [смысл; смысл]
+ -1 I hope it hasn't been\nan inconvenience. | надеюсь, это не доставило вам\nнеудобств.
+ E: Oh, not at all.
+ O: да не за что.
+ N: что вы, нисколько.
+ W: ответ на «надеюсь, это не доставило неудобств»; «да не за что» — ответ на благодарность
+ +1 By the way, we'll be meeting Shono-san\nin the... ah...? | кстати, мы встретимся с шоно-саном\nв... а...?
+15 r85#4 [калька; калька]
+ -1 Yes. | да.
+ E: You work on developing new drugs?\nWow, that's really something.
+ O: вы работаете над разработкой новых лекарств?\nвот это да, это действительно нечто.
+ N: вы работаете над разработкой новых лекарств?\nвот это да, здорово.
+ W: «that's really something» → не «это действительно нечто»
+ +1 So, Hashimoto-san. What kind\nof work do you yourself do here? | так, хашимото-сан. а чем\nвы сами здесь занимаетесь?
+16 r86#4 [калька; калька]
+ -1 You work on developing new drugs?\nWow, that's really something. | вы работаете над разработкой новых лекарств?\nвот это да, здорово.
+ E: So, Hashimoto-san. What kind\nof work do you yourself do here?
+ O: итак, хашимото-сан. какую\nработу вы сами здесь выполняете?
+ N: так, хашимото-сан. а чем\nвы сами здесь занимаетесь?
+ W: «what kind of work do you do» → не «какую работу вы выполняете»; «итак» — калька
+ +1 I'm part of the team developing AD-9. | я вхожу в команду, разрабатывающую ad-9.
+17 r86#6 [калька; калька]
+ -1 You develop new drugs?\nWow, that's incredible... | вы разрабатываете новые лекарства?\nвот это да, невероятно...
+ E: Hashimoto-san, what kind\nof work do you do here?
+ O: хашимото-сан, какую\nработу вы здесь выполняете?
+ N: хашимото-сан, а чем\nвы здесь занимаетесь?
+ W: то же, вариант #6
+ +1 I'm part of the team developing AD-9. | я вхожу в команду, разрабатывающую ad-9.
+18 r88#4 [грамматика; ты/вы, род, склонение]
+ -1 I'm part of the team developing AD-9. | я вхожу в команду, разрабатывающую ad-9.
+ E: Dr. Shono is the head of that team,\nbut I'm pretty new around here.
+ O: доктор шоно возглавляет эту команду,\nно я здесь довольно новенький.
+ N: доктор шоно возглавляет эту команду,\nа я здесь довольно новенькая.
+ W: хашимото — женщина
+ +1 Speaking of,\nwhat exactly does AD-9 stand for? | кстати говоря,\nчто именно означает ad-9?
+19 r95#4 [калька; калька]
+ -1 It'll be the first dementia-curing\ndrug on the market, right? | это будет первое лекарство от деменции\nна рынке, верно?
+ E: Seems like it's really getting\nfast-tracked 'cause of that.
+ O: похоже, что из-за этого его действительно\nбыстро продвигают.
+ N: похоже, поэтому его разработку\nи ускоряют.
+ W: «really getting fast-tracked» → не «его действительно быстро продвигают»
+ +1 But there's a lot riding on this one, right?\nIt could finally cure Alzheimer's disease. | но на кону очень многое, верно?\nоно может наконец-то вылечить болезнь альцгеймера.
+20 r95#6 [калька; калька]
+ -1 From what I heard, it'll be the first\ncure for dementia on the market.　 | насколько я слышал, это будет первое\nлекарство от деменции на рынке.
+ E: Seems like that's really\nput it on the fast track.
+ O: похоже, что из-за этого его действительно\nбыстро продвигают.
+ N: похоже, поэтому его разработку\nи ускоряют.
+ W: «really getting fast-tracked» → не «его действительно быстро продвигают»
+ +1 But that's because there's a lot riding on AD-9, right?\nIt may finally be a cure for Alzheimer's. | но это потому, что на ad-9 возлагаются большие надежды, верно?\nвозможно, это наконец-то лекарство от болезни альцгеймера.
+21 r97#4 [калька; калька]
+ -1 But there's a lot riding on this one, right?\nIt could finally cure Alzheimer's disease. | но на кону очень многое, верно?\nоно может наконец-то вылечить болезнь альцгеймера.
+ E: That's right. Do you know how many dementia\npatients there are in Japan alone?
+ O: это верно. вы знаете, сколько больных деменцией\nтолько в японии?
+ N: верно. вы знаете, сколько больных деменцией\nтолько в японии?
+ W: «that's right» → не «это верно»
+ +1 A couple hundred thousand, at least.\nMaybe even in the millions? | несколько сотен тысяч, как минимум.\nможет быть, даже миллионы?
+22 r97#6 [калька; калька]
+ -1 But that's because there's a lot riding on AD-9, right?\nIt may finally be a cure for Alzheimer's. | но это потому, что на ad-9 возлагаются большие надежды, верно?\nвозможно, это наконец-то лекарство от болезни альцгеймера.
+ E: That's right. Do you know how many dementia patients\nthere are in Japan alone?
+ O: это верно. вы знаете, сколько больных деменцией\nтолько в японии?
+ N: верно. вы знаете, сколько больных деменцией\nтолько в японии?
+ W: «that's right» → не «это верно»
+ +1 A couple hundred thousand, at least.\nMaybe even in the millions? | несколько сотен тысяч, как минимум.\nможет быть, даже миллионы?
+23 r104#4 [калька; калька]
+ -1 Yikes... | ужас...
+ E: However, as a nation we're already at capacity\nin caring for these patients.
+ O: однако, как нация, мы уже достигли предела\nв уходе за этими пациентами.
+ N: однако наша страна уже не справляется\nс уходом за такими больными.
+ W: «as a nation we're already at capacity» → не «как нация, мы уже достигли предела»
+ +1 In many cases, people over 60 are stuck looking\nafter their dementia-struck parents in their own homes. | во многих случаях люди старше 60 лет вынуждены ухаживать\nза своими родителями, страдающими деменцией, у себя дома.
+24 r104#6 [калька; калька]
+ -1 Wow... | вот это да...
+ E: But our nation has reached its capacity\nto accommodate them.
+ O: но наша страна достигла предела\nв своих возможностях по уходу за ними.
+ N: но наша страна уже на пределе\nвозможностей по уходу за ними.
+ W: то же, вариант #6
+ +1 Many over 60 are stuck looking after their\ndementia-struck parents in their own homes. | многие люди старше 60 лет вынуждены ухаживать\nза своими родителями, страдающими деменцией, у себя дома.

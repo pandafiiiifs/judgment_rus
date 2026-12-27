@@ -1,0 +1,312 @@
+## speech_list_judge_main_c09
+1 r723#6
+ E: After that, no wonder they thought he killed\nWaku-san, too. Anyone would believe that.
+ R: после этого неудивительно, что они думали, что он убил\nваку-сан. любой бы так подумал.
+2 r724#4 [кальк]
+ E: But... don't you think that's kinda convenient?\nFor one person in particular, I mean.
+ R: но... не кажется ли тебе, что это слишком удобно?\nдля одного конкретного человека, я имею в виду.
+3 r724#6
+ E: But that's exactly it. It seems a little too convenient...\nfor one guy in particular.
+ R: но в этом-то и дело. это кажется слишком удобным...\nдля одного конкретного человека.
+4 r725#4
+ E: Huh?
+ R: а?
+5 r725#6
+ E: Hm?
+ R: хм?
+6 r726
+ E: The guy who was doing human experiments\nat the ADDC. Shono.
+ R: парень, который проводил эксперименты на людях\nв addc. шоно.
+7 r727#4
+ E: Your point?
+ R: к чему ты клонишь?
+8 r727#6
+ E: What?
+ R: что?
+9 r728
+ E: Basically...
+ R: в общем...
+10 r729#4
+ E: I think he killed Emi Terasawa\nand pinned the blame on Okubo.
+ R: я думаю, он убил эми терасаву\nи свалил вину на окубо.
+11 r729#6
+ E: I think he killed Emi Terasawa and\npinned the blame on Okubo.
+ R: я думаю, он убил эми терасаву и\nсвалил вину на окубо.
+12 r730#4
+ E: With all he had to lose...\nDon't you think Shono had a motive?
+ R: учитывая всё, что он мог потерять...\nне думаешь, что у шоно был мотив?
+13 r730#6
+ E: With all he had to lose... don't you think\nShono had a motive?
+ R: учитывая всё, что он мог потерять... не думаешь,\nчто у шоно был мотив?
+14 r731#6
+ E: I dunno about you, but that sounds like\na damn clear motive to me.
+ R: не знаю как ты, но для меня это звучит как\nчертовски явный мотив.
+15 r732#4
+ E: I guess, but... Wait no, you're right.\nEmi-chan would have been a threat.
+ R: наверное, но... подожди, нет, ты прав.\nэми-тян была бы угрозой.
+16 r732#6
+ E: Then... that's why Emi-chan had to die?
+ R: тогда... вот почему эми-тян должна была \n умереть?
+17 r733#4
+ E: But could he really do it?
+ R: но мог ли он действительно это \n сделать?
+18 r733#6
+ E: Is he capable of that...?
+ R: он способен на такое...?
+19 r735#4
+ E: How long have you been thinking this?
+ R: как долго ты об этом думаешь?
+20 r735#6
+ E: When did you figure that out?
+ R: когда ты это понял?
+21 r736#4
+ E: Since you told me what a mess\nOkubo is now. It was just a feeling.
+ R: с тех пор, как ты рассказал мне, в каком состоянии\nсейчас окубо. это было просто чувство.
+22 r736#6
+ E: Since we've been talking about what a mess\nOkubo is now. It was just a feeling.
+ R: с тех пор, как мы говорили о том, в каком состоянии\nсейчас окубо. это было просто чувство.
+23 r737#4
+ E: Honestly, I wanted to believe\nhe didn't kill her.
+ R: честно говоря, я хотел поверить,\nчто он её не убивал.
+24 r737#6
+ E: Honestly, I <font_kind=yakuza_italic>wanted</font_kind> to believe him.\nTo believe he didn't kill her.
+ R: честно говоря, я хотел ему поверить.\nповерить, что он её не убивал.
+25 r738
+ E4: But I just couldn't bring\nmyself to do it.
+ E6: But I just couldn't bring myself\nto do it.
+ R: но я просто не мог\nзаставить себя это сделать.
+26 r740#4
+ E: Emi-chan was...\nsuch a good person.
+ R: эми-тян была...\nтаким хорошим человеком.
+27 r740#6
+ E: Emi-chan was... such a good person.
+ R: эми-тян была... таким хорошим человеком.
+28 r741#4
+ E: I wasn't gonna let it slide.\nNot after what Okubo-kun did to her.
+ R: я не собирался это так оставлять.\nне после того, что окубо-кун с ней сделал.
+29 r741#6
+ E: For her sake, I wasn't gonna let it slide.\nNot after what Okubo-kun did to her.
+ R: ради неё я не собирался это так оставлять.\nне после того, что окубо-кун с ней сделал.
+30 r742#4
+ E: But after all this time, it turns out...\nShono is the real killer?
+ R: но после всего этого времени оказывается...\nшоно настоящий убийца?
+31 r742#6
+ E: And now, if the real killer wasn't Okubo,\nbut Shono instead, then...
+ R: и теперь, если настоящий убийца не окубо,\nа шоно, тогда...
+32 r743#4
+ E: Nothing's for sure without evidence.\nThis is all just unfounded speculation.
+ R: без доказательств ничего не известно наверняка.\nвсё это лишь беспочвенные домыслы.
+33 r743#6
+ E: I can't be sure. We don't have evidence.\nAll this is just unfounded speculation.
+ R: я не могу быть уверен. у нас нет доказательств.\nвсё это лишь беспочвенные домыслы.
+34 r744#4
+ E: But doesn't it make you wanna\ntalk to Shono even more?
+ R: но разве это не вызывает у тебя ещё большее желание\nпоговорить с шоно?
+35 r744#6
+ E: But doesn't it make this\nchat with Shono all the better?
+ R: но разве это не делает этот\nразговор с шоно ещё интереснее?
+36 r745#4
+ E: Yeah. I've never been\nthis ready for morning.
+ R: ага. я никогда ещё не был\nтак готов к утру.
+37 r745#6
+ E: Yeah. I've never been this ready for morning...\nIt's about time I got answers.
+ R: ага. я никогда ещё не был так готов к утру...\nпора получить ответы.
+38 r748
+ E: Open up! Hey!\nDo you hear me!? 
+ R: открывай! эй!\nты меня слышишь!?
+39 r749#4
+ E: Funny that we'd end up\nhere of all places.
+ R: забавно, что мы оказались\nименно здесь.
+40 r749#6
+ E: Stuck in this room, huh?\nFunny that we'd end up here of all places.
+ R: застряли в этой комнате, да?\nзабавно, что мы оказались именно здесь.
+41 r750#4
+ E: This is the room, right?\nWhere Waku-san was staying.
+ R: это та самая комната, верно?\nгде останавливался ваку-сан.
+42 r750#6
+ E: This is the one, right?\nWhere Waku-san spent his days.
+ R: это та самая, верно?\nгде ваку-сан проводил свои дни.
+43 r751#4
+ E: The man who died after you used him\nas a test subject for AD-9.
+ R: человек, который умер после того, как ты использовал его\nв качестве подопытного для ad-9.
+44 r751#6
+ E: One of your patients... The man who died\nafter you used him to test AD-9.
+ R: один из твоих пациентов... человек, который умер\nпосле того, как ты использовал его для испытания ad-9.
+45 r752#4
+ E: Why'd you do it, Shono? For the glory?\nThought nobody'd notice one missing dementia patient?
+ R: зачем ты это сделал, шоно? ради славы?\nдумал, никто не заметит пропажу одного пациента с деменцией?
+46 r752#6
+ E: Why'd you do it? Thought nobody'd notice\none missing dementia patient?
+ R: зачем ты это сделал? думал, никто не заметит\nпропажу одного пациента с деменцией?
+47 r753#4
+ E: What are you talking about?\nGet out of here!
+ R: о чём ты говоришь?\nубирайтесь отсюда!
+48 r753#6
+ E: What are you talking about?\nGet out of here, now!
+ R: о чём ты говоришь?\nубирайтесь отсюда немедленно!
+49 r754
+ E: This is trespassing!
+ R: это вторжение в частную собственность!
+50 r755#4
+ E: Hmph. You sure you want us to go?
+ R: хмф. ты уверен, что хочешь, чтобы \n мы ушли?
+51 r755#6
+ E: Hmph. Are you sure that's\nwhat you want?
+ R: хмф. ты уверен, что это\nто, чего ты хочешь?
+52 r756#4
+ E: Huh?
+ R: а?
+53 r756#6
+ E: ...What?
+ R: ...что?
+54 r757#4
+ E: I thought you'd be a little more curious\nabout how much of your secret I really know.
+ R: я думал, тебе будет немного любопытнее\nузнать, сколько я на самом деле знаю о твоём секрете.
+55 r757#6
+ E: Doesn't it make you wonder? How many of your secrets\ndo I actually know?
+ R: разве тебе не интересно? сколько твоих секретов\nмне на самом деле известно?
+56 r758#4
+ E: I don't know what\nyou're talking about.
+ R: я не знаю, о чём\nты говоришь.
+57 r758#6
+ E: What? I don't know what you...
+ R: что? я не знаю, о чём \n ты...
+58 r759
+ E: You're the one backing the Mole.\nIsn't that right?
+ R: ты стоишь за кротом.\nне так ли?
+59 r760
+ E: Huh? How dare you accuse me of—
+ R: а? как ты смеешь обвинять меня \n в—
+60 r761#4
+ E: That's not all I know. Hamura's the middle-man.\nYou pretty satisfied with his work?
+ R: это ещё не всё, что я знаю. хамура — посредник.\nдоволен его работой?
+61 r761#6
+ E: You direct the Mole, and Hamura's the middleman.\nYou pretty satisfied with their work?
+ R: ты управляешь кротом, а хамура — посредник.\nдоволен их работой?
+62 r762
+ E: I won't stand for this baseless slander!\nWhat proof do you have!?
+ R: я не потерплю этой беспочвенной клеветы!\nкакие у тебя доказательства!?
+63 r763
+ E: You just made a big mistake, Shono-san.
+ R: ты только что совершил большую ошибку, \n шоно-сан.
+64 r764
+ E: Huh?
+ R: а?
+65 r765#4
+ E: You've been working nonstop\non this new drug, right?
+ R: ты без остановки работал\nнад этим новым препаратом, верно?
+66 r765#6
+ E: You've been working round the clock\non this new drug, right?
+ R: ты работал круглые сутки\nнад этим новым препаратом, верно?
+67 r766#4
+ E: No way the street slang about a murderer\nwould have reached your ears.
+ R: уличный жаргон об убийце\nникак не мог дойти до твоих ушей.
+68 r766#6
+ E: A guy like you... wouldn't be\nup on the latest Kamurocho slang.
+ R: такой парень, как ты... вряд ли в курсе\nпоследних сплетен камурочо.
+69 r767#4
+ E: You were supposed to ask\nwhat the Mole is.
+ R: ты должен был спросить,\nкто такой крот.
+70 r767#6
+ E: Shouldn't the question\nhave been, "What is the Mole"?
+ R: вопрос должен был звучать: "кто такой \n крот?"
+71 r768#4
+ E: Wh-What is the Mole?
+ R: к-кто такой крот?
+72 r768#6
+ E: ...Wh-What's the Mole?
+ R: ...к-кто такой крот?
+73 r769
+ E4: There's a good boy.
+ E6: Good boy.
+ R: молодец.
+74 r770#4
+ E: The serial killer who's been\ngouging people's eyes out.
+ R: серийный убийца, который\nвыкалывает людям глаза.
+75 r770#6
+ E: The serial killer in Kamurocho who's been\ngouging people's eyes out. We call him the Mole.
+ R: серийный убийца в камурочо, который\nвыкалывает людям глаза. мы зовём его кротом.
+76 r771#4
+ E: It all started three years ago,\nright here in this center.
+ R: всё началось три года назад\nпрямо здесь, в этом центре.
+77 r771#6
+ E: And I'll bet you can guess when the Mole\nfirst appeared. About three years ago.
+ R: и держу пари, ты догадываешься, когда\nвпервые появился крот. около трёх лет назад.
+78 r773#4
+ E: You performed an AD-9 experiment\non Waku-san while he was asleep.
+ R: ты провёл эксперимент с ad-9\nнад ваку-саном, пока он спал.
+79 r773#6
+ E: Back then... while Waku-san was asleep,\nyou gave him a dose of AD-9.
+ R: тогда... пока ваку-сан спал,\nты дал ему дозу ad-9.
+80 r774#4
+ E: Probably late at night.
+ R: вероятно, поздно ночью.
+81 r774#6
+ E: Late at night, if I had to guess.
+ R: поздно ночью, если уж говорить.
+82 r775#4
+ E: And when he died, you did the only\nthing you could. Snuck him out.
+ R: и когда он умер, ты сделал единственное,\nчто мог. вынес его тайком.
+83 r775#6
+ E: But when he died, you panicked and tried to\nsneak him out.
+ R: но когда он умер, ты запаниковал и попытался\nвынести его тайком.
+84 r777#4
+ E: You were probably thrilled with Okubo.
+ R: ты, наверное, был в восторге от \n окубо.
+85 r777#6
+ E: You were probably thrilled\nwith Okubo.
+ R: ты, наверное, был в восторге\nот окубо.
+86 r778
+ E4: I mean, it's practically a miracle someone else\nstepped up and took the blame for you. Wouldn't you say?
+ E6: I mean, it's practically a miracle someone else stepped up\nand took the blame for you. Wouldn't you say?
+ R: в смысле, это практически чудо, что кто-то другой\nвзял вину на себя. не так ли?
+87 r779#4
+ E: I don't know what\nyou're talking about.
+ R: я не знаю, о чём\nты говоришь.
+88 r779#6
+ E: I don't know what you're\ntalking about.
+ R: я не знаю, о чём ты\nговоришь.
+89 r780#4
+ E: But then another miracle happened.\nOne not so convenient for you. Okubo walked.
+ R: но потом случилось другое чудо.\nне такое уж удобное для тебя. окубо оправдали.
+90 r780#6
+ E: But then a less convenient miracle happened.\nOkubo was declared an innocent man.
+ R: но потом случилось менее удобное чудо.\nокубо объявили невиновным.
+91 r781
+ E: And if he was innocent, that would mean\nsomeone else killed Waku-san.
+ R: и если он невиновен, это значит, что\nкто-то другой убил ваку-сана.
+92 r782#4
+ E: They might have even come after you\nif you didn't do anything.
+ R: они могли бы даже прийти за тобой,\nесли бы ты ничего не предпринял.
+93 r782#6
+ E: They might have even come after you,\nif you didn't do anything to stop them.
+ R: они могли бы даже прийти за тобой,\nесли бы ты ничего не сделал, чтобы остановить их.
+94 r783#4
+ E: Which is when you sold\nyour soul to the devil.
+ R: вот тогда ты и продал\nсвою душу дьяволу.
+95 r783#6
+ E: That's when you took the plunge.\nYou sold your soul to the devil.
+ R: вот тогда ты и решился.\nты продал свою душу дьяволу.
+96 r784
+ E4: What do you mean by that...?
+ E6: What do you mean...?
+ R: что ты имеешь в виду...?
+97 r785
+ E: Don't play dumb with me.
+ R: не прикидывайся дурачком.
+98 r786
+ E4: You know all too damn well\nwhat I'm talking about.
+ E6: You know damn well\nwhat I'm talking about.
+ R: ты чертовски хорошо знаешь,\nо чём я говорю.
+99 r787#4
+ E: You needed to frame Okubo...\nand you murdered someone in cold blood to do it.
+ R: тебе нужно было подставить окубо...\nи ты хладнокровно убил кого-то ради этого.
+100 r787#6
+ E: In order to set Okubo up, you made your choice.\nYou murdered somebody in cold blood.
+ R: чтобы подставить окубо, ты сделал свой выбор.\nты хладнокровно убил кого-то.
+101 r788#4
+ E: Murder...?\nWho are you accusing me of killing?
+ R: убийство...?\nв убийстве кого ты меня обвиняешь?
+102 r788#6
+ E: Murder...? Who would I have killed?
+ R: убийство...? кого бы я убил?

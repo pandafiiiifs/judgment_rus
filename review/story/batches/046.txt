@@ -1,0 +1,327 @@
+## speech_list_judge_main_c04
+1 r288#6
+ E: Way I see it, anyone who knows that side of me\nain't exactly a saint either, y'know?
+ R: на мой взгляд, любой, кто знает эту мою сторону,\nтоже не святой, понимаешь?
+2 r289#4
+ E: Good point.
+ R: хорошая мысль.
+3 r289#6
+ E: ...I guess not.
+ R: ...наверное, нет.
+4 r290#4
+ E: That's the pot calling the kettle black.\nOr the kettle calling the pot black. Whatever.
+ R: это как горшок обзывает чайник чёрным.\nили чайник обзывает горшок чёрным. неважно.
+5 r290#6
+ E: So if they wanna call me a bad guy,\nwho are they to talk?
+ R: так что, если они хотят назвать меня плохим парнем,\nкто они такие, чтобы говорить?
+6 r291#4
+ E: Yeah, guess so.
+ R: да, пожалуй.
+7 r291#6
+ E: Ha, I'll give you that.
+ R: ха, согласен.
+8 r292
+ E: You good, Tak?
+ R: ты в порядке, так?
+9 r293#4
+ E: Yeah, I'm used to dealing\nwith assholes like that.
+ R: да, я привык иметь дело\nс такими мудаками.
+10 r293#6
+ E: Yeah. I'm used to dealing with\nassholes like that.
+ R: да. я привык иметь дело с\nтакими мудаками.
+11 r294
+ E: What was Kuroiwa doin' there anyway?
+ R: что вообще куроива там делал?
+12 r295#4
+ E: I bet he knows about\nAyabe's little side gig.
+ R: держу пари, он знает о\nмаленькой подработке аябе.
+13 r295#6
+ E: If I had to guess, he knows\nabout Ayabe's little side gig.
+ R: если бы мне пришлось гадать, он знает\nо маленькой подработке аябе.
+14 r296#4
+ E: Probably came to keep him\nfrom chirping too much.
+ R: наверное, пришёл, чтобы помешать ему\nслишком много болтать.
+15 r296#6
+ E: So, probably came to keep him\nfrom chirping too much.
+ R: значит, наверное, пришёл, чтобы помешать ему\nслишком много болтать.
+16 r297#4
+ E: Right.
+ R: верно.
+17 r297#6
+ E: I get it.
+ R: понятно.
+18 r298#4
+ E: Or maybe he wanted to keep\nan eye on us.
+ R: или, может быть, он хотел\nприсматривать за нами.
+19 r298#6
+ E: Either that, or he wanted to\nkeep an eye on us.
+ R: либо это, либо он хотел\nприсматривать за нами.
+20 r299#4
+ E: Hope not. I don't need that guy\nbreathin' down our necks.
+ R: надеюсь, что нет. мне не нужен этот парень,\nдышащий мне в затылок.
+21 r299#6
+ E: I don't need that guy\nbreathin' down our necks.
+ R: мне не нужен этот парень,\nдышащий мне в затылок.
+22 r300#4 [кальк]
+ E: Anyway, you wanna head home?
+ R: в любом случае, хочешь домой?
+23 r300#6 [кальк]
+ E: Anyway, you figure it's time\nto head home?
+ R: в любом случае, думаешь, пора\nдомой?
+24 r301
+ E: Not yet. Something's bugging me\nabout the Kyorei Clan.
+ R: ещё нет. меня что-то беспокоит\nнасчёт клана кёрей.
+25 r302#4
+ E: Whaddya mean?
+ R: что ты имеешь в виду?
+26 r302#6
+ E: Huh? Whaddya mean?
+ R: а? что ты имеешь в виду?
+27 r303
+ E: 'Til today, I just thought they were here\nscouting out some new turf in Kamurocho.
+ R: до сегодняшнего дня я думал, что они здесь\nпросто разведывают новую территорию в камурочо.
+28 r304#4
+ E: But it turns out they've got a construction conglomerate\nbehind them, and they're involved in redevelopment, too.
+ R: но оказывается, за ними стоит строительный конгломерат,\nи они тоже участвуют в реконструкции.
+29 r304#6
+ E: But, turns out they've got a construction conglomerate\nbehind them, and redevelopment plans too.
+ R: но оказывается, за ними стоит строительный конгломерат,\nи они тоже планируют реконструкцию.
+30 r305#4
+ E: So you wanna figure out who\nthe "real" Kyorei is.
+ R: значит, ты хочешь выяснить, кто\nтакой "настоящий" кёрей.
+31 r305#6
+ E: So you wanna figure out\nwhat the "real" Kyorei Clan's about.
+ R: значит, ты хочешь выяснить, что\nиз себя представляет "настоящий" клан кёрей.
+32 r306
+ E: Not a bad idea...\nBut how're we gonna investigate 'em?
+ R: неплохая идея...\nно как мы будем их расследовать?
+33 r307#4
+ E: You don't remember?\nWe have a friend on the inside.
+ R: ты не помнишь?\nу нас есть друг внутри.
+34 r307#6
+ E: Remember? We have a friend\non the inside.
+ R: помнишь? у нас есть друг\nвнутри.
+35 r308#4
+ E: You mean Murase?
+ R: ты имеешь в виду мурасе?
+36 r308#6
+ E: ...Murase, you mean?
+ R: ...мурасе, ты имеешь в виду?
+37 r309#4
+ E: Oh yeah.\nC'mon, let's head to KJ Art.
+ R: о да.\nпойдем в kj art.
+38 r309#6
+ E: Murase's our guy. To KJ Art?
+ R: мурасе нам поможет. в kj art?
+39 r310#4
+ E: Hey Tak, we're getting close to KJ Art.
+ R: эй, так, мы приближаемся к kj \n art.
+40 r310#6
+ E: Tak. KJ Art's just over there.
+ R: так. kj art прямо вон там.
+41 r311#4
+ E: You wanna bust out the drone?\nSee what our old friend Murase's up to?
+ R: хочешь запустить дрон?\nпосмотреть, чем занимается наш старый друг мурасе?
+42 r311#6
+ E: So, then. Wanna bust out the drone?\nSee what our old friend Murase's up to?
+ R: итак. хочешь запустить дрон?\nпосмотреть, чем занимается наш старый друг мурасе?
+43 r312#4
+ E: Yeah, should be pretty easy\nto find him this time.
+ R: да, в этот раз его должно быть довольно легко\nнайти.
+44 r312#6
+ E: Yeah. And we know the best view\nof the KJ Art building.
+ R: да. и мы знаем лучшее место\nдля обзора здания kj art.
+45 r313#4
+ E: Heh. Right this way.
+ R: хех. сюда.
+46 r313#6
+ E: Heh.\nRight this way.
+ R: хех.\nсюда.
+47 r314
+ E: All right, it's spy time.
+ R: хорошо, время шпионить.
+48 r315#4
+ E: Okay, I'll handle the flying.\nYou keep watch on anyone coming in or out.
+ R: хорошо, я займусь полетом.\nты следи за теми, кто входит и выходит.
+49 r315#6
+ E: Okay, I'll handle the pigeon.\nKaito-san, watch the doors.
+ R: хорошо, я займусь голубем.\nкайто-сан, следи за дверьми.
+50 r316#4
+ E: Guys... What the hell were you\nthinking coming here?
+ R: ребята... какого черта вы\nдумали, приходя сюда?
+51 r316#6
+ E: Ugh, come on...\nWhat the hell are you all thinking?
+ R: блин, ну...\nкакого черта вы все тут делаете?
+52 r317
+ E4: What, you don't want us around?
+ E6: What, you don't want us here?
+ R: что, ты не хочешь, чтобы мы \n были здесь?
+53 r318#4
+ E: No it's just...\nIf Captain Hamura saw you here, he'd...
+ R: нет, просто...\nесли бы капитан хамура увидел вас здесь, он бы...
+54 r318#6
+ E: You know this shit's dangerous.\nIf the captain saw you here...
+ R: вы же знаете, что это опасно.\nесли капитан увидит вас здесь...
+55 r319#4
+ E: How's he gonna find us if he's off the grid?\nWhat are you worried about?
+ R: как он нас найдет, если он вне сети?\nо чем ты беспокоишься?
+56 r319#6
+ E: Captain Hamura's hidin' like the rat he is.\nWe'll be fine.
+ R: капитан хамура прячется, как крыса.\nвсё будет хорошо.
+57 r320#4
+ E: Yeah, but... Forget it.\nWho's your friend?
+ R: да, но... забудь.\nкто твой друг?
+58 r320#6
+ E: Yeah, but still...\nAnd who's your friend?
+ R: да, но всё же...\nа кто твой друг?
+59 r321#4
+ E: Good question.
+ R: хороший вопрос.
+60 r321#6
+ E: What's your name?
+ R: как тебя зовут?
+61 r322
+ E: I'm Sugiura.\nFumiya Sugiura.
+ R: я сугиура.\nфумия сугиура.
+62 r323#4
+ E: This isn't the first time\nSugiura here's saved my neck.
+ R: это не первый раз, когда\nсугиура спасает мне шею.
+63 r323#6
+ E: We've met before. Sugiura's helped me\nout of some tight spots.
+ R: мы встречались раньше. сугиура выручал меня\nиз нескольких передряг.
+64 r324
+ E: That mask...
+ R: эта маска...
+65 r325#4
+ E: Ain't that the symbol of some\nbig time burglary ring?
+ R: разве это не символ какой-то\nкрупной банды грабителей?
+66 r325#6
+ E: I know there's some masked burglary ring\nin Kamurocho. You one of their boys?
+ R: я знаю, что в камурочо есть какая-то банда грабителей\nв масках. ты один из них?
+67 r326#4
+ E: It is... but I bailed on that.\nI'm flying solo now.
+ R: так и есть... но я завязал с этим.\nтеперь работаю один.
+68 r326#6
+ E: Used to be, but not anymore.\nI run solo now.
+ R: раньше был, но больше нет.\nтеперь работаю один.
+69 r327#4
+ E: What were you doing\nover by KJ Art?
+ R: что ты делал\nвозле kj art?
+70 r327#6
+ E: What I'd like to know is...\nWhy were you around KJ Art?
+ R: что я хотел бы знать, так это...\nпочему ты был возле kj art?
+71 r329
+ E: Don't wanna talk?
+ R: не хочешь говорить?
+72 r330#4
+ E: No, I just... don't know where to start.\nIt's kinda complicated.
+ R: нет, я просто... не знаю, с чего начать.\nэто довольно сложно.
+73 r330#6
+ E: No... I just don't know where to start.\nIt's kinda complicated.
+ R: нет... я просто не знаю, с чего начать.\nэто довольно сложно.
+74 r331
+ E: Hm?
+ R: хм?
+75 r332#4
+ E: Okay, well. I used to work for the Kajihira Group.\nDown at their headquarters in Kansai.
+ R: хорошо, ладно. я раньше работал в kajihira group.\nв их штаб-квартире в кансае.
+76 r332#6
+ E: Well... I used to work for the Kajihira Group.\nDown at their headquarters in Kansai.
+ R: ладно... я раньше работал в kajihira group.\nв их штаб-квартире в кансае.
+77 r333#4
+ E: You mean the guys backing the Kyorei Clan?
+ R: ты имеешь в виду тех парней, \n которые поддерживают клан кёрей?
+78 r333#6
+ E: Kajihira? You mean the guys\nbacking the Kyorei Clan?
+ R: каджихира? ты имеешь в виду тех парней,\nкоторые поддерживают клан кёрей?
+79 r334#4
+ E: Yeah. I had a job doing IT work\nfor them for a bit.
+ R: да. я какое-то время работал у них айтишником.\n
+80 r334#6
+ E: Yeah.\nI did some IT work for them.
+ R: да.\nя выполнял для них кое-какую работу по it.
+81 r335#4
+ E: Keeping their servers safe, that kinda stuff.\nI was their systems engineer.
+ R: обеспечивал безопасность их серверов, что-то вроде того.\nя был их системным инженером.
+82 r335#6
+ E: Keeping their servers safe, that kinda stuff.\nI was practically their systems engineer.
+ R: обеспечивал безопасность их серверов, что-то вроде того.\nя был практически их системным инженером.
+83 r336
+ E: <color=ｍonologue>(An ex-Kajihira guy turned criminal, huh?)</color>
+ R: <color=ｍonologue>(бывший сотрудник каджихира, ставший преступником, да?)</color>
+84 r337
+ E: Go on.
+ R: продолжай.
+85 r338#4
+ E: Well, one day I noticed some accounting\ndata was off. They were cooking the books.
+ R: ну, однажды я заметил, что некоторые данные\nбухгалтерского учета не сходятся. они подделывали отчетность.
+86 r338#6
+ E: Well... One day, I noticed someone had been\ntampering with accounting numbers.
+ R: ну... однажды я заметил, что кто-то\nманипулировал бухгалтерскими данными.
+87 r339#4
+ E: Really?
+ R: в самом деле?
+88 r339#6
+ E: Tampering?
+ R: манипулировал?
+89 r340#4
+ E: It turns out the top guys\nwere making a slush fund.
+ R: оказалось, что верхушка\nсоздавала черный фонд.
+90 r340#6
+ E: Turns out the top guys of the group\nwere making a slush fund.
+ R: оказалось, что верхушка группы\nсоздавала черный фонд.
+91 r341#4
+ E: They stashed away millions, writing it all off\nas some vague business expense.
+ R: они спрятали миллионы, списав все это\nна какие-то расплывчатые расходы на бизнес.
+92 r341#6
+ E: They stashed millions, citing it as some\nvague business expense.
+ R: они спрятали миллионы, назвав это какими-то\nрасплывчатыми бизнес-расходами.
+93 r342#4
+ E: Digging it all up was kind of a thrill...\nUntil I got caught.
+ R: раскопать все это было довольно захватывающе...\nпока меня не поймали.
+94 r342#6
+ E: Man, digging into it was such a thrill...\nuntil I got caught, at least.
+ R: раскапывать это было так захватывающе...\nпока меня не поймали, по крайней мере.
+95 r344#4
+ E: Everything happened\nso fast after that.
+ R: все произошло\nтак быстро после этого.
+96 r344#6
+ E: Everything happened so fast\nafter that.
+ R: все произошло так быстро\nпосле этого.
+97 r345#4
+ E: They accused me of embezzling company funds\nand threw me out on the street.
+ R: они обвинили меня в хищении средств компании\nи выбросили на улицу.
+98 r345#6
+ E: They accused me of embezzling company funds\nand threw me out.
+ R: они обвинили меня в хищении средств компании\nи выбросили меня.
+99 r346
+ E: Nobody would believe a word I said.
+ R: никто не поверил ни единому моему \n слову.
+100 r348#4
+ E: But I knew where the money was going.\nA group of yakuza known as the Kyorei Clan.
+ R: но я знал, куда шли деньги.\nгруппе якудза, известной как клан кёрей.
+101 r348#6
+ E: But I knew where the money was going.\nFunneled to a clan of yakuza known as the Kyorei.
+ R: но я знал, куда шли деньги.\nперекачивались клану якудза, известному как кёрей.
+102 r349#4
+ E: Specifically, a shell company called KJ Art.
+ R: если быть точным, в подставную компанию \n под названием kj art.
+103 r349#6
+ E: Specifically, a shell company called KJ Art.\nIf I could prove everything I found out...
+ R: если быть точным, в подставную компанию под названием kj art.\nесли бы я смог доказать все, что узнал...
+104 r350#4
+ E: If I could just prove it, I'd be able to\nget back at the bastards who cheated me.
+ R: если бы я смог это доказать, я бы смог\nотомстить ублюдкам, которые меня обманули.
+105 r350#6
+ E: I'd get revenge on the bastards\nwho cheated me.
+ R: я бы отомстил ублюдкам,\nкоторые меня обманули.
+106 r351
+ E: <color=ｍonologue>(So, Sugiura's got a grudge against the Kajihira Group...)</color>
+ R: <color=ｍonologue>(значит, у сугиуры есть зуб на \n kajihira group...)</color>
+107 r352
+ E: Which is why you were\nstaking out the place.
+ R: вот почему ты\nследил за этим местом.
+108 r353
+ E4: I've been keeping watch\nover there for a while now.
+ E6: I've been keeping watch over there\nfor a while now.
+ R: я следил за ними\nуже некоторое время.

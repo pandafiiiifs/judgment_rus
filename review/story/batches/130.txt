@@ -1,0 +1,286 @@
+## speech_list_judge_main_c12
+1 r610#4
+ E: What happened next?\nAfter Shono killed Emi.
+ R: что случилось дальше?\nпосле того, как шоно убил эми.
+2 r610#6
+ E: What happened next?\nAfter Shono killed Emi Terasawa.
+ R: что случилось дальше?\nпосле того, как шоно убил эми терасаву.
+3 r611#4
+ E: Don't you already know!?
+ R: разве ты ещё не знаешь!?
+4 r611#6 [кальк]
+ E: Do I have to say it!?\nYou know what happened!
+ R: мне обязательно говорить!?\nты знаешь, что случилось!
+5 r612#4
+ E: You had Hashiki murdered.
+ R: ты убил хашики.
+6 r612#6
+ E: ...You had Hashiki murdered.
+ R: ...ты убил хашики.
+7 r613#4
+ E: I didn't!\nIt wasn't me!
+ R: я не...! это был не я!
+8 r613#6
+ E: That wasn't my fault!
+ R: это не моя вина!
+9 r614#4
+ E: Hashiki was digging around,\ntrying to find something wrong with AD-9.
+ R: хашики копался, пытаясь найти что-то неладное \n с ад-9.
+10 r614#6
+ E: Hashiki was digging around\nfor AD-9's secrets.
+ R: хашики копался в поисках секретов ад-9.
+11 r615
+ E4: You and Shono didn't like that too much.
+ E6: You and Shono didn't like that\ntoo much.
+ R: тебе и шоно это не очень \n понравилось.
+12 r616#4
+ E: But you needed some help\nto take care of him.
+ R: но вам нужна была помощь, чтобы \n позаботиться о нём.
+13 r616#6
+ E: But... you needed some help\nto take care of him.
+ R: но... вам нужна была помощь, чтобы \n позаботиться о нём.
+14 r617#4
+ E: Someone else who wanted to protect AD-9.\nThat person was...
+ R: кто-то ещё, кто хотел защитить ад-9.\nэтот человек был...
+15 r617#6
+ E: Someone else who wanted to protect AD-9,\nand profit off of it. That person was...
+ R: кто-то ещё, кто хотел защитить ад-9 и нажиться на этом.\nэтот человек был...
+16 r618
+ E4: <color=ｍonologue>(The man Shono and Kido asked for help\nin protecting AD-9 was...)</color>
+ E6: <color=ｍonologue>(The person Shono and Kido asked for help\nin protecting AD-9 was...)</color>
+ R: <color=ｍonologue>(человек, у которого шоно и кидо \n попросили помощи в защите ад-9, был...)</color>
+17 r619
+ E: Hamura from the Matsugane Family.
+ R: хамура из семьи мацугане.
+18 r620
+ E4: Hm? No, that was before\nI knew any yakuza.
+ E6: Hm? No, that was before I knew any yakuza.
+ R: хм? нет, это было до того, \n как я узнал якудза.
+19 r621#4
+ E: Exactly. In that case, it was...
+ R: вот именно. в таком случае, это \n был...
+20 r621#6
+ E: Right. In that case, it was...
+ R: верно. в таком случае, это был...
+21 r622
+ E: Kuroiwa, from the Kamurocho police.
+ R: куроива из полиции камурочо.
+22 r623
+ E: Hm? No, I didn't know him at the time.
+ R: хм? нет, я тогда его не \n знал.
+23 r624
+ E: Ichinose from the Ministry of Health.
+ R: ичиносе из министерства здравоохранения.
+24 r626#4
+ E: The guy who founded the ADDC. Made it a place all\nthe old-guard Ministry execs could retire to.
+ R: парень, который основал аирц. сделал его \n местом, куда могли уйти на покой все чиновники министерства старой гвардии.
+25 r626#6
+ E: The ADDC's founder. The one who made it a place\nall the old guard Ministry execs could retire to.
+ R: основатель аирц. тот, кто сделал его \n местом, куда могли уйти на покой все чиновники министерства старой гвардии.
+26 r627#4
+ E: Yes. Shono and I went to Ichinose-san\nand pleaded with him to help us.
+ R: да. шоно и я пошли к \n ичиносе-сану и умоляли его помочь нам.
+27 r627#6
+ E: ...Yes. Shono and I... We went to Ichinose-san\nand pleaded with him to help us.
+ R: ...да. шоно и я... мы пошли \n к ичиносе-сану и умоляли его помочь нам.
+28 r628
+ E4: After all, he's known for being well-versed\nin political matters... both aboveboard and otherwise.
+ E6: After all, he's known for being well-versed in political matters...\nboth aboveboard and otherwise.
+ R: в конце концов, он известен тем, \n что хорошо разбирается в политических делах... как в законных, так и в незаконных.
+29 r629#4
+ E: So... we told him everything. About Waku-san dying\nin the experiment, about Emi Terasawa...
+ R: итак... мы рассказали ему всё. о \n смерти ваку-сана в эксперименте, об эми терасаве...
+30 r629#6
+ E: We told him everything. About the patient dying\nin the experiment, about Emi Terasawa...
+ R: мы рассказали ему всё. о смерти \n пациента в эксперименте, об эми терасаве...
+31 r630
+ E: Every last detail.
+ R: каждую деталь.
+32 r631#4
+ E: Without hesitation, Ichinose-san agreed\nto help us with the coverup.
+ R: без колебаний ичиносе-сан согласился помочь нам \n с сокрытием.
+33 r631#6
+ E: And Ichinose-san, well... he agreed without hesitation\nto help us with the coverup.
+ R: и ичиносе-сан, ну... он согласился без \n колебаний помочь нам с сокрытием.
+34 r632#4
+ E: According to him,\nprotecting AD-9 was top priority.
+ R: по его словам, защита ад-9 была \n главным приоритетом.
+35 r632#6
+ E: According to him, protecting AD-9\nwas our top priority.
+ R: по его словам, защита ад-9 была \n нашим главным приоритетом.
+36 r633#4
+ E: Hence why he decided to silence Hashiki.
+ R: поэтому он решил заставить хашики замолчать.
+37 r633#6
+ E: That's why... he decided to\nsilence Hashiki.
+ R: поэтому... он решил заставить хашики замолчать.
+38 r634#4
+ E: Ichinose-san knew he was Kajihira's spy\nfrom the start... and acted accordingly.
+ R: ичиносе-сан с самого начала знал, что \n он шпион каджихиры... и действовал соответственно.
+39 r634#6
+ E: Ichinose-san knew all along. How Hashiki\nhad been Kajihira's spy from the beginning.
+ R: ичиносе-сан всё знал. что хашики с \n самого начала был шпионом каджихиры.
+40 r635#4
+ E: Meanin' he's the one who first dragged Hamura\nn' Kuroiwa into this bullshit.
+ R: значит, он первый, кто втянул хамуру \n и куроиву в это дерьмо.
+41 r635#6
+ E: So it started with Ichinose. He dragged\nHamura n' Kuroiwa into this bullshit.
+ R: значит, всё началось с ичиносе. он \n втянул хамуру и куроиву в это дерьмо.
+42 r636#4
+ E: Real barrel of fucking monkeys.
+ R: чёртов обезьянник.
+43 r636#6
+ E: Damn... Real barrel of fucking monkeys.
+ R: чёрт... настоящий обезьянник.
+44 r637
+ E: With Hashiki out of the way... all that was left\nfor us to do was complete AD-9.
+ R: когда хашики не стало... всё, что \n нам оставалось делать, это завершить ад-9.
+45 r638
+ E4: But we realized something. If we entered clinical trials\nand another patient died... our dream too would be dead.
+ E6: But we realized something. If we entered clinical trials and\nanother patient died... Our dream would die too.
+ R: но мы кое-что поняли. если мы \n начнём клинические испытания, и ещё один пациент умрёт... наша мечта тоже умрёт.
+46 r639
+ E: The ADDC would be no more... and all our sacrifices\nwould have been for nothing.
+ R: аирц придёт конец... и все наши \n жертвы будут напрасны.
+47 r640#4
+ E: <font_kind=yakuza_italic>Your</font_kind> sacrifices?\nHow can you say that with a straight face?
+ R: ваши жертвы?\nкак ты можешь говорить это с невозмутимым лицом?
+48 r640#6
+ E: <font_kind=yakuza_italic>Your</font_kind> sacrifices? How can you say that\nwith a straight face?
+ R: ваши жертвы? как ты можешь говорить \n это с невозмутимым лицом?
+49 r641
+ E: You're not the ones who died\nfor some bullshit drug!
+ R: не вы же умерли ради какого-то \n дерьмового лекарства!
+50 r643#4
+ E: Go on.
+ R: продолжай.
+51 r643#6
+ E: Talk. How did you deal with that?
+ R: говори. как вы с этим справились?
+52 r644#4
+ E: Through all my hesitation,\nShono kept pushing.
+ R: несмотря на все мои колебания, шоно \n продолжал настаивать.
+53 r644#6
+ E: Even through all my hesitation...\nShono kept pushing.
+ R: даже несмотря на все мои колебания... \n шоно продолжал настаивать.
+54 r645
+ E: Aggressive to a damn fault.
+ R: агрессивный до чёртиков.
+55 r646
+ E4: He said we couldn't be afraid of failure\nif we really wanted to finish AD-9.
+ E6: He said we couldn't be afraid of failure,\nif we really wanted to finish AD-9.
+ R: он сказал, что мы не должны \n бояться неудачи, если действительно хотим закончить ад-9.
+56 r647#4
+ E: That we needed to keep experimenting\nuntil we succeeded...
+ R: что нам нужно продолжать экспериментировать, пока \n мы не добьёмся успеха...
+57 r647#6
+ E: That we needed to keep experimenting\nuntil we succeeded...
+ R: что нам нужно продолжать экспериментировать, \n, пока мы не добьёмся успеха...
+58 r649#4
+ E: He also said the only way\nto speed up development...
+ R: он также сказал, что единственный способ \n, ускорить разработку...
+59 r649#6
+ E: And... he had his own ideas\nfor speeding up development.
+ R: и... у него были свои идеи \n, как ускорить разработку.
+60 r650#4
+ E: Was to keep conducting clinical trials\nin secret. Shono was adamant about that.
+ R: это продолжать проводить клинические испытания \n, в тайне. сёно был непреклонен в этом.
+61 r650#6
+ E: Shono wanted to keep conducting clinical trials\nin secret to keep AD-9 alive.
+ R: сёно хотел продолжать проводить клинические испытания \n, в тайне, чтобы поддержать ад-9.
+62 r651
+ E: Why?
+ R: почему?
+63 r652#4
+ E: Think about it. If we could hide the fact\nthat our subjects were dying...
+ R: подумай об этом. если бы мы могли скрыть тот факт, \n, что наши субъекты умирали...
+64 r652#6
+ E: If we could hide the fact that AD-9's subjects\nwere dying, whatever that took...
+ R: если бы мы могли скрыть тот факт, что субъекты ад-9 \n, умирали, чего бы это ни стоило...
+65 r653#4
+ E: ...We could continue experimenting,\ndespite the risks.
+ R: ...мы могли бы продолжать экспериментировать, \n, несмотря на риски.
+66 r653#6
+ E: ...then we could continue experimenting\ndespite the risks.
+ R: ...тогда мы могли бы продолжать экспериментировать, \n, несмотря на риски.
+67 r654#4
+ E: In order to do so, we needed a way to quickly\nprocure and discard test subjects.
+ R: чтобы сделать это, нам нужен был способ быстро \n, находить и утилизировать испытуемых.
+68 r654#6
+ E: For that, we needed a way to quickly procure\nand discard test subjects.
+ R: для этого нам нужен был способ быстро находить \n, и утилизировать испытуемых.
+69 r655#4
+ E: With that, it would only be a matter of time\nuntil AD-9 was complete.
+ R: тогда оставалось только ждать, \n, когда ад-9 будет завершён.
+70 r655#6
+ E: With that, it wouldn't be long\nuntil AD-9 was safe.
+ R: тогда оставалось недолго ждать, \n, пока ад-9 не станет безопасным.
+71 r656#4
+ E: And those test subjects...\nwere the Kyorei Clan men.
+ R: и этими испытуемыми... \n, были люди клана кёрэй.
+72 r656#6
+ E: And your test subjects were\nthe Kyorei Clan men.
+ R: и вашими испытуемыми были \n, люди клана кёрэй.
+73 r657#4
+ E: Ichinose-san listened to every single one\nof Shono's requests.
+ R: ичиносэ-сан выслушал каждую \n, просьбу сёно.
+74 r657#6
+ E: Ichinose-san, he... listened to every\nsingle one of Shono's requests.
+ R: ичиносэ-сан, он... выслушал каждую \n, просьбу сёно.
+75 r658#4
+ E: My only role in all of this was obtaining\nthe funds required.
+ R: моя единственная роль во всём этом заключалась в получении \n, необходимых средств.
+76 r658#6
+ E: All I did... was keep the cash flowing in\nfor their endeavors.
+ R: всё, что я делал... это поддерживал поток наличных \n, для их начинаний.
+77 r659#4
+ E: And so, money flowed into the ADDC\nfrom the Ministry of Health.
+ R: итак, деньги поступали в ацри \n, из министерства здравоохранения.
+78 r659#6
+ E: Money flowed into the ADDC,\ndirect from the Ministry of Health.
+ R: деньги поступали в ацри \n, напрямую из министерства здравоохранения.
+79 r660#4
+ E: Money which I gave to Shono...\nAllowing him to build a secret lab in Kamurocho.
+ R: деньги, которые я давал сёно... \n, позволяя ему построить секретную лабораторию в камурочо.
+80 r660#6
+ E: Money which I gave to Shono... allowing him\nto build a secret lab in Kamurocho.
+ R: деньги, которые я давал сёно... позволяя ему \n, построить секретную лабораторию в камурочо.
+81 r661#4
+ E: A... what?
+ R: что... простите?
+82 r661#6
+ E: A secret lab?
+ R: секретную лабораторию?
+83 r662#4
+ E: It's where he carries out\nall of his human experiments.
+ R: именно там он проводит \n, все свои эксперименты на людях.
+84 r662#6
+ E: His human experiments...\nall happen there.
+ R: его эксперименты на людях... \n, все происходят там.
+85 r663
+ E: Huh...?
+ R: а...?
+86 r664
+ E: <color=ｍonologue>(Hamura mentioned a secret lab for doing the\nhuman experiments back at Honmaruen.)</color>
+ R: <color=monologue>(хамура упоминал секретную лабораторию для проведения \n, экспериментов на людях ещё в хонмаруэн.)</color>
+87 r665#4
+ E: Where exactly is this lab?
+ R: где именно находится эта лаборатория?
+88 r665#6
+ E: So, this lab. Where in Kamurocho is it?
+ R: так, эта лаборатория. где в камурочо \n она находится?
+89 r666#4
+ E: I'm not sure of the specific location.
+ R: я не знаю точного местоположения.
+90 r666#6
+ E: Well, I... I'm not sure exactly.
+ R: ну, я... я точно не знаю.
+91 r667#4
+ E: I... try not to come between Shono and Ichinose-san\nunless absolutely necessary.
+ R: я... стараюсь не вмешиваться в дела сёно и ичиносэ-сана \n, без крайней необходимости.
+92 r667#6
+ E: I try not to come between Shono and Ichinose-san...\nunless it's absolutely necessary.
+ R: я стараюсь не вмешиваться в дела сёно и ичиносэ-сана... \n, без крайней необходимости.
+93 r668#4
+ E: So that lab is where all the killings happen.\nWhere those Kyorei guys were slaughtered.
+ R: так что эта лаборатория - это место, где происходят все убийства. \n, где были убиты эти парни из кёрэй.

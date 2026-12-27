@@ -1,0 +1,141 @@
+## speech_list_judge_main_c01
+1 r819#4 [калька; калька]
+ -1 What, find the real killer?\nThat's a step too far. | что, найти настоящего убийцу?\nэто уже слишком.
+ E: Priority number one is proving his alibi.\nWe do that, we're in the clear.
+ O: приоритет номер один — доказать его алиби.\n сделаем это, и мы чисты.
+ N: приоритет номер один — доказать его алиби.\nдокажем — и дело в шляпе.
+ W: «we're in the clear» → не «мы чисты»
+ +1 Did they gouge his eyes out to make an example\nout of him? Or was it something else...? | ему выкололи глаза, чтобы другим неповадно было?\nили было что-то ещё...?
+2 r819#6 [калька; калька]
+ -1 What, find the real killer?\nWe don't need to go that far. | что, найти настоящего убийцу?\nнам не нужно заходить так далеко.
+ E: Priority number one is proving his alibi.\nWe do that, and everybody's in the clear.
+ O: приоритет номер один — доказать его алиби.\n сделаем это, и все будут чисты.
+ N: приоритет номер один — доказать его алиби.\nдокажем — и все вне подозрений.
+ W: то же, вариант #6
+ +1 Did they gouge his eyes out to make an example of him?\nOr something else...? | ему выкололи глаза, чтобы другим неповадно было?\nили что-то ещё...?
+3 r820#4 [калька; калька]
+ -1 Priority number one is proving his alibi.\nWe do that, we're in the clear. | приоритет номер один — доказать его алиби.\nдокажем — и дело в шляпе.
+ E: Did they gouge his eyes out to make an example\nout of him? Or was it something else...?
+ O: ему выкололи глаза, чтобы сделать из него пример?\n или было что-то еще...?
+ N: ему выкололи глаза, чтобы другим неповадно было?\nили было что-то ещё...?
+ W: «make an example out of him» → не «сделать из него пример»
+ +1 Night of the crime, an employee from another bar\ntossed their trash out in this alley. 'Round 2 AM. | в ночь преступления сотрудник из другого бара\nвыбросил свой мусор в этом переулке. около 2 часов ночи.
+4 r820#6 [калька; калька]
+ -1 Priority number one is proving his alibi.\nWe do that, and everybody's in the clear. | приоритет номер один — доказать его алиби.\nдокажем — и все вне подозрений.
+ E: Did they gouge his eyes out to make an example of him?\nOr something else...?
+ O: ему выкололи глаза, чтобы сделать из него пример?\n или что-то еще...?
+ N: ему выкололи глаза, чтобы другим неповадно было?\nили что-то ещё...?
+ W: то же, вариант #6
+ +1 Night of the crime, an employee from another bar\ntossed their trash out 'round 2 AM. | в ночь преступления сотрудник из другого бара\nвыбросил свой мусор около 2 часов ночи.
+5 r822#6 [смысл; смысл]
+ -1 Night of the crime, an employee from another bar\ntossed their trash out 'round 2 AM. | в ночь преступления сотрудник из другого бара\nвыбросил свой мусор около 2 часов ночи.
+ E: Didn't see anything out\nof the ordinary, though.
+ O: впрочем, ничего необычного я не заметил.
+ N: впрочем, ничего необычного он не заметил.
+ W: рассказ о сотруднике другого бара — в переводе стоит «я не заметил»
+ +1 In other words, Kume got dumped sometime between...\n2 and 6 AM, when the body was found. | другими словами, кумэ выбросили где-то между...\n2 и 6 часами утра, когда было найдено тело.
+6 r828#4 [калька; калька]
+ -1 Meaning Kume wasn't murdered in that alley. | это значит, что кумэ был убит\nне в том переулке.
+ E: If I had to guess,\nI'd say he died in Amour.
+ O: если предположить,\nя бы сказал, что он умер в "амуре".
+ N: по-моему,\nон умер в "амуре".
+ W: «if I had to guess» → не «если предположить, я бы сказал»
+ +1 There's not even a drop of blood\nnear the body. | рядом с телом нет ни капли\nкрови.
+7 r835#4 [калька; калька]
+ -1 No clue where Kume's phone and wallet are now.\nThey're not on the body, that's for sure. | понятия не имею, где сейчас телефон и бумажник кумэ.\nих точно нет на теле.
+ E: (I'll have to figure out the cause of death first.\nNo matter how you look at it, this here must be it...)
+ O: (сначала мне нужно выяснить причину смерти.\nкак ни крути, это должно быть оно...)
+ N: (сначала мне нужно выяснить причину смерти.\nкак ни крути, дело наверняка в этом...)
+ W: «this here must be it» → не «это должно быть оно»
+ +1 (The cause of death was severe brain trauma, directly through the eye sockets.\nWeapon must've been long and pointed, like an ice pick.) | (причиной смерти стала серьёзная травма мозга, прямо через глазницы.\nоружие должно быть длинным и заострённым, как нож для колки льда.)
+8 r835#6 [калька; калька]
+ -1 Nothing was found in Kume's pockets.\nNo wallet, no phone, nothing. | в карманах кумэ ничего не нашли.\nни бумажника, ни телефона, ничего.
+ E: (I'll have to figure out the cause of death first.\nNo matter how you look at it, this here must be it...)
+ O: (сначала мне нужно выяснить причину смерти.\nкак ни крути, это должно быть оно...)
+ N: (сначала мне нужно выяснить причину смерти.\nкак ни крути, дело наверняка в этом...)
+ W: «this here must be it» → не «это должно быть оно»
+ +1 (The cause of death was severe brain trauma, directly through the eye sockets.\nWeapon must've been long and pointed, like an ice pick.) | (причиной смерти стала серьёзная травма мозга, прямо через глазницы.\nоружие должно быть длинным и заострённым, как нож для колки льда.)
+9 r837#4 [калька; калька]
+ -1 (The cause of death was severe brain trauma, directly through the eye sockets.\nWeapon must've been long and pointed, like an ice pick.) | (причиной смерти стала серьёзная травма мозга, прямо через глазницы.\nоружие должно быть длинным и заострённым, как нож для колки льда.)
+ E: (Did they gouge his eyes out to make an example\nout of him? Or was it something else...?)
+ O: (они выкололи ему глаза, чтобы сделать\nиз него пример? или дело в чём-то другом...?)
+ N: (ему выкололи глаза, чтобы другим\nнеповадно было? или дело в чём-то другом...?)
+ W: «make an example out of him» → не «сделать из него пример»
+ +1 (Something's not right. If this is where the\nmurder happened, where's the blood?) | (что-то не так. если\nубийство произошло здесь, то где кровь?)
+10 r837#6 [калька; калька]
+ -1 (The cause of death was severe brain trauma, directly through the eye sockets.\nWeapon must've been long and pointed, like an ice pick.) | (причиной смерти стала серьёзная травма мозга, прямо через глазницы.\nоружие должно быть длинным и заострённым, как нож для колки льда.)
+ E: (Did they gouge his eyes out to make an example\nout of him? Or was it something else...?)
+ O: (они выкололи ему глаза, чтобы сделать\nиз него пример? или дело в чём-то другом...?)
+ N: (ему выкололи глаза, чтобы другим\nнеповадно было? или дело в чём-то другом...?)
+ W: «make an example out of him» → не «сделать из него пример»
+ +1 (Something's not right. If this is where the\nmurder happened, where's the blood?) | (что-то не так. если\nубийство произошло здесь, то где кровь?)
+11 r855#6 [смысл; смысл]
+ -1 Two other Kyorei yakuza turned up dead before this,\neach with their eyes gouged out. | до этого нашли мёртвыми ещё двух якудза из кёрэй,\nу каждого были выколоты глаза.
+ E: So between all these dead foreign yakuza, they're thinking\nthe Tojo's got motive enough to cover all three murders.
+ O: так что со всеми этими убитыми иностранными якудза они думают,\nчто у клана тодзё достаточно мотивов, чтобы покрыть все три убийства.
+ N: так что, раз гибнут чужие якудза, они думают,\nчто у клана тодзё есть мотив для всех трёх убийств.
+ W: «motive enough to cover all three murders» — мотив на все три убийства, а не «покрыть»
+ +1 You follow? | понимаешь?
+12 r859#6 [калька; калька]
+ -1 Yup, go on. | да, продолжай.
+ E: All right. With that in mind, this is how\nthe prosecution thinks it all went down.
+ O: хорошо. имея это в виду, вот как, по мнению\nобвинения, всё произошло.
+ N: хорошо. с учётом этого вот как, по мнению\nобвинения, всё произошло.
+ W: «with that in mind» → не «имея это в виду»
+ +1 They have Amour's camera footage, the bloodstains\nin the club, and Hamura's swiss cheese alibi. | у них есть запись с камеры "амура", пятна крови\nв клубе и дырявое алиби хамуры.
+13 r875#4 [калька; калька]
+ -1 Um... | эм...
+ E: Was that supposed to be a compliment?
+ O: это должен был быть комплимент?
+ N: это что, был комплимент?
+ W: «was that supposed to be a compliment?» → не «это должен был быть комплимент?»
+ +1 What? Something wrong? | что? что-то не так?
+14 r875#6 [калька; калька]
+ -1 Um... | эм...
+ E: Was that supposed to be a compliment?
+ O: это должен был быть комплимент?
+ N: это что, был комплимент?
+ W: «was that supposed to be a compliment?» → не «это должен был быть комплимент?»
+ +1 What? Something wrong? | что? что-то не так?
+15 r879#4 [калька; калька]
+ -1 Huh? | а?
+ E: We've just gotta find them if we\nwant to clear Hamura's name.
+ O: нам просто нужно найти его, если мы\nхотим очистить имя хамуры.
+ N: нам просто нужно найти его, если мы\nхотим снять с хамуры обвинения.
+ W: «clear Hamura's name» → не «очистить имя»
+ +1 Hah. You think we've got\nthe manpower for that? | ха. думаешь, у нас хватит\nна это людей?
+16 r879#6 [калька; калька]
+ -1 ...Huh? | ...а?
+ E: We've just gotta find them if we\nwant to clear Hamura's name.
+ O: нам просто нужно найти его, если мы\nхотим очистить имя хамуры.
+ N: нам просто нужно найти его, если мы\nхотим снять с хамуры обвинения.
+ W: «clear Hamura's name» → не «очистить имя»
+ +1 Hah. Just like that?\nWe don't have the manpower. | ха. просто так?\nу нас не хватит людей.
+17 r881#4 [калька; калька]
+ -1 Hah. You think we've got\nthe manpower for that? | ха. думаешь, у нас хватит\nна это людей?
+ E: Tracking down a criminal like that takes an entire organized front.\nBest leaving that to the cops if you ask me.
+ O: чтобы выследить такого преступника, нужен целый организованный фронт.\nлучше оставить это копам, как по мне.
+ N: чтобы выследить такого преступника, нужна целая организация.\nлучше оставить это копам, как по мне.
+ W: «an entire organized front» → не «целый организованный фронт»
+ +1 My only job here is defending Hamura. | моя единственная задача здесь — защищать\nхамуру.
+18 r881#6 [калька; калька]
+ -1 Hah. Just like that?\nWe don't have the manpower. | ха. просто так?\nу нас не хватит людей.
+ E: Tracking down a criminal? That takes an entire organized front.\nIf I were you, I'd leave that to the cops.
+ O: чтобы выследить преступника, нужен целый организованный фронт.\nна твоем месте я бы оставил это копам.
+ N: чтобы выследить преступника, нужна целая организация.\nна твоем месте я бы оставил это копам.
+ W: то же, вариант #6
+ +1 My only job here is defending Hamura. | моя единственная задача здесь — защищать\nхамуру.
+19 r886#4 [калька; калька]
+ -1 <color=ｍonologue>(To them, the truth... is irrelevant.)</color> | <color=monologue>(для них правда... не имеет значения.)</color>
+ E: Then what's your next move?
+ O: тогда каков твой следующий шаг?
+ N: и что дальше?
+ W: «what's your next move?» → не «каков твой следующий шаг?»
+ +1 Gonna need some more info\non the victim. | нужно больше информации\nо жертве.
+20 r886#6 [калька; калька]
+ -1 <color=ｍonologue>(To them, the truth... is irrelevant.)</color> | <color=monologue>(для них правда... не имеет значения.)</color>
+ E: Then what's your next move?
+ O: тогда каков твой следующий шаг?
+ N: и что дальше?
+ W: «what's your next move?» → не «каков твой следующий шаг?»
+ +1 Gonna need some more info\non the victim. | нужно больше информации\nо жертве.

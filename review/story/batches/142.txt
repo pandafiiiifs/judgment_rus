@@ -1,0 +1,329 @@
+## speech_list_judge_main_c13
+1 r627#6
+ E: Not on my own. The prosecutor's on my side, too.\nThis trial... is going to expose AD-9 for what it is.
+ R: не своими силами. прокурор тоже на моей стороне. \nэтот процесс... разоблачит ad-9 во всей красе.
+2 r629#4
+ E: I'll tell them you're innocent, too.
+ R: я скажу им, что ты тоже \n невиновен.
+3 r629#6
+ E: I'll prove that you're innocent, too.
+ R: я докажу, что ты тоже невиновен.
+4 r630#4
+ E: I gave up on that a long time ago...
+ R: я уже давно сдался...
+5 r630#6
+ E: I'd already... given up on that.
+ R: я уже... сдался.
+6 r631#4
+ E: I thought no one would hear me, no matter how loud\nI screamed. Thought I'd die branded a murderer.
+ R: я думал, что меня никто не услышит, как бы громко\nя ни кричал. думал, что умру заклеймённый убийцей.
+7 r631#6
+ E: I thought nobody would hear me, no matter how loud I screamed.\nI thought I'd die in here, branded a murderer.
+ R: я думал, что никто меня не услышит, как бы громко я ни кричал. \nя думал, что умру здесь, заклеймённый убийцей.
+8 r633#4
+ E: But if Fumiya-kun understands,\nmaybe there's still a chance.
+ R: но если фумия-кун понимает, \nвозможно, ещё есть шанс.
+9 r633#6
+ E: But... if Fumiya-kun believes in me,\nmaybe there's still hope.
+ R: но... если фумия-кун верит в меня, \nвозможно, ещё есть надежда.
+10 r634#4
+ E: If the guy who hated me most forgives me,\nmaybe everyone else will too.
+ R: если парень, который ненавидел меня больше всех, прощает меня, \nвозможно, все остальные тоже простят.
+11 r634#6
+ E: If someone who could hate me so much\nforgives me... Maybe everyone else can too.
+ R: если кто-то, кто мог так сильно меня ненавидеть, \nпрощает меня... может быть, и все остальные смогут.
+12 r635#4
+ E: I'll get you out of here...\nI promise.
+ R: я вытащу тебя отсюда... \nобещаю.
+13 r635#6
+ E: I'll get you out of here.\nNot much longer now.
+ R: я вытащу тебя отсюда. \nосталось недолго.
+14 r637
+ E: Welcome back, Yagami-san.
+ R: с возвращением, ягами-сан.
+15 r638#4
+ E: Hey man.
+ R: привет, приятель.
+16 r638#6
+ E: Sugiura...
+ R: сугиура...
+17 r639#4
+ E: How's the prep going\nfor Ayabe's trial?
+ R: как продвигается подготовка \nк суду над аябе?
+18 r639#6
+ E: Still prepping for Ayabe's trial?\nHow's that been going?
+ R: всё ещё готовишься к суду над аябе? \nкак успехи?
+19 r640#4
+ E: Not bad. I've gone everywhere\nI wanted to go, at least.
+ R: неплохо. я побывал везде, \nкуда хотел, по крайней мере.
+20 r640#6
+ E: Hm? Well, not bad. I've gone everywhere\nin Kamurocho I needed to go, at least.
+ R: хм? ну, неплохо. я побывал везде, \nгде нужно, в камуро-тё, по крайней мере.
+21 r641#4
+ E: So, you're ready to do this then?\nThere's no going back after this.
+ R: значит, ты готов к этому? \nпосле этого пути назад не будет.
+22 r641#6
+ E: So, you think you're ready now?
+ R: итак, ты думаешь, что готов?
+23 r642#4
+ E: Well when you put it like that...
+ R: ну, если ты так говоришь...
+24 r642#6
+ E: When you put it like that...
+ R: ну, если ты так ставишь вопрос...
+25 r643#4
+ E: So? You ready to get this rolling?
+ R: что? ты готов начать?
+26 r643#6
+ E: So, everything all ready?\nShould we head out?
+ R: итак, всё готово? \nможем выдвигаться?
+27 r644#4
+ E: Yeah.
+ R: да.
+28 r644#6
+ E: No, not yet.
+ R: нет, ещё нет.
+29 r645#4
+ E: Uh, give me a few.
+ R: э, подожди немного.
+30 r645#6
+ E: Not yet, sorry.
+ R: ещё нет, извини.
+31 r646#4
+ E: All right, I'll be here.
+ R: ладно, я буду здесь.
+32 r646#6
+ E: All right, just lemme know.
+ R: ладно, просто дай мне знать.
+33 r647#4
+ E: Yeah, I'm good to go.
+ R: да, я готов.
+34 r647#6
+ E: Yeah. I'm good.
+ R: да. я готов.
+35 r648#4
+ E: How do you feel, Yagami-san? Ready to take this\nto the end? There's no coming back.
+ R: как ты себя чувствуешь, ягами-сан? готов довести это \nдо конца? пути назад нет.
+36 r648#6
+ E: Yagami-san, you good? Have you done everything\nyou wanna do in Kamurocho?
+ R: ягами-сан, ты в порядке? ты сделал всё, \nчто хотел сделать в камуро-тё?
+37 r649
+ E: Gotcha.
+ R: понял.
+38 r650#4
+ E: By the way, uh... I just got a call from Hoshino-kun.\nSounded gloomy as hell.
+ R: кстати, э-э... мне только что звонил хосино-кун. \nон звучал чертовски мрачно.
+39 r650#6
+ E: Oh, by the way, Hoshino-kun just called,\nand he sounded kinda down...
+ R: о, кстати, хосино-кун только что звонил, \nи он звучал как-то подавленно...
+40 r651#4
+ E: Apparently he wants you to talk to Genda-sensei\nover at the office when you got a minute.
+ R: видимо, он хочет, чтобы ты поговорил с гендой-сенсеем \nв офисе, когда у тебя будет минутка.
+41 r651#6
+ E: Apparently, he wants you at Genda-sensei's office.\nSaid you and Genda-sensei need to talk.
+ R: видимо, он хочет, чтобы ты был в офисе генды-сенсея. \nсказал, что вам с гендой-сенсеем нужно поговорить.
+42 r652#4
+ E: Oh?
+ R: о?
+43 r652#6
+ E: Yeah?
+ R: да?
+44 r653
+ E: He didn't say what about, though.
+ R: правда, он не сказал, о чём.
+45 r654#4 [кальк]
+ E: Anyway, I'm just the messenger.\nCatch ya later.
+ R: в любом случае, я просто передаю сообщение. \nувидимся позже.
+46 r654#6
+ E: ...Anyways, there's your message.\nLater.
+ R: ...в общем, вот твоё сообщение. \nпозже.
+47 r655#4
+ E: Hoshino-kun said you should go talk\nto Genda-sensei at the office.
+ R: хосино-кун сказал, что тебе стоит поговорить \nс гендой-сенсеем в офисе.
+48 r655#6
+ E: Hoshino-kun said you should go talk to\nGenda-sensei at the office. Go drop by.
+ R: хосино-кун сказал, что тебе стоит поговорить \nс гендой-сенсеем в офисе. загляни к нему.
+49 r656
+ E: Yo.
+ R: йоу.
+50 r657#4
+ E: Hm? You get called in too?
+ R: хм? тебя тоже вызвали?
+51 r657#6
+ E: Huh? They call you too?
+ R: а? тебя тоже вызвали?
+52 r658#4
+ E: Yup. Just walked in.
+ R: ага. только что зашёл.
+53 r658#6
+ E: Yeah, just walked in.
+ R: да, только что зашёл.
+54 r659#4
+ E: Is Hoshino-kun not back yet?
+ R: хосино-кун ещё не вернулся?
+55 r659#6
+ E: Hoshino-kun's not back yet. Okay...
+ R: хосино-кун ещё не вернулся. ладно...
+56 r660#4
+ E: Not yet, no.\nIs something the matter?
+ R: ещё нет. \nчто-то случилось?
+57 r660#6
+ E: Right. Is something the matter?
+ R: верно. что-то случилось?
+58 r661
+ E: Nah, not really.
+ R: не-а, ничего особенного.
+59 r662
+ E: Over here, Yagami.
+ R: сюда, ягами.
+60 r663#4
+ E: Something you wanted\nto discuss, Genda-sensei?
+ R: что-то, что вы хотели \nобсудить, генда-сенсей?
+61 r663#6
+ E: Hey, Genda-sensei.\nThere's something you wanted to talk to me about?
+ R: эй, генда-сенсей. \nесть что-то, о чём вы хотели со мной поговорить?
+62 r664#4
+ E: No, not me. Him.
+ R: нет, не я. он.
+63 r664#6
+ E: Well... it's him, not me.
+ R: ну... это он, не я.
+64 r665
+ E: Prosecutor Izumida...
+ R: прокурор изумида...
+65 r666#4
+ E: They've got men monitoring every\nnook and cranny of your agency.
+ R: у них есть люди, следящие за каждым \nуголком твоего агентства.
+66 r666#6
+ E: They've got men monitoring your\nagency from top to bottom.
+ R: у них есть люди, следящие за твоим \nагентством сверху донизу.
+67 r667
+ E: I figured it'd be safer to talk here.
+ R: я подумал, что здесь будет безопаснее \n поговорить.
+68 r668
+ E: <color=ｍonologue>(If Izumida came all the way out to Genda's office\njust to talk, then that must mean...)</color>
+ R: <color=ｍonologue>(если изумида приехал в офис генды, \nчтобы поговорить, значит...)</color>
+69 r669
+ E: More bad news?
+ R: ещё плохие новости?
+70 r670#4
+ E: Is that how you treat a guest?\nAnd no, it's good news.
+ R: так ты обращаешься с гостем? \nи нет, это хорошие новости.
+71 r670#6
+ E: Must you be so high-strung?\nAnd no... it's good news.
+ R: обязательно ли быть таким напряжённым? \nи нет... это хорошие новости.
+72 r671
+ E4: Guess it can't be all bad.
+ E6: Guess it can't <font_kind=yakuza_italic>all</font_kind> be bad.
+ R: полагаю, не всё может быть плохо.
+73 r672#4
+ E: Ichinose will testify at the trial.
+ R: ичиносэ будет давать показания на суде.
+74 r672#6
+ E: ...Ichinose will testify at the trial.
+ R: ...ичиносэ будет давать показания на суде.
+75 r673
+ E: So you convinced him, huh?\nRun into any trouble?
+ R: значит, ты убедил его, а? \nстолкнулся с какими-нибудь проблемами?
+76 r674#4
+ E: No. It went fairly smoothly.
+ R: нет. всё прошло довольно гладко.
+77 r674#6
+ E: No. It all went smoothly.
+ R: нет. всё прошло гладко.
+78 r675#4
+ E: So you want me to explain AD-9?
+ R: так ты хочешь, чтобы я объяснил \n про ad-9?
+79 r675#6
+ E: I'd have to explain AD-9?\nNothing more?
+ R: мне придётся объяснять про ad-9? \nи ничего больше?
+80 r676
+ E: Yes, at the upcoming trial.
+ R: да, на предстоящем суде.
+81 r677#4
+ E: And by that you mean the one\nfor the murdered lawyer?
+ R: и под этим ты подразумеваешь тот, \nчто по делу об убитом адвокате?
+82 r677#6
+ E: The trial in question... being the one for\nthat Kamurocho lawyer's death?
+ R: судебный процесс... это тот, что по делу \nо смерти адвоката из камуро-тё?
+83 r678#4
+ E: That's right. Before his death, \nthat lawyer made a phone call to Dr. Shono.
+ R: верно. перед смертью \nэтот адвокат сделал телефонный звонок доктору сёно.
+84 r678#6
+ E: This lawyer, Shintani, made a call before his death.\nIt was apparently to Dr. Shono.
+ R: этот адвокат, синтани, сделал звонок перед смертью. \nочевидно, доктору сёно.
+85 r679#4
+ E: Of course, we have no reason to believe\nthat call had anything to do with the killing.
+ R: конечно, у нас нет причин полагать, \nчто звонок имел какое-либо отношение к убийству.
+86 r679#6
+ E: Of course, the call likely had nothing to do\nwith his death.
+ R: конечно, звонок, скорее всего, не имел никакого отношения \nк его смерти.
+87 r680#4
+ E: Dr. Shono and AD-9, involved in a murder?\nIt's quite far-fetched, if you ask me.
+ R: доктор сёно и ad-9 причастны к убийству? \nэто довольно надуманно, если ты спросишь меня.
+88 r680#6
+ E: After all, he died in Kamurocho. It's hard to imagine\nDr. Shono or AD-9 are involved.
+ R: в конце концов, он умер в камуро-тё. трудно представить, \nчто доктор сёно или ad-9 причастны к этому.
+89 r681
+ E: A preposterous notion.
+ R: нелепая мысль.
+90 r682
+ E: Indeed.
+ R: действительно.
+91 r683#4
+ E: However, that doesn't change the fact\nthat the call was made.
+ R: однако это не меняет того факта, \nчто звонок был сделан.
+92 r683#6
+ E: However... that doesn't change the fact\nthat the call was made.
+ R: однако... это не меняет того факта, \nчто звонок был сделан.
+93 r684
+ E: And so, we'll need to explain in court\njust why it can't be related.
+ R: и поэтому нам нужно будет объяснить в суде, \nпочему это не может быть связано.
+94 r685#4
+ E: Hm...
+ R: хм...
+95 r685#6
+ E: Ah, well...
+ R: а, ну...
+96 r686
+ E: Don't worry.
+ R: не беспокойся.
+97 r687#4
+ E: You won't need to say a word about the call itself.\nJust explain the situation.
+ R: тебе не нужно будет говорить ни слова о самом звонке. \nпросто объясни ситуацию.
+98 r687#6
+ E: You won't need to say a word about the call itself.\nJust explain AD-9, and a bit of its context.
+ R: тебе не нужно будет говорить ни слова о самом звонке. \nпросто объясни ad-9 и немного контекста.
+99 r688#4
+ E: AD-9 is a drug of global importance, and Dr. Shono\nand his team have put immense effort into its development.
+ R: ad-9 — препарат, имеющий мировое значение, и доктор сёно\nвместе со своей командой приложили огромные усилия для его разработки.
+100 r688#6
+ E: Dr. Shono and his team have spared no effort\ndeveloping this vital new drug.
+ R: доктор сёно и его команда не щадили сил\nпри разработке этого жизненно важного нового лекарства.
+101 r689#4
+ E: Once you've explained,\nI'm sure it will clear the air.
+ R: как только вы объясните, я уверен, недопонимание\nбудет устранено.
+102 r689#6
+ E: Once you've explained the particulars,\neveryone will understand, I'm sure.
+ R: как только вы объясните детали, я уверен, все всё\nпоймут.
+103 r690#4
+ E: Yes, I see. I'm not sure I can portray it accurately,\nthough. I'm not a scientist, after all.
+ R: да, понимаю. но я не уверен, что смогу точно всё передать. в конце концов,\nя не учёный.
+104 r690#6
+ E: Yes, I see. Though I'm not sure I can explain it all,\nas I'm no scientist...
+ R: да, понимаю. хотя я не уверен, что смогу всё это объяснить, ведь\nя не учёный...
+105 r691#4
+ E: If you would be more comfortable, we could always\ncall Dr. Shono to the stand.
+ R: если вам так будет удобнее, мы всегда можем\nвызвать доктора сёно в качестве свидетеля.
+106 r691#6
+ E: If it would make you more comfortable,\nwe can always call on Dr. Shono himself.
+ R: если вам так будет удобнее,\nмы всегда можем вызвать самого доктора сёно.
+107 r692#4
+ E: But his language may in fact be too complicated.\nI'm not sure our jurors would understand.
+ R: но, возможно, его речь будет слишком сложной.\nне думаю, что присяжные всё поймут.
+108 r692#6
+ E: Just... his language may in fact be <font_kind=yakuza_italic>too</font_kind> complicated.\nI'm not sure our jurors would understand.
+ R: просто... возможно, его речь будет слишком сложной.\nне думаю, что присяжные всё поймут.
+109 r693
+ E: If possible, I'd prefer it were you\nup there, Ichinose-san.
+ R: если это возможно, я бы предпочёл, чтобы там\nбыли вы, итиносэ-сан.

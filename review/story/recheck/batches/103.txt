@@ -1,0 +1,162 @@
+## speech_list_judge_main_c08
+1 r219#6 [калька; калька]
+ -1 I'm trying to keep this on the down-low here...\nbut I'm looking for bugs. | я пытаюсь держать это в секрете...\nно мне нужны жучки.
+ E: Tsukumo... Think you can\nhelp me with that?
+ O: цукумо... думаешь, ты можешь\nмне с этим помочь?
+ N: цукумо... сможешь\nмне с этим помочь?
+ W: то же
+ +1 Hehe, you know who you're talking to, right?\nOf course I can! | хе-хе, вы же знаете, с кем говорите?\nконечно, могу!
+2 r220#4 [грамматика; ты/вы, род, склонение]
+ -1 Think you can help me with that? | сможешь мне\nс этим помочь?
+ E: Hehe, you know who you're talking to,\nright? Of course I can!
+ O: хе-хе, ты знаешь, с кем разговариваешь,\nправда? конечно, могу!
+ N: хе-хе, вы же знаете, с кем говорите?\nконечно, могу!
+ W: цукумо обращается к ягами на «вы»; «правда?» — калька
+ +1 Thought so. | так и думал.
+3 r222#4 [калька; калька]
+ -1 Thought so. | так и думал.
+ E: Well, anytime works for me as long\nas I've got the parts.
+ O: ну, мне подходит любое время, пока\nу меня есть детали.
+ N: были бы детали, а начать\nя могу когда угодно.
+ W: «anytime works for me as long as» → не «мне подходит любое время, пока»
+ +1 You're gonna make them by hand? | ты что, сам их соберёшь?
+4 r222#6 [грамматика; ты/вы, род, склонение]
+ -1 Thought so. | так и думал.
+ E: Long as you've got the parts,\nI can start working anytime.
+ O: если у тебя есть детали,\nя могу начать работать в любое время.
+ N: были бы детали,\nа начать я могу когда угодно.
+ W: это говорит цукумо: детали нужны ему, а не «у тебя»
+ +1 You're gonna... make them by hand? | ты... сам их соберёшь?
+5 r223#4 [калька; калька]
+ -1 Well, anytime works for me as long\nas I've got the parts. | были бы детали, а начать\nя могу когда угодно.
+ E: You're gonna make them by hand?
+ O: ты собираешься сделать их вручную?
+ N: ты что, сам их соберёшь?
+ W: «make them by hand» → не «сделать их вручную»
+ +1 Won't find a safer pair of hands than literally\nmy pair of hands. Plus you get a friend discount! | надёжнее моих рук вам\nне найти. плюс скидка для друга!
+6 r223#6 [калька; калька]
+ -1 Long as you've got the parts,\nI can start working anytime. | были бы детали,\nа начать я могу когда угодно.
+ E: You're gonna... make them by hand?
+ O: ты собираешься... сделать их вручную?
+ N: ты... сам их соберёшь?
+ W: то же
+ +1 Tsukumo-guaranteed! They're the best in town,\nand I'd know. Plus, you get a friend discount! | гарантия цукумо! они лучшие в городе,\nуж я-то знаю. плюс скидка для друга!
+7 r224#4 [калька; калька]
+ -1 You're gonna make them by hand? | ты что, сам их соберёшь?
+ E: Won't find a safer pair of hands than literally\nmy pair of hands. Plus you get a friend discount!
+ O: не найдешь пары рук надежнее, чем буквально\nмои руки. плюс скидка для друга!
+ N: надёжнее моих рук вам\nне найти. плюс скидка для друга!
+ W: «than literally my pair of hands» — дословно; цукумо на «вы»
+ +1 If you say so. Anyway, what do you need?\nI'll run to a department store and pick 'em up. | ну, как скажешь. так что тебе нужно?\nя сбегаю в универмаг и куплю.
+8 r224#6 [калька; калька]
+ -1 You're gonna... make them by hand? | ты... сам их соберёшь?
+ E: Tsukumo-guaranteed! They're the best in town,\nand I'd know. Plus, you get a friend discount!
+ O: цукумо-гарантия! они лучшие в городе,\nи я знаю это. плюс скидка для друга!
+ N: гарантия цукумо! они лучшие в городе,\nуж я-то знаю. плюс скидка для друга!
+ W: «and I'd know» → не «и я знаю это»
+ +1 Okay, if you say so. So what parts do you need?\nI'll make a supply run. | ладно, как скажешь. так какие детали тебе нужны?\nя за ними схожу.
+9 r225#4 [калька; калька]
+ -1 Won't find a safer pair of hands than literally\nmy pair of hands. Plus you get a friend discount! | надёжнее моих рук вам\nне найти. плюс скидка для друга!
+ E: If you say so. Anyway, what do you need?\nI'll run to a department store and pick 'em up.
+ O: если ты так говоришь. в любом случае, что тебе нужно?\nя сбегаю в универмаг и куплю.
+ N: ну, как скажешь. так что тебе нужно?\nя сбегаю в универмаг и куплю.
+ W: «if you say so. anyway» → не «если ты так говоришь. в любом случае»
+ +1 Hehe, no need! Here's a riddle: "You can get me from here,\nbut I am not here. What am I?" | хе-хе, не нужно! вот загадка: "ты можешь получить меня отсюда,\nно меня здесь нет. что я?"
+10 r225#6 [калька; калька]
+ -1 Tsukumo-guaranteed! They're the best in town,\nand I'd know. Plus, you get a friend discount! | гарантия цукумо! они лучшие в городе,\nуж я-то знаю. плюс скидка для друга!
+ E: Okay, if you say so. So what parts do you need?\nI'll make a supply run.
+ O: ладно, если ты так говоришь. так какие детали тебе нужны?\nя схожу за припасами.
+ N: ладно, как скажешь. так какие детали тебе нужны?\nя за ними схожу.
+ W: то же; «supply run» → не «схожу за припасами»
+ +1 Hehe, it's not like you've gotta go out of your way!\n"You can get me from here, but I am not here. What am I?" | хе-хе, тебе не нужно никуда идти!\n"ты можешь получить меня отсюда, но меня здесь нет. что я?"
+11 r228#6 [калька; калька]
+ -1 ...What. | ...что.
+ E: Online shopping! With rush shipping, we can get parts\nin no time! I'll just need some cash, Yagami-shi.
+ O: онлайн-шопинг! с экспресс-доставкой мы можем получить детали\nв мгновение ока! мне просто нужны деньги, ягами-ши.
+ N: онлайн-шопинг! с экспресс-доставкой детали\nпридут мигом! только дайте мне денег, ягами-ши.
+ W: «I'll just need some cash» → не «мне просто нужны деньги»
+ +1 How much? | сколько?
+12 r232#4 [смысл; смысл]
+ -1 That's with your friend discount? | это со скидкой для друга?
+ E: Hehe, yes sir! I'm taking a loss\non it for you, Yagami-shi.
+ O: хе-хе, да, сэр! я делаю вам скидку,\nягами-сан.
+ N: хе-хе, так точно! я ради вас работаю\nсебе в убыток, ягами-ши.
+ W: «taking a loss» — в убыток, а не «делаю скидку»; «ягами-ши», как везде у цукумо
+ +1 ...All right. | ...хорошо.
+13 r232#6 [смысл; смысл]
+ -1 That's <font_kind=yakuza_italic>with</font_kind> your friend discount? | это со скидкой для друга?
+ E: Hehe, of course!\nI'm taking a loss on it for you.
+ O: хе-хе, конечно!\nя делаю вам скидку.
+ N: хе-хе, конечно!\nя ради вас работаю себе в убыток.
+ W: то же
+ +1 ...Yeah, all right. | ...да, хорошо.
+14 r238#4 [грамматика; ты/вы, род, склонение]
+ -1 But these bugs are gonna be the best of the best, I promise!\nYou won't believe your eyes. Or I guess your ears, hehe! | но эти жучки будут лучшими из лучших, обещаю!\nвы не поверите своим глазам. или, наверное, ушам, хе-хе!
+ E: All right, all right.\nI'll get you your money.
+ O: ладно, ладно.\nя принесу вам ваши деньги.
+ N: ладно, ладно.\nбудут тебе деньги.
+ W: ягами говорит цукумо «ты»; «принесу вам ваши деньги» — калька
+ +1 I'll be waiting!\nJust let me know whenever you're ready! | буду ждать!\nпросто дайте мне знать, когда будете готовы!
+15 r243#4 [калька; калька]
+ -1 It's gonna take a while,\nbut I'll let you know when I'm done. | это займет некоторое время,\nно я дам вам знать, когда закончу.
+ E: Sounds good.
+ O: звучит неплохо.
+ N: договорились.
+ W: «sounds good» → не «звучит неплохо»
+ +1 Actually, hold on.\nDon't know if I have the cash to spare. | вообще-то, погоди.\nне знаю, найдутся ли у меня лишние деньги.
+16 r243#6 [калька; калька]
+ -1 Now, it's gonna take a while,\nbut I'll call you as soon as I'm done. | это займет некоторое время,\nно я позвоню вам, как только закончу.
+ E: Sure. Sounds good.
+ O: конечно. звучит неплохо.
+ N: да. договорились.
+ W: то же
+ +1 Actually, hold on.\nNot sure I can spare it. | вообще-то, погоди.\nне уверен, что могу себе это позволить.
+17 r244#4 [грамматика; ты/вы, род, склонение]
+ -1 Sounds good. | договорились.
+ E: Actually, hold on.\nDon't know if I have the cash to spare.
+ O: вообще-то, подождите.\nне знаю, есть ли у меня лишние деньги.
+ N: вообще-то, погоди.\nне знаю, найдутся ли у меня лишние деньги.
+ W: ягами говорит цукумо «ты»
+ +1 Hello? | алло?
+18 r247#4 [смысл; смысл]
+ -1 Hehe, the long-awaited time has come!\nYour order is ready! | хе-хе, долгожданный час настал!\nваш заказ готов!
+ E: Long!? Felt like you did that\npretty fast, actually!
+ O: долго!? по ощущениям ты сделал это\nдовольно быстро!
+ N: долгожданный!? по-моему, ты\nуправился довольно быстро!
+ W: «Long!?» — ответ на «долгожданный», а не «долго»
+ +1 I'll be waiting in the usual spot.\nMind coming over? | я буду ждать в обычном месте.\nне могли бы вы зайти?
+19 r250#4 [единообразие; единообразие]
+ -1 Not at all.\nSee you in a bit. | конечно.\nскоро увидимся.
+ E: Hmm? You got here fast, Yagami-shi.
+ O: хм? вы быстро добрались, ягами-сан.
+ N: хм? вы быстро добрались, ягами-ши.
+ W: цукумо говорит «ягами-ши»
+ +1 Says the guy who makes\nbugs in ten minutes. | кто бы говорил — ты собираешь\nжучки за десять минут.
+20 r250#6 [единообразие; единообразие]
+ -1 Works for me. See you soon. | без проблем. скоро увидимся.
+ E: Hmm? Yagami-shi,\nyou got here fast.
+ O: хм? ягами-сан,\nвы быстро добрались.
+ N: хм? ягами-ши,\nвы быстро добрались.
+ W: то же
+ +1 Says the guy who makes bugs\nin ten minutes. | кто бы говорил — ты собираешь жучки\nза десять минут.
+21 r251#4 [калька; калька]
+ -1 Hmm? You got here fast, Yagami-shi. | хм? вы быстро добрались, ягами-ши.
+ E: Says the guy who makes\nbugs in ten minutes.
+ O: говорит парень, который делает\nжучков за десять минут.
+ N: кто бы говорил — ты собираешь\nжучки за десять минут.
+ W: «says the guy who» → не «говорит парень, который»; «жучков» — неверный падеж
+ +1 Hehe, well I can't refuse a compliment!\nHere you go. | хе-хе, ну я не могу отказаться от комплимента!\nвот, держите.
+22 r251#6 [калька; калька]
+ -1 Hmm? Yagami-shi,\nyou got here fast. | хм? ягами-ши,\nвы быстро добрались.
+ E: Says the guy who makes bugs\nin ten minutes.
+ O: говорит парень, который делает жучков\nза десять минут.
+ N: кто бы говорил — ты собираешь жучки\nза десять минут.
+ W: то же
+ +1 Hehe! Who am I to refuse a compliment?\nNow, here you go. | хе-хе! кто я такой, чтобы отказываться от комплимента?\nвот, держите.
+23 r254#4 [калька; калька]
+ -1 They're designed to blend into a power outlet,\nso just plug it in. Oh, and the signal range is 100 meters. | они замаскированы под розетку,\nпросто вставьте их. да, радиус действия — 100 метров.
+ E: It'll even go through metal plates or other obstacles,\nmeaning you can listen from, say... the roof of a building?
+ O: они даже пройдут через металлические пластины или другие препятствия,\nа это значит, что вы можете слушать, скажем... с крыши здания?
+ N: сигнал проходит даже сквозь металл и другие преграды,\nтак что слушать можно, скажем... с крыши здания?
+ W: «они даже пройдут через» — речь о сигнале; строка была слишком длинной
+ +1 That's perfect.\nI think this is gonna work. | это идеально.\nдумаю, это сработает.

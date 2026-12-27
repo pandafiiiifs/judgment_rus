@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.par
+*.zip
+lib04/
+backup/
+data/
+out/
+build*/
+Mini*/
+Poker*/
+Fonts*/
+refs05/
+.env

@@ -1,0 +1,293 @@
+## speech_list_judge_main_c05
+1 r737#4
+ E: Yes. He's a very dedicated doctor,\nso the nurses have a lot of faith in him.
+ R: да. он очень преданный врач,\nпоэтому медсестры очень ему доверяют.
+2 r737#6
+ E: Yes. The nurses at the ADDC say\nhe's a reliable, diligent worker.
+ R: да. медсестры в addc говорят,\nчто он надежный, прилежный работник.
+3 r738#4
+ E: But something felt off when I heard\nwhat he had to say about the incident.
+ R: но что-то показалось странным, когда я услышал,\nчто он рассказал об инциденте.
+4 r738#6
+ E: But when I listened to his testimony,\nsomething about it didn't feel right.
+ R: но когда я выслушал его показания,\nчто-то в них показалось мне не так.
+5 r739
+ E: And what's that?
+ R: и что же это?
+6 r740#4
+ E: I guess I'm just skeptical as to whether\nor not he actually saw Waku-san.
+ R: мне кажется, я просто сомневаюсь,\nвидел ли он на самом деле ваку-сана.
+7 r740#6
+ E: I'm not sure he really saw Waku-san.\nSomething doesn't make sense.
+ R: я не уверен, что он действительно видел ваку-сана.\nчто-то не сходится.
+8 r741#4
+ E: I don't think he's intentionally deceiving us...\nBut he may be mistaken somehow.
+ R: я не думаю, что он намеренно обманывает нас...\nно он может каким-то образом ошибаться.
+9 r741#6
+ E: I don't think he's intentionally deceiving us, but...\nhe may be mistaken somehow.
+ R: я не думаю, что он намеренно обманывает нас, но...\nон может каким-то образом ошибаться.
+10 r742#4
+ E: And if I had to guess,\nI'd say the other nurses feel the same.
+ R: если бы мне пришлось гадать,\nя бы сказал, что другие медсестры чувствуют то же самое.
+11 r742#6
+ E: And if I had to guess,\nI'd say the other nurses agree with me.
+ R: если бы мне пришлось гадать,\nя бы сказал, что другие медсестры согласны со мной.
+12 r743#4
+ E: Still, why hasn't anyone mentioned\nthis until now?
+ R: и все же, почему никто не упоминал об этом\nдо сих пор?
+13 r743#6
+ E: Nobody mentioned any of this before.
+ R: никто не упоминал об этом раньше.
+14 r744#4
+ E: How could we? Nurses talking about\na doctor behind his back?
+ R: как мы могли? медсестры обсуждают\nдоктора за его спиной?
+15 r744#6
+ E: Doesn't it feel like talking behind\na doctor's back?
+ R: разве это не похоже на обсуждение \n доктора за его спиной?
+16 r745#4
+ E: That's not something a nurse could do without consequences.\nAnd if it came to a courtroom testimony...
+ R: медсестра не может сделать это без последствий.\nа если дело дойдет до судебных показаний...
+17 r745#6
+ E: For a nurse especially, that's a scary prospect.\nAnd if it came to a courtroom testimony...
+ R: для медсестры это особенно пугающая перспектива.\nа если дело дойдет до судебных показаний...
+18 r746#4
+ E: None of you would testify?
+ R: никто из вас не будет свидетельствовать?
+19 r746#6
+ E: You wouldn't testify, Terasawa-san?
+ R: вы не будете свидетельствовать, терасава-сан?
+20 r747#4
+ E: Maybe the other nurses wouldn't, but I would.\nI never really fit in over there anyway. Besides...
+ R: возможно, другие медсестры не стали бы, но я бы.\nя все равно никогда по-настоящему не вписывалась туда. кроме того...
+21 r747#6
+ E: ...I could. I never really fit in there\nanyway. Besides...
+ R: ...я бы стала. я все равно никогда по-настоящему не вписывалась туда.\nкроме того...
+22 r748#4
+ E: Yeah?
+ R: да?
+23 r748#6
+ E: Hm?
+ R: хм?
+24 r749
+ E: I think Okubo-san is innocent.
+ R: я думаю, окубо-сан невиновен.
+25 r750#4
+ E: Oh really? Sounds like I've\nfinally got an ally on my team.
+ R: правда? похоже, у меня наконец-то\nпоявился союзник в моей команде.
+26 r750#6
+ E: Oh yeah? Nice.\nGuess we're on the same team, then.
+ R: правда? отлично.\nполагаю, мы в одной команде.
+27 r752
+ E: I'm currently employed as a researcher\nat the Advanced Drug Development Center.
+ R: в настоящее время я работаю исследователем\nв центре разработки передовых лекарств.
+28 r753#4
+ E: Part of our research consists of clinical tests\nwe perform on patients in the general ward of the center.
+ R: часть наших исследований состоит из клинических испытаний,\nкоторые мы проводим на пациентах в общем отделении центра.
+29 r753#6
+ E: Part of the ADDC's research consists of clinical tests\nwe perform on patients in the general ward.
+ R: часть исследований црпл состоит из клинических испытаний,\nкоторые мы проводим на пациентах в общем отделении.
+30 r754#4
+ E: On the day of the crime, I was making\nmy usual rounds through the ward.
+ R: в день преступления я совершал\nсвой обычный обход по отделению.
+31 r754#6
+ E: So, on the day of the crime,\nI was making my usual rounds through the ward.
+ R: итак, в день преступления\nя совершал свой обычный обход по отделению.
+32 r755
+ E: And what time was that?
+ R: и в какое это было время?
+33 r756
+ E: Around 7:50.
+ R: около 7:50.
+34 r757
+ E: You're sure?
+ R: вы уверены?
+35 r758#4
+ E: Yes. The patients eat breakfast\nat precisely 8 o' clock.
+ R: да. пациенты завтракают\nровно в 8 часов.
+36 r758#6
+ E: Yes, the patients eat breakfast\nat precisely 8 o'clock.
+ R: да, пациенты завтракают\nровно в 8 часов.
+37 r759#4
+ E: I always head to the break room\nmyself right around then, too.
+ R: я тоже всегда направляюсь в комнату отдыха\nпримерно в это время.
+38 r759#6
+ E: It's not an unusual occurrence... I always head to the floor's\nday room myself right around then, too.
+ R: это не необычное явление... я тоже всегда направляюсь в дневную комнату этажа\nпримерно в это время.
+39 r760#4
+ E: This break room, to be precise?
+ R: эта комната отдыха, если быть точным?
+40 r760#6
+ E: The "day room" being this one?
+ R: "дневная комната" - это эта?
+41 r761#4
+ E: That's correct. Our more mobile patients walk there\nfor breakfast instead of eating in their own rooms.
+ R: верно. наши более подвижные пациенты идут туда\nна завтрак, вместо того, чтобы есть в своих палатах.
+42 r761#6
+ E: That's correct. Our more mobile patients walk there for breakfast\ninstead of eating in their own rooms.
+ R: верно. наши более подвижные пациенты идут туда на завтрак,\nвместо того, чтобы есть в своих палатах.
+43 r762#4
+ E: Then while the nurses help the patients eat, I ask about\nhow they feel and how the medicine is treating them.
+ R: затем, пока медсестры помогают пациентам есть, я спрашиваю,\nкак они себя чувствуют и как действует лекарство.
+44 r762#6
+ E: Then while the nurses help the patients eat,\nI ask about how they feel and how the medicine is treating them.
+ R: затем, пока медсестры помогают пациентам есть,\nя спрашиваю, как они себя чувствуют и как действует лекарство.
+45 r763#4
+ E: And on the day of Waku-san's disappearance,\nyou passed by his room before going to the break room?
+ R: и в день исчезновения ваку-сана\nвы проходили мимо его палаты, прежде чем пойти в комнату отдыха?
+46 r763#6 [смесь]
+ E: And on the day of Waku-san's disappearance, Shono-san,\nyou passed by his room before going to the break room?
+ R: и в день исчезновения ваку-сана, шoно-сан,\nвы проходили мимо его палаты, прежде чем пойти в комнату отдыха?
+47 r764
+ E: Yes.
+ R: да.
+48 r765#4
+ E: And in that room,\nyou saw Waku-san lying on the bed.
+ R: и в этой палате\nвы видели ваку-сана, лежащего на кровати.
+49 r765#6
+ E: And in that room, you saw Waku-san\nlying on the bed.
+ R: и в этой палате вы видели ваку-сана,\nлежащего на кровати.
+50 r766
+ E: Yes.
+ R: да.
+51 r767#4
+ E: Can you describe the situation\nto us as you remember it?
+ R: не могли бы вы описать ситуацию\nнам так, как вы ее помните?
+52 r767#6
+ E: Can you describe the situation to us\nas you remember it?
+ R: не могли бы вы описать ситуацию нам\nтак, как вы ее помните?
+53 r768#4
+ E: The door has a window, so you can see\ninto the room from the hallway.
+ R: на двери есть окно, так что вы можете видеть\nв палату из коридора.
+54 r768#6
+ E: There's a window on the hospital room's doors,\nso you can see inside from the hallway.
+ R: на дверях больничной палаты есть окно,\nтак что вы можете видеть внутри из коридора.
+55 r769#4
+ E: And this is the room\nyou're referring to, yes?
+ R: и это та самая палата,\nо которой вы говорите, верно?
+56 r769#6
+ E: And this is the room you're referring to?
+ R: и это та самая палата, о \n которой вы говорите?
+57 r770#4
+ E: That's correct.
+ R: верно.
+58 r770#6
+ E: It is.
+ R: именно.
+59 r771#4
+ E: From where I was standing in the hallway,\nI could see Waku-san lying in bed.
+ R: находясь в коридоре,\nя мог видеть ваку-сана, лежащего в кровати.
+60 r771#6
+ E: From the hallway,\nI could see Waku-san in his room.
+ R: из коридора\nя мог видеть ваку-сана в его палате.
+61 r772#4
+ E: He was asleep, with a blanket\ncovering most of his body.
+ R: он спал, укрывшись одеялом\nпочти полностью.
+62 r772#6
+ E: Waku-san had a blanket over himself.\nHe was asleep in his bed.
+ R: ваку-сан укрылся одеялом.\nон спал в своей кровати.
+63 r773
+ E: And what time was that?
+ R: и в какое это было время?
+64 r774
+ E: Around 7:50.
+ R: около 7:50.
+65 r776
+ E: No further questions.
+ R: вопросов больше нет.
+66 r777#4
+ E: Yagami-sensei.\nWhy did you call her to the stand?
+ R: ягами-сенсей.\nзачем вы вызвали ее на место для дачи показаний?
+67 r777#6
+ E: Yagami-sensei... What's she doing here?\nWhy did you call her to the stand?
+ R: ягами-сенсей... что она здесь делает?\nзачем вы вызвали ее на место для дачи показаний?
+68 r778
+ E: She actually asked to testify.\nIs that a problem?
+ R: на самом деле она сама попросила дать показания.\nэто проблема?
+69 r779#4
+ E: Not really, no.
+ R: не совсем, нет.
+70 r779#6
+ E: No, not really.
+ R: нет, не совсем.
+71 r780
+ E: <color=ｍonologue>(Here's my chance for a comeback!)</color>
+ R: <color=ｍonologue>(вот мой шанс вернуться в игру!)</color>
+72 r781#4 [смесь]
+ E: Terasawa-san. You were present for Shono-san's\ntestimony just now, yes?
+ R: терасава-сан. вы присутствовали при даче показаний шoно-саном\nтолько сейчас, верно?
+73 r781#6 [смесь]
+ E: Terasawa-san. You were present for\nShono-san's testimony just now, yes?
+ R: терасава-сан. вы присутствовали при даче показаний\nшoно-саном только сейчас, верно?
+74 r782
+ E: Yes.
+ R: да.
+75 r783#4
+ E: And what is your opinion\non that testimony?
+ R: и каково ваше мнение\nоб этих показаниях?
+76 r783#6
+ E: And what is your opinion on that testimony?
+ R: и каково ваше мнение об этих \n показаниях?
+77 r784
+ E: For a scientist,\nI felt his wording was rather imprecise.
+ R: для ученого\nя посчитала его формулировки довольно неточными.
+78 r785
+ E: And as a medical professional,\nI felt his actions were negligent.
+ R: а как медицинский работник\nя посчитала его действия небрежными.
+79 r787#4
+ E: Could I ask you to be\na little more specific?
+ R: могу ли я попросить вас быть\nнемного конкретнее?
+80 r787#6
+ E: Could I ask you to be more specific?
+ R: могу ли я попросить вас быть \n немного конкретнее?
+81 r788#4 [смесь]
+ E: Our witness, Shono-san, claims he saw Waku-san\nsleeping in his bed during his morning rounds.
+ R: наш свидетель, шoно-сан, утверждает, что видел ваку-сана\nспящим в своей кровати во время утреннего обхода.
+82 r788#6 [смесь]
+ E: According to Shono-san, he saw Waku-san\nsleeping under a blanket in his bed.
+ R: согласно показаниям шoно-сана, он видел ваку-сана\nспящим под одеялом в своей кровати.
+83 r789#4
+ E: However, there's no way he could have known\nthat just by looking in from the hallway.
+ R: однако он никак не мог знать\nэтого, просто заглянув из коридора.
+84 r789#6
+ E: However... there's no way he could have known that\njust by looking in from the hallway.
+ R: однако... он никак не мог знать этого,\nпросто заглянув из коридора.
+85 r790#4
+ E: And why do you say that, Terasawa-san?
+ R: и почему вы так говорите, терасава-сан?
+86 r790#6
+ E: Can you explain why?
+ R: можете объяснить, почему?
+87 r791#6
+ E: The head of the bed is obstructed\nby the large cabinet in the room.
+ R: изголовье кровати закрыто\nбольшим шкафом в комнате.
+88 r792#6
+ E: You wouldn't know if the patient was asleep\nunless you walked into the room yourself.
+ R: вы не узнаете, спит ли пациент,\nесли не зайдете в палату сами.
+89 r793
+ E4: I have evidence supporting\nTerasawa-san's testimony.
+ E6: I have supporting evidence for\nTerasawa-san's testimony.
+ R: у меня есть доказательства, подтверждающие\nпоказания терасавы-сан.
+90 r794 [смесь]
+ E: <color=ｍonologue>(Shono shouldn't have been able to see Waku.\nI have evidence to prove that.)</color>
+ R: <color=ｍonologue>(шoно не мог видеть ваку.\nу меня есть доказательства, чтобы это подтвердить.)</color>
+91 r795#4
+ E: Take a look at this if you would.
+ R: взгляните на это, пожалуйста.
+92 r795#6
+ E: Please look at this.
+ R: пожалуйста, взгляните на это.
+93 r796
+ E: And this is...?
+ R: и это...?
+94 r797#4
+ E: Ah, well it's an important piece of evidence, but the truly\nvital part is what I'm going to show you next.
+ R: ах, ну, это важная улика, но по-настоящему\nважная часть - это то, что я вам сейчас покажу.
+95 r797#6
+ E: ...Well, it's an important piece of evidence,\nbut the vital part is what I'm going to show you next.
+ R: ...ну, это важная улика,\nно по-настоящему важная часть - это то, что я вам сейчас покажу.
+96 r798
+ E: Please look at this.
+ R: пожалуйста, взгляните на это.
+97 r799#4
+ E: It's a photograph of the victim's room,\nas viewed from the hallway.
+ R: это фотография палаты жертвы,\nвид из коридора.

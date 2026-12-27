@@ -1,0 +1,351 @@
+## speech_list_judge_main_c01
+1 r684#6
+ E: Well... He said Kume reminded him of an old friend.\nClaimed they needed to have a chat, alone.
+ R: ну... он сказал, что кумэ напомнил ему старого друга.\n заявил, что им нужно поговорить наедине.
+2 r685#4
+ E: At least, that's how he worded it.
+ R: по крайней мере, так он это \n сформулировал.
+3 r685#6
+ E: That's how he worded it.
+ R: так он это сформулировал.
+4 r686#4
+ E: And that didn't seem weird to anyone?
+ R: и это никому не показалось странным?
+5 r686#6
+ E: And that didn't seem weird\nto anyone?
+ R: и это никому не показалось странным\n?
+6 r687
+ E4: Oh the Matsugane boys had\nplenty to say about it.
+ E6: Oh, the Matsugane boys had\nplenty to say about it.
+ R: о, у парней мацуганэ было\n что сказать по этому поводу.
+7 r688#4
+ E: But if the boss tells you to leave,\nyou get the heck out.
+ R: но если босс говорит тебе уйти,\n ты, блин, уходишь.
+8 r688#6
+ E: But if the boss tells you to leave,\nyou fucking leave.
+ R: но если босс говорит тебе уйти,\n ты, мать твою, уходишь.
+9 r689#4
+ E: No clue what went down\nin the club after that.
+ R: понятия не имею, что происходило\n в клубе после этого.
+10 r689#6
+ E: And after that?\nI don't know what went down.
+ R: а что было после этого?\n понятия не имею.
+11 r690#4
+ E: Tell me about the camera out back.\nThe broken one.
+ R: расскажи мне о камере снаружи.\n о сломанной.
+12 r690#6
+ E: Tell me about the camera out back.\nIt's broken, right?
+ R: расскажи мне о камере снаружи.\n она ведь сломана, верно?
+13 r691#4
+ E: Oh, that?
+ R: а, об этой?
+14 r691#6
+ E: Hm? Sure.
+ R: хм? конечно.
+15 r692#4
+ E: How long's it been like that?
+ R: как давно она такая?
+16 r692#6
+ E: For how long?
+ R: как давно?
+17 r693#4
+ E: For about a month. Some drunk asshole\nchucked a rock, cracked it right open.
+ R: около месяца. какой-то пьяный ублюдок\n швырнул камень, разбил её вдребезги.
+18 r693#6
+ E: A month or so. Some drunk asshole\nchucked a rock at it.
+ R: месяц или около того. какой-то пьяный ублюдок\n швырнул в неё камень.
+19 r694#4
+ E: It was just for show, though.\nNever actually worked in the first place.
+ R: но она была просто для вида.\n никогда на самом деле не работала.
+20 r694#6
+ E: Though it never actually worked\nin the first place.
+ R: хотя на самом деле она никогда\n и не работала.
+21 r695#4
+ E: Not much use to me then...
+ R: тогда от неё мало толку...
+22 r695#6
+ E: Huh, all right then.
+ R: хм, ну ладно.
+23 r696#4
+ E: Did you just sit and watch while\nthe Matsugane tore into Kume?
+ R: ты просто сидел и смотрел, пока\n мацуганэ избивали кумэ?
+24 r696#6
+ E: While they were beating Kume,\nwhat were you doing?
+ R: пока они избивали кумэ,\n что ты делал?
+25 r697#4
+ E: Whaddya mean?\nWhat else could I have done?
+ R: что ты имеешь в виду?\n а что ещё я мог сделать?
+26 r697#6
+ E: Whaddya mean?\nWhat could I have done?
+ R: что ты имеешь в виду?\n а что я мог сделать?
+27 r698#4
+ E: Called the cops on them, for one.\nNot like they're especially good for business.
+ R: например, вызвать на них копов.\n не похоже, чтобы они были особенно полезны для бизнеса.
+28 r698#6
+ E: You could probably have called the cops\non them, for one.
+ R: например, ты мог бы вызвать на \n них копов.
+29 r699#4
+ E: Nor is a dead body in your club.
+ R: да и мёртвое тело в твоём \n клубе тоже не особо полезно.
+30 r699#6
+ E: A death in the club can't be\ngood for business.
+ R: смерть в клубе не может быть\nхороша для бизнеса.
+31 r700#4
+ E: Come on, they'd have killed me if I did that.
+ R: да ладно, они бы меня убили, \n если бы я так поступил.
+32 r700#6
+ E: The cops? You're kidding.\nThe family would kill me.
+ R: копы? ты шутишь.\nсемья бы меня убила.
+33 r701#4
+ E: And frankly, it didn't look like\nthey were hurting him too bad.
+ R: и, честно говоря, не похоже, что\nони причиняли ему сильную боль.
+34 r701#6
+ E: Besides, I didn't think they'd kill him.\nThey weren't hurting him that bad.
+ R: к тому же, я не думал, что они убьют его.\nони не так уж сильно его били.
+35 r702#4
+ E: If anything they were going easy on him.
+ R: если уж на то пошло, они \n с ним довольно мягко обращались.
+36 r702#6
+ E: Kinda going easy on him, really.
+ R: в каком-то смысле, довольно мягко с \n ним обращались.
+37 r703
+ E4: Meaning what?
+ E6: How's that?
+ R: в смысле?
+38 r704#4
+ E: Like, just smacking him around a bit.\nNothing too serious.
+ R: типа, просто немного поколачивали.\nничего серьезного.
+39 r704#6
+ E: Just smacking him around a bit.\nNothing too serious.
+ R: просто немного поколачивали.\nничего серьезного.
+40 r705#4
+ E: Once in a while they'd hit him a little harder.\nTo make him bleed I guess.
+ R: время от времени они били его немного сильнее.\nнаверное, чтобы кровь пошла.
+41 r705#6
+ E: Once in a while they'd draw some blood...\nBut still, not too bad.
+ R: время от времени у него шла кровь...\nно всё равно, не так уж сильно.
+42 r706#4
+ E: The cops came by after the incident, right?
+ R: копы приезжали после инцидента, верно?
+43 r706#6
+ E: The cops came by\nafter the incident, right?
+ R: копы приезжали\nпосле инцидента, верно?
+44 r707#4
+ E: A detective, yeah. Guy named Kuroiwa,\napparently with Organized Crime.
+ R: детектив, ага. парень по имени куроива,\nкажется, из отдела по борьбе с организованной преступностью.
+45 r707#6
+ E: Yeah, a detective.\nSaid his name was Kuroiwa.
+ R: да, детектив.\nсказал, что его зовут куроива.
+46 r708
+ E: What did you tell him?
+ R: что ты ему сказал?
+47 r709#4
+ E: Not a whole lot.\nSame stuff I told you.
+ R: немного.\nто же самое, что и тебе.
+48 r709#6
+ E: Not much. Same stuff I've been\ntelling you.
+ R: немного. то же самое, что я\nговорил тебе.
+49 r710
+ E: Forensics was tearing this place apart.
+ R: криминалисты разносили это место.
+50 r711#4
+ E: Trying to find blood stains from Kume.\nY'know, with that luminol stuff.
+ R: пытались найти пятна крови куме.\nну, знаешь, с помощью люминола.
+51 r711#6
+ E: Trying to find blood stains from the victim.\nY'know, with that luminol stuff.
+ R: пытались найти пятна крови жертвы.\nну, знаешь, с помощью люминола.
+52 r712#4
+ E: I thought I'd wiped all that up before\nthey got here, but that sure was a waste...
+ R: я думал, что вытер всё это до того, как\nони приехали, но это оказалось пустой тратой времени...
+53 r712#6
+ E: By the time they got here,\nI thought I'd cleaned it all up...
+ R: к тому времени, как они приехали,\nя думал, что всё вычистил...
+54 r713#4
+ E: Turns out blood's tougher\nto clean up than I thought.
+ R: оказывается, кровь сложнее\nотмыть, чем я думал.
+55 r713#6
+ E: But turns out, it's tougher to clean\nthan I thought.
+ R: но, оказывается, её сложнее отмыть,\nчем я думал.
+56 r714#4
+ E: Now they're convinced\nthe murder happened here.
+ R: теперь они убеждены,\nчто убийство произошло здесь.
+57 r714#6
+ E: Now they're convinced the murder\nhappened here, and I can't argue.
+ R: теперь они убеждены, что убийство\nпроизошло здесь, и я не могу спорить.
+58 r715#4 [кальк]
+ E: Was there that much blood?\nBefore you wiped it up, I mean.
+ R: там было так много крови?\nдо того, как ты её вытер, я имею в виду.
+59 r715#6 [кальк]
+ E: Was there much blood?\nBefore you wiped it up, I mean.
+ R: там было много крови?\nдо того, как ты её вытер, я имею в виду.
+60 r716#4
+ E: No, not really. I told you,\nthey barely even made Kume bleed.
+ R: не, не особо. я же говорил,\nони почти не пустили куме кровь.
+61 r716#6
+ E: Nah, not really.\nLike I said, they held back.
+ R: не, не особо.\nкак я уже сказал, они сдерживались.
+62 r717
+ E: Sounds like he didn't die here, then.
+ R: похоже, он умер не здесь, в \n таком случае.
+63 r718#4
+ E: Well I certainly wouldn't know.
+ R: ну, я бы точно не знал.
+64 r718#6
+ E: Yeah, I could've told you that.
+ R: да, я мог бы тебе это \n сказать.
+65 r719#4
+ E: Well, thanks.\nThis is a huge help.
+ R: ну, спасибо.\nэто очень помогло.
+66 r719#6
+ E: Well, thanks. This is a huge help.
+ R: ну, спасибо. это очень помогло.
+67 r720
+ E: We done here?
+ R: мы закончили?
+68 r721#4
+ E: Kaito. What's up?
+ R: кайто. что случилось?
+69 r721#6
+ E: Hello?
+ R: алло?
+70 r722#4
+ E: Hey man. Where are you?
+ R: эй, чувак. ты где?
+71 r722#6
+ E: It's Kaito. Where are you?
+ R: это кайто. где ты?
+72 r723
+ E: Just left a club called Amour.\nOver on Suppon Street.
+ R: только что вышел из клуба под названием amour.\nна улице суппон.
+73 r724#4
+ E: Amour?\nIsn't that one of the Matsugane joints?
+ R: amour?\nразве это не одно из заведений мацуганэ?
+74 r724#6
+ E: Amour...? Ain't that one of\nthe Matsugane joints?
+ R: amour...? разве это не одно из\nзаведений мацуганэ?
+75 r725
+ E: Yup. Hamura and the victim were apparently\nalone in here the night of the murder.
+ R: ага. хамура и жертва, по-видимому,\nбыли здесь одни в ночь убийства.
+76 r726 [кальк]
+ E: Anyway, need something?
+ R: в любом случае, что-то нужно?
+77 r727#4
+ E: Yup. Swing by the office\nwhen you're done there.
+ R: ага. загляни в офис,\nкогда закончишь там.
+78 r727#6
+ E: Yup. When you're done over there,\nhead back to the office.
+ R: ага. когда закончишь там,\nзагляни в офис.
+79 r728#4
+ E: What's up?
+ R: что случилось?
+80 r728#6
+ E: Everything okay?
+ R: всё в порядке?
+81 r729#4
+ E: Ehh, it's no rush.\nYou'll see when you get here. Later.
+ R: да не, не срочно.\nувидишь, когда приедешь. давай.
+82 r729#6
+ E: Yeah, it's no rush.\nYou'll see when you get here. Later.
+ R: да, не срочно.\nувидишь, когда приедешь. давай.
+83 r730
+ E: Mind if I pick your brain again?
+ R: можно я снова тебя поспрашиваю?
+84 r731#4
+ E: Go right ahead, Yagami-san.
+ R: конечно, ягами-сан.
+85 r731#6
+ E: Yagami-san? Sure, what is it?
+ R: ягами-сан? конечно, что такое?
+86 r732
+ E: I'm here on business.\nThat should be obvious.
+ R: я здесь по делу.\nэто должно быть очевидно.
+87 r733
+ E: Business?
+ R: бизнес?
+88 r734
+ E: The prosecutor's office is pressing murder charges\nagainst Kyohei Hamura of the Matsugane Family.
+ R: прокуратура выдвигает обвинения в убийстве\nпротив кёхея хамуры из семьи мацуганэ.
+89 r735#4
+ E: You're involved, aren't you, Yagami-kun?
+ R: ты ведь тоже в этом замешан, \n ягами-кун?
+90 r735#6
+ E: Yagami-kun, you're involved in this too?
+ R: ягами-кун, ты ведь тоже в этом \n замешан?
+91 r736
+ E: Word travels fast.
+ R: слухи быстро разносятся.
+92 r737
+ E: Nothing that happens in Genda's office\ngets away from me.
+ R: ничего из того, что происходит в офисе генды, не\nпроходит мимо меня.
+93 r738#4
+ E: Saori-san just can't keep a secret, huh? 
+ R: саори-сан просто не умеет хранить секреты, \n да?
+94 r738#6
+ E: You heard it from Saori-san, I'm guessing.\nShe just can't keep a secret, huh? 
+ R: ты узнала от саори-сан, я полагаю.\nона просто не умеет хранить секреты, да?
+95 r739#4
+ E: Not with me!\nWe go way back.
+ R: только не со мной!\nмы давно знакомы.
+96 r739#6
+ E: Not with me.\nYou know we're old friends.
+ R: только не со мной.\nты же знаешь, мы старые друзья.
+97 r740#4
+ E: Since you were kids, right?
+ R: с детства, верно?
+98 r740#6
+ E: Same college too, right?
+ R: вы ведь с детства знакомы, да?
+99 r741#4
+ E: Yup.
+ R: ага.
+100 r741#6
+ E: Yes.
+ R: да.
+101 r742#4
+ E: Back to Hamura, though... they're already\npressing charges? They only just arrested him.
+ R: но вернемся к хамуре... они уже\nвыдвигают обвинения? его же только что арестовали.
+102 r742#6
+ E: So they're pressing charges against Hamura?\nThey only just arrested him.
+ R: так они выдвигают обвинения против хамуры?\nего же только что арестовали.
+103 r743#4
+ E: Apparently the prosecutor's had his eye on Hamura for a while now.\nHe's just been lying in wait for the perfect moment to strike.
+ R: видимо, прокурор уже давно присматривал за хамурой.\nон просто выжидал идеального момента для удара.
+104 r743#6
+ E: Apparently, the prosecutor's had his eye on Hamura.\nHe's been waiting, and this was his chance to strike.
+ R: видимо, прокурор уже давно присматривал за хамурой.\nон ждал, и это был его шанс нанести удар.
+105 r744
+ E: And this prosecutor is...?
+ R: и этот прокурор...?
+106 r745#4
+ E: Your friend, Izumida.
+ R: твой друг, изумида.
+107 r745#6
+ E: Prosecutor Izumida.
+ R: прокурор изумида.
+108 r746
+ E: Somehow I knew it'd be him.
+ R: почему-то я так и думал, что \n это будет он.
+109 r747#4
+ E: You haven't seen that guy since the\nwhole not guilty verdict, huh, Tak?
+ R: ты не видел этого парня с тех пор, как\nбыл вынесен оправдательный приговор, да, так?
+110 r747#6
+ E: Izumida, huh...? Haven't seen him since\nyour big win, Tak.
+ R: изумида, да...? не видел его с тех пор, как\nты одержал свою большую победу, так.
+111 r748#4
+ E: Yup.
+ R: ага.
+112 r748#6
+ E: ...Right.
+ R: ...верно.
+113 r749#4
+ E: He's probably still sore about it.
+ R: он, наверное, все еще злится из-за \n этого.
+114 r749#6
+ E: Facing off, just like three years ago...
+ R: снова противостояние, как и три года \n назад...
+115 r750#4
+ E: Too bad Shintani's gonna be the one\nin charge of the case and not me.
+ R: жаль, что шинтани будет тем, кто\nбудет вести дело, а не я.
+116 r750#6
+ E: No, we're not. I'm not facing off with anybody.\nThis is Shintani's case.
+ R: нет, мы не будем противостоять. я ни с кем не противостою.\nэто дело шинтани.

@@ -1,0 +1,148 @@
+## speech_list_judge_main_c13
+1 r207#6 [калька; калька]
+ -1 But why? | но почему?
+ E: It was a caretaker murder.
+ O: это было убийство при уходе.
+ N: это было убийство из-за ухода за больной.
+ W: то же
+ +1 <color=ｍonologue>(His brother murdered his own mother?)</color> | <color=ｍonologue>(его брат убил свою собственную мать?)</color>
+2 r223#4 [калька; калька]
+ -1 At the time of the incident, Morita's brother\nwas in the midst of a serious mental breakdown. | во время инцидента брат мориты\nбыл на грани серьезного нервного срыва.
+ E: If I had to guess,\nhe'd probably been about to break for months...
+ O: если бы мне пришлось угадывать,\nон, вероятно, был на грани срыва уже несколько месяцев...
+ N: думаю, он был на грани срыва\nуже несколько месяцев...
+ W: «if I had to guess» → не «если бы мне пришлось угадывать»
+ +1 And the result...\nwas him murdering his own mother. | и в результате...\nон убил свою собственную мать.
+3 r224#6 [калька; калька]
+ -1 Honestly, he'd probably already reached\nhis limit months earlier. | честно говоря, он, вероятно, достиг\nсвоего предела ещё несколько месяцев назад.
+ E: And so, under all that weight...\nhe snapped.
+ O: и так, под всем этим грузом...\nон сорвался.
+ N: и вот, под всем этим грузом...\nон сломался.
+ W: «и так, под всем этим грузом» — дословно
+ +1 What then? What'd he do after\nhe killed her? | что тогда? что он сделал после того, как\nубил её?
+4 r227#4 [смысл; смысл]
+ -1 Well... not long afterward,\nhe tried to hang himself and failed. | ну... вскоре после этого\nон попытался повеситься, но неудачно.
+ E: So they suspended his sentence\nuntil he was more stable.
+ O: поэтому они приостановили его приговор,\nпока он не станет более стабильным.
+ N: поэтому вынесение приговора отложили,\nпока его состояние не стабилизируется.
+ W: «suspended his sentence» — отложили вынесение приговора; «пока он не станет более стабильным» — калька
+ +1 And where is he now? | и где он сейчас?
+5 r231#4 [калька; калька]
+ -1 Dude... | чувак...
+ E: <color=ｍonologue>(His own brother killed his ailing mother\nand then committed suicide on top of that.)</color>
+ O: <color=ｍonologue>(его собственный брат убил его больную мать,\nа затем покончил с собой.)</color>
+ N: <color=ｍonologue>(родной брат убил их больную мать,\nа потом ещё и покончил с собой.)</color>
+ W: «его собственный брат убил его больную мать» — дословно
+ +1 After everything his brother did, Morita was removed\nfrom the spotlight for a while. | после того, что сделал брат, мориту\nна время отодвинули в тень.
+6 r231#6 [калька; калька]
+ -1 Dude... | чувак...
+ E: <color=ｍonologue>(His own brother killed his ailing mother\nand then committed suicide on top of that.)</color>
+ O: <color=ｍonologue>(его собственный брат убил его больную мать,\nа затем покончил с собой.)</color>
+ N: <color=ｍonologue>(родной брат убил их больную мать,\nа потом ещё и покончил с собой.)</color>
+ W: «его собственный брат убил его больную мать» — дословно
+ +1 After everything his brother did, Morita was\nremoved from the spotlight for a while. | после того, что сделал брат, мориту\nна время отодвинули в тень.
+7 r232#4 [калька; калька]
+ -1 <color=ｍonologue>(His own brother killed his ailing mother\nand then committed suicide on top of that.)</color> | <color=ｍonologue>(родной брат убил их больную мать,\nа потом ещё и покончил с собой.)</color>
+ E: After everything his brother did, Morita was removed\nfrom the spotlight for a while.
+ O: после всего, что сделал его брат, мориту на некоторое время\nубрали из поля зрения.
+ N: после того, что сделал брат, мориту\nна время отодвинули в тень.
+ W: «убрали из поля зрения» — дословно; первая строка была слишком длинной
+ +1 But it seems that's\nall in the past now. | но, похоже, это\nвсё теперь в прошлом.
+8 r232#6 [калька; калька]
+ -1 <color=ｍonologue>(His own brother killed his ailing mother\nand then committed suicide on top of that.)</color> | <color=ｍonologue>(родной брат убил их больную мать,\nа потом ещё и покончил с собой.)</color>
+ E: After everything his brother did, Morita was\nremoved from the spotlight for a while.
+ O: после всего, что сделал его брат, мориту на некоторое время\nубрали из поля зрения.
+ N: после того, что сделал брат, мориту\nна время отодвинули в тень.
+ W: «убрали из поля зрения» — дословно; первая строка была слишком длинной
+ +1 But it seems that's all\nin the past now. | но, похоже, это всё\nв прошлом.
+9 r271#4 [формат; имя/термин]
+ -1 Why? | зачем?
+ E: Kido never would've ended up in Kamurocho\nif not for Saori... and her honey trap.
+ O: кидо бы ни за что не оказался в камуро,\nесли бы не саори... и её медовая ловушка.
+ N: кидо бы ни за что не оказался в камурочо,\nесли бы не саори... и её медовая ловушка.
+ W: обрезанное название «камуро»
+ +1 A honey trap?\nYou can't be serious. | медовая ловушка?\nты шутишь?
+10 r271#6 [формат; имя/термин]
+ -1 Why? | зачем?
+ E: Kido never would've ended up in Kamurocho\nif not for Saori-san... and her honey trap.
+ O: кидо бы ни за что не оказался в камуро,\nесли бы не саори-сан... и её медовая ловушка.
+ N: кидо бы ни за что не оказался в камурочо,\nесли бы не саори-сан... и её медовая ловушка.
+ W: то же
+ +1 Her what? You're joking! | её что? ты шутишь!
+11 r281#4 [калька; калька]
+ -1 Hm? Why? | хм? почему?
+ E: I think we're kinda ruining the mood.
+ O: мне кажется, мы портим атмосферу.
+ N: мне кажется, мы тут лишние.
+ W: «we're ruining the mood» → не «мы портим атмосферу»
+ +1 Hey, how did everything go with Kido? | слушай, как всё прошло с кидо?
+12 r281#6 [калька; калька]
+ -1 Why? | почему?
+ E: I think we're kinda ruining the mood.
+ O: мне кажется, мы портим атмосферу.
+ N: мне кажется, мы тут лишние.
+ W: «we're ruining the mood» → не «мы портим атмосферу»
+ +1 Wait. How did everything\ngo with Kido? | подожди. как всё прошло\nс кидо?
+13 r290#6 [калька; калька]
+ -1 Oh yeah. | о да.
+ E: I remember hearing about that.\nIt's horrible what happened to Morita's mother.
+ O: я помню, как слышала об этом.\nужасно то, что случилось с матерью мориты.
+ N: я слышала об этом.\nужасно, что случилось с матерью мориты.
+ W: «я помню, как слышала об этом» — дословно
+ +1 So it's all connected? The prosecutors\nare working to protect AD-9...? | так всё взаимосвязано? прокуратура\nработает, чтобы защитить ад-9...?
+14 r294#4 [калька; калька]
+ -1 The chief prosecutor is, at the very least. | главный прокурор, по крайней мере.
+ E: <color=ｍonologue>(He and Ichinose stepped in and kicked us out\nof Shono's lab, after all.)</color>
+ O: <color=monologue>(он и итиносэ вмешались и выгнали нас\nиз лаборатории сёно, в конце концов.)</color>
+ N: <color=monologue>(ведь это он с итиносэ вмешались\nи выгнали нас из лаборатории сёно.)</color>
+ W: «в конце концов» — калька (тег монолога оставлен как в ячейке: «ｍ» не кодируется русским шрифтом)
+ +1 This is all my fault. I'm the one who told\nMorita that Yagami-kun would be there. | это всё моя вина. это я сказала\nморите, что ягами-кун будет там.
+15 r294#6 [калька; калька]
+ -1 (He's the one who stepped in and\nkicked us out of Shono's lab.) | (это он вмешался и\nвыгнал нас из лаборатории сёно.)
+ E: <color=ｍonologue>(He and Ichinose stepped in and kicked us out\nof Shono's lab, after all.)</color>
+ O: <color=monologue>(он и итиносэ вмешались и выгнали нас\nиз лаборатории сёно, в конце концов.)</color>
+ N: <color=monologue>(ведь это он с итиносэ вмешались\nи выгнали нас из лаборатории сёно.)</color>
+ W: «в конце концов» — калька (тег монолога оставлен как в ячейке: «ｍ» не кодируется русским шрифтом)
+ +1 When Yagami called me from the lab,\nI thought telling Morita would help... | когда ягами позвонил мне из лаборатории,\nя подумала, что если скажу морите, это поможет...
+16 r295#4 [грамматика; ты/вы, род, склонение]
+ -1 <color=ｍonologue>(He and Ichinose stepped in and kicked us out\nof Shono's lab, after all.)</color> | <color=monologue>(ведь это он с итиносэ вмешались\nи выгнали нас из лаборатории сёно.)</color>
+ E: This is all my fault. I'm the one who told\nMorita that Yagami-kun would be there.
+ O: это всё моя вина. это я сказал\n морите, что ягами-кун будет там.
+ N: это всё моя вина. это я сказала\nморите, что ягами-кун будет там.
+ W: говорит мафую — «сказала»
+ +1 If I had only gone to Izumida instead... | если бы я только пошла к\nизумиде...
+17 r295#6 [грамматика; ты/вы, род, склонение]
+ -1 <color=ｍonologue>(He and Ichinose stepped in and kicked us out\nof Shono's lab, after all.)</color> | <color=monologue>(ведь это он с итиносэ вмешались\nи выгнали нас из лаборатории сёно.)</color>
+ E: When Yagami called me from the lab,\nI thought telling Morita would help...
+ O: когда ягами позвонил мне из лаборатории, \nя подумал, что если я скажу морите, это поможет...
+ N: когда ягами позвонил мне из лаборатории,\nя подумала, что если скажу морите, это поможет...
+ W: говорит мафую — «подумала»
+ +1 It's my fault. If I had only\ngone to Izumida... | это моя вина. если бы я только\nпошла к изумиде...
+18 r296#4 [грамматика; ты/вы, род, склонение]
+ -1 This is all my fault. I'm the one who told\nMorita that Yagami-kun would be there. | это всё моя вина. это я сказала\nморите, что ягами-кун будет там.
+ E: If I had only gone to Izumida instead...
+ O: если бы я только пошёл к \n изумиде...
+ N: если бы я только пошла к\nизумиде...
+ W: говорит мафую — «пошла»
+ +1 Don't think like that.\nThere's no knowing who's on what side. | не думай так.\nникто не знает, кто на чьей стороне.
+19 r297#6 [калька; калька]
+ -1 It's my fault. If I had only\ngone to Izumida... | это моя вина. если бы я только\nпошла к изумиде...
+ E: No... we don't know if Izumida's\non their side either.
+ O: нет... мы не знаем, на их ли стороне\n изумида.
+ N: нет... может, изумида\nтоже на их стороне.
+ W: «мы не знаем, на их ли стороне изумида» — дословно
+ +1 We can't trust anyone\nexcept ourselves. | мы не можем доверять никому,\nкроме самих себя.
+20 r301#4 [калька; калька]
+ -1 Um, can I say something real quick? | эм, можно я кое-что скажу?
+ E: I'm not sure I'm the best person to be\ndefending Ayabe. Not against an enemy this powerful.
+ O: не уверен, что я лучший человек, чтобы\n защищать аябэ. не против такого сильного врага.
+ N: не уверен, что именно мне стоит\nзащищать аябэ. против такого сильного врага.
+ W: «я лучший человек, чтобы» — дословно
+ +1 What do you mean? | в смысле?
+21 r302#4 [калька; калька]
+ -1 I'm not sure I'm the best person to be\ndefending Ayabe. Not against an enemy this powerful. | не уверен, что именно мне стоит\nзащищать аябэ. против такого сильного врага.
+ E: What do you mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «what do you mean?» → не «что ты имеешь в виду?» (тот же текст и оригинал, что у speech_list_judge_main_c09:table/#529:#4)
+ +1 Agreed, Hoshino-kun can't handle the pressure.\nIt has to be you, Yagami-san. | согласен, хошино-кун не справится с давлением.\nэто должны быть вы, ягами-сан.

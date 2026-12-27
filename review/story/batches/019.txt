@@ -1,0 +1,304 @@
+## speech_list_judge_main_c01
+1 r1076
+ E: <color=ｍonologue>(Not much higher security than a safe.)
+ R: <color=ｍonologue>(что может быть надёжнее сейфа?)
+2 r1077
+ E: <color=ｍonologue>(Let's see here...)</color>
+ R: <color=ｍonologue>(так, посмотрим...)</color>
+3 r1078
+ E: <color=ｍonologue>(Damn, I need the code.)
+ R: <color=ｍonologue>(чёрт, нужен код.)
+4 r1079
+ E: <color=ｍonologue>(Hmm... hopefully there's a clue to the password\nsomewhere around here...)</color>
+ R: <color=ｍonologue>(хм... надеюсь, где-то здесь есть подсказка\n к паролю...)</color>
+5 r1080
+ E: <color=ｍonologue>(Wait, is this...)</color>
+ R: <color=ｍonologue>(погодите, это что...)</color>
+6 r1081
+ E: <color=ｍonologue>(Is this the code to the safe?)
+ R: <color=ｍonologue>(это код от сейфа?)</color>
+7 r1082
+ E: <color=ｍonologue>(Well, worth a shot...)</color>
+ R: <color=ｍonologue>(что ж, попытка не пытка...)</color>
+8 r1083
+ E: <color=ｍonologue>(Dammit, guess not. Better keep looking.)</color>
+ R: <color=ｍonologue>(чёрт, не угадал. надо искать дальше.)</color>
+9 r1084
+ E: <color=ｍonologue>(Whoa! It worked!)</color>
+ R: <color=ｍonologue>(ого! сработало!)</color>
+10 r1085
+ E: <color=ｍonologue>(Great... This'll get me through to Murase.\nNow I just have to find him.)</color>
+ R: <color=ｍonologue>(отлично... это поможет мне добраться до мурасе.\n теперь осталось его найти.)</color>
+11 r1086
+ E: (All right, time to head for the fire escape.\nShould be just to the left of this room.)
+ R: (ладно, пора двигаться к пожарной лестнице.\n она должна быть слева от этой комнаты.)
+12 r1087
+ E: (Still broken, and no real repairman in sight.\nSorry, pal. I don't think you're getting fixed today.)
+ R: (всё ещё сломан, и ремонтника не видать.\n извини, приятель. не думаю, что тебя сегодня починят.)
+13 r1088#4
+ E: Just the guy I was lookin' for!
+ R: как раз тот, кого я искал!
+14 r1088#6
+ E: Whoa, just the guy I was lookin' for!
+ R: ого, как раз тот, кого я \n искал!
+15 r1089#4
+ E: You're here to fix the heat, yeah?\nGot somethin' I need you to check out.
+ R: ты здесь, чтобы починить отопление, да?\n у меня есть кое-что, что тебе нужно проверить.
+16 r1089#6
+ E: Hey, chief. You're here to fix the heat, yeah?\nGot somethin' I need you to check out.
+ R: эй, шеф. ты здесь, чтобы починить отопление, да?\n у меня есть кое-что, что тебе нужно проверить.
+17 r1090#4
+ E: Oh, sure. No problem!
+ R: о, конечно. без проблем!
+18 r1090#6
+ E: Uh, yes! Of course, sir!
+ R: э-э, да! конечно, сэр!
+19 r1091
+ E: C'mon. This way.
+ R: пошли. сюда.
+20 r1092
+ E: (Shoot. I don't have a choice.)
+ R: (чёрт. у меня нет выбора.)
+21 r1093#4
+ E: Hey, where ya going?\nIt's over this way!
+ R: эй, ты куда?\n сюда!
+22 r1093#6
+ E: Hey, where you goin'!?\nGet over here!
+ R: эй, ты куда идёшь!?\n сюда иди!
+23 r1094#4
+ E: Whew, I'm freezin' my balls off, man.\nHope this goes quick.
+ R: уф, я тут яйца себе отморозил, мужик.\n надеюсь, это быстро.
+24 r1094#6
+ E: Geez, that's cold...\nWe're freezing our asses off, see.
+ R: ух, холодно...\n мы тут задницы себе отмораживаем, понял.
+25 r1095
+ E: Uh, right.
+ R: э-э, ладно.
+26 r1096
+ E: (I should probably follow him.)
+ R: (мне, наверное, стоит пойти за ним.)
+27 r1097#4
+ E: There it is. The power's on and all,\nbut nothing's happenin'.
+ R: вот оно. питание включено,\n но ничего не происходит.
+28 r1097#6
+ E: Yep, there it is. The power's on and all,\nbut nothing's happenin'.
+ R: ага, вот оно. питание включено,\n но ничего не происходит.
+29 r1098#4
+ E: Okay, lemme see what I can do.
+ R: ладно, дай-ка я посмотрю, что тут \n можно сделать.
+30 r1098#6
+ E: Okay, got it. Let me take a look.
+ R: ладно, понял. дай-ка я взгляну.
+31 r1099 [кальк]
+ E: (I can't believe I'm doing this...)
+ R: (не могу поверить, что я это \n делаю...)
+32 r1100#4
+ E: Yuuuup, this thing's\nseen better days.
+ R: дааа уж, эта штука\n повидала лучшие дни.
+33 r1100#6
+ E: Aha... Yep, it's definitely broken.
+ R: ага... да, он точно сломан.
+34 r1101#4
+ E: Thanks, Sherlock.\nCan ya fix it?
+ R: спасибо, шерлок.\n починишь?
+35 r1101#6
+ E: Yeah, so fuckin' fix it.
+ R: да, так что, блин, чини его.
+36 r1102#4
+ E: (Man, I have no idea how to fix\na goddamn air conditioner.)
+ R: (блин, я понятия не имею, как чинить\n чёртов кондиционер.)
+37 r1102#6
+ E: (Man, I have no idea how to fix\na goddamn air conditioner.)
+ R: (блин, я понятия не имею, как чинить\nчёртов кондиционер.)
+38 r1103#4
+ E: Hey genius, if you're gonna fix it,\ndon't you need to take the panel off first?
+ R: эй, гений, если ты собираешься его чинить,\nразве не нужно сначала снять панель?
+39 r1103#6 [кальк]
+ E: Wait, you're gonna fix it like that?\nDon't you gotta take the panel off?
+ R: погоди, ты собираешься чинить его вот так?\nразве не нужно снять панель?
+40 r1104
+ E: (No choice now but to go all in!)
+ R: (теперь нет другого выбора, кроме как \n идти ва-банк!)
+41 r1105
+ E: (I can't give up now. One more try!)
+ R: (я не могу сдаться сейчас. ещё \n одна попытка!)
+42 r1106#4
+ E: Well ain't that something!\nNever realized it was that simple!
+ R: ну разве не здорово?\nникогда не думал, что это так просто!
+43 r1106#6
+ E: Whoa, ain't that something!\nNever realized it was that simple.
+ R: ух ты, разве не здорово?\nникогда не думал, что это так просто.
+44 r1107#4
+ E: Glad I could be of service. Now if you'll excuse me,\nI have other repairs to make.
+ R: рад, что смог помочь. а теперь, прошу прощения,\nу меня есть и другие дела по ремонту.
+45 r1107#6
+ E: Oh, it's fine. Just glad I could be of service.\nNow, I'd better get going...
+ R: о, всё в порядке. просто рад, что смог помочь.\nтеперь мне лучше идти...
+46 r1108
+ E: (Phew. That was a close one.)
+ R: (фух. это было близко.)
+47 r1109#4
+ E: Huh? Who're you?
+ R: а? ты кто?
+48 r1109#6
+ E: Huh? Who's this?
+ R: а? кто это?
+49 r1110#4
+ E: Oh, I'm... here to repair the heater, sir.
+ R: о, я... здесь, чтобы починить обогреватель, \n сэр.
+50 r1110#6
+ E: Uh... I'm here to repair the heater, sir.
+ R: э-э... я здесь, чтобы починить обогреватель, \n сэр.
+51 r1111
+ E: Weird. You ain't the usual guy.
+ R: странно. ты не похож на нашего \n обычного мастера.
+52 r1112
+ E: (They have a "usual guy"...?\nHow often do their heaters break down?)
+ R: (у них есть "обычный мастер"...?\nкак часто у них ломаются обогреватели?)
+53 r1113#4
+ E: Where's our man, huh?\nNever had anyone else come for us.
+ R: где наш мастер, а?\nникогда ещё к нам не приходил кто-то другой.
+54 r1113#6
+ E: What happened to our maintenance guy, huh?\nNever had anyone else come for us.
+ R: что случилось с нашим мастером, а?\nникогда ещё к нам не приходил кто-то другой.
+55 r1114
+ E: Oh, uh... About that.
+ R: о, э-э... насчёт этого.
+56 r1115#4
+ E: Y'know what, I'll just give him\nanother call. See what's up for myself.
+ R: знаешь что, я просто позвоню ему\nещё раз. сам посмотрю, что происходит.
+57 r1115#6
+ E: Y'know what... I'll just give him another call.\nSee what's going on here for myself.
+ R: знаешь что... я просто позвоню ему ещё раз.\nсам посмотрю, что здесь происходит.
+58 r1116
+ E: (So he's the one who put the call in.\nHow can I get myself out of this?)
+ R: (так это он звонил.\nкак мне выкрутиться из этой ситуации?)
+59 r1117#4
+ E: Oh, the guy we normally send out here is sick\ntoday. I'm handling things in his place.
+ R: о, парень, которого мы обычно сюда отправляем, сегодня болен.\nя занимаюсь делами вместо него.
+60 r1117#6
+ E: Oh, the usual guy is sick today.\nI'm handling things in his place.
+ R: о, обычный парень сегодня болен.\nя занимаюсь делами вместо него.
+61 r1118#4
+ E: Funny, I just got off the phone with him.\nSounded an awful lot like he was on his way over.
+ R: странно, я только что говорил с ним по телефону.\nпохоже, он уже был в пути.
+62 r1118#6
+ E: What? I just got off the phone with him.\nFrom the way I heard it, he was already on his way.
+ R: что? я только что говорил с ним по телефону.\nиз того, что я услышал, он уже был в пути.
+63 r1119#4
+ E: That's odd. He must have...\ngotten better, I guess.
+ R: это странно. должно быть, он...\nвыздоровел, я полагаю.
+64 r1119#6
+ E: Huh? That's odd...\nHe must have gotten better, I guess...
+ R: а? это странно...\nдолжно быть, он выздоровел, я полагаю...
+65 r1120
+ E: (Dammit, he talked to the guy on the phone!\nI should've come up with something better!)
+ R: (чёрт, он говорил с парнем по телефону!\nмне нужно было придумать что-то получше!)
+66 r1121
+ E: This guy's suspicious as shit!\nI bet he's a Tojo spy!
+ R: этот парень подозрительный, как дерьмо!\nготов поспорить, он шпион тодзё!
+67 r1122#4
+ E: Oh shit, you're right!\nCome on, boys. Let's take him down!
+ R: о чёрт, ты прав!\nдавайте, парни. схватим его!
+68 r1122#6
+ E: Oh shit! Come on, boys!\nLet's take him down!
+ R: о чёрт! давайте, парни!\nсхватим его!
+69 r1123#4
+ E: I'm actually from Kamuro Maintenance, Sir.\nHave you heard of us? We're small, but uh... growing?
+ R: вообще-то я из "камуро мэйнтенанс", сэр.\nвы слышали о нас? мы маленькие, но, э-э... растём?
+70 r1123#6
+ E: I'm not sure. Maybe you called two repairmen?\nI'm with a company called Kamuro Maintenance.
+ R: я не уверен. может, вы вызвали двух мастеров?\nя из компании под названием "камуро мэйнтенанс".
+71 r1124#4
+ E: ...Can't say that I have.\nMust be new in town.
+ R: ...не могу сказать, что слышал.\nдолжно быть, вы новенькие в городе.
+72 r1124#6
+ E: Kamuro Maintenance...?\nCan't say I know 'em.
+ R: "камуро мэйнтенанс"...?\nне могу сказать, что знаю их.
+73 r1125#4
+ E: I guess someone else put the call in, then.\nSorry, Sir. I didn't mean to startle you.
+ R: полагаю, тогда кто-то другой сделал вызов.\nизвините, сэр. я не хотел вас пугать.
+74 r1125#6
+ E: Well then, I'm terribly sorry about this.\nI suppose someone else called me in.
+ R: что ж, тогда мне ужасно жаль.\nполагаю, кто-то другой вызвал меня.
+75 r1126#4
+ E: Nah, it's all right.\nMakes sense why I wouldn't recognize you.
+ R: не, всё в порядке.\nтеперь понятно, почему я тебя не узнал.
+76 r1126#6
+ E: Nah, s'okay. Makes sense I wouldn't recognize you.\nNo wonder, right?
+ R: не, всё окей. теперь понятно, почему я тебя не узнал.\nнеудивительно, верно?
+77 r1127#4
+ E: We fix it or your money back, sir!
+ R: мы починим или вернём вам деньги, \n сэр!
+78 r1127#6
+ E: Thank you, sir.\nFeel free to call us again!
+ R: спасибо, сэр.\nне стесняйтесь, звоните нам ещё!
+79 r1128
+ E: (Phew, tricked him.)
+ R: (фух, одурачил его.)
+80 r1129
+ E: (I can't keep hanging around here, though.\nGotta get moving.)
+ R: (но я не могу здесь больше торчать.\nнужно двигаться дальше.)
+81 r1130#4
+ E: The truth is...\nI got plastic surgery.
+ R: правда в том, что...\nя сделал пластическую операцию.
+82 r1130#6
+ E: Well... I got plastic surgery.
+ R: ну... я сделал пластическую операцию.
+83 r1131#4
+ E: ...What?
+ R: ...что?
+84 r1131#6
+ E: You what?
+ R: ты что?
+85 r1132#4
+ E: That's right. I wasn't comfortable in my own skin,\nso I saved up for years to finally go through with it.
+ R: всё верно. мне было некомфортно в своём теле,\nпоэтому я копил годами, чтобы наконец решиться на это.
+86 r1132#6
+ E: That's right. I was never comfortable in my own skin.\nI saved up for years to make this happen.
+ R: всё верно. мне всегда было некомфортно в своём теле.\nя копил годами, чтобы сделать это.
+87 r1133#4
+ E: And how do you explain your voice changin'?
+ R: и как ты объяснишь изменение своего \n голоса?
+88 r1133#6
+ E: And how do you explain\nyour voice changin'?
+ R: и как ты объяснишь\nизменение своего голоса?
+89 r1134#4
+ E: My voice?
+ R: мой голос?
+90 r1134#6
+ E: ...Uh... my voice?
+ R: ...э-э... мой голос?
+91 r1135
+ E: It's totally different from how you sounded on the phone.\nYou're not gonna tell me your voice changed too, are you?
+ R: он совершенно не похож на тот, что был по телефону.\nты же не скажешь мне, что твой голос тоже изменился, а?
+92 r1136
+ E: (Dammit, he talked to the guy on the phone!\nI should've come up with something better!)
+ R: (чёрт, он говорил с парнем по телефону!\nмне следовало придумать что-нибудь получше!)
+93 r1137
+ E: (Phew, made it out. I should get moving\nbefore the whole building catches onto me.)
+ R: (фух, выбрался. нужно двигаться дальше,\nпока всё здание не поймало меня.)
+94 r1138
+ E: (Doesn't look like this door'll open.)
+ R: (не похоже, что эта дверь откроется.)
+95 r1139
+ E: (Looks like it's locked...)
+ R: (похоже, она заперта...)
+96 r1140
+ E: (Wait, what about the "third floor" key I found\nin the security office?)
+ R: (подождите, а как насчёт ключа от "третьего этажа", который я нашёл\nв комнате охраны?)
+97 r1141
+ E: (That just might do the trick.)
+ R: (это как раз может сработать.)
+98 r1142
+ E: (Hm? This door wasn't on the map...\nWhy are yakuza offices always so confusing?)
+ R: (хм? этой двери не было на карте...\nпочему офисы якудза всегда такие запутанные?)
+99 r1143 [кальк]
+ E: (Either way, the key from before\nwon't work up here.)
+ R: (в любом случае, ключ, который был раньше,\nздесь не сработает.)
+100 r1144
+ E: (Guess I'll just have to pick the lock.)
+ R: (похоже, мне просто придётся взломать замок.)
+101 r1145
+ E: (What the...? There aren't any stairs up.\nThis isn't the top floor, though.)
+ R: (какого...? здесь нет лестницы наверх.\nно это не последний этаж.)

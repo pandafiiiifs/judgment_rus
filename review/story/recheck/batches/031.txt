@@ -1,0 +1,176 @@
+## speech_list_judge_main_c02
+1 r304#4 [калька; калька]
+ -1 Ah, the big 5-0.\nOur most popular duration. | а, золотые пятьдесят.\nсамая популярная продолжительность.
+ E: Not too short, but not too long.\nThe perfect length to soothe your body and mind.
+ O: не слишком коротко, но и не слишком долго.\nидеальная продолжительность, чтобы успокоить тело и разум.
+ N: не слишком коротко, но и не слишком долго.\nидеальное время, чтобы расслабить тело и душу.
+ W: «soothe your body and mind» → не «успокоить тело и разум»
+ +1 Interesting... | интересно...
+2 r304#6 [калька; калька]
+ -1 Ah, the big 5-0.\nOur most popular duration. | а, золотые пятьдесят.\nсамая популярная продолжительность.
+ E: Not too short, but not too long.\nThe perfect length to soothe your body and mind.
+ O: не слишком коротко, но и не слишком долго.\nидеальная продолжительность, чтобы успокоить тело и разум.
+ N: не слишком коротко, но и не слишком долго.\nидеальное время, чтобы расслабить тело и душу.
+ W: «soothe your body and mind» → не «успокоить тело и разум»
+ +1 Interesting... | интересно...
+3 r308#6 [калька; калька]
+ -1 That's quite an honor, sir. | это большая честь, сэр.
+ E: I'd say such enthusiasm deserves only\nthe highest quality of service.
+ O: я бы сказал, что такой энтузиазм заслуживает только\nсамого высокого качества обслуживания.
+ N: я бы сказал, что такой энтузиазм заслуживает\nобслуживания высшего класса.
+ W: «the highest quality of service» → не «самого высокого качества обслуживания»
+ +1 You know what? You can have any girl\nyou want, no request charge. | знаете что? вы можете выбрать любую девушку,\nкакую захотите, без дополнительной платы.
+4 r311#4 [калька; калька]
+ -1 Wow, really? | вау, правда?
+ E: And here, this is a little bonus.
+ O: и вот, это небольшой бонус.
+ N: а вот вам небольшой бонус.
+ W: «and here, this is» → не «и вот, это»
+ +1 The service here isn't half bad... | сервис здесь не так уж и\nплох...
+5 r311#6 [калька; калька]
+ -1 Wow, really? | вау, правда?
+ E: And here, this is a little bonus.
+ O: и вот, это небольшой бонус.
+ N: а вот вам небольшой бонус.
+ W: «and here, this is» → не «и вот, это»
+ +1 The service here isn't half bad... | сервис здесь не так уж и\nплох...
+6 r314#4 [калька; калька]
+ -1 Maybe I'll come back later. | может быть, я вернусь позже.
+ E: If you say so.\nSee you next time, sir.
+ O: если вы так говорите.\nдо следующего раза, сэр.
+ N: как скажете.\nдо следующего раза, сэр.
+ W: «if you say so» → не «если вы так говорите»
+ +1 Oh crap, I, uh... I'm a little short.\nI better come back later. Sorry. | чёрт, я, э-э... у меня немного не хватает.\nлучше я вернусь позже. извините.
+7 r314#6 [калька; калька]
+ -1 Maybe I'll come back later. | может быть, я вернусь позже.
+ E: If you say so.\nSee you next time, sir.
+ O: если вы так говорите.\nдо следующего раза, сэр.
+ N: как скажете.\nдо следующего раза, сэр.
+ W: «if you say so» → не «если вы так говорите»
+ +1 Hold on, I don't have enough.\nSorry about that. I'll uh, be back later. | подождите, у меня не хватает.\nизвините. я, э-э, вернусь позже.
+8 r316#4 [калька; калька]
+ -1 Oh crap, I, uh... I'm a little short.\nI better come back later. Sorry. | чёрт, я, э-э... у меня немного не хватает.\nлучше я вернусь позже. извините.
+ E: Did you have a specific girl in mind?
+ O: у вас есть предпочтения по девушкам?
+ N: вы уже выбрали девушку?
+ W: «did you have a specific girl in mind» → не «у вас есть предпочтения по девушкам»
+ +1 At the moment we have Yuna-chan, Marin-chan,\nand Kanae-chan. | сейчас у нас свободны юна-тян, марин-тян\nи канаэ-тян.
+9 r316#6 [калька; калька]
+ -1 Hold on, I don't have enough.\nSorry about that. I'll uh, be back later. | подождите, у меня не хватает.\nизвините. я, э-э, вернусь позже.
+ E: Did you have a specific girl in mind?
+ O: у вас есть предпочтения по девушкам?
+ N: вы уже выбрали девушку?
+ W: «did you have a specific girl in mind» → не «у вас есть предпочтения по девушкам»
+ +1 At the moment we have Yuna-chan, Marin-chan,\nand Kanae-chan. | сейчас у нас свободны юна-тян, марин-тян\nи канаэ-тян.
+10 r317#4 [единообразие; единообразие, имя/термин]
+ -1 Did you have a specific girl in mind? | вы уже выбрали девушку?
+ E: At the moment we have Yuna-chan, Marin-chan,\nand Kanae-chan.
+ O: на данный момент у нас есть юна-чан, марин-чан\nи канаэ-чан.
+ N: сейчас у нас свободны юна-тян, марин-тян\nи канаэ-тян.
+ W: в сцене «-тян», здесь «-чан»; «at the moment» → не «на данный момент»
+ +1 Actually, uh... hold on. | вообще-то, э-э... подождите.
+11 r317#6 [единообразие; единообразие, имя/термин]
+ -1 Did you have a specific girl in mind? | вы уже выбрали девушку?
+ E: At the moment we have Yuna-chan, Marin-chan,\nand Kanae-chan.
+ O: на данный момент у нас есть юна-чан, марин-чан\nи канаэ-чан.
+ N: сейчас у нас свободны юна-тян, марин-тян\nи канаэ-тян.
+ W: в сцене «-тян», здесь «-чан»; «at the moment» → не «на данный момент»
+ +1 Actually, uh... hold on. | вообще-то, э-э... подождите.
+12 r325#4 [калька; калька]
+ -1 Something wrong, sir?\nYou wanted Yuna-chan, yes? | что-то не так, сэр?\nвы же хотели юну-тян?
+ E: Yup, Yuna-chan it is.
+ O: да, это юна-тян.
+ N: да, юна-тян.
+ W: «Yuna-chan it is» → не «это юна-тян»
+ +1 Great. Next you can pick any options\nyou'd like to add. There's quite a few. | отлично. теперь можете выбрать любые\nдополнительные опции. их довольно много.
+13 r325#6 [калька; калька]
+ -1 Something wrong, sir?\nYou wanted Yuna-chan, yes? | что-то не так, сэр?\nвы же хотели юну-тян?
+ E: Yup, Yuna-chan it is.
+ O: да, это юна-тян.
+ N: да, юна-тян.
+ W: «Yuna-chan it is» → не «это юна-тян»
+ +1 Of course, sir. Well...\nNext we'll have to determine your preferences. | конечно, сэр. что ж...\nтеперь нужно определить ваши предпочтения.
+14 r326#4 [калька; калька]
+ -1 Yup, Yuna-chan it is. | да, юна-тян.
+ E: Great. Next you can pick any options\nyou'd like to add. There's quite a few.
+ O: отлично. далее вы можете выбрать любые опции,\nкоторые захотите добавить. их довольно много.
+ N: отлично. теперь можете выбрать любые\nдополнительные опции. их довольно много.
+ W: «next you can pick» → не «далее вы можете выбрать»
+ +1 You can discuss those\ndirectly with the girl. | вы можете обсудить их\nнапрямую с девушкой.
+15 r326#6 [калька; калька]
+ -1 Yup, Yuna-chan it is. | да, юна-тян.
+ E: Of course, sir. Well...\nNext we'll have to determine your preferences.
+ O: конечно, сэр. что ж...\nдалее нам нужно определить ваши предпочтения.
+ N: конечно, сэр. что ж...\nтеперь нужно определить ваши предпочтения.
+ W: «next we'll have to» → не «далее нам нужно»
+ +1 You can sort through the options\nwith your partner. | вы можете обсудить варианты\nсо своей партнёршей.
+16 r329#6 [калька; калька]
+ -1 What do you mean, preferences? | что вы имеете в виду под\nпредпочтениями?
+ E: The things you like.\nSome things are off the table for certain girls, though.
+ O: вещи, которые вам нравятся.\nнекоторые вещи недоступны для определенных девушек.
+ N: то, что вам нравится.\nхотя кое-что некоторые девушки не делают.
+ W: «some things are off the table» → не «некоторые вещи недоступны для определенных девушек»
+ +1 Thankfully, Yuna-chan's okay with\npretty much anything. | к счастью, юна-тян согласна\nпрактически на все.
+17 r331#4 [калька; калька]
+ -1 Lucky for you,\nYuna-chan isn't picky. | к счастью для вас,\nюна-тян не привередлива.
+ E: Well then,\nlet me show you to your room.
+ O: что ж, тогда\nпозвольте проводить вас в вашу комнату.
+ N: что ж, тогда\nпозвольте проводить вас в номер.
+ W: «show you to your room» → не «в вашу комнату»
+ +1 I'll go with Marin-chan. | я выберу марин-тян.
+18 r331#6 [калька; калька]
+ -1 Thankfully, Yuna-chan's okay with\npretty much anything. | к счастью, юна-тян согласна\nпрактически на все.
+ E: Well then, let me show you\nto your room.
+ O: что ж, тогда позвольте проводить вас\nв вашу комнату.
+ N: что ж, тогда позвольте проводить вас\nв номер.
+ W: то же, вариант #6
+ +1 I'll go with Marin-chan. | я выберу марин-тян.
+19 r335#4 [калька; калька]
+ -1 Something wrong, sir?\nYou wanted Marin-chan, yes? | что-то не так, сэр?\nвы же хотели марин-тян?
+ E: Yup, Marin-chan it is.
+ O: да, это марин-тян.
+ N: да, марин-тян.
+ W: «Marin-chan it is» → не «это марин-тян»
+ +1 Oh, all kinds. Although not every\ngirl is open to everything, you know. | о, всякие. хотя не каждая\nдевушка открыта для всего, знаете ли.
+20 r335#6 [калька; калька]
+ -1 Something wrong, sir?\nYou wanted Marin-chan, yes? | что-то не так, сэр?\nвы же хотели марин-тян?
+ E: Yup, Marin-chan it is.
+ O: да, это марин-тян.
+ N: да, марин-тян.
+ W: «Marin-chan it is» → не «это марин-тян»
+ +1 The things you like.\nSome things are off the table for certain girls, though. | то, что вам нравится.\nхотя кое-что некоторые девушки не делают.
+21 r336#6 [калька; калька]
+ -1 Yup, Marin-chan it is. | да, марин-тян.
+ E: The things you like.\nSome things are off the table for certain girls, though.
+ O: вещи, которые вам нравятся.\nнекоторые вещи недоступны для определенных девушек.
+ N: то, что вам нравится.\nхотя кое-что некоторые девушки не делают.
+ W: то же, что #37
+ +1 For example, kissing is a no-go\nwith Marin-chan. | например, поцелуи под запретом\nу марин-тян.
+22 r338#4 [калька; калька]
+ -1 For example, kissing is a no-go\nwith Marin-chan. | например, поцелуи под запретом\nу марин-тян.
+ E: Everything else is okay,\nbut she's saving her lips for her future husband.
+ O: все остальное в порядке,\nно она бережет свои губы для будущего мужа.
+ N: всё остальное можно,\nно она бережёт свои губы для будущего мужа.
+ W: «everything else is okay» → не «все остальное в порядке»
+ +1 Isn't that just the sweetest? | правда, мило?
+23 r338#6 [калька; калька]
+ -1 For example, kissing is a no-go\nwith Marin-chan. | например, поцелуи под запретом\nу марин-тян.
+ E: Everything else is okay, but she's saving\nher lips for her future husband.
+ O: все остальное в порядке, но она бережет\nсвои губы для будущего мужа.
+ N: всё остальное можно, но она бережёт\nсвои губы для будущего мужа.
+ W: то же, вариант #6
+ +1 Isn't that just the sweetest? | правда, мило?
+24 r339#4 [калька; калька]
+ -1 Everything else is okay,\nbut she's saving her lips for her future husband. | всё остальное можно,\nно она бережёт свои губы для будущего мужа.
+ E: Isn't that just the sweetest?
+ O: разве это не мило?
+ N: правда, мило?
+ W: «isn't that just the sweetest?» → не «разве это не мило?»
+ +1 Well then, let me show you to your room.\nRight this way, sir. | что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.
+25 r339#6 [калька; калька]
+ -1 Everything else is okay, but she's saving\nher lips for her future husband. | всё остальное можно, но она бережёт\nсвои губы для будущего мужа.
+ E: Isn't that just the sweetest?
+ O: разве это не мило?
+ N: правда, мило?
+ W: «isn't that just the sweetest?» → не «разве это не мило?»
+ +1 Well then, let me show you to your room.\nRight this way, sir. | что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.

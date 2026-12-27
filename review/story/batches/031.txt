@@ -1,0 +1,365 @@
+## speech_list_judge_main_c02
+1 r160#6
+ E: Damn right.\nWe ain't your marks.
+ R: ещё чего.\nмы не твои мальчики.
+2 r161#4
+ E: We look like the type\nto hang out with cops?
+ R: мы похожи на тех,\nкто тусуется с копами?
+3 r161#6
+ E: Do we really look like we\nhang around cops?
+ R: мы правда похожи на тех, кто\nтусуется с копами?
+4 r162#4
+ E: Who said anything about\nhim being a cop?
+ R: кто сказал что-нибудь о том,\nчто он коп?
+5 r162#6
+ E: I didn't say a word about Ayabe\nbeing a cop, buddy.
+ R: я ни слова не сказал о том, что аябэ\nкоп, приятель.
+6 r163#4
+ E: Oh well... Aw fuck.
+ R: ну... твою мать.
+7 r163#6
+ E: Huh? Uh... Well, I just... you know—
+ R: а? э-э... ну, я просто... знаешь...
+8 r164
+ E4: So you do know him!\nI fuckin' called it!
+ E6: So you <font_kind=yakuza_italic>do</font_kind> know him!\nI fuckin' called it!
+ R: так ты знаешь его!\nя, блин, так и знал!
+9 r165#4
+ E: These assholes baited me!
+ R: эти ублюдки меня подловили!
+10 r165#6
+ E: Dammit, the bastards tricked me!
+ R: чёрт, эти ублюдки меня провели!
+11 r166
+ E: That one was all you...
+ R: это всё ты...
+12 r167
+ E: So, whaddya want with Ayabe?
+ R: так чего тебе нужно от аябэ?
+13 r168
+ E: Tell me, or else.
+ R: говори, или пожалеешь.
+14 r169#4
+ E: Yeah, I'm real scared.
+ R: да, я очень боюсь.
+15 r169#6
+ E: I'm shakin' in my boots here.
+ R: я тут весь дрожу от страха.
+16 r170
+ E: Look, we don't want trouble.\nJust step off and we won't hurt you.
+ R: слушай, мы не хотим проблем.\nпросто отвали, и мы тебя не тронем.
+17 r171#4
+ E: You got balls, don't ya?\nI'm gonna serve 'em to ya!
+ R: у тебя есть яйца, не так ли?\nя тебе их оторву!
+18 r171#6
+ E: You got guts, I'll give you that.\nWe're gonna fuck you up!
+ R: смелости тебе не занимать.\nмы тебя, блин, изувечим!
+19 r172#4
+ E: You all done?\nOr do ya want some more!?
+ R: всё?\nили хочешь ещё!?
+20 r172#6
+ E: You want some more?\nJust say the word!
+ R: хочешь ещё?\nтолько скажи!
+21 r173
+ E4: Doesn't sound like they do.
+ E6: Doesn't sound like it.
+ R: не похоже, что хотят.
+22 r176#4
+ E: All right, you boys are in.
+ R: ладно, вы приняты.
+23 r176#6
+ E: All right.\nYou guys pass.
+ R: ладно.\nвы, парни, приняты.
+24 r177#4
+ E: We what?
+ R: что мы?
+25 r177#6 [как EN]
+ E: ...?
+ R: ...?
+26 r178
+ E4: Ayabe-san's careful dealing\nwith new people.
+ E6: Ayabe-san's careful dealing with\nnew people.
+ R: аябэ-сан осторожен в делах\nс новыми людьми.
+27 r179#4
+ E: He's selling police info, after all. Gotta make\nsure his partners can keep a secret.
+ R: в конце концов, он продаёт полицейскую информацию. нужно\nубедиться, что его партнёры умеют хранить секреты.
+28 r179#6
+ E: He's selling police info, after all.\nGotta make sure his partners can keep a secret.
+ R: в конце концов, он продаёт полицейскую информацию.\nнужно убедиться, что его партнёры умеют хранить секреты.
+29 r180
+ E: And these guys?
+ R: а эти парни?
+30 r181
+ E: Working for Ayabe-san.
+ R: работают на аябэ-сана.
+31 r182#4
+ E: Ayabe knows me though, doesn't he?
+ R: но аябэ меня знает, не так \n ли?
+32 r182#6
+ E: I figured Ayabe already knew\nI could handle myself.
+ R: я думал, аябэ уже знает,\nчто я могу за себя постоять.
+33 r183#4
+ E: You're Kaito-san, yeah?\nThe boss told me about you.
+ R: ты кайто-сан, да?\nбосс рассказывал мне о тебе.
+34 r183#6
+ E: You're Kaito-san, yeah?\nAyabe-san's already told me about you.
+ R: ты кайто-сан, да?\nаябэ-сан уже рассказал мне о тебе.
+35 r184#4
+ E: You're dumber than I thought.
+ R: ты ещё тупее, чем я думал.
+36 r184#6
+ E: You're even dumber than\nhe said you'd be.
+ R: ты ещё тупее, чем\nон говорил.
+37 r185
+ E: Dumb!?\nLook here, asshole...
+ R: тупой!?\nслышь ты, ублюдок...
+38 r186#4
+ E: Not now, Kaito.\nAs for you... where's Ayabe?
+ R: не сейчас, кайто.\nа что до тебя... где аябэ?
+39 r186#6
+ E: Okay, okay, relax. So...\nWhere do we find Ayabe?
+ R: ладно, ладно, расслабься. итак...\nгде нам найти аябэ?
+40 r187
+ E: Behind the counter.\nCome take a look.
+ R: за прилавком.\nидите посмотрите.
+41 r188#4
+ E: What the...?
+ R: что за...?
+42 r188#6
+ E: What is that...?
+ R: что это...?
+43 r189#4
+ E: You're looking at the entrance to L'Amant,\nthe best-kept casino in all of Kamurocho.
+ R: ты смотришь на вход в l'amant,\nсамое тайное казино во всём камуро-тё.
+44 r189#6
+ E: You're looking at the entrance to one of\nKamurocho's finest casinos... L'Amant.
+ R: ты смотришь на вход в одно из\nсамых изысканных казино камуро-тё... l'amant.
+45 r190
+ E: L'Amant?
+ R: l'amant?
+46 r191
+ E: French for "lover."
+ R: по-французски значит "любовник".
+47 r192#4
+ E: You know what they say. There's an amazing\nlover behind every coy bride.
+ R: знаешь, что говорят? за каждой скромной невестой скрывается страстный\nлюбовник.
+48 r192#6
+ E: "There's an amazing lover behind\nevery coy wife's back," right?
+ R: "за спиной каждой скромной жены\nскрывается страстный любовник", да?
+49 r193#4
+ E: Heh, well aren't you guys international.
+ R: хех, ну и насмотренные же вы \n ребята.
+50 r193#6
+ E: Gotta be classy if it's French.
+ R: раз по-французски, то должно быть изысканно.
+51 r194#4
+ E: Go down and have fun.\nAyabe-san will be here soon.
+ R: спускайтесь и развлекайтесь.\nаябэ-сан скоро будет здесь.
+52 r194#6
+ E: You can go have fun while\nAyabe-san's on his way.
+ R: можете пойти развлечься,\nпока аябэ-сан добирается сюда.
+53 r195
+ E: Here, these are on the house.
+ R: вот, это за счёт заведения.
+54 r196#4
+ E: So the stupid pond was just a front?
+ R: то есть тот дурацкий пруд был \n просто прикрытием?
+55 r196#6
+ E: So that pond was seriously\njust a front?
+ R: то есть тот пруд серьёзно\nбыл просто прикрытием?
+56 r197#4
+ E: Wowww.
+ R: вау.
+57 r197#6
+ E: Sure.
+ R: конечно.
+58 r198#4
+ E: Fine by me!
+ R: да без проблем!
+59 r198#6
+ E: Heh, fine by me.
+ R: хех, да без проблем.
+60 r199#4
+ E: Well, wanna see what they've got to offer?\nMay as well put those chips to use.
+ R: что ж, хочешь посмотреть, что они могут предложить?\nможем заодно и фишки потратить.
+61 r199#6
+ E: C'mon, let's see what this joint's got to offer.\nMight as well use those free chips.
+ R: пошли, посмотрим, что в этом заведении есть.\nможем заодно потратить те бесплатные фишки.
+62 r200#4
+ E: Playtime's over, Tak.\nC'mon, Ayabe's waiting.
+ R: всё, так, хватит играть.\nпошли, аябэ ждёт.
+63 r200#6
+ E: Hey, Tak. Playtime's just about over.\nC'mon, Ayabe's waiting.
+ R: эй, так. хватит играть.\nпошли, аябэ ждёт.
+64 r201#4
+ E: Good to see you, Kaito-san.
+ R: рад видеть тебя, кайто-сан.
+65 r201#6
+ E: Good seeing you, Kaito-san.\nAnd...
+ R: рад видеть тебя, кайто-сан.\nи...
+66 r202
+ E: I take it you're Yagami-san?
+ R: полагаю, вы ягами-сан?
+67 r203#4
+ E: Or would Yagami-sensei be more appropriate?
+ R: или, может, уместнее будет ягами-сэнсэй?
+68 r203#6
+ E: Or maybe Yagami-sensei\nwould be more appropriate?
+ R: или, может, уместнее будет\nягами-сэнсэй?
+69 r204
+ E: Whatever works for you.
+ R: как вам будет угодно.
+70 r205#4
+ E: Sorry about that whole test thing.
+ R: извините за ту проверку.
+71 r205#6
+ E: Sorry 'bout that test earlier.
+ R: извини за ту проверку.
+72 r206#4
+ E: Name's Ayabe,\nKamurocho Organized Crime Division.
+ R: меня зовут аябэ,\nотдел полиции камуро-тё по борьбе с организованной преступностью.
+73 r206#6
+ E: The name's Ayabe. Kamurocho police,\nOrganized Crime Division.
+ R: меня зовут аябэ. полиция камуро-тё,\nотдел по борьбе с организованной преступностью.
+74 r207
+ E: Pleasure.
+ R: приятно познакомиться.
+75 r208
+ E: So, how are you liking the casino?\nPretty swanky, huh?
+ R: ну, и как вам казино?\nшикарно, а?
+76 r209#4
+ E: Why, you the owner or something?
+ R: почему, ты вроде как владелец?
+77 r209#6
+ E: Why do you ask?\nDon't tell me you're the owner.
+ R: почему ты спрашиваешь?\nтолько не говори, что ты владелец.
+78 r210#4
+ E: Not quite.\nI do my part to keep it hidden, though.
+ R: не совсем.\nно я помогаю держать его в секрете.
+79 r210#6
+ E: Nah, I just do my part\nto keep the place hidden.
+ R: не, я просто помогаю\nдержать это место в секрете.
+80 r211#4
+ E: Cut a deal with the Tojo, too.\nBarely pay a lick of protection money now.
+ R: заключил сделку с тодзё.\nтеперь они почти не платят за крышу.
+81 r211#6
+ E: I cut a deal with the Tojo Clan,\nand now they barely pay a lick of protection money.
+ R: я заключил сделку с кланом тодзё,\nи теперь они почти не платят за крышу.
+82 r212#4
+ E: I guess I do practically run the place.
+ R: полагаю, я практически управляю этим местом.
+83 r212#6
+ E: ...You know, I guess I do\npractically run the place.
+ R: ...знаешь, полагаю, я\nпрактически управляю этим местом.
+84 r213#4
+ E: And you never invited me?\nI'm hurt.
+ R: и ты ни разу меня не пригласил?\nмне обидно.
+85 r213#6
+ E: And somehow, you never found the time\nto invite me.
+ R: и каким-то образом ты ни разу не нашёл время\nменя пригласить.
+86 r214#4
+ E: Sorry, I can't give you the VIP treatment\nwhen all you buy is the dirt off my shoes.
+ R: извини, но я не могу предоставить тебе vip-обслуживание,\nкогда всё, что ты покупаешь, — это грязь с моих ботинок.
+87 r214#6
+ E: You want VIP treatment when all you buy is my cheap dirt?\nSorry, but that's not how it works.
+ R: хочешь vip-обслуживание, когда всё, что ты покупаешь, — это моя дешёвая грязь?\nизвини, но так не пойдёт.
+88 r215#4
+ E: All right let's cut to the chase,\nshall we?
+ R: ладно, давай перейдём к делу,\nа?
+89 r215#6
+ E: Fine. Then why <font_kind=yakuza_italic>did</font_kind> you call us here?
+ R: ладно. тогда зачем ты нас позвал?
+90 r216#4
+ E: You know those Kyorei murder cases?\nThey're all managed by my boss. Guy named Kuroiwa.
+ R: знаешь те дела об убийствах клана кёрэй?\nими всеми занимается мой босс. парень по имени куроива.
+91 r216#6
+ E: About those Kyorei murder cases, with the eye shit...\nThe cop heading them is Kuroiwa, my boss.
+ R: насчёт тех дел об убийствах клана кёрэй, с этими глазами...\nими занимается куроива, мой босс.
+92 r217#4
+ E: He's the one who brought your captain in.
+ R: это он арестовал вашего капитана.
+93 r217#6
+ E: He's the one who brought Hamura in.
+ R: это он арестовал хамуру.
+94 r218#4
+ E: But thanks to you, Hamura walked,\nand now Kuroiwa's got egg on his face.
+ R: но благодаря вам хамура вышел,\nи теперь куроива облажался.
+95 r218#6
+ E: But... thanks to you, Hamura walked.\nAnd Kuroiwa got egg on his face.
+ R: но... благодаря вам хамура вышел.\nи куроива облажался.
+96 r219#4
+ E: Felt good, lemme tell you.\nI'm a fan of your work.
+ R: было приятно, скажу я вам.\nмне нравится ваша работа.
+97 r219#6
+ E: Now <font_kind=yakuza_italic>that</font_kind> felt good.\nLemme tell you, I'm a fan of your work.
+ R: было приятно.\nскажу я вам, мне нравится ваша работа.
+98 r220#4
+ E: So here, the first one's on the house.
+ R: так что вот, первый раз за \n счёт заведения.
+99 r220#6
+ E: So here you go.\nFirst hit's free.
+ R: так что вот.\nпервый раз за мой счёт.
+100 r221#4
+ E: Guess we got Kuroiwa to thank for this.
+ R: полагаю, за это мы должны благодарить \n куроиву.
+101 r221#6
+ E: Guess we got Kuroiwa\nto thank for this.
+ R: похоже, мы должны благодарить за это куроиву\n.
+102 r222#4
+ E: Now, I pulled together reports\non all the cases so far.
+ R: итак, я собрал отчёты\n по всем делам на данный момент.
+103 r222#6
+ E: Now, I pulled together the reports\non all your Mole's cases so far.
+ R: итак, я собрал отчёты\n по всем делам твоего крота на данный момент.
+104 r223#4
+ E: Three in total, including\nthe trial the other day.
+ R: всего три, включая\n недавний суд.
+105 r223#6
+ E: Three in total,\nincluding the trial the other day.
+ R: всего три,\nвключая недавний суд.
+106 r224#4
+ E: Not so fast.\nYou're on the hook if this shit gets out.
+ R: не так быстро.\n ты на крючке, если это дерьмо всплывёт.
+107 r224#6
+ E: Let's get one thing clear.\nYou're on the hook if this shit gets out.
+ R: давай проясним.\n ты на крючке, если это дерьмо всплывёт.
+108 r225#4
+ E: Pretty scary.\nAnd what happens if it does?
+ R: довольно страшно.\n и что будет, если всплывёт?
+109 r225#6
+ E: Scary.\nAnd what's the price if it does?
+ R: страшно.\n и какова цена, если всплывёт?
+110 r226#4
+ E: You're dead.
+ R: ты мертв.
+111 r226#6
+ E: Death.
+ R: смерть.
+112 r227
+ E4: Figured as much.
+ E6: I figured as much.
+ R: я так и думал.
+113 r228#4
+ E: Protect that with your life, huh?
+ R: защищай это ценой своей жизни, а?
+114 r228#6
+ E: In other words,\nprotect that envelope with your life.
+ R: другими словами,\n защищай этот конверт ценой своей жизни.
+115 r229#4
+ E: Will do.
+ R: сделаю.
+116 r229#6
+ E: Roger.
+ R: ясно.
+117 r230
+ E: <color=ｍonologue>(That's Kamurocho for you.\nShady as all hell, but you can get anything you want.)</color>
+ R: <color=ｍonologue>(это камурочо.\n тёмное место, но ты можешь получить всё, что захочешь.)</color>
+118 r231
+ E: Can you tell me more\nabout this Kuroiwa guy?
+ R: можешь рассказать мне больше\n об этом парне, куроиве?
+119 r232#4
+ E: He's the darling of\nthe Kamuro police station.
+ R: он любимчик\n полицейского участка камуро.
+120 r232#6
+ E: He's the "hero"\nof the Kamuro police station.
+ R: он "герой"\n полицейского участка камуро.

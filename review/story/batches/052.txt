@@ -1,0 +1,362 @@
+## speech_list_judge_main_c05
+1 r327#6
+ E: Alrighty. Me and Higashi'll go see\nwhat the Matsugane Family's up to, then.
+ R: хорошо. я и хигаси пойдём посмотрим,\nчто замышляет семья мацуганэ.
+2 r328
+ E4: Shouldn't be tough with Hamura outta the picture.
+ E6: Shouldn't be tough with Hamura gone.
+ R: без хамуры это не должно быть \n сложно.
+3 r329#4
+ E: Hey, I don't remember saying\nI was gonna help you...
+ R: эй, я не помню, чтобы говорил,\nчто собираюсь тебе помогать...
+4 r329#6
+ E: Come on. I didn't sign up for this...
+ R: постой. я на это не подписывался...
+5 r330#4
+ E: By the way, Yagami-san.
+ R: кстати, ягами-сан.
+6 r330#6
+ E: By the way...
+ R: кстати...
+7 r331#4
+ E: What ever happened to that guy\nfrom three years ago? Shinpei Okubo.
+ R: что случилось с тем парнем\nтри года назад? синпей окубо.
+8 r331#6
+ E: Remember that guy you saved? Shinpei Okubo, right?\nWhat happened to that guy?
+ R: помнишь того парня, которого ты спас? синпей окубо, верно?\nчто с ним случилось?
+9 r332#4
+ E: He's in the detention center.\nBeen there since they gave him his death sentence.
+ R: он в следственном изоляторе.\nсидит там с тех пор, как ему вынесли смертный приговор.
+10 r332#6
+ E: He's in prison now. Death row.\nThat's where he'll stay until his time's up.
+ R: он сейчас в тюрьме. камера смертников.\nтам он и останется, пока не придёт его время.
+11 r333#4
+ E: Have you ever gone to see him, Yagami-san?
+ R: ты когда-нибудь ходил к нему, ягами-сан?
+12 r333#6
+ E: Yagami-san, have you ever\ngone to see him?
+ R: ягами-сан, ты когда-нибудь\nходил к нему?
+13 r334#4
+ E: No. Why would I?
+ R: нет. зачем мне это?
+14 r334#6
+ E: Nope. Not once.
+ R: нет. ни разу.
+15 r335#4
+ E: Why do you ask anyway?
+ R: почему ты вообще спрашиваешь?
+16 r335#6
+ E: Why are you asking me this?
+ R: а почему ты спрашиваешь?
+17 r336#4
+ E: I dunno,\nI was wondering what he was like.
+ R: не знаю,\nмне было интересно, какой он.
+18 r336#6
+ E: I dunno. I was wondering\nwhat Okubo was like.
+ R: не знаю. мне было интересно,\nкакой окубо.
+19 r337#4
+ E: The case got tons of news coverage,\nyou know.
+ R: дело получило широкую огласку в прессе,\nзнаешь.
+20 r337#6
+ E: The case got tons of\nnews coverage, you know.
+ R: дело получило широкую огласку\nв прессе, знаешь.
+21 r339#4
+ E: I was also wondering what you thought.\nAbout the case.
+ R: мне также было интересно, что ты думаешь.\nоб этом деле.
+22 r339#6
+ E: Yagami-san... I was also wondering what you thought.\nAbout the case, I mean.
+ R: ягами-сан... мне также было интересно, что ты думаешь.\nоб этом деле, то есть.
+23 r340
+ E4: Did you really think that he was innocent?
+ E6: Did you really think he was innocent?
+ R: ты действительно думал, что он невиновен?
+24 r341#4
+ E: Probably.
+ R: наверное.
+25 r341#6
+ E: ...Guess I did.
+ R: ...наверное, да.
+26 r342
+ E: But then he walked...\nand killed his girlfriend.
+ R: но потом он вышел...\nи убил свою девушку.
+27 r343#4
+ E: You defended him for that too, yeah?
+ R: ты и за это его защищал, \n да?
+28 r343#6
+ E: You defended him\nfor that too, yeah?
+ R: ты его защищал\nи за это тоже, да?
+29 r344
+ E: <color=ｍonologue>(...I did. Okubo-san asked me to\nafter he murdered Emi-chan in cold blood.)</color>
+ R: <color=ｍonologue>(...да. окубо-сан попросил меня об этом\nпосле того, как хладнокровно убил эми-тян.)</color>
+30 r345#4
+ E: Yeah.
+ R: да.
+31 r345#6
+ E: ...Yes.
+ R: ...да.
+32 r346#4
+ E: Did you believe him then, too?
+ R: ты и тогда ему верил?
+33 r346#6
+ E: So even then?\nYou still believed in him?
+ R: и даже тогда?\nты всё ещё верил в него?
+34 r347#4
+ E: He kept saying the same thing.\nHow he could never have killed anyone.
+ R: он твердил одно и то же.\nчто он никогда никого не мог убить.
+35 r347#6
+ E: Okubo kept saying the same thing.\nHow he would never kill them.
+ R: окубо твердил одно и то же.\nчто он никогда бы их не убил.
+36 r348#4
+ E: But...
+ R: но...
+37 r348#6
+ E: But I...
+ R: но я...
+38 r349
+ E: I didn't believe him, no.
+ R: я ему не верил, нет.
+39 r350#4
+ E: Fighting for him in court made me\nsick to my stomach.
+ R: защищая его в суде, меня\nтошнило.
+40 r350#6
+ E: Every time I declared his innocence in that court...\nI felt sick to my stomach.
+ R: каждый раз, когда я заявлял о его невиновности в суде...\nменя тошнило.
+41 r351#4
+ E: Do you think he deserves the death penalty?
+ R: ты думаешь, он заслуживает смертной казни?
+42 r351#6
+ E: Okay. So you figure Okubo deserves\nthe death penalty?
+ R: хорошо. так ты считаешь, что окубо заслуживает\nсмертной казни?
+43 r353#4
+ E: That's enough of the questions, Sugiura.
+ R: хватит вопросов, сугиура.
+44 r353#6
+ E: That's enough already, Sugiura.
+ R: хватит уже, сугиура.
+45 r354#4
+ E: My bad.\nWas that too far?
+ R: виноват.\nя перегнул палку?
+46 r354#6
+ E: Did I push it too far?
+ R: я перегнул?
+47 r355
+ E: Nah.
+ R: неа.
+48 r356
+ E: If you say so.
+ R: если ты так говоришь.
+49 r357#4
+ E: Um... Yagami-san.
+ R: эм... ягами-сан.
+50 r357#6
+ E: Um... Yagami-san?
+ R: эм... ягами-сан?
+51 r358#4
+ E: You're heading to the ADDC now, yes?
+ R: ты сейчас направляешься в цзл, верно?
+52 r358#6
+ E: You ready to go?\nTo the ADDC, I mean?
+ R: ты готов идти?\nв цзл, то есть?
+53 r359
+ E4: I'm gonna grab a taxi for us.\nI'll wait for you over on Park Boulevard.
+ E6: I'm going to grab a taxi for us.\nI'll wait for you on Park Boulevard.
+ R: я пойду вызывать нам такси.\nподожду тебя на парк-бульвар.
+54 r360#4
+ E: Over here, Yagami-san!\nI have a taxi for us!
+ R: сюда, ягами-сан!\nя поймал нам такси!
+55 r360#6
+ E: Yagami-san, over here!\nI have a taxi for us!
+ R: ягами-сан, сюда!\nя поймал нам такси!
+56 r361
+ E: The ADDC, huh?
+ R: в цзл, да?
+57 r362
+ E: This has gotta be fate or somethin'...
+ R: это должно быть судьба или что-то \n в этом роде...
+58 r363
+ E4: Don't get the wrong idea.
+ E6: Don't get the wrong idea, yeah?
+ R: не пойми меня неправильно.
+59 r364#4
+ E: I'm not one of your little buddies.\nRemember that.
+ R: я не один из твоих дружков.\nзапомни это.
+60 r364#6
+ E: I'm not one of your little buddies.
+ R: я не один из твоих дружков.
+61 r365
+ E: Do you have an appointment, sir?
+ R: у вас есть запись на приём, \n сэр?
+62 r366#4
+ E: I don't, sorry. My name is Hoshino, from the Genda\nLaw Office. This is my partner, Yagami.
+ R: нет, извините. меня зовут хошино, из юридической фирмы "генда".\nэто мой партнер, ягами.
+63 r366#6
+ E: No, sorry... I'm Hoshino, from the Genda Law Office.\nThis is my partner, Yagami.
+ R: нет, извините... я хошино, из юридической фирмы "генда".\nэто мой партнер, ягами.
+64 r367#4
+ E: We're here to talk about a murder\nthat took place in Kamurocho yesterday.
+ R: мы здесь, чтобы поговорить об убийстве,\nкоторое произошло вчера в камурочо.
+65 r367#6
+ E: You see, we're investigating a murder\nthat happened in Kamurocho.
+ R: видите ли, мы расследуем убийство,\nкоторое произошло в камурочо.
+66 r368#4
+ E: A murder...?
+ R: убийство...?
+67 r368#6
+ E: Ah...?
+ R: а...?
+68 r369#4
+ E: A coworker of ours, name's Shintani.\nHe was the victim.
+ R: наш коллега, по имени синтани.\nон был жертвой.
+69 r369#6
+ E: One of our lawyers, Shintani,\nwas the victim.
+ R: один из наших адвокатов, синтани,\nбыл жертвой.
+70 r370
+ E: Huh?
+ R: ха?
+71 r371#4
+ E: We have a record that he called\nthis center before he was killed.
+ R: у нас есть запись, что он звонил\nв этот центр перед тем, как был убит.
+72 r371#6
+ E: As far as we can tell, he called this center\nbefore he was killed.
+ R: насколько нам известно, он звонил в этот центр\nперед тем, как был убит.
+73 r372#4
+ E: We're hoping you could help us track down\nexactly who he spoke to?
+ R: мы надеемся, что вы сможете помочь нам выяснить,\nс кем именно он разговаривал?
+74 r372#6
+ E: If it's all right, could we maybe find out\nwho he spoke to?
+ R: если можно, не могли бы мы узнать,\nс кем он разговаривал?
+75 r373
+ E4: I'm very sorry, sir...\nBut I can't provide such private information.
+ E6: I'm very sorry, sir...\nbut I can't provide such private information.
+ R: мне очень жаль, сэр...\nно я не могу предоставить такую личную информацию.
+76 r374
+ E: Not the friendliest girl in town, huh?
+ R: не самая дружелюбная девушка в городе, \n да?
+77 r375#4
+ E: We're not exactly welcome guests here.
+ R: нас здесь не очень-то ждут.
+78 r375#6
+ E: Guess we're not really welcome here.
+ R: похоже, нас здесь не очень-то рады \n видеть.
+79 r376#4
+ E: After I busted my ass to pass the bar,\nI always figured I'd have my pick of the ladies...
+ R: после того, как я вкалывал как проклятый, чтобы сдать экзамен на адвоката,\nя всегда думал, что у меня будет большой выбор женщин...
+80 r376#6
+ E: After I worked so hard to pass the bar and everything.\nI was thinking the ladies'd come flocking to me...
+ R: после того, как я так усердно работал, чтобы сдать экзамен на адвоката.\nя думал, что женщины будут толпами ко мне бегать...
+81 r377#4
+ E: Right this way, please.
+ R: пройдёмте сюда, пожалуйста.
+82 r377#6
+ E: Right this way.
+ R: пройдёмте сюда.
+83 r378
+ E: Straight ahead is the ADDC's general ward.\nWaku-san's room is on the 4th floor.
+ R: прямо по коридору находится общее отделение addc.\nпалата ваку-сана на 4 этаже.
+84 r379#4
+ E: Let's get this over with already.
+ R: давай уже покончим с этим.
+85 r379#6
+ E: Come on, let's get this\nover with already.
+ R: ну же, давай уже\nпокончим с этим.
+86 r380
+ E: Okubo's going down,\nno matter how you slice it.
+ R: окубо сядет,\nкак ни крути.
+87 r381
+ E: (I need to follow Terasawa-san.)
+ R: (мне нужно следовать за терасавой-сан.)
+88 r382
+ E: Hey, Yagami. You're never gonna last\nif you keep taking cases like this.
+ R: эй, ягами. долго ты так не протянешь,\nесли будешь браться за такие дела.
+89 r383
+ E: Criminal suits are a constant test of your conviction.\nYour sense of justice.
+ R: уголовные дела — это постоянная проверка твоих убеждений.\nтвоего чувства справедливости.
+90 r384
+ E: They don't even pay that well.
+ R: и платят за них не так \n уж много.
+91 r385#4
+ E: Careful who you say that around.
+ R: поосторожнее с такими разговорами.
+92 r385#6
+ E: Oh yeah? Careful who you say that around.
+ R: правда? поосторожнее с такими разговорами.
+93 r386#4
+ E: Look, just chill out, okay?
+ R: слушай, просто расслабься, ладно?
+94 r386#6
+ E: Take it from me.
+ R: поверь мне.
+95 r387#4
+ E: Take it from me. I've been around\nthe block way longer than you have.
+ R: поверь мне. я в этом деле\nнамного дольше тебя.
+96 r387#6
+ E: I've been around the block\nway longer than you have.
+ R: я в этом деле намного\nдольше тебя.
+97 r388
+ E4: This was the room assigned to Waku-san.
+ E6: This was Waku-san's room.
+ R: это была палата ваку-сана.
+98 r389
+ E: What's down there?
+ R: что там внизу?
+99 r390#4
+ E: That's the research wing where\nthey develop all our new drugs.
+ R: там исследовательское крыло, где\nразрабатывают все наши новые лекарства.
+100 r390#6
+ E: That leads to the pharmaceutical research wing.\nThey develop all our new drugs there.
+ R: там находится фармацевтическое исследовательское крыло.\nтам разрабатывают все наши новые лекарства.
+101 r391
+ E: Oh.
+ R: о.
+102 r392
+ E4: You can't get in without a gold keycard,\nthough. Not even I have one.
+ E6: You can't get in without a gold keycard, though.\nNot even I have one.
+ R: туда не попасть без золотой карты доступа.\nдаже у меня её нет.
+103 r393#4
+ E: Gold, huh?
+ R: золотой, значит?
+104 r393#6
+ E: ...Gold, huh?
+ R: ...золотой, значит?
+105 r394
+ E: I suppose because it's the heart\nof the Center's operations.
+ R: наверное, потому что это сердце\nвсей деятельности центра.
+106 r395#4
+ E: Heh, sounds like it's a whole nother world\nback there. Security like that must be a bitch.
+ R: хех, похоже, там целый другой мир\nс такой-то охраной.
+107 r395#6
+ E: Heh, sounds like a whole 'nother\nhigh-security world back there.
+ R: хех, похоже, там целый другой\nмир с высоким уровнем безопасности.
+108 r397
+ E: C'mon, Yagami.
+ R: давай, ягами.
+109 r398#4
+ E: Before he died, Waku-san spent\nmost of his time in here.
+ R: до своей смерти ваку-сан проводил\nбольшую часть времени здесь.
+110 r398#6
+ E: This is the room Waku-san stayed in\nbefore his death.
+ R: в этой палате ваку-сан находился\nдо своей смерти.
+111 r399
+ E: And when was he admitted?
+ R: а когда его госпитализировали?
+112 r400#4
+ E: Two years ago, with Alzheimer's.
+ R: два года назад, с болезнью альцгеймера.
+113 r400#6
+ E: Two years ago. With Alzheimer's.
+ R: два года назад. с болезнью альцгеймера.
+114 r401#4
+ E: Some kinda dementia, right?
+ R: что-то вроде деменции, да?
+115 r401#6
+ E: So he had dementia?
+ R: значит, у него была деменция?
+116 r402
+ E: Alzheimer's is a neurodegenerative disease\nthat leads to dementia, yes.
+ R: болезнь альцгеймера — это нейродегенеративное заболевание,\nкоторое приводит к деменции, да.
+117 r403#4
+ E: In fact, it's the cause of almost\n70% of all dementia cases.
+ R: фактически, это причина почти\n70% всех случаев деменции.
+118 r403#6
+ E: In fact, Alzheimer's is the cause of almost\n70% of all dementia cases.
+ R: фактически, болезнь альцгеймера — причина почти\n70% всех случаев деменции.

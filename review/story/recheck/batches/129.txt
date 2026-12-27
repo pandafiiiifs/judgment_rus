@@ -1,0 +1,190 @@
+## speech_list_judge_main_c10
+1 r250#6 [калька; калька]
+ -1 Okay... I think we lost 'em. | хорошо... кажется, мы от них оторвались.
+ E: What about... Kaito-san?
+ O: а как насчет... кайто-сана?
+ N: а... кайто-сан?
+ W: «what about» → не «а как насчет»
+ +1 Hamura shot him in the stomach... Those yakuza\nhave him now. That's all we know. | хамура выстрелил ему в живот... эти якудза\nтеперь его держат. это всё, что мы знаем.
+2 r252#4 [калька; калька]
+ -1 Hamura shot him in the stomach...\nso he'd have to carry him out. After that, I dunno. | хамура выстрелил ему в живот...\nтак что им пришлось его унести. что было дальше, не знаю.
+ E: Dammit. We've gotta go after him!
+ O: черт. мы должны идти за ним!
+ N: чёрт. надо идти за ним!
+ W: «we've gotta go after him» → не «мы должны идти за ним»
+ +1 ...Hold on.\nHow'd you know where we were? | ...подожди.\nоткуда ты узнал, где мы?
+3 r252#6 [калька; калька]
+ -1 Hamura shot him in the stomach... Those yakuza\nhave him now. That's all we know. | хамура выстрелил ему в живот... эти якудза\nтеперь его держат. это всё, что мы знаем.
+ E: Damn it! We've gotta go after him!
+ O: черт! мы должны идти за ним!
+ N: чёрт! надо идти за ним!
+ W: то же
+ +1 ...Hold on. How'd you know\nwhere we were? | ...подожди. откуда ты узнал,\nгде мы?
+4 r255#4 [калька; калька]
+ -1 I was sittin' in the van listening in on the Matsugane office.\nThey all rolled out, so I followed. | я сидел в фургоне и слушал офис мацугане.\nони все выехали, поэтому я последовал за ними.
+ E: Do you know where Hamura's holed up, then?\nMaybe they dropped a hint while you were listening.
+ O: тогда ты знаешь, где скрывается хамура?\nможет быть, они обмолвились, пока ты слушал.
+ N: так ты знаешь, где прячется хамура?\nможет, они обмолвились, пока ты слушал.
+ W: «тогда ты знаешь» — дословно
+ +1 Hm... I did hear them mention\nthe "Soleil Building" once or twice. | хм... я слышал, как они упоминали\n"здание солей" пару раз.
+5 r255#6 [калька; калька]
+ -1 I was listening to the Matsugane office, since I was\nstuck sitting back here. They rolled out, so I followed. | я слушал офис мацугане, так как я\nторчал здесь. они выехали, поэтому я последовал за ними.
+ E: Do you know where Hamura's holed up, then?\nWas there any hint of it as you listened?
+ O: тогда ты знаешь, где скрывается хамура?\nбыли ли какие-нибудь намёки, пока ты слушал?
+ N: так ты знаешь, где прячется хамура?\nони хоть как-то намекали, пока ты слушал?
+ W: «были ли какие-нибудь намёки» — дословно
+ +1 Hm... I did hear them mention\nthe "Soleil Building" once or twice. | хм... я слышал, как они упоминали\n"здание солей" пару раз.
+6 r257#4 [калька; калька]
+ -1 Hm... I did hear them mention\nthe "Soleil Building" once or twice. | хм... я слышал, как они упоминали\n"здание солей" пару раз.
+ E: You think that's where\nthey took Kaito-san?
+ O: думаешь, это то место,\nкуда они отвезли кайто-сана?
+ N: думаешь, кайто-сана\nотвезли туда?
+ W: «думаешь, это то место, куда» — дословно
+ +1 Can't say for sure.\nHe could be anywhere, really. | не могу сказать наверняка.\nна самом деле он может быть где угодно.
+7 r257#6 [калька; калька]
+ -1 Hm... I did hear them mention\nthe "Soleil Building" once or twice. | хм... я слышал, как они упоминали\n"здание солей" пару раз.
+ E: Soleil...? Think that's where they\ntook Kaito-san?
+ O: солей...? думаешь, это то место, куда они\nотвезли кайто-сана?
+ N: солей...? думаешь, кайто-сана\nотвезли туда?
+ W: то же
+ +1 Can't say for sure.\nHe could be anywhere. | не могу сказать наверняка.\nон может быть где угодно.
+8 r259#4 [калька; калька]
+ -1 Can't say for sure.\nHe could be anywhere, really. | не могу сказать наверняка.\nна самом деле он может быть где угодно.
+ E: But it's worth lookin' into. It sounded like\nSoleil has been abandoned for a while.
+ O: но стоит проверить. похоже, что\nсолей был заброшен на какое-то время.
+ N: но стоит проверить. судя по разговорам,\n"солей" давно заброшен.
+ W: «похоже, что солей был заброшен на какое-то время» — дословно
+ +1 We can second-guess ourselves later,\nthen. Let's get moving. | гадать будем потом.\nпоехали.
+9 r259#6 [калька; калька]
+ -1 Can't say for sure.\nHe could be anywhere. | не могу сказать наверняка.\nон может быть где угодно.
+ E: But I think it's gotta be some kinda\nabandoned building in Kamurocho.
+ O: но я думаю, это должно быть какое-то\nзаброшенное здание в камурочо.
+ N: но, по-моему, это какое-то\nзаброшенное здание в камурочо.
+ W: «это должно быть» — дословно
+ +1 We can second-guess ourselves later.\nLet's go. | гадать будем потом.\nпоехали.
+10 r260#4 [калька; калька]
+ -1 But it's worth lookin' into. It sounded like\nSoleil has been abandoned for a while. | но стоит проверить. судя по разговорам,\n"солей" давно заброшен.
+ E: We can second-guess ourselves later,\nthen. Let's get moving.
+ O: тогда мы можем гадать потом.\nпоехали.
+ N: гадать будем потом.\nпоехали.
+ W: «тогда мы можем гадать потом» — дословно
+ +1 Sounds good. | договорились.
+11 r260#6 [калька; калька]
+ -1 But I think it's gotta be some kinda\nabandoned building in Kamurocho. | но, по-моему, это какое-то\nзаброшенное здание в камурочо.
+ E: We can second-guess ourselves later.\nLet's go.
+ O: тогда мы можем гадать потом.\nпоехали.
+ N: гадать будем потом.\nпоехали.
+ W: «тогда мы можем гадать потом» — дословно
+ +1 Yeah. | да.
+12 r261#4 [калька; калька]
+ -1 We can second-guess ourselves later,\nthen. Let's get moving. | гадать будем потом.\nпоехали.
+ E: Sounds good.
+ O: звучит неплохо.
+ N: договорились.
+ W: «sounds good» → не «звучит неплохо»
+ +1 That's it.\nThe Soleil Building. | это оно.\nздание солей.
+13 r264#4 [калька; калька]
+ -1 Hold on, I recognize those guys out front.\nThey're Matsugane for sure. | подожди, я узнаю этих парней у входа.\nони точно из мацугане.
+ E: Does that mean Kaito-san's\nactually in there?
+ O: значит ли это, что кайто-сан\nдействительно там?
+ N: значит, кайто-сан\nи правда там?
+ W: «значит ли это» — дословно
+ +1 Hard to tell from out here.\nLooks like their guard's down, though. | трудно сказать отсюда.\nпохоже, что они потеряли бдительность.
+14 r268#4 [калька; калька]
+ -1 You ready, Yagami-san? | ты готов, ягами-сан?
+ E: Yeah, let's do it.
+ O: да, давай сделаем это.
+ N: да, давай.
+ W: «let's do it» → не «давай сделаем это»
+ +1 Not yet, sorry. | ещё нет, извини.
+15 r272#4 [калька; калька]
+ -1 You ready yet, Yagami-san?\nWe're breakin' in there, right? | ты уже готов, ягами-сан?\nмы же туда вламываемся, верно?
+ E: Yeah, let's do it.
+ O: да, давай сделаем это.
+ N: да, давай.
+ W: то же
+ +1 Huh? Oh, good. | а? о, хорошо.
+16 r285#4 [калька; калька]
+ -1 Yagami-san! | ягами-сан!
+ E: Lemme guess, turn the lights on?\nCan't you do it yourself?
+ O: дай угадаю, включить свет?\nты не можешь сделать это сам?
+ N: дай угадаю, включить свет?\nсам не можешь?
+ W: «can't you do it yourself» → не «ты не можешь сделать это сам»
+ +1 How... DARE you! | как... ты смеешь!
+17 r286#6 [калька; калька]
+ -1 Yeah, yeah, the lights.\nI get it already. | да, да, свет.\nя уже понял.
+ E: You think you're real clever, huh?
+ O: ты думаешь, ты очень умный, да?
+ N: думаешь, ты самый умный, да?
+ W: «ты думаешь, ты очень умный» — дословно
+ +1 Sugiura... Glad you're okay.\nHelp me with this lug. | сугиура... рад, что ты в порядке.\nпомоги мне с этим громилой.
+18 r293#4 [калька; калька]
+ -1 Still acting tough with lead in your stomach?\nWho you trying to impress? | всё строишь из себя крутого с пулей в животе?\nкого ты хочешь впечатлить?
+ E: Yo. Lemme jump in, too.
+ O: эй. дайте и мне присоединиться.
+ N: эй. я тоже в деле.
+ W: «lemme jump in, too» → не «дайте и мне присоединиться»
+ +1 Higashi... | хигаши...
+19 r293#6 [калька; калька]
+ -1 Still actin' tough with lead in your stomach?\nCome on... | всё строишь из себя крутого с пулей в животе?\nну же...
+ E: Yo. We don't have all day.
+ O: эй. у нас не весь день.
+ N: эй. время не ждёт.
+ W: «we don't have all day» → не «у нас не весь день»
+ +1 Higashi... | хигаши...
+20 r296#4 [калька; калька]
+ -1 Matsugane-san, too... | мацугане-сан тоже...
+ E: My van's right outside.
+ O: мой фургон прямо снаружи.
+ N: мой фургон у входа.
+ W: «right outside» → не «прямо снаружи»
+ +1 Got it. | понял.
+21 r296#6 [калька; калька]
+ -1 Matsugane-san... | мацугане-сан...
+ E: My van's right outside.
+ O: мой фургон прямо снаружи.
+ N: мой фургон у входа.
+ W: «right outside» → не «прямо снаружи»
+ +1 Gotcha. | понял.
+22 r303#4 [калька; калька]
+ -1 Took you long enough. | долго же вы добирались.
+ E: Hey. It's about time\nyou give us some answers.
+ O: эй. давно пора\nдать нам ответы.
+ N: эй. пора бы тебе\nнам кое-что рассказать.
+ W: «давно пора дать нам ответы» — дословно
+ +1 I'm done wasting time on you,\nso just cooperate and it'll all be fine. | я больше не буду тратить на вас время,\nтак что просто сотрудничайте, и всё будет хорошо.
+23 r303#6 [калька; калька]
+ -1 At least you understand now, boss. | по крайней мере, теперь ты всё\nпонимаешь, босс.
+ E: Hey. It's about time we got\nsome answers.
+ O: эй. давно пора получить\nкакие-то ответы.
+ N: эй. пора бы нам\nполучить ответы.
+ W: то же
+ +1 I'm done wasting time on you,\nso I suggest you cooperate. | я больше не буду тратить на вас время,\nпоэтому предлагаю вам сотрудничать.
+24 r306#6 [калька; калька]
+ -1 Ngh... | нгх...
+ E: Don't tell me the Mole abandoned you?\nNot much use if he won't come when you need help.
+ O: не говори мне, что крот тебя бросил?\nне очень-то он полезен, если не приходит, когда нужна помощь.
+ N: неужто крот тебя бросил?\nкакой от него толк, если он не приходит на помощь.
+ W: «don't tell me» → не «не говори мне»; вторая строка была слишком длинной
+ +1 Boss... If I die here,\nthis is gonna get even uglier. | босс... если я здесь умру,\nвсё станет ещё хуже.
+25 r314#4 [калька; калька]
+ -1 Boss! | босс!
+ E: Pick your poison, Hamura. You die betraying\nthe Mole, or you die defending him.
+ O: выбирай свою смерть, хамура. ты умрешь, предав\nкрота, или умрешь, защищая его.
+ N: выбирай, хамура. умрёшь, предав\nкрота, или умрёшь, защищая его.
+ W: «pick your poison» → не «выбирай свою смерть»
+ +1 <color=ｍonologue>(This oughta be good.)</color> | <color=ｍonologue>(вот это будет интересно.)</color>
+26 r318#4 [калька; калька]
+ -1 We're going to bring\nthis murderer to justice. | мы привлечем\nэтого убийцу к ответственности.
+ E: Now tell me where I can find him.\nAnd his identity.
+ O: теперь скажи мне, где я могу его найти.\nи его имя.
+ N: а теперь говори, где его найти.\nи кто он такой.
+ W: «скажи мне, где я могу его найти. и его имя» — дословно
+ +1 Answer me! | отвечай!
+27 r318#6 [калька; калька]
+ -1 We'll bring the Mole to justice. | мы привлечем крота к ответственности.
+ E: Now tell me where I can find him.\nAnd his identity.
+ O: теперь скажи мне, где я могу его найти.\nи его имя.
+ N: а теперь говори, где его найти.\nи кто он такой.
+ W: «скажи мне, где я могу его найти. и его имя» — дословно
+ +1 If you want to live, answer me! | если хочешь жить, отвечай!

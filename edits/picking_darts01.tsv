@@ -1,0 +1,20 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#1:name	Solo	Solo	соло	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#2:name	Ryan	Ryan	райан	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#3:name	Sana Mihama	Sana Mihama	сана михама	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#4:name	Sana Mihama	Sana Mihama	сана михама	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#5:name	Tsukino Saotome	Tsukino Saotome	цукино саотомэ	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#6:name	Amane	Amane	аманэ	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#7:name	Nanami Matsuoka	Nanami Matsuoka	нанами мацуока	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#8:name	Daichi Ryuzenji	Daichi Ryuzenji	дайти рюдзэндзи	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#9:name	Tsukino Saotome	Tsukino Saotome	цукино саотомэ	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#10:name	Yukiko Tonegawa	Yukiko Tonegawa	юкико тонэгава	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#11:name	Nanami Matsuoka	Nanami Matsuoka	нанами мацуока	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_darts_rival_info_judge.bin	#12:name	Amane	Amane	аманэ	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_picking_job_picking_job.bin	message:table/mission_context:text	${first} ${last} (${pattern}): ${money} yen	${first} ${last} (${pattern}): ${money} yen	${first} ${last} (${pattern}): ${money} иен	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_picking_job_picking_job.bin	message:table/job_reception:text	You have a job request.	You have a job request.	поступил заказ.	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_picking_job_picking_job.bin	message:table/mission_thumbturn:text	Thumb turn bypass	Thumb turn bypass	поворотная защёлка	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_picking_job_picking_job.bin	message:table/mission_picking:text	Lock Picking	Lock Picking	вскрытие замка	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_picking_job_picking_job.bin	message:table/dlg_msg_get_money:text	Gained ${money} yen 	Gained ${money} yen 	получено ${money} иен 	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_picking_job_picking_job.bin	message:table/talk_pay_moeny:text	Here's your payment for today.	Here's your payment for today.	вот плата за сегодня.	игровая подпись или короткая подсказка
+задания и соперники	en/minigame_picking_job_picking_job.bin	message:table/mission_close:text	Close	Close	закрыть	игровая подпись или короткая подсказка

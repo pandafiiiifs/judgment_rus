@@ -1,0 +1,295 @@
+## speech_list_judge_main_c06
+1 r215
+ E: You're still at the ADDC, yeah?\nJust gimme some time. I'll call you if I find anything.
+ R: ты все еще в црму, да?\nдай мне немного времени. я позвоню, если что-нибудь найду.
+2 r216#4
+ E: Oh, Yagami-san.
+ R: о, ягами-сан.
+3 r216#6
+ E: Um... Yagami-san?
+ R: эм... ягами-сан?
+4 r217#4
+ E: Um, I'm going to head back to the office.\nI just got an email from Saori-san.
+ R: эм, я собираюсь вернуться в офис.\nмне только что пришло письмо от саори-сан.
+5 r217#6
+ E: I'm, uh... going to head back to the office.\nI just got an email from Saori-san.
+ R: я, э... собираюсь вернуться в офис.\nмне только что пришло письмо от саори-сан.
+6 r218#4
+ E: Apparently a journalist named Hattori barged\ninto the office. Says he wants to interview you.
+ R: похоже, какой-то журналист по имени хаттори вломился\nв офис. говорит, что хочет взять у тебя интервью.
+7 r218#6
+ E: Just now, a journalist named Hattori barged into the office.\nSaid he was looking for you, Yagami-san.
+ R: только что какой-то журналист по имени хаттори вломился в офис.\nсказал, что ищет тебя, ягами-сан.
+8 r219#4
+ E: Me?
+ R: меня?
+9 r219#6
+ E: Huh?
+ R: а?
+10 r220#4
+ E: It sounds like he's looking\ninto Shintani-sensei's murder, too.
+ R: похоже, он тоже расследует\nубийство синтани-сенсея.
+11 r220#6
+ E: He must be looking into\nShintani-sensei's murder, too.
+ R: он, должно быть, тоже расследует\nубийство синтани-сенсея.
+12 r221
+ E: At least that's what Saori-san said.
+ R: по крайней мере, так сказала саори-сан.
+13 r222 [кальк]
+ E: Anyway, I'll go ahead and drive him off.
+ R: в любом случае, я пойду и \n прогоню его.
+14 r223#4
+ E: You'll be Genda-sensei's ace attorney\nbefore you know it.
+ R: ты станешь звездным адвокатом генды-сенсея\nраньше, чем ты думаешь.
+15 r223#6
+ E: You'll be Genda-sensei's ace attorney\nbefore you know it, Hoshino-kun.
+ R: ты станешь звездным адвокатом генды-сенсея\nраньше, чем ты думаешь, хошино-кун.
+16 r224#4
+ E: Nah, I don't know if I'm\nready for that. Honestly.
+ R: нет, я не знаю, готов ли я\nк этому. честно.
+17 r224#6
+ E: Ah... No way.\nHonestly, I'd rather not.
+ R: ах... ни за что.\nчестно говоря, я бы не хотел.
+18 r225#4
+ E: Why?
+ R: почему?
+19 r225#6
+ E: Hm?
+ R: хм?
+20 r226#4
+ E: Too much responsibility\nfor a guy my age, you know?
+ R: слишком большая ответственность\nдля парня моего возраста, понимаешь?
+21 r226#6
+ E: I mean, it's too much responsibility\nfor a guy like me.
+ R: в смысле, это слишком большая ответственность\nдля такого парня, как я.
+22 r227#4
+ E: I think I make a much better\nsidekick for now.
+ R: я думаю, что пока что я гораздо лучший\nнапарник.
+23 r227#6
+ E: I think I make a much\nbetter sidekick for now.
+ R: я думаю, что пока что я гораздо\nлучший напарник.
+24 r228
+ E: Okay, but when that gets old?
+ R: ладно, а когда это надоест?
+25 r229#4
+ E: I don't know that it will.
+ R: не знаю, надоест ли.
+26 r229#6
+ E: I don't know that it ever will.
+ R: не знаю, надоест ли когда-нибудь.
+27 r230#4
+ E: Being a professional sidekick\nfor the rest of my life sounds okay to me.
+ R: быть профессиональным напарником\nдо конца жизни звучит неплохо.
+28 r230#6
+ E: Being a professional sidekick for the\nrest of my life sounds okay to me.
+ R: быть профессиональным напарником до\nконца жизни звучит неплохо.
+29 r231#4
+ E: I'll see you later!
+ R: увидимся позже!
+30 r231#6
+ E: I should be going.
+ R: мне пора идти.
+31 r232
+ E: <color=ｍonologue>(Guess I'm on standby 'til\nSugiura gets in touch with me.)</color>
+ R: <color=ｍonologue>(полагаю, я в режиме ожидания, пока\nсугиура не свяжется со мной.)</color>
+32 r233#4
+ E: Yagami-san? It's Sugiura.
+ R: ягами-сан? это сугиура.
+33 r233#6
+ E: Hello? It's Sugiura.
+ R: алло? это сугиура.
+34 r234#4
+ E: Wanna meet up and talk Kajihira?\nHeard of a place called Koi Bride?
+ R: хочешь встретиться и поговорить о кадзихире?\nслышал о месте под названием "карп-невеста"?
+35 r234#6
+ E: I did some digging, found stuff on Kajihira.\nWe can meet up. Know a place called Koi Bride?
+ R: я покопался, нашел кое-что о кадзихире.\nможем встретиться. знаешь место под названием "карп-невеста"?
+36 r235#4
+ E: Unfortunately, yeah.\nHow do you all know this place?
+ R: к сожалению, да.\nоткуда вы все знаете это место?
+37 r235#6
+ E: Unfortunately, yeah.\nIs it really that famous?
+ R: к сожалению, да.\nэто действительно настолько известное место?
+38 r236#4 [кальк]
+ E: Just gotta have connections?\nAnyway, I'll see you there.
+ R: просто нужны связи?\nв любом случае, увидимся там.
+39 r236#6 [кальк]
+ E: Only if you've got the connections.\nAnyways, I'll see you there.
+ R: только если у тебя есть связи.\nв любом случае, увидимся там.
+40 r237#4
+ E: You got here faster than I thought\nyou would, Yagami-san.
+ R: ты добрался сюда быстрее, чем я думал,\nягами-сан.
+41 r237#6
+ E: You're faster than I thought, Yagami-san.
+ R: ты быстрее, чем я думал, ягами-сан.
+42 r238#4
+ E: Well, how'd it go?\nFind anything between Kajihira and Kazami?
+ R: ну, как все прошло?\nнашел что-нибудь между кадзихирой и казамой?
+43 r238#6
+ E: Sure. How'd it go?\nFind anything between Kajihira and Kazami?
+ R: конечно. как все прошло?\nнашел что-нибудь между кадзихирой и казамой?
+44 r239#4
+ E: Heh, just a couple of rumors, really.
+ R: хех, всего лишь пара слухов, на \n самом деле.
+45 r239#6
+ E: Heh... just a couple of rumors.
+ R: хех... всего лишь пара слухов.
+46 r240#4
+ E: Then what's with that grin?
+ R: тогда к чему эта ухмылка?
+47 r240#6
+ E: And yet you're grinning.
+ R: и все же ты ухмыляешься.
+48 r241#4
+ E: Fine, you got me. You know that meeting they had?\nTurns out it was about the ADDC.
+ R: ладно, ты меня раскусил. ты знаешь ту встречу, которая у них была?\nоказывается, она была о црму.
+49 r241#6
+ E: Yeah. See, Kajihira and Kazami? They had a\nnice little meeting about the ADDC.
+ R: да. видишь ли, кадзихира и казама? у них была\nприятная небольшая встреча о црму.
+50 r242#4
+ E: What...?
+ R: что...?
+51 r242#6
+ E: What?
+ R: что?
+52 r243#4
+ E: For years now, the Kajihira Group has been secretly\nplanning an absolutely massive redevelopment project.
+ R: уже много лет группа кадзихира тайно\nпланирует абсолютно масштабный проект реконструкции.
+53 r243#6
+ E: For years now, the Kajihira Group has been secretly planning\nan absolutely massive redevelopment project.
+ R: уже много лет группа кадзихира тайно планирует\nабсолютно масштабный проект реконструкции.
+54 r244#4
+ E: And where were they planning it?\nThis plot of land right here.
+ R: и где они это планировали?\nпрямо здесь, на этом участке земли.
+55 r244#6
+ E: Up in the city. A huge plot of land...\nCheck it out.
+ R: в городе. огромный участок земли...\nвзгляни.
+56 r245
+ E: That's the ADDC.
+ R: это црму.
+57 r246#4
+ E: Yup. The area around it, too.
+ R: ага. и район вокруг него тоже.
+58 r246#6
+ E: Not just their building.\nThe whole damn area.
+ R: не только их здание.\nвесь чертов район.
+59 r247#4
+ E: To be precise, Kajihira wanted all the land\nbelonging to the Medical Institute.
+ R: если быть точным, кадзихира хотел всю землю,\nпринадлежащую медицинскому институту.
+60 r247#6
+ E: Kajihira wanted all the land belonging to\nthe Medical Device Development Institute.
+ R: кадзихира хотел всю землю, принадлежащую\nинституту разработки медицинских устройств.
+61 r248#4 [кальк]
+ E: Which, as you know, is managed by none\nother than the Ministry of Health.
+ R: который, как ты знаешь, находится под управлением не кого иного,\nкак министерства здравоохранения.
+62 r248#6
+ E: And, they're managed by none other\nthan the Ministry of Health.
+ R: и они управляются не кем иным,\nкак министерством здравоохранения.
+63 r249
+ E: <color=ｍonologue>(So Kajihira's redevelopment plan was premised on\ngetting land from the Ministry of Health...)</color>
+ R: <color=ｍonologue>(значит, план реконструкции кадзихиры основывался на\nполучении земли от министерства здравоохранения...)</color>
+64 r250#4
+ E: That explains why Kajihira\nneeded to talk to Minister Kazami.
+ R: это объясняет, почему кадзихире\nнужно было поговорить с министром казамой.
+65 r250#6
+ E: So for Kajihira's plan to work,\nhe needed to go through Minister Kazami.
+ R: таким образом, чтобы план кадзихиры сработал,\nему нужно было пройти через министра казаму.
+66 r251#4
+ E: If they want to go forward with the redevelopment,\nthey'll have to shut the Institute down. Including the ADDC.
+ R: если они хотят продолжить реконструкцию,\nим придется закрыть институт. включая црму.
+67 r251#6
+ E: If they want to redevelop, they'll have to\nshut the Institute down. And the ADDC with it.
+ R: если они хотят провести реконструкцию, им придется\nзакрыть институт. и црму вместе с ним.
+68 r252#4
+ E: But is getting just one bigwig\non board with the project enough?
+ R: но достаточно ли заручиться поддержкой всего лишь одного крупного чиновника\nдля реализации проекта?
+69 r252#6
+ E: And that's all he needs?\nTo convince this one guy?
+ R: и это все, что ему нужно?\nубедить этого одного парня?
+70 r253#4
+ E: It is in this case. Apparently Kazami was already\nplanning to shut the center down.
+ R: в данном случае да. похоже, казама уже\nпланировал закрыть центр.
+71 r253#6
+ E: It is in this case.\nApparently Kazami was already planning to shut it down.
+ R: в данном случае да.\nпохоже, казама уже планировал закрыть его.
+72 r254#4
+ E: Huh?
+ R: а?
+73 r254#6
+ E: Hm?
+ R: хм?
+74 r255#4
+ E: See, the Institute was created with the goal of addressing Japan's\naging population problem. Too many seniors, not enough babies, all that.
+ R: видишь ли, институт был создан с целью решения проблемы\nстарения населения японии. слишком много пожилых людей, недостаточно детей, все такое.
+75 r255#6
+ E: See, the Institute was created for the specific purpose\nof addressing Japan's aging population.
+ R: видишь ли, институт был создан специально для того, чтобы\nрешить проблему старения населения японии.
+76 r256#4
+ E: But for the past ten years,\nthe money's been going into a black hole.
+ R: но за последние десять лет\nденьги уходили в черную дыру.
+77 r256#6
+ E: But over the past ten years it's been\nnothing but a black hole.
+ R: но за последние десять лет это была\nне что иное, как черная дыра.
+78 r257#4
+ E: People even call it a tax scam.
+ R: люди даже называют это налоговым мошенничеством.
+79 r257#6
+ E: People even started calling them tax thieves.
+ R: люди даже начали называть их налоговыми \n ворами.
+80 r258#4
+ E: I mean, they're not wrong. Management's just\na buncha crusty government types.
+ R: в смысле, они не ошибаются. руководство — это просто кучка\nзакоснелых правительственных чиновников.
+81 r258#6
+ E: And hey, management's mostly old ex-government\nofficials. So not too far off.
+ R: и эй, руководство — это в основном старые бывшие правительственные\nчиновники. так что не слишком далеко от истины.
+82 r259#4
+ E: I see. So if the Minister of Health\nsays that time's up...
+ R: понятно. так что, если министр здравоохранения\nскажет, что время вышло...
+83 r259#6
+ E: I see. So, if the Minister of Health\nsays their time's up...
+ R: понятно. так что, если министр здравоохранения\nскажет, что их время вышло...
+84 r260#4
+ E: Bye bye, ADDC, hello giant plot of land.
+ R: прощай, црму, здравствуй, гигантский участок земли.
+85 r260#6
+ E: They'd tear it down in a heartbeat.
+ R: они снесут его в мгновение ока.
+86 r261#4
+ E: Wouldn't that reflect poorly on Kazami, though?
+ R: разве это не бросит тень на \n казами?
+87 r261#6
+ E: Wouldn't that reflect poorly on the Minister?
+ R: разве это не бросит тень на \n министра?
+88 r262#4
+ E: Maybe, but I doubt he'd mind so long\nas he got a nice kickback from it.
+ R: возможно, но сомневаюсь, что он будет против,\nесли получит хороший откат.
+89 r262#6
+ E: As long as he gets a kickback,\nwould he even care?
+ R: если он получит откат,\nбудет ли ему вообще дело?
+90 r263#4
+ E: And that's exactly what Kajihira put on the table.\nI'm sure it was enough to cover the damage.
+ R: именно это и предложил кадзихира.\nуверен, этого хватило, чтобы покрыть ущерб.
+91 r263#6
+ E: So yeah, Kajihira found the Minister,\nand gave him exactly what he wanted.
+ R: итак, да, кадзихира нашёл министра\nи дал ему именно то, что он хотел.
+92 r264#4
+ E: A big ol' bribe, basically.
+ R: большую жирную взятку, по сути.
+93 r264#6
+ E: Straight-up bribery.
+ R: чистой воды взяточничество.
+94 r265#4
+ E: On top of that, Kajihira bought up all the land\naround the Center years back to avoid rising prices.
+ R: кроме того, кадзихира скупил всю землю\nвокруг центра несколько лет назад, чтобы избежать роста цен.
+95 r265#6
+ E: On top of that, Kajihira bought up all the land\naround the Center years back, to avoid rising prices.
+ R: кроме того, кадзихира скупил всю землю\nвокруг центра несколько лет назад, чтобы избежать повышения цен.
+96 r266#4
+ E: <color=ｍonologue>(All he needed was the Ministry of Health's\ngo ahead.)</color>
+ R: <color=ｍonologue>(всё, что ему было нужно, это одобрение\nминистерства здравоохранения.)</color>
+97 r266#6
+ E: <color=ｍonologue>(All he needed was the Ministry of Health's\ngo ahead.)</color>
+ R: <color=ｍonologue>(всё, что ему было нужно, это согласие\nминистерства здравоохранения.)</color>
+98 r267
+ E: They're not even trying to hide it.
+ R: они даже не пытаются это скрывать.

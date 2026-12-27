@@ -1,0 +1,367 @@
+## speech_list_judge_main_c06
+1 r403#6
+ E: But I... Why would the yakuza come after <font_kind=yakuza_italic>me</font_kind>?\nWhat was that?
+ R: но я... зачем якудза преследовать меня?\nчто это было?
+2 r404
+ E: Sorry, gimme a second.
+ R: извини, секунду.
+3 r405#4
+ E: Are you okay, Yagami-san?\nHow's your friend?
+ R: ты в порядке, ягами-сан?\nкак твоя подруга?
+4 r405#6
+ E: Yagami-san, you okay?\nHow's your friend?
+ R: ягами-сан, ты в порядке?\nкак твоя подруга?
+5 r406#4
+ E: She's okay thanks to you, Sugiura.
+ R: она в порядке благодаря тебе, сугиура.
+6 r406#6
+ E: Sugiura... She's okay,\nthanks to you.
+ R: сугиура... она в порядке,\nблагодаря тебе.
+7 r407
+ E: Glad to hear it.
+ R: рад слышать.
+8 r408#4
+ E: By the way, I'm tailing that van\nthat tried to nab her.
+ R: кстати, я слежу за тем фургоном,\nкоторый пытался её схватить.
+9 r408#6
+ E: And just so you know,\nI'm tailing that van now.
+ R: и просто чтобы ты знал,\nя сейчас слежу за тем фургоном.
+10 r409#4
+ E: Great. We'll need to figure out\nwhere it was going.
+ R: отлично. нам нужно выяснить,\nкуда он направлялся.
+11 r409#6
+ E: Van...? The one they tried to\nshove Mafuyu into?
+ R: фургон...? тот, в который они пытались\nзапихнуть мафую?
+12 r410
+ E: Right.
+ R: верно.
+13 r411
+ E: Hello, Izumida-san?\nThis is Fujii.
+ R: здравствуйте, изумида-сан?\nэто фуджии.
+14 r412#4
+ E: Oh yeah, Yagami-san.\nThose yakuza... were Kyorei.
+ R: ах да, ягами-сан.\nте якудза... были из кёрей.
+15 r412#6
+ E: Yagami-san. About those yakuza...\nThey were Kyorei Clan.
+ R: ягами-сан. насчёт тех якудза...\nони были из клана кёрей.
+16 r413#4
+ E: I recognized a few of them from KJ Art.
+ R: я узнал нескольких из них по \n kj art.
+17 r413#6
+ E: I recognized a few of them\nfrom KJ Art.
+ R: я узнал нескольких из них\nпо kj art.
+18 r414
+ E: Why would the Kyorei go after Mafuyu?
+ R: зачем кёрей преследовать мафую?
+19 r415#4
+ E: We might be better off asking them that in person.\nThink you can head over now?
+ R: лучше спросить их об этом лично.\nдумаешь, сможешь приехать сейчас?
+20 r415#6
+ E: Well, maybe we better ask them in person.\nThink you can head over now?
+ R: ну, может быть, лучше спросить их лично.\nдумаешь, сможешь приехать сейчас?
+21 r416#4
+ E: No, I need to make sure Mafuyu gets home\nsafe first. I'll call you later.
+ R: нет, мне нужно убедиться, что мафую доберётся домой\nв безопасности. я позвоню тебе позже.
+22 r416#6
+ E: No, I need to make sure she gets home safe first.\nI'll call you later.
+ R: нет, мне нужно убедиться, что она доберётся домой в безопасности.\nя позвоню тебе позже.
+23 r417
+ E: I'll be fine, don't worry.
+ R: я буду в порядке, не волнуйся.
+24 r418
+ E: Izumida-san says he'll send\nsome officers over for me.
+ R: изумида-сан сказал, что пришлёт\nко мне несколько офицеров.
+25 r419#4
+ E: The Kyorei Clan is a Kansai-based group, yes?\nThey're the ones who were harassing me?
+ R: клан кёрей базируется в кансае, да?\nэто они меня донимали?
+26 r419#6
+ E: ...Aren't the Kyorei Clan based in Kansai?\nYou said that was them back there?
+ R: ...разве клан кёрей не базируется в кансае?\nты сказал, что это были они?
+27 r420
+ E: Looks like it.\nAs for why...
+ R: похоже на то.\nчто касается причины...
+28 r421#4
+ E: It was probably to get revenge\non the justice system.
+ R: вероятно, чтобы отомстить\nсистеме правосудия.
+29 r421#6
+ E: To get revenge on\nthe justice system.
+ R: чтобы отомстить\nсистеме правосудия.
+30 r422#4
+ E: The guy who killed three of their men is still at large,\nwandering the streets of Kamurocho waiting to strike again.
+ R: парень, который убил троих их людей, всё ещё на свободе,\nбродит по улицам камурочо, ожидая, чтобы снова нанести удар.
+31 r422#6
+ E: The Mole killed three of their guys, right?\nBut he's still out there somewhere.
+ R: крот убил троих их парней, верно?\nно он всё ещё где-то там.
+32 r423#4
+ E: But if that's their reason...\nwhy would they come after me?
+ R: но если это их причина...\nзачем им преследовать меня?
+33 r423#6
+ E: Wait... If that's their reasoning,\nwhy target me?
+ R: подожди... если это их рассуждения,\nзачем им преследовать меня?
+34 r424#4
+ E: Aren't there other people\nwho would make more sense?
+ R: разве нет других людей,\nкоторые были бы более логичной целью?
+35 r424#6
+ E: Aren't there other people who would\nmake more sense?
+ R: разве нет других людей, которые были бы\nболее логичной целью?
+36 r425#4
+ E: Yeah, I guess you're right.\nI should think before I speak.
+ R: да, наверное, ты прав.\nмне следует думать, прежде чем говорить.
+37 r425#6
+ E: Huh. Maybe you're right...\nI guess not.
+ R: хм. может быть, ты прав...\nнаверное, нет.
+38 r426#4
+ E: I bet they just thought you were cute.
+ R: держу пари, они просто подумали, что \n ты милая.
+39 r426#6
+ E: Oh, I bet they just thought\nyou were cute.
+ R: о, держу пари, они просто подумали,\nчто ты милая.
+40 r427#4
+ E: Uh, what? That is ridiculous!
+ R: э-э, что? это смешно!
+41 r427#6
+ E: Um, what? That's not...
+ R: эм, что? это не...
+42 r428#4
+ E: Er, I shouldn't be making\njokes right now. Sorry.
+ R: эм, мне не следует шутить\nпрямо сейчас. извини.
+43 r428#6
+ E: Sorry. This isn't the time\nto be joking around.
+ R: извини. сейчас не время\nшутить.
+44 r429#4
+ E: Yeah, it's still a little fresh...
+ R: да, ещё немного рановато...
+45 r429#6
+ E: Ah... yeah. I guess not.
+ R: ах... да. наверное, нет.
+46 r430#4
+ E: I think it was probably to get to me.
+ R: я думаю, это, вероятно, было сделано, \n чтобы добраться до меня.
+47 r430#6
+ E: Maybe because you know me.\nMy bad.
+ R: может быть, потому что ты меня знаешь.\nмоя вина.
+48 r431
+ E: Huh?
+ R: а?
+49 r432#4
+ E: I got kinda...\ninvolved with the Kyorei Clan.
+ R: я немного...\nсвязался с кланом кёрей.
+50 r432#6
+ E: The Kyorei aren't too happy with me.
+ R: кёрей не слишком мной довольны.
+51 r433#4
+ E: That's gotta have something\nto do with this.
+ R: это должно иметь какое-то\nотношение к этому.
+52 r433#6
+ E: So... that might be\nthe root of all this.
+ R: так что... это может быть\nкорнем всего этого.
+53 r434#4
+ E: What are you doing messing with yakuza?
+ R: что ты делаешь, связываясь с якудза?
+54 r434#6
+ E: You're mixed up with\nKamurocho yakuza...?
+ R: ты связан с\nякудза камурочо...?
+55 r435#4
+ E: What is it?
+ R: что такое?
+56 r435#6
+ E: Uh... what's wrong?
+ R: э-э... что случилось?
+57 r436#4
+ E: I saw them hit you earlier.\nAre you hurt?
+ R: я видел, как они ударили тебя раньше.\nты ранен?
+58 r436#6
+ E: Back there, it looked like they hit you.\nAre you okay?
+ R: там, похоже, они тебя ударили.\nты в порядке?
+59 r437#4
+ E: Uh... No.
+ R: э-э... нет.
+60 r437#6
+ E: Ah... yeah.
+ R: ах... да.
+61 r438#4
+ E: I'm going to make sure\nthis never happens again.
+ R: я позабочусь о том, чтобы\nэто больше никогда не повторилось.
+62 r438#6
+ E: I'll make sure that never\nhappens again.
+ R: я позабочусь о том, чтобы это никогда\nне повторилось.
+63 r439#4
+ E: Hm?
+ R: хм?
+64 r439#6 [как EN]
+ E: ...?
+ R: ...?
+65 r440#4
+ E: I'll sort this out with those Kyorei guys.
+ R: я разберусь с этими парнями из \n кёрей.
+66 r440#6
+ E: I'm gonna have a chat\nwith the Kyorei Clan.
+ R: я поговорю\nс кланом кёрей.
+67 r441#4
+ E: You can't!\nThat's not safe!
+ R: ты не можешь!\nэто небезопасно!
+68 r441#6
+ E: You can't.\nIt's not safe.
+ R: ты не можешь.\nэто небезопасно.
+69 r442#4
+ E: Don't worry about me, okay?\nI'll stay far away from Kamurocho for a while.
+ R: не волнуйся за меня, ладно?\nя на время останусь подальше от камурочо.
+70 r442#6
+ E: I'll be fine, really. I'll stay as far away\nfrom Kamurocho as I can.
+ R: всё будет хорошо, правда. я буду держаться как можно дальше\nот камурочо.
+71 r443#4
+ E: In fact, maybe you should come with me,\nYagami-kun. Lay low for a while.
+ R: на самом деле, может быть, тебе стоит поехать со мной,\nягами-кун. залечь на дно на некоторое время.
+72 r443#6
+ E: Honestly, Yagami-kun, maybe it'd be better\nif you came with me.
+ R: честно говоря, ягами-кун, может быть, будет лучше,\nесли ты поедешь со мной.
+73 r445#4
+ E: Your carriage awaits.\nYou gonna be okay?
+ R: карета ждёт.\nты будешь в порядке?
+74 r445#6
+ E: Looks like your friends are here.\nYou gonna be okay?
+ R: похоже, твои друзья здесь.\nты будешь в порядке?
+75 r446#4
+ E: I'm sorry, but I can't leave now.\nNot yet.
+ R: извини, но я не могу уехать сейчас.\nещё нет.
+76 r446#6
+ E: Sorry, but I can't leave Kamurocho\nright now.
+ R: извини, но я не могу покинуть камурочо\nпрямо сейчас.
+77 r447#4
+ E: Why though?
+ R: почему?
+78 r447#6
+ E: Why not?
+ R: почему нет?
+79 r448#4
+ E: It looks like the killer we're after now is somehow\nconnected to the murder three years ago.
+ R: похоже, что убийца, которого мы сейчас ищем, каким-то образом\nсвязан с убийством три года назад.
+80 r448#6
+ E: I've been chasing the Mole's trail.\nHe's connected to the case three years ago.
+ R: я шёл по следу крота.\nон связан с делом трёхлетней давности.
+81 r449#4
+ E: That would mean...\nThe Shinpei Okubo case?
+ R: это означало бы...\nдело синпея окубо?
+82 r449#6
+ E: Three years ago...?\nThe Shinpei Okubo case?
+ R: три года назад...?\nдело синпея окубо?
+83 r450#4
+ E: Yeah. Right before Shintani was killed,\nhe tried to contact a researcher named Shono at the ADDC.
+ R: да. прямо перед тем, как синтани был убит,\nон пытался связаться с исследователем по имени шоно в addc.
+84 r450#6
+ E: Yeah. Right before the Mole got him,\nShintani tried to contact a "Shono" at the ADDC.
+ R: да. прямо перед тем, как крот добрался до него,\nсинтани пытался связаться с "шоно" в addc.
+85 r451#4
+ E: The same Shono who testified\nagainst Okubo in the trial.
+ R: тот самый шоно, который дал показания\nпротив окубо на суде.
+86 r451#6
+ E: The same Shono who testified against\nOkubo back in the day.
+ R: тот самый шоно, который дал показания против\nокубо в тот день.
+87 r452#4
+ E: That's all you have?
+ R: это всё, что у тебя есть?
+88 r452#6
+ E: ...That's it?
+ R: ...это всё?
+89 r453#4
+ E: I'm still trying to piece\neverything together.
+ R: я всё ещё пытаюсь собрать\nвсё воедино.
+90 r453#6
+ E: I'm still trying to put all the\npuzzle pieces together.
+ R: я всё ещё пытаюсь собрать все\nчасти головоломки.
+91 r454#4
+ E: But I have to keep going until\nthis puzzle is solved.
+ R: но я должен продолжать, пока\nэта головоломка не будет решена.
+92 r454#6
+ E: But until I can solve it,\nI have to keep going.
+ R: но пока я не смогу её решить,\nя должен продолжать.
+93 r455#4
+ E: You know, it's been three years\nsince I've seen you this worked up.
+ R: знаешь, прошло три года\nс тех пор, как я видел тебя таким увлечённым.
+94 r455#6
+ E: You know, it's been three years since\nI've seen you this worked up, Yagami-kun.
+ R: знаешь, прошло три года с тех пор,\nкак я видел тебя таким увлечённым, ягами-кун.
+95 r456
+ E: Hm?
+ R: хм?
+96 r457
+ E: It's kinda refreshing, actually.
+ R: это даже освежает.
+97 r458
+ E4: Eh?
+ E6: Huh?
+ R: а?
+98 r459#4
+ E: You just look so... alive.
+ R: ты просто выглядишь таким... живым.
+99 r459#6
+ E: You look like you're alive again.
+ R: ты выглядишь так, будто снова жив.
+100 r460#4
+ E: Maybe I am.\nSee you later.
+ R: может быть, и так.\nувидимся позже.
+101 r460#6
+ E: ...See you later.
+ R: ...увидимся позже.
+102 r461
+ E: Hello?
+ R: алло?
+103 r462#4
+ E: Hey, it's Yagami. I'm free now.\nWhere are you?
+ R: привет, это ягами. я свободен сейчас.\nгде ты?
+104 r462#6
+ E: Sugiura? It's Yagami.\nYou wanna meet up? I'm free now.
+ R: сугиура? это ягами.\nхочешь встретиться? я сейчас свободен.
+105 r463#4
+ E: Turns out the van never even left Kamurocho.\nThey all got out at some sketchy cabaret.
+ R: оказывается, фургон даже не покидал камурочо.\nони все вышли в каком-то сомнительном кабаре.
+106 r463#6
+ E: Turns out the van never even left Kamurocho.\nThey all got out at some sketch cabaret.
+ R: оказывается, фургон даже не покидал камурочо.\nони все вышли у какого-то сомнительного кабаре.
+107 r464#4
+ E: Place called Honmaruen\non Park Boulevard.
+ R: заведение называется "хонмаруэн",\nна парк-бульваре.
+108 r464#6
+ E: It's on Park Boulevard.\n"Honmaruen."
+ R: он на парк-бульваре.\n"хонмаруэн".
+109 r465
+ E: Honmaruen...
+ R: хонмаруэн...
+110 r466
+ E: Kaito-san's heading over, too.
+ R: кайто-сан тоже туда едет.
+111 r467#4
+ E: Gotcha. I'll be there ASAP.
+ R: понял. буду там как можно скорее.
+112 r467#6
+ E: Okay, got it.\nOn my way.
+ R: хорошо, понял.\nуже в пути.
+113 r468#4
+ E: Tak, it's Kaito.
+ R: так, это кайто.
+114 r468#6
+ E: Tak. It's Kaito.
+ R: так. это кайто.
+115 r469#4
+ E: Hey, where are you?\nI'm almost to the cabaret.
+ R: эй, ты где?\nя почти у кабаре.
+116 r469#6
+ E: Hey. I'm almost at the cabaret.\nWhere are you?
+ R: эй. я почти у кабаре.\nты где?
+117 r470
+ E4: Right out front.\nSugiura's here too.
+ E6: Right out front.\nSugiura's here, too.
+ R: прямо у входа.\nсугиура тоже здесь.
+118 r471#4
+ E: Okay, I'll be there in a sec.
+ R: хорошо, буду через секунду.
+119 r471#6
+ E: Got it. I'll be there in a sec.
+ R: понял. буду через секунду.
+120 r472
+ E4: Over here, Tak.
+ E6: This way, Tak.
+ R: сюда, так.
+121 r473#4
+ E: Look.\nThat's the van we tracked.
+ R: смотри.\nэто тот фургон, который мы отслеживали.

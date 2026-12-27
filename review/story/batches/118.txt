@@ -1,0 +1,313 @@
+## speech_list_judge_main_c11
+1 r172#4
+ E: Your point being?
+ R: и что ты хочешь этим сказать?
+2 r172#6
+ E: Yeah? What about it?
+ R: и? что с того?
+3 r173
+ E: Hm? Actually, hold on a sec.
+ R: хм? вообще-то, погоди секунду.
+4 r174 [кальк]
+ E: That's not what I wanted to show you.
+ R: это не то, что я хотел \n тебе показать.
+5 r175#4
+ E: The hell are you doing, Yagami?
+ R: какого чёрта ты творишь, ягами?
+6 r175#6
+ E: Hey. The hell are ya\ndoing, Yagami?
+ R: эй. какого чёрта ты творишь,\nягами?
+7 r176#4
+ E: Now then. I have something that shows you\nactively helped carry out the Kyorei killings.
+ R: ну а теперь. у меня есть доказательство, что ты\nактивно участвовал в убийствах кёрэй.
+8 r176#6
+ E: Anyway. I have something that shows you\nactively helped carry out the Kyorei killings. Here...
+ R: в общем. у меня есть доказательство, что ты\nактивно участвовал в убийствах кёрэй. вот...
+9 r177#4
+ E: The autopsy report for\nthe third victim, Toshiro Kume.
+ R: отчёт о вскрытии\nтретьей жертвы, тосиро кумэ.
+10 r177#6
+ E: The autopsy report for the\nthird victim, Toshiro Kume.
+ R: отчет о вскрытии\nтретьей жертвы, тоширо куме.
+11 r178
+ E4: It says the cause of death was an ice-pick-shaped\ninstrument piercing his brain through the eye socket. 
+ E6: It says the cause of death was an ice-pick-shaped\ninstrument, piercing his brain through the eye socket. 
+ R: в нем говорится, что причиной смерти стал\nинструмент в форме ледоруба, пронзивший его мозг через глазницу.
+12 r179#4
+ E: Yup. But that was the Mole.\nI didn't have anything to do with it.
+ R: ага. но это был крот.\nя не имею к этому никакого отношения.
+13 r179#6
+ E: Yup. But that was the Mole.\nNothing to do with me.
+ R: ага. но это был крот.\nя тут ни при чем.
+14 r180
+ E: ...Right, I guess not.
+ R: ...верно, пожалуй, что так.
+15 r181
+ E4: The autopsy report for\nthe first victim, Kenkichi Mashiba.
+ E6: The autopsy report for the\nfirst victim, Kenkichi Mashiba.
+ R: отчет о вскрытии\nпервой жертвы, кенкичи машибы.
+16 r182#4
+ E: Huh? My guy handled that one.\nI don't know shit about it.
+ R: а? этим занимался мой человек.\nя ни хрена об этом не знаю.
+17 r182#6
+ E: Huh? My guy handled that one.\nI don't know shit about it. That's the Mole's work.
+ R: а? этим занимался мой человек.\nя ни хрена об этом не знаю. это работа крота.
+18 r184
+ E4: The autopsy report for\nthe second victim, Yasuo Kunimura.
+ E6: The autopsy report for the\nsecond victim, Yasuo Kunimura.
+ R: отчет о вскрытии\nвторой жертвы, ясуо кунимуры.
+19 r185
+ E: It was all fun and games for him at Konban Wife,\nuntil someone gouged his eyes out a few hours later.
+ R: ему было весело в konban wife,\nпока кто-то не выколол ему глаза несколько часов спустя.
+20 r186#4
+ E: Sucks for the guy, sure. But that was the Mole.\nI didn't lift a damn finger.
+ R: парня жаль, конечно. но это был крот.\nя и пальцем не пошевелил.
+21 r186#6
+ E: Sucks for the guy, sure. But I didn't lift a damn finger.\nAll that stuff you just said? That was the Mole.
+ R: парня жаль, конечно. но я и пальцем не пошевелил.\nвсе, что ты сейчас сказал? это был крот.
+22 r187#4
+ E: Check this out. Look familiar?\nIt's camera footage of you abducting Kume.
+ R: взгляни. узнаешь?\nэто запись с камеры, на которой ты похищаешь куме.
+23 r187#6
+ E: That shot look familiar?\nIt's camera footage of you abducting Kume.
+ R: этот кадр знаком?\nэто запись с камеры, на которой ты похищаешь куме.
+24 r188#4
+ E: So tell me. Why'd you take the fall?\nThey even got your face on tape.
+ R: так скажи мне. почему ты взял вину на себя?\nу них даже есть запись с твоим лицом.
+25 r188#6
+ E: I've been wondering why you'd take the fall.\nThey even got your face on tape.
+ R: я все думаю, зачем тебе брать вину на себя?\nу них даже есть запись с твоим лицом.
+26 r189#4
+ E: You're not usually that sloppy.
+ R: обычно ты не такой неаккуратный.
+27 r189#6
+ E: You're not that sloppy.
+ R: ты не такой неаккуратный.
+28 r190
+ E: Hmph.
+ R: хм.
+29 r191#4
+ E: Answer me.
+ R: отвечай мне.
+30 r191#6
+ E: Let's hear it.
+ R: давай, рассказывай.
+31 r192#4
+ E: That was right after we axed\ntwo Kyorei guys one after another.
+ R: это было сразу после того, как мы прикончили\nдвух парней из кёрэй подряд.
+32 r192#6
+ E: At the time, we'd just axed two Kyorei guys.\nKilling two in a row made 'em wise.
+ R: в то время мы как раз прикончили двух парней из кёрэй.\nубив двоих подряд, мы их спугнули.
+33 r193#4
+ E: They started catching on.\nWouldn't go 'round town alone anymore.
+ R: они начали что-то подозревать.\nбольше не ходили по городу в одиночку.
+34 r193#6
+ E: After that... they started catching on.\nWouldn't go 'round town alone anymore.
+ R: после этого... они начали что-то подозревать.\nбольше не ходили по городу в одиночку.
+35 r194#4
+ E: Keep going.
+ R: продолжай.
+36 r194#6
+ E: Uh-huh.
+ R: угу.
+37 r195#4
+ E: When your mark's that on guard, nobody's\nlaying a hand on 'em. Not even a trained assassin.
+ R: когда твоя цель настолько настороже, никто\nне сможет на нее руку поднять. даже обученный убийца.
+38 r195#6
+ E: They were on guard. Even the Mole couldn't do much\nwith them lookin' around every corner.
+ R: они были настороже. даже крот ничего не мог поделать,\nкогда они оглядывались на каждом углу.
+39 r196#4
+ E: So, the Mole needed a hand.\nSomeone he could trust to get the ball rolling.
+ R: значит, кроту нужна была помощь.\nкто-то, кому он мог бы доверять, чтобы сдвинуть дело с мертвой точки.
+40 r196#6
+ E: So, the Mole needed a little push.\nSomeone to get things rolling.
+ R: значит, кроту нужен был небольшой толчок.\nкто-то, кто помог бы сдвинуть дело с мертвой точки.
+41 r197#4
+ E: And that someone, was me.
+ R: и этим кем-то был я.
+42 r197#6
+ E: I guess... that someone was me.
+ R: полагаю... этим кем-то был я.
+43 r198#6
+ E: But helping him is what got you\narrested for Kume's murder.
+ R: но помогая ему, ты и попался\nза убийство куме.
+44 r199#6
+ E: Yup.
+ R: ага.
+45 r200#6
+ E: Was that part of the plan?\nWere you <font_kind=yakuza_italic>supposed</font_kind> to get caught?
+ R: это было частью плана?\nты должен был попасться?
+46 r201#6
+ E: They'd have put you away for life.
+ R: они бы упекли тебя пожизненно.
+47 r202#6
+ E: That's why I needed an alibi.
+ R: вот почему мне нужно было алиби.
+48 r203#6
+ E: Had to be somewhere lots of people would see me.
+ R: нужно было быть там, где меня \n бы увидело много людей.
+49 r204#6
+ E: Sauna Goten.
+ R: сауна готэн.
+50 r205#6
+ E: Mhm. But it turned out, there weren't as many witnesses as I was hopin'. Security footage was fuzzy as shit, too.
+ R: м-м. но оказалось, что свидетелей было \n не так много, как я надеялся. запись с камер наблюдения тоже была хреновой.
+51 r206#6
+ E: So of course my alibi got tossed.
+ R: так что мое алиби, конечно, вылетело \n в трубу.
+52 r207#6
+ E: Prosecutors didn't care if I actually did it. They'd make a story up if it meant resolving the case.
+ R: прокурорам было плевать, я ли это \n сделал на самом деле. они бы сами все придумали, лишь бы закрыть дело.
+53 r208#6
+ E: For yakuza on yakuza violence? Didn't matter whose head rolled so long as someone's did.
+ R: якудза против якудза? неважно, чья голова \n покатится, лишь бы чья-нибудь покатилась.
+54 r209#6
+ E: So you didn't want to get arrested. Guess not everything went according to plan.
+ R: значит, ты не хотел попадаться. похоже, \n не все пошло по плану.
+55 r210#6
+ E: Hmph.
+ R: хм.
+56 r211#4
+ E: So, what happened after\nyou left Amour?
+ R: и что случилось после того, как\nты ушел из амура?
+57 r211#6
+ E: So, what happened after you\nleft Amour?
+ R: и что случилось после того, как ты\nушел из амура?
+58 r212
+ E: My guy took Kume out the back.
+ R: мой человек вывел куме через черный \n ход.
+59 r213#4
+ E: Loaded him in the trunk of a car. Took him\nto Shono. Just like all the other AD-9 tests.
+ R: загрузили его в багажник машины. отвезли\nк шоно. как и всех остальных подопытных для ad-9.
+60 r213#6
+ E: Just like all the other AD-9 guinea pigs... we threw him\nin the trunk of a car, then took him to Shono.
+ R: как и всех остальных подопытных для ad-9... мы бросили его\nв багажник машины, а потом отвезли к шоно.
+61 r214
+ E: To the ADDC?
+ R: в цисс?
+62 r215
+ E: Nah, not the Center.
+ R: не, не в центр.
+63 r216#4
+ E: I'm not sure where it is exactly.\nSome place Shono and the Mole set up.
+ R: я точно не знаю, где это.\nкакое-то место, которое устроили шоно и крот.
+64 r216#6
+ E: Don't know exactly. Some hidden drop-off.\nThe Mole knew where to go.
+ R: точно не знаю. какой-то скрытый пункт.\nкрот знал, куда ехать.
+65 r217#4
+ E: So they carried out their human experiments\nin some kinda... secret lab?
+ R: значит, они проводили свои эксперименты над людьми\nв какой-то... секретной лаборатории?
+66 r217#6
+ E: So the human experiments... All those went down\nin some kinda secret lab?
+ R: значит, эксперименты над людьми... все это происходило\nв какой-то секретной лаборатории?
+67 r218#4
+ E: Suppose they did.
+ R: полагаю, что так.
+68 r218#6
+ E: Guess so.
+ R: похоже, что так.
+69 r219#4
+ E: Well then why'd they need\nto gouge the eyes out?
+ R: ну и зачем им нужно было\nвыкалывать глаза?
+70 r219#6
+ E: Then... why the need to\ngouge the eyes out?
+ R: тогда... зачем нужно было\nвыкалывать глаза?
+71 r220#4
+ E: No clue.\nHe never told me.
+ R: понятия не имею.\nон мне не говорил.
+72 r220#6
+ E: No clue. He never told me.
+ R: понятия не имею. он мне не \n говорил.
+73 r221#4
+ E: Maybe he wanted to make it look like a yakuza killing.\nOr maybe the Mole's just into some sick shit.
+ R: может, он хотел, чтобы это выглядело как убийство якудза.\nили, может, кроту просто нравится какая-то больная хрень.
+74 r221#6
+ E: Maybe the Mole wanted some classic yakuza gore.\n...Or maybe it just turned him on.
+ R: может, крот хотел классической якудза-жести.\n...или, может, его это просто заводило.
+75 r222#4
+ E: Okay, so about how the owner of Amour and your men\nleft the club on the night of Kume's murder...
+ R: ладно, а как насчет того, как владелец амура и твои люди\nпокинули клуб в ночь убийства куме...
+76 r222#6
+ E: On the night Kume was killed, when the Matsugane\nyakuza and the owner of Amour left the club...
+ R: в ночь убийства куме, когда якудза\nмацуганэ и владелец амура покинули клуб...
+77 r223#6
+ E: So how exactly did they murder Kume?
+ R: так как именно они убили куме?
+78 r224#6
+ E: I've been turnin' this whole situation over in my head, but I just can't figure it out.
+ R: я все вертел в голове эту \n ситуацию, но никак не могу понять.
+79 r225#6
+ E: Good point. Let's see what we can learn.
+ R: хороший вопрос. давай посмотрим, что мы \n можем узнать.
+80 r226#6
+ E: We have a lot of new info.\nLet's try and figure out what happened to Kume.
+ R: у нас много новой информации.\nдавай попробуем выяснить, что случилось с куме.
+81 r227#6
+ E: Guess we're finally seeing the big picture here.
+ R: похоже, мы наконец-то видим общую картину.
+82 r228#6
+ E: Impressive, Tak. You're really something.
+ R: впечатляет, так. ты и правда нечто.
+83 r229#6
+ E: Lemme rest a bit.\nI'm gonna light up real quick.
+ R: дай мне передохнуть немного.\nя сейчас закурю.
+84 r230#6
+ E: But in reality it was different?
+ R: но на самом деле все было \n по-другому?
+85 r231#6
+ E: Yeah. The problem is what happened after Hamura and Kume were alone.
+ R: да. проблема в том, что случилось \n после того, как хамура и куме остались одни.
+86 r232#6
+ E: What happened at Amour during that time?
+ R: что произошло в амуре в это \n время?
+87 r233#6
+ E: Murase and some other Kyorei yakuza busted in.
+ R: мурасэ и еще несколько якудза из \n кёрэй ворвались внутрь.
+88 r234#6
+ E: Wait, hold on.
+ R: погоди, стой.
+89 r235#6
+ E: That's not it?
+ R: дело не в этом?
+90 r236#6
+ E: Murase did in fact take some guys and go to Amour to rescue Kume.
+ R: мурасэ действительно взял нескольких ребят и \n пошел в амур спасать куме.
+91 r237#6
+ E: But, Murase said there wasn't anyone there when he went.
+ R: но мурасэ сказал, что там никого \n не было, когда он пришел.
+92 r238#6
+ E: Then, what happened?
+ R: тогда что же произошло?
+93 r239#6
+ E: Shono's human experiment...?
+ R: эксперимент шоно над людьми...?
+94 r240#6
+ E: Inside Amour? Is that how it went?
+ R: внутри амура? так все и было?
+95 r241#6
+ E: No, that's not right.
+ R: нет, не так.
+96 r242#6
+ E: Then what really happened at the club?
+ R: тогда что на самом деле произошло \n в клубе?
+97 r243#6
+ E: The Mole appeared.
+ R: появился крот.
+98 r244#6
+ E: Hamura handed Kume over to him as a test subject for AD-9.
+ R: хамура передал ему куме в качестве \n подопытного для ad-9.
+99 r245#6
+ E: Kume got thrown in a trunk and taken to Shono.
+ R: куме бросили в багажник и отвезли \n к шоно.
+100 r246#6
+ E: At 6 AM, his corpse was found in a garbage dump.
+ R: в 6 утра его труп нашли \n на свалке.
+101 r247#6
+ E: Guess that means he actually died as a side effect of AD-9.
+ R: похоже, он действительно умер от побочного \n эффекта ad-9.
+102 r248#6
+ E: But I still don't know why they gouged the corpse's eyes out. It's still unclear.
+ R: но я все еще не понимаю, \n зачем выкалывать глаза трупу. это до сих пор неясно.
+103 r249#4
+ E: Next up... is Shintani.
+ R: следующий... это синтани.

@@ -1,0 +1,145 @@
+file	id	en	ru
+en/minigame_poker_com_1.bin	judge_idx1:name	Urbanite Makoto	горожанин макото
+en/minigame_poker_com_1.bin	judge_idx1:bluff	I dunno about this...	не уверен, что стоит...
+en/minigame_poker_com_1.bin	judge_idx1:game_message	Bringin' home a nice haul tonight!	сегодня сорву куш!
+en/minigame_poker_com_1.bin	judge_idx1:retire_message	Shit, I'm outta chips...	чёрт, фишки кончились...
+en/minigame_poker_com_1.bin	judge_idx2:bluff	Why I gotta deal with this shit?	почему мне приходится с этим возиться?
+en/minigame_poker_com_1.bin	judge_idx2:game_message	Bahah! Gotta take my money and run!	ха-ха! пора забирать деньги и уходить!
+en/minigame_poker_com_1.bin	judge_idx2:retire_message	Wanted to keep going.	хотелось бы ещё сыграть.
+en/minigame_poker_com_1.bin	judge_idx3:bluff	Think I can win this.	думаю, я выиграю.
+en/minigame_poker_com_1.bin	judge_idx4:bluff	I'm 'bout to take you down!	сейчас я тебя разделаю!
+en/minigame_poker_com_2.bin	judge_idx1:name	Timid Iwaki	робкий иваки
+en/minigame_poker_com_2.bin	judge_idx1:bluff	I'm so nervous...	как же я нервничаю...
+en/minigame_poker_com_2.bin	judge_idx1:game_message	L-Let's play.	д-давайте сыграем.
+en/minigame_poker_com_2.bin	judge_idx1:ritire_message	No more chips, huh...	фишек больше нет, да...
+en/minigame_poker_com_2.bin	judge_idx2:bluff	Hmm, this is bad.	хм, дела плохи.
+en/minigame_poker_com_2.bin	judge_idx2:game_message	I'm no match for you.	мне с тобой не тягаться.
+en/minigame_poker_com_2.bin	judge_idx2:ritire_message	Guess it's time to go...	похоже, пора уходить...
+en/minigame_poker_com_2.bin	judge_idx3:bluff	Maybe I can win now...	может, сейчас выиграю...
+en/minigame_poker_com_2.bin	judge_idx4:bluff	Hope I can rack up some cash.	надеюсь заработать немного денег.
+en/minigame_poker_com_3.bin	judge_idx1:name	Diva Hitomi	дива хитоми
+en/minigame_poker_com_3.bin	judge_idx1:bluff	Disappointed.	разочарована.
+en/minigame_poker_com_3.bin	judge_idx1:game_message	Ready when you are!	я готова!
+en/minigame_poker_com_3.bin	judge_idx1:ritire_message	I am so over you.	ты мне уже надоел.
+en/minigame_poker_com_3.bin	judge_idx2:bluff	Still got a long way to go.	мне ещё многому учиться.
+en/minigame_poker_com_3.bin	judge_idx2:game_message	Bye bye! See you later!	пока! увидимся!
+en/minigame_poker_com_3.bin	judge_idx2:ritire_message	Goodbyes are always so sad.	прощаться всегда так грустно.
+en/minigame_poker_com_3.bin	judge_idx3:bluff	Ahh, feels good.	ах, как приятно.
+en/minigame_poker_com_3.bin	judge_idx4:bluff	Oh my goodness!	боже мой!
+en/minigame_poker_com_4.bin	judge_idx1:name	Joji of Spades	пиковый дзёдзи
+en/minigame_poker_com_4.bin	judge_idx1:bluff	This ain't good.	дела плохи.
+en/minigame_poker_com_4.bin	judge_idx1:game_message	Let's get this shit crackin'!	ну, начнём!
+en/minigame_poker_com_4.bin	judge_idx1:ritire_message	Fuckin' stupid.	чёртова глупость.
+en/minigame_poker_com_4.bin	judge_idx2:bluff	Take it nice and slow...	не будем спешить...
+en/minigame_poker_com_4.bin	judge_idx2:game_message	Damn, I got my ass handed to me.	чёрт, меня разгромили.
+en/minigame_poker_com_4.bin	judge_idx2:ritire_message	Welp, I'm out!	ну всё, я пошёл!
+en/minigame_poker_com_4.bin	judge_idx3:bluff	Things're lookin' up!	дела налаживаются!
+en/minigame_poker_com_4.bin	judge_idx4:bluff	This's some ol' bull...!	что за ерунда!?
+en/minigame_poker_com_5.bin	judge_idx1:name	Sickly Kento	болезненный кэнто
+en/minigame_poker_com_5.bin	judge_idx1:bluff	I think I'm gonna lose...	кажется, я проиграю...
+en/minigame_poker_com_5.bin	judge_idx1:game_message	...Shall we?	...начнём?
+en/minigame_poker_com_5.bin	judge_idx1:ritire_message	You're done for...	тебе конец...
+en/minigame_poker_com_5.bin	judge_idx2:bluff	Just can't catch a break...	что-то мне совсем не везёт...
+en/minigame_poker_com_5.bin	judge_idx2:game_message	See you later...	ещё увидимся...
+en/minigame_poker_com_5.bin	judge_idx2:ritire_message	Maybe I'll see you again...	может, мы ещё встретимся...
+en/minigame_poker_com_5.bin	judge_idx3:bluff	I think I can win...	кажется, я смогу выиграть...
+en/minigame_poker_com_5.bin	judge_idx4:bluff	My nose won't stop runnin'...	нос никак не перестанет течь...
+en/minigame_poker_com_6.bin	judge_idx1:name	Troublesome Kotaro	беспокойный котаро
+en/minigame_poker_com_6.bin	judge_idx1:bluff	I should quit while I'm ahead.	лучше уйти, пока в выигрыше.
+en/minigame_poker_com_6.bin	judge_idx1:game_message	Let's rumble!	ну, поборемся!
+en/minigame_poker_com_6.bin	judge_idx1:ritire_message	What, broke already?	что, уже без денег?
+en/minigame_poker_com_6.bin	judge_idx2:bluff	Tch, that's lame.	тьфу, какая скука.
+en/minigame_poker_com_6.bin	judge_idx2:game_message	Bye now.	ну, пока.
+en/minigame_poker_com_6.bin	judge_idx2:ritire_message	Hehe, that was awesome!	хе-хе, здорово вышло!
+en/minigame_poker_com_6.bin	judge_idx3:bluff	Here it comes!	сейчас начнётся!
+en/minigame_poker_com_6.bin	judge_idx4:bluff	Well isn't this something!	вот это поворот!
+en/minigame_poker_com_high_1.bin	judge_idx1:name	Hungry Honekawa	голодный хонэкава
+en/minigame_poker_com_high_1.bin	judge_idx1:bluff	All crust and no bread.	корка есть, а хлеба нет.
+en/minigame_poker_com_high_1.bin	judge_idx1:game_message	It's munch time!	пора перекусить!
+en/minigame_poker_com_high_1.bin	judge_idx1:ritire_message	Ah, nice and full!	ох, наелся от души!
+en/minigame_poker_com_high_1.bin	judge_idx2:bluff	Wonton noodles would be nice right now.	сейчас бы лапши с вонтонами.
+en/minigame_poker_com_high_1.bin	judge_idx2:game_message	I wanna go home and eat.	хочу домой, поесть.
+en/minigame_poker_com_high_1.bin	judge_idx2:ritire_message	I'm starving...	умираю с голоду...
+en/minigame_poker_com_high_1.bin	judge_idx3:bluff	Maybe I should order some sushi...	может, заказать суши...
+en/minigame_poker_com_high_1.bin	judge_idx4:bluff	Ooh, I should get some steak today!	о, сегодня надо съесть стейк!
+en/minigame_poker_com_high_2.bin	judge_idx1:name	Mystical Minami	загадочный минами
+en/minigame_poker_com_high_2.bin	judge_idx1:bluff	Should've used psychokinesis on this one...	надо было применить телекинез...
+en/minigame_poker_com_high_2.bin	judge_idx1:game_message	I shall channel my way to victory.	направлю силу мысли к победе.
+en/minigame_poker_com_high_2.bin	judge_idx1:ritire_message	I foresaw your defeat.	я предвидел твоё поражение.
+en/minigame_poker_com_high_2.bin	judge_idx2:bluff	I need to focus...	нужно сосредоточиться...
+en/minigame_poker_com_high_2.bin	judge_idx2:game_message	It seems I've strained my third eye... Oww.	кажется, я перенапряг третий глаз... ой.
+en/minigame_poker_com_high_2.bin	judge_idx2:ritire_message	I foresee a rematch in our future.	предвижу, что мы ещё сыграем.
+en/minigame_poker_com_high_2.bin	judge_idx3:bluff	Telepathy's not cheating.	телепатия — не жульничество.
+en/minigame_poker_com_high_2.bin	judge_idx4:bluff	My victory was written in the stars!	моя победа была написана на звёздах!
+en/minigame_poker_com_high_3.bin	judge_idx1:name	Horrifying Hacchan	грозный хаттян
+en/minigame_poker_com_high_3.bin	judge_idx1:bluff	This sucks!	вот отстой!
+en/minigame_poker_com_high_3.bin	judge_idx1:game_message	Come at me, bro!	давай, нападай!
+en/minigame_poker_com_high_3.bin	judge_idx1:ritire_message	What, is that all you got?	и это всё, на что ты способен?
+en/minigame_poker_com_high_3.bin	judge_idx2:bluff	Get the fuck outta here!	да пошёл ты!
+en/minigame_poker_com_high_3.bin	judge_idx2:game_message	Aw shit, my bad!	ой, чёрт, виноват!
+en/minigame_poker_com_high_3.bin	judge_idx2:ritire_message	See you around, sucka!	ещё увидимся, неудачник!
+en/minigame_poker_com_high_3.bin	judge_idx3:bluff	Mama said knock you out!	мама велела тебя вырубить!
+en/minigame_poker_com_high_3.bin	judge_idx4:bluff	I got so much game, it'll blow your brain!	я так играю, что у тебя мозги взорвутся!
+en/minigame_poker_com_high_4.bin	judge_idx1:name	Genteel Masuda	учтивый масуда
+en/minigame_poker_com_high_4.bin	judge_idx1:bluff	Oh my word...	боже мой...
+en/minigame_poker_com_high_4.bin	judge_idx1:game_message	This tea is absolutely delightful.	какой восхитительный чай.
+en/minigame_poker_com_high_4.bin	judge_idx1:ritire_message	Mind your chips, now.	следите за своими фишками.
+en/minigame_poker_com_high_4.bin	judge_idx2:bluff	Whatever shall I do...	что же мне делать...
+en/minigame_poker_com_high_4.bin	judge_idx2:game_message	I shall return once more...	я ещё вернусь...
+en/minigame_poker_com_high_4.bin	judge_idx2:ritire_message	This was a game of chance.	это было дело случая.
+en/minigame_poker_com_high_4.bin	judge_idx3:bluff	How splendid.	как прекрасно.
+en/minigame_poker_com_high_4.bin	judge_idx4:bluff	Quite lovely, if I do say so myself.	очень мило, позволю себе заметить.
+en/minigame_poker_com_high_5.bin	judge_idx1:name	Accountant Fujimiya	бухгалтер фудзимия
+en/minigame_poker_com_high_5.bin	judge_idx1:bluff	The numbers just aren't adding up...	цифры не сходятся...
+en/minigame_poker_com_high_5.bin	judge_idx1:game_message	Gotta minimize your losses.	нужно сократить убытки.
+en/minigame_poker_com_high_5.bin	judge_idx1:ritire_message	Can't go bankrupt now.	нельзя же обанкротиться.
+en/minigame_poker_com_high_5.bin	judge_idx2:bluff	All according to my calculations.	всё по моим расчётам.
+en/minigame_poker_com_high_5.bin	judge_idx2:game_message	My funds are drying up.	средства на исходе.
+en/minigame_poker_com_high_5.bin	judge_idx2:ritire_message	Appreciate the match.	благодарю за игру.
+en/minigame_poker_com_high_5.bin	judge_idx3:bluff	Not letting up now.	не собираюсь уступать.
+en/minigame_poker_com_high_5.bin	judge_idx4:bluff	Let's see how things play out.	посмотрим, что будет.
+en/minigame_poker_com_high_6.bin	judge_idx1:name	Madame Nijioka	мадам нидзиока
+en/minigame_poker_com_high_6.bin	judge_idx1:bluff	I've had quite enough of this.	с меня хватит.
+en/minigame_poker_com_high_6.bin	judge_idx1:game_message	Be gentle, now.	будьте нежнее.
+en/minigame_poker_com_high_6.bin	judge_idx1:ritire_message	It appears I'm out of chips.	похоже, у меня закончились фишки.
+en/minigame_poker_com_high_6.bin	judge_idx2:bluff	My, what a misstep.	какая досадная ошибка.
+en/minigame_poker_com_high_6.bin	judge_idx2:game_message	I won't forget this!	я этого не забуду!
+en/minigame_poker_com_high_6.bin	judge_idx2:ritire_message	Let us parlay again sometime!	сыграем ещё как-нибудь!
+en/minigame_poker_com_high_6.bin	judge_idx3:bluff	My, this is quite a problem.	вот незадача.
+en/minigame_poker_com_high_6.bin	judge_idx4:bluff	Ah, 'tis wonderful to be alive!	ах, как прекрасно жить!
+en/minigame_poker_com_special_1.bin	idx1:name	Voluptuous Woman	пышная дама
+en/minigame_poker_com_special_1.bin	idx1:bluff	Ooh, what should I do...	ох, что же делать...
+en/minigame_poker_com_special_1.bin	idx1:game_message	Why don't we get started?	ну что, начнём?
+en/minigame_poker_com_special_1.bin	idx1:ritire_message	I believe you're out of chips.	кажется, у вас кончились фишки.
+en/minigame_poker_com_special_1.bin	idx2:bluff	Don't count me out just yet...	меня ещё рано списывать со счетов...
+en/minigame_poker_com_special_1.bin	idx2:game_message	Let's play again soon.	скоро сыграем снова.
+en/minigame_poker_com_special_1.bin	idx2:ritire_message	I need to rethink my strategy.	нужно пересмотреть стратегию.
+en/minigame_poker_com_special_1.bin	idx3:bluff	I think I can pull it off...	думаю, я справлюсь...
+en/minigame_poker_com_special_1.bin	idx4:bluff	Ho ho, I can win with this...	хи-хи, с этим я выиграю...
+en/minigame_poker_com_special_2.bin	idx1:name	Amane	аманэ
+en/minigame_poker_com_special_2.bin	idx1:bluff	How disappointing.	как досадно.
+en/minigame_poker_com_special_2.bin	idx1:game_message	I am very much looking forward to this.	я очень этого жду.
+en/minigame_poker_com_special_2.bin	idx1:ritire_message	There is naught else I can do.	больше я ничего не могу сделать.
+en/minigame_poker_com_special_2.bin	idx2:bluff	You still have much to learn.	тебе ещё многому учиться.
+en/minigame_poker_com_special_2.bin	idx2:game_message	Farewell.	прощай.
+en/minigame_poker_com_special_2.bin	idx2:ritire_message	Looks like this is the end.	похоже, это конец.
+en/minigame_poker_com_special_2.bin	idx3:bluff	Looking good!	неплохо!
+en/minigame_poker_com_special_2.bin	idx4:bluff	Oh wow!	ух ты!
+en/minigame_poker_com_special_3.bin	idx1:name	Tsukino Saotome	цукино саотомэ
+en/minigame_poker_com_special_3.bin	idx1:bluff	Hmm, could be better.	хм, могло быть лучше.
+en/minigame_poker_com_special_3.bin	idx1:game_message	Guess we're doing this!	ну что, играем!
+en/minigame_poker_com_special_3.bin	idx1:ritire_message	I guess I'm done.	похоже, я закончила.
+en/minigame_poker_com_special_3.bin	idx2:bluff	Hah, no problem!	ха, без проблем!
+en/minigame_poker_com_special_3.bin	idx2:game_message	It's over.	всё кончено.
+en/minigame_poker_com_special_3.bin	idx2:ritire_message	Aww. It's all over for me.	эх, для меня всё кончено.
+en/minigame_poker_com_special_3.bin	idx3:bluff	Just what I needed!	то, что нужно!
+en/minigame_poker_com_special_3.bin	idx4:bluff	No way!	не может быть!
+en/minigame_poker_com_special_4.bin	idx1:name	Daichi Ryuzenji	дайти рюдзэндзи
+en/minigame_poker_com_special_4.bin	idx1:bluff	How unfortunate.	как прискорбно.
+en/minigame_poker_com_special_4.bin	idx1:game_message	Hahaha! Let us commence!	ха-ха-ха! приступим!
+en/minigame_poker_com_special_4.bin	idx1:ritire_message	It all ends here.	здесь всё и закончится.
+en/minigame_poker_com_special_4.bin	idx2:bluff	Hah. This is far from over!	ха! это ещё далеко не конец!
+en/minigame_poker_com_special_4.bin	idx2:game_message	The hammer of judgment has fallen.	суд вынес свой приговор.
+en/minigame_poker_com_special_4.bin	idx2:ritire_message	Our duel has come to a close.	наш поединок завершён.
+en/minigame_poker_com_special_4.bin	idx3:bluff	Great!	отлично!
+en/minigame_poker_com_special_4.bin	idx4:bluff	How can this be...?	как это возможно...?

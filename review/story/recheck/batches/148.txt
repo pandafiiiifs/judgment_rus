@@ -1,0 +1,170 @@
+## speech_list_judge_main_c12
+1 r806#6 [калька; калька]
+ -1 Are you okay!? | ты в порядке!?
+ E: ...Yeah, somehow.\nI owe you one.
+ O: ...да, каким-то образом.\nя твой должник.
+ N: ...да, вроде живой.\nя твой должник.
+ W: то же
+ +1 Good... Let's keep going. | хорошо... пошли дальше.
+2 r809#4 [калька; калька]
+ -1 How do you like this!? | как тебе такое!?
+ E: Now's my chance!
+ O: сейчас мой шанс!
+ N: вот он, мой шанс!
+ W: «now's my chance» → не «сейчас мой шанс»
+ +1 Yagami-san!\nThat didn't even leave a scratch! | ягами-сан!\nэто даже царапины не оставило!
+## speech_list_judge_main_c13
+3 r6#6 [калька; калька]
+ -1 Chief Prosecutor Morita's defending AD-9. | главный прокурор морита защищает ад-9.
+ E: The hell?
+ O: чёрт возьми?
+ N: какого чёрта?
+ W: «the hell?» → не «чёрт возьми?»
+ +1 Whatever evidence <font_kind=yakuza_italic>was</font_kind> there...\nis probably long gone by now. | какие бы там ни были улики...\nони, вероятно, уже давно исчезли.
+4 r14#4 [калька; калька]
+ -1 So you're Emi Terasawa's\nlittle brother, huh? | так ты младший брат\nэми терасавы, да?
+ E: Why'd you keep it a secret?
+ O: почему ты держал это в секрете?
+ N: почему ты это скрывал?
+ W: «почему ты держал это в секрете» — дословно
+ +1 At first... I wanted to make\nYagami-san remember. | сначала... я хотел заставить\nягами-сана вспомнить.
+5 r14#6 [калька; калька]
+ -1 So... you're Emi Terasawa's\nlittle brother, huh? | так... ты младший брат\nэми терасавы, да?
+ E: Why'd you keep it a secret?
+ O: почему ты держал это в секрете?
+ N: почему ты это скрывал?
+ W: «почему ты держал это в секрете» — дословно
+ +1 At first... I just wanted to make\nYagami-san remember. | сначала... я просто хотел заставить\nягами-сана вспомнить.
+6 r25#6 [калька; калька]
+ -1 At the time...\nI was just some shut-in fuckup. | в то время...\nя был просто каким-то затворником-неудачником.
+ E: But even when I had nobody,\nI still had Emi in my corner.
+ O: но даже когда у меня никого не было, \n. у меня всё ещё была эми на моей стороне.
+ N: но даже когда у меня никого не было,\nэми всегда была на моей стороне.
+ W: «у меня всё ещё была эми на моей стороне» — дословно; точка после переноса
+ +1 And then... somebody murdered her.\nSomeone as nice as Emi... dead, for no reason. | а потом... кто-то убил её.\nтакой хороший человек, как эми... погиб ни за что.
+7 r30#4 [калька; калька]
+ -1 Over time I started to hate\nwhat our whole society stood for. | со временем я начал ненавидеть\nвсё, что олицетворяло наше общество.
+ E: So I'm guessing... That's what led you\nto start that burglary ring?
+ O: так я полагаю... это то, что привело тебя \n. к созданию той банды грабителей?
+ N: и, как я понимаю... поэтому ты\nи собрал ту банду грабителей?
+ W: «это то, что привело тебя к созданию» — дословно
+ +1 Pretty much. | вроде того.
+8 r31#4 [калька; калька]
+ -1 So I'm guessing... That's what led you\nto start that burglary ring? | и, как я понимаю... поэтому ты\nи собрал ту банду грабителей?
+ E: Pretty much.
+ O: в значительной степени.
+ N: вроде того.
+ W: «pretty much» → не «в значительной степени»
+ +1 At the very least, I didn't wanna keep\nliving my life for other people. | по крайней мере, я больше не хотел\nжить ради других.
+9 r31#6 [калька; калька]
+ -1 And... that's why you turned to crime? | и... вот почему ты встал на\nпуть преступлений?
+ E: Pretty much.
+ O: в значительной степени.
+ N: вроде того.
+ W: «pretty much» → не «в значительной степени»
+ +1 At the very least, I didn't wanna keep\nlivin' my life for other people. | по крайней мере, я больше не хотел\nжить ради других.
+10 r32#4 [калька; калька]
+ -1 Pretty much. | вроде того.
+ E: At the very least, I didn't wanna keep\nliving my life for other people.
+ O: по крайней мере, я не хотел продолжать \n. жить своей жизнью ради других людей.
+ N: по крайней мере, я больше не хотел\nжить ради других.
+ W: «продолжать жить своей жизнью ради других людей» — дословно
+ +1 Y'know, when Emi died... Yagami-san didn't\napologize. Not to me, or to my parents. | знаешь, когда эми умерла... ягами-сан не\nизвинился. ни передо мной, ни перед моими родителями.
+11 r32#6 [калька; калька]
+ -1 Pretty much. | вроде того.
+ E: At the very least, I didn't wanna keep\nlivin' my life for other people.
+ O: по крайней мере, я не хотел продолжать \n. жить своей жизнью ради других людей.
+ N: по крайней мере, я больше не хотел\nжить ради других.
+ W: «продолжать жить своей жизнью ради других людей» — дословно
+ +1 Y'know, when Emi died... Yagami-san\ndidn't apologize. Not to me, or to my parents. | знаешь, когда эми умерла... ягами-сан\nне извинился. ни передо мной, ни перед моими родителями.
+12 r37#4 [калька; калька]
+ -1 That's why I didn't recognize you. | вот почему я тебя не узнал.
+ E: "Defending a murderer?\nYou're just as guilty as he is!"
+ O: "защищаешь убийцу? \n. ты такой же виновный, как и он!"
+ N: защищаешь убийцу?\nты виноват не меньше него!
+ W: «ты такой же виновный» — дословно; точка после переноса
+ +1 Those words cut deeper than you\nprobably could have imagined. | эти слова ранили глубже, чем ты,\nвероятно, мог себе представить.
+13 r37#6 [калька; калька]
+ -1 That's why I didn't recognize you. | вот почему я тебя не узнал.
+ E: "Defending a murderer?\nYou're just as guilty as he is!"
+ O: "защищаешь убийцу? \n. ты такой же виновный, как и он!"
+ N: защищаешь убийцу?\nты виноват не меньше него!
+ W: «ты такой же виновный» — дословно; точка после переноса
+ +1 I remember your words. They hit hard.\nHarder than you might have realized. | я помню твои слова. они больно ранили.\nбольнее, чем ты, наверное, думал.
+14 r38#6 [калька; калька]
+ -1 "Defending a murderer?\nYou're just as guilty as he is!" | защищаешь убийцу?\nты виноват не меньше него!
+ E: I remember your words. They hit hard.\nHarder than you might have realized.
+ O: я помню твои слова. они сильно ударили. \n. сильнее, чем ты, возможно, осознавал.
+ N: я помню твои слова. они больно ранили.\nбольнее, чем ты, наверное, думал.
+ W: «они сильно ударили» — дословно
+ +1 Even so, Okubo insisted he didn't do it. | несмотря на это, окубо настаивал, что\nон этого не делал.
+15 r45#4 [смысл; смысл]
+ -1 Right. You didn't just walk away.\nYou practically got disbarred. | верно. ты не просто ушёл.\nтебя практически лишили адвокатской лицензии.
+ E: At least Okubo was getting the death penalty.\nIt didn't feel good, but... I settled for that.
+ O: по крайней мере, окубо грозила смертная казнь. \n. это было нехорошо, но... я с этим смирился.
+ N: по крайней мере, окубо приговорили к смерти.\nрадости это не принесло, но... я с этим смирился.
+ W: «was getting the death penalty» — приговорён, а не «грозила»; точка после переноса
+ +1 Then why'd you start hangin'\naround Tak again? | тогда почему ты снова начал\nтусоваться с таком?
+16 r45#6 [смысл; смысл]
+ -1 No denying that. You didn't just leave the courtroom...\nYou practically got disbarred. | не стану отрицать. ты не просто покинул зал суда...\nтебя практически лишили адвокатской лицензии.
+ E: At least Okubo was getting the death penalty.\nIt didn't feel good... but I settled for that.
+ O: по крайней мере, окубо грозила смертная казнь. \n. это было нехорошо... но я с этим смирился.
+ N: по крайней мере, окубо приговорили к смерти.\nрадости это не принесло... но я с этим смирился.
+ W: то же
+ +1 Then... why'd you start coming 'round\nTak again? | тогда... почему ты снова начал\nприходить к таку?
+17 r55#4 [смысл; смысл]
+ -1 And that's why you approached me. | и вот почему ты вышел на\nменя.
+ E: Yup. I wanted to know what\nOkubo was up to, too.
+ O: да. я хотел знать, что\nзамышлял окубо.
+ N: да. а ещё я хотел знать,\nкак там окубо.
+ W: «what Okubo was up to» — как у него дела, а не «что замышлял»
+ +1 Find out if he was as afraid of death\nas he should've been. | выяснить, боялся ли он смерти так,\nкак должен был.
+18 r55#6 [смысл; смысл]
+ -1 And that's why you approached me. | и вот почему ты вышел на\nменя.
+ E: I wanted to know what Okubo\nwas up to, as well.
+ O: я также хотел знать,\nчто окубо замышлял.
+ N: а ещё я хотел знать,\nкак там окубо.
+ W: то же
+ +1 Make sure he was as scared\nto die as he deserved to be. | убедиться, что он боится смерти так,\nкак он того заслуживает.
+19 r61#4 [калька; калька]
+ -1 <color=ｍonologue>(So Sugiura was still doubting me\neven as we worked together.)</color> | <color=ｍonologue>(так сугиура всё ещё сомневался во мне,\nдаже когда мы работали вместе.)</color>
+ E: Three years later,\nthe real killer's finally clear.
+ O: три года спустя,\nнастоящий убийца наконец-то ясен.
+ N: три года спустя\nнаконец ясно, кто настоящий убийца.
+ W: «настоящий убийца наконец-то ясен» — дословно; лишняя запятая
+ +1 And now it turns out... Shono... | и теперь оказывается... сёно...
+20 r63#4 [калька; калька]
+ -1 And now it turns out... Shono... | и теперь оказывается... сёно...
+ E: He's the one leading the charge\nto cure Alzheimer's!
+ O: он тот, кто возглавляет\nборьбу за излечение болезни альцгеймера!
+ N: и это он возглавляет\nборьбу с болезнью альцгеймера!
+ W: «он тот, кто возглавляет» — дословно
+ +1 He gets to go down\nin history as a hero!? | он войдёт\nв историю как герой!?
+21 r63#6 [калька; калька]
+ -1 And now I know... Shono... | и теперь я знаю... сёно...
+ E: He's the one leading the charge\nto cure Alzheimer's!
+ O: он тот, кто возглавляет\nборьбу за излечение болезни альцгеймера!
+ N: и это он возглавляет\nборьбу с болезнью альцгеймера!
+ W: «он тот, кто возглавляет» — дословно
+ +1 He gets to live out his days loved\nby the whole goddamn world. | он проживёт остаток дней, любимый\nвсем чёртовым миром.
+22 r65#6 [калька; калька]
+ -1 He gets to live out his days loved\nby the whole goddamn world. | он проживёт остаток дней, любимый\nвсем чёртовым миром.
+ E: Emi Terasawa's dead! He stabbed her to death\nand burned her body!
+ O: эми терасава мертва! он зарезал её до смерти\nи сжёг её тело!
+ N: эми терасава мертва! он зарезал её\nи сжёг её тело!
+ W: «зарезал до смерти» — плеоназм
+ +1 Don't worry. Once the truth gets out,\neveryone'll see who he really is. | не волнуйся. как только правда выйдет наружу,\nвсе увидят, кто он на самом деле.
+23 r72#6 [калька; калька]
+ -1 Look, Sugiura... I've been doing a lot of running.\nEver since Emi-chan died... I've been running from the truth. | послушай, сугиура... я много бегал.\nс тех пор, как умерла эми-тян... я убегал от правды.
+ E: I was worried. Wondered if maybe I <font_kind=yakuza_italic>was</font_kind> responsible\nfor her death.
+ O: я волновался. думал, что, возможно, я был ответственен\nза её смерть.
+ N: я боялся. думал, что, может, это я\nвиноват в её смерти.
+ W: «был ответственен» — канцелярит
+ +1 It was killing me. I just couldn't\nbring myself to face that. | это убивало меня. я просто не мог\nзаставить себя посмотреть правде в глаза.
+24 r73#4 [калька; калька]
+ -1 I was worried. Worried I wasn't gonna like what I found.\nThat maybe I was responsible for her death. | я боялся. боялся того, что могу узнать.\nчто, возможно, это я виноват в её смерти.
+ E: It was killing me.\nI couldn't bring myself to face it all.
+ O: это убивало меня.\nя не мог заставить себя встретиться с этим.
+ N: это убивало меня.\nя не мог заставить себя посмотреть правде в глаза.
+ W: «встретиться с этим» — дословно
+ +1 Tak... | так...

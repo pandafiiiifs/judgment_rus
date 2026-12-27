@@ -1,0 +1,134 @@
+## speech_list_judge_main_c11
+1 r131#4 [формат; имя/термин]
+ -1 Yeah. | да.
+ E: It's home to the ADDC, and it makes a comfy place\nfor all the Health Ministry execs to go retire.
+ O: он заведует центром разработки лекарств от деменции, и это уютное местечко,\nкуда уходят на пенсию все чиновники министерства здравоохранения.
+ N: ему подчиняется addc, а ещё это уютное местечко,\nкуда уходят на пенсию чиновники минздрава.
+ W: строки были слишком длинными; addc — по словарю
+ +1 Well, it just so happens that the guy who founded\nit twenty years ago... was none other than Ichinose. | так уж вышло, что основал\nего двадцать лет назад... не кто иной, как итиносэ.
+2 r131#6 [формат; имя/термин]
+ -1 Mhm. | м-м.
+ E: It's home to the ADDC, and its where\nHealth Ministry execs go to retire.
+ O: он заведует центром разработки лекарств от деменции, и туда уходят\nна пенсию чиновники министерства здравоохранения.
+ N: ему подчиняется addc, и туда уходят\nна пенсию чиновники министерства здравоохранения.
+ W: первая строка была слишком длинной
+ +1 Well, just so happens that the guy who founded\nit twenty years ago... was none other than Ichinose. | так уж вышло, что основал\nего двадцать лет назад... не кто иной, как итиносэ.
+3 r134#4 [формат; имя/термин]
+ -1 He rode that success\nall the way up to vice minister. | на этом успехе он дослужился\nдо вице-министра.
+ E: In other words, his whole legacy's\nriding on the ADDC.
+ O: другими словами, всё его наследие\nдержится на центре разработки лекарств от деменции.
+ N: другими словами, всё его наследие\nдержится на addc.
+ W: вторая строка была слишком длинной; addc — по словарю
+ +1 AD-9's gotta come out on top\nfor him to stay on top. | ad-9 должен выстрелить,\nчтобы он остался на плаву.
+4 r134#6 [формат; имя/термин]
+ -1 Then he rode that success\nall the way up to vice minister. | затем на этом успехе он дослужился\nдо вице-министра.
+ E: In other words, his whole legacy's\nriding on the ADDC.
+ O: другими словами, всё его наследие\nдержится на центре разработки лекарств от деменции.
+ N: другими словами, всё его наследие\nдержится на addc.
+ W: вторая строка была слишком длинной; addc — по словарю
+ +1 And if he wants to stay on top,\nAD-9's gotta be a winner. | и если он хочет остаться на плаву,\nad-9 должен стать хитом.
+5 r142#4 [калька; калька]
+ -1 If people have to die for AD-9\nto succeed... so be it. | если ради успеха ad-9 должны умирать люди...\nтак тому и быть.
+ E: This shit got real serious\nreal quick, didn't it?
+ O: это дерьмо стало очень серьёзным\nочень быстро, не так ли?
+ N: всё это дерьмо как-то очень быстро\nстало серьёзным, а?
+ W: «стало очень серьёзным очень быстро» — дословно
+ +1 We in over our heads? | мы не вляпались?
+6 r144#4 [калька; калька]
+ -1 We in over our heads? | мы не вляпались?
+ E: In the end, maybe it was my own incompetence\nthat led Hamura down this path...
+ O: в конце концов, возможно, именно моя некомпетентность\nпривела хамуру на этот путь...
+ N: в итоге, возможно, именно моя некомпетентность\nпривела хамуру на этот путь...
+ W: «in the end» → не «в конце концов»
+ +1 Here's a question. Why'd you go after\nKyorei guys for the experiments? | вот вопрос. почему вы выбрали\nпарней из кёрэй для экспериментов?
+7 r144#6 [калька; калька]
+ -1 You sure we'll be okay here? | ты уверен, что с нами всё\nбудет в порядке?
+ E: In the end, maybe this is all my fault.\nMy incompetence led Hamura down this path...
+ O: в конце концов, возможно, это всё моя вина.\nмоя некомпетентность привела хамуру на этот путь...
+ N: в итоге, возможно, это всё моя вина.\nмоя некомпетентность привела хамуру на этот путь...
+ W: то же
+ +1 Here's a question.\nWhy'd you go after Kyorei guys for the experiments? | вот вопрос.\nпочему вы выбрали парней из кёрэй для экспериментов?
+8 r147#6 [смысл; смысл]
+ -1 Just following Shono's orders. | просто выполняли приказы сёно.
+ E: ...Shono asked for them?
+ O: ...сёно попросил их?
+ N: ...сёно сам их выбрал?
+ W: «Shono asked for them?» — выбрал именно их, а не «попросил»
+ +1 Yup. AD-9 was potentially lethal as it was,\naccording to him. | ага. по его словам, ad-9 в\nего нынешнем виде был потенциально смертелен.
+9 r149#4 [калька; калька]
+ -1 Yup. He said there was a chance of the subject\ndyin' when we gave 'em the AD-9. | ага. он сказал, что есть шанс, что испытуемый\nумрёт, когда мы дадим ему ad-9.
+ E: Now if regular old civilians started disappearing,\nthat'd make the news in no time.
+ O: если бы начали пропадать обычные гражданские,\nэто бы сразу попало в новости.
+ N: если бы начали пропадать обычные люди,\nэто бы сразу попало в новости.
+ W: «civilians» → не «гражданские»
+ +1 But nobody'd notice a few missing\nyakuza during a turf war. | но никто бы не заметил пропажи нескольких\nякудза во время войны за территорию.
+10 r149#6 [калька; калька]
+ -1 Yup. AD-9 was potentially lethal as it was,\naccording to him. | ага. по его словам, ad-9 в\nего нынешнем виде был потенциально смертелен.
+ E: Now if regular old civilians started disappearing,\nthat'd make the news in no time.
+ O: если бы начали пропадать обычные гражданские,\nэто бы сразу попало в новости.
+ N: если бы начали пропадать обычные люди,\nэто бы сразу попало в новости.
+ W: «civilians» → не «гражданские»
+ +1 But... nobody'd notice a few missing yakuza\nduring a turf war. | но... никто бы не заметил пропажи нескольких якудза\nво время войны за территорию.
+11 r152#6 [калька; калька]
+ -1 But... nobody'd notice a few missing yakuza\nduring a turf war. | но... никто бы не заметил пропажи нескольких якудза\nво время войны за территорию.
+ E: After all, only natural there'd be\nsome casualties.
+ O: в конце концов, вполне естественно, что будут\nкакие-то потери.
+ N: ведь вполне естественно, что будут\nкакие-то потери.
+ W: «after all» → не «в конце концов»
+ +1 ...I guess. | ...наверное.
+12 r155#4 [калька; калька]
+ -1 That wasn't the only reason, though. | но это была не единственная причина.
+ E: Shono said he didn't wanna perform\ndangerous experiments on innocent civilians.
+ O: сёно сказал, что не хочет проводить\nопасные эксперименты на невинных гражданских.
+ N: сёно сказал, что не хочет проводить\nопасные эксперименты на невинных людях.
+ W: «civilians» → не «гражданские»
+ +1 And what, these yakuza\ndeserved this somehow? | и что, эти якудза\nкак-то заслужили это?
+13 r155#6 [калька; калька]
+ -1 He had one more reason. | у него была ещё одна причина.
+ E: See, Shono... He didn't wanna perform\ndangerous experiments on innocent civilians.
+ O: понимаешь, сёно... он не хотел проводить\nопасные эксперименты на невинных гражданских.
+ N: понимаешь, сёно... он не хотел проводить\nопасные эксперименты на невинных людях.
+ W: то же
+ +1 So because they're yakuza,\nthey're disposable? | так значит, раз они якудза,\nони расходный материал?
+14 r157#4 [формат; имя/термин]
+ -1 And what, these yakuza\ndeserved this somehow? | и что, эти якудза\nкак-то заслужили это?
+ E: The Kajihira Group was the one trying\nto shut down the ADDC to begin with.
+ O: группировка кадзихира изначально пыталась\nзакрыть центр разработки лекарств от деменции.
+ N: группа кадзихира с самого начала\nпыталась закрыть addc.
+ W: вторая строка была слишком длинной; «группировка» — kajihira group — строительная компания
+ +1 And the Kyorei were Kajihira's lapdogs. | а кёрэй были цепными псами кадзихиры.
+15 r157#6 [формат; имя/термин]
+ -1 So because they're yakuza,\nthey're disposable? | так значит, раз они якудза,\nони расходный материал?
+ E: The Kajihira Group was the one trying to\nshut down the ADDC to begin with.
+ O: группировка кадзихира изначально пыталась\nзакрыть центр разработки лекарств от деменции.
+ N: группа кадзихира с самого начала\nпыталась закрыть addc.
+ W: вторая строка была слишком длинной; «группировка» — kajihira group — строительная компания
+ +1 Plus, he figured the Kyorei were\njust his lapdogs. | к тому же, он считал кёрэй\nвсего лишь цепными псами кадзихиры.
+16 r158#6 [смысл; смысл, имя/термин]
+ -1 The Kajihira Group was the one trying to\nshut down the ADDC to begin with. | группа кадзихира с самого начала\nпыталась закрыть addc.
+ E: Plus, he figured the Kyorei were\njust his lapdogs.
+ O: к тому же, он считал кёрэй\nвсего лишь его цепными псами.
+ N: к тому же, он считал кёрэй\nвсего лишь цепными псами кадзихиры.
+ W: «his lapdogs» — псы кадзихиры, а не сёно
+ +1 So a couple dead thugs?\nIt didn't weigh on him too much. | так что пара мёртвых головорезов?\nэто не сильно его тяготило.
+17 r162#4 [калька; калька]
+ -1 You'll keep talking if you know what's good for you.\nUnless you wanna go back to the hard way. I'm all for it. | лучше продолжай говорить, если хочешь жить.\nили вернёмся к жёсткому методу? я только за.
+ E: What else could you\npossibly wanna know?
+ O: что ещё вы\nмогли бы хотеть узнать?
+ N: что ещё вам\nот меня нужно?
+ W: «что ещё вы могли бы хотеть узнать» — дословно
+ +1 Actually, I've got one more thing. | вообще-то, у меня есть ещё кое-что.
+18 r165#4 [калька; калька]
+ -1 Oh yeah? | да неужели?
+ E: You made it sound earlier like you weren't that involved\nin the killings. But that's not the whole truth, is it?
+ O: ранее ты говорил, что не был так уж замешан\nв убийствах. но это не вся правда, не так ли?
+ N: раньше ты говорил так, будто почти не участвовал\nв убийствах. но это ведь не вся правда?
+ W: «не так ли?» — калька
+ +1 In fact, I have something that shows you actively\nhelped carry out the Kyorei killings. | более того, у меня есть доказательство, что ты активно\nучаствовал в убийствах кёрэй.
+19 r167#4 [калька; калька]
+ -1 You made it sound earlier like you weren't that involved\nin the killings. But that's not the whole truth, is it? | раньше ты говорил так, будто почти не участвовал\nв убийствах. но это ведь не вся правда?
+ E: In fact, I have something that shows you actively\nhelped carry out the Kyorei killings.
+ O: на самом деле, у меня есть доказательство, что ты активно\nучаствовал в убийствах кёрэй.
+ N: более того, у меня есть доказательство, что ты активно\nучаствовал в убийствах кёрэй.
+ W: «in fact» → не «на самом деле»
+ +1 <color=ｍonologue>(The proof that Hamura took part in\nattacking the Kyorei Clan is...)</color> | <color=ｍonologue>(доказательство того, что хамура принимал участие в\nнападении на клан кёрэй, это...)</color>

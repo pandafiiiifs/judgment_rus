@@ -1,0 +1,326 @@
+## speech_list_judge_main_c08
+1 r381#6
+ E: Pffft! I can't even do it...!
+ R: пффт! я не могу...!
+2 r382
+ E: We don't have time for this.
+ R: у нас нет на это времени.
+3 r383#4
+ E: I can't help it, man! That's the loudest disguise\nI've ever seen in my life!
+ R: я не могу, чувак! это самый громкий камуфляж,\nкоторый я когда-либо видел!
+4 r383#6
+ E: I can't help it, man! Who could've\nimagined <font_kind=yakuza_italic>that</font_kind> would be your disguise!?
+ R: я не могу, чувак! кто бы мог подумать,\nчто это будет твоя маскировка!?
+5 r384#4
+ E: Maybe you wanna try\nplanting these instead?
+ R: может, ты хочешь попробовать\nустановить их вместо меня?
+6 r384#6
+ E: Maybe <font_kind=yakuza_italic>you</font_kind> wanna try\nplanting these bugs instead.
+ R: может, ты хочешь попробовать\nустановить эти жучки вместо меня?
+7 r385
+ E: Sorry, sorry.\nIt's perfect, honest.
+ R: извини, извини.\nвсё идеально, честно.
+8 r386#4
+ E: Yeah, whatever.\nCan we get this over with now?
+ R: ага, как скажешь.\nможем мы уже с этим покончить?
+9 r386#6
+ E: Sure. Let's just get this over with.
+ R: конечно. давай просто покончим с этим.
+10 r387#4
+ E: Yagami-san. I should be able to get a read\non the bugs right after you set 'em.
+ R: ягами-сан. я смогу отслеживать жучки\nсразу после того, как ты их установишь.
+11 r387#6
+ E: Yagami-san, I should be able to monitor the bugs\nright after you set 'em.
+ R: ягами-сан, я смогу отслеживать жучки\nсразу после того, как ты их установишь.
+12 r388#4
+ E: Just come on out when you're all done.
+ R: просто выходи, когда закончишь.
+13 r388#6
+ E: Just come on out when\nyou're all done.
+ R: просто выходи, когда\nзакончишь.
+14 r389
+ E: Got it.
+ R: понял.
+15 r390
+ E: So, you ready?
+ R: итак, ты готов?
+16 r391
+ E: Yeah, good to go.
+ R: да, готов.
+17 r392#4
+ E: Pfft...
+ R: пффт...
+18 r392#6
+ E: Urk... pfft...
+ R: урк... пффт...
+19 r393
+ E: It's really not that funny.
+ R: это совсем не смешно.
+20 r394#4
+ E: I need a little time, sorry.
+ R: мне нужно немного времени, извини.
+21 r394#6
+ E: No, I still need some more time.
+ R: нет, мне нужно ещё немного времени.
+22 r395#4
+ E: Really? Eh, no harm in bein' careful.\nWe've only got one shot at this!
+ R: серьёзно? ну, осторожность не помешает.\nу нас только один шанс!
+23 r395#6
+ E: ...Really? Eh, no harm in bein' careful.\nWe've only got one chance here.
+ R: ...серьёзно? ну, осторожность не помешает.\nу нас только один шанс!
+24 r396#4
+ E: What're you doing, Yagami-san!?\nYou can't go in like that!
+ R: что ты делаешь, ягами-сан!?\nты не можешь войти туда в таком виде!
+25 r396#6
+ E: Whoa, Yagami-san!?\nYou can't go in like that!
+ R: эй, ягами-сан!?\nты не можешь войти туда в таком виде!
+26 r397#4
+ E: But...
+ R: но...
+27 r397#6
+ E: Uh, but... those are...
+ R: э, но... это же...
+28 r398
+ E: Get into Tashiro-kun's clothes\nbefore they see you!
+ R: переоденься в одежду тасиро-куна,\nпрежде чем тебя увидят!
+29 r399#4
+ E: Yeah, yeah...
+ R: ладно, ладно...
+30 r399#6
+ E: Dammit, fine, fine...
+ R: чёрт, ладно, ладно...
+31 r400#4
+ E: You ready, Yagami-san?
+ R: ты готов, ягами-сан?
+32 r400#6
+ E: Yagami-san, you ready?
+ R: ягами-сан, ты готов?
+33 r401
+ E: (First I need to meet up\nwith Sugiura.)
+ R: (сначала мне нужно встретиться\nс сугиурой.)
+34 r402
+ E: Oh!
+ R: о!
+35 r403#4
+ E: Stylish as ever, Tashiro! Me and you,\nwe gotta hit the clubs sometime!
+ R: стильный, как всегда, тасиро! нам с тобой\nнужно как-нибудь сходить в клуб!
+36 r403#6
+ E: You're lookin' stylish as ever, man!\nMe and you, we gotta hit the clubs sometime!
+ R: стильный, как всегда! нам с тобой\nнужно как-нибудь сходить в клуб!
+37 r404#4
+ E: You're totally in the clear.\nNobody's gonna doubt that you're Tashiro-kun.
+ R: ты полностью в безопасности.\nникто не усомнится, что ты тасиро-кун.
+38 r404#6
+ E: You're good.\nNobody's gonna suspect you're not Tashiro-kun.
+ R: всё отлично.\nникто не заподозрит, что ты не тасиро-кун.
+39 r405 [кальк]
+ E: (I've gotta get these bugs planted, fast.\nI don't wanna wander around town dressed like this anyway.)
+ R: (мне нужно быстро установить эти жучки.\nв любом случае, я не хочу разгуливать по городу в таком виде.)
+40 r406
+ E: (I've gotta get these bugs planted, fast.\nThe less time I spend here, the better.)
+ R: (мне нужно быстро установить эти жучки.\nчем меньше времени я здесь проведу, тем лучше.)
+41 r407
+ E: Hey, Tashiro.
+ R: эй, тасиро.
+42 r408#4
+ E: All clear at Emerald Hills?
+ R: всё чисто в эмералд-хиллз?
+43 r408#6
+ E: All clear at Emerald Hills?\nYou got the problem solved?
+ R: всё чисто в эмералд-хиллз?\nты решил проблему?
+44 r409#4
+ E: Glad you can take care of yourself. We got enough\nto worry about looking for Yagami.
+ R: рад, что ты можешь сам о себе позаботиться. у нас и так забот хватает\nс поисками ягами.
+45 r409#6
+ E: Yeah, we got enough shit tied up in chasing Yagami.\nGood to know you can handle your stuff.
+ R: да, у нас и так хватает дерьма с погоней за ягами.\nхорошо, что ты можешь сам справиться со своими делами.
+46 r410
+ E4: By the way, mind keeping an eye\non the office for me?
+ E6: Oh, I know. Can you keep an eye\non the office?
+ R: кстати, не мог бы ты присмотреть\nза офисом?
+47 r411#4
+ E: Gonna head to the convenience store,\ngrab a snack. I'll be back in five.
+ R: сбегаю в магазин,\nкуплю перекусить. вернусь через пять минут.
+48 r411#6
+ E: I'm gonna run down to the convenience store.\nI'll be back in five minutes.
+ R: сбегаю в магазин.\nвернусь через пять минут.
+49 r412
+ E: (Doesn't look like he noticed.)
+ R: (похоже, он ничего не заметил.)
+50 r413
+ E: (Conveniently, I'm alone now.\nI've gotta set these bugs before he gets back.)
+ R: (удобно, что я сейчас один.\nмне нужно установить эти жучки, пока он не вернулся.)
+51 r414
+ E: (Question is, where's the best place...?)
+ R: (вопрос в том, где лучшее место...?)
+52 r415
+ E: <color=ｍonologue>(It's an outlet. I'll put one here.)</color>
+ R: <color=ｍonologue>(это розетка. поставлю один сюда.)</color>
+53 r416
+ E: <color=ｍonologue>(Found one. I'll put one here.)</color>
+ R: <color=ｍonologue>(нашёл одну. поставлю один сюда.)</color>
+54 r417
+ E: <color=ｍonologue>(I bought this coffee maker for Matsugane-san\nwith my very first paycheck.)</color>
+ R: <color=ｍonologue>(я купил эту кофеварку для мацуганэ-сана\nна свою первую зарплату.)</color>
+55 r418
+ E: <color=ｍonologue>(He was so happy when I gave it to him.\nHe still uses it, though?)</color>
+ R: <color=ｍonologue>(он был так рад, когда я ему её подарил.\nон всё ещё ей пользуется?)</color>
+56 r419
+ E: <color=ｍonologue>(Hm? If the coffee maker's here,\nthen there has to be an outlet nearby.)</color>
+ R: <color=ｍonologue>(хм? если здесь кофеварка,\nто где-то рядом должна быть розетка.)</color>
+57 r420
+ E: <color=ｍonologue>(Where is it?)</color>
+ R: <color=ｍonologue>(где же он?)</color>
+58 r421
+ E: <color=ｍonologue>(The coffee maker cord goes behind\nthis potted plant.)</color>
+ R: <color=ｍonologue>(шнур от кофеварки идёт за\nэтим горшком с растением.)</color>
+59 r422
+ E: <color=ｍonologue>(That means there has to be\nan outlet back here.)</color>
+ R: <color=ｍonologue>(значит, здесь должна быть\nрозетка.)</color>
+60 r423
+ E: <color=ｍonologue>(Let me try moving this.)</color>
+ R: <color=ｍonologue>(попробую подвинуть это.)</color>
+61 r424
+ E: <color=ｍonologue>(I knew it! I'll put a bug here.)</color>
+ R: <color=ｍonologue>(я так и знал! поставлю жучок \n сюда.)</color>
+62 r425
+ E: <color=ｍonologue>(Found an outlet. But...\nthere aren't any open spots.)</color>
+ R: <color=ｍonologue>(нашёл розетку. но...\nздесь нет свободных мест.)</color>
+63 r426
+ E: <color=ｍonologue>(How many phones do they have\non this thing!?)</color>
+ R: <color=ｍonologue>(сколько же у них телефонов\nподключено!?)</color>
+64 r427
+ E: <color=ｍonologue>(Dammit. I'll have to look for\nanother one.)</color>
+ R: <color=ｍonologue>(чёрт. придётся поискать\nдругую.)</color>
+65 r428
+ E: <color=ｍonologue>(Kaito-san taught me how to pray\nwith one of these years ago.)</color>
+ R: <color=ｍonologue>(кайто-сан много лет назад научил меня\nмолиться с помощью этого.)</color>
+66 r429
+ E: <color=ｍonologue>(Bow twice, clap twice, then bow again.)</color>
+ R: <color=ｍonologue>(два поклона, два хлопка, затем ещё \n один поклон.)</color>
+67 r430
+ E: <color=ｍonologue>(He said you can't call yourself Japanese\nunless you know how to do it.)</color>
+ R: <color=ｍonologue>(он сказал, что нельзя называть себя японцем,\nесли не умеешь этого делать.)</color>
+68 r431
+ E: <color=ｍonologue>(I don't think these Matsugane guys are spilling\ntheir family secrets to the gods, though.)</color>
+ R: <color=ｍonologue>(не думаю, что эти ребята из мацугане\nвыбалтывают свои семейные секреты богам.)</color>
+69 r432
+ E: <color=ｍonologue>(All right, that should do it.)</color>
+ R: <color=ｍonologue>(отлично, этого должно хватить.)</color>
+70 r433
+ E: <color=ｍonologue>(Could use another,\nbut this is probably fine.)</color>
+ R: <color=ｍonologue>(не помешал бы ещё один,\nно и так, наверное, сойдёт.)</color>
+71 r434
+ E: <color=ｍonologue>(Actually, I feel kinda unsatisfied.\nI'll put one in Matsugane-san's room, just in case.)</color>
+ R: <color=ｍonologue>(что-то я неуверен...\nпоставлю один в комнате мацугане-сана, на всякий случай.)</color>
+72 r435
+ E: <color=ｍonologue>(Great. I'll put one here, too.)</color>
+ R: <color=ｍonologue>(отлично. поставлю и сюда один.)</color>
+73 r436
+ E: <color=ｍonologue>(There's a cord coming from behind this potted plant. Is there an outlet back there?)</color>
+ R: <color=ｍonologue>(из-за этого горшка идёт шнур. там \n розетка, что ли?)</color>
+74 r437
+ E: Hey, it's Yagami.\nCan you hear me?
+ R: эй, это ягами.\nменя слышно?
+75 r438#4
+ E: Loud and clear.\nNow hurry up and get your ass down here.
+ R: громко и чётко.\nа теперь шевели задницей и спускайся сюда.
+76 r438#6
+ E: Yep, loud and clear.\nNow get your ass over here.
+ R: да, громко и чётко.\nдавай, дуй сюда.
+77 r439
+ E: Got it.
+ R: понял.
+78 r440#4
+ E: The hell're you doing, Tashiro?
+ R: какого чёрта ты творишь, таширо?
+79 r440#6
+ E: Hey, Tashiro!\nThe hell are you doing?
+ R: эй, таширо!\nты что творишь?
+80 r441#4
+ E: You know no goin' in the boss's room without\npermission. If anything happened, it'd be on me.
+ R: знаешь же, что в комнату босса без\nразрешения нельзя. если что-то случится, мне влетит.
+81 r441#6
+ E: You know no goin' in the boss's room without permission.\nIf anything happened, it'd be on me.
+ R: знаешь же, что в комнату босса без разрешения нельзя.\nесли что-то случится, мне влетит.
+82 r442#4
+ E: The hell're you ignoring me for!?\nSay something, dammit!
+ R: ты чего меня игнорируешь!?\nскажи что-нибудь, чёрт возьми!
+83 r442#6
+ E: Hey, you think you can ignore me!?\nSay something, dammit!
+ R: ты чего меня игнорируешь!?\nотвечай, чёрт побери!
+84 r443
+ E: What the... Yagami!?
+ R: что за... ягами!?
+85 r444#4
+ E: Guess I'm busted, huh?
+ R: похоже, меня поймали.
+86 r444#6
+ E: Awww hell. Guess I'm busted.
+ R: чёрт. похоже, меня спалили.
+87 r445
+ E: (Damn. He got back\nfaster than I thought.)
+ R: (чёрт. он вернулся\nбыстрее, чем я думал.)
+88 r446#4
+ E: You got balls climbin' into the lion's mouth\nknowing you're just gonna get eaten.
+ R: у тебя есть яйца лезть в пасть льву,\nзная, что тебя сожрут.
+89 r446#6
+ E: You got balls climbin' into the lion's mouth,\nknowing you're just gonna get eaten!
+ R: у тебя есть яйца лезть в пасть льву,\nзная, что тебя сожрут!
+90 r447#4
+ E: Don't let this asshole leave here alive!
+ R: не дайте этому ублюдку уйти отсюда \n живым!
+91 r447#6
+ E: Don't let him leave alive!\nGet him!
+ R: не дайте ему уйти живым!\nвзять его!
+92 r448
+ E: (Now's my chance!)
+ R: (вот мой шанс!)
+93 r449
+ E: Heh, you're not getting away that easy!\nSay your prayers, shithead!
+ R: хех, так легко ты не отделаешься!\nмолитесь, ублюдки!
+94 r450#4
+ E: Whoa, we have laws against\nthose you know!
+ R: эй, погодите!\nесть же законы!
+95 r450#6
+ E: Hey, hold on!\nThere are laws about those things!
+ R: эй, постойте!\nесть же законы на этот счёт!
+96 r451#4
+ E: Laws! Says the guy who's trespassing!
+ R: законы! говорит тот, кто сам вторгся \n в чужой дом!
+97 r451#6
+ E: Laws, huh!?\nSays the guy who's trespassing!
+ R: законы!?\nговорит тот, кто сам незаконно проник сюда!
+98 r452#4
+ E: Dammit, how am I gonna\nget out of this...?
+ R: блин, как мне теперь\nотсюда выбраться...?
+99 r452#6
+ E: Dammit, what now...?
+ R: блин, и что теперь...?
+100 r453
+ E: What the!?
+ R: что за!?
+101 r454#4
+ E: That'll work!
+ R: сработает!
+102 r454#6
+ E: Now!
+ R: сейчас!
+103 r455
+ E: That was a close one, Yagami-san!
+ R: это было опасно, ягами-сан!
+104 r456#4
+ E: Did you cut the lights back there?
+ R: это ты вырубил свет?
+105 r456#6
+ E: Was that you?\nDid you cut the lights?
+ R: это ты?\nвырубил свет?
+106 r457
+ E: Yup, heard everything thanks to the bugs.\nFlipped the breaker at the last second.
+ R: ага, всё слышал благодаря жучкам.\nвырубил рубильник в последний момент.
+107 r458#4
+ E: Thanks, Sugiura.\nYou saved my life.
+ R: спасибо, сугиура.\nты спас мне жизнь.
+108 r458#6
+ E: Nice... It saved my life.
+ R: отлично... ты спас мне жизнь.

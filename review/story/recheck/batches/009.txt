@@ -1,0 +1,190 @@
+## speech_list_judge_main_c01
+1 r717#4 [калька; калька]
+ -1 No, not really. I told you,\nthey barely even made Kume bleed. | не, не особо. я же говорил,\nони почти не пустили куме кровь.
+ E: Sounds like he didn't die here, then.
+ O: похоже, он умер не здесь, в \n таком случае.
+ N: значит, умер он не здесь.
+ W: «then» → не «в таком случае» в конце фразы
+ +1 Well I certainly wouldn't know. | ну, мне-то откуда знать.
+2 r717#6 [калька; калька]
+ -1 Nah, not really.\nLike I said, they held back. | не, не особо.\nкак я уже сказал, они сдерживались.
+ E: Sounds like he didn't die here, then.
+ O: похоже, он умер не здесь, в \n таком случае.
+ N: значит, умер он не здесь.
+ W: «then» → не «в таком случае» в конце фразы
+ +1 Yeah, I could've told you that. | да, я мог бы тебе это\nсказать.
+3 r718#4 [калька; калька]
+ -1 Sounds like he didn't die here, then. | значит, умер он не здесь.
+ E: Well I certainly wouldn't know.
+ O: ну, я бы точно не знал.
+ N: ну, мне-то откуда знать.
+ W: «I certainly wouldn't know» → не «я бы точно не знал»
+ +1 Well, thanks.\nThis is a huge help. | ну, спасибо.\nэто очень помогло.
+4 r726#4 [калька; калька]
+ -1 Yup. Hamura and the victim were apparently\nalone in here the night of the murder. | ага. хамура и жертва, по-видимому,\nбыли здесь одни в ночь убийства.
+ E: Anyway, need something?
+ O: в любом случае, что-то нужно?
+ N: ладно, тебе что-то нужно?
+ W: «anyway» → не «в любом случае»
+ +1 Yup. Swing by the office\nwhen you're done there. | ага. загляни в офис,\nкогда закончишь там.
+5 r726#6 [калька; калька]
+ -1 Yup. Hamura and the victim were apparently\nalone in here the night of the murder. | ага. хамура и жертва, по-видимому,\nбыли здесь одни в ночь убийства.
+ E: Anyway, need something?
+ O: в любом случае, что-то нужно?
+ N: ладно, тебе что-то нужно?
+ W: «anyway» → не «в любом случае»
+ +1 Yup. When you're done over there,\nhead back to the office. | ага. когда закончишь там,\nзагляни в офис.
+6 r728#4 [калька; калька]
+ -1 Yup. Swing by the office\nwhen you're done there. | ага. загляни в офис,\nкогда закончишь там.
+ E: What's up?
+ O: что случилось?
+ N: как жизнь?
+ W: приветствие «what's up?» → не «что случилось?» (тот же текст и оригинал, что у speech_list_judge_main_c03:table/#166:#4)
+ +1 Ehh, it's no rush.\nYou'll see when you get here. Later. | да не, не срочно.\nувидишь, когда приедешь. давай.
+7 r732#4 [калька; калька]
+ -1 Go right ahead, Yagami-san. | конечно, ягами-сан.
+ E: I'm here on business.\nThat should be obvious.
+ O: я здесь по делу.\nэто должно быть очевидно.
+ N: я здесь по делу.\nразумеется.
+ W: «that should be obvious» → не «это должно быть очевидно»
+ +1 Business? | по делу?
+8 r732#6 [калька; калька]
+ -1 Yagami-san? Sure, what is it? | ягами-сан? конечно, что такое?
+ E: I'm here on business.\nThat should be obvious.
+ O: я здесь по делу.\nэто должно быть очевидно.
+ N: я здесь по делу.\nразумеется.
+ W: «that should be obvious» → не «это должно быть очевидно»
+ +1 Business? | по делу?
+9 r733#4 [смысл; смысл]
+ -1 I'm here on business.\nThat should be obvious. | я здесь по делу.\nразумеется.
+ E: Business?
+ O: бизнес?
+ N: по делу?
+ W: «business» здесь — дело, а не «бизнес»
+ +1 The prosecutor's office is pressing murder charges\nagainst Kyohei Hamura of the Matsugane Family. | прокуратура выдвигает обвинения в убийстве\nпротив кёхея хамуры из семьи мацуганэ.
+10 r733#6 [смысл; смысл]
+ -1 I'm here on business.\nThat should be obvious. | я здесь по делу.\nразумеется.
+ E: Business?
+ O: бизнес?
+ N: по делу?
+ W: «business» здесь — дело, а не «бизнес»
+ +1 The prosecutor's office is pressing murder charges\nagainst Kyohei Hamura of the Matsugane Family. | прокуратура выдвигает обвинения в убийстве\nпротив кёхея хамуры из семьи мацуганэ.
+11 r740#6 [смысл; смысл]
+ -1 Not with me.\nYou know we're old friends. | только не со мной.\nты же знаешь, мы старые друзья.
+ E: Same college too, right?
+ O: вы ведь с детства знакомы, да?
+ N: и в одном колледже учились, да?
+ W: «same college too» переведено как «с детства знакомы» (повтор предыдущей реплики)
+ +1 Yes. | да.
+12 r743#4 [смысл; смысл]
+ -1 Back to Hamura, though... they're already\npressing charges? They only just arrested him. | но вернемся к хамуре... они уже\nвыдвигают обвинения? его же только что арестовали.
+ E: Apparently the prosecutor's had his eye on Hamura for a while now.\nHe's just been lying in wait for the perfect moment to strike.
+ O: видимо, прокурор уже давно присматривал за хамурой.\nон просто выжидал идеального момента для удара.
+ N: видимо, прокурор давно положил глаз на хамуру.\nон просто выжидал идеального момента для удара.
+ W: «had his eye on» — нацелился, а не «присматривал за»
+ +1 And this prosecutor is...? | и этот прокурор...?
+13 r743#6 [смысл; смысл]
+ -1 So they're pressing charges against Hamura?\nThey only just arrested him. | так они выдвигают обвинения против хамуры?\nего же только что арестовали.
+ E: Apparently, the prosecutor's had his eye on Hamura.\nHe's been waiting, and this was his chance to strike.
+ O: видимо, прокурор уже давно присматривал за хамурой.\nон ждал, и это был его шанс нанести удар.
+ N: видимо, прокурор давно положил глаз на хамуру.\nон ждал, и это был его шанс нанести удар.
+ W: то же, вариант #6
+ +1 And this prosecutor is...? | и этот прокурор...?
+14 r750#4 [калька; калька]
+ -1 He's probably still sore about it. | он, наверное, все еще злится из-за\nэтого.
+ E: Too bad Shintani's gonna be the one\nin charge of the case and not me.
+ O: жаль, что шинтани будет тем, кто\nбудет вести дело, а не я.
+ N: жаль, что дело будет вести\nшинтани, а не я.
+ W: «gonna be the one in charge» → не «будет тем, кто будет вести»
+ +1 ...You're really never becoming\na lawyer again, are you? | ...ты действительно больше никогда не\nстанешь адвокатом, да?
+15 r754#4 [калька; калька]
+ -1 I see. | ясно.
+ E: Does the prosecution have any work for me?\nI'd be glad to cut you a discount.
+ O: у прокуратуры есть для меня какая-нибудь работа?\nя был бы рад сделать вам скидку.
+ N: у прокуратуры есть для меня какая-нибудь работа?\nсделаю вам скидку.
+ W: «I'd be glad to» → не «я был бы рад»
+ +1 You know what, Yagami-kun? | знаешь что, ягами-кун?
+16 r757#4 [калька; калька]
+ -1 Hm? | хм?
+ E: This detective business\nreally doesn't suit you.
+ O: этот детективный бизнес\nтебе действительно не подходит.
+ N: это сыскное ремесло\nтебе совсем не идёт.
+ W: «detective business» → не «детективный бизнес»
+ +1 Couldn't she have just called? | разве она не могла просто позвонить?
+17 r757#6 [калька; калька]
+ -1 Hm? | хм?
+ E: Yagami-kun... This detective business\nreally doesn't suit you.
+ O: ягами-кун... этот детективный бизнес\nтебе действительно не подходит.
+ N: ягами-кун... это сыскное ремесло\nтебе совсем не идёт.
+ W: то же, вариант #6
+ +1 Couldn't she have just called? | разве она не могла просто позвонить?
+18 r759#4 [калька; калька]
+ -1 Couldn't she have just called? | разве она не могла просто позвонить?
+ E: Think she went through the\ntrouble for a reason? Maybe you?
+ O: думаешь, она прошла через все эти\nтрудности не просто так? может, ради тебя?
+ N: думаешь, она не просто так\nсюда пришла? может, ради тебя?
+ W: «went through the trouble» → не «прошла через все эти трудности»
+ +1 It's getting dark out.\nI should walk her back. | на улице темнеет.\nнадо бы её проводить.
+19 r759#6 [калька; калька]
+ -1 Couldn't she have just called? | разве она не могла просто позвонить?
+ E: She came all this way to drop in.\nWonder why.
+ O: она проделала весь этот путь, чтобы зайти.\nинтересно, почему.
+ N: специально зашла.\nинтересно, зачем.
+ W: «came all this way to drop in» → не «проделала весь этот путь»
+ +1 ...You know, it's getting dark out.\nI should walk her back. | ...знаешь, на улице темнеет.\nнадо бы её проводить.
+20 r760#4 [калька; калька]
+ -1 Think she went through the\ntrouble for a reason? Maybe you? | думаешь, она не просто так\nсюда пришла? может, ради тебя?
+ E: It's getting dark out.\nI should walk her back.
+ O: на улице темнеет.\nмне следует проводить ее.
+ N: на улице темнеет.\nнадо бы её проводить.
+ W: «I should» → не «мне следует»
+ +1 Heh. | хех.
+21 r760#6 [калька; калька]
+ -1 She came all this way to drop in.\nWonder why. | специально зашла.\nинтересно, зачем.
+ E: ...You know, it's getting dark out.\nI should walk her back.
+ O: ...знаешь, на улице темнеет.\nмне следует проводить ее.
+ N: ...знаешь, на улице темнеет.\nнадо бы её проводить.
+ W: то же, вариант #6
+ +1 (Where'd she go?) | (куда она делась?)
+22 r766#4 [смысл; смысл]
+ -1 Nope, Shintani's handling it.\nI'm just collecting evidence. | не-а, шинтани занимается этим.\nя просто собираю доказательства.
+ E: Looks like you don't need\nthat walk home, Mafuyu. Later.
+ O: похоже, тебе не нужно\nпровожать меня домой, мафую. пока.
+ N: похоже, провожать тебя\nдомой не нужно, мафую. пока.
+ W: в переводе наоборот: «тебе не нужно провожать меня»
+ +1 Oh yeah, I almost forgot.\nYou're not a lawyer anymore. | ах да, я чуть не забыл.\nты больше не адвокат.
+23 r766#6 [смысл; смысл]
+ -1 Nope, Shintani's handling it.\nI'm just collecting evidence. | не-а, шинтани занимается этим.\nя просто собираю доказательства.
+ E: ...Looks like you don't need\nthat walk home. Later.
+ O: ...похоже, тебе не нужно\nпровожать меня домой. пока.
+ N: ...похоже, провожать тебя\nдомой не нужно. пока.
+ W: то же, вариант #6
+ +1 Ah, of course. You're not\na lawyer anymore. | ах, конечно. ты больше не\nадвокат.
+24 r776#4 [калька; калька]
+ -1 It's okay, Izumida-san. | всё хорошо, изумида-сан.
+ E: Thanks for thinking of me, Yagami-kun.
+ O: спасибо, что думаешь обо мне, ягами-кун.
+ N: спасибо за заботу, ягами-кун.
+ W: «thanks for thinking of me» → не «спасибо, что думаешь обо мне»
+ +1 Farewell. | прощай.
+25 r776#6 [калька; калька]
+ -1 Stop it, Izumida-san. | прекрати, изумида-сан.
+ E: Thanks for thinking of me.
+ O: спасибо, что думаешь обо мне.
+ N: спасибо за заботу.
+ W: то же, вариант #6
+ +1 Excuse us. | извините.
+26 r781#4 [калька; калька]
+ -1 My bad, my bad. | виноват, виноват.
+ E: So? What do we do?\nAbout the case.
+ O: итак? что будем делать? \n с этим делом.
+ N: ну? что будем делать\nс этим делом?
+ W: «so? ... about the case» — обрывок «с этим делом» после вопроса
+ +1 Mafuyu said they're already\npressing charges. | мафую сказала, что они уже\nвыдвигают обвинения.
+27 r781#6 [калька; калька]
+ -1 ...Ah, right. Never mind. | ...а, точно. забудь.
+ E: So? What do we do?\nAbout the case.
+ O: итак? что будем делать? \n с этим делом.
+ N: ну? что будем делать\nс этим делом?
+ W: «so? ... about the case» — обрывок «с этим делом» после вопроса
+ +1 Mafuyu said they're already\npressing charges. | мафую сказала, что они уже\nвыдвигают обвинения.

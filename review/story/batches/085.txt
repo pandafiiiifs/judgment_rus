@@ -1,0 +1,321 @@
+## speech_list_judge_main_c07
+1 r1064#4
+ E: Isn't that the prosecutor who was\ntrying to get you arrested?
+ R: разве это не тот прокурор, который\nпытался тебя арестовать?
+2 r1064#6
+ E: Izumida, the prosecutor? But if I recall...\nIsn't that the guy who was trying to arrest you...?
+ R: изумида, прокурор? но если я правильно помню...\nразве это не тот парень, который пытался тебя арестовать...?
+3 r1065#4
+ E: He can try all he wants.\nThat's what this meeting's about.
+ R: он может пытаться сколько угодно.\nоб этом и будет наша встреча.
+4 r1065#6
+ E: <font_kind=yakuza_italic>Is</font_kind> trying.\nThat's why he wants to talk.
+ R: пытается.\nвот почему он хочет поговорить.
+5 r1066#4
+ E: No chance in hell he agrees\nto help us, then.
+ R: тогда нет ни единого шанса, что он согласится\nнам помочь.
+6 r1066#6
+ E: If the prosecutor's gunning for you,\nno chance in hell he agrees to help us.
+ R: если прокурор на тебя охотится,\nнет ни единого шанса, что он согласится нам помочь.
+7 r1067#4
+ E: All depends on how this little chat goes.
+ R: все зависит от того, как пройдет \n эта небольшая беседа.
+8 r1067#6
+ E: That depends on how\nthat chat of ours goes.
+ R: это зависит от того, как\nпройдет эта наша беседа.
+9 r1068#4
+ E: If I can convince him I'm innocent, I'll clear my name\nand put the squeeze on Kido all in one fell swoop.
+ R: если я смогу убедить его, что я невиновен, я очищу свое имя\nи надавил на кидо одним махом.
+10 r1068#6
+ E: If I can convince him I'm innocent... I'll clear my name\nand put the squeeze on Kido.
+ R: если я смогу убедить его, что я невиновен... я очищу свое имя\nи надавил на кидо.
+11 r1069#4
+ E: What are you planning, Yagami-san...?
+ R: что ты задумал, ягами-сан...?
+12 r1069#6
+ E: But how?\nWhat are you planning...?
+ R: но как?\nчто ты задумал...?
+13 r1070#4
+ E: Yo. Everything's really fallin' into place.
+ R: йоу. все действительно встает на свои \n места.
+14 r1070#6
+ E: Yo. Everything's really fallin'\ninto place.
+ R: йоу. все действительно встает\nна свои места.
+15 r1071
+ E: Guess it's good we let Saori-san\nhandle the cabaret, huh?
+ R: наверное, хорошо, что мы позволили саори-сан\nзаниматься кабаре, а?
+16 r1072
+ E: You can talk to Izumida tomorrow,\nbut you better not get arrested over there!
+ R: ты можешь поговорить с изумидой завтра,\nно лучше тебе не попасться там!
+17 r1073
+ E: Promise me!
+ R: обещай мне!
+18 r1074#4
+ E: I feel like we did good work today.
+ R: я чувствую, что мы хорошо поработали \n сегодня.
+19 r1074#6
+ E: Nice work out there today.
+ R: хорошая работа сегодня.
+20 r1075#4
+ E: Go home and relax, Yagami-san.\nYou have a big day tomorrow.
+ R: иди домой и отдохни, ягами-сан.\nу тебя завтра важный день.
+21 r1075#6
+ E: Go home and relax, Yagami-san.
+ R: иди домой и отдохни, ягами-сан.
+22 r1076#4
+ E: Dunno if I should be saying this, but it's been\na while since I've felt this alive.
+ R: не знаю, стоит ли мне это говорить, но прошло\nуже много времени с тех пор, как я чувствовал себя таким живым.
+23 r1076#6
+ E: Dunno if I should be saying this, but all the same...\nit's been a while since I've felt this alive.
+ R: не знаю, стоит ли мне это говорить, но все же...\nпрошло уже много времени с тех пор, как я чувствовал себя таким живым.
+24 r1077
+ E4: This case is just about reaching its tipping point.\nI'd be out there too if my knees weren't so damn creaky.
+ E6: This case is just about reaching its tipping point.\nI'd be out there too, if my knees weren't so damn creaky.
+ R: это дело вот-вот достигнет переломного момента.\nя бы тоже был там, если бы мои колени не были такими чертовски скрипучими.
+25 r1079
+ E: Yo.
+ R: йоу.
+26 r1080
+ E: Got a message for you from Kuroiwa.
+ R: тебе сообщение от куроивы.
+27 r1081
+ E: Says to drop by the Tokyo Public Prosecutor's Office.\nIzumida's waiting for you.
+ R: говорит, зайди в токийскую прокуратуру.\nизумида тебя ждет.
+28 r1082#4
+ E: Why'd you have to come here to tell me that?\nWould've been easier to talk on the phone.
+ R: зачем ты пришел сюда, чтобы сказать мне это?\nбыло бы проще поговорить по телефону.
+29 r1082#6
+ E: You had to sneak in here to tell me that?\nThat's why we have phones.
+ R: ты должен был прокрасться сюда, чтобы сказать мне это?\nдля этого есть телефоны.
+30 r1083#4
+ E: I got a bad feeling about all this.
+ R: у меня плохое предчувствие по поводу \n всего этого.
+31 r1083#6
+ E: ...I got a bad feeling about all this.
+ R: ...у меня плохое предчувствие по поводу \n всего этого.
+32 r1084
+ E: Huh?
+ R: а?
+33 r1085#4
+ E: Feels like I'm never gonna see you again\nif you get yourself locked up now.
+ R: чувствую, что я больше никогда тебя не увижу,\nесли ты сейчас попадешь в тюрьму.
+34 r1085#6
+ E: If you get yourself locked up now,\nsomething tells me I might never see you again.
+ R: если ты сейчас попадешь в тюрьму,\nчто-то мне подсказывает, что я больше никогда тебя не увижу.
+35 r1086#4
+ E: C'mon, don't be like that.
+ R: да ладно тебе, не говори так.
+36 r1086#6
+ E: Don't be like that.
+ R: не говори так.
+37 r1087#4
+ E: Even if I do get arrested,\nI won't say a word about your little side job.
+ R: даже если меня арестуют,\nя не скажу ни слова о твоей маленькой подработке.
+38 r1087#6
+ E: And even if I do get arrested,\nI won't say a word about your little side job.
+ R: и даже если меня арестуют,\nя не скажу ни слова о твоей маленькой подработке.
+39 r1088
+ E: That's what you're worried about, right?
+ R: вот о чем ты беспокоишься, да?
+40 r1089#4
+ E: Yup. I might have to send someone to bump you off\nin prison if you rat me out.
+ R: ага. мне, возможно, придется послать кого-нибудь убрать тебя\nв тюрьме, если ты меня сдашь.
+41 r1089#6
+ E: Yup. If you rat me out, I might have to\nsend someone to bump you off in prison.
+ R: ага. если ты меня сдашь, мне, возможно, придется\nпослать кого-нибудь убрать тебя в тюрьме.
+42 r1090#4
+ E: Like you could pull that off.\nAren't you busy dusting off Kuroiwa's boots?
+ R: как будто ты сможешь это сделать.\nразве ты не занят чисткой ботинок куроивы?
+43 r1090#6
+ E: Sure, like you could pull that off.\nYou're just Kuroiwa's errand boy these days.
+ R: конечно, как будто ты сможешь это сделать.\nты всего лишь мальчик на побегушках у куроивы в эти дни.
+44 r1091
+ E: I'm laying low, that's all.
+ R: я залегаю на дно, вот и \n все.
+45 r1092#4
+ E: Speaking of. I have a question for you\nnow that you're off your leash.
+ R: кстати. у меня есть к тебе вопрос\nтеперь, когда ты не на поводке.
+46 r1092#6
+ E: While you're off Kuroiwa's leash,\nmaybe you can answer something.
+ R: пока ты не на поводке у куроивы,\nможет быть, ты сможешь на что-то ответить.
+47 r1093#4
+ E: Why do they think I killed Shintani?\nThey have to have a reason, right?
+ R: почему они думают, что я убил синтани?\nу них должна быть причина, верно?
+48 r1093#6
+ E: Why do they think I killed Shintani?\nThey have to have a reason, don't they?
+ R: почему они думают, что я убил синтани?\nу них должна быть причина, не так ли?
+49 r1095#4
+ E: You've gotta know.
+ R: ты должен знать.
+50 r1095#6
+ E: You've gotta know something, right?
+ R: ты должен что-то знать, верно?
+51 r1096#4
+ E: Well funny enough, I don't.
+ R: ну, как ни странно, я не \n знаю.
+52 r1096#6
+ E: Nope. Funny enough, I don't.
+ R: нет. как ни странно, я не \n знаю.
+53 r1097#4
+ E: Kuroiwa won't share a shred of info with anyone\nbut his closest partners. Not sure why.
+ R: куроива не делится информацией ни с кем,\nкроме своих ближайших партнеров. не знаю почему.
+54 r1097#6
+ E: Truth is, Kuroiwa won't share a shred of info with anyone\nbut his closest partners. Not sure why.
+ R: правда в том, что куроива не делится информацией ни с кем,\nкроме своих ближайших партнеров. не знаю почему.
+55 r1098#4
+ E: Gotcha.
+ R: понятно.
+56 r1098#6
+ E: Figures.
+ R: вот как.
+57 r1099#4
+ E: Now get over to the prosecutor's office.\nSorry, but you gotta cover your own cab fare.
+ R: а теперь иди в прокуратуру.\nизвини, но за такси тебе придется заплатить самому.
+58 r1099#6
+ E: Now get over to the prosecutor's office.\nSorry, but we can't pay your cab fare.
+ R: отправляйтесь в прокуратуру.\nизвините, но мы не можем оплатить вам такси.
+59 r1100#4
+ E: Yeah, I know.
+ R: да, я знаю.
+60 r1100#6
+ E: Wasn't expecting you to...
+ R: не ожидал, что вы...
+61 r1101
+ E: I've been waiting for you, Yagami-san.
+ R: я ждал вас, ягами-сан.
+62 r1102
+ E: Rolling out the red carpet, huh?
+ R: раскатываете красную ковровую дорожку, да?
+63 r1103#4
+ E: Izumida was hoping you'd lower your guard\nif I was the first person you saw here.
+ R: изумида надеялся, что вы потеряете бдительность,\nесли первым, кого вы здесь увидите, буду я.
+64 r1103#6
+ E: Seeing me might make you lower your guard.\nOr so Izumida hoped.
+ R: изумида надеялся, что при виде меня \n вы потеряете бдительность.
+65 r1104#4
+ E: The man never changes.\nHe loves his mind games.
+ R: этот человек никогда не меняется.\nон любит свои игры разума.
+66 r1104#6
+ E: That guy and his mind games.\nHe never changes.
+ R: этот парень и его игры разума.\nон никогда не меняется.
+67 r1105
+ E: This way.
+ R: сюда.
+68 r1106
+ E: Y'know, I've never been allowed up\nhere before.
+ R: знаете, меня никогда раньше не пускали\nсюда.
+69 r1107#4
+ E: Yagami-kun.\nHow did they convince you to come?
+ R: ягами-кун.\nкак они убедили вас прийти?
+70 r1107#6
+ E: Yagami-kun, how did they\nconvince you to come?
+ R: ягами-кун, как они\nубедили вас прийти?
+71 r1108#4
+ E: I heard your pal, Izumida, wants to chat.
+ R: я слышал, ваш приятель, изумида, хочет \n поболтать.
+72 r1108#6
+ E: Oh, your pal Izumida\njust wants to chat, apparently.
+ R: о, ваш приятель изумида\nпросто хочет поболтать, вроде как.
+73 r1109
+ E4: And depending on what I say,\nhe may or may not try to arrest me.
+ E6: And depending on what I say,\nhe may or may not arrest me.
+ R: и в зависимости от того, что я скажу,\nон может попытаться меня арестовать, а может и нет.
+74 r1110#4
+ E: Hm... I'm not sure it'll\nbe quite like that.
+ R: хм... не уверен, что все будет\nименно так.
+75 r1110#6
+ E: Hm... You think?\nI'm not sure you have that right.
+ R: хм... думаешь?\nне уверен, что ты прав.
+76 r1111#4
+ E: Huh? Then what's it gonna be!?
+ R: а? тогда что будет!?
+77 r1111#6
+ E: No? Then what's it gonna be?
+ R: нет? тогда что будет?
+78 r1112
+ E: Well... you're about to get\nthrown to the wolves.
+ R: ну... вас сейчас бросят\nволкам.
+79 r1113#4
+ E: Hey, Mafuyu!
+ R: эй, мафую!
+80 r1113#6
+ E: Hey, come on...
+ R: эй, ну же...
+81 r1114
+ E: Good luck.
+ R: удачи.
+82 r1115
+ E: Excuse me.\nI've brought Yagami-san.
+ R: прошу прощения.\nя привел ягами-сана.
+83 r1116
+ E: Much appreciated.
+ R: очень признателен.
+84 r1117#4
+ E: Huh. Even the chief prosecutor's\nin on this.
+ R: ха. даже главный прокурор\nв этом замешан.
+85 r1117#6
+ E: The chief prosecutor too, huh?
+ R: даже главный прокурор тоже, да?
+86 r1118#4
+ E: Please, come in.
+ R: пожалуйста, проходите.
+87 r1118#6
+ E: After you.
+ R: прошу.
+88 r1119#4
+ E: So these are the wolves.
+ R: так вот они, волки.
+89 r1119#6
+ E: I get it. These are the wolves.
+ R: понятно. так вот они, волки.
+90 r1120#4
+ E: A room full of prosecutors, huh?
+ R: комната, полная прокуроров, да?
+91 r1120#6
+ E: You're all prosecutors, huh?
+ R: вы все прокуроры, да?
+92 r1121
+ E: Yagami-sensei.
+ R: ягами-сенсей.
+93 r1122
+ E: I believe Kuroiwa-san already told you this,\nbut we want to talk to you about Shintani-sensei's murder.
+ R: полагаю, куроива-сан уже сказал вам об этом,\nно мы хотим поговорить с вами об убийстве синтани-сенсея.
+94 r1123
+ E: However, this is not a courtroom.
+ R: однако это не зал суда.
+95 r1124#4
+ E: And we're not strangers.\nOr wolves. Just try to relax.
+ R: и мы не чужие.\nи не волки. просто постарайтесь расслабиться.
+96 r1124#6
+ E: And we're not strangers. Or wolves.\nWe're just here for a little chat.
+ R: и мы не чужие. и не волки.\nмы просто здесь, чтобы немного поболтать.
+97 r1129#4
+ E: Yeah, relax. Right.
+ R: да, расслабиться. конечно.
+98 r1129#6
+ E: Some "little chat."
+ R: "немного поболтать".
+99 r1130#4
+ E: I'm not telling you what\nyou wanna hear, though.
+ R: я не скажу вам то, что вы\nхотите услышать.
+100 r1130#6
+ E: Just so you know,\nI'm not giving you anything good today.
+ R: просто чтобы вы знали,\nя ничего хорошего вам сегодня не скажу.
+101 r1131#4
+ E: You want me to say I killed Shintani, right?\nSorry. Not happening.
+ R: вы хотите, чтобы я сказал, что я убил синтани, да?\nизвините. этого не будет.
+102 r1131#6
+ E: You want me to tell you I killed Shintani,\nbut that's not happening.
+ R: вы хотите, чтобы я сказал, что убил синтани,\nно этого не будет.
+103 r1133 [кальк]
+ E: The burden of proof's on you, anyway.
+ R: в любом случае, бремя доказательства лежит \n на вас.
+104 r1134#4
+ E: So why don't we start there?\nWhy do you think I did it?
+ R: так почему бы нам не начать с этого?\nпочему вы думаете, что это сделал я?
+105 r1134#6
+ E: So why do you think I killed Shintani?\nWhy don't we start with some logic?
+ R: так почему вы думаете, что я убил синтани?\nпочему бы нам не начать с логики?
+106 r1135#4
+ E: ...Yagami-sensei. Where were you on the night\nof Shintani-sensei's murder?
+ R: ...ягами-сенсей. где вы были ночью\nубийства синтани-сенсея?

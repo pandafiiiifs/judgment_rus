@@ -1,0 +1,327 @@
+## speech_list_judge_main_c10
+1 r350
+ E: We're gonna make Hamura tell us who the Mole is.\nThink you can keep us safe 'til then?
+ R: мы заставим хамуру рассказать нам, кто такой крот.\nдумаешь, ты сможешь обеспечить нам безопасность до тех пор?
+2 r351
+ E: Heh. Maybe, maybe not.
+ R: хех. может быть, а может и \n нет.
+3 r352#4
+ E: This is what Chairman Kajihira wants.
+ R: это то, чего хочет председатель кадзихира.
+4 r352#6
+ E: Let me remind you, this is what\nChairman Kajihira wants.
+ R: напомню, это то, чего хочет\nпредседатель кадзихира.
+5 r353#4
+ E: You don't wanna disobey\nhis orders, do you?
+ R: ты же не хочешь ослушаться\nего приказа, верно?
+6 r353#6
+ E: You're not gonna go rogue, are you?
+ R: ты же не собираешься действовать по \n своему усмотрению, верно?
+7 r354#4
+ E: Well that's rude.
+ R: ну, это грубо.
+8 r354#6
+ E: Now that's just rude, Yagami.
+ R: это просто грубо, ягами.
+9 r355#4
+ E: I still haven't paid you back for what you did to me.\nIf you don't mind, I'd like to settle that first.
+ R: я всё ещё не отплатил тебе за то, что ты со мной сделал.\nесли ты не против, я хотел бы сначала с этим разобраться.
+10 r355#6
+ E: I still haven't paid you back for what you did to me.\nIf it's all the same, how 'bout we settle it?
+ R: я всё ещё не отплатил тебе за то, что ты со мной сделал.\nесли ты не против, давай с этим разберемся.
+11 r356#4
+ E: For what <font_kind=yakuza_italic>I</font_kind> did?\nYou're the one who kidnapped Mafuyu.
+ R: за то, что я сделал?\nэто ты похитил мафую.
+12 r356#6
+ E: For what <font_kind=yakuza_italic>I</font_kind> did?\nYou're the one who tried to kidnap Mafuyu.
+ R: за то, что я сделал?\nэто ты пытался похитить мафую.
+13 r357
+ E: If you ask me,\nyou got what was coming to you.
+ R: если хочешь знать мое мнение,\nты получил по заслугам.
+14 r359
+ E: Grr, fine!
+ R: грр, ладно!
+15 r360#4
+ E: ...Under one condition.
+ R: ...при одном условии.
+16 r360#6
+ E: We'll play along...\nunder one condition.
+ R: мы подыграем...\nпри одном условии.
+17 r361
+ E: What?
+ R: что?
+18 r362
+ E: Once you're done with him...\nyou give Hamura to us.
+ R: как только вы с ним закончите...\nвы отдадите хамуру нам.
+19 r364#4
+ E: Gladly.
+ R: с радостью.
+20 r364#6
+ E: All right. Gladly.
+ R: хорошо. с радостью.
+21 r365#4
+ E: What, no witty comeback?\nI think that's a first for you.
+ R: что, нет остроумного ответа?\nкажется, это впервые.
+22 r365#6
+ E: What, no more snarky comments?\nI think that's a first for you.
+ R: что, больше нет язвительных комментариев?\nкажется, это впервые.
+23 r366
+ E4: ...Shut it.
+ E6: ...Shut up.
+ R: ...заткнись.
+## speech_list_judge_main_c11
+24 r0#4
+ E: Get your fucking hands off me.
+ R: убери свои гребаные руки от меня.
+25 r0#6
+ E: Get your fucking hands off me.
+ R: убери от меня свои грёбаные руки.
+26 r1#4
+ E: This is as good a spot as any. You need\nany... instruments, you just ask me.
+ R: место не хуже других. если понадобятся...\nинструменты, только скажи.
+27 r1#6
+ E: This is good a spot as any. Just say the word,\nand I'll bring out the "instruments."
+ R: место не хуже других. скажи только слово, и\nя принесу "инструменты".
+28 r2
+ E: Hopefully it doesn't come to that.
+ R: надеюсь, до этого не дойдёт.
+29 r3#4
+ E: Now, I think it's about time we got some answers.
+ R: что ж, думаю, пора получить ответы \n на кое-какие вопросы.
+30 r3#6
+ E: I've been waiting a long time\nto hear some answers from you.
+ R: я очень долго ждал, чтобы услышать\nот тебя ответы на кое-какие вопросы.
+31 r4#4
+ E: And you're gonna give them to us.
+ R: и ты нам их дашь.
+32 r4#6
+ E: You're gonna tell me all you know.
+ R: и ты мне всё расскажешь.
+33 r6#4
+ E: Should we take it from the top?
+ R: может, начнём с самого начала?
+34 r6#6
+ E: Let's take it from the top.
+ R: давай начнём с самого начала.
+35 r7#4
+ E: First off, the one in control of all this...\nis Shono, the AD-9 researcher.
+ R: во-первых, за всем этим стоит...\nсёно, исследователь ад-9.
+36 r7#6
+ E: First off, the one in control of all this...\nthe AD-9 researcher, Shono.
+ R: во-первых, за всем этим стоит...\nисследователь ад-9, сёно.
+37 r8#4
+ E: How long have you been working for him?\nMurdering for him?
+ R: как давно ты на него работаешь?\nубиваешь ради него?
+38 r8#6
+ E: You've been working for him. For how long?\nWhat brought you into contact?
+ R: ты на него работаешь. как давно?\nкак ты с ним связался?
+39 r10
+ E4: I already have a pretty good idea.\nHow about I guess?
+ E6: I already have a pretty good idea myself.\nHow about I guess?
+ R: я уже примерно представляю. как насчёт, если\nя угадаю?
+40 r12
+ E: The first time you used the Mole was...
+ R: впервые ты использовал крота...
+41 r13#4
+ E: The Kyorei Clan guys\nwho turned up dead.
+ R: когда убили тех парней из клана \n кёрэй.
+42 r13#6
+ E: For the Kyorei killings.
+ R: в убийствах кёрэй.
+43 r14#4
+ E: Their eyes were gouged out\nand the bodies dumped in the alleyways.
+ R: их глаза были выколоты, а тела\nброшены в переулках.
+44 r14#6
+ E: Murdering members of the Kyorei Clan.\nHunting them down in Kamurocho.
+ R: убивая членов клана кёрэй.\nвыслеживая их в камуротё.
+45 r15#4
+ E: Yeah? Real solid detective work there.
+ R: да? отличная детективная работа.
+46 r15#6
+ E: Sure. Let's go with that.
+ R: ну да. пусть будет так.
+47 r16
+ E: Yo, Yagami. That doesn't feel right.\nI mean, look at that shit-eating grin.
+ R: эй, ягами. что-то тут не так.\nты только посмотри на его самодовольную ухмылку.
+48 r17#4
+ E: Yeah, right. Lemme think here...
+ R: да, точно. дай подумать...
+49 r17#6
+ E: ...At least, that's how you made it <font_kind=yakuza_italic>look</font_kind>.
+ R: ...по крайней мере, так ты всё \n обставил.
+50 r18#4
+ E: What the shit, man.
+ R: какого чёрта, мужик.
+51 r18#6
+ E: For fuck's sake...
+ R: чёрт возьми...
+52 r19#4
+ E: Now, the first time\nyou used the Mole was...
+ R: итак, впервые ты использовал крота...
+53 r19#6
+ E: Now, the real first time you\nused the Mole was...
+ R: итак, на самом деле впервые\nты использовал крота...
+54 r20#4
+ E: When you offed Shintani.
+ R: когда прикончил синтани.
+55 r20#6
+ E: When you offed a Kamurocho lawyer.
+ R: когда прикончил адвоката из камуротё.
+56 r21#4
+ E: You had your man kill him,\nand dump his body in my office.
+ R: твой человек убил его и\nподбросил тело в мой офис.
+57 r21#6
+ E: You had your man kill Shintani\nand dump his body in my office.
+ R: твой человек убил синтани и\nподбросил тело в мой офис.
+58 r22#4
+ E: Back it up, you were investigating these murders\nway before that happened, weren't you?
+ R: погоди, ты ведь расследовал эти убийства\nзадолго до этого, не так ли?
+59 r22#6
+ E: Hey, hold up. You were investigatin' the Mole\nway before that happened.
+ R: эй, погоди. ты ведь расследовал\nдела крота задолго до этого.
+60 r23#4
+ E: You been hitting the bottle, kid?
+ R: ты что, пил, пацан?
+61 r23#6
+ E: I think you're veerin' off track.
+ R: кажется, ты сбился с пути.
+62 r24#4
+ E: I know what I'm doing, Shioya.\nIt's all part of the plan.
+ R: я знаю, что делаю, сиоя.\nэто всё часть плана.
+63 r24#6
+ E: I know what I'm doing! Don't break my flow here.\nIt's all part of the plan.
+ R: я знаю, что делаю! не сбивай меня.\nэто всё часть плана.
+64 r25
+ E: Like hell it is.
+ R: чёрта с два.
+65 r26 [кальк]
+ E4: Anyway, the first time\nyou used the Mole was...
+ E6: Anyway, the first time you\nused the Mole was...
+ R: в любом случае, впервые\nты использовал крота...
+66 r27
+ E: When you murdered Waku-san\nat the ADDC.
+ R: когда убил ваку-сана в\nцентре разработки лекарств.
+67 r28#4
+ E: The case I defended Okubo\nin three years ago.
+ R: дело, по которому я защищал окубо\nтри года назад.
+68 r28#6
+ E: Three years ago. The case\nwhere I defended Okubo.
+ R: три года назад. дело, по\nкоторому я защищал окубо.
+69 r29
+ E: ...Huh?
+ R: ...а?
+70 r30#4
+ E: To silence Waku-san in the hospital, Shono hired\nan assassin and... Wait, is that what happened?
+ R: чтобы заставить ваку-сана замолчать в больнице, сёно нанял\nубийцу и... стоп, так ведь всё и было?
+71 r30#6
+ E: To silence Waku-san in the hospital, Shono hired\nan assassin and, uh... Wait, hold on.
+ R: чтобы заставить ваку-сана замолчать в больнице, сёно нанял\nубийцу и, э-э... стоп, погоди.
+72 r31
+ E: Moving on. The first time you\nused the Mole was...
+ R: едем дальше. впервые ты использовал крота...
+73 r32#4
+ E: When you murdered Emi Terasawa\nand set her apartment on fire.
+ R: когда убил эми тэрасаву и\nподжёг её квартиру.
+74 r32#6
+ E: When you killed a nurse and\nburned her apartment down.
+ R: когда убил медсестру и\nсжёг её квартиру.
+75 r33#4
+ E: Three years ago. She was Shinpei Okubo's\ngirlfriend, as I'm sure you remember.
+ R: три года назад. она была девушкой\nсинпэя окубо, как ты наверняка помнишь.
+76 r33#6
+ E: You arranged for the murder of Shinpei Okubo's\ngirlfriend, Emi Terasawa... three years back.
+ R: ты организовал убийство девушки синпэя окубо, эми\nтэрасавы... три года назад.
+77 r34#4
+ E: You made it look like Okubo killed her.
+ R: ты всё обставил так, будто её \n убил окубо.
+78 r34#6
+ E: You made it look like\nOkubo killed her.
+ R: ты всё обставил так, будто\nеё убил окубо.
+79 r35#4
+ E: Bullshit I did. Three years ago?\nSure as shit wasn't us.
+ R: чёрта с два. три года назад?\nэто точно были не мы.
+80 r35#6
+ E: Bullshit I did. You're blowin' smoke.\nThree years ago? Sure as shit wasn't us.
+ R: чёрта с два. ты несёшь чушь.\nтри года назад? это точно были не мы.
+81 r36#4
+ E: Oh... Dammit,\nI guess you're right.
+ R: ох... чёрт, наверно, ты прав.
+82 r36#6
+ E: Oh, yeah...\nI guess you're right.
+ R: ох, да...\nнаверно, ты прав.
+83 r37#4
+ E: Head in the game, Yagami.
+ R: соберись, ягами.
+84 r37#6
+ E: Get serious!
+ R: давай серьёзно!
+85 r38#4
+ E: For Hashiki, the vice director of the ADDC.
+ R: для хасики, вице-директора центра разработки лекарств.
+86 r38#6
+ E: When you murdered the vice director\nof the ADDC.
+ R: когда убил вице-директора\nцентра разработки лекарств.
+87 r39#4
+ E: He got beat to death six months ago,\nas you well know.
+ R: его забили до смерти полгода назад,\nкак тебе хорошо известно.
+88 r39#6
+ E: Six months ago, Toru Hashiki\nwas beaten to death.
+ R: полгода назад тору хасики\nбыл забит до смерти.
+89 r41
+ E: Hashiki had a secret deal\nwith Chairman Kajihira.
+ R: у хасики была тайная сделка\nс председателем кадзихирой.
+90 r42#4
+ E: Together they were gonna poke holes in this AD-9\nbusiness and bring the ADDC to its knees.
+ R: вместе они собирались разрушить всю эту\nисторию с ад-9 и поставить центр разработки лекарств на колени.
+91 r42#6
+ E: They'd poison the ADDC from the inside,\nand shut down AD-9 for good.
+ R: они собирались отравить центр разработки лекарств изнутри\nи навсегда покончить с ад-9.
+92 r44#4
+ E: But Shono, the researcher in charge of the drug,\nhad a big secret he needed to keep hidden.
+ R: но у сёно, исследователя, отвечающего за препарат,\nбыл большой секрет, который он должен был сохранить.
+93 r44#6
+ E: But... Shono, the researcher in charge of the drug,\nhad a secret he needed to keep hidden.
+ R: но... у сёно, исследователя, отвечающего за препарат,\nбыл большой секрет, который он должен был сохранить.
+94 r45#4
+ E: Hashiki's little investigation\nposed a big problem...
+ R: расследование хасики создавало\nбольшую проблему...
+95 r45#6
+ E: Hashiki's little investigation\nposed a big problem for Shono...
+ R: расследование хасики создавало\nбольшую проблему для сёно...
+96 r46#4
+ E: That is, until he got beaten down\nin the back streets of Kamurocho.
+ R: пока его не избили\nв переулках камуротё.
+97 r46#6
+ E: Or at least it did. Until he got beaten down\nin the back streets of Kamurocho.
+ R: вернее, создавало. пока его не избили\nв переулках камуротё.
+98 r47#4
+ E: Hashiki was fatally wounded by the Mole,\nbut survived for another three weeks.
+ R: хасики был смертельно ранен кротом,\nно прожил ещё три недели.
+99 r47#6
+ E: The Mole fatally wounded Hashiki,\nbut he survived for another three weeks.
+ R: крот смертельно ранил хасики,\nно тот прожил ещё три недели.
+100 r48
+ E: That kept suspicion off Shono.\nAnd left practically no evidence.
+ R: это отвело подозрения от сёно.\nи практически не оставило улик.
+101 r49
+ E4: Only the most skilled killer could\npull something like that off.
+ E6: Only the most skilled killer\ncould pull something like that off.
+ R: только самый умелый убийца\nмог такое провернуть.
+102 r50#4
+ E: In other words...\nThe assassin you and Shono have been using.
+ R: другими словами...\nубийца, которого ты и сёно использовали.
+103 r50#6
+ E: You and Shono know him well.\nThe assassin known as the Mole.
+ R: ты и сёно хорошо его знаете.\nубийца, известный как крот.
+104 r52#4
+ E: Heh, think you struck a nerve.
+ R: хех, думаешь, ты задел его за \n живое.
+105 r52#6
+ E: Think you struck a nerve.
+ R: думаю, ты задел его за живое.
+106 r53#4
+ E: You're a real crack detective, Yagami.
+ R: ты настоящий детектив, ягами.
+107 r53#6
+ E: Yagami, you ain't half bad at this.
+ R: ягами, ты не так уж плох \n в этом деле.

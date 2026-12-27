@@ -1,0 +1,155 @@
+## speech_list_judge_main_c07
+1 r1006#4 [грамматика; ты/вы, род, склонение]
+ -1 Man, this stinks. | блин, обидно.
+ E: You're so pretty, Saori-san.\nAnd I was pumped to learn more from you.
+ O: ты такая красивая, саори-сан.\nи я был рад узнать от тебя больше.
+ N: ты такая красивая, саори-сан.\nа я так хотела у тебя поучиться.
+ W: говорит мика — женский род; «узнать от тебя больше» — калька
+ +1 I don't think I have much left to teach. | не думаю, что мне еще есть\nчему тебя учить.
+2 r1022#4 [калька; калька]
+ -1 Like a puppy... | как щеночек...
+ E: You should dress like that\nall the time, Saori-kun.
+ O: тебе следует одеваться так\nпостоянно, саори-кун.
+ N: тебе стоит всегда\nтак одеваться, саори-кун.
+ W: «you should dress like that all the time» → не «тебе следует одеваться так постоянно»
+ +1 Yeah, good luck finding clients. | ага, и попробуй потом найти клиентов.
+3 r1023#4 [калька; калька]
+ -1 You should dress like that\nall the time, Saori-kun. | тебе стоит всегда\nтак одеваться, саори-кун.
+ E: Yeah, good luck finding clients.
+ O: ага, удачи найти клиентов.
+ N: ага, и попробуй потом найти клиентов.
+ W: «good luck finding clients» (ирония) → не «удачи найти клиентов»
+ +1 ...I'm changing. | ...я переоденусь.
+4 r1026#6 [калька; калька]
+ -1 There's a good chance Hashiki\nfrom the ADDC was murdered. | есть большая вероятность, что хашики\nиз addc был убит.
+ E: Just like Chairman Kajihira suspected.\nGuess his suspicions were well-founded.
+ O: как и подозревал председатель каджихира.\nполагаю, его подозрения были обоснованы.
+ N: как и подозревал председатель каджихира.\nпохоже, его подозрения были обоснованы.
+ W: «guess» → не «полагаю»
+ +1 That's the conclusion you and\nSaori-kun reached? | к такому выводу вы\nс саори-кун пришли?
+5 r1027#4 [калька; калька]
+ -1 Just like Chairman Kajihira suspected. | как и подозревал председатель каджихира.
+ E: That's the conclusion\nyou and Saori-kun reached?
+ O: это тот вывод,\nк которому вы с саори-куном пришли?
+ N: к такому выводу\nвы с саори-кун пришли?
+ W: «that's the conclusion you reached?» → не «это тот вывод, к которому»; «саори-куном» — женское имя не склоняется
+ +1 Yeah. Hashiki thought\nsomething was up with AD-9. | ага. хашики думал, что\nчто-то не так с ad-9.
+6 r1027#6 [калька; калька]
+ -1 Just like Chairman Kajihira suspected.\nGuess his suspicions were well-founded. | как и подозревал председатель каджихира.\nпохоже, его подозрения были обоснованы.
+ E: That's the conclusion you and\nSaori-kun reached?
+ O: это тот вывод, к которому вы с\nсаори-куном пришли?
+ N: к такому выводу вы\nс саори-кун пришли?
+ W: то же, вариант #6
+ +1 Yeah. Hashiki thought something\nwas up with AD-9. | ага. хашики думал, что что-то\nне так с ad-9.
+7 r1029#4 [калька; калька]
+ -1 Yeah. Hashiki thought\nsomething was up with AD-9. | ага. хашики думал, что\nчто-то не так с ad-9.
+ E: Doubted the authenticity of the research.\nSeemed convinced they had fabricated data.
+ O: сомневался в подлинности исследования.\nказалось, он был убежден, что они сфабриковали данные.
+ N: сомневался в подлинности исследования.\nпохоже, был убеждён, что данные сфабрикованы.
+ W: «seemed convinced they had» → не «казалось, он был убежден, что они»
+ +1 He was desperately searching\nfor proof before he died. | он отчаянно искал\nдоказательства перед смертью.
+8 r1031#4 [калька; калька]
+ -1 He was desperately searching\nfor proof before he died. | он отчаянно искал\nдоказательства перед смертью.
+ E: But, was there anything\nactually wrong with it?
+ O: но было ли в этом что-то\nдействительно неправильное?
+ N: но с ним правда\nчто-то не так?
+ W: «was there anything actually wrong with it?» → не «было ли в этом что-то действительно неправильное?»
+ +1 I tried analyzing the paper myself to find out,\nbut it's like it was written in a different language. | я сам пытался проанализировать статью, чтобы выяснить,\nно это как будто написано на другом языке.
+9 r1031#6 [калька; калька]
+ -1 He was desperately searching for proof\nbefore he died. | он отчаянно искал доказательства\nперед смертью.
+ E: But... was there anything\nactually wrong with it?
+ O: но... было ли в этом что-то\nдействительно неправильное?
+ N: но... с ним правда\nчто-то не так?
+ W: то же, вариант #6
+ +1 Well, I tried analyzing their findings myself,\nbut it's like another language... | ну, я сам пытался проанализировать их выводы,\nно это как будто на другом языке...
+10 r1033#4 [калька; калька]
+ -1 I tried analyzing the paper myself to find out,\nbut it's like it was written in a different language. | я сам пытался проанализировать статью, чтобы выяснить,\nно это как будто написано на другом языке.
+ E: I'm searching for someone\nmore knowledgeable as we speak.
+ O: я ищу кого-нибудь\nболее осведомленного, пока мы говорим.
+ N: я прямо сейчас ищу\nкого-нибудь более сведущего.
+ W: «as we speak» → не «пока мы говорим»
+ +1 But nobody seems to suspect any foul play.\nNot even online. | но никто, кажется, не подозревает ничего дурного.\nдаже в интернете.
+11 r1034#4 [калька; калька]
+ -1 I'm searching for someone\nmore knowledgeable as we speak. | я прямо сейчас ищу\nкого-нибудь более сведущего.
+ E: But nobody seems to suspect any foul play.\nNot even online.
+ O: но никто, кажется, не подозревает о нечестной игре.\nдаже в интернете.
+ N: но никто, кажется, не подозревает ничего дурного.\nдаже в интернете.
+ W: «foul play» → не «нечестной игре»
+ +1 Yet Hashiki was still searching for issues. | и все же хашики продолжал искать\nизъяны.
+12 r1034#6 [калька; калька]
+ -1 I'm looking for a qualified expert. | я ищу квалифицированного эксперта.
+ E: But even now, nobody seems to suspect foul play.\nNot even online.
+ O: но даже сейчас никто, кажется, не подозревает о нечестной игре.\nдаже в интернете.
+ N: но даже сейчас никто, кажется, не подозревает ничего дурного.\nдаже в интернете.
+ W: то же, вариант #6
+ +1 Still... Hashiki was intent on\nsearching for a liability. | и все же... хашики был намерен\nискать зацепку.
+13 r1035#4 [калька; калька]
+ -1 But nobody seems to suspect any foul play.\nNot even online. | но никто, кажется, не подозревает ничего дурного.\nдаже в интернете.
+ E: Yet Hashiki was still searching for issues.
+ O: и все же хашики продолжал искать \n проблемы.
+ N: и все же хашики продолжал искать\nизъяны.
+ W: «searching for issues» → не «искать проблемы»
+ +1 And if he had managed to find one... | и если бы ему удалось найти\nхоть одну...
+14 r1038#4 [калька; калька]
+ -1 The ADDC would be long gone by now. | addc давно бы уже не существовало.
+ E: Then they murdered Hashiki\nto keep the secret safe?
+ O: тогда они убили хашики,\nчтобы сохранить секрет в тайне?
+ N: тогда они убили хашики,\nчтобы сохранить тайну?
+ W: «to keep the secret safe» → не «чтобы сохранить секрет в тайне»
+ +1 Don't be ridiculous. Who would kill a man\njust to protect a research paper? | не смеши. кто станет убивать человека\nтолько для того, чтобы защитить исследовательскую работу?
+15 r1038#6 [калька; калька]
+ -1 The ADDC would be long gone by now. | addc давно бы уже не существовало.
+ E: Then... they murdered Hashiki\nto keep the secret safe?
+ O: тогда... они убили хашики,\nчтобы сохранить секрет в тайне?
+ N: тогда... они убили хашики,\nчтобы сохранить тайну?
+ W: то же, вариант #6
+ +1 No. Who would kill a man just to\nprotect a research paper? | нет. кто станет убивать человека только для того,\nчтобы защитить исследовательскую работу?
+16 r1041#4 [единообразие; единообразие]
+ -1 It might not be as unlikely as you think. | это может быть не так уж\nи невероятно, как ты думаешь.
+ E: The ADDC has been bringing in billions of government\nyen ever since they published that paper.
+ O: addc получает миллиарды государственных\nиен с тех пор, как они опубликовали эту статью.
+ N: addc получает миллиарды государственных\nиен с тех пор, как опубликовал эту статью.
+ W: название центра — «addc», как в словаре
+ +1 With that much cash involved, bumping someone off\nwouldn't be out of the question. | когда на кону такие деньги,\nубрать человека — вполне вариант.
+17 r1042#4 [калька; калька]
+ -1 The ADDC has been bringing in billions of government\nyen ever since they published that paper. | addc получает миллиарды государственных\nиен с тех пор, как опубликовал эту статью.
+ E: With that much cash involved, bumping someone off\nwouldn't be out of the question.
+ O: с таким количеством денег, устранение кого-то\nне будет исключено.
+ N: когда на кону такие деньги,\nубрать человека — вполне вариант.
+ W: «bumping someone off wouldn't be out of the question» → не «устранение кого-то не будет исключено»
+ +1 The question is, who killed Hashiki? | вопрос в том, кто убил хашики?
+18 r1042#6 [калька; калька]
+ -1 Ever since their paper on AD-9, the ADDC has been\nbringing in millions of government yen. | с тех пор, как вышла их статья об ad-9, addc получает\nмиллионы государственных иен.
+ E: With that much cash involved,\nbumping someone off wouldn't be out of the question.
+ O: с таким количеством денег,\nустранение кого-то не будет исключено.
+ N: когда на кону такие деньги,\nубрать человека — вполне вариант.
+ W: то же, вариант #6
+ +1 The question is, who killed Hashiki? | вопрос в том, кто убил хашики?
+19 r1044#4 [калька; калька]
+ -1 The question is, who killed Hashiki? | вопрос в том, кто убил хашики?
+ E: <color=ｍonologue>(The culprit made it so Hashiki wouldn't die immediately.\nHe had to be pretty skilled.)</color>
+ O: <color=ｍonologue>(преступник сделал так, что хашики не умер сразу.\nон должен был быть довольно опытным.)</color>
+ N: <color=ｍonologue>(преступник сделал так, что хашики не умер сразу.\nдолжно быть, он мастер своего дела.)</color>
+ W: «he had to be pretty skilled» → не «он должен был быть довольно опытным»
+ +1 A professional assassin,\nif I had to guess. | профессиональный убийца,\nя бы предположил.
+20 r1044#6 [калька; калька]
+ -1 The question is, who killed Hashiki? | вопрос в том, кто убил хашики?
+ E: <color=ｍonologue>(The culprit made it so Hashiki wouldn't die immediately.\nHe had to be pretty skilled.)</color>
+ O: <color=ｍonologue>(преступник сделал так, что хашики не умер сразу.\nон должен был быть довольно опытным.)</color>
+ N: <color=ｍonologue>(преступник сделал так, что хашики не умер сразу.\nдолжно быть, он мастер своего дела.)</color>
+ W: «he had to be pretty skilled» → не «он должен был быть довольно опытным»
+ +1 If I had to guess,\nI'd say a professional assassin. | я бы предположил,\nчто это профессиональный убийца.
+21 r1045#4 [калька; калька]
+ -1 <color=ｍonologue>(The culprit made it so Hashiki wouldn't die immediately.\nHe had to be pretty skilled.)</color> | <color=ｍonologue>(преступник сделал так, что хашики не умер сразу.\nдолжно быть, он мастер своего дела.)</color>
+ E: A professional assassin,\nif I had to guess.
+ O: профессиональный убийца,\nесли уж мне нужно предположить.
+ N: профессиональный убийца,\nя бы предположил.
+ W: «if I had to guess» → не «если уж мне нужно предположить»
+ +1 The man in the black raincoat. | человек в черном плаще.
+22 r1045#6 [калька; калька]
+ -1 <color=ｍonologue>(The culprit made it so Hashiki wouldn't die immediately.\nHe had to be pretty skilled.)</color> | <color=ｍonologue>(преступник сделал так, что хашики не умер сразу.\nдолжно быть, он мастер своего дела.)</color>
+ E: If I had to guess,\nI'd say a professional assassin.
+ O: если уж мне нужно предположить,\nя бы сказал, профессиональный убийца.
+ N: я бы предположил,\nчто это профессиональный убийца.
+ W: то же, вариант #6
+ +1 The man in the black raincoat... | человек в черном плаще...

@@ -1,0 +1,319 @@
+## speech_list_judge_main_c01
+1 r621#4
+ E: I marked the spot on your map, Yagami-shi.\nHope it comes in handy. Good luck out there.
+ R: я отметил это место на твоей \n карте, ягами-сан. надеюсь, это пригодится. удачи там.
+2 r621#6
+ E: Yagami-shi, you can reference your map app. I marked\ntheir location on it. Hope it comes in handy.
+ R: ягами-сан, ты можешь обратиться к своему \n приложению карты. я отметил их местоположение на нём. надеюсь, это пригодится.
+3 r622#4
+ E: Appreciate it.\nOh, and try to get out more, okay?
+ R: ценю это. о, и постарайся больше \n бывать на улице, ладно?
+4 r622#6
+ E: Great. I appreciate it. Oh, and try to\nget out more, okay?
+ R: отлично. я ценю это. о, и \n постарайся больше бывать на улице, ладно?
+5 r623#4
+ E: Why on earth would I do that?
+ R: с какой стати мне это делать?
+6 r623#6
+ E: Hehe! Why would I ever leave?
+ R: хе-хе! с какой стати мне уходить?
+7 r624
+ E: Got a second?
+ R: есть секунда?
+8 r625#4
+ E: Sure, I can spare a few of those.\nWhat's up?
+ R: конечно, я могу уделить несколько. что \n случилось?
+9 r625#6
+ E: Huh? Yagami-san, right? What's up?
+ R: а? ягами-сан, верно? что случилось?
+10 r626
+ E: I'm looking for the owner of a club\ncalled Amour. Any idea where he is?
+ R: я ищу владельца клуба под названием \n amour. не знаешь, где он?
+11 r627#4
+ E: Actually, yeah. Just saw him.\nWasn't in a great mood from the look of it.
+ R: вообще-то, да. только что видел его. \n судя по всему, он был не в лучшем настроении.
+12 r627#6
+ E: Actually, I just saw him.\nWasn't in a great mood from the look of it.
+ R: вообще-то, я только что видел его. \n судя по всему, он был не в лучшем настроении.
+13 r628#4
+ E: Must've really lost big time\non the pachinko slots.
+ R: должно быть, действительно крупно проиграл на \n игровых автоматах пачинко.
+14 r628#6
+ E: Must've really lost big time\nin pachinko.
+ R: должно быть, действительно крупно проиграл в \n пачинко.
+15 r629#4
+ E: Any idea where he was heading?
+ R: есть идеи, куда он направлялся?
+16 r629#6
+ E: So? Where was he heading?
+ R: и? куда он направлялся?
+17 r630
+ E4: Toward Taihei Boulevard.\nProbably getting sushi, if I had to guess.
+ E6: Toward Taihei Boulevard. \nProbably getting sushi, if I had to guess.
+ R: в сторону бульвара тайхэй. если предположить, \n то, наверное, за суши.
+18 r631#4
+ E: Sushi? Really? Isn't that a little pricey\nfor a guy who just lost a buncha money?
+ R: суши? серьёзно? разве это не дороговато \n для парня, который только что проиграл кучу денег?
+19 r631#6
+ E: Huh? Sushi? After losing money in pachinko?\nThat's a pretty pricey meal...
+ R: а? суши? после проигрыша денег в \n пачинко? это довольно дорогая еда...
+20 r632#4
+ E: You don't get it. You get sushi after\na big loss to cheer yourself up.
+ R: ты не понимаешь. ты ешь суши \n после крупного проигрыша, чтобы поднять себе настроение.
+21 r632#6
+ E: You don't get it! You get sushi after\na big loss to cheer yourself up.
+ R: ты не понимаешь! ты ешь суши \n после крупного проигрыша, чтобы поднять себе настроение.
+22 r633#4
+ E: What's ten more grand if you've\nalready lost fifty or a hundred?
+ R: что такое ещё десять тысяч, если \n ты уже проиграл пятьдесят или сто?
+23 r633#6
+ E: If you've already lost fifty or a hundred,\nis ten more grand really gonna set you back?
+ R: если ты уже проиграл пятьдесят или \n сто, разве ещё десять тысяч действительно тебя остановят?
+24 r634#4
+ E: Winning's what makes you stingy. Feels like it'd be\na waste to blow your earnings on something dumb.
+ R: выигрыш делает тебя скупым. кажется, что \n было бы пустой тратой спустить свой заработок на что-то глупое.
+25 r634#6
+ E: Then when you win, that's what makes you stingy.\nCan't just blow your winnings on food.
+ R: тогда, когда ты выигрываешь, это и делает тебя скупым.\nнельзя просто спустить свой выигрыш на еду.
+26 r635#4
+ E: Huh, I'd never thought about it.
+ R: хм, я никогда не думал об \n этом.
+27 r635#6
+ E: ...Huh. If you say so.
+ R: ...хм. раз ты так говоришь.
+28 r636#4 [кальк]
+ E: Anyway, thanks a bunch.\nI'll head over to that sushi joint.
+ R: в любом случае, большое спасибо.\nя пойду в тот суши-бар.
+29 r636#6
+ E: Well, I'll head over to that sushi joint on Taihei Boulevard.\nYou're a big help. Thanks!
+ R: что ж, я пойду в тот суши-бар на тайхэй.\nты очень помог. спасибо!
+30 r637#4
+ E: Your man went toward Taihei Boulevard.\nProbably grabbing sushi or something.
+ R: твой человек направился в сторону тайхэй.\nнаверное, за суши или чем-то в этом роде.
+31 r637#6
+ E: Your guy from Amour went toward Taihei Boulevard.\nProbably grabbing sushi or something.
+ R: твой парень из амура пошёл в сторону тайхэй.\nнаверное, за суши или чем-то в этом роде.
+32 r638
+ E: See you next time!
+ R: увидимся в следующий раз!
+33 r639
+ E: Hm?
+ R: хм?
+34 r640
+ E: Aragaki-san? The owner of Amour?
+ R: арагаки-сан? владелец амура?
+35 r641
+ E: ...And you are?
+ R: ...а ты кто?
+36 r642#4
+ E: Yagami from the Yagami Detective Agency. I wanna talk\nabout what happened on the night of December 3rd.
+ R: ягами из детективного агентства ягами. я хочу поговорить\nо том, что произошло в ночь на 3 декабря.
+37 r642#6
+ E: Yagami from the Yagami Detective Agency.\nI wanna talk about the night of December 3rd.
+ R: ягами из детективного агентства ягами.\nя хочу поговорить о ночи 3 декабря.
+38 r643#4
+ E: Oh, yeah?\nSorry, not ringing any bells.
+ R: о, да?\nизвини, ничего не приходит в голову.
+39 r643#6
+ E: Huh, really? Well, doesn't ring a bell.\nSorry.
+ R: хм, правда? ну, ничего не приходит в голову.\nизвини.
+40 r644#4
+ E: Come on.\nYou and I both know that's not true.
+ R: да ладно.\nмы оба знаем, что это неправда.
+41 r644#6
+ E: You and I both know that's not true.
+ R: мы оба знаем, что это неправда.
+42 r645#4
+ E: Well it is.\nI don't know a damn thing.
+ R: ну, это так.\nя ни черта не знаю.
+43 r645#6
+ E: Really, I don't know a damn thing.
+ R: правда, я ни черта не знаю.
+44 r646#4
+ E: Why don't I jog your memory then?\nI've got something to show you.
+ R: тогда почему бы мне не освежить твою память?\nу меня есть кое-что, что я хочу тебе показать.
+45 r646#6
+ E: I could always show you proof.\nMaybe that'd jog your memory a little.
+ R: я всегда могу показать тебе доказательства.\nможет, это немного освежит твою память.
+46 r647
+ E: <color=ｍonologue>(What evidence do I have that shows\nhe's related to the incident?)</color>
+ R: <color=ｍonologue>(какие у меня есть доказательства того, что\nон причастен к инциденту?)</color>
+47 r648#4
+ E: Take a look.
+ R: взгляни.
+48 r648#6
+ E: Here.
+ R: вот.
+49 r650#4
+ E: On the night of the crime,\nyou left Amour with these Matsugane goons.
+ R: в ночь преступления\nты покинул амур с этими головорезами мацуганэ.
+50 r650#6
+ E: On the night of the crime, you left Amour\nwith these Matsugane goons.
+ R: в ночь преступления ты покинул амур\nс этими головорезами мацуганэ.
+51 r651#4
+ E: Leaving Hamura and Kume,\nthe victim, alone in there.
+ R: оставив хамуру и кумэ,\nжертву, одних там.
+52 r651#6
+ E: You left the scene with Hamura \nand the victim, Kume, alone in there.
+ R: ты покинул место действия, оставив там хамуру\nи жертву, кумэ, одних.
+53 r652
+ E: You're knee deep in this.
+ R: ты по уши в этом.
+54 r653#4
+ E: Guess I can't argue with that logic.
+ R: полагаю, с этой логикой не поспоришь.
+55 r653#6
+ E: Seriously...? Fine, okay.
+ R: серьезно...? ладно, хорошо.
+56 r654#4
+ E: Don't worry,\nI won't ask for anything too out there.
+ R: не волнуйся,\nя не буду просить ничего запредельного.
+57 r654#6
+ E: I won't ask for anything too much.
+ R: я не буду просить ничего запредельного.
+58 r655#4
+ E: Just a bit of your time. I'm working on Hamura's defense,\nand I'm hoping you're the silver bullet.
+ R: просто немного твоего времени. я работаю над защитой хамуры,\nи я надеюсь, что ты — та самая серебряная пуля.
+59 r655#6
+ E: I'm working on Hamura's defense for this case.\nI just need a little of your time.
+ R: я работаю над защитой хамуры по этому делу.\nмне просто нужно немного твоего времени.
+60 r656
+ E: Oh yeah? Whatever, I'll talk.
+ R: о, да? ладно, я поговорю.
+61 r657#4
+ E: Take a look.
+ R: взгляни.
+62 r657#6
+ E: Here.
+ R: вот.
+63 r658#4
+ E: Oh, this the one out back?
+ R: о, это та, что сзади?
+64 r658#6
+ E: That's... Oh, the one out back?\nAt Amour?
+ R: это... о, та, что сзади?\nв амуре?
+65 r659#4
+ E: There's no point in having\na security camera if it doesn't even work.
+ R: нет смысла держать\nкамеру наблюдения, если она даже не работает.
+66 r659#6
+ E: Why keep a security camera\nif it doesn't even work?
+ R: зачем держать камеру наблюдения,\nесли она даже не работает?
+67 r660#4
+ E: Sure, I should've replaced it...\nBut I dunno how that proves I was involved.
+ R: конечно, мне следовало заменить её...\nно я не знаю, как это доказывает, что я был замешан.
+68 r660#6
+ E: Sure, fair point... but I dunno how that\nproves I was involved.
+ R: конечно, справедливое замечание... но я не знаю, как это\nдоказывает, что я был замешан.
+69 r661
+ E: Oh, huh. I guess you're right.
+ R: о, хах. полагаю, ты прав.
+70 r662
+ E: Well, what about this, then?
+ R: ну, а как насчет этого?
+71 r663#4
+ E: Hm? How's this show that\nI was involved in the incident?
+ R: хм? как это показывает,\nчто я был замешан в инциденте?
+72 r663#6
+ E: Hm? What is this? How's this show\nI was involved in the incident?
+ R: хм? что это? как это показывает,\nчто я был замешан в инциденте?
+73 r664
+ E: <color=ｍonologue>(Oh... This footage doesn't actually show\nthe owner of Amour.)</color>
+ R: <color=ｍonologue>(о... на этой записи на самом деле не видно\nвладельца амура.)</color>
+74 r665
+ E: Huh, you actually tracked him down.
+ R: хм, ты действительно выследил его.
+75 r666#4
+ E: Appreciate the help.
+ R: спасибо за помощь.
+76 r666#6
+ E: Thanks to you.
+ R: благодаря тебе.
+77 r667
+ E: Now, what went down around 9 PM\non the night of December 3rd?
+ R: так, что же произошло около 9 вечера\n в ночь на 3 декабря?
+78 r668#4
+ E: Well, uh... Captain Hamura brought\nthat Kansai punk, Kume, in here.
+ R: ну, э-э... капитан хамура привел\n этого кансайского панка, кумэ, сюда.
+79 r668#6
+ E: Well... Captain Hamura dropped by.\nHe dragged that Kansai punk, Kume, in here.
+ R: ну... капитан хамура заглянул.\n он притащил сюда этого кансайского панка, кумэ.
+80 r669#4
+ E: Was out of the blue.\nCaught me off guard.
+ R: это было неожиданно.\n застало меня врасплох.
+81 r669#6
+ E: Completely out of the blue.\nCaught me off guard.
+ R: совершенно неожиданно.\n застало меня врасплох.
+82 r670#4
+ E: Were there any other\ncustomers here at the time?
+ R: были ли здесь в это время\n другие посетители?
+83 r670#6
+ E: At the time, were there\nany customers?
+ R: были ли в тот момент\n другие посетители?
+84 r671#4
+ E: Just a few. They bailed when Hamura\ncame busting in here. Who wouldn't?
+ R: всего несколько. они свалили, когда хамура\n ворвался сюда. кто бы не свалил?
+85 r671#6
+ E: Only three or four. But once the yakuza\nbusted in, everyone took off.
+ R: всего трое или четверо. но как только якудза\n ворвались, все разбежались.
+86 r672
+ E: I ended up sending the girls home, too.
+ R: в итоге я отправил девушек домой.
+87 r673
+ E: Mhm.
+ R: угу.
+88 r674#4
+ E: Once everybody was gone... The Matsugane guys\njust laid into Kume. For almost an hour.
+ R: как только все ушли... парни мацуганэ\n набросились на кумэ. почти на час.
+89 r674#6
+ E: Once the guests left... the Matsugane guys\njust laid into Kume. For almost an hour.
+ R: как только гости ушли... парни мацуганэ\n набросились на кумэ. почти на час.
+90 r675#4
+ E: You, uh, didn't hear that from me.
+ R: ты, э-э, не от меня это \n слышал.
+91 r675#6
+ E: Though... you didn't hear that\nfrom me, okay?
+ R: но... ты не от меня это \n слышал, ладно?
+92 r676
+ E: You're good, don't worry.
+ R: все в порядке, не волнуйся.
+93 r677
+ E4: Then right around 10,\nsomething kinda weird happened.
+ E6: Then, right around 10,\nsomething kinda weird happened.
+ R: потом, примерно в 10,\n случилось нечто странное.
+94 r678
+ E4: Hamura kicked everyone\nout of the club. Even me.
+ E6: Hamura kicked everyone out\nof the club. Even me.
+ R: хамура выгнал всех\n из клуба. даже меня.
+95 r679#4
+ E: So nobody knew exactly\nwhat was going on here then?
+ R: значит, никто не знал точно,\n что здесь тогда происходило?
+96 r679#6
+ E: That's what was going on here, then?
+ R: так вот что здесь тогда происходило?
+97 r680#4
+ E: Pretty much.
+ R: почти так.
+98 r680#6
+ E: Yup.
+ R: ага.
+99 r681#4
+ E: And the only ones left\ninside were Hamura and Kume...
+ R: и единственными, кто остался\n внутри, были хамура и кумэ...
+100 r681#6
+ E: And the only ones left inside\nwere Hamura and Kume.
+ R: и единственными, кто остался\n внутри, были хамура и кумэ.
+101 r682#4
+ E: Yup.
+ R: ага.
+102 r682#6
+ E: Mhm.
+ R: угу.
+103 r683#4 [кальк]
+ E: You know why Hamura kicked everyone out?
+ R: ты знаешь, почему хамура всех выгнал?
+104 r683#6 [кальк]
+ E: You know why Captain Hamura\nkicked everyone out?
+ R: ты знаешь, почему капитан хамура\n всех выгнал?
+105 r684#4
+ E: He... He said Kume reminded him of an old friend.\nClaimed they needed to have a chat, alone.
+ R: он... он сказал, что кумэ напомнил ему старого друга.\n заявил, что им нужно поговорить наедине.

@@ -1,0 +1,155 @@
+## speech_list_judge_main_c01
+1 r633#6 [смысл; смысл]
+ -1 You don't get it! You get sushi after\na big loss to cheer yourself up. | ты не понимаешь! суши едят как раз\nпосле крупного проигрыша, чтобы поднять себе настроение.
+ E: If you've already lost fifty or a hundred,\nis ten more grand really gonna set you back?
+ O: если ты уже проиграл пятьдесят или \n сто, разве ещё десять тысяч действительно тебя остановят?
+ N: если ты уже проиграл пятьдесят или\nсто, разве ещё десять тысяч что-то изменят?
+ W: «set you back» — сильно ударить по карману, а не «остановить»
+ +1 Then when you win, that's what makes you stingy.\nCan't just blow your winnings on food. | а вот когда выигрываешь, становишься скупым.\nне спускать же выигрыш на еду.
+2 r634#4 [калька; калька]
+ -1 What's ten more grand if you've\nalready lost fifty or a hundred? | что такое ещё десять тысяч, если\nты уже проиграл пятьдесят или сто?
+ E: Winning's what makes you stingy. Feels like it'd be\na waste to blow your earnings on something dumb.
+ O: выигрыш делает тебя скупым. кажется, что \n было бы пустой тратой спустить свой заработок на что-то глупое.
+ N: а вот от выигрыша становишься скупым. кажется,\nчто глупо спускать выигрыш на ерунду.
+ W: «winning's what makes you stingy» → не «выигрыш делает тебя скупым»
+ +1 Huh, I'd never thought about it. | хм, я никогда не думал об\nэтом.
+3 r634#6 [калька; калька]
+ -1 If you've already lost fifty or a hundred,\nis ten more grand really gonna set you back? | если ты уже проиграл пятьдесят или\nсто, разве ещё десять тысяч что-то изменят?
+ E: Then when you win, that's what makes you stingy.\nCan't just blow your winnings on food.
+ O: тогда, когда ты выигрываешь, это и делает тебя скупым.\nнельзя просто спустить свой выигрыш на еду.
+ N: а вот когда выигрываешь, становишься скупым.\nне спускать же выигрыш на еду.
+ W: то же, вариант #6
+ +1 ...Huh. If you say so. | ...хм. раз ты так говоришь.
+4 r636#4 [калька; калька]
+ -1 Huh, I'd never thought about it. | хм, я никогда не думал об\nэтом.
+ E: Anyway, thanks a bunch.\nI'll head over to that sushi joint.
+ O: в любом случае, большое спасибо.\nя пойду в тот суши-бар.
+ N: в общем, большое спасибо.\nпойду в тот суши-бар.
+ W: «anyway» → не «в любом случае»
+ +1 Your man went toward Taihei Boulevard.\nProbably grabbing sushi or something. | твой человек направился в сторону тайхэй.\nнаверное, за суши или чем-то в этом роде.
+5 r642#4 [смысл; смысл]
+ -1 ...And you are? | ...а ты кто?
+ E: Yagami from the Yagami Detective Agency. I wanna talk\nabout what happened on the night of December 3rd.
+ O: ягами из детективного агентства ягами. я хочу поговорить\nо том, что произошло в ночь на 3 декабря.
+ N: ягами из детективного агентства ягами. я хочу поговорить\nо том, что произошло вечером 3 декабря.
+ W: «в ночь на 3 декабря» — это ночь со 2-го на 3-е; события были вечером 3 декабря
+ +1 Oh, yeah?\nSorry, not ringing any bells. | о, да?\nизвини, ничего не приходит в голову.
+6 r646#4 [калька; калька]
+ -1 Well it is.\nI don't know a damn thing. | ну, это так.\nя ни черта не знаю.
+ E: Why don't I jog your memory then?\nI've got something to show you.
+ O: тогда почему бы мне не освежить твою память?\nу меня есть кое-что, что я хочу тебе показать.
+ N: тогда давай я освежу тебе память.\nу меня есть кое-что, что я хочу тебе показать.
+ W: «why don't I» → не «почему бы мне не»
+ +1 <color=ｍonologue>(What evidence do I have that shows\nhe's related to the incident?)</color> | <color=ｍonologue>(какие у меня есть доказательства того, что\nон причастен к инциденту?)</color>
+7 r651#6 [калька; калька]
+ -1 On the night of the crime, you left Amour\nwith these Matsugane goons. | в ночь преступления ты покинул амур\nс этими головорезами мацуганэ.
+ E: You left the scene with Hamura \nand the victim, Kume, alone in there.
+ O: ты покинул место действия, оставив там хамуру\nи жертву, кумэ, одних.
+ N: ты ушёл оттуда, оставив там хамуру\nи жертву, кумэ, одних.
+ W: «left the scene» → не «покинул место действия»
+ +1 You're knee deep in this. | ты по уши в этом.
+8 r655#4 [калька; калька]
+ -1 Don't worry,\nI won't ask for anything too out there. | не волнуйся,\nя не буду просить ничего запредельного.
+ E: Just a bit of your time. I'm working on Hamura's defense,\nand I'm hoping you're the silver bullet.
+ O: просто немного твоего времени. я работаю над защитой хамуры,\nи я надеюсь, что ты — та самая серебряная пуля.
+ N: просто немного твоего времени. я работаю над защитой хамуры,\nи надеюсь, что ты — мой козырь.
+ W: «silver bullet» → не «серебряная пуля»
+ +1 Oh yeah? Whatever, I'll talk. | вот как? ладно, расскажу.
+9 r656#4 [калька; калька]
+ -1 Just a bit of your time. I'm working on Hamura's defense,\nand I'm hoping you're the silver bullet. | просто немного твоего времени. я работаю над защитой хамуры,\nи надеюсь, что ты — мой козырь.
+ E: Oh yeah? Whatever, I'll talk.
+ O: о, да? ладно, я поговорю.
+ N: вот как? ладно, расскажу.
+ W: «oh yeah? whatever, I'll talk» → не «о, да? ладно, я поговорю»
+ +1 Take a look. | взгляни.
+10 r656#6 [калька; калька]
+ -1 I'm working on Hamura's defense for this case.\nI just need a little of your time. | я работаю над защитой хамуры по этому делу.\nмне просто нужно немного твоего времени.
+ E: Oh yeah? Whatever, I'll talk.
+ O: о, да? ладно, я поговорю.
+ N: вот как? ладно, расскажу.
+ W: «oh yeah? whatever, I'll talk» → не «о, да? ладно, я поговорю»
+ +1 Here. | вот.
+11 r663#4 [калька; калька]
+ -1 Well, what about this, then? | ну, а как насчет этого?
+ E: Hm? How's this show that\nI was involved in the incident?
+ O: хм? как это показывает,\nчто я был замешан в инциденте?
+ N: хм? и как это доказывает,\nчто я был замешан в инциденте?
+ W: «how's this show» → не «как это показывает»
+ +1 <color=ｍonologue>(Oh... This footage doesn't actually show\nthe owner of Amour.)</color> | <color=ｍonologue>(о... на этой записи на самом деле не видно\nвладельца амура.)</color>
+12 r663#6 [калька; калька]
+ -1 Well, what about this, then? | ну, а как насчет этого?
+ E: Hm? What is this? How's this show\nI was involved in the incident?
+ O: хм? что это? как это показывает,\nчто я был замешан в инциденте?
+ N: хм? что это? и как это доказывает,\nчто я был замешан в инциденте?
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(Oh... This footage doesn't actually show\nthe owner of Amour.)</color> | <color=ｍonologue>(о... на этой записи на самом деле не видно\nвладельца амура.)</color>
+13 r667#4 [смысл; смысл]
+ -1 Appreciate the help. | спасибо за помощь.
+ E: Now, what went down around 9 PM\non the night of December 3rd?
+ O: так, что же произошло около 9 вечера\n в ночь на 3 декабря?
+ N: так, что же произошло около 9 вечера\n3 декабря?
+ W: «в ночь на 3 декабря» — неверная дата
+ +1 Well, uh... Captain Hamura brought\nthat Kansai punk, Kume, in here. | ну, э-э... капитан хамура привел\nэтого кансайского панка, кумэ, сюда.
+14 r667#6 [смысл; смысл]
+ -1 Thanks to you. | благодаря тебе.
+ E: Now, what went down around 9 PM\non the night of December 3rd?
+ O: так, что же произошло около 9 вечера\n в ночь на 3 декабря?
+ N: так, что же произошло около 9 вечера\n3 декабря?
+ W: «в ночь на 3 декабря» — неверная дата
+ +1 Well... Captain Hamura dropped by.\nHe dragged that Kansai punk, Kume, in here. | ну... капитан хамура заглянул.\nон притащил сюда этого кансайского панка, кумэ.
+15 r680#4 [калька; калька]
+ -1 So nobody knew exactly\nwhat was going on here then? | значит, никто не знал точно,\nчто здесь тогда происходило?
+ E: Pretty much.
+ O: почти так.
+ N: в общем, да.
+ W: «pretty much» → не «почти так»
+ +1 And the only ones left\ninside were Hamura and Kume... | и единственными, кто остался\nвнутри, были хамура и кумэ...
+16 r698#4 [калька; калька]
+ -1 Whaddya mean?\nWhat else could I have done? | что ты имеешь в виду?\nа что ещё я мог сделать?
+ E: Called the cops on them, for one.\nNot like they're especially good for business.
+ O: например, вызвать на них копов.\n не похоже, чтобы они были особенно полезны для бизнеса.
+ N: например, вызвать на них копов.\nони ведь не особо полезны для бизнеса.
+ W: «not like they're especially good for business» → не «не похоже, чтобы они были»
+ +1 Nor is a dead body in your club. | да и мёртвое тело в твоём\nклубе тоже не особо полезно.
+17 r699#6 [калька; калька]
+ -1 You could probably have called the cops\non them, for one. | например, ты мог бы вызвать на\nних копов.
+ E: A death in the club can't be\ngood for business.
+ O: смерть в клубе не может быть\nхороша для бизнеса.
+ N: труп в клубе бизнесу\nточно не на пользу.
+ W: «can't be good for business» → не «не может быть хороша для бизнеса»
+ +1 The cops? You're kidding.\nThe family would kill me. | копы? ты шутишь.\nсемья бы меня убила.
+18 r701#4 [калька; калька]
+ -1 Come on, they'd have killed me if I did that. | да ладно, они бы меня убили,\nесли бы я так поступил.
+ E: And frankly, it didn't look like\nthey were hurting him too bad.
+ O: и, честно говоря, не похоже, что\nони причиняли ему сильную боль.
+ N: и, честно говоря, не похоже было,\nчто они его сильно калечат.
+ W: «hurting him too bad» → не «причиняли ему сильную боль»
+ +1 If anything they were going easy on him. | если уж на то пошло, они\nс ним довольно мягко обращались.
+19 r710#4 [калька; калька]
+ -1 Not a whole lot.\nSame stuff I told you. | немного.\nто же самое, что и тебе.
+ E: Forensics was tearing this place apart.
+ O: криминалисты разносили это место.
+ N: криминалисты тут всё перевернули.
+ W: «tearing this place apart» → не «разносили это место»
+ +1 Trying to find blood stains from Kume.\nY'know, with that luminol stuff. | пытались найти пятна крови куме.\nну, знаешь, с помощью люминола.
+20 r710#6 [калька; калька]
+ -1 Not much. Same stuff I've been\ntelling you. | немного. то же самое, что я\nговорил тебе.
+ E: Forensics was tearing this place apart.
+ O: криминалисты разносили это место.
+ N: криминалисты тут всё перевернули.
+ W: «tearing this place apart» → не «разносили это место»
+ +1 Trying to find blood stains from the victim.\nY'know, with that luminol stuff. | пытались найти пятна крови жертвы.\nну, знаешь, с помощью люминола.
+21 r715#4 [калька; калька]
+ -1 Now they're convinced\nthe murder happened here. | теперь они убеждены,\nчто убийство произошло здесь.
+ E: Was there that much blood?\nBefore you wiped it up, I mean.
+ O: там было так много крови?\nдо того, как ты её вытер, я имею в виду.
+ N: там было так много крови?\nну, до того, как ты её вытер.
+ W: «..., I mean» → не «я имею в виду»
+ +1 No, not really. I told you,\nthey barely even made Kume bleed. | не, не особо. я же говорил,\nони почти не пустили куме кровь.
+22 r715#6 [калька; калька]
+ -1 Now they're convinced the murder\nhappened here, and I can't argue. | теперь они убеждены, что убийство\nпроизошло здесь, и я не могу спорить.
+ E: Was there much blood?\nBefore you wiped it up, I mean.
+ O: там было много крови?\nдо того, как ты её вытер, я имею в виду.
+ N: там было много крови?\nдо того, как ты её вытер, в смысле.
+ W: то же, вариант #6
+ +1 Nah, not really.\nLike I said, they held back. | не, не особо.\nкак я уже сказал, они сдерживались.

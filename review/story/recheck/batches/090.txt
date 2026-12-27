@@ -1,0 +1,148 @@
+## speech_list_judge_main_c07
+1 r679#6 [калька; калька]
+ -1 ...I'll try. | ...попробую.
+ E: <color=ｍonologue>(I'm not really here to score brownie points\nas a hostess... This is still an investigation.)</color>
+ O: <color=ｍonologue>(я здесь не для того, чтобы зарабатывать очки,\nкак хостесс... это все еще расследование.)</color>
+ N: <color=ｍonologue>(я здесь не для того, чтобы выслуживаться\nв роли хостесс... это все еще расследование.)</color>
+ W: «score brownie points» → не «зарабатывать очки»
+ +1 <color=ｍonologue>(I have to find the girl who was with Hashiki\nwithout blowing my cover.)</color> | <color=ｍonologue>(я должна найти девушку, которая была с хашики,\nне раскрывая себя.)</color>
+2 r696#4 [калька; калька]
+ -1 A sacrifice? They're working you to the bone!\nIt's a shame how much some places impose on their workers. | жертву? они тебя до костей загоняют!\nпозор, как некоторые компании эксплуатируют своих работников.
+ E: <color=ｍonologue>(I suppose every industry\nhas its share of problems...)</color>
+ O: <color=ｍonologue>(полагаю, в каждой отрасли\nесть свои проблемы...)</color>
+ N: <color=ｍonologue>(видимо, в каждой отрасли\nсвои проблемы...)</color>
+ W: «I suppose» → не «полагаю»
+ +1 <color=ｍonologue>(She's totally checked out. Not that I blame her.\nI'm not especially interested in this sob story, either.)</color> | <color=ｍonologue>(она совершенно отключилась. не то чтобы я ее виню.\nменя тоже не особо интересует эта слезливая история.)</color>
+3 r696#6 [калька; калька]
+ -1 A sacrifice? They're working you to the bone!\nIt's a shame how much some places impose on their workers. | жертву? они тебя до костей загоняют!\nпозор, как некоторые компании эксплуатируют своих работников.
+ E: <color=ｍonologue>(I suppose every industry\nhas its share of problems...)</color>
+ O: <color=ｍonologue>(полагаю, в каждой отрасли\nесть свои проблемы...)</color>
+ N: <color=ｍonologue>(видимо, в каждой отрасли\nсвои проблемы...)</color>
+ W: «I suppose» → не «полагаю»
+ +1 <color=ｍonologue>(She's totally checked out. Not that I blame her.\nI'm not especially interested in this sob story, either.)</color> | <color=ｍonologue>(она совершенно отключилась. не то чтобы я ее виню.\nменя тоже не особо интересует эта слезливая история.)</color>
+4 r699#4 [калька; калька]
+ -1 <color=ｍonologue>(She's totally checked out. Not that I blame her.\nI'm not especially interested in this sob story, either.)</color> | <color=ｍonologue>(она совершенно отключилась. не то чтобы я ее виню.\nменя тоже не особо интересует эта слезливая история.)</color>
+ E: But you'll persevere in the end.\nI just know it!
+ O: но ты в конце концов добьешься своего.\nя просто знаю это!
+ N: но в конце концов ты добьешься своего.\nя уверена!
+ W: «I just know it!» → не «я просто знаю это!»
+ +1 Oh! You can tell? | о! вы так думаете?
+5 r699#6 [калька; калька]
+ -1 <color=ｍonologue>(She's totally checked out. Not that I blame her.\nI'm not especially interested in this sob story, either.)</color> | <color=ｍonologue>(она совершенно отключилась. не то чтобы я ее виню.\nменя тоже не особо интересует эта слезливая история.)</color>
+ E: But you'll persevere in the end,\nI just know it!
+ O: но ты в конце концов добьешься своего,\nя просто знаю это!
+ N: но в конце концов ты добьешься своего,\nя уверена!
+ W: то же, вариант #6
+ +1 You can tell? | вы так думаете?
+6 r706#4 [калька; калька]
+ -1 Hehehe! | хе-хе-хе!
+ E: <color=ｍonologue>(Hm, I suppose anything goes so long as it's a compliment.\nMaybe I really <font_kind=yakuza_italic>can</font_kind> do this.)</color>
+ O: <color=ｍonologue>(хм, думаю, все сгодится, пока это комплимент.\nможет, я действительно справлюсь.)</color>
+ N: <color=ｍonologue>(хм, похоже, годится всё, лишь бы это был комплимент.\nможет, я действительно справлюсь.)</color>
+ W: «anything goes so long as it's a compliment» → не «все сгодится, пока это комплимент»
+ +1 Sorry to interrupt the fun. You've been\nrequested by another customer, Sumire-san. | извините, что прерываю веселье. вас\nпросит другой клиент, сумирэ-сан.
+7 r706#6 [калька; калька]
+ -1 Hehehe! | хе-хе-хе!
+ E: <color=ｍonologue>(Hm, I suppose anything goes so long as it's a compliment.\nMaybe I really <font_kind=yakuza_italic>can</font_kind> do this.)</color>
+ O: <color=ｍonologue>(хм, думаю, все сгодится, пока это комплимент.\nможет, я действительно справлюсь.)</color>
+ N: <color=ｍonologue>(хм, похоже, годится всё, лишь бы это был комплимент.\nможет, я действительно справлюсь.)</color>
+ W: «anything goes so long as it's a compliment» → не «все сгодится, пока это комплимент»
+ +1 Sorry to interrupt the fun...\nSumire-san? You've been requested by another customer. | извините, что прерываю веселье...\nсумирэ-сан? вас просит другой клиент.
+8 r708#4 [калька; калька]
+ -1 Sorry to interrupt the fun. You've been\nrequested by another customer, Sumire-san. | извините, что прерываю веселье. вас\nпросит другой клиент, сумирэ-сан.
+ E: Ah, apologies.\nYou'll have to excuse me.
+ O: ах, прошу прощения.\nвы должны меня извинить.
+ N: ах, прошу прощения.\nпозвольте мне отойти.
+ W: «you'll have to excuse me» → не «вы должны меня извинить»
+ +1 Well, that's how the professional world is.\nIf you want to climb the ladder, you have to be persistent. | что ж, таков профессиональный мир.\nесли хочешь подняться по карьерной лестнице, нужно быть настойчивым.
+9 r708#6 [калька; калька]
+ -1 Sorry to interrupt the fun...\nSumire-san? You've been requested by another customer. | извините, что прерываю веселье...\nсумирэ-сан? вас просит другой клиент.
+ E: Ah... Apologies.\nYou'll have to excuse me.
+ O: ах... прошу прощения.\nвы должны меня извинить.
+ N: ах... прошу прощения.\nпозвольте мне отойти.
+ W: то же, вариант #6
+ +1 Well, that's just how the professional world is.\nIf you want to climb the ladder, you have to be persistent. | что ж, таков профессиональный мир.\nесли хочешь подняться по карьерной лестнице, нужно быть настойчивым.
+10 r713#4 [смысл; смысл]
+ -1 Huh!? I, ummm... | а!? я, эммм...
+ E: Who's imposing now?
+ O: кто теперь навязывается?
+ N: а кто теперь давит на людей?
+ W: «who's imposing now?» — отсылка к «как компании давят на работников», а не «навязывается»
+ +1 Wait, you mean <font_kind=yakuza_italic>me</font_kind>?\nWhat's wrong with that question!? | погоди, это ты про меня?\nчто не так с этим вопросом!?
+11 r713#6 [смысл; смысл]
+ -1 Huh!? I, umm... | а!? я, эмм...
+ E: Who's imposing now?
+ O: кто теперь навязывается?
+ N: а кто теперь давит на людей?
+ W: «who's imposing now?» — отсылка к «как компании давят на работников», а не «навязывается»
+ +1 Wait, you mean <font_kind=yakuza_italic>me</font_kind>?\nWhat's wrong with that question!? | погоди, это ты про меня?\nчто не так с этим вопросом!?
+12 r714#4 [калька; калька]
+ -1 Who's imposing now? | а кто теперь давит на людей?
+ E: Wait, you mean <font_kind=yakuza_italic>me</font_kind>?\nWhat's wrong with that question!?
+ O: подождите, вы имеете в виду меня?\nчто не так с этим вопросом!?
+ N: погоди, это ты про меня?\nчто не так с этим вопросом!?
+ W: «wait, you mean me?» → не «подождите, вы имеете в виду меня?»
+ +1 Everything's wrong!\nThe poor girl's about to faint from the pressure! | все не так!\nбедная девушка вот-вот упадет в обморок от давления!
+13 r714#6 [калька; калька]
+ -1 Who's imposing now? | а кто теперь давит на людей?
+ E: Wait, you mean <font_kind=yakuza_italic>me</font_kind>?\nWhat's wrong with that question!?
+ O: подождите, вы имеете в виду меня?\nчто не так с этим вопросом!?
+ N: погоди, это ты про меня?\nчто не так с этим вопросом!?
+ W: «wait, you mean me?» → не «подождите, вы имеете в виду меня?»
+ +1 Everything's wrong!\nThe poor girl's about to faint from the pressure! | всё не так!\nбедная девушка вот-вот упадёт в обморок от давления!
+14 r719#4 [калька; калька]
+ -1 Did you fall asleep? | ты уснула?
+ E: Of course I didn't!\nMy mind just... wandered off!
+ O: конечно, нет!\nмои мысли просто... улетели!
+ N: конечно, нет!\nя просто... задумалась!
+ W: «my mind just wandered off» → не «мои мысли просто улетели»
+ +1 Objection. You're simply rephrasing\nthe same conclusion. | возражение. ты просто перефразируешь\nтот же вывод.
+15 r719#6 [калька; калька]
+ -1 Did you fall asleep? | ты уснула?
+ E: Of course I didn't!\nMy mind just... wandered off!
+ O: конечно, нет!\nмои мысли просто... улетели!
+ N: конечно, нет!\nя просто... задумалась!
+ W: «my mind just wandered off» → не «мои мысли просто улетели»
+ +1 Objection. You're simply rephrasing\nthe same conclusion. | возражение. ты просто перефразируешь\nтот же вывод.
+16 r725#4 [грамматика; ты/вы, род, склонение]
+ -1 You'd make a great lawyer, Saori-chan!\nHey, maybe I'll hire you as a consultant! | из тебя вышел бы отличный адвокат, саори-тян!\nэй, может, я найму тебя консультантом!
+ E: I may just take you up on that\nif you're not careful.
+ O: я могу и согласиться,\nесли ты не будешь осторожна.
+ N: смотри, а то ведь\nи соглашусь.
+ W: саори обращается к мужчине — «осторожна» неверно; «если ты не будешь осторожна» — калька
+ +1 Have I mentioned how much I love your tie? | я уже говорила, как мне нравится\nтвой галстук?
+17 r725#6 [грамматика; ты/вы, род, склонение]
+ -1 Saori-chan, you'd make a great lawyer!\nMaybe I'll hire you as a consultant! | саори-тян, из тебя вышел бы отличный адвокат!\nможет, я найму тебя консультантом!
+ E: I may just take you up on that\nif you're not careful.
+ O: я могу и согласиться,\nесли ты не будешь осторожна.
+ N: смотри, а то ведь\nи соглашусь.
+ W: саори обращается к мужчине — «осторожна» неверно; «если ты не будешь осторожна» — калька
+ +1 I <font_kind=yakuza_italic>love</font_kind> your tie. It's so stylish! | мне нравится твой галстук. он такой\nстильный!
+18 r727#4 [грамматика; ты/вы, род, склонение]
+ -1 Have I mentioned how much I love your tie? | я уже говорила, как мне нравится\nтвой галстук?
+ E: What, this old thing? I bought it on a whim\nwhile I was in Italy for business.
+ O: что, эта старая вещь? я купил его спонтанно,\nкогда был в италии по делам.
+ N: этот-то? я купил его по случаю,\nкогда был в италии по делам.
+ W: «эта старая вещь... купил его» — несогласование рода
+ +1 You have great fashion sense. Not many\nJapanese men could pull off that look. | у тебя отличное чувство стиля. немногим\nяпонцам такое к лицу.
+19 r727#6 [грамматика; ты/вы, род, склонение]
+ -1 I <font_kind=yakuza_italic>love</font_kind> your tie. It's so stylish! | мне нравится твой галстук. он такой\nстильный!
+ E: What, this old thing? I bought it on a whim\nwhile I was in Italy for business.
+ O: что, эта старая вещь? я купил его спонтанно,\nкогда был в италии по делам.
+ N: этот-то? я купил его по случаю,\nкогда был в италии по делам.
+ W: «эта старая вещь... купил его» — несогласование рода
+ +1 You have great fashion sense.\nNot many Japanese men could pull off that look. | у тебя отличное чувство стиля.\nнемногим японцам такое к лицу.
+20 r728#4 [калька; калька]
+ -1 What, this old thing? I bought it on a whim\nwhile I was in Italy for business. | этот-то? я купил его по случаю,\nкогда был в италии по делам.
+ E: You have great fashion sense. Not many\nJapanese men could pull off that look.
+ O: у тебя отличное чувство стиля. немногие\nяпонские мужчины могут так выглядеть.
+ N: у тебя отличное чувство стиля. немногим\nяпонцам такое к лицу.
+ W: «not many Japanese men could pull off that look» → не «немногие японские мужчины могут так выглядеть»
+ +1 So true!\nI can't look away! | так и есть!\nне могу оторвать глаз!
+21 r728#6 [калька; калька]
+ -1 What, this old thing? I bought it on a whim\nwhile I was in Italy for business. | этот-то? я купил его по случаю,\nкогда был в италии по делам.
+ E: You have great fashion sense.\nNot many Japanese men could pull off that look.
+ O: у тебя отличное чувство стиля.\nнемногие японские мужчины могут так выглядеть.
+ N: у тебя отличное чувство стиля.\nнемногим японцам такое к лицу.
+ W: то же, вариант #6
+ +1 So true!\nI can't look away! | так и есть!\nне могу оторвать глаз!

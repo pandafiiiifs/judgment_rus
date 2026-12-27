@@ -1,0 +1,323 @@
+## speech_list_judge_main_c01
+1 r187
+ E: C'mon, let's go.
+ R: пошли, пошли.
+2 r188
+ E: (The illustrious Captain Hamura...\nHe's snide as ever.)
+ R: (прославленный капитан хамура... \n он всё такой же ехидный.)
+3 r190
+ E: (Still haven't seen Genda-sensei.\nBetter drop by the office soon.)
+ R: (всё ещё не видел гэнду-сэнсэя. \n надо бы зайти в офис в ближайшее время.)
+4 r191
+ E: (Wait, I still need to\ngo see Genda-sensei.)
+ R: (подожди, мне всё ещё нужно \n увидеться с гэндой-сэнсэем.)
+5 r192#4
+ E: Say Saori-san...\nGot any work lined up for me?
+ R: скажите, саори-сан... \n у вас есть для меня какая-нибудь работа?
+6 r192#6
+ E: Hey, Saori-san...\nGot any work for me?
+ R: эй, саори-сан... \n у вас есть для меня какая-нибудь работа?
+7 r193
+ E4: Nope.
+ E6: No.
+ R: нет.
+8 r194#4
+ E: I know you're looking for work, Yagami-san,\nbut asking you for favors feels strange.
+ R: я знаю, что вы ищете работу, ягами-сан, \n но просить вас об одолжениях как-то странно.
+9 r194#6 [кальк]
+ E: I can't ask you to do work for me, Yagami-san!\nThat would just feel too strange.
+ R: я не могу просить вас делать работу для меня, ягами-сан! \n это было бы слишком странно.
+10 r195#4
+ E: So... What are the chances you've\ngot some work for me, Genda-sensei?
+ R: итак... каковы шансы, что у вас \n есть для меня работа, гэнда-сэнсэй?
+11 r195#6
+ E: So... got any work for me,\nGenda-sensei?
+ R: итак... есть для меня работа, \n гэнда-сэнсэй?
+12 r196#4
+ E: Work, huh?
+ R: работа, да?
+13 r196#6
+ E: Work, huh...
+ R: работа, да...
+14 r197#4
+ E: How long are you gonna keep doing this to yourself,\nYagami? You know how dangerous this city is.
+ R: как долго ты ещё будешь так издеваться над собой, \n ягами? ты же знаешь, насколько опасен этот город.
+15 r197#6
+ E: I don't like it. Is this detective stuff really what you\nwanna be doing? You know it's a dangerous city.
+ R: мне это не нравится. неужели ты действительно хочешь \n заниматься этими детективными делами? ты же знаешь, что это опасный город.
+16 r198#4
+ E: Wouldn't be many cases for me\nif Kamurocho was a safe place.
+ R: у меня не было бы много дел, \n если бы камурочо был безопасным местом.
+17 r198#6
+ E: Wouldn't be many cases for me\nif it wasn't.
+ R: у меня не было бы много дел, \n если бы это было не так.
+18 r199#4
+ E: Uh huh. Cases like collecting\ndebt for the yakuza?
+ R: ага. дела вроде сбора \n долгов для якудза?
+19 r199#6
+ E: Cases like collecting debt\nfor the yakuza?
+ R: дела вроде сбора долгов \n для якудза?
+20 r200#4
+ E: Hey, better that than no\nwork at all, am I right?
+ R: эй, это лучше, чем \n вообще никакой работы, я прав?
+21 r200#6
+ E: Hey, better that than\nno work at all.
+ R: эй, это лучше, чем \n вообще никакой работы.
+22 r201#4
+ E: You call that detective work?\nYou're practically a mercenary.
+ R: ты называешь это детективной работой? \n ты практически наёмник.
+23 r201#6
+ E: That doesn't sound like a private eye...\nMore like a mercenary.
+ R: это не похоже на частного детектива... \n скорее на наёмника.
+24 r202#4
+ E: Fine by me. I was never too hung up\non being a detective anyway.
+ R: меня устраивает. я всё равно никогда особо не зацикливался \n на том, чтобы быть детективом.
+25 r202#6
+ E: I was never too hung up on\nbeing a detective, anyway.
+ R: я всё равно никогда особо не зацикливался \n на том, чтобы быть детективом.
+26 r203#4
+ E: Listen, Yagami.
+ R: послушай, ягами.
+27 r203#6
+ E: ...Hey, Yagami.
+ R: ...эй, ягами.
+28 r204
+ E: Yeah?
+ R: да?
+29 r205
+ E: You ever thought about becoming\na lawyer again?
+ R: ты когда-нибудь думал о том, чтобы снова стать\nадвокатом?
+30 r206
+ E: I haven't.
+ R: нет.
+31 r207
+ E: And why's that?
+ R: и почему же?
+32 r208#4
+ E: Take a good look at me, Genda-sensei.
+ R: взгляни на меня хорошенько, гэнда-сэнсэй.
+33 r208#6
+ E: ...See for yourself.\nLook me in the eyes.
+ R: ...сам посмотри.\nвзгляни мне в глаза.
+34 r209
+ E: Hm?
+ R: хм?
+35 r210#4
+ E: These eyes aren't exactly the best judge of character.\nThink I made that clear three years ago.
+ R: эти глаза не самые лучшие судьи характера.\nдумаю, я ясно дал это понять три года назад.
+36 r210#6
+ E: Eyes like these can't see much.\nCan't tell an innocent man from a murderer.
+ R: такие глаза многого не видят.\nне могут отличить невиновного от убийцы.
+37 r211
+ E: What use am I as a lawyer\nif I can't tell good from bad?
+ R: какая от меня польза как от адвоката,\nесли я не могу отличить добро от зла?
+38 r212#4
+ E: Knock it off, Yagami.\nStop beating yourself up.
+ R: заканчивай, ягами.\nхватит себя корить.
+39 r212#6
+ E: It was three years ago.\nYou can't keep beating yourself up over this.
+ R: это было три года назад.\nты не можешь продолжать винить себя в этом.
+40 r213#4
+ E: What happened to Emi was tragic, yes.\nBut it wasn't your fault.
+ R: то, что случилось с эми, было трагедией, да.\nно это не твоя вина.
+41 r213#6
+ E: It was... a tragedy, but it didn't happen\nbecause of you. Your job was to defend him.
+ R: это была... трагедия, но она произошла\nне из-за тебя. твоя работа заключалась в том, чтобы защищать его.
+42 r214#4
+ E: It doesn't matter whose fault it is.\nI never want to deal with something like that again.
+ R: неважно, чья это вина.\nя больше никогда не хочу иметь дело с чем-то подобным.
+43 r214#6
+ E: It doesn't matter whose fault it is.\nI just... don't want it to happen again.
+ R: неважно, чья это вина.\nя просто... не хочу, чтобы это повторилось.
+44 r216#4
+ E: So... have any work for me?
+ R: итак... есть для меня работа?
+45 r216#6
+ E: ...So no jobs, Genda-sensei?
+ R: ...значит, нет работы, гэнда-сэнсэй?
+46 r217#4
+ E: A guy's gotta stay busy, you know?\nKeeps me distracted from Emi-chan and all that.
+ R: парень должен быть занят, понимаешь?\nэто отвлекает меня от эми-тян и всего такого.
+47 r217#6
+ E: I can't just sit idle and think about the past.\nMakes me start thinking of Emi-chan, and...
+ R: я не могу просто сидеть без дела и думать о прошлом.\nэто заставляет меня думать об эми-тян, и...
+48 r218#4
+ E: It doesn't matter what you've got.\nJust... give me something.
+ R: неважно, что у тебя есть.\nпросто... дай мне что-нибудь.
+49 r218#6
+ E: Look, give me something.\nI don't care what it is.
+ R: слушай, дай мне что-нибудь.\nмне всё равно что.
+50 r219#4
+ E: How about a divorce case?\nI have some evidence that needs collecting.
+ R: как насчёт бракоразводного процесса?\nу меня есть некоторые доказательства, которые нужно собрать.
+51 r219#6
+ E: ...Feel like collecting evidence\nfor a divorce case?
+ R: ...хочешь собрать доказательства\nдля бракоразводного процесса?
+52 r220#4
+ E: It'll be the usual deal. Stake out a love hotel,\nsnap some photos, tail the guy, dig through some trash. You in?
+ R: всё как обычно. устроить засаду у отеля любви,\nсделать несколько снимков, проследить за парнем, покопаться в мусоре. ты в деле?
+53 r220#6
+ E: Usual deal. Stake out a love hotel, snap some photos,\ntail the guy, dig through some trash. You in?
+ R: всё как обычно. устроить засаду у отеля любви, сделать несколько снимков,\nпроследить за парнем, покопаться в мусоре. ты в деле?
+54 r221
+ E: I'm in. A job's a job.
+ R: я в деле. работа есть работа.
+55 r222#4
+ E: I give up.\nI'll send you the details later.
+ R: я сдаюсь.\nя пришлю тебе подробности позже.
+56 r222#6
+ E: I give up. I'll send you the details later.
+ R: я сдаюсь. я пришлю тебе подробности \n позже.
+57 r223#4
+ E: And next time don't bring a gift, you hear?\nDoesn't feel right taking 'em from guys too broke to pay for 'em.
+ R: и в следующий раз не приноси подарок, слышишь?\nнеправильно брать их у парней, которые слишком бедны, чтобы за них платить.
+58 r223#6
+ E: And next time, don't bring a gift, you hear?\nYou're too broke to pay for them.
+ R: и в следующий раз не приноси подарок, слышишь?\nты слишком беден, чтобы за них платить.
+59 r224#4
+ E: Anything you say.
+ R: как скажешь.
+60 r224#6
+ E: All right.
+ R: ладно.
+61 r225
+ E: Genda Law Office.
+ R: юридическая контора гэнды.
+62 r226#4
+ E: Yes. Mhm. ...Okay.
+ R: да. угу. ...хорошо.
+63 r226#6
+ E: Yes. Yes, he's here... Okay.
+ R: да. да, он здесь... хорошо.
+64 r227#4
+ E: Yagami-san.\nThat was Shintani-sensei.
+ R: ягами-сан.\nэто был синтани-сэнсэй.
+65 r227#6
+ E: Yagami-san. That was Shintani-sensei.
+ R: ягами-сан. это был синтани-сэнсэй.
+66 r228
+ E: Hm?
+ R: хм?
+67 r229#4
+ E: Apparently he wants your help\ngathering evidence. For a murder.
+ R: по-видимому, ему нужна твоя помощь\nв сборе улик. по делу об убийстве.
+68 r229#6
+ E: Apparently he wants your help gathering evidence.\nFor a murder.
+ R: по-видимому, ему нужна твоя помощь в сборе улик.\nпо делу об убийстве.
+69 r230#4
+ E: Huh?
+ R: а?
+70 r230#6
+ E: A murder?
+ R: убийство?
+71 r231#4
+ E: Since when are we working a murder case?
+ R: с каких это пор мы занимаемся \n делом об убийстве?
+72 r231#6
+ E: Wait, what? Did I miss us\ntaking a murder case?
+ R: погоди, что? я что, пропустил, как мы\nвзялись за дело об убийстве?
+73 r232#4
+ E: This is the first I've heard of it too.
+ R: я тоже впервые об этом слышу.
+74 r232#6
+ E: No, this is the first\nI've heard of it too.
+ R: нет, я тоже впервые\nоб этом слышу.
+75 r233#4
+ E: Go give Shintani a hand, Yagami. This blows that divorce\nI was gonna send you on out of the water.
+ R: помоги синтани, ягами. это дело поважнее развода,\nкоторым я собирался тебя загрузить.
+76 r233#6
+ E: Yagami... Guess you can forget the divorce case.\nGo give Shintani a hand.
+ R: ягами... полагаю, ты можешь забыть о бракоразводном процессе.\nпомоги синтани.
+77 r234#4
+ E: Been years since we had a murder case.
+ R: прошли годы с тех пор, как \n у нас было дело об убийстве.
+78 r234#6
+ E: Been three years since we had\na murder case.
+ R: прошло три года с тех пор, как у нас было\nдело об убийстве.
+79 r235#4
+ E: Shintani-sensei says he's waiting for you at Tender,\nthat bar on Taihei Boulevard.
+ R: синтани-сэнсэй говорит, что ждёт тебя в "тендере",\nв том баре на тайхэй-бульваре.
+80 r235#6 [кальк]
+ E: Shintani-sensei says he's waiting at the bar\non Taihei Boulevard. You know where it is?
+ R: синтани-сэнсэй говорит, что ждёт тебя в баре\nна тайхэй-бульваре. ты знаешь, где это?
+81 r236#4
+ E: Tender? I'm there all the time.
+ R: "тендер"? я там постоянно бываю.
+82 r236#6
+ E: The bar on Taihei...? Tender?
+ R: бар на тайхэй...? "тендер"?
+83 r237#4
+ E: Just making sure.
+ R: просто удостоверяюсь.
+84 r237#6
+ E: That's the one. "Bar Tender."
+ R: это оно. "бар тендер".
+85 r238#4
+ E: It's called Tender.\nGot my first job here 20 years back.
+ R: он называется "тендер".\nя устроился сюда на первую работу 20 лет назад.
+86 r238#6
+ E: Bar Tender. Twenty years ago, this is where\nI got my first job in Kamurocho.
+ R: бар "тендер". двадцать лет назад именно здесь\nя получил свою первую работу в камурочо.
+87 r239#4
+ E: Masuda-san never changes.\nRunning a bar must keep you young.
+ R: масуда-сан совсем не меняется.\nуправление баром, должно быть, молодит.
+88 r239#6
+ E: Masuda still looks the same as always.\nGuess running a bar keeps you young.
+ R: масуда выглядит так же, как и всегда.\nнаверное, управление баром молодит.
+89 r240#4
+ E: Hey, Tak.\nShintani-sensei's in the back.
+ R: эй, так.\nсинтани-сенсей там, сзади.
+90 r240#6
+ E: Hey, Tak. Shintani-sensei's in the back.
+ R: эй, так. синтани-сенсей там, сзади.
+91 r241
+ E: Great. We've got some business to talk.
+ R: отлично. нам нужно кое-что обсудить.
+92 r242
+ E: Surprised to see me?
+ R: удивлён, что видишь меня?
+93 r243#4
+ E: I'd be more surprised if I didn't.
+ R: я бы больше удивился, если бы \n не увидел.
+94 r243#6
+ E: I'd be more surprised if\nyou were gone, Mari.
+ R: я бы больше удивился,\nесли бы тебя не было, мари.
+95 r244#4
+ E: Who's that, Tak?\nA detective buddy?
+ R: кто это, так?\nтвой приятель-детектив?
+96 r244#6
+ E: Who's that, Tak? A detective buddy?
+ R: кто это, так? твой приятель-детектив?
+97 r245#4
+ E: Not exactly, Mari.\nThis one's a client.
+ R: не совсем, мари.\nэто клиент.
+98 r245#6
+ E: Not exactly. He's a client.
+ R: не совсем. это клиент.
+99 r246#4
+ E: Won't be your client for long if you\ndon't show up on time. You're late.
+ R: он недолго будет твоим клиентом, если ты\nне будешь приходить вовремя. ты опоздал.
+100 r246#6 [кальк]
+ E: If you're gonna be working for me,\nyou gotta be on time. You're late.
+ R: если ты собираешься работать на меня,\nто должен приходить вовремя. ты опоздал.
+101 r247#4
+ E: Come on, you called me here totally\nout of the blue. Chill out, maybe.
+ R: слушай, ты вызвал меня сюда совершенно\nвнезапно. может, остынешь?
+102 r247#6
+ E: You called me here totally out of the blue.\nSenpai or not, you don't get to complain.
+ R: ты вызвал меня сюда совершенно внезапно.\nсэмпай ты или нет, тебе не положено жаловаться.
+103 r248
+ E: Oh, and I'm getting a drink.
+ R: о, и я возьму себе выпить.
+104 r249
+ E: And I'm paying?
+ R: и платить буду я?
+105 r250#4
+ E: Let's call it a business expense.
+ R: назовём это деловыми расходами.
+106 r250#6
+ E: Tell Genda it's a business expense.
+ R: скажи гэнде, что это деловые расходы.
+107 r251#4
+ E: Here's a familiar face.\nKyohei Hamura from the Matsugane Family.
+ R: а вот и знакомое лицо.\nкёхэй хамура из семьи мацуганэ.

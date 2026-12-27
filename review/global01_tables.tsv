@@ -1,0 +1,56 @@
+﻿file	strings	looks_player_facing	status	cells_in_build	reason_or_scope
+en/talk_talker.bin	490	272	не тронута	0	имена говорящих: в переведённых таблицах имена людей оставлены английскими (pause_message), вероятно, табличка имени выводится неизменённым шрифтом — сначала проверить в игре
+en/controller_guide.bin	386	294	переведена в build-global01	386	столбцы: message, #2, #6; технические поля и тестовые строки не тронуты
+en/drone_parts.bin	338	337	не тронута	0	338 названий и описаний деталей — отложено на следующую партию (объём)
+en/minigame_mahjong_string_npc.bin	286	270	не тронута	0	283 реплики соперников в маджонге — отложено на следующую партию (объём)
+en/complete_checklist.bin	235	171	не тронута	0	имена бойцов Virtua Fighter и названия игр — собственные имена, оставлены
+en/scene_scenario_explanation.bin	234	229	не тронута	0	пересказы глав и дел (13,8 тыс. знаков прозы) — следующая партия
+en/qsearch_result.bin	231	109	не тронута	0	лента соцсети с @никами (регистр ников важен) — отложено, нужна отдельная вычитка
+en/verification_survey_3d.bin	226	140	не тронута	0	153 названия точек осмотра — отложено на следующую партию (объём)
+en/input_action.bin	193	117	переведена в build-global01	182	столбцы: name; технические поля и тестовые строки не тронуты
+en/trophy.bin	188	94	переведена в build-global01	94	столбцы: title, detail; технические поля и тестовые строки не тронуты
+en/minigame_shogi_shogi.bin	168	95	не тронута	0	тексты сёги и пути к файлам в одной таблице; текст дублирует shogi_menu — отложено
+en/minigame_shogi_menu.bin	164	126	не тронута	0	имена реальных профессионалов сёги и тексты — отложено вместе с shogi_shogi
+en/help.bin	153	115	переведена в build-global01	153	столбцы: title; технические поля и тестовые строки не тронуты
+en/asset_asset_name_judge.bin	142	75	не тронута	0	139 названий предметов-оружия — отложено на следующую партию (объём)
+en/talk_popup_popup.bin	123	120	переведена в build-global01	123	столбцы: talk1, talk2, talk3, talk4; технические поля и тестовые строки не тронуты
+en/talk_category_title.bin	112	106	переведена в build-global01	109	столбцы: msg_title; технические поля и тестовые строки не тронуты
+en/character_friend_list.bin	108	104	не тронута	0	имена и описания знакомых в одной таблице; имена — тот же вопрос шрифта, что у talk_talker
+en/title_movie.bin	101	79	переведена в build-global01	101	столбцы: title; технические поля и тестовые строки не тронуты
+en/minigame_hanafuda_string_hanafuda.bin	98	53	не тронута	0	имена соперников и интерфейс ханафуды вперемешку — отложено (нужна разметка полей)
+en/pause_crowdfunding.bin	84	56	не тронута	0	тексты краудфандинга (10,3 тыс. знаков прозы) — следующая партия
+en/side_case_side_case_request.bin	81	71	переведена в build-global01	56	столбцы: title, detail, condition_message, condition_message2, condition_message3; технические поля и тестовые строки не тронуты
+en/input_game_state.bin	72	24	переведена в build-global01	36	столбцы: name; технические поля и тестовые строки не тронуты
+en/minigame_oichokabu_string_oichokabu.bin	72	58	переведена в build-global01	72	столбцы: text; технические поля и тестовые строки не тронуты
+en/map_icon.bin	71	36	переведена в build-global01	71	столбцы: name; технические поля и тестовые строки не тронуты
+en/save_data_detail.bin	66	16	переведена в build-global01	11	столбцы: text_for_en; технические поля и тестовые строки не тронуты
+en/reward_delivery_box.bin	62	62	переведена в build-global01	62	столбцы: message; технические поля и тестовые строки не тронуты
+en/minigame_mahjong_string_yaku.bin	58	51	переведена в build-global01	58	столбцы: text; технические поля и тестовые строки не тронуты
+en/minigame_batting_center_course.bin	54	42	не тронута	0	описания курсов бэттинг-центра — следующая партия
+en/continue_info_tips_condition.bin	52	25	переведена в build-global01	52	столбцы: #1, #2; технические поля и тестовые строки не тронуты
+en/minigame_cabaret_island_coordinate_dress.bin	52	46	не тронута	0	названия и описания платьев — отложено (объём, мода)
+en/drone_message.bin	51	42	переведена в build-global01	49	столбцы: text; технические поля и тестовые строки не тронуты
+en/talk_question_text.bin	51	51	переведена в build-global01	51	столбцы: message; технические поля и тестовые строки не тронуты
+en/minigame_cabaret_island_coordinate_hair_style.bin	46	38	не тронута	0	причёски — отложено вместе с другими нарядами
+en/verification_survey.bin	42	35	не тронута	0	тестовые строки вперемешку с точками осмотра — отложено вместе с verification_survey_3d
+en/minigame_sugoroku_sugoroku_random_slot_item.bin	40	40	переведена в build-global01	40	столбцы: message; технические поля и тестовые строки не тронуты
+en/talk_system_msg.bin	40	30	переведена в build-global01	39	столбцы: msg_system; технические поля и тестовые строки не тронуты
+en/qsearch_search.bin	38	18	не тронута	0	поисковые запросы, вероятно, сравниваются с вводом — техническое поле
+en/pause_message_person.bin	34	27	не тронута	0	имена контактов телефона: в переведённой pause_message имена оставлены английскими
+en/minigame_photo_shooting_mission_mission_data.bin	30	30	переведена в build-global01	28	столбцы: mission_title, mission_subtitle; технические поля и тестовые строки не тронуты
+en/tips.bin	29	29	переведена в build-global01	29	столбцы: short_caption; технические поля и тестовые строки не тронуты
+en/pause_complete_profile.bin	27	13	переведена в build-global01	20	столбцы: name; технические поля и тестовые строки не тронуты
+en/minigame_chase_mission.bin	26	10	не тронута	0	только имена целей погони — вопрос шрифта для имён
+en/minigame_stalking_mission.bin	26	12	не тронута	0	только имена целей слежки — вопрос шрифта для имён
+en/message_dialog.bin	25	21	переведена в build-global01	25	столбцы: name; технические поля и тестовые строки не тронуты
+en/minigame_cabaret_island_coordinate_makeup_category.bin	24	18	переведена в build-global01	24	столбцы: name, explanation, color_explanation; технические поля и тестовые строки не тронуты
+en/minigame_cabaret_island_coordinate_accessory_category.bin	21	12	переведена в build-global01	21	столбцы: name, explanation, color_explanation; технические поля и тестовые строки не тронуты
+en/minigame_sugoroku_sugoroku_event_rule.bin	21	21	переведена в build-global01	21	столбцы: mission_message; технические поля и тестовые строки не тронуты
+en/pause_license.bin	21	17	не тронута	0	лицензионные тексты и названия библиотек — юридический текст, оставлен на английском
+en/drone_course.bin	20	18	переведена в build-global01	20	столбцы: text, tips; технические поля и тестовые строки не тронуты
+en/position_stage_warp.bin	20	18	переведена в build-global01	20	столбцы: name; технические поля и тестовые строки не тронуты
+en/minigame_mahjong_string_common.bin	16	10	переведена в build-global01	16	столбцы: text; технические поля и тестовые строки не тронуты
+en/title_movie_chapter.bin	13	13	переведена в build-global01	13	столбцы: name; технические поля и тестовые строки не тронуты
+en/minigame_cabaret_island_coordinate_accessory_bracelet.bin	12	11	не тронута	0	аксессуары — отложено вместе с другими нарядами
+en/pause_others.bin	12	12	переведена в build-global01	4	столбцы: name, explanation; технические поля и тестовые строки не тронуты
+en/minigame_cabaret_island_coordinate_accessory_glasses.bin	10	10	не тронута	0	аксессуары — отложено вместе с другими нарядами

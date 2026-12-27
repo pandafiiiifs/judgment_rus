@@ -1,0 +1,335 @@
+## speech_list_judge_main_c08
+1 r316#6
+ E: See, he's the guy with the flashy jacket.\nConstantly wearing sunglasses. Sound familiar?
+ R: смотрите, это парень в яркой куртке. \nпостоянно носит солнцезащитные очки. знакомо?
+2 r317#4
+ E: Oh, him!
+ R: о, он!
+3 r317#6
+ E: Oh, that guy!
+ R: о, этот парень!
+4 r318#4
+ E: There you go.\nI knew you'd know him.
+ R: вот видите. \nя знал, что вы его знаете.
+5 r318#6
+ E: Yeah, there you go.\nI knew you'd know him.
+ R: ага, вот видите. \nя знал, что вы его знаете.
+6 r319
+ E: Any idea where he is?
+ R: есть идеи, где он?
+7 r320
+ E: Actually, he was in the club\njust a second ago.
+ R: вообще-то, он был в клубе \nвсего секунду назад.
+8 r321
+ E4: A customer was giving us some trouble, though...\nSo he saw them out personally.
+ E6: A customer was giving us some trouble, though...\nso he saw them out personally.
+ R: один клиент доставлял нам неприятности... \nпоэтому он лично проводил его.
+9 r322#4
+ E: I'm guessin' they didn't go out for drinks.
+ R: полагаю, они не пошли выпить.
+10 r322#6
+ E: Ya don't say. Well, guessin' they didn't\ngo out for drinks.
+ R: ну да, конечно. полагаю, они не пошли \nвыпить.
+11 r323
+ E: Where did Tashiro take him?
+ R: куда таширо его повёл?
+12 r324#4
+ E: Probably toward Tenkaichi Street. He said there's\na back alley nobody ever goes in there.
+ R: наверное, в сторону улицы тенкайчи. он сказал, что там есть \nглухой переулок, куда никто не ходит.
+13 r324#6
+ E: Probably toward Tenkaichi Street. From what he was saying,\nthere's a back alley with a bad rep there.
+ R: наверное, в сторону улицы тенкайчи. судя по его словам, \nтам есть переулок с дурной славой.
+14 r325#4
+ E: Smart. If you're gonna beat the crap outta someone,\nbetter to do it where nobody's gonna find you.
+ R: умно. если хочешь избить кого-то, \nлучше делать это там, где тебя никто не найдёт.
+15 r325#6
+ E: Sounds like he knew what he was doin'. If you're beating\nsomeone down, do it where you won't be found.
+ R: похоже, он знал, что делает. если избиваешь \nкого-то, делай это там, где тебя не найдут.
+16 r326#4
+ E: Sometimes I think you kinda\nmiss doing that shit.
+ R: иногда мне кажется, что ты \nскучаешь по этому дерьму.
+17 r326#6
+ E: Talking from experience?
+ R: говоришь по своему опыту?
+18 r327#4 [кальк]
+ E: ...Anyway, let's get movin'.
+ R: ...в любом случае, пойдём.
+19 r327#6 [кальк]
+ E: ...Anyway, let's get movin', Tak.
+ R: ...в любом случае, пойдём, так.
+20 r328
+ E: Right. Thanks, pal.
+ R: хорошо. спасибо, приятель.
+21 r329
+ E: O-Of course...
+ R: к-конечно...
+22 r330#4
+ E: Listen, you old fuck. Didn't you see the sign?\nYou can look but not touch!
+ R: слушай, старый хрен. ты что, знака не видел? \nможно смотреть, но трогать нельзя!
+23 r330#6
+ E: Listen, you old fuck. Didn't you see the sign?\nHands off the merchandise!
+ R: слушай, старый хрен. ты что, знака не видел? \nруки прочь от товара!
+24 r331#4
+ E: Please, I never touched anyone!
+ R: пожалуйста, я никого не трогал!
+25 r331#6
+ E: No, please, I never touched anyone!
+ R: нет, пожалуйста, я никого не трогал!
+26 r332#4
+ E: Huh? Bullshit you didn't!\nThe girls know all about your pervy ass!
+ R: а? врёшь! \nдевочки всё знают о твоей извращённой заднице!
+27 r332#6
+ E: What!? Bullshit you didn't!\nThe girls won't shut up about your pervy ass!
+ R: что!? врёшь! \nдевочки без умолку трещат о твоей извращённой заднице!
+28 r333#4
+ E: There he is!\nTashiro-kun!
+ R: вот он! \nташиро-кун!
+29 r333#6
+ E: There he is! Tashiro-kun!
+ R: вот он! таширо-кун!
+30 r334#4
+ E: You, uh... weren't kidding about how he dresses.\nI'm actually kinda impressed.
+ R: ты, э-э... не шутил насчёт того, как он одевается. \nя, честно говоря, впечатлён.
+31 r334#6
+ E: Whoa... You weren't kidding about how he dresses.\nI'm kinda impressed.
+ R: ого... ты не шутил насчёт того, как он одевается. \nя впечатлён.
+32 r335
+ E: Huh!?
+ R: а!?
+33 r336
+ E: Wait, you're... Yagami!
+ R: подожди, ты... ягами!
+34 r337#4
+ E: Congrats, you recognized the guy\nyour whole family's after.
+ R: поздравляю, ты узнал парня, \nкоторого ищет вся твоя семья.
+35 r337#6
+ E: Niceee, you recognized\nyour family's biggest threat.
+ R: отлично, ты узнал \nглавную угрозу для твоей семьи.
+36 r338#4
+ E: Shut it, asshole!
+ R: заткнись, мудак!
+37 r338#6
+ E: Shut up!
+ R: заткнись!
+38 r339
+ E4: Um, I'm just gonna...!
+ E6: Um, I'm just going to...!
+ R: эм, я просто...!
+39 r340#4
+ E: Hey! Get the hell back here!
+ R: эй! вернись сюда, чёрт возьми!
+40 r340#6
+ E: Hey! Get back here!
+ R: эй! вернись сюда!
+41 r341
+ E: Dammit, he got away 'cause of you!
+ R: чёрт, он сбежал из-за тебя!
+42 r342#4
+ E: Lemme guess, you made that up to try n' squeeze\ncash outta the poor bastard?
+ R: дай угадаю, ты всё это выдумал, чтобы \nвыжать деньги из бедняги?
+43 r342#6
+ E: I'm guessin' you made up that whole story,\njust to squeeze cash outta that poor bastard?
+ R: полагаю, ты выдумал всю эту историю, \nчтобы выжать деньги из бедняги?
+44 r343
+ E: Guy like that wouldn't cop a feel\neven if your girl wanted him to.
+ R: такой парень не стал бы лапать, \nдаже если бы твоя девушка сама захотела.
+45 r344
+ E4: Huh? The fuck do you know!?
+ E6: Huh? The hell do you know!?
+ R: а? какого чёрта ты знаешь!?
+46 r345#4
+ E: Hm, sounds like you were\nright on the money.
+ R: хм, похоже, ты был \nабсолютно прав.
+47 r345#6 [смесь]
+ E: Huh. Sounds pretty defensive.\nMust've guessed right.
+ R: хм, звучит как-то оборонительнo. \nдолжно быть, угадал.
+48 r346
+ E: 'Course. That's how shit goes around here.\nIt's only fair that we take his clothes, yeah?
+ R: конечно. так всё и происходит здесь. \nсправедливо, что мы заберём его одежду, да?
+49 r347#4
+ E: Whaddya mean?\nThe hell're you talking about?
+ R: что ты имеешь в виду? \nо чём ты, чёрт возьми, говоришь?
+50 r347#6
+ E: My clothes?\nThe hell're you talking about?
+ R: мою одежду? \nо чём ты, чёрт возьми, говоришь?
+51 r348
+ E: We'll give them back as soon as we're done.\nWon't be long, promise.
+ R: мы вернём её, как только закончим. \nнедолго, обещаю.
+52 r349#4
+ E: Fuck off!\nYou got any idea how much these threads cost!?
+ R: отвали! \nты хоть представляешь, сколько стоит эта одежда!?
+53 r349#6
+ E: Fuck off!\nYou got any idea how much these cost!?
+ R: отвали! \nты хоть представляешь, сколько это стоит!?
+54 r350#4
+ E: Not a one. But you know how dangerous Kamurocho is.\nShoulda expected somebody'd wanna jump you.
+ R: ни малейшего понятия. но ты же знаешь, как опасен камурочо. \nнадо было ожидать, что кто-нибудь захочет тебя ограбить.
+55 r350#6 * [кальк]
+ E: No clue. But if you're gonna wear that shit in a city\nlike this? Someone's gonna jump you eventually.
+ R: без понятия. но если ты собираешься носить такое дерьмо в таком городе,\nкак этот? рано или поздно кто-нибудь на тебя нападёт.
+56 r351#4
+ E: We won't have to hurt you if you just hand them over.\nEverything'll stay nice and clean, too.
+ R: нам не придётся причинять тебе боль, если ты просто отдашь её. \nвсё останется чистым и мирным.
+57 r351#6
+ E: Just hand them over, and we can keep everything\nnice, clean, and nonviolent.
+ R: просто отдай её, и мы сможем всё решить \nмирно и без насилия.
+58 r352#4
+ E: It's a win-win. So?\nAre you stripping or not?
+ R: выгодное предложение для всех. итак? \nты раздеваешься или нет?
+59 r352#6
+ E: It's a win-win.\nSo, are you stripping or no?
+ R: выгодное предложение для всех. \nитак, ты раздеваешься или нет?
+60 r353#4
+ E: What kinda question is that, pretty boy!?\nIf you want my clothes, you're gonna have to rip 'em off!
+ R: что за вопрос, красавчик!? \nесли хочешь мою одежду, придётся её с меня снять!
+61 r353#6
+ E: What kinda question is that!?\nIf you want my clothes, you're gonna have to <font_kind=yakuza_italic>take</font_kind> 'em!
+ R: что за вопрос!? \nесли хочешь мою одежду, придётся её снять!
+62 r354#4
+ E: Okay, let's just get this over with, Tak.
+ R: ладно, давай просто покончим с этим, \n так.
+63 r354#6
+ E: Well, let's get this\nover with, Tak.
+ R: ну, давай покончим \nс этим, так.
+64 r355#4
+ E: Yup, don't want anyone walking in on this.
+ R: ага, не хватало ещё, чтобы кто-то \n на это наткнулся.
+65 r355#6
+ E: Yup. Don't want anyone\nwalking in on this.
+ R: ага. не хватало ещё, чтобы кто-то\nна это наткнулся.
+66 r356#4
+ E: Shit, this guy's fuckin' loaded.\nHis wallet's bursting at the goddamn seams.
+ R: чёрт, у этого парня куча бабла.\nкошелёк трещит по швам, блин.
+67 r356#6
+ E: Whoa, this guy's fuckin' loaded.\nCheck out his wallet! Bursting at the goddamn seams.
+ R: ничего себе, у этого парня куча бабла.\nглянь на его кошелёк! трещит по швам, блин.
+68 r357#4
+ E: Don't take his money.\nWe're not thieves.
+ R: не бери его деньги.\nмы не воры.
+69 r357#6
+ E: Hands off.\nThis wasn't supposed to be a shakedown.
+ R: руки прочь.\nмы не собирались его обчищать.
+70 r358#4
+ E: Yeah, yeah. I know...\nWait, don't clothes count as stealing?
+ R: ага, ага, знаю...\nпогоди, а одежда разве не считается кражей?
+71 r358#6
+ E: Yeah, yeah. I know...\nWait. Aren't we're stealing his clothes?
+ R: ага, ага, знаю...\nпогоди. мы же крадём его одежду?
+72 r359#4
+ E: Like I said earlier,\nwe're just borrowing them for a bit.
+ R: как я уже говорил,\nмы её просто ненадолго одолжим.
+73 r359#6
+ E: We're just borrowing them\nfor a bit, right?
+ R: мы её просто ненадолго\nодолжим, так?
+74 r360#4
+ E: If you say so.\nYou're the lawyer.
+ R: если ты так говоришь.\nты же юрист.
+75 r360#6
+ E: If you say so. You're the lawyer.
+ R: если ты так говоришь. ты же \n юрист.
+76 r361#4
+ E: Man, they fit even better than I was expecting.\nYou look good, Tak.
+ R: блин, они сидят даже лучше, чем я ожидал.\nвыглядишь отлично, так.
+77 r361#6
+ E: Man, they fit better than I was expecting.\nIt suits you, Tak!
+ R: блин, они сидят даже лучше, чем я ожидал.\nтебе идёт, так!
+78 r362#4
+ E: That's the last thing I wanna hear.
+ R: мне совсем не хотелось бы это \n слышать.
+79 r362#6
+ E: That's not a compliment.
+ R: это не комплимент.
+80 r363#4
+ E: Anyway. You better get to the Matsugane office\nand plant those bugs before our friend wakes up.
+ R: ладно. тебе лучше добраться до офиса мацуганэ\nи установить жучки, пока наш друг не очнулся.
+81 r363#6
+ E: Anyway. You better get to the Matsugane office.\nPlant those bugs before our friend wakes up.
+ R: ладно. тебе лучше добраться до офиса мацуганэ.\nустанови жучки, пока наш друг не очнулся.
+82 r364#4
+ E: Speaking of, Kaito-san.\nThink you can take care of him?
+ R: кстати, кайто-сан.\nдумаешь, сможешь с ним разобраться?
+83 r364#6
+ E: Oh, Kaito-san.\nThink you can handle Tashiro-kun?
+ R: кстати, кайто-сан.\nдумаешь, справишься с тасиро-куном?
+84 r365#4
+ E: Huh? Whaddya mean?
+ R: а? что ты имеешь в виду?
+85 r365#6
+ E: Huh? "Handle" how?
+ R: а? что значит "справишься"?
+86 r366#4
+ E: We can't leave the guy naked\noutside at this time of year.
+ R: мы не можем оставить парня голым\nна улице в это время года.
+87 r366#6
+ E: We can't leave the guy naked outside\nat this time of year.
+ R: мы не можем оставить парня голым на улице\nв это время года.
+88 r367
+ E4: Heh, always a big softie.
+ E6: Heh, you always were a big softie.
+ R: хех, вечно ты такой жалостливый.
+89 r368#4
+ E: Sure, I'll handle him. Can't go with you,\nanyway. Not lookin' like regular old Kaito.
+ R: конечно, я с ним разберусь. всё равно не могу с тобой пойти,\nя же не похож на обычного кайто.
+90 r368#6
+ E: Sure, I'll take care of it. Not like I can come along\nanyway... No disguise for me.
+ R: конечно, я позабочусь об этом. не могу же я с тобой пойти,\nвсё равно... нет у меня маскировки.
+91 r369
+ E: Thanks.
+ R: спасибо.
+92 r370#4
+ E: Tak... Don't mess this up.
+ R: так... не облажайся.
+93 r370#6
+ E: Tak... Don't mess this up, okay?
+ R: так... не облажайся, ладно?
+94 r371#4
+ E: I won't.
+ R: не облажаюсь.
+95 r371#6
+ E: I'll be fine.
+ R: всё будет хорошо.
+96 r372
+ E: Hello?
+ R: алло?
+97 r373#4
+ E: Whoa, what in the absolute fuck is this!?
+ R: ого, какого чёрта это такое!?
+98 r373#6
+ E: Whoa, what the absolute fuck is <font_kind=yakuza_italic>that</font_kind>!?\nPffhahahaha!
+ R: ого, какого чёрта это такое!?\nпффхахаха!
+99 r374#4
+ E: Oh spare me.\nThey're not my clothes.
+ R: пощади меня.\nэто не моя одежда.
+100 r374#6
+ E: Oh, shut up.\nThese are Tashiro-kun's clothes.
+ R: заткнись.\nэто одежда тасиро-куна.
+101 r375#4
+ E: Okay, okay. I'm okay.\nSee you out front of the Matsugane office.
+ R: ладно, ладно. я в порядке.\nувидимся перед офисом мацуганэ.
+102 r375#6
+ E: ...Okay. See you out front\nof the Matsugane office.
+ R: ...ладно. увидимся перед\nофисом мацуганэ.
+103 r376#4
+ E: All right.\nI'll be right over.
+ R: хорошо.\nскоро буду.
+104 r376#6
+ E: Works for me. See you soon.
+ R: договорились. скоро увидимся.
+105 r377#4
+ E: Sorry for the wait, Sugiura.
+ R: извини, что заставил ждать, сугиура.
+106 r377#6
+ E: Sugiura. Sorry for the wait.
+ R: сугиура. извини, что заставил ждать.
+107 r379
+ E: Hey. Sugiura?
+ R: эй. сугиура?
+108 r380#4
+ E: Sorry, I think you have the wrong guy.
+ R: извините, кажется, вы меня с кем-то \n путаете.
+109 r380#6
+ E: Sorry, do I know you?
+ R: извините, мы знакомы?
+110 r381#4
+ E: Pffft! God, I just can't help it!
+ R: пффт! боже, я не могу сдержаться!

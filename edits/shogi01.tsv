@@ -1,0 +1,296 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_watanabe:item_name	Zenji Watanabe [Shogi King]	Zenji Watanabe [Shogi King]	дзэндзи ватанабэ [король сёги]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_tsurugami:item_name	Hiroshi Tsurugami [10th Dan]	Hiroshi Tsurugami [10th Dan]	хироси цуругами [10 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_izumi:item_name	Yasumitsu Izumi [9th Dan]	Yasumitsu Izumi [9th Dan]	ясумицу идзуми [9 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_iwama:item_name	Toshiyuki Iwama [8th Dan]	Toshiyuki Iwama [8th Dan]	тосиюки ивама [8 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_kubota:item_name	Manabu Kubota [7th Dan]	Manabu Kubota [7th Dan]	манабу кубота [7 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_murakami:item_name	Toshiaki Murakami [6th Dan]	Toshiaki Murakami [6th Dan]	тосиаки мураками [6 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_ogata:item_name	Daichi Ogata [5th Dan]	Daichi Ogata [5th Dan]	дайти огата [5 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_iguchi:item_name	Tatsuya Iguchi [4th Dan]	Tatsuya Iguchi [4th Dan]	тацуя игути [4 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_shiomura:item_name	Takahiko Shiomura [3rd Dan]	Takahiko Shiomura [3rd Dan]	такахико сиомура [3 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_kawakami:item_name	Akira Kawakami [2nd Dan]	Akira Kawakami [2nd Dan]	акира каваками [2 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_koto:item_name	Kazuki Koto [1st Dan]	Kazuki Koto [1st Dan]	кадзуки кото [1 дан]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_koshimizu:item_name	Daisuke Koshimizu [1st Kyu]	Daisuke Koshimizu [1st Kyu]	дайсукэ косимидзу [1 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_yano:item_name	Satoshi Yano [1st Kyu]	Satoshi Yano [1st Kyu]	сатоси яно [1 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_tsuzi:item_name	Hiroyuki Tsuji [2nd Kyu]	Hiroyuki Tsuji [2nd Kyu]	хироюки цудзи [2 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_someya:item_name	Kenta Someya [2nd Kyu]	Kenta Someya [2nd Kyu]	кэнта сомэя [2 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_inada:item_name	Kouichi Inada [3rd Kyu]	Kouichi Inada [3rd Kyu]	коити инада [3 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_kai:item_name	Akira Kai [3rd Kyu]	Akira Kai [3rd Kyu]	акира кай [3 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_kikuchi:item_name	Osamu Kikuchi [4th Kyu]	Osamu Kikuchi [4th Kyu]	осаму кикути [4 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_bando:item_name	Bungo Bando [4th Kyu]	Bungo Bando [4th Kyu]	бунго бандо [4 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_kobayashi:item_name	Nobuyuki Kobayashi [5th Kyu]	Nobuyuki Kobayashi [5th Kyu]	нобуюки кобаяси [5 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_hanatani:item_name	Suguru Hanatani [5th Kyu]	Suguru Hanatani [5th Kyu]	сугуру ханатани [5 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_kato:item_name	Kenji Kato [6th Kyu]	Kenji Kato [6th Kyu]	кэндзи като [6 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_utsunomiya:item_name	Shinryu Utsunomiya [6th Kyu]	Shinryu Utsunomiya [6th Kyu]	синрю уцуномия [6 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_yoshida:item_name	Tadahisa Yoshida [7th Kyu]	Tadahisa Yoshida [7th Kyu]	тадахиса ёсида [7 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_onishi:item_name	Yasuaki Onishi [7th Kyu]	Yasuaki Onishi [7th Kyu]	ясуаки ониси [7 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_hayashi:item_name	Takeshi Hayashi [8th Kyu]	Takeshi Hayashi [8th Kyu]	такэси хаяси [8 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_hyodo:item_name	Torahiko Hyodo [8th Kyu]	Torahiko Hyodo [8th Kyu]	торахико хёдо [8 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_yuuki:item_name	Teruichi Yuki [9th Kyu]	Teruichi Yuki [9th Kyu]	тэруити юки [9 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_inoue:item_name	Michio Inoue [9th Kyu]	Michio Inoue [9th Kyu]	митио иноуэ [9 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_saito:item_name	Yoshikazu Saito [10th Kyu]	Yoshikazu Saito [10th Kyu]	ёсиказу сайто [10 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	taikyoku:menu_table/judge_vs_name_kawaguchi:item_name	Seichou Kawaguchi [10th Kyu]	Seichou Kawaguchi [10th Kyu]	сэйтё кавагути [10 кю]	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/furigoma_info:text	Toss pieces to determine who goes first.	Toss pieces to determine who goes first.	подбросьте фигуры, чтобы определить первого игрока.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/furigoma_info_decide:text	Press <symbol=button_decide> to stop the pieces.	Press <symbol=button_decide> to stop the pieces.	нажмите <symbol=button_decide>, чтобы остановить фигуры.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/furigoma_more_ho_own_first_move:text	There are more <color=yellow>pawns</color>. You go <color=red>first</color>.	There are more <color=yellow>pawns</color>. You go <color=red>first</color>.	<color=yellow>пешек</color> больше. вы ходите <color=red>первым</color>.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/furigoma_more_tokin_other_first_move:text	There are more <color=yellow>promoted pawns</color>. Your opponent goes <color=blue>first</color>.	There are more <color=yellow>promoted pawns</color>. Your opponent goes <color=blue>first</color>.	<color=yellow>перевёрнутых пешек</color> больше. соперник ходит <color=blue>первым</color>.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/own_first_move:text	You go <color=red>first</color>.	You go <color=red>first</color>.	вы ходите <color=red>первым</color>.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/own_moving_second:text	Opponent goes <color=blue>first</color>.	Opponent goes <color=blue>first</color>.	соперник ходит <color=blue>первым</color>.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/waiting_for_turn:text	Wait until the turn order is decided.	Wait until the turn order is decided.	дождитесь определения очерёдности ходов.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/ari:text	On	On	вкл.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/nashi:text	Off	Off	выкл.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_10kyu:text	10th Kyu	10th Kyu	10 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_9kyu:text	9th Kyu	9th Kyu	9 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_8kyu:text	8th Kyu	8th Kyu	8 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_7kyu:text	7th Kyu	7th Kyu	7 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_6kyu:text	6th Kyu	6th Kyu	6 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_5kyu:text	5th Kyu	5th Kyu	5 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_4kyu:text	4th Kyu	4th Kyu	4 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_3kyu:text	3rd Kyu	3rd Kyu	3 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_2kyu:text	2nd Kyu	2nd Kyu	2 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_1kyu:text	1st Kyu	1st Kyu	1 кю	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_1dan:text	1st Dan	1st Dan	1 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_2dan:text	2nd Dan	2nd Dan	2 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_3dan:text	3rd Dan	3rd Dan	3 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_4dan:text	4th Dan	4th Dan	4 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_5dan:text	5th Dan	5th Dan	5 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_6dan:text	6th Dan	6th Dan	6 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_7dan:text	7th Dan	7th Dan	7 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_8dan:text	8th Dan	8th Dan	8 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_9dan:text	9th Dan	9th Dan	9 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_10dan:text	10th Dan	10th Dan	10 дан	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_title_king:text	Shogi King	Shogi King	король сёги	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_1:text	Challenge [First]	Challenge [First]	испытание 1	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_2:text	Challenge [Second]	Challenge [Second]	испытание 2	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_3:text	Challenge [Third]	Challenge [Third]	испытание 3	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_4:text	Challenge [Fourth]	Challenge [Fourth]	испытание 4	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_5:text	Challenge [Fifth]	Challenge [Fifth]	испытание 5	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_6:text	Challenge [Sixth]	Challenge [Sixth]	испытание 6	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_7:text	Challenge [Seventh]	Challenge [Seventh]	испытание 7	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_8:text	Challenge [Eighth]	Challenge [Eighth]	испытание 8	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_9:text	Challenge [Ninth]	Challenge [Ninth]	испытание 9	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_10:text	Challenge [Tenth]	Challenge [Tenth]	испытание 10	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_touha_final:text	Final Challenge	Final Challenge	финальное испытание	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_kawaguchi:text	Seichou Kawaguchi	Seichou Kawaguchi	сэйтё кавагути	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_saito:text	Yoshikazu Saito	Yoshikazu Saito	ёсиказу сайто	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_inoue:text	Michio Inoue	Michio Inoue	митио иноуэ	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_yuuki:text	Teruichi Yuki	Teruichi Yuki	тэруити юки	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_hyodo:text	Torahiko Hyodo	Torahiko Hyodo	торахико хёдо	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_hayashi:text	Takeshi Hayashi	Takeshi Hayashi	такэси хаяси	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_onishi:text	Yasuaki Onishi	Yasuaki Onishi	ясуаки ониси	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_yoshida:text	Tadahisa Yoshida	Tadahisa Yoshida	тадахиса ёсида	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_utsunomiya:text	Shinryu Utsunomiya	Shinryu Utsunomiya	синрю уцуномия	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_kato:text	Kenji Kato	Kenji Kato	кэндзи като	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_hanatani:text	Suguru Hanatani	Suguru Hanatani	сугуру ханатани	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_kobayashi:text	Nobuyuki Kobayashi	Nobuyuki Kobayashi	нобуюки кобаяси	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_bando:text	Bungo Bando	Bungo Bando	бунго бандо	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_kikuchi:text	Osamu Kikuchi	Osamu Kikuchi	осаму кикути	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_kai:text	Akira Kai	Akira Kai	акира кай	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_inada:text	Kouichi Inada	Kouichi Inada	коити инада	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_someya:text	Kenta Someya	Kenta Someya	кэнта сомэя	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_tsuzi:text	Hiroyuki Tsuji	Hiroyuki Tsuji	хироюки цудзи	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_yano:text	Satoshi Yano	Satoshi Yano	сатоси яно	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_koshimizu:text	Daisuke Koshimizu	Daisuke Koshimizu	дайсукэ косимидзу	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_koto:text	Kazuki Koto	Kazuki Koto	кадзуки кото	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_kawakami:text	Akira Kawakami	Akira Kawakami	акира каваками	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_shiomura:text	Takahiko Shiomura	Takahiko Shiomura	такахико сиомура	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_iguchi:text	Tatsuya Iguchi	Tatsuya Iguchi	тацуя игути	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_ogata:text	Daichi Ogata	Daichi Ogata	дайти огата	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_murakami:text	Toshiaki Murakami	Toshiaki Murakami	тосиаки мураками	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_kubota:text	Manabu Kubota	Manabu Kubota	манабу кубота	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_iwama:text	Toshiyuki Iwama	Toshiyuki Iwama	тосиюки ивама	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_izumi:text	Yasumitsu Izumi	Yasumitsu Izumi	ясумицу идзуми	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_tsurugami:text	Hiroshi Tsurugami	Hiroshi Tsurugami	хироси цуругами	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_watanabe:text	Zenji Watanabe	Zenji Watanabe	дзэндзи ватанабэ	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_capricious_buginner:text	Beginner	Beginner	новичок	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_positive_unskiller:text	Slow Starter	Slow Starter	медленный старт	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_slow_defense:text	Slow Defense	Slow Defense	медленная защита	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_brute_force:text	Reckless	Reckless	безрассудный	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_weak_balance:text	Balanced	Balanced	сбалансированный	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_castle_prioritize:text	Fortress	Fortress	крепость	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_central_breakthrough:text	Breakthrough Center	Breakthrough Center	прорыв в центре	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_steady_defense:text	Defensive	Defensive	защитник	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_occasional_change:text	Adaptable	Adaptable	гибкий	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_long_term_battle:text	Drawn-out	Drawn-out	затяжная игра	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_fickle_power:text	Temperamental	Temperamental	непредсказуемый	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_calm_attacker:text	Relentless	Relentless	неумолимый	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_positive_use_major_piece:text	Major Piece Lover	Major Piece Lover	любит старшие фигуры	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_distinctive_use_rook:text	Rook User	Rook User	играет ладьёй	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_middle_balance:text	Balanced	Balanced	сбалансированный	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_counterattack:text	Counterattacker	Counterattacker	контратакующий	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_sharp_rook:text	Rook User	Rook User	играет ладьёй	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_capricious_skiller:text	Temperamental	Temperamental	непредсказуемый	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_carefully_defense:text	Defensive	Defensive	защитник	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_superior_rear:text	Weak Point Striker	Weak Point Striker	бьёт по слабым местам	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_steady_offense_and_defense:text	Balanced	Balanced	сбалансированный	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_sterm_attack:text	Berserker	Berserker	берсерк	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_established_defense:text	Defensive Master	Defensive Master	мастер защиты	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_extensive_strategy:text	Tactician	Tactician	тактик	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_no_mistake_ofense_master:text	Offensive Master	Offensive Master	мастер атаки	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_sharp_haste:text	Speed Demon	Speed Demon	молниеносный	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_various_defense:text	Defensive Demon	Defensive Demon	демон защиты	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_central_rook_veteran:text	Central Rook User	Central Rook User	играет центральной ладьёй	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_universal:text	Well-rounded	Well-rounded	универсальный	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_shogi_devoted_to_life:text	Genius	Genius	гений	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_style_precise_offense:text	Offensive Demon	Offensive Demon	демон атаки	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_souten_ojisan:text	Old Man	Old Man	старик	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_promote_naru:text	Promote	Promote	перевернуть	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_promote_naranai:text	Don't Promote	Don't Promote	не переворачивать	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_promote_nari_title:text	Promote this piece?	Promote this piece?	перевернуть эту фигуру?	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/use_matta_title:text	Use a Take Back?	Use a Take Back?	отменить ход?	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/use_matta_yes:text	Yes	Yes	да	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/use_matta_no:text	No	No	нет	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/cho_matta_title:text	Use a Super Take Back?	Use a Super Take Back?	применить суперотмену?	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/tumi_matta_title:text	Checkmate. Use a Take Back?	Checkmate. Use a Take Back?	мат. отменить ход?	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/result_taisen_point_title:text	Shogi Points	Shogi Points	очки сёги	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/result_matta_num_title:text	Take Backs Left: ${value}Times (${value} x 50)	Take Backs Left: ${value}Times (${value} x 50)	осталось отмен: ${value} (${value} x 50)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/result_cho_matta_title:text	Unused Super Take Backs	Unused Super Take Backs	неиспользованные суперотмены	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/question_this_player:text	Name: ${name}　　　Playing Style: ${kifu} \nPlay against this opponent?	Name: ${name}　　　Playing Style: ${kifu} \nPlay against this opponent?	имя: ${name}　　　стиль: ${kifu}\nсыграть с этим соперником?	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/result_point:text	${value} pts.	${value} pts.	${value} очк.	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/assist_mode:text	Assist Mode	Assist Mode	режим помощи	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/ask_best_hand_title:text	Use The Basics of Shogi?	Use The Basics of Shogi?	использовать «основы сёги»?	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/num_hand:text	Turn: ${num}	Turn: ${num}	ход: ${num}	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/vs_name_amane:text	Amane	Amane	аманэ	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_01:text	Puzzle Shogi 1 (One Move Mate)	Puzzle Shogi 1 (One Move Mate)	задача сёги 1 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_02:text	Puzzle Shogi 2 (One Move Mate)	Puzzle Shogi 2 (One Move Mate)	задача сёги 2 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_03:text	Puzzle Shogi 3 (One Move Mate)	Puzzle Shogi 3 (One Move Mate)	задача сёги 3 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_04:text	Puzzle Shogi 4 (One Move Mate)	Puzzle Shogi 4 (One Move Mate)	задача сёги 4 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_05:text	Puzzle Shogi 5 (One Move Mate)	Puzzle Shogi 5 (One Move Mate)	задача сёги 5 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_06:text	Puzzle Shogi 6 (Three Move Mate)	Puzzle Shogi 6 (Three Move Mate)	задача сёги 6 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_07:text	Puzzle Shogi 7 (Three Move Mate)	Puzzle Shogi 7 (Three Move Mate)	задача сёги 7 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_08:text	Puzzle Shogi 8 (Three Move Mate)	Puzzle Shogi 8 (Three Move Mate)	задача сёги 8 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_09:text	Puzzle Shogi 9 (Three Move Mate)	Puzzle Shogi 9 (Three Move Mate)	задача сёги 9 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/shogi_tsume_10:text	Puzzle Shogi 10 (Three Move Mate)	Puzzle Shogi 10 (Three Move Mate)	задача сёги 10 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_menu.bin	message:menu_table/tsume_failed_matta_title:text	Could not checkmate opponent. Use a Take Back?	Could not checkmate opponent. Use a Take Back?	не удалось поставить мат. отменить ход?	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/furigoma_info:text	Toss pieces to determine who goes first.	Toss pieces to determine who goes first.	подбросьте фигуры, чтобы определить первого игрока.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/furigoma_info_decide:text	Press <symbol=button_decide> to stop the pieces.	Press <symbol=button_decide> to stop the pieces.	нажмите <symbol=button_decide>, чтобы остановить фигуры.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/furigoma_more_ho_own_first_move:text	There are more <color=yellow>pawns</color>. You go <color=red>first</color>.	There are more <color=yellow>pawns</color>. You go <color=red>first</color>.	<color=yellow>пешек</color> больше. вы ходите <color=red>первым</color>.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/furigoma_more_tokin_other_first_move:text	There are more <color=yellow>promoted pawns</color>. Your opponent goes <color=blue>first</color>.	There are more <color=yellow>promoted pawns</color>. Your opponent goes <color=blue>first</color>.	<color=yellow>перевёрнутых пешек</color> больше. соперник ходит <color=blue>первым</color>.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/own_first_move:text	You go <color=red>first</color>.	You go <color=red>first</color>.	вы ходите <color=red>первым</color>.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/own_moving_second:text	Opponent goes <color=blue>first</color>.	Opponent goes <color=blue>first</color>.	соперник ходит <color=blue>первым</color>.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/waiting_for_turn:text	Wait until the turn order is decided.	Wait until the turn order is decided.	дождитесь определения очерёдности ходов.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/ari:text	On	On	вкл.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/nashi:text	Off	Off	выкл.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_10kyu:text	10th Kyu	10th Kyu	10 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_9kyu:text	9th Kyu	9th Kyu	9 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_8kyu:text	8th Kyu	8th Kyu	8 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_7kyu:text	7th Kyu	7th Kyu	7 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_6kyu:text	6th Kyu	6th Kyu	6 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_5kyu:text	5th Kyu	5th Kyu	5 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_4kyu:text	4th Kyu	4th Kyu	4 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_3kyu:text	3rd Kyu	3rd Kyu	3 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_2kyu:text	2nd Kyu	2nd Kyu	2 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_1kyu:text	1st Kyu	1st Kyu	1 кю	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_1dan:text	1st Dan	1st Dan	1 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_2dan:text	2nd Dan	2nd Dan	2 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_3dan:text	3rd Dan	3rd Dan	3 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_4dan:text	4th Dan	4th Dan	4 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_5dan:text	5th Dan	5th Dan	5 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_6dan:text	6th Dan	6th Dan	6 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_7dan:text	7th Dan	7th Dan	7 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_8dan:text	8th Dan	8th Dan	8 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_9dan:text	9th Dan	9th Dan	9 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_10dan:text	10th Dan	10th Dan	10 дан	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_title_king:text	Shogi King	Shogi King	король сёги	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_1:text	Challenge [First]	Challenge [First]	испытание 1	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_2:text	Challenge [Second]	Challenge [Second]	испытание 2	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_3:text	Challenge [Third]	Challenge [Third]	испытание 3	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_4:text	Challenge [Fourth]	Challenge [Fourth]	испытание 4	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_5:text	Challenge [Fifth]	Challenge [Fifth]	испытание 5	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_6:text	Challenge [Sixth]	Challenge [Sixth]	испытание 6	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_7:text	Challenge [Seventh]	Challenge [Seventh]	испытание 7	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_8:text	Challenge [Eighth]	Challenge [Eighth]	испытание 8	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_9:text	Challenge [Ninth]	Challenge [Ninth]	испытание 9	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_10:text	Challenge [Tenth]	Challenge [Tenth]	испытание 10	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_touha_final:text	Final Challenge	Final Challenge	финальное испытание	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_kawaguchi:text	Seichou Kawaguchi	Seichou Kawaguchi	сэйтё кавагути	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_saito:text	Yoshikazu Saito	Yoshikazu Saito	ёсиказу сайто	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_inoue:text	Michio Inoue	Michio Inoue	митио иноуэ	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_yuuki:text	Teruichi Yuki	Teruichi Yuki	тэруити юки	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_hyodo:text	Torahiko Hyodo	Torahiko Hyodo	торахико хёдо	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_hayashi:text	Takeshi Hayashi	Takeshi Hayashi	такэси хаяси	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_onishi:text	Yasuaki Onishi	Yasuaki Onishi	ясуаки ониси	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_yoshida:text	Tadahisa Yoshida	Tadahisa Yoshida	тадахиса ёсида	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_utsunomiya:text	Shinryu Utsunomiya	Shinryu Utsunomiya	синрю уцуномия	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_kato:text	Kenji Kato	Kenji Kato	кэндзи като	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_hanatani:text	Suguru Hanatani	Suguru Hanatani	сугуру ханатани	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_kobayashi:text	Nobuyuki Kobayashi	Nobuyuki Kobayashi	нобуюки кобаяси	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_bando:text	Bungo Bando	Bungo Bando	бунго бандо	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_kikuchi:text	Osamu Kikuchi	Osamu Kikuchi	осаму кикути	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_kai:text	Akira Kai	Akira Kai	акира кай	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_inada:text	Kouichi Inada	Kouichi Inada	коити инада	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_someya:text	Kenta Someya	Kenta Someya	кэнта сомэя	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_tsuzi:text	Hiroyuki Tsuji	Hiroyuki Tsuji	хироюки цудзи	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_yano:text	Satoshi Yano	Satoshi Yano	сатоси яно	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_koshimizu:text	Daisuke Koshimizu	Daisuke Koshimizu	дайсукэ косимидзу	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_koto:text	Kazuki Koto	Kazuki Koto	кадзуки кото	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_kawakami:text	Akira Kawakami	Akira Kawakami	акира каваками	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_shiomura:text	Takahiko Shiomura	Takahiko Shiomura	такахико сиомура	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_iguchi:text	Tatsuya Iguchi	Tatsuya Iguchi	тацуя игути	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_ogata:text	Daichi Ogata	Daichi Ogata	дайти огата	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_murakami:text	Toshiaki Murakami	Toshiaki Murakami	тосиаки мураками	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_kubota:text	Manabu Kubota	Manabu Kubota	манабу кубота	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_iwama:text	Toshiyuki Iwama	Toshiyuki Iwama	тосиюки ивама	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_izumi:text	Yasumitsu Izumi	Yasumitsu Izumi	ясумицу идзуми	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_tsurugami:text	Hiroshi Tsurugami	Hiroshi Tsurugami	хироси цуругами	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_watanabe:text	Zenji Watanabe	Zenji Watanabe	дзэндзи ватанабэ	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_capricious_buginner:text	Beginner	Beginner	новичок	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_positive_unskiller:text	Slow Starter	Slow Starter	медленный старт	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_slow_defense:text	Slow Defense	Slow Defense	медленная защита	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_brute_force:text	Reckless	Reckless	безрассудный	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_weak_balance:text	Balanced	Balanced	сбалансированный	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_castle_prioritize:text	Fortress	Fortress	крепость	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_central_breakthrough:text	Breakthrough Center	Breakthrough Center	прорыв в центре	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_steady_defense:text	Defensive	Defensive	защитник	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_occasional_change:text	Adaptable	Adaptable	гибкий	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_long_term_battle:text	Drawn-out	Drawn-out	затяжная игра	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_fickle_power:text	Temperamental	Temperamental	непредсказуемый	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_calm_attacker:text	Relentless	Relentless	неумолимый	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_positive_use_major_piece:text	Major Piece Lover	Major Piece Lover	любит старшие фигуры	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_distinctive_use_rook:text	Rook User	Rook User	играет ладьёй	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_middle_balance:text	Balanced	Balanced	сбалансированный	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_counterattack:text	Counterattacker	Counterattacker	контратакующий	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_sharp_rook:text	Rook User	Rook User	играет ладьёй	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_capricious_skiller:text	Temperamental	Temperamental	непредсказуемый	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_carefully_defense:text	Defensive	Defensive	защитник	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_superior_rear:text	Weak Point Striker	Weak Point Striker	бьёт по слабым местам	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_steady_offense_and_defense:text	Balanced	Balanced	сбалансированный	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_sterm_attack:text	Berserker	Berserker	берсерк	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_established_defense:text	Defensive Master	Defensive Master	мастер защиты	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_extensive_strategy:text	Tactician	Tactician	тактик	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_no_mistake_ofense_master:text	Offensive Master	Offensive Master	мастер атаки	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_sharp_haste:text	Speed Demon	Speed Demon	молниеносный	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_various_defense:text	Defensive Demon	Defensive Demon	демон защиты	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_central_rook_veteran:text	Central Rook User	Central Rook User	играет центральной ладьёй	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_universal:text	Well-rounded	Well-rounded	универсальный	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_shogi_devoted_to_life:text	Genius	Genius	гений	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_style_precise_offense:text	Offensive Demon	Offensive Demon	демон атаки	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_souten_ojisan:text	Old Man	Old Man	старик	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_promote_naru:text	Promote	Promote	перевернуть	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_promote_naranai:text	Don't Promote	Don't Promote	не переворачивать	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_promote_nari_title:text	Promote this piece?	Promote this piece?	перевернуть эту фигуру?	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/use_matta_title:text	Use a Take Back?	Use a Take Back?	отменить ход?	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/use_matta_yes:text	Yes	Yes	да	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/use_matta_no:text	No	No	нет	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/cho_matta_title:text	Use a Super Take Back?	Use a Super Take Back?	применить суперотмену?	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/tumi_matta_title:text	Checkmate. Use a Take Back?	Checkmate. Use a Take Back?	мат. отменить ход?	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/result_taisen_point_title:text	Shogi Points	Shogi Points	очки сёги	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/result_matta_num_title:text	Take Backs Left: ${value}Times (${value} x 50)	Take Backs Left: ${value}Times (${value} x 50)	осталось отмен: ${value} (${value} x 50)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/result_cho_matta_title:text	Unused Super Take Backs	Unused Super Take Backs	неиспользованные суперотмены	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/question_this_player:text	Name: ${name}　　　Playing Style: ${kifu} \nPlay against this opponent?	Name: ${name}　　　Playing Style: ${kifu} \nPlay against this opponent?	имя: ${name}　　　стиль: ${kifu}\nсыграть с этим соперником?	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/result_point:text	${value} pts.	${value} pts.	${value} очк.	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/assist_mode:text	Assist Mode	Assist Mode	режим помощи	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/ask_best_hand_title:text	Use The Basics of Shogi?	Use The Basics of Shogi?	использовать «основы сёги»?	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/num_hand:text	Turn: ${num}	Turn: ${num}	ход: ${num}	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/vs_name_amane:text	Amane	Amane	аманэ	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_01:text	Puzzle Shogi 1 (One Move Mate)	Puzzle Shogi 1 (One Move Mate)	задача сёги 1 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_02:text	Puzzle Shogi 2 (One Move Mate)	Puzzle Shogi 2 (One Move Mate)	задача сёги 2 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_03:text	Puzzle Shogi 3 (One Move Mate)	Puzzle Shogi 3 (One Move Mate)	задача сёги 3 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_04:text	Puzzle Shogi 4 (One Move Mate)	Puzzle Shogi 4 (One Move Mate)	задача сёги 4 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_05:text	Puzzle Shogi 5 (One Move Mate)	Puzzle Shogi 5 (One Move Mate)	задача сёги 5 (мат за 1 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_06:text	Puzzle Shogi 6 (Three Move Mate)	Puzzle Shogi 6 (Three Move Mate)	задача сёги 6 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_07:text	Puzzle Shogi 7 (Three Move Mate)	Puzzle Shogi 7 (Three Move Mate)	задача сёги 7 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_08:text	Puzzle Shogi 8 (Three Move Mate)	Puzzle Shogi 8 (Three Move Mate)	задача сёги 8 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_09:text	Puzzle Shogi 9 (Three Move Mate)	Puzzle Shogi 9 (Three Move Mate)	задача сёги 9 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/shogi_tsume_10:text	Puzzle Shogi 10 (Three Move Mate)	Puzzle Shogi 10 (Three Move Mate)	задача сёги 10 (мат за 3 ход.)	сёги
+непереведённое	en/minigame_shogi_shogi.bin	message:table/tsume_failed_matta_title:text	Could not checkmate opponent. Use a Take Back?	Could not checkmate opponent. Use a Take Back?	не удалось поставить мат. отменить ход?	сёги

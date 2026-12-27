@@ -1,0 +1,155 @@
+## speech_list_judge_main_c13
+1 r550#4 [калька; калька]
+ -1 What do you mean? | в смысле?
+ E: Seeing Kido without an appointment.\nThat video has some serious power.
+ O: увидеть кидо без записи.\nэто видео имеет серьёзную силу.
+ N: увидеть кидо без записи.\nэто видео творит чудеса.
+ W: «это видео имеет серьёзную силу» — дословно
+ +1 You can thank Saori-san for that. | за это можешь поблагодарить саори-сан.
+2 r550#6 [калька; калька]
+ -1 Hm? What would? | хм? что получится?
+ E: Seeing Kido without an appointment.\nThat video has some serious power.
+ O: увидеть кидо без записи.\nэто видео имеет серьёзную силу.
+ N: увидеть кидо без записи.\nэто видео творит чудеса.
+ W: «это видео имеет серьёзную силу» — дословно
+ +1 Thank Saori-san for that. | поблагодари саори-сан за это.
+3 r564#4 [калька; калька]
+ -1 Ichinose is unstoppable,\nand my testimony won't change that. | итиносе не остановить,\nи мои показания ничего не изменят.
+ E: You're up against everyone who stands to gain from AD-9.\nIncluding patients who it would save and their families.
+ O: вы идёте против всех, кто заинтересован в ад-9.\nвключая пациентов, которых он может спасти, и их семьи.
+ N: вы идёте против всех, кому выгоден ад-9.\nв том числе пациентов, которых он может спасти, и их семей.
+ W: «кто заинтересован в ад-9» — неточно
+ +1 You can't win. | вам не победить.
+4 r564#6 [калька; калька]
+ -1 Ichinose is unstoppable, and my testimony\nwon't change that. | итиносе не остановить, и мои показания\nничего не изменят.
+ E: You're up against everyone who stands to gain from AD-9.\nThat includes the patients it would save and their families.
+ O: вы идёте против всех, кто заинтересован в ад-9.\nвключая пациентов, которых он может спасти, и их семьи.
+ N: вы идёте против всех, кому выгоден ад-9.\nв том числе пациентов, которых он может спасти, и их семей.
+ W: «кто заинтересован в ад-9» — неточно
+ +1 You can't win. | вам не победить.
+5 r572#4 [калька; калька]
+ -1 Are you really that scared of him? | вы действительно так его боитесь?
+ E: Of course. Losing my job is a much more appealing\nproposal than losing my life.
+ O: конечно. потерять работу куда более привлекательная\nперспектива, чем потерять жизнь.
+ N: конечно. потерять работу всё же лучше,\nчем потерять жизнь.
+ W: «куда более привлекательная перспектива» — дословно
+ +1 Nobody's dying if we can help it.\nWe can protect you. | никто не умрёт, если мы сможем это предотвратить.\nмы можем защитить вас.
+6 r577#6 [грамматика; ты/вы, род, склонение]
+ -1 How can we change your mind?\nYou're at the heart of AD-9 itself. | как нам изменить ваше решение?\nвы в самом сердце ад-9.
+ E: But you never killed anyone yourself.\nMaybe we can get you a lighter sentence.
+ O: но ты сам никого не убивал.\nможет, нам удастся добиться для тебя более мягкого приговора.
+ N: но вы сами никого не убивали.\nможет, нам удастся добиться для вас более мягкого приговора.
+ W: ягами и кидо говорят друг другу «вы» (как в #4)
+ +1 Absolutely not! You can't convince me to\nsign my own death warrant! | ни в коем случае! вам не удастся убедить меня\nподписать себе смертный приговор!
+7 r580#4 [грамматика; ты/вы, род, склонение]
+ -1 Did you talk to Ichinose after Kuroiwa\nrescued you from the arcade? | вы говорили с ичиносе после того, как куроива\nспас вас из игрового центра?
+ E: I have nothing to say about that.\nNow leave me alone.
+ O: мне нечего сказать по этому поводу.\nа теперь оставь меня в покое.
+ N: мне нечего сказать по этому поводу.\nа теперь оставьте меня в покое.
+ W: к ягами — на «вы»
+ +1 Dammit, we're not getting anywhere. | чёрт, мы никуда не продвигаемся.
+8 r582#6 [грамматика; ты/вы, род, склонение]
+ -1 Dammit, we're not getting anywhere. | чёрт, мы никуда не продвигаемся.
+ E: Take it from me. Don't fight battles you can't win.\nIf I hadn't followed that advice... I wouldn't be where I am now.
+ O: поверь мне. не ввязывайся в битвы, которые не можешь выиграть.\nесли бы я не следовал этому совету... я бы не был там, где я сейчас.
+ N: поверьте мне. не ввязывайтесь в битвы, которые не выиграть.\nне следуй я этому совету... я бы не был там, где сейчас.
+ W: к ягами — на «вы»
+ +1 So... you don't think we can beat him? | так... вы не думаете, что мы\nсможем его победить?
+9 r583#4 [грамматика; ты/вы, род, склонение]
+ -1 You shouldn't fight a battle you can't win. I would never\nhave gotten where I am today without that bit of advice. | не стоит ввязываться в битву, которую не выиграть.\nбез этого совета я бы не добился того, что имею.
+ E: So you don't think we can beat him?
+ O: так ты не думаешь, что мы \n сможем победить его?
+ N: так вы не думаете, что мы\nсможем его победить?
+ W: ягами говорит кидо «вы»
+ +1 Do you even have a shred of evidence? | у вас есть хоть капля доказательств?
+10 r584#4 [грамматика; ты/вы, род, склонение]
+ -1 So you don't think we can beat him? | так вы не думаете, что мы\nсможем его победить?
+ E: Do you even have a shred of evidence?
+ O: у тебя есть хоть капля доказательств?
+ N: у вас есть хоть капля доказательств?
+ W: к ягами — на «вы»
+ +1 Oh, I suppose you did... but Ichinose-san\ntook it right out of your hands. | о, полагаю, были... но ичиносе-сан\nвырвал их прямо у вас из рук.
+11 r585#4 [грамматика; ты/вы, род, склонение]
+ -1 Do you even have a shred of evidence? | у вас есть хоть капля доказательств?
+ E: Oh, I suppose you did... but Ichinose-san\ntook it right out of your hands.
+ O: о, полагаю, что было... но ичиносе-сан\nвырвала его прямо из твоих рук.
+ N: о, полагаю, были... но ичиносе-сан\nвырвал их прямо у вас из рук.
+ W: ичиносе — мужчина («вырвала» — ошибка); к ягами — на «вы»
+ +1 Can't you see how weak you are\ncompared to him!? | неужели вы не видите, насколько вы слабы\nпо сравнению с ним!?
+12 r586#4 [грамматика; ты/вы, род, склонение]
+ -1 Oh, I suppose you did... but Ichinose-san\ntook it right out of your hands. | о, полагаю, были... но ичиносе-сан\nвырвал их прямо у вас из рук.
+ E: Can't you see how weak you are\ncompared to him!?
+ O: неужели ты не видишь, насколько ты слаб\nпо сравнению с ним!?
+ N: неужели вы не видите, насколько вы слабы\nпо сравнению с ним!?
+ W: к ягами — на «вы»
+ +1 You don't have a chance in hell\nof winning this case! | у вас нет ни единого шанса\nвыиграть это дело!
+13 r591#4 [смысл; смысл]
+ -1 Once he gets out...\nI wanna go visit Emi's grave with him. | как только он выйдет...\nя хочу пойти с ним на могилу эми.
+ E: That's a pretty big deal.
+ O: это довольно серьёзно.
+ N: это важный шаг.
+ W: «that's a pretty big deal» — важный шаг, а не «довольно серьёзно»
+ +1 There's a lot we have to take care of before\nwe can even get to that, though. | нам ещё многое предстоит сделать, прежде чем\nмы сможем до этого добраться.
+14 r591#6 [смысл; смысл]
+ -1 One day, I wanna go visit Emi's grave\nwith him. | когда-нибудь я хочу пойти с ним\nна могилу эми.
+ E: That's a pretty big deal, isn't it?
+ O: это довольно серьёзно, не так ли?
+ N: это ведь важный шаг, да?
+ W: то же
+ +1 Before we can make that happen...\nWe've got a lot of work left to do. | прежде чем мы сможем это сделать...\nу нас ещё много работы.
+15 r593#4 [калька; калька]
+ -1 There's a lot we have to take care of before\nwe can even get to that, though. | нам ещё многое предстоит сделать, прежде чем\nмы сможем до этого добраться.
+ E: Yeah. Otherwise Okubo'll get executed,\nand never have his name cleared...
+ O: да. иначе окубо казнят,\nи его имя никогда не будет очищено...
+ N: да. иначе окубо казнят,\nи его так и не оправдают...
+ W: «его имя никогда не будет очищено» — дословно
+ +1 We'll fix it.\nDon't worry. | мы всё исправим.\nне волнуйся.
+16 r593#6 [калька; калька]
+ -1 Before we can make that happen...\nWe've got a lot of work left to do. | прежде чем мы сможем это сделать...\nу нас ещё много работы.
+ E: Yeah. Otherwise Okubo'll get executed,\nand never have his name cleared...
+ O: да. иначе окубо казнят,\nи его имя никогда не будет очищено...
+ N: да. иначе окубо казнят,\nи его так и не оправдают...
+ W: «его имя никогда не будет очищено» — дословно
+ +1 We'll fix this. Promise. | мы всё исправим. обещаю.
+17 r600#4 [калька; калька]
+ -1 Fumiya-kun... You know,\nI only met him once before Emi's death. | фумия-кун... знаешь,\nя встречался с ним лишь однажды до смерти эми.
+ E: Both of us were a little shy,\nthough, so we didn't really talk.
+ O: мы оба немного стеснялись,\nправда, поэтому толком не разговаривали.
+ N: но мы оба немного стеснялись,\nтак что толком не разговаривали.
+ W: «though» → не «правда»
+ +1 I can still remember...\nHow he glared at me during the trial... | я до сих пор помню...\nкак он сверлил меня взглядом во время суда...
+18 r600#6 [калька; калька]
+ -1 Fumiya-kun... I see. You know, I...\nonly met him once before Emi's death. | фумия-кун... понятно. знаешь, я...\nвстречался с ним лишь однажды до смерти эми.
+ E: Both of us were a little shy, though...\nso we didn't really talk.
+ O: мы оба немного стеснялись, правда...\nпоэтому толком не разговаривали.
+ N: но мы оба немного стеснялись...\nтак что толком не разговаривали.
+ W: то же
+ +1 And then, at the trial... He was there.\nI still remember the hate in his eyes. | а потом, на суде... он был там.\nя до сих пор помню ненависть в его глазах.
+19 r602#4 [калька; калька]
+ -1 Both of us were a little shy,\nthough, so we didn't really talk. | но мы оба немного стеснялись,\nтак что толком не разговаривали.
+ E: I can still remember...\nHow he glared at me during the trial...
+ O: я до сих пор помню...\nкак он смотрел на меня во время суда...
+ N: я до сих пор помню...\nкак он сверлил меня взглядом во время суда...
+ W: «glared» — сверлил взглядом, а не «смотрел»
+ +1 And how I couldn't even\nlook him in the eye. | и как я даже не мог\nпосмотреть ему в глаза.
+20 r606#6 [грамматика; ты/вы, род, склонение]
+ -1 Huh? | а?
+ E: He wanted you to know...
+ O: он хотел, чтобы ты знала...
+ N: он хотел, чтобы ты знал...
+ W: ягами говорит с окубо — «знал», а не «знала»
+ +1 He wants to go out on\nthe town with you. | он хочет пойти погулять\nс тобой по городу.
+21 r612#6 [грамматика; ты/вы, род, склонение]
+ -1 Don't worry. I gotcha. | не волнуйся. я всё устрою.
+ E: Er... even if Fumiya specifically\nasked for that, I'm not sure...
+ O: эм... даже если фумия специально\nпопросил об этом, я не уверена...
+ N: эм... даже если фумия специально\nпопросил об этом, я не уверен...
+ W: говорит окубо — «не уверен»
+ +1 Is that really what he wanted to say? | он правда так и сказал?
+22 r613#4 [калька; калька]
+ -1 Er... Something about that...\nSounds a little off...  I don't... | эм... что-то в этом...\nзвучит немного странно... я не...
+ E: Is that really what he\nwanted to say?
+ O: это действительно то, что он\nхотел сказать?
+ N: он правда так и\nсказал?
+ W: «это действительно то, что он хотел сказать» — дословно
+ +1 Well, not exactly.\nHe really said... | ну, не совсем.\nна самом деле он сказал...

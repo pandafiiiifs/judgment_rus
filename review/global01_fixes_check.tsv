@@ -1,0 +1,60 @@
+﻿file	id	ok	fits_in_place	bytes_old	bytes_new	errors	warnings	encoded
+en/talk.bin	judge_friend_a50:0101	1	1	78	61			(BÔQÈÒ QODOÄÈÂE — XOTÈ TAK QOMOFY EÀ C BÔPYSKOÀ.)
+en/talk.bin	judge_friend_a12:0228	1	0	122	130			ÑTO CGEÄAHO NZ DODOB, CODPAHHÔX NZ ÁEKAÄNÀ AZNATCKOÀ QAÄÈMOBOÀ UNBETTÔ, NÄN ÄYBAKA. ZBEPÉK OSEHÈ QOXOW HA KOTÉHKA.
+en/sound_auth.bin	speech_list_judge_main_c11:table/#315:#4	1	1	67	61			QO MHE, TAK OH B QOPÓGKE.\nA ECÄN STO, Ó ZA HNM QPNCMOTPÒ.
+en/talk.bin	judge_side_a29:0347	1	1	96	73			STO W, KAK PAZ BOBPEMÓ. TEDE BEGÈ ZASEM-TO DÔÄ HYWEH CNHTAHN, ÓFAMN?
+en/talk.bin	judge_friend_g02:1031	1	0	29	39			GA, QOWAÄYÀ, ÑTO XOPOÂAÓ MÔCÄÈ.
+en/sound_auth.bin	speech_list_judge_main_c13:table/#541:#4	1	0	111	113			B ÄÒDOM CÄYSAE, QOCÄE YXOGA MAUYFAHÑ-CAHA CEMÈÓ\nDOÄTAETCÓ HA BETPY, KAK BOZGYÂHÔÀ ZMEÀ DEZ BEPÉBKN.
+en/talk.bin	judge_friend_a07:0173	1	1	108	104			ECÄN DÔ Ó TOÄÈKO NCQOÄÈZOBAÄ CBOÒ TEMHYÒ GBOÀHYÒ NÄÄÒZNÒ! DÔÄO DÔ GBOE QPOTNB OGHOFO!
+en/talk.bin	judge_smoker_talk01:0002	1	0	140	141			BCÒ HOSÈ? HEYGNBNTEÄÈHO, STO OT TEDÓ BOHÓET. KAK TÔ CODNPAEÂÈCÓ QPEZEHTOBATÈ HOBÔÀ HADOP DEHTO, BOHÓÓ KAK QPOTYXÂAÓ ZAGHNUA?
+en/sound_auth.bin	speech_list_judge_main_c07:table/#495:#4	1	1	86	82			HABEPHOE, HET. Ó GAWE HE ZHAÒ, DÔÄ ÄN\nMEHEGWEP BOODÃE HACTPOEH CEPÈÉZHO...
+en/sound_auth.bin	speech_list_judge_main_c07:table/#495:#6	1	1	87	80			HABEPHOE, HET. XOTÓ HE ZHAÒ, DÔÄ ÄN MEHEGWEP\nBOODÃE HACTPOEH CEPÈÉZHO...
+en/talk.bin	judge_friend_a49:0044	1	1	130	130			OTÄNSHO. B ÄÒDOM CÄYSAE, Ó XOSY, STODÔ TÔ OTQPABNÄCÓ B apple pie HA YÄNUE TEHKAÀSN N CQPOCNÄ GEBYÂKY QO NMEHN MAGOKA.
+en/talk.bin	judge_friend_g02:1243	1	1	66	47			KOHESHO. GABAÀ QPOCTO QOCMOTPNM, KAK QOÀGÉT.
+en/talk.bin	judge_friend_g04:1109	1	0	77	87			TAK... STO Y HAC TEQEPÈ? TÔ CODNPAEÂÈCÓ DÔTÈ SECTHÔM CO MHOÀ C ÑTOFO MOMEHTA?
+en/talk.bin	judge_side_a08:0012	1	1	70	62			O, TAK BÔ EFO ZHAETE! CKOPO OH QPEGCTABNT CBOÒ HOBYÒ KHNFY.
+en/sound_auth.bin	speech_list_judge_main_c08:table/#350:#6	1	0	134	139			DEZ QOHÓTNÓ. HO ECÄN TÔ CODNPAEÂÈCÓ HOCNTÈ TAKOE GEPÈMO B TAKOM FOPOGE,\nKAK ÑTOT? PAHO NÄN QOZGHO KTO-HNDYGÈ HA TEDÓ HAQAGÉT.
+en/talk.bin	judge_friend_a50:0154	1	1	120	106			HE MOFY QOBEPNTÈ, KAKNE WE Y TEDÓ ZAWATÔE QÄESN... N CQNHA TOWE. HEYGNBNTEÄÈHO, STO TÔ TAK CTOHAÄ!
+en/talk.bin	judge_friend_g01:0436	1	1	153	148			TÔ XOPOÂO BÔFÄÓGNÂÈ B ÄÒDOM CÄYSAE. XOTÓ Ó N ÁAHAT TBONX ODÔSHÔX BOÄOC, Ó TAKWE GYMAÒ, STO DÄOHG — ÑTO QPNÓTHOE PAZHOODPAZNE.
+en/sound_auth.bin	speech_list_judge_main_c12:table/#389:#6	1	0	69	80			XEX. GA, QOÄAFAÒ, HACTOÓÃEE BECEÄÈE \nMOWET QOGOWGATÈ GO QOPÔ GO BPEMEHN.
+en/sound_auth.bin	speech_list_judge_main_c12:table/#389:#4	1	0	73	80			XEX. GA, QOÄAFAÒ, HACTOÓÃEE \nBECEÄÈE MOWET QOGOWGATÈ GO QOPÔ GO BPEMEHN.
+en/msg.bin	save_data:table/#33:#1	1	1	47	33			ABTOCOXPAHEHNE: ${chapter_title} 
+en/manual.bin	judge_hact71:table/#1:#13	1	1	28	27			exCBÓZÈ: ÓCYXNPO ÁYPYÓ
+en/manual.bin	judge_dronerace:table/#2:#6	1	0	449	465			<symbol=case_file_head><color=striking>HOBEÀÂAÓ GOCTOQPNMESATEÄÈHOCTÈ KAMYPOSO</color>\n\n　<symbol=case_file_subhead>ÄNFA GPOHOB — ÑTO COPEBHOBAHNE, B KOTOPOM BÔ CPAWAETECÈ C OGHNMN NZ CAMÔX\n　　KOHKYPEHTOCQOCODHÔX FOHÃNKOB HA GPOHAX B CTPAHE.\n\n　<symbol=case_file_subhead>B KAWGOÀ FOHKE YSACTBYÒT 10 SEÄOBEK.\n\n　<symbol=case_file_subhead>HACTPANBAÀTE, YQPABÄÓÀTE N COPEBHYÀTECÈ CO CBONM ÄÒDNMÔM GPOHOM B HAGEWGE\n　　BÔNFPATÈ BCE.
+en/manual.bin	judge_mahjong_wareme:table/#2:#6	1	1	1797	1770			<symbol=case_file_head><color=striking>HASAÄÈHÔÀ CSET — 25 000 OSKOB, DAZOBÔÀ YPOBEHÈ OSKOB — 30 000 OSKOB. (ECÄN HET QODEGNTEÄÓ, NFPA ZAKAHSNBAETCÓ HNSÈEÀ.)</color>   \n　<symbol=case_file_subhead>NFPOKN HASNHAÒT C 25 000 OSKOB. KOFGA NFPA ZAKAHSNBAETCÓ, ODÃNÀ CSET PACCSNTÔBAETCÓ, NCQOÄÈZYÓ 30 000 OSKOB B KASECTBE\n　　DAZOBOFO YPOBHÓ.\n\n<symbol=case_file_head><color=striking>oka QOÄYSAET GWEKQOT, TOFGA KAK uma HE CSNTAETCÓ.</color>\n　<symbol=case_file_subhead>HASAÄÈHÔÀ CSET — 25 000 OSKOB HA NFPOKA, BCEFO 100 000 OSKOB. DAZOBÔÀ YPOBEHÈ OSKOB — 30 000 OSKOB HA NFPOKA,\n　　BCEFO 120 000 OSKOB. PAZHNUA B 20 000 OSKOB QPNCYWGAETCÓ KAK GWEKQOT NFPOKY, ZAHÓBÂEMY QEPBOE MECTO.\n\n<symbol=case_file_head><color=striking>QPABNÄA ari-ari</color>\n　<symbol=case_file_subhead>B ÑTOM HADOPE QPABNÄ GEÀCTBYÒT KAK kuitan (PAZPEÂAÓ BCE QPOCTÔE HADOPÔ C CDPOCAMN), TAK N atozuke (PAZPEÂAÓ BÔÀTN, ECÄN Y BAC DYGET yaku\n　　QOCÄE ÑTOFO).\n\n<symbol=case_file_head><color=striking>GOCTYQHÔ 2 doras N uradora (ODA NCQOÄÈZYÒT QOCÄEGYÒÃNE TAÀÄÔ NHGNKATOPOB).</color>\n　<symbol=case_file_subhead>ODÔSHO BNGEH TOÄÈKO 1 dora. HO B ÑTOM PEWNME C CAMOFO HASAÄA NFPÔ BNGHÔ GBE doras, A TAKWE 2 ura-doras.\n\n<symbol=case_file_head><color=striking>kandora BCTYQAET B CNÄY HEMEGÄEHHO</color>\n　<symbol=case_file_subhead>dora, QEPEBEPHYTÔE QPN ODÇÓBÄEHNN KAH, BCTYQAÒT B CNÄY HEMEGÄEHHO.\n\n<symbol=case_file_head><color=striking>PAZPEÂAET CBÓÃEHHÔE CDPOCÔ</color>\n　<symbol=case_file_subhead>GAWE ECÄN BAÂA QODEGHAÓ QÄNTKA HAXOGNTCÓ B BAÂEM CDPOCE, BÔ MOWETE ODÇÓBNTÈ PNNSN (NÄN OTKPÔTÈ PNNSN) N BÔÀTN C UYMO. (ron HE PAZPEÂEH.)\n　　OQÄATA ZA OTKPÔTÔÀ PNNSN CSNTAETCÓ yakuman.
+en/item.bin	judge_ikinari_ribulose:name_for_mission	1	0	18	19			PNDAÀ CTEÀK 300 F
+en/item.bin	judge_ikinari_sirloin:name_for_mission	1	0	33	39			CTEÀK NZ BÔPEZKN cab angus beef 200 F
+en/item.bin	judge_wild_sp_burgar:name	1	0	20	21			OCODÔÀ DYPFEP wild 
+en/item.bin	judge_kangoshi_satsugaihouka_case_overview:name	1	0	34	37			GEÄO: YDNÀCTBO MEGCECTPÔ N QOGWOF 
+en/item.bin	judge_smedicine_recipe_kiryu:name	1	0	29	40			PEUEQT ÑKCTPAKTA: CMEPTEÄÈHÔÀ TNFP 
+en/character_npc_soldier_name_group.bin	sugoroku:table/#9:#1	1	0	18	23			MNCTEP QOQPODYÀ YGAPÈ
+en/character_npc_soldier_name_group.bin	sugoroku:table/#10:#1	1	0	20	26			MNCTEP QOQPODYÀ YBEPHNCÈ
+en/character_npc_soldier_name_group.bin	side:table/#65:#1	1	0	15	19			SEÄOBEK B MACKE HO
+en/character_npc_soldier_name_group.bin	side:table/#10:#1	1	0	23	28			MYWSNHA NZ DAPA-ODGNPAÄOBKN
+en/msg.bin	save_data:table/#26:#1	1	0	11	12			CÄOWHOCTÈ:
+en/msg.bin	save_data:table/#27:#1	1	1	16	13			BPEMÓ NFPÔ:
+en/msg.bin	save_data:table/#28:#1	1	0	6	8			GEHÈFN:
+en/msg.bin	title:table/#2:#1	1	0	106	110			CBETOBAÓ QAHEÄÈ DECQPOBOGHOFO KOHTPOÄÄEPA: ${player1_color} — NFPOK 1, ${player2_color} — NFPOK 2.   
+en/title_root.bin	new_game:explanation2	1	0	52	68			STODÔ HASATÈ HOBYÒ NFPY, HYWHO QEPEZAQNCATÈ OGHO NZ COXPAHEHNÀ.
+en/title_root.bin	judge_new_game:explanation2	1	0	52	68			STODÔ HASATÈ HOBYÒ NFPY, HYWHO QEPEZAQNCATÈ OGHO NZ COXPAHEHNÀ.
+en/title_root.bin	judge_new_game_after_clear:explanation2	1	0	52	68			STODÔ HASATÈ HOBYÒ NFPY, HYWHO QEPEZAQNCATÈ OGHO NZ COXPAHEHNÀ.
+en/title_root.bin	judge_new_game_pretrial:explanation2	1	0	52	68			STODÔ HASATÈ HOBYÒ NFPY, HYWHO QEPEZAQNCATÈ OGHO NZ COXPAHEHNÀ.
+en/title_root.bin	new_game_after_clear:explanation2	1	1	96	94			HASHNTE NFPY C CAMOFO HASAÄA. MOWHO TAKWE NCCÄEGOBATÈ FOPOG, HE CÄEGYÓ OCHOBHOMY CÒWETY.
+en/pause_message.bin	friend_tomidokoro:table/#7:#11	1	1	51	50			Ó BEPHY TEDE GOÄF ZA APEHGY, KAK TOÄÈKO CMOFY.
+en/pause_message.bin	friend_a10_tomidokoro_020:table/#1:#11	1	1	44	38			MOWET, ODOÀTNCÈ DEZ FOPÈKOÀ GÔHN?
+en/pause_message.bin	friend_a10_tomidokoro_020:table/#1:#12	1	1	43	36			TÔ BEGÈ CAMA ÑTO HE QPODOBAÄA...
+en/pause_message.bin	friend_a10_tomidokoro_030:table/#1:#11	1	1	32	20			BACADN TYT QOBCÒGY.
+en/pause_message.bin	friend_a10_tomidokoro_030:table/#1:#12	1	1	30	25			A TÔ... CAMA QPODOBAÄA?
+en/pause_message.bin	friend_a10_tomidokoro_040:table/#1:#11	1	0	10	12			BKYCHOTNÃA!
+en/pause_message.bin	friend_a10_tomidokoro_040:table/#1:#12	1	0	10	12			BKYCHOTNÃA!
+en/pause_message.bin	friend_g01_01_010:table/#2:#11	1	1	21	14			...A KTO ÑTO?
+en/pause_message.bin	friend_g01_01_040:table/#17:#11	1	0	10	14			HNKAK HE MOFY.
+en/pause_message.bin	friend_g01_03_020:table/#15:#11	1	1	23	22			ÑTOT TNQ MEHÓ DECNT.
+en/pause_message.bin	friend_g01_04_010:table/#13:#11	1	0	16	20			AFA, DÔÄO BECEÄO.
+en/pause_message.bin	friend_g01_04_020:table/#13:#11	1	1	19	14			GYMAÒ O TEDE.
+en/pause_message.bin	friend_g01_01_030:table/#29:#11	1	0	11	15			QOHNMAÒ TEDÓ.
+en/pause_message.bin	friend_g02_01_020:table/#3:#11	1	0	30	39			KAK GYMAEÂÈ, MÔ MOWEM BCTPETNTÈCÓ?
+en/pause_message.bin	friend_g02_02_030:table/#2:#11	1	0	6	8			HNKOFGA.
+en/pause_message.bin	friend_g04_03_080:table/#45:#11	1	1	22	22			OHA MEHÓ QPNBÄEKAET.
+en/pause_message.bin	friend_g04_04_040:table/#19:#11	1	1	5	5			GAPTC
+en/pause_message.bin	friend_g03_03_020:table/#2:#11	1	1	10	8			KTO-KTO?

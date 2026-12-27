@@ -1,0 +1,99 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_HanafudaEnemyName_weak:text	Snappy Tanekasu	Snappy Tanekasu	бойкий танэкасу	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_HanafudaEnemyName_normal:text	Infamous Aoyama	Infamous Aoyama	печально известный аояма	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_HanafudaEnemyName_strong:text	Loony Tanuki	Loony Tanuki	безумный тануки	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_HanafudaEnemyName_alien:text	Four Lights Aoki	Four Lights Aoki	аоки — четыре огня	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_TsukimiHanami:text	Moon Viewing/Cherry Blossom Viewing	Moon Viewing/Cherry Blossom Viewing	любование луной / цветами сакуры	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanahuda_MonthNum:text	Rounds	Rounds	раунды	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MonthFormat3:text	Month ${count_a}	Month ${count_a}	месяц ${count_a}	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_PointFormat:text	${count} pts.	${count} pts.	${count} очк.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_PointFormat3:text	${count} pts.	${count} pts.	${count} очк.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_SumPointFormat:text	Total: ${count} pts.	Total: ${count} pts.	всего: ${count} очк.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_SumPointFormatx2:text	Total: ${count} x 2 = ${count_sum} pts.	Total: ${count} x 2 = ${count_sum} pts.	всего: ${count} x 2 = ${count_sum} очк.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Gokou:text	Five Lights	Five Lights	пять огней	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Shikou:text	Four Lights	Four Lights	четыре огня	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_AmeShikou:text	Rainy Four Lights	Rainy Four Lights	четыре огня с дождём	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Sankou:text	Three Lights	Three Lights	три огня	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Hanamisake:text	Cherry Blossom Viewing	Cherry Blossom Viewing	любование сакурой	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Tsukimisake:text	Moon Viewing	Moon Viewing	любование луной	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_InoShikaCho:text	Boar, Deer, Butterfly	Boar, Deer, Butterfly	кабан, олень, бабочка	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Akatan:text	Red Poetry Ribbons	Red Poetry Ribbons	красные ленты со стихами	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Aotan:text	Blue Poetry Ribbons	Blue Poetry Ribbons	синие ленты со стихами	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Tane:text	Variety	Variety	разные	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Tan:text	Poetry Ribbons	Poetry Ribbons	ленты со стихами	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kasu:text	Junk	Junk	простые карты	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Teshi:text	Four of a Kind	Four of a Kind	четыре одинаковые	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kuttuki:text	Four Pairs	Four Pairs	четыре пары	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Syun:text	Seasons	Seasons	сезоны	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Result:text	Results	Results	результаты	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_ResultNum:text	${count}-round match	${count}-round match	матч из ${count} раундов	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_YouWin:text	You won!	You won!	вы победили!	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_YouLose:text	You lost.	You lost.	вы проиграли.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Draw:text	Draw.	Draw.	ничья.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_BetPoint:text	Wager	Wager	ставка	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_ResultPoint:text	Total: ${count1} x ${count2} = ${count_sum} pts.	Total: ${count1} x ${count2} = ${count_sum} pts.	всего: ${count1} x ${count2} = ${count_sum} очк.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_SelectRule:text	Change the settings.	Change the settings.	изменить настройки.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_DecideParent:text	Pick a card to determine the dealer.	Pick a card to determine the dealer.	выберите карту, чтобы определить сдающего.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_YouParent:text	You are the dealer.	You are the dealer.	вы сдаёте карты.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_YouChild:text	Your opponent is the dealer.	Your opponent is the dealer.	сдаёт соперник.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_ParentChange:text	No hands were formed. Dealer changes.	No hands were formed. Dealer changes.	комбинаций нет. сдающий меняется.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_GameStart:text	Start Game	Start Game	начать игру	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_RuleChange:text	Change Settings	Change Settings	изменить настройки	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_RuleShow:text	View Rules	View Rules	посмотреть правила	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_AttributeShow:text	Hands	Hands	комбинации	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_DecideReturn:text	<Sign:D> OK <Sign:C> Back	<Sign:D> OK <Sign:C> Back	<Sign:D> подтвердить <Sign:C> назад	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Return:text	<Sign:C> Back	<Sign:C> Back	<Sign:C> назад	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Mochiten:text	Your Points	Your Points	ваши очки	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Level:text	Difficulty	Difficulty	сложность	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_SevenOver:text	Double pts. for 7+	Double pts. for 7+	двойные очки за 7+	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_RuleCheck:text	Check Settings	Check Settings	проверить настройки	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_RuleExplain:text	Rules	Rules	правила	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Attribute:text	View Hands	View Hands	посмотреть комбинации	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Close:text	Close	Close	закрыть	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_YesKoiKoi:text	Call Koi	Call Koi	объявить кои	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_NoKoiKoi:text	Don't Call Koi	Don't Call Koi	не объявлять кои	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Continue:text	Try for a koi-koi again?	Try for a koi-koi again?	снова попытаться сделать кои-кои?	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_End:text	Quit	Quit	выйти	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Warning:text	You don't have enough points to play.	You don't have enough points to play.	недостаточно очков для игры.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_1:text	January	January	январь	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_2:text	February	February	февраль	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_3:text	March	March	март	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_4:text	April	April	апрель	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_5:text	May	May	май	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_6:text	June	June	июнь	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_7:text	July	July	июль	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_8:text	August	August	август	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_9:text	September	September	сентябрь	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_10:text	October	October	октябрь	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_11:text	November	November	ноябрь	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kansuji_12:text	December	December	декабрь	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Release_Level_strong:text	Advanced difficulty unlocked.	Advanced difficulty unlocked.	открыта высокая сложность.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Release_Level_alien:text	Expert difficulty unlocked.	Expert difficulty unlocked.	открыта сложность «эксперт».	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_YakuIchiran:text	Hands	Hands	комбинации	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Sakazuki_Kazu:text	Junk Modifier	Junk Modifier	множитель простых карт	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Guide:text	Hand Guide	Hand Guide	список комбинаций	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Anatano:text	You're close to	You're close to	вы близки к	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Aiteno:text	Opponent's close to	Opponent's close to	соперник близок к	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Sonota:text	Others	Others	другие	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_AttributePossible:text	Possible	Possible	возможно	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_AttributeFormed:text	Formed	Formed	собрано	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_AttributeImpossible:text	Impossible	Impossible	невозможно	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_ChangeKiku_FormedKasu:text	Count Sake Cup as junk? <symbol=case_file_right_arrow> Form junk hands.	Count Sake Cup as junk? <symbol=case_file_right_arrow> Form junk hands.	считать чашу саке простой картой? <symbol=case_file_right_arrow> соберите комбинации простых карт.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_ChangeKiku_AddKasu:text	Count Sake Cup as junk? <symbol=case_file_right_arrow> Junk will change from ${count_b} to ${count_a} points.	Count Sake Cup as junk? <symbol=case_file_right_arrow> Junk will change from ${count_b} to ${count_a} points.	считать чашу саке простой картой? <symbol=case_file_right_arrow> очки за простые карты: с ${count_b} до ${count_a}.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_ChangeKiku_Suru:text	Yes	Yes	да	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_ChangeKiku_Shinai:text	No	No	нет	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_WindowClose:text	Close	Close	закрыть	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevel_weak:text	Beginner	Beginner	новичок	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevel_noraml:text	Intermediate	Intermediate	средний	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevel_strong:text	Advanced	Advanced	сложный	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevel_alien:text	Expert	Expert	эксперт	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevelExplain_weak:text	Need at least 200 points to play Beginner.\nPayout: 10 x score difference.	Need at least 200 points to play Beginner.\nPayout: 10 x score difference.	для уровня «новичок» нужно не менее 200 очков.\nвыигрыш: разница в счёте x 10.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevelExplain_normal:text	Need at least 800 points to play Intermediate.\nPayout: 10 x score difference.	Need at least 800 points to play Intermediate.\nPayout: 10 x score difference.	для среднего уровня нужно не менее 800 очков.\nвыигрыш: разница в счёте x 10.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevelExplain_strong:text	Need at least 1,400 points to play Advanced.\nPayout: 10 x score difference.	Need at least 1,400 points to play Advanced.\nPayout: 10 x score difference.	для сложного уровня нужно не менее 1 400 очков.\nвыигрыш: разница в счёте x 10.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_MenuLevelExplain_alien:text	Need at least 2,000 points to play Expert.\nPayout: 100 x score difference.	Need at least 2,000 points to play Expert.\nPayout: 100 x score difference.	для уровня «эксперт» нужно не менее 2 000 очков.\nвыигрыш: разница в счёте x 100.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_NoMoney:text	You don't have enough points to play.\nYou need at least 200 points.	You don't have enough points to play.\nYou need at least 200 points.	недостаточно очков для игры.\nнужно не менее 200 очков.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_hanafuda_disable_item:text	The Lucky Hanafuda Card's effect has worn off.	The Lucky Hanafuda Card's effect has worn off.	действие счастливой карты ханафуды закончилось.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Teshi_YouWin:text	You have Four of a Kind. You win!	You have Four of a Kind. You win!	у вас четыре одинаковые карты. победа!	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kuttuki_YouWin:text	You have Four Pairs. You win!	You have Four Pairs. You win!	у вас четыре пары. победа!	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Teshi_YouLose:text	Opponent has Four of a Kind. You lose.	Opponent has Four of a Kind. You lose.	у соперника четыре одинаковые карты. поражение.	ханафуда
+непереведённое	en/minigame_hanafuda_string_hanafuda.bin	s_Hanafuda_Kuttuki_YouLose:text	Opponent has Four Pairs. You lose.	Opponent has Four Pairs. You lose.	у соперника четыре пары. поражение.	ханафуда

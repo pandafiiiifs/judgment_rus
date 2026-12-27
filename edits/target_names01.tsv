@@ -1,0 +1,53 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+имя цели	en/minigame_chase_mission.bin	test:target_name	Sega Taro	Sega Taro	сега таро	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	chase_test_sakaguchi:target_name	Quickfoot Kobayashi	Quickfoot Kobayashi	быстроногий кобаяси	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTL01_010:target_name	Horseplayer Detective	Horseplayer Detective	детектив-ставочник	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	chase_test_sakaguchi_01:target_name	Hashimoto the Hustler	Hashimoto the Hustler	ловкач хасимото	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	chase_test_sakaguchi_02:target_name	Hashimoto the Hustler	Hashimoto the Hustler	ловкач хасимото	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	chase_test_sakaguchi_03:target_name	Hat	Hat	шляпа	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	test_wig:target_name	Wig	Wig	парик	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTL05_010:target_name	Mysterious Person	Mysterious Person	загадочный человек	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTL02_010:target_name	Masked Man	Masked Man	человек в маске	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTL02_050:target_name	Masked Man	Masked Man	человек в маске	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	chase_test_endo_01:target_name	Child	Child	ребёнок	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	chase_test_endo_02:target_name	Wig	Wig	парик	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsidA24_010:target_name	Hat?	Hat?	шляпа?	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsidA23:target_name	Hat?	Hat?	шляпа?	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsideA24_020:target_name	Child	Child	ребёнок	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsideA25_010:target_name	Hat?	Hat?	шляпа?	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTL10_010:target_name	Higashi	Higashi	хигаши	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTL10_030:target_name	Matsugane Family Member	Matsugane Family Member	член семьи мацуганэ	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLfrdA23_010:target_name	Dine-and-Dasher	Dine-and-Dasher	сбежавший без оплаты	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLfrdA45_010:target_name	Shun	Shun	сюн	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLfrdA45_020:target_name	Shun	Shun	сюн	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsidA02_010:target_name	Ass Catchem	Ass Catchem	ловец задниц	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsidA22_010:target_name	Hat?	Hat?	шляпа?	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsidA21_010:target_name	Ghost?	Ghost?	призрак?	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsidA04_010:target_name	G.I.	G.I.	гигант	подпись цели во время погони или слежки
+имя цели	en/minigame_chase_mission.bin	judge_BTLsidA42_010:target_name	Wakahara	Wakahara	вакахара	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	test:target_name	Sega Taro	Sega Taro	сега таро	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	check_kamuro:target_name	Child	Child	ребёнок	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADV01_012:target_name	Suspicious Detective	Suspicious Detective	подозрительный детектив	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	M03_00500:target_name	Toru Higashi	Toru Higashi	тору хигаши	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	M10_00500:target_name	Toru Higashi	Toru Higashi	тору хигаши	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	M12_02980:target_name	Ishimatsu	Ishimatsu	ишимацу	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA11_030:target_name	Noriko's Husband	Noriko's Husband	муж норико	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA13_030:target_name	Takefumi Hashimoto	Takefumi Hashimoto	такэфуми хасимото	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA18_030:target_name	Meguro	Meguro	мегуро	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA16_060:target_name	Deguchi	Deguchi	дегучи	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA25_020:target_name	Large Yakuza	Large Yakuza	здоровяк-якудза	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA11_070:target_name	Homewrecker	Homewrecker	разлучница	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA49_065:target_name	Aoi	Aoi	аои	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADV01_012_b:target_name	Suspicious Detective	Suspicious Detective	подозрительный детектив	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA04_060:target_name	G.I.	G.I.	гигант	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA15_080:target_name	Saito	Saito	сайто	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA19_030:target_name	Meguro	Meguro	мегуро	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA20_030:target_name	Hiyama	Hiyama	хияма	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA27_060:target_name	Mari	Mari	мари	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA27_090:target_name	Mari	Mari	мари	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA32_120:target_name	Suspicious Tiny Man	Suspicious Tiny Man	подозрительный коротышка	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA32_160:target_name	Suspicious Tiny Man	Suspicious Tiny Man	подозрительный коротышка	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA36_050:target_name	Maki	Maki	маки	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA41_060:target_name	Asuka Hachitani	Asuka Hachitani	асука хачитани	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVsidA45_080:target_name	Suspicious Man	Suspicious Man	подозрительный мужчина	подпись цели во время погони или слежки
+имя цели	en/minigame_stalking_mission.bin	ADVfrdG04_108:target_name	Yukko	Yukko	юкко	подпись цели во время погони или слежки

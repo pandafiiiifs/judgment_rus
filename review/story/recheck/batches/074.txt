@@ -1,0 +1,148 @@
+## speech_list_judge_main_c06
+1 r238#4 [смысл; смысл]
+ -1 You got here faster than I thought\nyou would, Yagami-san. | ты добрался сюда быстрее, чем я думал,\nягами-сан.
+ E: Well, how'd it go?\nFind anything between Kajihira and Kazami?
+ O: ну, как все прошло?\nнашел что-нибудь между кадзихирой и казамой?
+ N: ну, как все прошло?\nнашел что-нибудь о связи кадзихиры и казами?
+ W: «казама» → «казами»; «найти что-нибудь между» — калька
+ +1 Heh, just a couple of rumors, really. | хех, всего лишь пара слухов, на\nсамом деле.
+2 r238#6 [смысл; смысл]
+ -1 You're faster than I thought, Yagami-san. | ты быстрее, чем я думал, ягами-сан.
+ E: Sure. How'd it go?\nFind anything between Kajihira and Kazami?
+ O: конечно. как все прошло?\nнашел что-нибудь между кадзихирой и казамой?
+ N: конечно. как все прошло?\nнашел что-нибудь о связи кадзихиры и казами?
+ W: то же, вариант #6
+ +1 Heh... just a couple of rumors. | хех... всего лишь пара слухов.
+3 r241#4 [калька; калька, имя/термин]
+ -1 Then what's with that grin? | тогда к чему эта ухмылка?
+ E: Fine, you got me. You know that meeting they had?\nTurns out it was about the ADDC.
+ O: ладно, ты меня раскусил. ты знаешь ту встречу, которая у них была?\nоказывается, она была о црму.
+ N: ладно, ты меня раскусил. помнишь ту их встречу?\nоказывается, речь там шла о addc.
+ W: «you know that meeting» → не «ты знаешь ту встречу»; «црму» → «addc», как в словаре
+ +1 What...? | что...?
+4 r241#6 [калька; калька, имя/термин]
+ -1 And yet you're grinning. | и все же ты ухмыляешься.
+ E: Yeah. See, Kajihira and Kazami? They had a\nnice little meeting about the ADDC.
+ O: да. видишь ли, кадзихира и казама? у них была\nприятная небольшая встреча о црму.
+ N: да. видишь ли, кадзихира и казами?\nони мило побеседовали о addc.
+ W: «a nice little meeting» → не «приятная небольшая встреча»; «казама», «црму» исправлены
+ +1 What? | что?
+5 r243#4 [калька; калька]
+ -1 What...? | что...?
+ E: For years now, the Kajihira Group has been secretly\nplanning an absolutely massive redevelopment project.
+ O: уже много лет группа кадзихира тайно\nпланирует абсолютно масштабный проект реконструкции.
+ N: уже много лет группа кадзихира тайно\nпланирует грандиозный проект реконструкции.
+ W: «absolutely massive» → не «абсолютно масштабный»
+ +1 And where were they planning it?\nThis plot of land right here. | и где они это планировали?\nпрямо здесь, на этом участке земли.
+6 r243#6 [калька; калька]
+ -1 What? | что?
+ E: For years now, the Kajihira Group has been secretly planning\nan absolutely massive redevelopment project.
+ O: уже много лет группа кадзихира тайно планирует\nабсолютно масштабный проект реконструкции.
+ N: уже много лет группа кадзихира тайно планирует\nграндиозный проект реконструкции.
+ W: то же, вариант #6
+ +1 Up in the city. A huge plot of land...\nCheck it out. | в городе. огромный участок земли...\nвзгляни.
+7 r245#4 [единообразие; единообразие, имя/термин]
+ -1 And where were they planning it?\nThis plot of land right here. | и где они это планировали?\nпрямо здесь, на этом участке земли.
+ E: That's the ADDC.
+ O: это црму.
+ N: это addc.
+ W: «црму» → «addc», как в словаре
+ +1 Yup. The area around it, too. | ага. и район вокруг него тоже.
+8 r245#6 [единообразие; единообразие, имя/термин]
+ -1 Up in the city. A huge plot of land...\nCheck it out. | в городе. огромный участок земли...\nвзгляни.
+ E: That's the ADDC.
+ O: это црму.
+ N: это addc.
+ W: «црму» → «addc», как в словаре
+ +1 Not just their building.\nThe whole damn area. | не только их здание.\nвесь чертов район.
+9 r247#4 [калька; калька]
+ -1 Yup. The area around it, too. | ага. и район вокруг него тоже.
+ E: To be precise, Kajihira wanted all the land\nbelonging to the Medical Institute.
+ O: если быть точным, кадзихира хотел всю землю,\nпринадлежащую медицинскому институту.
+ N: точнее говоря, кадзихира хотел всю землю,\nпринадлежащую медицинскому институту.
+ W: «to be precise» → не «если быть точным»
+ +1 Which, as you know, is managed by none\nother than the Ministry of Health. | а им, как ты знаешь, управляет\nне кто иное, как министерство здравоохранения.
+10 r250#4 [смысл; смысл]
+ -1 <color=ｍonologue>(So Kajihira's redevelopment plan was premised on\ngetting land from the Ministry of Health...)</color> | <color=ｍonologue>(значит, план реконструкции кадзихиры основывался на\nполучении земли от министерства здравоохранения...)</color>
+ E: That explains why Kajihira\nneeded to talk to Minister Kazami.
+ O: это объясняет, почему кадзихире\nнужно было поговорить с министром казамой.
+ N: это объясняет, почему кадзихире\nнужно было поговорить с министром казами.
+ W: «казама» → «казами»
+ +1 If they want to go forward with the redevelopment,\nthey'll have to shut the Institute down. Including the ADDC. | если они хотят продолжить реконструкцию,\nим придется закрыть институт. включая addc.
+11 r250#6 [калька; калька]
+ -1 <color=ｍonologue>(So Kajihira's redevelopment plan was premised on\ngetting land from the Ministry of Health...)</color> | <color=ｍonologue>(значит, план реконструкции кадзихиры основывался на\nполучении земли от министерства здравоохранения...)</color>
+ E: So for Kajihira's plan to work,\nhe needed to go through Minister Kazami.
+ O: таким образом, чтобы план кадзихиры сработал,\nему нужно было пройти через министра казаму.
+ N: так что для плана кадзихиры\nбез министра казами было не обойтись.
+ W: «go through Minister Kazami» → не «пройти через министра»; «казама» → «казами»
+ +1 If they want to redevelop, they'll have to\nshut the Institute down. And the ADDC with it. | если они хотят провести реконструкцию, им придется\nзакрыть институт. и addc вместе с ним.
+12 r251#4 [единообразие; единообразие, имя/термин]
+ -1 That explains why Kajihira\nneeded to talk to Minister Kazami. | это объясняет, почему кадзихире\nнужно было поговорить с министром казами.
+ E: If they want to go forward with the redevelopment,\nthey'll have to shut the Institute down. Including the ADDC.
+ O: если они хотят продолжить реконструкцию,\nим придется закрыть институт. включая црму.
+ N: если они хотят продолжить реконструкцию,\nим придется закрыть институт. включая addc.
+ W: «црму» → «addc», как в словаре
+ +1 But is getting just one bigwig\non board with the project enough? | но достаточно ли заручиться поддержкой всего лишь одного крупного чиновника\nдля реализации проекта?
+13 r251#6 [единообразие; единообразие, имя/термин]
+ -1 So for Kajihira's plan to work,\nhe needed to go through Minister Kazami. | так что для плана кадзихиры\nбез министра казами было не обойтись.
+ E: If they want to redevelop, they'll have to\nshut the Institute down. And the ADDC with it.
+ O: если они хотят провести реконструкцию, им придется\nзакрыть институт. и црму вместе с ним.
+ N: если они хотят провести реконструкцию, им придется\nзакрыть институт. и addc вместе с ним.
+ W: то же
+ +1 And that's all he needs?\nTo convince this one guy? | и это все, что ему нужно?\nуговорить одного-единственного человека?
+14 r252#6 [калька; калька]
+ -1 If they want to redevelop, they'll have to\nshut the Institute down. And the ADDC with it. | если они хотят провести реконструкцию, им придется\nзакрыть институт. и addc вместе с ним.
+ E: And that's all he needs?\nTo convince this one guy?
+ O: и это все, что ему нужно?\nубедить этого одного парня?
+ N: и это все, что ему нужно?\nуговорить одного-единственного человека?
+ W: «this one guy» → не «этого одного парня»
+ +1 It is in this case.\nApparently Kazami was already planning to shut it down. | в данном случае да.\nпохоже, казами уже планировал закрыть его.
+15 r253#4 [смысл; смысл]
+ -1 But is getting just one bigwig\non board with the project enough? | но достаточно ли заручиться поддержкой всего лишь одного крупного чиновника\nдля реализации проекта?
+ E: It is in this case. Apparently Kazami was already\nplanning to shut the center down.
+ O: в данном случае да. похоже, казама уже\nпланировал закрыть центр.
+ N: в данном случае да. похоже, казами уже\nпланировал закрыть центр.
+ W: «казама» → «казами»
+ +1 Huh? | а?
+16 r253#6 [смысл; смысл]
+ -1 And that's all he needs?\nTo convince this one guy? | и это все, что ему нужно?\nуговорить одного-единственного человека?
+ E: It is in this case.\nApparently Kazami was already planning to shut it down.
+ O: в данном случае да.\nпохоже, казама уже планировал закрыть его.
+ N: в данном случае да.\nпохоже, казами уже планировал закрыть его.
+ W: то же, вариант #6
+ +1 Hm? | хм?
+17 r256#6 [калька; калька]
+ -1 See, the Institute was created for the specific purpose\nof addressing Japan's aging population. | видишь ли, институт был создан специально для того, чтобы\nрешить проблему старения населения японии.
+ E: But over the past ten years it's been\nnothing but a black hole.
+ O: но за последние десять лет это была\nне что иное, как черная дыра.
+ N: но последние десять лет институт\nбыл просто бездонной ямой.
+ W: «nothing but a black hole» → не «это была не что иное, как черная дыра»
+ +1 People even started calling them tax thieves. | люди даже начали называть их налоговыми\nворами.
+18 r258#6 [калька; калька]
+ -1 People even started calling them tax thieves. | люди даже начали называть их налоговыми\nворами.
+ E: And hey, management's mostly old ex-government\nofficials. So not too far off.
+ O: и эй, руководство — это в основном старые бывшие правительственные\nчиновники. так что не слишком далеко от истины.
+ N: и, кстати, руководство — в основном бывшие чиновники в летах.\nтак что недалеко от истины.
+ W: «and hey» → не «и эй»; «не слишком далеко от истины» — калька
+ +1 I see. So, if the Minister of Health\nsays their time's up... | понятно. так что, если министр здравоохранения\nскажет, что их время вышло...
+19 r260#4 [единообразие; единообразие, имя/термин]
+ -1 I see. So if the Minister of Health\nsays that time's up... | понятно. так что, если министр здравоохранения\nскажет, что время вышло...
+ E: Bye bye, ADDC, hello giant plot of land.
+ O: прощай, црму, здравствуй, гигантский участок земли.
+ N: прощай, addc, здравствуй, гигантский участок земли.
+ W: «црму» → «addc», как в словаре
+ +1 Wouldn't that reflect poorly on Kazami, though? | разве это не бросит тень на\nказами?
+20 r262#6 [калька; калька]
+ -1 Wouldn't that reflect poorly on the Minister? | разве это не бросит тень на\nминистра?
+ E: As long as he gets a kickback,\nwould he even care?
+ O: если он получит откат,\nбудет ли ему вообще дело?
+ N: если он получит откат,\nкакое ему вообще будет дело?
+ W: «would he even care?» → не «будет ли ему вообще дело?»
+ +1 So yeah, Kajihira found the Minister,\nand gave him exactly what he wanted. | так что да, кадзихира нашёл министра\nи дал ему именно то, что тот хотел.
+21 r263#6 [калька; калька]
+ -1 As long as he gets a kickback,\nwould he even care? | если он получит откат,\nкакое ему вообще будет дело?
+ E: So yeah, Kajihira found the Minister,\nand gave him exactly what he wanted.
+ O: итак, да, кадзихира нашёл министра\nи дал ему именно то, что он хотел.
+ N: так что да, кадзихира нашёл министра\nи дал ему именно то, что тот хотел.
+ W: «so yeah» → не «итак, да»; «он хотел» двусмысленно
+ +1 Straight-up bribery. | чистой воды взяточничество.

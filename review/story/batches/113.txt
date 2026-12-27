@@ -1,0 +1,347 @@
+## speech_list_judge_main_c10
+1 r195#6
+ E: The name's Yagami.\nDon't worry, I won't stick around much longer.
+ R: меня зовут ягами.\nне волнуйся, я надолго не задержусь.
+2 r196#4
+ E: Just tell your boss\nI dropped by to say hello.
+ R: просто скажи своему боссу,\nчто ягами заходил поздороваться.
+3 r196#6
+ E: Just tell your boss Yagami\ndropped by to say hello.
+ R: просто скажи своему боссу, что ягами\nзаходил поздороваться.
+4 r197#4
+ E: And why's that?
+ R: и зачем это?
+5 r197#6
+ E: ...What's going on here?
+ R: ...что здесь происходит?
+6 r198#4
+ E: Look, just tell him, okay?\nI've gotta run.
+ R: слушай, просто скажи ему, ладно?\nмне нужно бежать.
+7 r198#6 [кальк]
+ E: Nothing. Just tell him, okay?\nAnyway, I've gotta run.
+ R: ничего. просто скажи ему, ладно?\nв любом случае, мне нужно бежать.
+8 r199
+ E: (That should do it.\nWhere to next?)
+ R: (должно сработать.\nкуда дальше?)
+9 r200
+ E: So, this is Romance of the Three Kinkdoms?
+ R: так, это "романтика трёх королевств"?
+10 r201#4
+ E: How 'bout stopping in for a round, pal?\nWe got the finest girls to satisfy any kink!
+ R: как насчёт того, чтобы заглянуть, приятель?\nу нас лучшие девушки на любой вкус!
+11 r201#6
+ E: Hey, pal! How 'bout stopping in for a round?\nWe got the girls for any kink!
+ R: эй, приятель! как насчёт того, чтобы заглянуть?\nу нас девушки на любой вкус!
+12 r202
+ E: Do you work here?
+ R: ты здесь работаешь?
+13 r203
+ E4: Yeah! Just come on in, buddy!\nI'll give you a great deal!
+ E6: Yup! Just come on in, buddy!\nI'll give you a great deal!
+ R: ага! заходи, дружище!\nсделаю тебе хорошую скидку!
+14 r204
+ E: This is a Matsugane place, right?
+ R: это заведение мацугане, верно?
+15 r205#4
+ E: Huh? What're you... I, uh...\nI don't want any trouble, man.
+ R: а? что ты... я, э...\nмне не нужны проблемы, чувак.
+16 r205#6
+ E: Huh? What...? I don't know, uh...\nI don't want any trouble, man.
+ R: а? что...? я не знаю, э...\nмне не нужны проблемы, чувак.
+17 r206
+ E: It's not like that.
+ R: всё не так.
+18 r207#4
+ E: Just tell your boss Yagami stopped by.
+ R: просто скажи своему боссу, что ягами \n заходил.
+19 r207#6
+ E: Just tell your boss something.\nYagami stopped by.
+ R: просто скажи своему боссу что-нибудь.\nягами заходил.
+20 r208#4
+ E: Uh... I'm not sure I follow.
+ R: э... я не совсем понимаю.
+21 r208#6
+ E: Yagami? I don't get it...
+ R: ягами? я не понимаю...
+22 r209#4
+ E: Just do it, okay? I gotta go.
+ R: просто сделай это, ладно? мне пора.
+23 r209#6
+ E: It's fine. There's not much else to it.\nNow, I better go.
+ R: всё нормально. больше ничего.\nа теперь мне лучше идти.
+24 r210
+ E: (That should do it.\nWhere to next?)
+ R: (должно сработать.\nкуда дальше?)
+25 r211
+ E4: So this place is Fantastic Romance.
+ E6: So this place is Fantastic Romance?
+ R: значит, это "фантастический роман".
+26 r212#4
+ E: ...Huh?
+ R: ...а?
+27 r212#6
+ E: Huh?
+ R: а?
+28 r213
+ E: It's good to see you, gentlemen!
+ R: рады вас видеть, господа!
+29 r214#4
+ E: Don't "good to see you" me.\nYou're late on your payment and you know it.
+ R: не надо меня "рады видеть".\nвы просрочили платёж, и вы это знаете.
+30 r214#6
+ E: Sure. You've been late on\nyour payments.
+ R: конечно. вы просрочили\nплатежи.
+31 r215#4
+ E: I'm sorry, sir.\nOur sales haven't been the best this month...
+ R: простите, сэр.\nв этом месяце продажи не очень...
+32 r215#6
+ E: I'm sorry, sir.\nOur sales have been down...
+ R: простите, сэр.\nв этом месяце продажи упали...
+33 r216#4
+ E: Then work on your pitch. Just being open's\nnot enough to bring in customers.
+ R: тогда поработайте над своей подачей. просто быть открытыми\nнедостаточно, чтобы привлечь клиентов.
+34 r216#6
+ E: Then work on your pitch.\nYou can't just sit and wait for customers.
+ R: тогда поработайте над своей подачей.\nнельзя просто сидеть и ждать клиентов.
+35 r217#4
+ E: Looks like you're right on time, Tak!
+ R: похоже, ты как раз вовремя, так!
+36 r217#6
+ E: Hey, Tak! Looks like you're right on time!
+ R: эй, так! похоже, ты как раз \n вовремя!
+37 r218#4
+ E: Go on, introduce yourself!
+ R: давай, представься!
+38 r218#6
+ E: Go on, let's see your big entrance!
+ R: давай, покажи свой грандиозный вход!
+39 r219#4
+ E: ...Yeah, sure.
+ R: ...да, конечно.
+40 r219#6
+ E:  Yeah, sure.
+ R: да, конечно.
+41 r220
+ E4: Excuse me, are you guys open?
+ E6: Excuse me. You guys open?
+ R: простите, вы открыты?
+42 r221#4
+ E: Welcome, sir. We—
+ R: добро пожаловать, сэр. мы—
+43 r221#6
+ E: Welcome, sir...
+ R: добро пожаловать, сэр...
+44 r222#4
+ E: What the! Yagami!?
+ R: что за! ягами!?
+45 r222#6
+ E: What the... Yagami!?
+ R: что за... ягами!?
+46 r223#4
+ E: Oh, are you from the Matsugane Family?\nIt's good to see you.
+ R: о, ты из семьи мацугане?\nрад тебя видеть.
+47 r223#6
+ E: Oh, huh! You from the\nMatsugane Family? Evening.
+ R: о, а! ты из\nсемьи мацугане? добрый вечер.
+48 r224
+ E: Who the fuck do you think you are,\nstrollin' up on us like it's no big deal?
+ R: какого чёрта ты о себе возомнил,\nразгуливаешь тут, как ни в чём не бывало?
+49 r225#4
+ E: I wanna see Captain Hamura.\nKnow where he is?
+ R: я хочу видеть капитана хамуру.\nзнаешь, где он?
+50 r225#6
+ E: I wanna see Captain Hamura.\nGot any idea where he is?
+ R: я хочу видеть капитана хамуру.\nесть идеи, где он?
+51 r226#4
+ E: You little shit.\nWho do you think you're talking to!?
+ R: ты, мелкий засранец.\nс кем, ты думаешь, разговариваешь!?
+52 r226#6
+ E: You what...? Little shit.\nWho do you think you're talking to!?
+ R: что ты...? мелкий засранец.\nс кем, ты думаешь, разговариваешь!?
+53 r227#4
+ E: You're never meetin' Hamura...\n'cause you're gonna die right here!
+ R: ты никогда не встретишься с хамурой...\nпотому что ты умрёшь прямо здесь!
+54 r227#6
+ E: You're never meetin' the captain...\n'cause you're gonna die right here!
+ R: ты никогда не встретишься с капитаном...\nпотому что ты умрёшь прямо здесь!
+55 r228
+ E: Heh. Satisfied?
+ R: хех. доволен?
+56 r229#4
+ E: Dammit!
+ R: чёрт!
+57 r229#6
+ E: Gah...! Shit!
+ R: ааа...! чёрт!
+58 r230#4
+ E: If you know what's good for you,\nyou'll report this to your family.
+ R: если хочешь жить,\nдоложи об этом своей семье.
+59 r230#6
+ E: If I were you, I'd report this\nto the family.
+ R: на твоём месте я бы доложил об этом\nсемье.
+60 r231#4
+ E: I'm out of here.
+ R: я ухожу.
+61 r231#6
+ E: Now, I should get going.
+ R: а теперь мне пора идти.
+62 r232
+ E: (That should do it.\nWhere to next?)
+ R: (должно сработать.\nкуда дальше?)
+63 r233
+ E: (All right, I've been everywhere\nKaito-san mentioned.)
+ R: (хорошо, я побывал везде,\nгде говорил кайто-сан.)
+64 r234#4
+ E: Yo, it's Kaito.\nThat was freakin' amazing, Tak.
+ R: йоу, это кайто.\nэто было чертовски круто, так.
+65 r234#6
+ E: Yo, it's Kaito. That was freakin' amazing, Tak.\nNice job out there.
+ R: йоу, это кайто. это было чертовски круто, так.\nотличная работа.
+66 r235
+ E: You think?
+ R: ты так думаешь?
+67 r236#4
+ E: Yup, absolute perfection.\nHamura'll have guys on your ass in no time.
+ R: ага, абсолютное совершенство.\nхамура мигом пришлёт своих ребят.
+68 r236#6
+ E: Yup, absolute perfection. If I know Hamura,\nhe'll have guys on your ass in no time.
+ R: ага, абсолютное совершенство. если я знаю \n хамуру,[email protected]он мигом пришлёт своих ребят.
+69 r237#4
+ E: Just keep walkin' around town.\nWon't be long 'til they jump you.
+ R: просто гуляй по городу.\nнедолго тебе осталось ждать, пока они на тебя набросятся.
+70 r237#6
+ E: All you gotta do is just keep walkin' around town.\nWon't be long 'til they jump you.
+ R: всё, что тебе нужно делать, это просто гулять по городу.\nнедолго тебе осталось ждать, пока они на тебя набросятся.
+71 r238#4
+ E: Got it.
+ R: понял.
+72 r238#6
+ E: Okay.
+ R: хорошо.
+73 r239#4
+ E: Yo, Tak. Why don't you head somewhere\nwith less people hangin' around?
+ R: эй, так. почему бы тебе не пойти куда-нибудь,\nгде меньше людей шатается?
+74 r239#6
+ E: Yo, Tak. Why don't you head somewhere\nwith less people?
+ R: эй, так. почему бы тебе не пойти куда-нибудь,\nгде меньше людей?
+75 r240#4
+ E: Those Matsugane assholes aren't dumb\nenough to jump you with so many witnesses in sight.
+ R: эти кретины из мацугане не настолько тупые,\nчтобы нападать на тебя при таком количестве свидетелей.
+76 r240#6
+ E: They aren't dumb enough to jump you\nwith so many witnesses.
+ R: они не настолько тупые, чтобы нападать на тебя\nпри таком количестве свидетелей.
+77 r241
+ E: Where'd you have in mind?
+ R: куда ты предлагаешь пойти?
+78 r242
+ E: I was thinkin' the Champion District.
+ R: я думал о районе чемпионов.
+79 r243#4
+ E: Streets're so narrow there they'll\nbe more than happy to ambush you.
+ R: улицы там такие узкие, что они\nбудут более чем рады устроить тебе засаду.
+80 r243#6
+ E: Streets're so narrow there, they'll be\nlicking their chops.
+ R: улицы там такие узкие, что они будут\nоблизываться.
+81 r244#4
+ E: Well that's a scary thought...\nBut okay. I'll head over now.
+ R: ну, это страшная мысль...\nно ладно. я сейчас пойду туда.
+82 r244#6
+ E: Well, that's a scary thought... but okay.
+ R: ну, это страшная мысль... но ладно.
+83 r245#4
+ E: Get after him, Tak! Make him cough\nup all he knows about Hamura!
+ R: взять его, так! заставь его выложить\nвсё, что он знает о хамуре!
+84 r245#6
+ E: Get after him, Tak!\nWe need his info on Hamura!
+ R: взять его, так!\nнам нужна информация о хамуре!
+85 r246
+ E: Got it!
+ R: понял!
+86 r249#4
+ E: Phew. I think we lost 'em.
+ R: фух. кажется, мы их оторвали.
+87 r249#6
+ E: Okay... I think we lost 'em.
+ R: хорошо... кажется, мы их оторвали.
+88 r250
+ E: What about... Kaito-san?
+ R: а как насчет... кайто-сана?
+89 r251#4
+ E: Hamura shot him in the stomach...\nso he'd have to carry him out. After that, I dunno.
+ R: хамура выстрелил ему в живот...\nтак что им пришлось его унести. после этого, я не знаю.
+90 r251#6
+ E: Hamura shot him in the stomach... Those yakuza\nhave him now. That's all we know.
+ R: хамура выстрелил ему в живот... эти якудза\nтеперь его держат. это всё, что мы знаем.
+91 r252#4
+ E: Dammit. We've gotta go after him!
+ R: черт. мы должны идти за ним!
+92 r252#6
+ E: Damn it! We've gotta go after him!
+ R: черт! мы должны идти за ним!
+93 r253#4
+ E: ...Hold on.\nHow'd you know where we were?
+ R: ...подожди.\nоткуда ты узнал, где мы?
+94 r253#6
+ E: ...Hold on. How'd you know\nwhere we were?
+ R: ...подожди. откуда ты узнал,\nгде мы?
+95 r254#4
+ E: I was sittin' in the van listening in on the Matsugane office.\nThey all rolled out, so I followed.
+ R: я сидел в фургоне и слушал офис мацугане.\nони все выехали, поэтому я последовал за ними.
+96 r254#6
+ E: I was listening to the Matsugane office, since I was\nstuck sitting back here. They rolled out, so I followed.
+ R: я слушал офис мацугане, так как я\nторчал здесь. они выехали, поэтому я последовал за ними.
+97 r255#4 [кальк]
+ E: Do you know where Hamura's holed up, then?\nMaybe they dropped a hint while you were listening.
+ R: тогда ты знаешь, где скрывается хамура?\nможет быть, они обмолвились, пока ты слушал.
+98 r255#6 [кальк]
+ E: Do you know where Hamura's holed up, then?\nWas there any hint of it as you listened?
+ R: тогда ты знаешь, где скрывается хамура?\nбыли ли какие-нибудь намёки, пока ты слушал?
+99 r256
+ E: Hm... I did hear them mention\nthe "Soleil Building" once or twice.
+ R: хм... я слышал, как они упоминали\n"здание солей" пару раз.
+100 r257#4
+ E: You think that's where\nthey took Kaito-san?
+ R: думаешь, это то место,\nкуда они отвезли кайто-сана?
+101 r257#6
+ E: Soleil...? Think that's where they\ntook Kaito-san?
+ R: солей...? думаешь, это то место, куда они\nотвезли кайто-сана?
+102 r258#4
+ E: Can't say for sure.\nHe could be anywhere, really.
+ R: не могу сказать наверняка.\nна самом деле он может быть где угодно.
+103 r258#6
+ E: Can't say for sure.\nHe could be anywhere.
+ R: не могу сказать наверняка.\nон может быть где угодно.
+104 r259#4
+ E: But it's worth lookin' into. It sounded like\nSoleil has been abandoned for a while.
+ R: но стоит проверить. похоже, что\nсолей был заброшен на какое-то время.
+105 r259#6
+ E: But I think it's gotta be some kinda\nabandoned building in Kamurocho.
+ R: но я думаю, это должно быть какое-то\nзаброшенное здание в камурочо.
+106 r260
+ E4: We can second-guess ourselves later,\nthen. Let's get moving.
+ E6: We can second-guess ourselves later.\nLet's go.
+ R: тогда мы можем гадать потом.\nпоехали.
+107 r261#4
+ E: Sounds good.
+ R: звучит неплохо.
+108 r261#6
+ E: Yeah.
+ R: да.
+109 r262#4
+ E: That's it.\nThe Soleil Building.
+ R: это оно.\nздание солей.
+110 r262#6
+ E: That's the Soleil Building.
+ R: это здание солей.
+111 r263#4
+ E: Hold on, I recognize those guys out front.\nThey're Matsugane for sure.
+ R: подожди, я узнаю этих парней у входа.\nони точно из мацугане.
+112 r263#6
+ E: I recognize those guys out front.\nThey're Matsugane for sure.
+ R: я узнаю этих парней у входа.\nони точно из мацугане.
+113 r264#4
+ E: Does that mean Kaito-san's\nactually in there?
+ R: значит ли это, что кайто-сан\nдействительно там?
+114 r264#6
+ E: What does that mean for Kaito-san?\nHe's actually in there?
+ R: что это значит для кайто-сана?\nон действительно там?

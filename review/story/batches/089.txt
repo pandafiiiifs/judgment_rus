@@ -1,0 +1,329 @@
+## speech_list_judge_main_c08
+1 r59#6
+ E: ...then put it back where they found it.\nAll within the course of an hour.
+ R: ...а потом вернул его на место.\nи всё это в течение часа.
+2 r60#4
+ E: So the only thing missing was a bullet?
+ R: так что пропала только пуля?
+3 r60#6
+ E: Just... missing a bullet?
+ R: только... пуля пропала?
+4 r61
+ E: Not even that, if you'd believe it.\nThey got rid of any sign it'd ever been used.
+ R: даже её нет, поверишь ли.\nони избавились от любых следов использования.
+5 r62#4
+ E: Maybe if we look at the bullet\nfrom Shintani's body...
+ R: может, если мы посмотрим на пулю\nиз тела синтани...
+6 r62#6
+ E: Maybe... if we look at the bullet\nfrom Shintani's body...
+ R: может... если мы посмотрим на пулю\nиз тела синтани...
+7 r63#4
+ E: Not gonna happen.\nNothing spectacular about a single bullet.
+ R: не получится.\nнет ничего особенного в одной пуле.
+8 r63#6
+ E: A single mass-produced bullet\nwon't prove a thing. Don't bother.
+ R: одна серийная пуля\nничего не докажет. не стоит и пытаться.
+9 r64
+ E: <color=ｍonologue>(So we can't prove the murderer\nstole the gun...)</color>
+ R: <color=ｍonologue>(значит, мы не можем доказать, что убийца\nукрал пистолет...)</color>
+10 r65#4
+ E: By the way.\nDid you tell anyone you got attacked?
+ R: кстати.\nты кому-нибудь рассказывал о нападении?
+11 r65#6
+ E: By the way, Ayabe. Did you tell anyone\nyou got attacked? Or make a formal report?
+ R: кстати, аябе. ты кому-нибудь рассказывал,\nчто на тебя напали? или подавал официальный рапорт?
+12 r66#4
+ E: Nope. I mean, nothing even got stolen.\nReporting it just would've put me in more trouble.
+ R: нет. ну, ничего же не украли.\nзаявление только добавило бы мне проблем.
+13 r66#6
+ E: Nope. Nothing even got stolen, and reporting it\nwould have been... trouble.
+ R: нет. ничего же не украли, а заявление\nпривело бы к... проблемам.
+14 r67
+ E4: Don't wanna draw attention\nto your side job, huh?
+ E6: Don't wanna draw attention\nto your side job, huh?　
+ R: не хочешь привлекать внимание\nк своей подработке, да?
+15 r68
+ E: Sucks being a dirty cop.\nA real detective could've reported it.
+ R: вот она, жизнь грязного копа.\nнастоящий детектив мог бы сообщить об этом.
+16 r69#4
+ E: ...Can't argue there.
+ R: ...не поспоришь.
+17 r69#6
+ E: Well, ya got me there.
+ R: что ж, ты прав.
+18 r70
+ E: The culprit must've been\ncounting on that, though.
+ R: преступник, должно быть,\nрассчитывал на это.
+19 r71
+ E: They went after you specifically 'cause\nthey knew you wouldn't make a big deal out of it.
+ R: они напали именно на тебя, потому что\nзнали, что ты не станешь поднимать шум.
+20 r72
+ E: So it was all planned...
+ R: так что всё было спланировано...
+21 r73#4
+ E: Planned or not, the bullet that killed Shintani\nended up with your gun's rifling marks on it.
+ R: спланировано или нет, но на пуле, которая убила синтани,\nостались следы от нарезов твоего пистолета.
+22 r73#6
+ E: So, we know the bullet that killed Shintani\nended up with your gun's rifling marks on it.
+ R: итак, мы знаем, что на пуле, которая убила синтани,\nостались следы от нарезов твоего пистолета.
+23 r74
+ E: There's no denying that.
+ R: этого не отнять.
+24 r75#4
+ E: Yup. I only found out when\nthey hauled me in, though.
+ R: ага. я узнал об этом только тогда,\nкогда меня привели.
+25 r75#6
+ E: I only found out when\nthey hauled me in.
+ R: я узнал об этом только тогда,\nкогда меня привели.
+26 r76#4
+ E: ...No surprise they'd suspect me.\nThere's no reason not to at this point.
+ R: ...неудивительно, что они меня подозревают.\nна данный момент нет причин не делать этого.
+27 r76#6
+ E: No surprise they'd suspect me.\nThere's no reason <font_kind=yakuza_italic>not</font_kind> to at this point.
+ R: неудивительно, что они меня подозревают.\nна данный момент нет причин не делать этого.
+28 r77#4
+ E: But none of my coworkers\nsaid a damn word.
+ R: но никто из моих коллег\nни слова не сказал.
+29 r77#6
+ E: Thing is, none of my coworkers\nsaid a damn word.
+ R: дело в том, что никто из моих коллег\nни слова не сказал.
+30 r78#4
+ E: Hey, y'know how Kuroiwa's been\ndragging me all over town with him?
+ R: эй, знаешь, как куроива\nтаскает меня с собой по всему городу?
+31 r78#6
+ E: Y'know how Kuroiwa's been\ndragging me all over town with him?
+ R: знаешь, как куроива\nтаскает меня с собой по всему городу?
+32 r79#4
+ E: He prob'ly just wanted to make sure I didn't\nskip town. Only just realized that now.
+ R: наверное, он просто хотел убедиться, что я не\nсбегу из города. только сейчас это понял.
+33 r79#6
+ E: Prob'ly wanted to make sure I didn't skip town.\nWell, in hindsight, anyway.
+ R: наверное, хотел убедиться, что я не сбегу из города.\nну, оглядываясь назад, во всяком случае.
+34 r80
+ E: What did you say as your alibi?\nThat you were knocked out in the park?
+ R: что ты сказал в качестве алиби?\nчто ты был без сознания в парке?
+35 r81
+ E: Not a very believable story...
+ R: не очень убедительная история...
+36 r82#4
+ E: C'mon, you and I both know I didn't kill him.\nSomebody's pinnin' it on me!
+ R: да ладно, мы оба знаем, что я его не убивал.\nкто-то меня подставляет!
+37 r82#6
+ E: We both know I didn't kill Shintani.\nSomebody's pinnin' it on me!
+ R: мы оба знаем, что я не убивал синтани.\nкто-то меня подставляет!
+38 r84#4
+ E: Whaddya say, Yagami?\nYou think I got a chance?
+ R: что скажешь, ягами?\nдумаешь, у меня есть шанс?
+39 r84#6
+ E: Well, Yagami? This looks pretty bad.\nThink I got a chance?
+ R: ну, ягами? дела мои плохи.\nдумаешь, у меня есть шанс?
+40 r85#4
+ E: You'll be just fine.
+ R: всё будет хорошо.
+41 r85#6
+ E: ...Yeah, you'll be fine.
+ R: ...да, всё будет хорошо.
+42 r86#4
+ E: Well...\nGuess that was a dumb question.
+ R: ну...\nнаверное, это был глупый вопрос.
+43 r86#6
+ E: Nah... that was a dumb question.
+ R: да... это был глупый вопрос.
+44 r87#4
+ E: Nobody's gonna tell a guy his head's\non the chopping block.
+ R: никто не скажет парню, что его голова\nна плахе.
+45 r87#6
+ E: What're you s'posed to say?\n"Your head's on the chopping block"?
+ R: что ты должен сказать?\n"твоя голова на плахе"?
+46 r89
+ E: Listen up, Hoshino-kun.
+ R: слушай, хошино-кун.
+47 r90#4
+ E: Ayabe was set up by whoever killed Shintani.\nThat's what we've gotta work to prove.
+ R: аябе подставил тот, кто убил синтани.\nэто нам и нужно доказать.
+48 r90#6
+ E: Ayabe was set up by the real killer.\nThat's what we've gotta work to prove.
+ R: аябе подставил настоящий убийца.\nэто нам и нужно доказать.
+49 r91#4
+ E: You really trust Ayabe-san?\nWhat if he's lying to us?
+ R: ты действительно доверяешь аябе-сану?\nчто, если он нам врёт?
+50 r91#6
+ E: And... you really believe\nAyabe-san's story?
+ R: и... ты действительно веришь\nистории аябе-сана?
+51 r92#4
+ E: He might be a dark stain on the force,\nbut he's a decent guy. Smart, too.
+ R: он, может, и тёмное пятно на репутации полиции,\nно он порядочный парень. и умный.
+52 r92#6
+ E: Ayabe might be... a dark stain on the force,\nbut he's a decent, pretty smart guy.
+ R: аябе, может, и... тёмное пятно на репутации полиции,\nно он порядочный, довольно умный парень.
+53 r93#4
+ E: He wouldn't kill, especially not\nwith his own gun. Someone else did this.
+ R: он бы не стал убивать, тем более\nиз своего пистолета. это сделал кто-то другой.
+54 r93#6
+ E: He wouldn't kill, especially not with his own gun.\nSomeone else did this.
+ R: он бы не стал убивать, тем более из своего пистолета.\nэто сделал кто-то другой.
+55 r94#4
+ E: You think it's the Mole?
+ R: ты думаешь, это крот?
+56 r94#6
+ E: So... you think it's the Mole?
+ R: так... ты думаешь, это крот?
+57 r95#4
+ E: That's the most obvious suspect.
+ R: это самый очевидный подозреваемый.
+58 r95#6
+ E: Yeah. Well, that's the\nmost obvious suspect.
+ R: да. ну, это\nсамый очевидный подозреваемый.
+59 r96#4
+ E: Let's start by talking to someone close\nto the case. I've got a guy in mind.
+ R: давай начнем с разговора с кем-то,\nблизким к делу. у меня есть один человек на примете.
+60 r96#6
+ E: For starters, I need to look into someone\nclose to the Mole.
+ R: для начала мне нужно поговорить с кем-то,\nблизким к кроту.
+61 r97#4
+ E: Which would be...\nOh. Captain Hamura.
+ R: который был бы...\nо. капитан хамура.
+62 r97#6
+ E: Who's close to the Mole...?\nOh! Captain Hamura?
+ R: кто близок к кроту...?\nо! капитан хамура?
+63 r98#4
+ E: Mmhm.
+ R: мгм.
+64 r98#6
+ E: Yeah.
+ R: ага.
+65 r99#4
+ E: But nobody knows where he is, right?
+ R: но никто не знает, где он, \n верно?
+66 r99#6
+ E: But... we don't even know\nwhere he is, right?
+ R: но... мы даже не знаем,\nгде он, верно?
+67 r100#4
+ E: That's true...
+ R: это правда...
+68 r100#6
+ E: Maybe not.
+ R: может быть, и нет.
+69 r101#4
+ E: I wonder what Matsugane-san's\nthoughts are, though.
+ R: интересно, что думает\nмацугане-сан по этому поводу.
+70 r101#6
+ E: But something hit me.\nMatsugane-san's been pretty quiet.
+ R: но меня кое-что осенило.\nмацугане-сан был довольно тихим.
+71 r102#4
+ E: If anyone's gonna know where\nto find Hamura, it's him.
+ R: если кто-то и знает, где\nнайти хамуру, то это он.
+72 r102#6
+ E: Maybe he'll have some clues.
+ R: может, у него есть какие-то зацепки.
+73 r103#4
+ E: Good.
+ R: хорошо.
+74 r103#6
+ E: Right.
+ R: верно.
+75 r104#4
+ E: Well, I'll head back to the office then.
+ R: ну, тогда я вернусь в офис.
+76 r104#6
+ E: Well, I better head back\nto the office.
+ R: ну, мне лучше вернуться\nв офис.
+77 r105#4
+ E: I should tell Genda-sensei what we learned.
+ R: я должен рассказать генде-сенсею, что мы \n узнали.
+78 r105#6
+ E: I'll report everything\nto Genda-sensei.
+ R: я доложу обо всем\nгенде-сенсею.
+79 r106#4
+ E: Yagami-san. I don't know what you want,\nbut I'm gonna have to ask you to leave.
+ R: ягами-сан. я не знаю, чего вы хотите,\nно я вынужден попросить вас уйти.
+80 r106#6
+ E: Yagami-san... I dunno why you're here,\nbut you better leave.
+ R: ягами-сан... я не знаю, зачем вы здесь,\nно вам лучше уйти.
+81 r107#4
+ E: Sorry, but I need to talk to Matsugane-san.
+ R: извините, но мне нужно поговорить с \n мацугане-саном.
+82 r107#6
+ E: I just want to ask\nMatsugane-san something.
+ R: я просто хочу кое-что спросить\nу мацугане-сана.
+83 r108#4
+ E: He's not here.\nCan't tell you where he is, either.
+ R: его здесь нет.\nне могу сказать вам, где он.
+84 r108#6
+ E: He's not here.\nI can't tell you where he is.
+ R: его здесь нет.\nя не могу сказать вам, где он.
+85 r109#4
+ E: I told you, he's not here!
+ R: я же сказал, его здесь нет!
+86 r109#6
+ E: I told you the boss\nisn't fucking here!
+ R: я сказал, босса тут, блин,\nнет!
+87 r110#4
+ E: Hm? Looking for Higashi-aniki?\nHe's back in his office.
+ R: хм? ищете хигаши-аники?\nон вернулся в свой кабинет.
+88 r110#6
+ E: Huh? Looking for Higashi-aniki?\nHe's back in his office.
+ R: а? ищете хигаши-аники?\nон вернулся в свой кабинет.
+89 r111#4
+ E: What do you want?\nSticking your nose where it doesn't belong again?
+ R: чего тебе надо?\nопять суёшь свой нос куда не следует?
+90 r111#6
+ E: Huh? What now?\nYou still sniffing around?
+ R: а? что теперь?\nты все еще тут рыщешь?
+91 r112#4
+ E: I need to know where Hamura is.
+ R: мне нужно знать, где хамура.
+92 r112#6
+ E: I want to know where\nCaptain Hamura is.
+ R: я хочу знать, где\nкапитан хамура.
+93 r113#4
+ E: Still hiding.\nNot a clue where.
+ R: все еще прячется.\nпонятия не имею, где.
+94 r113#6
+ E: Still in hiding somewhere.
+ R: все еще где-то скрывается.
+95 r114#4
+ E: What about Matsugane-san?\nIs he back at the office?
+ R: а как насчет мацугане-сана?\nон вернулся в офис?
+96 r114#6
+ E: Then where's Matsugane-san?\nAt the office?
+ R: тогда где мацугане-сан?\nв офисе?
+97 r115#4
+ E: Use your head, Tak.\nNo way he's gonna stick around there.
+ R: включи мозги, так.\nон ни за что не останется там.
+98 r115#6
+ E: Don't be an idiot.\nNo way he's gonna stick around.
+ R: не будь идиотом.\nон ни за что не останется там.
+99 r116#4
+ E: Kaito-san?
+ R: кайто-сан?
+100 r116#6
+ E: Kaito-san...?
+ R: кайто-сан...?
+101 r117#4
+ E: Hamura and the boss're in the same boat.
+ R: хамура и босс в одной лодке.
+102 r117#6
+ E: He's hiding too. Hamura and the boss're\nin the same boat.
+ R: он тоже прячется. хамура и босс\nв одной лодке.
+103 r118#4
+ E: Those Kyorei assholes would hunt 'em down\nin an instant if they were easy to track.
+ R: эти сволочи из кёрей выследили бы их\nв мгновение ока, если бы их было легко отследить.
+104 r118#6
+ E: If they were that easy to track,\nthose Kyorei assholes would have 'em by now.
+ R: если бы их было так легко отследить,\nэти сволочи из кёрей уже бы их схватили.
+105 r119
+ E: Exactly. Wherever they are now,\nthey're safe.
+ R: именно. где бы они сейчас ни были,\nони в безопасности.
+106 r120#4
+ E: No idea where that'd be, though.
+ R: хотя понятия не имею, где это \n может быть.
+107 r120#6
+ E: Still, no idea where that'd be.
+ R: тем не менее, понятия не имею, \n где это может быть.
+108 r121#4
+ E: Can't you at least get in touch with 'em?
+ R: ты можешь хотя бы связаться с \n ними?
+109 r121#6
+ E: Can't you at least get\nin touch with 'em?
+ R: ты можешь хотя бы связаться\nс ними?

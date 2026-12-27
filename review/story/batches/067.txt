@@ -1,0 +1,359 @@
+## speech_list_judge_main_c06
+1 r331
+ E4: He must be taking Shintani-sensei's\ndeath pretty hard...
+ E6: He must be taking Shintani-sensei's death\npretty hard...
+ R: должно быть, смерть синтани-сенсея\nсильно его подкосила...
+2 r332
+ E: Go talk to Mafuyu.
+ R: поговори с мафую.
+3 r333
+ E: (Guess I should hear what\nMafuyu has to say.)
+ R: (наверное, стоит послушать, что\nскажет мафую.)
+4 r334#4
+ E: Did Sugiura-san end up finding anything?\nWhat's the latest?
+ R: сугиуре-сан удалось что-нибудь найти?\nкакие новости?
+5 r334#6
+ E: What about Sugiura-san? Any word?\nDid he find anything?
+ R: что насчет сугиуры-сан? есть новости?\nон что-нибудь нашел?
+6 r335
+ E: He did.
+ R: да.
+7 r336#4
+ E: Apparently Kajihira was trying to get\nKazami to close down the ADDC.
+ R: похоже, каджихира пытался заставить\nкадзами закрыть цлб.
+8 r336#6
+ E: Apparently Kajihira tried to get Kazami\nto close the ADDC.
+ R: похоже, каджихира пытался заставить кадзами\nзакрыть цлб.
+9 r337#4
+ E: Wait, what!?
+ R: подожди, что!?
+10 r337#6
+ E: Hm...? What!?
+ R: хм...? что!?
+11 r338#4
+ E: He wanted to use the Center's land\nfor his redevelopment project.
+ R: он хотел использовать землю центра\nдля своего проекта реконструкции.
+12 r338#6
+ E: Kajihira wanted the Center's land for his\nredevelopment project.
+ R: каджихира хотел землю центра для своего\nпроекта реконструкции.
+13 r339#4
+ E: But then the AD-9 research came out and threw a wrench\ninto things. Kajihira lost a lot of money.
+ R: но потом вышло исследование ad-9 и все испортило.\nкаджихира потерял много денег.
+14 r339#6
+ E: But the AD-9 research coming out threw a wrench\nin things. Kajihira lost a lot of money.
+ R: но появление исследования ad-9 все испортило.\nкаджихира потерял много денег.
+15 r340#4
+ E: Wait a second... That means he's connected\ndirectly to the ADDC!
+ R: подожди секунду... это значит, что он напрямую связан\nс цлб!
+16 r340#6
+ E: Wait... Then Kajihira and the ADDC—\nThey've been connected this whole time!?
+ R: подожди... значит, каджихира и цлб —\nони все это время были связаны!?
+17 r341
+ E: According to Hattori's article, at least.
+ R: судя по статье хаттори, по крайней \n мере.
+18 r342#4
+ E: Hattori-san wrote about it?
+ R: хаттори-сан написал об этом?
+19 r342#6
+ E: Hattori-san...? He was just here.
+ R: хаттори-сан...? он только что был здесь.
+20 r343
+ E: That's why I stopped by.\nI wanted to ask him about it in person.
+ R: вот почему я зашел.\nя хотел спросить его об этом лично.
+21 r344#4
+ E: So he hangs around when you don't want him,\nand then when you need him he's nowhere in sight...
+ R: то есть он болтается рядом, когда он не нужен,\nа когда он нужен, его нигде нет...
+22 r344#6
+ E: I see! Guess he's only ever around\nwhen you don't want him to be.
+ R: понятно! похоже, он появляется только тогда,\nкогда его не ждешь.
+23 r345#4
+ E: Guy's the worst, seriously.
+ R: он худший, серьезно.
+24 r345#6
+ E: Seriously, that guy's the worst.
+ R: серьезно, этот парень худший.
+25 r346
+ E: Hello?
+ R: алло?
+26 r347#4
+ E: Yagami-san? It's Sugiura.
+ R: ягами-сан? это сугиура.
+27 r347#6
+ E: Yagami-san?\nIt's Sugiura.
+ R: ягами-сан?\nэто сугиура.
+28 r348#4
+ E: Uh, did a woman just leave that\noffice you hang around in?
+ R: э, женщина только что вышла из\nофиса, где ты обычно бываешь?
+29 r348#6
+ E: Hey, did a woman just leave\nthe Genda office?
+ R: слушай, женщина только что вышла из\nофиса генды?
+30 r349#4
+ E: Hm? Oh, you must mean Mafuyu.
+ R: хм? о, ты, должно быть, имеешь \n в виду мафую.
+31 r349#6
+ E: Hm?\nOh, you must mean Mafuyu.
+ R: хм?\nо, ты, должно быть, имеешь в виду мафую.
+32 r350#4
+ E: Oh, I didn't know her name.\nShe's pretty though.
+ R: о, я не знал ее имени.\nно она красивая.
+33 r350#6
+ E: Not sure what her name is.\nGirl's pretty, though.
+ R: не знаю, как ее зовут.\nно девушка красивая.
+34 r351#4
+ E: Wait, does that mean you've been\nfollowing me?
+ R: подожди, это значит, ты\nследил за мной?
+35 r351#6
+ E: What's going on...?\nAre you following me?
+ R: что происходит...?\nты следишь за мной?
+36 r352#4
+ E: I'll tell you later. I'd worry more about\nall the yakuza tailing Mafuyu-san.
+ R: расскажу позже. я бы больше беспокоился о\nякудза, которые следят за мафую-сан.
+37 r352#6
+ E: I'll tell you later. Right now, what matters is\nthe yakuza tailing Mafuyu-san.
+ R: расскажу позже. сейчас важно то, что\nза мафую-сан следят якудза.
+38 r353
+ E: Huh?
+ R: а?
+39 r354#4
+ E: Yeah, it's like four yakuza, maybe more.
+ R: да, их четверо, может, больше.
+40 r354#6
+ E: Looks like four yakuza goons.\nCould be more nearby.
+ R: похоже на четверых якудза.\nрядом могут быть еще.
+41 r355
+ E4: What should I do?\nWe should do something, right?
+ E6: What should I do?\nWe have to do <font_kind=yakuza_italic>something</font_kind>, right?
+ R: что мне делать?\nмы должны что-то сделать, верно?
+42 r356
+ E: I'll be right there.\nWhere are you?
+ R: я буду там.\nгде ты?
+43 r357#4
+ E: Head straight to Theater Square\nonce you're down.
+ R: иди прямо на театральную площадь,\nкак выйдешь.
+44 r357#6
+ E: Head to Theater Avenue once you\nstep out of the office.
+ R: иди на театральную улицу, как только\nвыйдешь из офиса.
+45 r358#4
+ E: And be quick about it, yeah?\nI can't take 'em all by myself, Yagami-san!
+ R: и побыстрее, ладно?\nя не могу справиться с ними один, ягами-сан!
+46 r358#6
+ E: And do it quick, Yagami-san.\nI can't handle this on my own!
+ R: и побыстрее, ягами-сан.\nя не могу справиться с этим один!
+47 r359#4
+ E: You coming, Yagami-san?\nWhere are you?
+ R: ты идешь, ягами-сан?\nгде ты?
+48 r359#6
+ E: Yagami-san, you coming?\nWhere are you?
+ R: ягами-сан, ты идешь?\nгде ты?
+49 r360#4
+ E: I just left Genda's office.\nHow's Mafuyu?
+ R: я только что вышел из офиса генды.\nкак мафую?
+50 r360#6
+ E: Just left Genda's office.\nHow's Mafuyu?
+ R: только что вышел из офиса генды.\nкак мафую?
+51 r361#4
+ E: Fine for now... but maybe not much longer.\nThose yakuza are getting closer by the minute.
+ R: пока все хорошо... но, возможно, ненадолго.\nэти якудза приближаются с каждой минутой.
+52 r361#6
+ E: Fine for now... but maybe not much longer.\nThey're getting closer to Mafuyu-san by the minute.
+ R: пока все хорошо... но, возможно, ненадолго.\nони приближаются к мафую-сан с каждой минутой.
+53 r362
+ E: You've gotta hurry, Yagami-san.\nShe's just about to cross Theater Square.
+ R: ты должен поторопиться, ягами-сан.\nона вот-вот пересечет театральную площадь.
+54 r363
+ E4: Are you there, Yagami-san?\nMafuyu just went left down Theater Avenue.
+ E6: Are you there, Yagami-san?\nMafuyu just hung a left down Theater Avenue.
+ R: ты там, ягами-сан?\nмафую только что свернула налево на театральную улицу.
+55 r364#4
+ E: Got it, thanks.
+ R: понял, спасибо.
+56 r364#6
+ E: Okay, got it.
+ R: хорошо, понял.
+57 r365#4
+ E: She's got even more yakuza on her tail now.\nIt's way more than four by my count.
+ R: за ней теперь еще больше якудза.\nпо моим подсчетам, их гораздо больше четырех.
+58 r365#6
+ E: But she's got even more yakuza on her tail now.\nIt's not just four anymore.
+ R: но за ней теперь еще больше якудза.\nих уже не четверо.
+59 r366#4
+ E: Are they on her about some yakuza related case?\nWhat family are they from?
+ R: они следят за ней из-за какого-то дела, связанного с якудза?\nиз какой они семьи?
+60 r366#6
+ E: Yakuza following a prosecutor?\nWhat family are they from?
+ R: якудза следят за прокурором?\nиз какой они семьи?
+61 r367#4
+ E: I haven't figured that out.\nBetter to just get over to her, quick!
+ R: я пока не разобрался.\nлучше просто поскорее добраться до нее!
+62 r367#6
+ E: I can't tell yet.\nJust hurry up and get over here!
+ R: я пока не могу сказать.\nпросто поторопись и приходи сюда!
+63 r368#4
+ E: Yo, road's closed, pal.
+ R: эй, дорога закрыта, приятель.
+64 r368#6
+ E: Hey, hold it right there, pal!
+ R: эй, стой, приятель!
+65 r369
+ E: You're Yagami, yeah?
+ R: ты ягами, да?
+66 r370#4
+ E: I don't have time for this!
+ R: у меня нет на это времени!
+67 r370#6
+ E: I don't have time for this.
+ R: у меня нет на это времени.
+68 r371#4
+ E: Afraid that's not your call. We've got an appointment\nwith the lady prosecutor, y'see.
+ R: боюсь, это не тебе решать. у нас назначена встреча\nс этой дамочкой-прокурором, понимаешь?
+69 r371#6
+ E: That ain't a decision you get to make.\nWe got an appointment with that prosecutor broad.
+ R: это не тебе решать.\nу нас встреча с этой прокуроршей, понимаешь?
+70 r372
+ E: What?
+ R: что?
+71 r373
+ E: You heard me, asshole.\nNow step the fuck back, or else!
+ R: ты меня слышал, мудак.\nа теперь отвали, а то хуже будет!
+72 r374#4
+ E: Hrgh... Dammit!
+ R: хргх... черт!
+73 r374#6
+ E: Hrgh...\nDammit!
+ R: хргх...\nчерт!
+74 r375
+ E: Who are you?\nAnd why are you following Mafuyu!?
+ R: кто вы?\nи почему вы следите за мафую!?
+75 r376#4
+ E: Heh, don't think we're givin'\nup that easy!
+ R: хех, не думайте, что мы так легко\nсдадимся!
+76 r376#6
+ E: It ain't over yet...\nWe're not givin' up!
+ R: еще не конец...\nмы не сдаемся!
+77 r377
+ E4: Yo! Need a hand, Tak?
+ E6: Yo. Need a hand, Tak?
+ R: эй! нужна помощь, так?
+78 r378#4
+ E: Kaito-san.
+ R: кайто-сан.
+79 r378#6
+ E: Oh, Kaito-san.
+ R: о, кайто-сан.
+80 r379#4
+ E: I'm kinda bummed you started the party\nwithout me, man. I'm raring to go.
+ R: я немного расстроен, что ты начал вечеринку\nбез меня, чувак. я весь горю.
+81 r379#6
+ E: I'm kinda bummed you started the party without me, man.\nI'm raring to go.
+ R: я немного расстроен, что ты начал вечеринку без меня, чувак.\nя весь горю.
+82 r380#4 [кальк]
+ E: What the hell!?
+ R: что за черт!?
+83 r380#6
+ E: Wh-What!?
+ R: ч-что!?
+84 r381#4
+ E: Not a second too late. Mind taking care\nof these guys? I've gotta get after Mafuyu.
+ R: в самый последний момент. не мог бы ты разобраться\nс этими парнями? мне нужно догнать мафую.
+85 r381#6
+ E: Right on time. You handle these guys.\nI've gotta go save Mafuyu. 
+ R: как раз вовремя. разберись с этими парнями.\nмне нужно спасти мафую.
+86 r382#4
+ E: Mafuyu-chan?\nShe's not in trouble is she?
+ R: мафую-тян?\nона не в беде?
+87 r382#6
+ E: Mafuyu-chan?\nWho're these chumps?
+ R: мафую-тян?\nкто эти болваны?
+88 r383#4
+ E: Handle it, please! See ya.
+ R: разберись с ними, пожалуйста! увидимся.
+89 r383#6
+ E: Just do it! See you soon!
+ R: просто сделай это! увидимся!
+90 r384#4
+ E: I get it.\nYou guys are tailing Mafuyu-chan.
+ R: понятно.\nвы, ребята, следите за мафую-тян.
+91 r384#6
+ E: I get it now.\nYou guys are tailin' Mafuyu-chan, huh?
+ R: теперь понятно.\nвы, ребята, следите за мафую-тян, да?
+92 r385#4
+ E: I can't exactly let that\nkinda shit slide, assholes.
+ R: я не могу просто так\nзакрыть на это глаза, мудаки.
+93 r385#6
+ E: I can't exactly let that kinda shit\nslide, y'know.
+ R: я не могу просто так\nзакрыть на это глаза, знаете ли.
+94 r386#4
+ E: Sonuvabitch!
+ R: сукин сын!
+95 r386#6
+ E: You bastard...
+ R: ублюдок...
+96 r387#4
+ E: Can you hear me, Yagami-san?\nAre you still coming?
+ R: ты меня слышишь, ягами-сан?\nты все еще идешь?
+97 r387#6
+ E: Hey, Yagami-san, you hear me?\nAre you still coming?
+ R: эй, ягами-сан, слышишь меня?\nты все еще идешь?
+98 r388#4
+ E: I'm coming. How's Mafuyu?
+ R: иду. как мафую?
+99 r388#6
+ E: Sugiura!\nMafuyu still okay?
+ R: сугиура!\nс мафую все в порядке?
+100 r389#4
+ E: Safe. Over on Nakamichi Street now.\nHer and, uh... four more yakuza.
+ R: в безопасности. сейчас на улице накамичи.\nона и, э... еще четверо якудза.
+101 r389#6
+ E: Yeah. She's over on Nakamichi Street now.\nHer and, uh... four more yakuza.
+ R: ага. она сейчас на улице накамичи.\nона и, э-э... ещё четверо якудза.
+102 r390#4
+ E: I dunno if I can take 'em on my own.
+ R: не знаю, справлюсь ли я с \n ними один.
+103 r390#6
+ E: I dunno if I can take 'em\non my own.
+ R: не знаю, справлюсь ли я с ними\nв одиночку.
+104 r391
+ E: Got it.\nI'm turning onto Nakamichi Street now.
+ R: понял.\nя сворачиваю на улицу накамичи.
+105 r392#4
+ E: Hurry, okay?
+ R: поторопись, ладно?
+106 r392#6
+ E: Hurry.
+ R: поторопись.
+107 r393#4
+ E: Watch your back, Yagami-san!\nLooks like the yakuza are onto you!
+ R: берегись, ягами-сан!\nпохоже, якудза тебя заметили!
+108 r393#6
+ E: Hey, Yagami-san, watch out!\nThe yakuza noticed you!
+ R: эй, ягами-сан, осторожно!\nякудза тебя заметили!
+109 r394
+ E: Huh?
+ R: а?
+110 r395
+ E: All four of 'em are heading your way!
+ R: все четверо идут к тебе!
+111 r396
+ E: Got it.\nKeep an eye on Mafuyu for me.
+ R: понял.\nприсмотри за мафую.
+112 r397
+ E: You okay?
+ R: ты в порядке?
+113 r398
+ E: Yeah... I think so.
+ R: да... вроде того.
+114 r399
+ E: Who were they?
+ R: кто они были?
+115 r400#4
+ E: Not a clue. I'm only here\n'cause a friend tipped me off.
+ R: без понятия. я здесь только\nпотому что друг предупредил меня.
+116 r400#6
+ E: Sorry, not a clue.\nI'm only here 'cause a friend tipped me off.
+ R: извини, без понятия.\nя здесь только потому что друг предупредил.
+117 r402
+ E: Kaito-san helped, too.\nDon't forget to thank him later.
+ R: кайто-сан тоже помог.\nне забудь поблагодарить его позже.
+118 r403#4
+ E: I don't understand, though.\nWhy would the yakuza come after me?
+ R: я не понимаю, правда.\nзачем якудза преследовать меня?

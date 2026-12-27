@@ -1,0 +1,26 @@
+file	id	en	previous_ru	proposed_ru
+en/auth.bin	a03_015:cinema_telop/#1:#5	Who the fuck...?	кто, черт возьми...?	кто это, блядь...?
+en/auth.bin	a03_020:cinema_telop/#19:#4	Maybe they wouldn't have kicked you\nout of the fuckin' family.	может, тебя бы не вышвырнули\nиз чёртовой семьи.	"может, тебя бы не вышвырнули
+из этой ёбаной семьи."
+en/auth.bin	a08_030:cinema_telop/#18:#4	You fucking serious?\nGet the fuck out of here!	ты серьезно?\nубирайся отсюда к черту!	"ты что, охуел?
+пошёл нахуй отсюда!"
+en/auth.bin	a12_070:cinema_telop/#5:#4	Bullshit there's not.	чушь собачья, сможете.	хуй вам. я вас остановлю.
+en/auth.bin	a12_070:cinema_telop/#5:#5	That's some bullshit.	это хуйня.	хуйня. я вас остановлю.
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1161:#6	You dumbass!\nThe fuck were you thinkin'!?	ты придурок!\nкакого хрена ты вытворяешь!?	"тупица!
+ты о чём, блядь, думал!?"
+en/sound_auth.bin	speech_list_judge_main_c03:table/#83:#4	Yagami!\nYou followed me, asshole!?	ягами!\nты следил за мной, гад!?	"ягами!
+ты следил за мной, мудак!?"
+en/sound_auth.bin	speech_list_judge_main_c04:table/#187:#4	Well fuck right off! Your little detective\ngame has done enough damage!	да пошёл ты! твои игры в детектива\nуже натворили достаточно бед!	"да пошёл ты нахуй! твои игры в детектива
+уже натворили достаточно бед!"
+en/sound_auth.bin	speech_list_judge_main_c04:table/#187:#6	Time to back the fuck off!\nYou playing detective helps nobody!	пора отвалить!\nтвои игры в детектива никому не помогают!	"отъебись уже!
+твои игры в детектива никому не помогают!"
+en/talk.bin	judge_side_a15:0191	Fuck yeah she is. How old's this gal?	чёрт возьми, да. сколько ей лет?	ещё бы, блядь. сколько ей лет?
+en/talk.bin	judge_side_a19:0026	Yeah, fuck that. Watch where you're goin' next time, dumbass!	да, к черту это. смотри, куда идешь в следующий раз, тупица!	да пошло оно нахуй. в следующий раз смотри, куда идёшь, тупица!
+en/talk.bin	judge_friend_a23:0051	...Well, I'm fucked.	...ну, мне конец.	...ну, мне пиздец.
+en/talk.bin	judge_side_a48:0099	Calm the fuck down, man. We don't want the cops sniffing around here.	успокойся, чувак. нам не нужна здесь полиция.	успокойся, блядь. нам тут копы не нужны.
+en/talk.bin	judge_friend_a12:0214	"...You fuckin' with me? Huh!? Tell me why a place called ""Café Alps"" can't at least pour the right coffee!"	"...ты издеваешься надо мной? а!? скажи мне, почему заведение под названием ""кафе альпы"" не может хотя бы налить правильный кофе!"	...ты что, блядь, издеваешься? а!? почему в «кафе альпы» не могут хотя бы налить правильный кофе!?
+en/talk.bin	judge_side_a32:0538	You fucking with me, man?	ты чё, издеваешься надо мной, чувак?	ты чё, блядь, издеваешься?
+en/talk.bin	judge_friend_a51:0151	"You think you got me figured out, huh... Well, what if I just said ""fuck it"" to paying back the money?"	"думаешь, ты меня раскусил, а... ну, а что, если я просто скажу ""к черту"" и не верну деньги?"	думаешь, ты меня раскусил, а... а что, если я скажу «да ну нахуй» и не верну деньги?
+en/talk.bin	judge_side_a29:0280	Fuck this! I'm not going to stand here and let you lecture me!	к чёрту всё это! я не собираюсь стоять здесь и слушать твои лекции!	да пошло всё нахуй! я не собираюсь тут стоять и слушать твои лекции!
+en/character_npc_popup_text.bin	kamuro_daytime_woman_young_solo_03:text	Pesky asshole... I should just tell him no.	"надоедливый засранец... я должен просто сказать ему ""нет""."	назойливый мудак... надо просто сказать ему «нет».
+en/character_npc_popup_text.bin	gesuido_man_11:text	"It's been 5 years since I said ""fuck it"" to life."	"прошло 5 лет с тех пор, как я сказал life ""к черту это""."	пять лет назад я махнул на жизнь рукой и сказал: «да пошло всё нахуй».

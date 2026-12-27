@@ -1,0 +1,203 @@
+file	id	en	previous_ru	proposed_ru	explanation
+en/auth.bin	a01_020:cinema_telop/#21:#4	The fuck are you doing!?	какого чёрта ты творишь!?	какого хуя ты творишь!?	вопрос с the fuck
+en/auth.bin	a01_030:cinema_telop/#9:#4	Back the fuck off!	отвали!	отъебись!	fuck off
+en/auth.bin	a01_030:cinema_telop/#9:#5	Fuck you...	пошёл ты...	пошёл ты нахуй...	fuck you
+en/auth.bin	a02_020:cinema_telop/#23:#4	No one likes a fuckin' liar!	никто не любит чертовых лжецов!	никто не любит ёбаных лжецов!	fucking adjective
+en/auth.bin	a02_030:cinema_telop/#20:#4	Hey, man! What the fuck do you\nthink you're doing?	эй, мужик! какого черта ты\nвообще делаешь?	эй, мужик! какого хуя ты\nвообще делаешь?	вопрос с the fuck
+en/auth.bin	a02_030:cinema_telop/#23:#5	This is bullshit.\nYou guys had your turn.	это какая-то чушь.\nвы, ребята, уже ходили.	это хуйня.\nвы, ребята, уже ходили.	bullshit
+en/auth.bin	a03_010:cinema_telop/#47:#4	The fuck do you think you are!?	какого черта ты о себе возомнил!?	какого хуя ты о себе возомнил!?	вопрос с the fuck
+en/auth.bin	a03_020:cinema_telop/#32:#4	Fuck you!	пошёл ты!	пошёл ты нахуй!	fuck you
+en/auth.bin	a03_030:cinema_telop/#5:#4	Higashi... What in the fuck\nare you doing here? Are you alone?	хигаси... какого чёрта\nты здесь делаешь? ты один?	хигаси... какого хуя\nты здесь делаешь? ты один?	вопрос с the fuck
+en/auth.bin	a04_020:cinema_telop/#35:#5	The fuck!?	какого хрена!?	какого хуя!?	вопрос с the fuck
+en/auth.bin	a06_020:cinema_telop/#16:#4	Fuck off.	отвали.	отъебись.	fuck off
+en/auth.bin	a08_040:cinema_telop/#3:#4	Oh fuck you!	да пошел ты!	да пошёл ты нахуй!	fuck you
+en/auth.bin	a08_040:cinema_telop/#3:#5	Fuck you...!	пошел ты...!	пошёл ты нахуй...!	fuck you
+en/auth.bin	a10_020:cinema_telop/#26:#5	Don't give me that shit, asshole.	не неси эту чушь, придурок.	не неси эту чушь, мудак.	asshole
+en/auth.bin	a10_030:cinema_telop/#3:#4	Go fuck yourself, Tak.	пошёл ты, так.	пошёл ты нахуй, так.	fuck you
+en/auth.bin	a10_030:cinema_telop/#3:#5	Fuck you.	пошёл ты.	пошёл ты нахуй.	fuck you
+en/auth.bin	a10_030:cinema_telop/#10:#4	This time let's finish it\nfor real, asshole.	в этот раз мы покончим с тобой\nпо-настоящему, урод.	в этот раз мы покончим с тобой\nпо-настоящему, мудак.	asshole
+en/auth.bin	a11_005:cinema_telop/#20:#4	Drop the fucking act, asshole!	хватит нести чушь, урод!	хватит, блядь, ломать комедию, мудак!	проверено по исходной реплике
+en/auth.bin	a11_020:cinema_telop/#8:#4	What the fuck man!?	какого чёрта, мужик!?	какого хуя, мужик!?	вопрос с the fuck
+en/auth.bin	a12_070:cinema_telop/#5:#5	That's some bullshit.	это какая-то чушь.	это хуйня.	bullshit
+en/mission_mission_kind.bin	judge_m_BTL02_0010:mission_info	Hey asshole, that's my phone! I need it!	эй, придурок, это мой телефон! он мне нужен!	эй, мудак, это мой телефон! он мне нужен!	asshole
+en/mission_mission_kind.bin	judge_m_M12_00850:mission_info	So Kido, the ADDC's director, is a skirt chasing asshole, huh? Maybe Saori-san would be willing to pitch in again.	значит, кидо, директор аббс, придурок, гоняющийся за юбками, да? может быть, саори-сан захочет снова вмешаться.	значит, кидо, директор аббс, мудак, гоняющийся за юбками, да? может быть, саори-сан захочет снова вмешаться.	asshole
+en/sound_auth.bin	speech_list_btl_hact:table/#5:#4	Sugiura: Let go, asshole!\nKaito: Bastard's got my leg!	сугиура: отпусти, урод!\nкайто: ублюдок вцепился мне в ногу!	сугиура: отпусти, мудак!\nкайто: ублюдок вцепился мне в ногу!	asshole
+en/sound_auth.bin	speech_list_btl_hact:table/#5:#6	Let go, asshole!	отпусти, урод!	отпусти, мудак!	asshole
+en/sound_auth.bin	speech_list_btl_hact:table/#210:#4	The fuck's your problem?	какого хрена тебе надо?	какого хуя тебе надо?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c01:table/#80:#4	Fuck off!	пошёл нахер!	пошёл нахуй!	fuck off
+en/sound_auth.bin	speech_list_judge_main_c01:table/#80:#6	Fuck off!	пошёл нахер!	пошёл нахуй!	fuck off
+en/sound_auth.bin	speech_list_judge_main_c01:table/#157:#4	Look, I've been after one of those things for days now...\nand you just bought the last fucking box.	слушай, я охотился за ними несколько дней...\nа ты только что купил последнюю чёртову коробку.	слушай, я охотился за ними несколько дней...\nа ты только что купил последнюю ёбаную коробку.	fucking adjective
+en/sound_auth.bin	speech_list_judge_main_c01:table/#157:#6	Look, I've been after one of those things for days now...\nand you just bought the last fucking box.	слушай, я охотился за ними несколько дней...\nа ты только что купил последнюю чёртову коробку.	слушай, я охотился за ними несколько дней...\nа ты только что купил последнюю ёбаную коробку.	fucking adjective
+en/sound_auth.bin	speech_list_judge_main_c01:table/#324:#6	That's bullshit! You bent over backwards\nto free a fucking serial killer!	это полная чушь! ты из кожи вон лез,\nчтобы освободить чертового серийного убийцу!	"это пиздёж! ты из кожи вон лез,
+чтобы освободить серийного убийцу!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1161:#4	The fuck were you thinkin', dumbass!?	какого хрена ты вытворяешь, придурок!?	какого хуя ты вытворяешь, придурок!?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1240:#4	You gotta be kidding me.\nWhy the fuck would I do that, huh?	да ты издеваешься.\nс какого хрена мне это делать, а?	да ты издеваешься.\nс какого хуя мне это делать, а?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1240:#6	You fuckin' kiddin'?\nWhy the fuck would I do that, huh?	ты чё, прикалываешься?\nс какого хрена мне это делать, а?	ты чё, прикалываешься?\nс какого хуя мне это делать, а?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1599:#4	What the fuck!?	какого чёрта!?	какого хуя!?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c03:table/#81:#4	I said stay out, asshole!	я сказал, убирайся, придурок!	я сказал, убирайся, мудак!	asshole
+en/sound_auth.bin	speech_list_judge_main_c03:table/#83:#6	Yagami!?\nYou followed me here, asshole!?	ягами!?\nты следил за мной, придурок!?	ягами!?\nты следил за мной, мудак!?	asshole
+en/sound_auth.bin	speech_list_judge_main_c03:table/#90:#4	Why the fuck would I be?	а с какого хрена мне быть\nпрежним?	а с какого хуя мне быть\nпрежним?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c03:table/#97:#4	You sure about that, asshole!?	ты уверен в этом, придурок!?	ты уверен в этом, мудак!?	asshole
+en/sound_auth.bin	speech_list_judge_main_c03:table/#124:#4	Fuck off.\nThat's none of your business.	отвали.\nэто не твоё дело.	отъебись.\nэто не твоё дело.	fuck off
+en/sound_auth.bin	speech_list_judge_main_c03:table/#124:#6	Fuck off.\nThat's none of your business.	отвали.\nэто не твое дело.	отъебись.\nэто не твое дело.	fuck off
+en/sound_auth.bin	speech_list_judge_main_c03:table/#332:#6	Never seen the guy.\nNow fuck off, yeah?	никогда его не видел.\nа теперь отвали, ладно?	"никогда его не видел.
+а теперь отъебись."	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c04:table/#120:#4	Dude, Honda... What the fuck?	чувак, хонда... какого черта?	чувак, хонда... какого хуя?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c07:table/#409:#4	This ain't a joke, asshole!\nWe're talkin' here!	это не шутка, придурок!\nмы тут разговариваем!	это не шутка, мудак!\nмы тут разговариваем!	asshole
+en/sound_auth.bin	speech_list_judge_main_c07:table/#409:#6	This ain't a joke, asshole!\nWe're in the middle of a conversation here!	это не шутка, придурок!\nмы тут беседуем!	это не шутка, мудак!\nмы тут беседуем!	asshole
+en/sound_auth.bin	speech_list_judge_main_c07:table/#847:#6	Sow? The hell're you talkin' about?\nYou know-it-alls and your fuckin' metaphors!	посеешь? что за хрень ты несёшь?\nвсезнайки и ваши чертовы метафоры!	посеешь? что за хрень ты несёшь?\nвсезнайки и ваши ёбаные метафоры!	fucking adjective
+en/sound_auth.bin	speech_list_judge_main_c07:table/#876:#4	Better luck next time, asshole!	в следующий раз повезёт, придурок!	в следующий раз повезёт, мудак!	asshole
+en/sound_auth.bin	speech_list_judge_main_c07:table/#917:#4	Ugh, asshole's been dragging me everywhere.\nI can't do a damn thing on my own.	уф, этот придурок таскает меня повсюду.\nя ничего не могу сделать самостоятельно.	уф, этот мудак таскает меня повсюду.\nя ничего не могу сделать самостоятельно.	asshole
+en/sound_auth.bin	speech_list_judge_main_c07:table/#917:#6	Ugh, that asshole. Been dragging me everywhere lately.\nI can't do a damn thing on my own.	уф, этот придурок. таскает меня повсюду в последнее время.\nя ничего не могу сделать самостоятельно.	уф, этот мудак. таскает меня повсюду в последнее время.\nя ничего не могу сделать самостоятельно.	asshole
+en/sound_auth.bin	speech_list_judge_main_c08:table/#53:#4	...With my fucking gun.	...из моего чёртового пистолета.	...из моего ёбаного пистолета.	fucking adjective
+en/sound_auth.bin	speech_list_judge_main_c08:table/#53:#6	...With my fucking gun.	...из моего чёртового пистолета.	...из моего ёбаного пистолета.	fucking adjective
+en/sound_auth.bin	speech_list_judge_main_c08:table/#349:#4	Fuck off!\nYou got any idea how much these threads cost!?	отвали!\nты хоть представляешь, сколько стоит эта одежда!?	отъебись!\nты хоть представляешь, сколько стоит эта одежда!?	fuck off
+en/sound_auth.bin	speech_list_judge_main_c08:table/#349:#6	Fuck off!\nYou got any idea how much these cost!?	отвали!\nты хоть представляешь, сколько это стоит!?	отъебись!\nты хоть представляешь, сколько это стоит!?	fuck off
+en/sound_auth.bin	speech_list_judge_main_c08:table/#373:#4	Whoa, what in the absolute fuck is this!?	ого, какого чёрта это такое!?	ого, какого хуя это такое!?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c09:table/#687:#4	The fuck...?	какого хрена...?	какого хуя...?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c09:table/#687:#6	The fuck...?	какого хрена...?	какого хуя...?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c10:table/#112:#4	Look at those assholes. You could wipe\nthe floor with 'em no problem.	посмотри на этих придурков. ты бы их\nуделал без проблем.	посмотри на этих мудаков. ты бы их\nуделал без проблем.	asshole
+en/sound_auth.bin	speech_list_judge_main_c10:table/#167:#4	Huh? The fuck...?	а? какого чёрта...?	а? какого хуя...?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c10:table/#167:#6	Huh? The fuck...?	а? какого чёрта...?	а? какого хуя...?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c10:table/#224:#4	Who the fuck do you think you are,\nstrollin' up on us like it's no big deal?	какого чёрта ты о себе возомнил,\nразгуливаешь тут, как ни в чём не бывало?	какого хуя ты о себе возомнил,\nразгуливаешь тут, как ни в чём не бывало?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c10:table/#224:#6	Who the fuck do you think you are,\nstrollin' up on us like it's no big deal?	какого чёрта ты о себе возомнил,\nразгуливаешь тут, как ни в чём не бывало?	какого хуя ты о себе возомнил,\nразгуливаешь тут, как ни в чём не бывало?	вопрос с the fuck
+en/sound_auth.bin	speech_list_judge_main_c11:table/#35:#6	Bullshit I did. You're blowin' smoke.\nThree years ago? Sure as shit wasn't us.	чёрта с два. ты несёшь чушь.\nтри года назад? это точно были не мы.	"чёрта с два. ты пиздишь.
+три года назад? это точно были не мы."	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c13:table/#67:#4	You weren't there today.\nThe whole fucking system is protecting him.	тебя сегодня там не было.\nвся чёртова система защищает его.	тебя сегодня там не было.\nвся ёбаная система защищает его.	fucking adjective
+en/sound_auth.bin	speech_list_judge_main_c13:table/#67:#6	No...You weren't there today.\nThe whole fucking system is protecting him.	нет... тебя сегодня там не было.\nвся чёртова система защищает его.	нет... тебя сегодня там не было.\nвся ёбаная система защищает его.	fucking adjective
+en/sound_auth.bin	speech_list_judge_main_c13:table/#247:#6	All for the sake of this\none fucking drug!	и всё ради этого\nодного чёртового препарата!	"и всё ради этого
+одного ёбаного препарата!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c13:table/#522:#6	The fuck!?	какого хрена!?	какого хуя!?	вопрос с the fuck
+en/talk.bin	judge_side_a44:0260	(...And that's bullshit.)	(...и это чушь собачья.)	(...и это хуйня.)	bullshit
+en/talk.bin	judge_side_a05:0018	(Ugh, what the fuck!?)	(ух, какого черта!?)	(ух, что за хуйня!?)	проверено по исходной реплике
+en/talk.bin	judge_side_a07:0101	Fuck you! When I call, you answer it, shithead!	пошел ты! когда я звоню, ты отвечаешь, кретин!	пошёл ты нахуй! когда я звоню, ты отвечаешь, кретин!	fuck you
+en/talk.bin	judge_side_a07:0103	If you don't shut that smartass mouth, I'm gonna blow this thing right now, asshole!	если ты не заткнешь свой умный рот, я сейчас же взорву эту штуку, придурок!	заткнись, мудак, или я сейчас всё взорву!	проверено по исходной реплике
+en/talk.bin	judge_side_a19:0041	I requested to be given a different enclosure, and you know what they gave me!? Zebras! Fuckin' zebras!	я попросил перевести меня в другой вольер, и знаете, что они мне дали!? зебр! чёртовы зебры!	я попросил перевести меня в другой вольер, и знаете, что они мне дали!? зебр! ёбаные зебры!	fucking adjective
+en/talk.bin	judge_friend_a40:0060	...That was a long time ago. Thinking back on it now, I can't believe I got swept up in all that bullshit.	...это было давно. оглядываясь назад, я не могу поверить, что ввязался во всю эту чушь.	...это было давно. оглядываясь назад, я не могу поверить, что ввязался во всю хуйню.	bullshit
+en/talk.bin	judge_side_a47:0075	...Bro. What the fuck?	...братан. какого хрена?	...братан. какого хуя?	вопрос с the fuck
+en/talk.bin	judge_side_a13:0087	Y-You beat all these guys!? What the fuck!?	т-ты побил всех этих парней!? какого черта!?	т-ты побил всех этих парней!? какого хуя!?	вопрос с the fuck
+en/talk.bin	judge_friend_a18:0006	Tch...! Fuckin' pricks.	тц...! чертовы ублюдки.	тц...! ёбаные ублюдки.	fucking adjective
+en/talk.bin	judge_friend_a18:0026	You done spouting off that bullshit? 'Cause these are gonna be your last words!	ты закончил нести эту чушь? потому что это будут твои последние слова!	ты закончил нести хуйню? потому что это будут твои последние слова!	bullshit
+en/talk.bin	judge_friend_a18:0058	Fuck off, man! I said I didn't need your help the first time!	отвали, мужик! я же сказал, что мне не нужна твоя помощь!	отъебись, мужик! я же сказал, что мне не нужна твоя помощь!	fuck off
+en/talk.bin	judge_side_a28:0192	What the fuck...!?	какого хрена...!?	какого хуя...!?	вопрос с the fuck
+en/talk.bin	judge_side_a12:0054	(I can't complain. The guy being a raging asshole pointed me right to him.)	(жаловаться не на что. этот буйный придурок привёл меня прямо к нему.)	(жаловаться не на что. этот буйный мудак привёл меня прямо к нему.)	asshole
+en/auth.bin	a01_010:cinema_telop/#12:#4	Same bullshit all day.	каждый день одно и то же.	весь день одна и та же хуйня.	проверено по исходной реплике
+en/auth.bin	a01_020:cinema_telop/#19:#5	Get the fuck outta here!	убирайся отсюда к чёрту!	пошёл нахуй отсюда!	проверено по исходной реплике
+en/auth.bin	a01_020:cinema_telop/#21:#5	The fuck's your problem!?	в чём твоя проблема!?	какого хуя тебе надо!?	проверено по исходной реплике
+en/auth.bin	a01_030:cinema_telop/#14:#4	The fuck do you think you are?\nHuh!?	кем ты себя возомнил? а!?	ты кем себя, блядь, возомнил!? а!?	проверено по исходной реплике
+en/auth.bin	a01_030:cinema_telop/#24:#4	You see this!?\nHe broke my fucking nose!	ты видишь это!? он сломал мне\nнос!	"ты видел!? он мне, блядь,
+нос сломал!"	проверено по исходной реплике
+en/auth.bin	a01_030:cinema_telop/#24:#5	I'm serious.\nYou broke my fuckin' nose.　	я серьёзно. ты сломал мне чёртов\nнос.	"я серьёзно. ты мне, блядь,
+нос сломал."	проверено по исходной реплике
+en/auth.bin	a01_100:cinema_telop/#11:#4	Stay the fuck outta this!	не лезь в это дело!	не лезь, блядь, в это дело!	проверено по исходной реплике
+en/auth.bin	a02_020:cinema_telop/#23:#5	So don't gimme that bullshit!	так что не гони мне эту\nчушь!	"так что не неси мне эту
+хуйню!"	проверено по исходной реплике
+en/auth.bin	a02_030:cinema_telop/#2:#5	That's pretty fucked up.	это довольно подло.	это полный пиздец.	проверено по исходной реплике
+en/auth.bin	a02_030:cinema_telop/#20:#5	The fuck are you doing, dumbass!?	что ты творишь, тупица!?	какого хуя ты творишь, тупица!?	проверено по исходной реплике
+en/auth.bin	a02_035:cinema_telop/#7:#4	Man the fuck up, Kengo!	будь мужиком, кэнго!	соберись, блядь, кэнго!	проверено по исходной реплике
+en/auth.bin	a02_035:cinema_telop/#7:#5	Man the fuck up, Kengo!	будь мужиком, кэнго!	соберись, блядь, кэнго!	проверено по исходной реплике
+en/auth.bin	a03_015:cinema_telop/#2:#4	Open the fucking safe.	открывай чертов сейф.	открывай ёбаный сейф.	проверено по исходной реплике
+en/auth.bin	a03_020:cinema_telop/#32:#5	You're fuckin' dead!	тебе конец!	тебе пиздец!	проверено по исходной реплике
+en/auth.bin	a03_020:cinema_telop/#36:#4	Fuck yeah!	чёрт, да!	заебись!	проверено по исходной реплике
+en/auth.bin	a04_020:cinema_telop/#31:#5	Pull the fuckin' trigger!	стреляй, чёрт возьми!	жми, блядь, на курок!	проверено по исходной реплике
+en/auth.bin	a06_020:cinema_telop/#26:#5	Alright. Fuck 'em up, boys!	вперед. разнесите их, ребята!	давайте, разъебите их, парни!	проверено по исходной реплике
+en/auth.bin	a08_030:cinema_telop/#13:#4	Oh, I'm on fucking fire tonight!	о, я сегодня чертовски везучий!	я сегодня, блядь, в ударе!	проверено по исходной реплике
+en/auth.bin	a08_030:cinema_telop/#17:#4	Watch your fucking feet!	смотри под ноги!	смотри, блядь, под ноги!	проверено по исходной реплике
+en/auth.bin	a09_050:cinema_telop/#9:#4	You still stabbed her in the fucking\nstomach didn't you, you little shit!	ты всё равно зарезал её, чёрт тебя\nпобери, в живот, не так ли, мелкий засранец!	"ты ведь всё равно, блядь, пырнул её
+в живот, мелкий засранец!"	проверено по исходной реплике
+en/auth.bin	a10_020:cinema_telop/#26:#4	Are you out of your fucking mind?	ты что, с ума сошёл?	ты совсем охуел!?	проверено по исходной реплике
+en/auth.bin	a11_010:cinema_telop/#32:#5	All right! Fuck 'em up!	отлично! уделаем их!	отлично! разъебите их!	проверено по исходной реплике
+en/auth.bin	a11_020:cinema_telop/#4:#4	Oh fuck...	чёрт...	о, блядь...	проверено по исходной реплике
+en/auth.bin	a13_080:cinema_telop/#26:#4	Fucked up yeah?\nNone of this was his fault.	чёртов бардак, да?\nон ни в чём не был виноват.	"пиздец, да?
+он ни в чём не виноват."	проверено по исходной реплике
+en/auth.bin	a13_082:cinema_telop/#26:#4	Fucked up yeah?\nNone of this was his fault.	чёртов бардак, да?\nон ни в чём не был виноват.	"пиздец, да?
+он ни в чём не виноват."	проверено по исходной реплике
+en/auth.bin	a13_150:cinema_telop/#6:#4	I don't have time for this bullshit!	у меня нет времени на эту\nхерню!	"у меня нет времени на эту
+хуйню!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c01:table/#122:#4	Mind your fuckin' business!\nWho do you think you are!?	не лезь не в своё дело!\nда ты кто вообще такой!?	"не лезь, блядь, в чужие дела!
+ты вообще кто такой!?"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c01:table/#122:#6	<font_kind=yakuza_italic>Mind</font_kind> your own fuckin' business!\nWho do you think you are!?	не лезь не в своё чёртово дело!\nда ты кто вообще такой!?	"не лезь, блядь, в чужие дела!
+ты вообще кто такой!?"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c01:table/#324:#4	This is bullshit!\nJust like you did that serial killer, huh!?	что за бред!\nтак же, как с тем серийным убийцей, да!?	"пиздёж! ты же и серийного убийцу
+отмазал, да!?"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1502:#4	It left a fucking nasty bruise, though!\nKnocked one of my fillings clean out, too.	но синяк остался просто ужасный!\nи ещё пломбу мне выбил.	"но синяк, блядь, остался здоровенный!
+и пломбу мне выбил."	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1502:#6	But it still left a fucking nasty bruise!\nKnocked one of my fillings clean out.	но синяк всё равно остался ужасный!\nпломбу мне выбил.	"но синяк, блядь, остался здоровенный!
+пломбу мне выбил."	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c01:table/#1606:#4	You're pretty fucked now... Dumbass!	тебе конец... придурок!	тебе пиздец... придурок!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c02:table/#171:#6	You got guts, I'll give you that.\nWe're gonna fuck you up!	смелости тебе не занимать.\nмы тебя, блин, изувечим!	"смелости тебе не занимать.
+мы тебя разъебём!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c03:table/#0:#4	And don't show your face again until you've got him!\nSearch the whole fucking city if you have to!	и не показывайся мне на глаза, пока не найдёшь его!\nхоть весь чёртов город обыщи!	"не показывайся, пока не найдёшь его!
+хоть весь ёбаный город обыщи!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c03:table/#0:#6	Don't show your face 'til you've got Tak!\nSearch the whole fucking city if you have to!	и не показывайся мне на глаза, пока не найдёшь така!\nхоть весь чёртов город обыщи!	"не показывайся, пока не найдёшь така!
+хоть весь ёбаный город обыщи!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c03:table/#73:#6	Just back the fuck off!	проваливай отсюда, блин!	да отъебись уже!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c03:table/#91:#4	And who the fuck cares?\nThis is how the yakuza roll.	и кого это волнует?\nтак живут якудза.	"кого это, блядь, волнует?
+так живут якудза."	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c03:table/#91:#6	But who the fuck cares?\nI'm living the yakuza life now.	и кого это, блин, волнует?\nя теперь живу жизнью якудзы.	"кого это, блядь, волнует?
+я теперь якудза."	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c03:table/#332:#4	Never seen him. Now fuck off, yeah?	никогда его не видел. а теперь\nотвали, ладно?	"никогда его не видел. а теперь
+отъебись."	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c05:table/#214:#4	I wish you'd fuckin' forget about me. Is there a reason\nyour little gang needs to keep meeting up here?	лучше бы ты, блин, забыл обо мне. есть причина,\nпо которой твоя банда встречается именно здесь?	"лучше бы ты, блядь, забыл обо мне.
+зачем твоя банда встречается здесь?"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c05:table/#214:#6	I wish you'd fuckin' forget about <font_kind=yakuza_italic>me</font_kind>. Come on,\nwhy do you have to meet <font_kind=yakuza_italic>here</font_kind> of all places anyway?	лучше бы ты, блин, забыл обо мне. ну,\nпочему вы встречаетесь именно здесь?	"забудь ты уже, блядь, обо мне.
+почему вы встречаетесь именно здесь?"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c06:table/#501:#6	Shut the fuck up! Fine, then.\nIf you wanna fight, bring it on!	заткнись! ладно.\nесли хотите драться, давайте!	"заткнись нахуй! ладно.
+хотите драться — давайте!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c07:table/#842:#4	There you are, know-it-all asshole!	а вот ты где, умник хренов!	а вот и ты, всезнающий мудак!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c07:table/#842:#6	There you are, know-it-all asshole!	а вот ты где, умник хренов!	а вот и ты, всезнающий мудак!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#109:#6	I told you the boss\nisn't fucking here!	я сказал, босса тут, блин,\nнет!	"я же сказал, босса тут, блядь,
+нет!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#330:#4	Listen, you old fuck. Didn't you see the sign?\nYou can look but not touch!	слушай, старый хрен. ты что, знака не видел?\nможно смотреть, но трогать нельзя!	"слушай, старый уёбок. знака не видел?
+смотреть можно, трогать нельзя!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#330:#6	Listen, you old fuck. Didn't you see the sign?\nHands off the merchandise!	слушай, старый хрен. ты что, знака не видел?\nруки прочь от товара!	"слушай, старый уёбок. знака не видел?
+руки прочь от товара!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#344:#4	Huh? The fuck do you know!?	а? да что ты, блин, знаешь!?	а? да что ты, блядь, знаешь!?	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#344:#6	Huh? The hell do you know!?	а? да что ты, блин, знаешь!?	а? да что ты, блядь, знаешь!?	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#483:#4	Fucking shit! Look at the ass on her!	черт возьми! какая у нее задница!	ебать! ну и задница у неё!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#483:#6	Fucking 'a!\nLook at the ass on her!	вот это задница!\nты только посмотри!	"ебать, ну и задница!
+ты только посмотри!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#541:#4	Fuck! I was so goddamn close\nto winning it all back!	черт! я был так близок\nк тому, чтобы отыграться!	"блядь! я же почти всё
+отыграл!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c08:table/#541:#6	Fuck! I was so goddamn close\nto winning it all back!	черт! я был так близок\nк тому, чтобы отыграться!	"блядь! я же почти всё
+отыграл!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c09:table/#364:#6	That's enough, Sugiura!\nLearn to shut the fuck up!	хватит, сугиура!\nнаучись держать язык за зубами!	"хватит, сугиура!
+закрой, блядь, рот!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c10:table/#67:#4	Higashi... You fuckin'...	хигаси... ты, блин...	хигаси... ах ты, блядь...	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c10:table/#67:#6	Higashi... You fuckin'...	хигаси... ты, блин...	хигаси... ах ты, блядь...	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c10:table/#155:#4	Didn't you hear what we said last week?\nI want a fuckin' answer, today!	ты не слышал, что мы говорили на прошлой неделе?\nя хочу получить чёртов ответ сегодня!	"ты что, не слышал нас на прошлой неделе?
+мне нужен ответ сегодня, блядь!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c10:table/#155:#6	Look, we told you last week!\nI want a fuckin' answer, today!	слушай, мы тебе говорили на прошлой неделе!\nя хочу получить чёртов ответ сегодня!	"мы тебе ещё на прошлой неделе сказали!
+мне нужен ответ сегодня, блядь!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c10:table/#170:#4	None of your fuckin' business!	не твоё собачье дело!	не твоё, блядь, дело!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c10:table/#170:#6	None of your fuckin' business!	не твоё собачье дело!	не твоё, блядь, дело!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c11:table/#303:#4	Fucking finally.	наконец-то, блин.	ну наконец-то, блядь.	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c11:table/#303:#6	Fucking finally.	наконец-то, блин.	ну наконец-то, блядь.	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c12:table/#608:#4	Fuck that!	пошёл ты!	да ну нахуй!	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c12:table/#732:#4	Don't fuck this up, man.	не облажайся, мужик.	не проеби это, мужик.	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c12:table/#732:#6	Don't fuck it up, man.	не облажайся, мужик.	не проеби это, мужик.	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c13:table/#69:#4	What's the point of fighting that\nkinda battle, huh!? It's bullshit!	какой смысл вступать\nв такую битву, а!? это бред!	"какой смысл в такой борьбе, а!?
+это же пиздец!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c13:table/#69:#6	So now what!? We can't fight that kind of battle!\nIt's bullshit!	и что теперь!? нам не выдержать такую битву!\nэто бред!	"и что теперь!? нам их не одолеть!
+это же пиздец!"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c13:table/#247:#4	All because this fucking drug\nneeds to get fast-tracked!?	и всё ради того, чтобы этот чёртов препарат\nпобыстрее пустили в производство!?	"и всё ради того, чтобы этот ёбаный препарат
+побыстрее пустили в производство!?"	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c13:table/#506:#4	The fuck you say to me!?	что ты сказал!?	что ты, блядь, сказал!?	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_main_c13:table/#506:#6	The fuck you say to me!?	что ты сказал!?	что ты, блядь, сказал!?	проверено по исходной реплике
+en/sound_auth.bin	speech_list_judge_tailing:table/#12:#4	The fuck are you?	ты ещё кто?	ты кто, блядь, такой?	проверено по исходной реплике
+en/talk.bin	judge_friend_a07:0168	If I go through with this, will you be done with all your ninja anime bullshit?	если я пройду через это, ты закончишь со всей своей ниндзя-анимешной херней?	если я соглашусь, ты закончишь со всей своей ниндзя-анимешной хуйнёй?	проверено по исходной реплике
+en/talk.bin	judge_side_a07:0071	It's clear these assholes won't do shit until something serious happens!	понятно, что эти засранцы ничего не сделают, пока что-то серьезное не произойдет!	эти мудаки палец о палец не ударят, пока не случится что-то серьёзное!	проверено по исходной реплике
+en/talk.bin	judge_side_a19:0057	Fuck!	блин!	блядь!	проверено по исходной реплике
+en/talk.bin	judge_side_a40:0071	You think I'm gonna let you raid us on some flimsy bullshit like that!?	думаешь, я позволю тебе устроить у нас рейд из-за какой-то хлипкой ерунды!?	думаешь, я позволю вам устроить обыск из-за такой хуйни!?	проверено по исходной реплике
+en/talk.bin	judge_friend_a15:0102	Are you shittin' me... I cannot fuckin' believe... What kinda bullshit customer service is this!?	ты издеваешься... я не могу, блин, поверить... что это за хреновое обслуживание!?	ты издеваешься? охуеть... что за хуёвое обслуживание!?	проверено по исходной реплике
+en/talk.bin	judge_side_a47:0082	N-Now you're just fucking with us, man!	т-ты просто издеваешься над нами, чувак!	т-ты, блядь, издеваешься над нами!	проверено по исходной реплике
+en/talk.bin	judge_side_a47:0094	Yeah, man, that thing was ugly as fuck. Tigers and shit... So lame.	да, чувак, эта штука была чертовски уродливой. тигры и все такое... такая безвкусица.	да, чувак, эта штука была пиздец уродливая. тигры и всё такое... полная безвкусица.	проверено по исходной реплике
+en/talk.bin	judge_side_a48:0235	You're fucking with me, huh!? I'll fuckin' kill you!	ты издеваешься, да!? я тебя убью!	ты что, блядь, издеваешься!? я тебя убью!	проверено по исходной реплике
+en/talk.bin	judge_friend_a18:0068	What I <font_kind=yakuza_italic>need</font_kind> is for you to leave me the fuck alone!	мне нужно, чтобы ты оставил меня в покое, чёрт возьми!	а мне нужно, чтобы ты отъебался от меня!	проверено по исходной реплике
+en/talk.bin	judge_btl:0028	Get ready to eat some street, fuckface!	готовься жрать асфальт, урод!	готовься жрать асфальт, уёбок!	проверено по исходной реплике
+en/talk.bin	judge_side_a28:0178	Shit! Everything's f-fucked! *hiccup*	чёрт! всё п-п-пошло по бороде! *ик*	блядь! всё п-п-пошло по пизде! *ик*	проверено по исходной реплике
+en/talk.bin	judge_side_a28:0189	You fuckin' drunk! Knock this fool out, boys!	ты, чёртов пьяница! вырубите этого придурка, парни!	ёбаный алкаш! вырубите его, парни!	проверено по исходной реплике
+en/talk.bin	judge_side_a32:0016	We bring him down and we split the prize! Fuck him up, boys!	мы завалим его и разделим приз! замочите его, парни!	мы завалим его и разделим приз! разъебите его, парни!	проверено по исходной реплике
+en/talk.bin	judge_friend_g04:1141	Forgive you? How about <font_kind=yakuza_italic>fuck</font_kind> you!	простить тебя? как насчет того, чтобы пойти на хрен!	простить тебя? да пошёл ты нахуй!	проверено по исходной реплике
+en/talk.bin	judge_friend_a49:0141	...You fuckwit. You think you can just say <font_kind=yakuza_italic>boobs</font_kind> all the time and not sound like a total jackass!?	...ты, придурок. думаешь, можно просто говорить сиськи все время и не звучать как полный кретин!?	...ты, долбоёб. думаешь, можно постоянно говорить «сиськи» и не звучать как полный идиот!?	проверено по исходной реплике
+en/talk.bin	judge_smoker_talk03:0048	You're right. But fuck, I paid good money for it...	ты прав. но, блин, я заплатил за это хорошие деньги...	ты прав. но, блядь, я же заплатил за это кучу денег...	проверено по исходной реплике

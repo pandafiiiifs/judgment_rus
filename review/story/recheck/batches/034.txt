@@ -1,0 +1,176 @@
+## speech_list_judge_main_c03
+1 r94#4 [грамматика; ты/вы, род, склонение]
+ -1 Huh? | а?
+ E: I saw you give that kid some cash.\nYou big softie.
+ O: я видел, как ты дал тому мальчишке денег.\nты большая добряк.
+ N: я видел, как ты дал тому мальчишке денег.\nа ты, оказывается, добряк.
+ W: «ты большая добряк» — несогласование рода
+ +1 Deep down you're the same old Higashi.\nThe one who used to look up to Kaito-san. | в глубине души ты всё тот же хигаси.\nтот, кто равнялся на кайто-сана.
+2 r94#6 [калька; калька]
+ -1 Huh? | а?
+ E: You weren't so tough in front of that kid.\nI saw the whole thing.
+ O: ты не был таким крутым перед тем мальчишкой.\nя всё видел.
+ N: перед тем мальчишкой ты не очень-то\nстроил из себя крутого. я всё видел.
+ W: «you weren't so tough in front of that kid» → не «ты не был таким крутым перед»
+ +1 I know there's a good guy in there somewhere.\nThe one who was proud to call Kaito-san his aniki. | я знаю, где-то там внутри хороший парень.\nтот, кто гордился тем, что кайто-сан — его аники.
+3 r96#4 [калька; калька]
+ -1 I saw you give that kid some cash.\nYou big softie. | я видел, как ты дал тому мальчишке денег.\nа ты, оказывается, добряк.
+ E: Deep down you're the same old Higashi.\nThe one who used to look up to Kaito-san.
+ O: в глубине души ты тот же старый хигаси.\nтот, кто равнялся на кайто-сана.
+ N: в глубине души ты всё тот же хигаси.\nтот, кто равнялся на кайто-сана.
+ W: «the same old Higashi» → не «тот же старый хигаси»
+ +1 You sure about that, asshole!? | ты уверен в этом, придурок!?
+4 r101#4 [калька; калька]
+ -1 Tch. Coward. | тц. трус.
+ E: Same old story.
+ O: всё та же история.
+ N: всё как всегда.
+ W: «same old story» → не «всё та же история»
+ +1 How long has it been since\nwe've seen each other? A year now? | сколько времени прошло с тех пор,\nкак мы виделись? год уже?
+5 r108#4 [калька; калька]
+ -1 But it was too late.\nHe was gonna get expelled no matter what. | но было уже слишком поздно.\nего всё равно собирались выгнать.
+ E: Even so, you gave him the best\ndefense a man could ask for.
+ O: тем не менее, ты дал ему лучшую\nзащиту, о которой только можно просить.
+ N: и всё же ты защищал его так,\nкак только можно было.
+ W: «the best defense a man could ask for» → не «о которой только можно просить»
+ +1 Yeah, and Hamura's had his eye\non me ever since. | да, и с тех пор хамура\nне спускает с меня глаз.
+6 r108#6 [калька; калька]
+ -1 But it was too late.\nHe was gonna get expelled no matter what. | но было уже слишком поздно.\nего все равно собирались исключить.
+ E: Still, you gave it your best shot.\nGave him a real lawyer's defense.
+ O: тем не менее, ты сделал все, что мог.\nустроил ему настоящую адвокатскую защиту.
+ N: и всё же ты сделал всё, что мог.\nзащищал его как настоящий адвокат.
+ W: «gave him a real lawyer's defense» → не «устроил ему защиту»
+ +1 Yeah, and Hamura's had his eye on me\never since. | да, и с тех пор хамура\nне спускает с меня глаз.
+7 r109#4 [смысл; смысл]
+ -1 Even so, you gave him the best\ndefense a man could ask for. | и всё же ты защищал его так,\nкак только можно было.
+ E: Yeah, and Hamura's had his eye\non me ever since.
+ O: да, и с тех пор хамура\nположил на меня глаз.
+ N: да, и с тех пор хамура\nне спускает с меня глаз.
+ W: «had his eye on me» — следит; «положил на меня глаз» = влюбился
+ +1 You know, you're doing pretty well\nfor yourself, Higashi. | знаешь, а ты неплохо устроился,\nхигаси.
+8 r109#6 [смысл; смысл]
+ -1 Still, you gave it your best shot.\nGave him a real lawyer's defense. | и всё же ты сделал всё, что мог.\nзащищал его как настоящий адвокат.
+ E: Yeah, and Hamura's had his eye on me\never since.
+ O: да, и с тех пор хамура\nположил на меня глаз.
+ N: да, и с тех пор хамура\nне спускает с меня глаз.
+ W: «had his eye on me» — следит; «положил на меня глаз» = влюбился
+ +1 ...You know, you're doing pretty well\nfor yourself, Higashi. | ...знаешь, а ты неплохо устроился,\nхигаси.
+9 r110#4 [смысл; смысл]
+ -1 Yeah, and Hamura's had his eye\non me ever since. | да, и с тех пор хамура\nне спускает с меня глаз.
+ E: You know, you're doing pretty well\nfor yourself, Higashi.
+ O: знаешь, у тебя неплохо получается,\nхигаси.
+ N: знаешь, а ты неплохо устроился,\nхигаси.
+ W: «doing pretty well for yourself» — преуспел, а не «у тебя неплохо получается»
+ +1 Looks like you're moving up the ranks.\nI heard this used to be Kaito-san's arcade. | похоже, ты идёшь в гору.\nя слышал, раньше этот игровой зал принадлежал кайто-сану.
+10 r110#6 [смысл; смысл]
+ -1 Yeah, and Hamura's had his eye on me\never since. | да, и с тех пор хамура\nне спускает с меня глаз.
+ E: ...You know, you're doing pretty well\nfor yourself, Higashi.
+ O: ...знаешь, у тебя неплохо получается,\nхигаси.
+ N: ...знаешь, а ты неплохо устроился,\nхигаси.
+ W: то же, вариант #6
+ +1 Looks like you're moving up the ranks.\nI heard this used to be Kaito-san's arcade. | похоже, ты идёшь в гору.\nя слышал, раньше этот игровой зал принадлежал кайто-сану.
+11 r112#4 [калька; калька]
+ -1 You know, you're doing pretty well\nfor yourself, Higashi. | знаешь, а ты неплохо устроился,\nхигаси.
+ E: Looks like you're moving up the ranks.\nI heard this used to be Kaito-san's arcade.
+ O: похоже, ты поднимаешься по служебной лестнице.\nя слышал, раньше эта аркада принадлежала кайто-сану.
+ N: похоже, ты идёшь в гору.\nя слышал, раньше этот игровой зал принадлежал кайто-сану.
+ W: «moving up the ranks» → не «служебная лестница»; «аркада» → «игровой зал», как в сцене выше
+ +1 The hell do you know!? | да что ты знаешь!?
+12 r112#6 [калька; калька]
+ -1 ...You know, you're doing pretty well\nfor yourself, Higashi. | ...знаешь, а ты неплохо устроился,\nхигаси.
+ E: Looks like you're moving up the ranks.\nI heard this used to be Kaito-san's arcade.
+ O: похоже, ты поднимаешься по служебной лестнице.\nя слышал, раньше эта аркада принадлежала кайто-сану.
+ N: похоже, ты идёшь в гору.\nя слышал, раньше этот игровой зал принадлежал кайто-сану.
+ W: «moving up the ranks» → не «служебная лестница»; «аркада» → «игровой зал», как в сцене выше
+ +1 The hell do you know!? | да что ты знаешь!?
+13 r113#4 [калька; калька]
+ -1 Looks like you're moving up the ranks.\nI heard this used to be Kaito-san's arcade. | похоже, ты идёшь в гору.\nя слышал, раньше этот игровой зал принадлежал кайто-сану.
+ E: The hell do you know!?
+ O: какого чёрта ты знаешь!?
+ N: да что ты знаешь!?
+ W: «the hell do you know» → не «какого чёрта ты знаешь»
+ +1 <color=ｍonologue>(Guess I touched a nerve.)</color> | <color=ｍonologue>(похоже, я задел за живое.)</color>
+14 r113#6 [калька; калька]
+ -1 Looks like you're moving up the ranks.\nI heard this used to be Kaito-san's arcade. | похоже, ты идёшь в гору.\nя слышал, раньше этот игровой зал принадлежал кайто-сану.
+ E: The hell do you know!?
+ O: какого черта ты знаешь!?
+ N: да что ты знаешь!?
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(Guess I touched a nerve.)</color> | <color=ｍonologue>(кажется, я задел за живое.)</color>
+15 r115#4 [калька; калька]
+ -1 <color=ｍonologue>(Guess I touched a nerve.)</color> | <color=ｍonologue>(похоже, я задел за живое.)</color>
+ E: Hamura practically controls\nthe Matsugane Family now.
+ O: хамура практически контролирует\nсемью мацугане сейчас.
+ N: сейчас хамура практически\nуправляет семьёй мацугане.
+ W: порядок слов «...семью мацугане сейчас» — калька
+ +1 With Kaito-aniki gone, Matsugane-san's\ncommand has slowly slipped away. | с уходом кайто-аники власть мацугане-сана\nпостепенно ослабла.
+16 r125#6 [смысл; смысл]
+ -1 Fuck off.\nThat's none of your business. | отвали.\nэто не твое дело.
+ E: Guess not.
+ O: наверное, нет.
+ N: и то верно.
+ W: «guess not» — согласие; «наверное, нет» двусмысленно
+ +1 (Kaito-san's probably waiting for me\nback at the office...)  | (кайто-сан, наверное, ждёт меня\nв офисе...)
+17 r128#4 [калька; калька]
+ -1 Yo. How'd it go? | ну как всё прошло?
+ E: Fine. I ended up going in that arcade.\nTalked to Higashi.
+ O: нормально. в итоге зашел в ту аркаду.\nпоговорил с хигаси.
+ N: нормально. в итоге зашёл в тот игровой зал.\nпоговорил с хигаси.
+ W: «аркада» → «игровой зал», как в сцене выше
+ +1 He caught you, huh? | он тебя поймал, да?
+18 r131#4 [калька; калька]
+ -1 Nah, I just wanted to have a chat. | не, я просто хотел поболтать.
+ E: Anything come of it?
+ O: что-нибудь вышло из этого?
+ N: и что, толк есть?
+ W: «anything come of it?» → не «что-нибудь вышло из этого»
+ +1 First off, Matsugane-san's completely\nlost control of Hamura. | во-первых, мацугане-сан полностью\nпотерял контроль над хамурой.
+19 r135#4 [калька; калька]
+ -1 Fucked up... | хреново...
+ E: When we talked, though... It felt like\nI was talking to the same old Higashi.
+ O: но когда мы разговаривали... мне казалось,\nчто я разговариваю с тем же старым хигаси.
+ N: но когда мы разговаривали... мне казалось,\nчто передо мной прежний хигаси.
+ W: «the same old Higashi» → не «тот же старый»
+ +1 Didn't look "same old" to me. | на "прежнего" он не\nбыл похож.
+20 r135#6 [калька; калька]
+ -1 Too bad. | вот черт.
+ E: Still... When we talked...\nit felt like I was talking to the same old Higashi.
+ O: тем не менее... когда мы разговаривали...\nмне казалось, что я разговариваю с тем же старым хигаси.
+ N: и всё же... когда мы разговаривали...\nмне казалось, что передо мной прежний хигаси.
+ W: то же, вариант #6
+ +1 Could've fooled me. | а по нему не скажешь.
+21 r136#4 [калька; калька]
+ -1 When we talked, though... It felt like\nI was talking to the same old Higashi. | но когда мы разговаривали... мне казалось,\nчто передо мной прежний хигаси.
+ E: Didn't look "same old" to me.
+ O: на "того же старого" он не \n был похож.
+ N: на "прежнего" он не\nбыл похож.
+ W: согласовано с #92
+ +1 <color=ｍonologue>(If Higashi's really changed, I bet it all started\nafter the break-in that got Kaito-san kicked out.)</color>  | <color=ｍonologue>(если хигаси действительно изменился, держу пари, все началось\nпосле ограбления, из-за которого кайто-сана выгнали.)</color>
+22 r136#6 [смысл; смысл]
+ -1 Still... When we talked...\nit felt like I was talking to the same old Higashi. | и всё же... когда мы разговаривали...\nмне казалось, что передо мной прежний хигаси.
+ E: Could've fooled me.
+ O: меня не проведешь.
+ N: а по нему не скажешь.
+ W: «could've fooled me» — «по нему не видно», а не «меня не проведешь»
+ +1 <color=ｍonologue>(If Higashi's really changed, I bet it all started\nafter the break-in that got Kaito-san kicked out.)</color>  | <color=ｍonologue>(если хигаси действительно изменился, держу пари, все началось\nпосле ограбления, из-за которого кайто-сана выгнали.)</color>
+23 r144#4 [калька; калька]
+ -1 Yeah, what about it? | да, и что с того?
+ E: What ended up happening with that?\nDid you ever hear anything?
+ O: что в итоге случилось с этим?\nты что-нибудь слышал?
+ N: и чем всё закончилось?\nты что-нибудь слышал?
+ W: «what ended up happening with that» → не «что в итоге случилось с этим»
+ +1 Apparently Higashi got it all back.\nAt least, according to Ayabe. | похоже, хигаши все вернул.\nпо крайней мере, по словам аябе.
+24 r144#6 [калька; калька]
+ -1 What about it? | и что с того?
+ E: What ended up happening with that?\nDid you ever hear anything?
+ O: что в итоге случилось с этим?\nты что-нибудь слышал?
+ N: и чем всё закончилось?\nты что-нибудь слышал?
+ W: «what ended up happening with that» → не «что в итоге случилось с этим»
+ +1 Apparently Higashi got it all back.\nAt least, according to Ayabe. | похоже, хигаши все вернул.\nпо крайней мере, по словам аябе.
+25 r149#6 [калька; калька]
+ -1 I didn't have the cash, so I dropped it.\nHaven't brought it up since. | у меня не было денег, так что я забил.\nс тех пор не поднимал эту тему.
+ E: Sounds like Ayabe's got a lot\nmore information for us.
+ O: похоже, у аябе есть еще много\nинформации для нас.
+ N: похоже, аябе знает\nгораздо больше.
+ W: «a lot more information for us» → не «еще много информации для нас»
+ +1 It'll cost you.\nBet you can find him at Tender 'round now. | это будет стоить денег.\nсейчас он, скорее всего, в "тендере".

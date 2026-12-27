@@ -1,0 +1,335 @@
+## speech_list_judge_main_c12
+1 r539#4
+ E: You mentioned how powerful you are.
+ R: вы упоминали, насколько вы могущественны.
+2 r539#6
+ E: You mentioned how powerful you are,\nif I recall.
+ R: вы упоминали, насколько вы могущественны,\nесли я не ошибаюсь.
+3 r540#4
+ E: Did you hire them to protect you?
+ R: вы наняли их, чтобы защитить себя?
+4 r540#6
+ E: Did you hire them\nto protect you?
+ R: вы наняли их,\nчтобы защитить себя?
+5 r542
+ E: Out with it already.
+ R: выкладывайте уже.
+6 r543#4
+ E: Quit acting like you've\ngot any goddamn dignity.
+ R: хватит вести себя так, будто у вас\nесть хоть капля чёртового достоинства.
+7 r543#6
+ E: Your dignity's already shot, pal.
+ R: ваше достоинство уже втоптано в грязь, \n приятель.
+8 r544#4
+ E: Well, um...
+ R: ну, эм...
+9 r544#6
+ E: W-Well, maybe, but...
+ R: н-ну, может быть, но...
+10 r545#4
+ E: Who would've thought the scientist who was gonna\nsave the world'd turn out to be some pervy asshole?
+ R: кто бы мог подумать, что учёный, который должен был\nспасти мир, окажется каким-то озабоченным мудаком?
+11 r545#6
+ E: They thought you'd save the world, huh?\nTurns out you're just a pervy asshole.
+ R: они думали, что вы спасёте мир, да?\nа вы оказались просто озабоченным мудаком.
+12 r546#4
+ E: You're name's gonna go down in history\nif this gets out. And not how you're hopin'.
+ R: ваше имя войдёт в историю,\nесли это всплывёт. и совсем не так, как вы надеетесь.
+13 r546#6
+ E: One thing's for sure! If this gets out,\neveryone really will know your name.
+ R: одно можно сказать наверняка! если это всплывёт,\nвсе действительно узнают ваше имя.
+14 r547#4
+ E: Stop... I'm begging you, please.
+ R: остановитесь... я умоляю вас, пожалуйста.
+15 r547#6
+ E: Stop... I'm begging you...
+ R: остановитесь... я умоляю вас...
+16 r548
+ E: Who were those thugs\nat the batting center?
+ R: кто были те головорезы\nв бейсбольном центре?
+17 r549#4
+ E: Hitmen.\nOn the Ministry of Health payroll.
+ R: наёмные убийцы.\nна зарплате у министерства здравоохранения.
+18 r549#6
+ E: They were from the Ministry of Health...\nTheir hitmen.
+ R: они были из министерства здравоохранения...\nих наёмные убийцы.
+19 r550#4
+ E: Ichinose's payroll, in other words.
+ R: другими словами, на зарплате у ичиносэ.
+20 r550#6
+ E: That means they're on\nIchinose's payroll... right?
+ R: значит, они на зарплате\nу ичиносэ... верно?
+21 r551#4
+ E: That's right.
+ R: верно.
+22 r551#6
+ E: ...Yes.
+ R: ...да.
+23 r552
+ E: I think you mean "yes, sir."
+ R: думаю, вы хотели сказать "да, сэр".
+24 r553
+ E: Yes... sir...
+ R: да... сэр...
+25 r554#4
+ E: Ichinose-san knows I've been abducted.
+ R: ичиносэ-сан знает, что меня похитили.
+26 r554#6
+ E: ...Look, think about this rationally!\nIchinose-san knows I've been abducted.
+ R: ...послушайте, подумайте об этом рационально!\nичиносэ-сан знает, что меня похитили.
+27 r555#4
+ E: More of them could rush in here\nany minute if you don't release me...!
+ R: ещё больше его людей могут ворваться сюда\nв любую минуту, если вы меня не отпустите...!
+28 r555#6
+ E: If you don't release me this instant,\nmore of them could rush this place at any time!
+ R: если вы меня немедленно не отпустите,\nсюда в любой момент может ворваться ещё больше его людей!
+29 r556#4
+ E: Eh. If you haven't noticed, we've got this\nwhole "fighting" thing pretty down by now.
+ R: да уж. если вы не заметили, мы уже довольно хорошо\nосвоили это "боевое" дело.
+30 r556#6
+ E: Let 'em come. Haven't you noticed\nthe all-star roster we've got here?
+ R: пусть приходят. разве вы не заметили,\nкакой у нас тут звёздный состав?
+31 r558#4
+ E: Next question. It's about what happened\nthree years ago.
+ R: следующий вопрос. о том, что произошло\nтри года назад.
+32 r558#6
+ E: Next question. About what happened\nthree years ago...
+ R: следующий вопрос. о том, что произошло\nтри года назад...
+33 r559#4
+ E: Huh?
+ R: а?
+34 r559#6
+ E: Yes?
+ R: да?
+35 r560#4
+ E: An Alzheimer's patient at the ADDC by the name of Waku-san\nwas murdered. His body found buried far out in the mountains.
+ R: пациент с болезнью альцгеймера в addc по имени ваку-сан\nбыл убит. его тело нашли похороненным далеко в горах.
+36 r560#6
+ E: An Alzheimer's patient at the ADDC was murdered.\nHis body, found buried far out in the mountains.
+ R: пациент с болезнью альцгеймера в addc был убит.\nего тело нашли похороненным далеко в горах.
+37 r561#4
+ E: At the time,\nShinpei Okubo was thought to be the killer.
+ R: в то время\nсчиталось, что убийцей был шинпэй окубо.
+38 r561#6
+ E: They said it was\ndone by Shinpei Okubo.
+ R: считалось, что это\nсделал шинпэй окубо.
+39 r563#4
+ E: But the truth is, it was an unforeseen consequence\nof AD-9, which Shono had administered to this Waku-san.
+ R: но правда в том, что это было непредвиденным последствием\nдействия ad-9, который шоно ввёл этому ваку-сан.
+40 r563#6
+ E: But the truth is, it was a death caused by AD-9,\nwhich Shono had administered to the patient.
+ R: но правда в том, что это была смерть, вызванная ad-9,\nкоторый шоно ввёл пациенту.
+41 r564#4
+ E: You knew, didn't you?
+ R: вы знали, не так ли?
+42 r564#6
+ E: You knew what really happened,\ndidn't you?
+ R: вы знали, что произошло на самом деле,\nне так ли?
+43 r566#4
+ E: What, cat got your tongue? Guess you're\nabout to become internet famous then.
+ R: что, язык проглотили? похоже, вы\nвот-вот станете интернет-знаменитостью.
+44 r566#6
+ E: What, cat got your tongue?\nGuess we're gonna have to make you internet-famous...
+ R: что, язык проглотили?\nпохоже, нам придётся сделать вас интернет-знаменитостью...
+45 r567#4
+ E: Wait!
+ R: подождите!
+46 r567#6
+ E: W-Wait!
+ R: п-подождите!
+47 r568#4
+ E: Answer me, Kido!
+ R: отвечайте, кидо!
+48 r568#6
+ E: Then answer me!\n...Kido.
+ R: тогда отвечайте!\n...кидо.
+49 r569#4
+ E: Yes. I knew.
+ R: да. я знал.
+50 r569#6
+ E: ...Yes. I knew.
+ R: ...да. я знал.
+51 r570#4
+ E: Who told you? When? How?
+ R: кто вам рассказал? когда? как?
+52 r570#6
+ E: Who told you? When and how?
+ R: кто вам рассказал? когда и как?
+53 r571#4
+ E: I'm sorry, I can't say any more than that. If I did, I...\nPlease, just give me some time to figure things out!
+ R: извините, я не могу сказать больше. если я скажу, то я...\nпожалуйста, просто дайте мне немного времени, чтобы всё обдумать!
+54 r571#6
+ E: I'm sorry, I can't say any more. If I did, then I'd be...\nPlease, I just need some time!
+ R: извините, я не могу сказать больше. если я скажу, то я...\nпожалуйста, мне просто нужно немного времени!
+55 r572#4
+ E: Time's one thing I don't have. Shinpei Okubo's about\nto get executed for a murder he didn't commit.
+ R: время — это то, чего у меня нет. шинпэя окубо\nсобираются казнить за убийство, которого он не совершал.
+56 r572#6
+ E: I don't <font_kind=yakuza_italic>have</font_kind> time. Shinpei Okubo's\nabout to get executed.
+ R: у меня нет времени. шинпэя окубо\nсобираются казнить.
+57 r573
+ E: Huh...?
+ R: а...?
+58 r574#4
+ E: I need to get every last bit\nof information out of you right here.
+ R: мне нужно вытащить из вас\nвсю информацию прямо здесь и сейчас.
+59 r574#6
+ E: So I need to get all the information\nout of you here and now.
+ R: поэтому мне нужно вытащить из вас всю информацию\nздесь и сейчас.
+60 r575#4
+ E: I'll even resort to torture if I have to.
+ R: если придётся, я даже прибегну к \n пыткам.
+61 r575#6
+ E: If it comes down to it...\nI'm not above torture.
+ R: если дойдёт до этого...\nя не побрезгую пытками.
+62 r576#4
+ E: Torture!? You'd break the law\nover this!?
+ R: пытки!? вы готовы нарушить закон\nради этого!?
+63 r576#6
+ E: B-But you're an attorney!\nYou'd even break the law!?
+ R: н-но вы же адвокат!\nвы готовы даже нарушить закон!?
+64 r577
+ E: What, that doesn't sound fun to you?
+ R: что, вам это не по душе?
+65 r578
+ E: Of course not!
+ R: конечно, нет!
+66 r579
+ E: Then start talking!
+ R: тогда начинайте говорить!
+67 r581#4
+ E: Nobody's gonna come help you now.
+ R: никто не придёт вам на помощь.
+68 r581#6
+ E: Nobody's gonna come\nhelp you now.
+ R: никто не придёт\nвам на помощь.
+69 r582#4
+ E: I'll give you a chance to think it over.\nYou better be ready by the time I come back.
+ R: я дам вам шанс всё обдумать.\nлучше будьте готовы к тому времени, как я вернусь.
+70 r582#6
+ E: You get a moment to think this over.\nBy the time I get back, you better be ready.
+ R: у вас есть минутка, чтобы всё обдумать.\nк тому времени, как я вернусь, лучше будьте готовы.
+71 r583
+ E: Kido's already a broken man.
+ R: кидо уже сломленный человек.
+72 r584#4
+ E: My guess? At this point,\nhe's just desperate to save his own skin.
+ R: как думаешь? на данный момент\nон просто отчаянно пытается спасти свою шкуру.
+73 r584#6
+ E: My guess? At this point, he's just desperate\nto save his own skin.
+ R: как думаешь? на данный момент он просто отчаянно\nпытается спасти свою шкуру.
+74 r585#4
+ E: Yeah... I guess so.
+ R: да... наверное, так.
+75 r585#6
+ E: True.
+ R: верно.
+76 r586
+ E: Maybe you should take a breather.
+ R: может, тебе стоит передохнуть.
+77 r587#4
+ E: I'm sure giving Kido some time to stew'll make him realize talking's\nthe only option. We'll keep an eye on him in the meantime.
+ R: я уверен, что если дать кидо время повариться в собственном соку, он поймёт, что говорить —\nэто единственный выход. а мы пока присмотрим за ним.
+78 r587#6
+ E: Once he's had some time to stew, Kido's bound to talk.\nWe'll keep an eye on him in the meantime.
+ R: как только у него будет время повариться в собственном соку, кидо обязательно заговорит.\nа мы пока присмотрим за ним.
+79 r588#4
+ E: Thanks, Sugiura.\nI appreciate it.
+ R: спасибо, сугиура.\nя ценю это.
+80 r588#6
+ E: You gonna be okay?
+ R: ты в порядке?
+81 r589#4
+ E: Hey, even a guy like you needs to take breaks.\nYou've been up and out all freaking day.
+ R: слушай, даже такому парню, как ты, нужно отдыхать.\nты был на ногах и в делах весь чёртов день.
+82 r589#6
+ E: We're gonna be fine. <font_kind=yakuza_italic>You're</font_kind> the one\nwho's been up and out all freaking day.
+ R: с нами всё будет в порядке. это ты\nбыл на ногах и в делах весь чёртов день.
+83 r590#4
+ E: Ready to talk yet?\nWe're waiting.
+ R: готовы говорить?\nмы ждём.
+84 r590#6
+ E: Feel like talking yet?
+ R: хотите поговорить?
+85 r592#4
+ E: ...Yes.
+ R: ...да.
+86 r592#6
+ E: ...Okay.
+ R: ...ладно.
+87 r593#4
+ E: Three years ago, Shono killed a patient\nby experimenting on him with AD-9.
+ R: три года назад шоно убил пациента,\nэкспериментируя на нём с ad-9.
+88 r593#6
+ E: Three years ago... Shono killed a patient\nby experimenting on him with AD-9.
+ R: три года назад... шоно убил пациента,\nэкспериментируя на нём с ad-9.
+89 r594#4
+ E: When did you find out?
+ R: когда вы узнали?
+90 r594#6
+ E: What about you?\nWhen did you find out?
+ R: а вы?\nкогда вы узнали?
+91 r595#4
+ E: Right after the press conference.\nThe one where we announced AD-9 to the world.
+ R: сразу после пресс-конференции.\nтой, на которой мы объявили миру об ad-9.
+92 r595#6
+ E: After AD-9... was announced\nto the world.
+ R: после того, как об ad-9... объявили\nвсему миру.
+93 r596#4
+ E: Shono told me himself.
+ R: шоно сам мне рассказал.
+94 r596#6
+ E: Shono told me after the conference...
+ R: шоно рассказал мне после конференции...
+95 r597
+ E4: Just thinking about it makes my blood boil,\neven after all this time...
+ E6: Even thinking about it now, it makes\nmy blood boil... after all this time...
+ R: даже сейчас, когда я думаю об этом, у меня закипает кровь,\nхотя прошло уже столько времени...
+96 r598
+ E: We'll keep tabs on Kido.\nYou go relax a bit.
+ R: мы присмотрим за кидо.\nиди отдохни немного.
+97 r599
+ E: Good to go, Yagami-san?\nKido's had enough time to think.
+ R: готов, ягами-сан?\nу кидо было достаточно времени, чтобы подумать.
+98 r600
+ E: Is that all Shono told you?
+ R: это всё, что шоно тебе рассказал?
+99 r601
+ E: There's gotta be more.
+ R: должно быть что-то ещё.
+100 r603#4
+ E: Waku-san wasn't the only person\nShono killed, was he?
+ R: ваку-сан был не единственным, кого убил \n шоно, верно?
+101 r603#6
+ E: Shono didn't stop at one death, right?
+ R: шоно не остановился на одной смерти, \n верно?
+102 r604#4
+ E: No. He needed Shinpei Okubo\nto take the fall...
+ R: нет. ему нужно было, чтобы окубо \n шинпей взял вину на себя...
+103 r604#6
+ E: He needed Shinpei Okubo\nto take the fall... so...
+ R: ему нужно было, чтобы окубо шинпей \n взял вину на себя... так что...
+104 r605#4
+ E: ...And murdered Emi Terasawa\nto accomplish that.
+ R: ...и убил терасаву эми, чтобы добиться \n этого.
+105 r605#6
+ E: ...He murdered Emi Terasawa.
+ R: ...он убил терасаву эми.
+106 r606
+ E: So you <font_kind=yakuza_italic>did</font_kind> know!
+ R: так ты знал!
+107 r607#4
+ E: Save it, Sugiura.\nWe're not done yet.
+ R: прибереги это, сугиура.\nмы ещё не закончили.
+108 r607#6
+ E: We're not done talking yet.\nSave it.
+ R: мы ещё не закончили разговор.\nприбереги это.
+109 r608#4
+ E: Fuck that!
+ R: пошёл ты!
+110 r608#6
+ E: Dammit!
+ R: чёрт!
+111 r609
+ E: <color=ｍonologue>(We've got him right where we want him.\nHe won't hide anything anymore.)</color>
+ R: <color=ｍonologue>(он у нас на крючке.\nон больше ничего не скроет.)</color>

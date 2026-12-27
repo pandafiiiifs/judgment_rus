@@ -1,0 +1,169 @@
+## speech_list_judge_main_c10
+1 r85#6 [калька; калька]
+ -1 Heh, just joking. | хех, да шучу я.
+ E: Anyway, sounds like Hamura's got men looking for us.\nAnd they're out for blood.
+ O: в любом случае, похоже, хамура послал людей искать нас.\nи они жаждут крови.
+ N: короче, похоже, хамура отправил людей на наши поиски.\nи они жаждут крови.
+ W: то же
+ +1 So what? | и что?
+2 r89#4 [калька; калька]
+ -1 If they wanna find us so bad, let 'em find us.\nAnyone who comes our way's in for a world of hurt. | если они так хотят нас найти, пусть найдут.\nлюбой, кто встанет у нас на пути, пожалеет об этом.
+ E: And once we capture 'em,\nwe can force 'em to tell us where Hamura is.
+ O: а как только мы их схватим,\nмы сможем заставить их сказать нам, где хамура.
+ N: а когда мы их схватим,\nзаставим их сказать, где хамура.
+ W: «мы сможем заставить их сказать нам» — дословно
+ +1 How're you so confident? They might kill us\nbefore we get a chance to fight. | откуда такая уверенность? они могут убить нас,\nпрежде чем мы успеем сразиться.
+3 r93#4 [калька; калька]
+ -1 Then what, you wanna just sit in the car\nwith Sugiura in the non-smoking section? | тогда что, ты хочешь просто сидеть в машине\nс сугиурой в зоне для некурящих?
+ E: Yeah that doesn't sound\nso good either.
+ O: да, это тоже не очень хорошо \n звучит.
+ N: да, это тоже не\nвариант.
+ W: «doesn't sound so good either» → не «тоже не очень хорошо звучит»
+ +1 Damn right it doesn't.\nNow go walk around a bit. | вот именно.\nа теперь иди, пройдись немного.
+4 r93#6 [калька; калька]
+ -1 So you'd rather sit in Sugiura's\nnon-smoking car? | так ты предпочитаешь сидеть в\nмашине сугиуры для некурящих?
+ E: Yeah, that doesn't sound\nso good either.
+ O: да, это тоже не очень хорошо \n звучит.
+ N: да, это тоже не\nвариант.
+ W: «doesn't sound so good either» → не «тоже не очень хорошо звучит»
+ +1 Right? Now... Let's go take a walk.\nGrab some attention. | точно. а теперь... пойдем прогуляемся.\nпривлечем внимание.
+5 r94#4 [калька; калька]
+ -1 Yeah that doesn't sound\nso good either. | да, это тоже не\nвариант.
+ E: Damn right it doesn't.\nNow go walk around a bit.
+ O: черт возьми, да.\nа теперь иди, пройдись немного.
+ N: вот именно.\nа теперь иди, пройдись немного.
+ W: «damn right it doesn't» → не «черт возьми, да»
+ +1 I'll be watching from behind. | я буду наблюдать сзади.
+6 r96#4 [калька; калька]
+ -1 I'll be watching from behind. | я буду наблюдать сзади.
+ E: ...If you say so.
+ O: ...если ты так говоришь.
+ N: ...как скажешь.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 Oh, and try and make yourself\nlook like an easy target. | о, и постарайся выглядеть\nлёгкой мишенью.
+7 r96#6 [калька; калька]
+ -1 I'll be watching from behind. | я буду наблюдать сзади.
+ E: ...If you say so.
+ O: ...если ты так говоришь.
+ N: ...как скажешь.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 We wanna bait them into jumping us.\nMake yourself look like an easy target. | мы хотим, чтобы они напали на нас.\nвыгляди как лёгкая мишень.
+8 r98#6 [калька; калька]
+ -1 We wanna bait them into jumping us.\nMake yourself look like an easy target. | мы хотим, чтобы они напали на нас.\nвыгляди как лёгкая мишень.
+ E: I get what you're saying, but...\nhow do I do that?
+ O: я понимаю, что ты имеешь в виду, но...\nкак мне это сделать?
+ N: я понял, о чём ты, но...\nкак мне это сделать?
+ W: «I get what you're saying» → не «я понимаю, что ты имеешь в виду»
+ +1 I'm sure you can think of somethin'. | уверен, ты что-нибудь придумаешь.
+9 r106#6 [калька; калька]
+ -1 This is incredible!\nYou're like a baby sheep or somethin'. | это невероятно!\nты как ягнёнок или что-то типа того.
+ E: Can you chill out?\nI'm just walking normally.
+ O: можешь успокоиться?\nя просто иду нормально.
+ N: может, хватит?\nя просто иду как обычно.
+ W: «я просто иду нормально» — дословно
+ +1 Don't mind me. And you're in the clear\nfor now, don't worry. | не обращай внимания. и пока что всё чисто,\nне волнуйся.
+10 r110#4 [смысл; смысл]
+ -1 I am, I am. | смотрю, смотрю.
+ E: We don't know what's gonna happen next, though.\nYou might wanna grab a bite while you still can.
+ O: мы не знаем, что будет дальше, правда?\nты можешь перекусить, пока есть возможность.
+ N: правда, мы не знаем, что будет дальше.\nможешь перекусить, пока есть возможность.
+ W: «though» — оговорка, а не вопрос «правда?»
+ +1 Thanks for the heads up. | спасибо, что предупредил.
+11 r110#6 [смысл; смысл]
+ -1 Hey, I got this. | эй, я справлюсь.
+ E: We don't know what's gonna happen next, though.\nYou might wanna grab a bite while you still can.
+ O: мы не знаем, что будет дальше, правда?\nты можешь перекусить, пока есть возможность.
+ N: правда, мы не знаем, что будет дальше.\nможешь перекусить, пока есть возможность.
+ W: «though» — оговорка, а не вопрос «правда?»
+ +1 Thanks for the heads up. | спасибо, что предупредил.
+12 r112#4 [калька; калька]
+ -1 Thanks for the heads up. | спасибо, что предупредил.
+ E: Look at those assholes. You could wipe\nthe floor with 'em no problem.
+ O: посмотри на этих придурков. ты мог бы вытереть ими\nпол без проблем.
+ N: посмотри на этих придурков. ты бы их\nуделал без проблем.
+ W: «wipe the floor with 'em» → не «вытереть ими пол»
+ +1 ...You're sure? | ...ты уверен?
+13 r112#6 [калька; калька]
+ -1 Thanks for the heads up. | спасибо, что предупредил.
+ E: You could wipe the floor with\nthese thugs, no problem.
+ O: ты мог бы вытереть пол\nэтими головорезами, без проблем.
+ N: ты бы этих головорезов\nуделал без проблем.
+ W: то же
+ +1 ...You're sure? | ...ты уверен?
+14 r114#4 [смысл; смысл]
+ -1 ...You're sure? | ...ты уверен?
+ E: What, can't you tell?\nThis is all you, man.
+ O: что, не видишь?\nэто всё ты, чувак.
+ N: что, сам не видишь?\nтут всё зависит от тебя, чувак.
+ W: «this is all you» — твоя очередь действовать, а не «это всё ты»
+ +1 You <font_kind=yakuza_italic>can</font_kind> handle it, yeah? | ты справишься, да?
+15 r114#6 [смысл; смысл]
+ -1 ...You're sure? | ...ты уверен?
+ E: What, can't you tell?\nThis is all you, man.
+ O: что, не видишь?\nэто всё ты, чувак.
+ N: что, сам не видишь?\nтут всё зависит от тебя, чувак.
+ W: «this is all you» — твоя очередь действовать, а не «это всё ты»
+ +1 You <font_kind=yakuza_italic>can</font_kind> handle it, yeah? | ты справишься, да?
+16 r116#6 [калька; калька]
+ -1 You <font_kind=yakuza_italic>can</font_kind> handle it, yeah? | ты справишься, да?
+ E: All right already. I'll be fine.
+ O: ладно, ладно. я буду в порядке.
+ N: ладно, ладно. справлюсь.
+ W: «I'll be fine» → не «я буду в порядке»
+ +1 Take a closer look at those scrubs.\nThey ain't Matsugane guys. | присмотрись к этим шестёркам.\nони не из мацуганэ.
+17 r121#4 [смысл; смысл]
+ -1 These dicks got nothin' on you, Tak. | эти хмыри тебе не ровня, так.
+ E: Good luck. I'm gonna hang back.\nKeep watch, y'know?
+ O: удачи. я буду прикрывать.\nпонаблюдаю, понимаешь?
+ N: удачи. а я побуду в стороне.\nпонаблюдаю, понимаешь?
+ W: «hang back» — держаться в стороне, а не «прикрывать»
+ +1 Yeah, sure. | ага, конечно.
+18 r121#6 [смысл; смысл]
+ -1 These dicks got nothin' on you, Tak. | эти хмыри тебе не ровня, так.
+ E: Now, I'm gonna hang back.\nKeep watch, y'know?
+ O: я буду прикрывать.\nпонаблюдаю, понимаешь?
+ N: а я побуду в стороне.\nпонаблюдаю, понимаешь?
+ W: то же
+ +1 Okay, okay... | ладно, ладно...
+19 r139#6 [калька; калька]
+ -1 Drinking, huh? Not a bad idea.\nGuess I'll stop by Tender, then. | выпить, да? неплохая идея.\nпожалуй, загляну в "тендер".
+ E: Yo. You sure took your sweet time in there, Tak.\nYou forget the whole plan?
+ O: эй. ты что-то долго там проторчал, так.\nты не забыл про весь план?
+ N: эй. ты что-то долго там проторчал, так.\nты что, забыл про план?
+ W: «you forget the whole plan?» → не «ты не забыл про весь план?»
+ +1 Huh? | а?
+20 r144#4 [калька; калька]
+ -1 Guess I did, huh? I'm sick of waiting, though!\nHow 'bout we just go bust into the Matsugane office? | кажется, сказал, да? но я устал ждать!\nкак насчёт того, чтобы просто ворваться в офис мацуганэ?
+ E: Think about how many guys they've got.\nWe'd be fools to charge in there.
+ O: подумай, сколько у них людей.\nмы будем дураками, если туда ворвёмся.
+ N: подумай, сколько у них людей.\nсоваться туда — просто глупо.
+ W: «we'd be fools to charge in there» → не «мы будем дураками, если туда ворвёмся»
+ +1 Then... Oh, I got it! | тогда... о, придумал!
+21 r144#6 [калька; калька]
+ -1 Yeah... I'm just sick of waitin', though!\nHow 'bout we just go bust into the Matsugane office? | да... я просто устал ждать!\nкак насчёт того, чтобы просто ворваться в офис мацуганэ?
+ E: Uh, bad idea. Think about how many guys they've got.\nWe'd be fools to charge in there.
+ O: э, плохая идея. подумай, сколько у них людей.\nмы будем дураками, если туда ворвёмся.
+ N: э, плохая идея. подумай, сколько у них людей.\nсоваться туда — просто глупо.
+ W: то же
+ +1 Then... Oh, I got it! | тогда... о, придумал!
+22 r150#4 [калька; калька]
+ -1 You just show up and tell\n'em Yagami's here. | просто появись там и скажи,\nчто ягами здесь.
+ E: Word'll probably make it up\nto Hamura in no time.
+ O: слово наверняка дойдёт\nдо хамуры в мгновение ока.
+ N: слух наверняка мигом\nдойдёт до хамуры.
+ W: «word'll make it up» → не «слово дойдёт»
+ +1 You know, that might actually work. Just point me\nto a club and we'll go from there. | знаешь, это может сработать. просто подскажи,\nв какой клуб идти, а там посмотрим.
+23 r150#6 [калька; калька]
+ -1 You waltz right up to the Matsugane's doorstep,\nand tell 'em Yagami's here. | прямо заявись к мацуганэ\nи скажи, что ягами здесь.
+ E: After that, it shouldn't take too long.\nWord'll make it up to Hamura in no time.
+ O: после этого ждать долго не придётся.\nслово дойдёт до хамуры в мгновение ока.
+ N: после этого ждать долго не придётся.\nслух мигом дойдёт до хамуры.
+ W: то же
+ +1 I see... That might actually work.\nJust point me to the nearest club. | понятно... это может сработать.\nпросто укажи мне на ближайший клуб.
+24 r151#4 [калька; калька]
+ -1 Word'll probably make it up\nto Hamura in no time. | слух наверняка мигом\nдойдёт до хамуры.
+ E: You know, that might actually work. Just point me\nto a club and we'll go from there.
+ O: знаешь, это может сработать. просто укажи мне\nна клуб, и мы начнём оттуда.
+ N: знаешь, это может сработать. просто подскажи,\nв какой клуб идти, а там посмотрим.
+ W: «we'll go from there» → не «мы начнём оттуда»
+ +1 Lemme see... Why don't you try Alvin,\nover on Tenkaichi Street? | дай подумать... может, попробуешь "элвин"\nна улице тэнкаити?

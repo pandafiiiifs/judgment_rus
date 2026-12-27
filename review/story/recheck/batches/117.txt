@@ -1,0 +1,190 @@
+## speech_list_judge_main_c09
+1 r317#6 [калька; калька]
+ -1 He wouldn't need the Mole for that. | для этого ему не нужен был\nкрот.
+ E: Oh, right. Then... maybe the\ntiming was different.
+ O: ах, точно. тогда... возможно,\nвремя было другое.
+ N: ах, точно. тогда... возможно,\nэто было в другой раз.
+ W: «the timing was different» → не «время было другое»
+ +1 So when was it? | так когда это было?
+2 r320#4 [калька; калька]
+ -1 Probably Hashiki's death six months ago. | вероятно, смерть хашики шесть месяцев назад.
+ E: And why do you say that?
+ O: и почему ты так говоришь?
+ N: почему ты так думаешь?
+ W: «why do you say that» → не «почему ты так говоришь»
+ +1 Hashiki inching closer to the truth about AD-9\nwas a serious problem for Shono. | то, что хашики приближался к правде об ad-9,\nбыло серьезной проблемой для шоно.
+3 r320#6 [калька; калька]
+ -1 Probably when the Mole murdered\nHashiki six months ago. | вероятно, когда крот убил\nхашики шесть месяцев назад.
+ E: And why do you say that?
+ O: и почему ты так говоришь?
+ N: почему ты так думаешь?
+ W: «why do you say that» → не «почему ты так говоришь»
+ +1 Shono had to silence him. He couldn't let Hashiki\nget closer to the truth of AD-9. | шоно нужно было заткнуть его. он не мог допустить,\nчтобы хашики подобрался к правде об ad-9.
+4 r322#6 [калька; калька]
+ -1 Shono had to silence him. He couldn't let Hashiki\nget closer to the truth of AD-9. | шоно нужно было заткнуть его. он не мог допустить,\nчтобы хашики подобрался к правде об ad-9.
+ E: But as we know, Shono's alibi placed him in a taxi\nat the time of the beating.
+ O: но, как мы знаем, алиби шоно помещает его в такси\nво время избиения.
+ N: но, как мы знаем, у шоно алиби:\nво время избиения он был в такси.
+ W: «алиби шоно помещает его в такси» — дословно
+ +1 If we know that's true, someone else must have\nbeen responsible for Hashiki's death. | если это так, значит,\nхашики убил кто-то другой.
+5 r323#4 [калька; калька]
+ -1 But as we know,\nShono was in a taxi at the time of the beating. | но, как мы знаем,\nшоно был в такси во время избиения.
+ E: Meaning someone else must have been\nresponsible for Hashiki's death.
+ O: значит, кто-то другой должен был быть\nответственным за смерть хашики.
+ N: значит, хашики убил\nкто-то другой.
+ W: «кто-то другой должен был быть ответственным» — канцелярит
+ +1 The man in the black raincoat.\nHe's the Mole? | человек в черном плаще.\nон и есть крот?
+6 r323#6 [калька; калька]
+ -1 But as we know, Shono's alibi placed him in a taxi\nat the time of the beating. | но, как мы знаем, у шоно алиби:\nво время избиения он был в такси.
+ E: If we know that's true, someone else must have\nbeen responsible for Hashiki's death.
+ O: если мы знаем, что это правда, то кто-то другой\nдолжен быть ответственен за смерть хашики.
+ N: если это так, значит,\nхашики убил кто-то другой.
+ W: то же
+ +1 So that leaves the man in the black raincoat.\nHe's the Mole? | значит, остается человек в черном плаще.\nон и есть крот?
+7 r326#4 [калька; калька]
+ -1 When those Kyorei guys started\ngetting their eyes gouged out. | когда этим парням из кёрей начали\nвыкалывать глаза.
+ E: That would make the most sense.
+ O: это было бы наиболее логично.
+ N: это самое логичное.
+ W: «that would make the most sense» → не «это было бы наиболее логично»
+ +1 Well that's pretty damn recent. | ну, это же совсем недавно, чёрт возьми.
+8 r327#4 [калька; калька]
+ -1 That would make the most sense. | это самое логичное.
+ E: Well that's pretty damn recent.
+ O: ну, это чертовски недавно.
+ N: ну, это же совсем недавно, чёрт возьми.
+ W: «pretty damn recent» → не «чертовски недавно»
+ +1 Hm. What about Hashiki's death, then? | хм. а смерть хашики?
+9 r327#6 [калька; калька]
+ -1 The timing checks out. | время совпадает.
+ E: Pretty damn recent.
+ O: чертовски недавно.
+ N: совсем недавно, чёрт возьми.
+ W: то же
+ +1 Hm. What about Hashiki's death, then? | хм. а смерть хашики?
+10 r328#4 [калька; калька]
+ -1 Well that's pretty damn recent. | ну, это же совсем недавно, чёрт возьми.
+ E: Hm. What about Hashiki's death, then?
+ O: хм. а как насчет смерти хашики?
+ N: хм. а смерть хашики?
+ W: «what about» → не «а как насчет»
+ +1 Hm? | хм?
+11 r328#6 [калька; калька]
+ -1 Pretty damn recent. | совсем недавно, чёрт возьми.
+ E: Hm. What about Hashiki's death, then?
+ O: хм. а как насчет смерти хашики?
+ N: хм. а смерть хашики?
+ W: «what about» → не «а как насчет»
+ +1 Hm? | хм?
+12 r332#6 [калька; калька]
+ -1 If he didn't hire somebody to do it... | если он не нанимал кого-то для\nэтого...
+ E: ...Maybe Hashiki's death really was\njust the fault of a random passerby?
+ O: ...может быть, смерть хашики действительно была\nвиной случайного прохожего?
+ N: ...может, хашики и правда\nубил случайный прохожий?
+ W: «смерть была виной случайного прохожего» — дословно
+ +1 No, that doesn't fit with the\nrest of the story. | нет, это не вяжется с\nостальной историей.
+13 r338#4 [калька; калька]
+ -1 That must've been his first job, huh? | должно быть, это была его первая\nработа, да?
+ E: Yeah. Only the best of the best assassins would have\nthe skill to do what they did to Hashiki.
+ O: ага. только лучшие из лучших убийц обладали бы\nнавыками, чтобы сделать то, что они сделали с хашики.
+ N: ага. то, что сделали с хашики,\nпод силу только лучшим из лучших.
+ W: «только лучшие из лучших убийц обладали бы навыками» — дословно
+ +1 Can't argue with that. | не поспоришь.
+14 r339#4 [калька; калька]
+ -1 Yeah. Only the best of the best assassins would have\nthe skill to do what they did to Hashiki. | ага. то, что сделали с хашики,\nпод силу только лучшим из лучших.
+ E: Can't argue with that.
+ O: не могу с этим поспорить.
+ N: не поспоришь.
+ W: «can't argue with that» → не «не могу с этим поспорить»
+ +1 Who knows how close Hashiki was to finding out about\nthe human experimentation before he died. | кто знает, насколько хашики был близок к тому,\nчтобы узнать об экспериментах над людьми.
+15 r341#4 [калька; калька]
+ -1 Who knows how close Hashiki was to finding out about\nthe human experimentation before he died. | кто знает, насколько хашики был близок к тому,\nчтобы узнать об экспериментах над людьми.
+ E: Yeah and if he had, that would have been\nthe end of the line for Shono.
+ O: да, и если бы он узнал, это был бы\nконец для шоно.
+ N: да, и если бы узнал,\nшоно пришёл бы конец.
+ W: «это был бы конец для шоно» — дословно
+ +1 Seems like a plausible motive to me. | мне кажется, это правдоподобный мотив.
+16 r341#6 [калька; калька]
+ -1 Who knows how close Hashiki was to finding out\nabout the human experimentation before he died. | кто знает, насколько хашики был близок к тому,\nчтобы узнать об экспериментах над людьми.
+ E: Yes. It would have spelled\nthe end for Shono.
+ O: да. это означало бы\nконец для шоно.
+ N: да. и тогда\nшоно пришёл бы конец.
+ W: то же
+ +1 Seems like a plausible motive\nto kill Hashiki. | кажется, это правдоподобный мотив\nдля убийства хашики.
+17 r344#4 [калька; калька]
+ -1 Hm... | хм...
+ E: So what, everything just... makes sense?
+ O: так что, все просто... имеет смысл?
+ N: и что, всё просто... сходится?
+ W: «everything just makes sense» → не «все просто имеет смысл»
+ +1 I dunno... | я не знаю...
+18 r344#6 [калька; калька]
+ -1 Hm... | хм...
+ E: So what, everything just makes sense?
+ O: так что, все просто имеет смысл?
+ N: и что, всё просто сходится?
+ W: то же
+ +1 Man, I dunno... | блин, я не знаю...
+19 r348#4 [калька; калька]
+ -1 If you have something to say,\nsay it. | если тебе есть что сказать,\nговори.
+ E: I mean... this is still\njust a theory, right?
+ O: я имею в виду... это все еще\nпросто теория, верно?
+ N: ну... это ведь всё ещё\nпросто теория, так?
+ W: «I mean» → не «я имею в виду»
+ +1 It all sounds almost too convenient. | всё это как-то слишком гладко.
+20 r349#4 [калька; калька]
+ -1 I mean... this is still\njust a theory, right? | ну... это ведь всё ещё\nпросто теория, так?
+ E: It all sounds almost too convenient.
+ O: все это звучит слишком удобно.
+ N: всё это как-то слишком гладко.
+ W: «too convenient» → не «звучит слишком удобно»
+ +1 Hm...? | хм...?
+21 r349#6 [калька; калька]
+ -1 We came up with plenty of theories,\nbut they're still just theories. | мы придумали множество теорий,\nно они все еще просто теории.
+ E: If you ask me, all your guesses\nsound <font_kind=yakuza_italic>too</font_kind> convenient.
+ O: если меня спросить, все ваши догадки\nзвучат слишком удобно.
+ N: по-моему, все ваши догадки\nкак-то слишком гладкие.
+ W: то же; «если меня спросить»
+ +1 Hm? | хм?
+22 r351#4 [калька; калька]
+ -1 Hm...? | хм...?
+ E: Whaddya mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «whaddya mean?» → не «что ты имеешь в виду?» (тот же текст и оригинал, что у speech_list_judge_main_c04:table/#302:#4)
+ +1 If Shono killed Waku-san\nat the ADDC three years ago... | если шоно убил ваку-сана\nв addc три года назад...
+23 r351#6 [калька; калька]
+ -1 Hm? | хм?
+ E: Whaddya mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «whaddya mean?» → не «что ты имеешь в виду?» (тот же текст и оригинал, что у speech_list_judge_main_c04:table/#302:#4)
+ +1 If Shono killed Waku-san at the ADDC\nthree years ago... | если шоно убил ваку-сана в addc\nтри года назад...
+24 r356#4 [калька; калька]
+ -1 But Okubo, he...\nHe killed his girlfriend right after. | но окубо, он...\nон убил свою девушку сразу после этого.
+ E: He stabbed her over and over.\nEven set the place on fire.
+ O: он зарезал ее снова и снова.\nдаже поджег место.
+ N: он нанёс ей множество ножевых ранений.\nи даже устроил поджог.
+ W: «зарезал ее снова и снова. даже поджег место» — дословно
+ +1 Reeked of booze too,\neven though he was supposed to be dry. | от него разило выпивкой,\nхотя он вроде как завязал.
+25 r356#6 [калька; калька]
+ -1 But Okubo, he... He killed\nhis girlfriend right after. | но окубо, он... он убил\nсвою девушку сразу после этого.
+ E: He stabbed her over and over.\nEven set the place on fire.
+ O: он зарезал ее снова и снова.\nдаже поджег место.
+ N: он нанёс ей множество ножевых ранений.\nи даже устроил поджог.
+ W: «зарезал ее снова и снова. даже поджег место» — дословно
+ +1 Reeked of booze too, even though\nhe was supposed to be dry. | от него разило выпивкой, хотя\nон вроде как завязал.
+26 r357#4 [смысл; смысл]
+ -1 He stabbed her over and over.\nEven set the place on fire. | он нанёс ей множество ножевых ранений.\nи даже устроил поджог.
+ E: Reeked of booze too,\neven though he was supposed to be dry.
+ O: от него разило выпивкой,\nхотя он должен был быть трезвым.
+ N: от него разило выпивкой,\nхотя он вроде как завязал.
+ W: «supposed to be dry» — бросил пить, а не «должен был быть трезвым»
+ +1 Defend him all you want,\nbut the guy's a murderer. | защищай его сколько хочешь,\nно этот парень убийца.
+27 r357#6 [смысл; смысл]
+ -1 He stabbed her over and over.\nEven set the place on fire. | он нанёс ей множество ножевых ранений.\nи даже устроил поджог.
+ E: Reeked of booze too, even though\nhe was supposed to be dry.
+ O: от него разило выпивкой, хотя\nон должен был быть трезвым.
+ N: от него разило выпивкой, хотя\nон вроде как завязал.
+ W: то же
+ +1 Defend him all you want...\nbut the guy's a murderer. | защищай его сколько хочешь...\nно этот парень убийца.

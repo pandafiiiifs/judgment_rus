@@ -1,0 +1,318 @@
+## speech_list_judge_main_c08
+1 r193#6
+ E: After all that, we've still got\nno clue where Hamura is.
+ R: после всего этого, у нас все еще нет\nникаких зацепок, где хамура.
+2 r194
+ E: We're back to square one.
+ R: мы вернулись к исходной точке.
+3 r195#4
+ E: Not exactly.\nThe boss slipped us a pretty big hint.
+ R: не совсем.\nбосс дал нам довольно большую подсказку.
+4 r195#6
+ E: Not exactly. The boss did give us somethin'...\na pretty big hint.
+ R: не совсем. босс кое-что нам дал...\nдовольно большую подсказку.
+5 r196
+ E: Oh yeah?
+ R: да ну?
+6 r197#4
+ E: When he was talking about Captain Hamura.
+ R: когда он говорил о капитане хамуре.
+7 r197#6
+ E: He said Hamura's keeping the\nMatsugane Family afloat.
+ R: он сказал, что хамура держит\nсемью мацугане на плаву.
+8 r198
+ E: Hm?
+ R: хм?
+9 r199#4
+ E: He might be in hiding, yeah...\nBut the family looks to Hamura for guidance now.
+ R: он может скрываться, да...\nно семья теперь обращается к хамуре за руководством.
+10 r199#6
+ E: Hamura may be hiding, but he's still in command.\nThe family looks to him for guidance now.
+ R: хамура может скрываться, но он все еще командует.\nсемья теперь обращается к нему за руководством.
+11 r200#4
+ E: He's gotta be communicating\nwith them somehow.
+ R: он должен как-то\nс ними общаться.
+12 r200#6
+ E: So I figure, he's gotta be communicating\nwith them from wherever he is.
+ R: значит, я полагаю, он должен как-то\nс ними общаться, где бы он ни был.
+13 r202#4
+ E: If we can just listen in on one of their conversations,\nthat should lead us straight to him.
+ R: если мы сможем подслушать один из их разговоров,\nэто должно привести нас прямо к нему.
+14 r202#6
+ E: If we can just listen in on their conversations,\nthat should lead us straight to Hamura.
+ R: если мы сможем подслушать их разговоры,\nэто должно привести нас прямо к хамуре.
+15 r203#4
+ E: We just gotta get ears in there.\nYou follow me?
+ R: нам просто нужно установить там прослушку.\nпонимаешь?
+16 r203#6
+ E: So... you get what I'm saying?
+ R: итак... понимаешь, о чем я?
+17 r204#4
+ E: I think I do.\nYou wanna bug their office.
+ R: кажется, да.\nты хочешь установить жучки в их офисе.
+18 r204#6
+ E: I think I get the picture.\nYou wanna bug their office.
+ R: кажется, понимаю.\nты хочешь установить жучки в их офисе.
+19 r205
+ E: Exactly.
+ R: именно.
+20 r206
+ E: <color=ｍonologue>(True, that might lead us\nstraight to Hamura...)</color>
+ R: <color=ｍonologue>(правда, это может привести нас\nпрямо к хамуре...)</color>
+21 r207
+ E: But after everything that\njust went down...
+ R: но после всего, что\nтолько что произошло...
+22 r208#4 [кальк]
+ E: You know what'll happen\nif we get caught. They'll kill us.
+ R: ты знаешь, что случится,\nесли нас поймают. они нас убьют.
+23 r208#6
+ E: We can't just storm the place.\nThey'll kill us on sight.
+ R: мы не можем просто ворваться туда.\nони убьют нас на месте.
+24 r209#4
+ E: Which means we'll just have to enlist\nthe help of an expert burglar.
+ R: значит, нам придется заручиться\nпомощью опытного взломщика.
+25 r209#6
+ E: Yeah. Which means we'll have to enlist\nthe help of an expert burglar.
+ R: ага. значит, нам придется заручиться\nпомощью опытного взломщика.
+26 r210#4
+ E: Aha. You wanna make Sugiura do it.
+ R: ага. ты хочешь, чтобы это сделал \n сугиура.
+27 r210#6
+ E: Aha, I get it. You wanna\nmake Sugiura do it.
+ R: ага, понимаю. ты хочешь,\nчтобы это сделал сугиура.
+28 r211#4
+ E: I'll give him a ring.\nYou go track down some bugs.
+ R: я ему позвоню.\nа ты раздобудь жучки.
+29 r211#6
+ E: I'll see if I can get ahold of Sugiura.\nYou go track down some bugs.
+ R: я попробую связаться с сугиурой.\nа ты раздобудь жучки.
+30 r212#4
+ E: Me?
+ R: я?
+31 r212#6
+ E: Me...?
+ R: я...?
+32 r213
+ E: Make sure they're HD audio and shit.\nMeet me at the office once you've got 'em.
+ R: убедись, что они с hd-звуком и все такое.\nвстретимся в офисе, как только раздобудешь.
+33 r214
+ E: (We can't afford to\ndo this half-assed.)
+ R: (мы не можем позволить себе\nделать это спустя рукава.)
+34 r215
+ E: (If it's technology I need, Tsukumo's the guy.\nBet he's over at his usual haunt.)
+ R: (если мне нужны технологии, то цукумо — тот, кто нужен.\nдержу пари, он в своем обычном логове.)
+35 r216#4
+ E: Hey, Tsukumo.
+ R: эй, цукумо.
+36 r216#6
+ E: Hey.
+ R: эй.
+37 r217#4
+ E: Oh, Yagami-shi.\nWhat is it this time?
+ R: о, ягами-ши.\nчто на этот раз?
+38 r217#6
+ E: Yagami-shi. What is it this time?
+ R: ягами-ши. что на этот раз?
+39 r218
+ E4: I'm trying to keep this on the down-low here...\nBut I'm looking for bugs.
+ E6: I'm trying to keep this on the down-low here...\nbut I'm looking for bugs.
+ R: я пытаюсь держать это в секрете...\nно мне нужны жучки.
+40 r219#4
+ E: Think you can help me with that?
+ R: думаешь, ты можешь мне с этим \n помочь?
+41 r219#6
+ E: Tsukumo... Think you can\nhelp me with that?
+ R: цукумо... думаешь, ты можешь\nмне с этим помочь?
+42 r220#4 [кальк]
+ E: Hehe, you know who you're talking to,\nright? Of course I can!
+ R: хе-хе, ты знаешь, с кем разговариваешь,\nправда? конечно, могу!
+43 r220#6 [кальк]
+ E: Hehe, you know who you're talking to, right?\nOf course I can!
+ R: хе-хе, ты знаешь, с кем разговариваешь, правда?\nконечно, могу!
+44 r221
+ E: Thought so.
+ R: так и думал.
+45 r222#4
+ E: Well, anytime works for me as long\nas I've got the parts.
+ R: ну, мне подходит любое время, пока\nу меня есть детали.
+46 r222#6
+ E: Long as you've got the parts,\nI can start working anytime.
+ R: если у тебя есть детали,\nя могу начать работать в любое время.
+47 r223#4 [кальк]
+ E: You're gonna make them by hand?
+ R: ты собираешься сделать их вручную?
+48 r223#6
+ E: You're gonna... make them by hand?
+ R: ты собираешься... сделать их вручную?
+49 r224#4
+ E: Won't find a safer pair of hands than literally\nmy pair of hands. Plus you get a friend discount!
+ R: не найдешь пары рук надежнее, чем буквально\nмои руки. плюс скидка для друга!
+50 r224#6
+ E: Tsukumo-guaranteed! They're the best in town,\nand I'd know. Plus, you get a friend discount!
+ R: цукумо-гарантия! они лучшие в городе,\nи я знаю это. плюс скидка для друга!
+51 r225#4 [кальк]
+ E: If you say so. Anyway, what do you need?\nI'll run to a department store and pick 'em up.
+ R: если ты так говоришь. в любом случае, что тебе нужно?\nя сбегаю в универмаг и куплю.
+52 r225#6
+ E: Okay, if you say so. So what parts do you need?\nI'll make a supply run.
+ R: ладно, если ты так говоришь. так какие детали тебе нужны?\nя схожу за припасами.
+53 r226#4
+ E: Hehe, no need! Here's a riddle: "You can get me from here,\nbut I am not here. What am I?"
+ R: хе-хе, не нужно! вот загадка: "ты можешь получить меня отсюда,\nно меня здесь нет. что я?"
+54 r226#6
+ E: Hehe, it's not like you've gotta go out of your way!\n"You can get me from here, but I am not here. What am I?"
+ R: хе-хе, тебе не нужно никуда идти!\n"ты можешь получить меня отсюда, но меня здесь нет. что я?"
+55 r227#4
+ E: ...What?
+ R: ...что?
+56 r227#6
+ E: ...What.
+ R: ...что.
+57 r228#4
+ E: Online shopping! Things get here in no-time with rush\nshipping. I'll just need you to give me the cash.
+ R: онлайн-шопинг! вещи доставляются сюда моментально с экспресс-доставкой.\nмне просто нужны от тебя деньги.
+58 r228#6
+ E: Online shopping! With rush shipping, we can get parts\nin no time! I'll just need some cash, Yagami-shi.
+ R: онлайн-шопинг! с экспресс-доставкой мы можем получить детали\nв мгновение ока! мне просто нужны деньги, ягами-ши.
+59 r229#4
+ E: How much are we talking?
+ R: о какой сумме идет речь?
+60 r229#6
+ E: How much?
+ R: сколько?
+61 r230#4
+ E: For parts and labor...\nLet's say, 100,000?
+ R: за детали и работу...\nскажем, 100 000?
+62 r230#6
+ E: For assorted parts and labor...\nlet's say, 100,000?
+ R: за разные детали и работу...\nскажем, 100 000?
+63 r231
+ E4: That's with your friend discount?
+ E6: That's <font_kind=yakuza_italic>with</font_kind> your friend discount?
+ R: это со скидкой для друга?
+64 r232#4
+ E: Hehe, yes sir! I'm taking a loss\non it for you, Yagami-shi.
+ R: хе-хе, да, сэр! я делаю вам скидку,\nягами-сан.
+65 r232#6
+ E: Hehe, of course!\nI'm taking a loss on it for you.
+ R: хе-хе, конечно!\nя делаю вам скидку.
+66 r233#4
+ E: ...All right.
+ R: ...хорошо.
+67 r233#6
+ E: ...Yeah, all right.
+ R: ...да, хорошо.
+68 r234#4
+ E: Just let me know when you have\nthe money and I'll put the order in!
+ R: просто дайте мне знать, когда у вас будут\nденьги, и я оформлю заказ!
+69 r234#6
+ E: Well, let me know when you have the money.\nI'll put in the order for our parts.
+ R: ну, дайте мне знать, когда у вас будут деньги.\nя закажу наши детали.
+70 r235#4
+ E: That money burning a hole in your pocket?\nIt's gonna run you 100 grand for parts and labor.
+ R: деньги жгут карман?\nдетали и работа обойдутся вам в 100 тысяч.
+71 r235#6
+ E: Got money burning a hole in your pocket?\nFor all the parts and labor, it's gonna be 100 grand.
+ R: деньги жгут карман?\nвсе детали и работа обойдутся в 100 тысяч.
+72 r236#4
+ E: That's a lot of cash, Tsukumo.
+ R: это много денег, цукумо.
+73 r236#6
+ E: That's a lot of cash.
+ R: это много денег.
+74 r237#4
+ E: But these bugs are gonna be the best of the best, I promise!\nYou won't believe your eyes. Or I guess your ears, hehe!
+ R: но эти жучки будут лучшими из лучших, обещаю!\nвы не поверите своим глазам. или, наверное, ушам, хе-хе!
+75 r237#6
+ E: Believe me, you'll get the quality you pay for!\nThese'll be top of the line! Way better than store-bought!
+ R: поверьте, вы получите качество, за которое платите!\nэто будет высший класс! намного лучше, чем покупные!
+76 r238#4
+ E: All right, all right.\nI'll get you your money.
+ R: ладно, ладно.\nя принесу вам ваши деньги.
+77 r238#6
+ E: All right.\nI'll get you your money.
+ R: хорошо.\nя принесу вам ваши деньги.
+78 r239#4
+ E: I'll be waiting!\nJust let me know whenever you're ready!
+ R: буду ждать!\nпросто дайте мне знать, когда будете готовы!
+79 r239#6
+ E: I'm ready to start production anytime,\nso just let me know when.
+ R: я готов начать производство в любое время,\nтак что просто дайте мне знать когда.
+80 r240#4
+ E: Here you go.
+ R: вот, держите.
+81 r240#6
+ E: Yep. Here you go.
+ R: ага. вот, держите.
+82 r241
+ E: Hehe, thanks!
+ R: хе-хе, спасибо!
+83 r242#4
+ E: It's gonna take a while,\nbut I'll let you know when I'm done.
+ R: это займет некоторое время,\nно я дам вам знать, когда закончу.
+84 r242#6
+ E: Now, it's gonna take a while,\nbut I'll call you as soon as I'm done.
+ R: это займет некоторое время,\nно я позвоню вам, как только закончу.
+85 r243#4
+ E: Sounds good.
+ R: звучит неплохо.
+86 r243#6
+ E: Sure. Sounds good.
+ R: конечно. звучит неплохо.
+87 r244#4
+ E: Actually, hold on.\nDon't know if I have the cash to spare.
+ R: вообще-то, подождите.\nне знаю, есть ли у меня лишние деньги.
+88 r244#6
+ E: Actually, hold on.\nNot sure I can spare it.
+ R: вообще-то, подождите.\nне уверен, что могу себе это позволить.
+89 r245
+ E: Hello?
+ R: алло?
+90 r246#4
+ E: Hehe, the long-awaited time has come!\nYour order is ready!
+ R: хе-хе, долгожданный час настал!\nваш заказ готов!
+91 r246#6
+ E: Hehe! Thank you for waiting.\nThe moment's here! Your order is ready!
+ R: хе-хе! спасибо за ожидание.\nвот и настал момент! ваш заказ готов!
+92 r247#4
+ E: Long!? Felt like you did that\npretty fast, actually!
+ R: долго!? по ощущениям ты сделал это\nдовольно быстро!
+93 r247#6
+ E: You're already done!?
+ R: ты уже закончил!?
+94 r248#4
+ E: I'll be waiting in the usual spot.\nMind coming over?
+ R: я буду ждать в обычном месте.\nне могли бы вы зайти?
+95 r248#6
+ E: So, want to drop by?\nI'll be waiting in the usual spot.
+ R: так что, хотите заглянуть?\nя буду ждать в обычном месте.
+96 r249#4
+ E: Not at all.\nSee you in a bit.
+ R: конечно.\nскоро увидимся.
+97 r249#6
+ E: Works for me. See you soon.
+ R: без проблем. скоро увидимся.
+98 r250#4
+ E: Hmm? You got here fast, Yagami-shi.
+ R: хм? вы быстро добрались, ягами-сан.
+99 r250#6
+ E: Hmm? Yagami-shi,\nyou got here fast.
+ R: хм? ягами-сан,\nвы быстро добрались.
+100 r251#4
+ E: Says the guy who makes\nbugs in ten minutes.
+ R: говорит парень, который делает\nжучков за десять минут.
+101 r251#6
+ E: Says the guy who makes bugs\nin ten minutes.
+ R: говорит парень, который делает жучков\nза десять минут.
+102 r252#4
+ E: Hehe, well I can't refuse a compliment!\nHere you go.
+ R: хе-хе, ну я не могу отказаться от комплимента!\nвот, держите.
+103 r252#6
+ E: Hehe! Who am I to refuse a compliment?\nNow, here you go.
+ R: хе-хе! кто я такой, чтобы отказываться от комплимента?\nвот, держите.
+104 r253#4
+ E: They're designed to blend into a power outlet,\nso just plug it in. Oh, and the signal range is 100 meters.
+ R: они разработаны так, чтобы сливаться с розеткой,\nтак что просто подключите их. да, и радиус действия сигнала 100 метров.
+105 r253#6
+ E: You just plug them in an outlet. They're pretty unobtrusive.\nAnd the signal range is 100 meters. Pretty powerful waves.
+ R: вы просто подключаете их к розетке. они довольно незаметны.\nи радиус действия сигнала 100 метров. довольно мощные волны.

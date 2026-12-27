@@ -1,0 +1,179 @@
+## speech_list_judge_girlfriend
+1 r14#4
+ E: And... I feel like there's something else\nI need to tell you.
+ R: и... я чувствую, что есть ещё кое-что,\nчто я должна тебе сказать.
+2 r14#6
+ E: Maybe I should make myself more clear.
+ R: может быть, мне стоит выразиться яснее.
+3 r15#4 [кальк]
+ E: Okay, so... the reason I'm applying...\nI mean, what I'm trying to say...
+ R: итак... причина, по которой я обращаюсь...\nя имею в виду, что я пытаюсь сказать...
+4 r15#6 [кальк]
+ E: The reason I'm applying—\nI mean, the reason I'm saying all this...
+ R: причина, по которой я обращаюсь, —\nя имею в виду, причина, по которой я всё это говорю...
+5 r16#4
+ E: I realized that, out of every single guy I know,\nyou're the only one I've ever been in love with!
+ R: я поняла, что из всех парней, которых я знаю,\nты единственный, в кого я когда-либо была влюблена!
+6 r16#6
+ E: It's because I want to make more memories together!\nAnd share new experiences!
+ R: это потому, что я хочу создать больше воспоминаний вместе!\nи поделиться новыми впечатлениями!
+7 r17#4
+ E: So yeah...\nIf you want me, then...
+ R: так что да...\nесли ты хочешь меня, то...
+8 r17#6
+ E: And also...
+ R: а ещё...
+9 r18#4
+ E: I'm all yours.
+ R: я вся твоя.
+10 r18#6
+ E: I want to show you my love.
+ R: я хочу показать тебе свою любовь.
+11 r19#4
+ E: I've discovered an even greater power\nthan predicting people's fortunes.
+ R: я обнаружила ещё большую силу,\nчем предсказание судеб людей.
+12 r19#6
+ E: Yagami-san. I've discovered a power\nfar greater than that of my predictions:
+ R: ягами-сан. я обнаружила силу,\nгораздо большую, чем сила моих предсказаний:
+13 r20#4 [кальк]
+ E: What I'm referring to is...\nthe power of our relationship.
+ R: я имею в виду...\nсилу наших отношений.
+14 r20#6
+ E: That would be the power of our relationship.
+ R: это сила наших отношений.
+15 r21#4
+ E: And if I may be honest...
+ R: и если честно...
+16 r21#6
+ E: And if I may be so forward...
+ R: и если позволите, я буду откровенна...
+17 r22#4
+ E: I've become...\nquite enamored with you.
+ R: я стала...\nвесьма увлечена вами.
+18 r22#6
+ E: I've become quite enamored with you.
+ R: я стала весьма увлечена вами.
+19 r23#4
+ E: That's why...
+ R: вот почему...
+20 r23#6
+ E: So, if you'll have me...
+ R: так что, если ты примешь меня...
+21 r24#4
+ E: I want to be your...\nyour special partner from here on, okay?
+ R: я хочу быть твоим...\nтвоим особенным партнёром с этого момента, ладно?
+22 r24#6
+ E: I'd like you to be my special partner. ❤
+ R: я бы хотела, чтобы ты был \n моим особенным партнёром. ❤
+23 r25#4
+ E: Yagami-san. Do you have any idea\nwhy I'm so upset?
+ R: ягами-сан. ты хоть представляешь,\nпочему я так расстроена?
+24 r25#6
+ E: Do you <font_kind=yakuza_italic>really</font_kind> understand just how much you hurt me!?
+ R: ты действительно понимаешь, как сильно ты \n меня ранил!?
+25 r26#4
+ E: I thought I could trust you, you know! I honestly thought you\nwere going to be different from all the other guys out there.
+ R: я думала, что могу тебе доверять, понимаешь? я искренне думала, что ты\nбудешь отличаться от всех остальных парней.
+26 r26#6
+ E: All you did was prove my point\nabout how selfish guys are!
+ R: ты только подтвердил мою точку зрения\nо том, какие эгоисты все парни!
+27 r27#4 [как EN]
+ E:  
+ R: 
+28 r28#4
+ E: I might be overreacting, but... 
+ R: может, я слишком остро реагирую, но...
+29 r28#6
+ E: ...How they never even stop\nto consider our side of things.
+ R: ...как они даже не пытаются\nвзглянуть на ситуацию с нашей стороны.
+30 r29#4 [как EN]
+ E:  
+ R: 
+31 r30#4
+ E: Can you even imagine? It's so wrong!\nFalling for someone who tricks you? That's messed up!
+ R: ты можешь себе представить? это так неправильно!\nвлюбиться в того, кто тебя обманывает? это ужасно!
+32 r30#6
+ E: It's even worse because I've\nfallen head over heels for you!
+ R: ещё хуже, потому что я\nпо уши в тебя влюбилась!
+33 r31#4
+ E: That's why...
+ R: вот почему...
+34 r31#6
+ E: So...
+ R: так что...
+35 r32#4
+ E: If you're going to talk like you care about me,\nyou need to act like you mean it!
+ R: если ты говоришь так, будто я тебе небезразлична,\nто и вести себя нужно соответственно!
+36 r32#6
+ E: If you really love me back,\nthen you'll need to prove it!
+ R: если ты действительно любишь меня,\nто тебе нужно это доказать!
+37 r33#4
+ E: You can do that by... being honest.\n No more lies or keeping secrets from me, okay?
+ R: ты можешь сделать это, будучи честным.\nбольше никакой лжи и секретов от меня, ладно?
+38 r33#6
+ E: Promise you'll be faithful...\nAnd never lie to me again!
+ R: пообещай, что будешь верен...\nи никогда больше не будешь мне лгать!
+## speech_list_judge_add
+39 r0
+ E: (I suppose I should check out the outdoor unit...)
+ R: (пожалуй, стоит проверить внешний блок...)
+40 r1
+ E: (Maybe I should give up and check the heater.)
+ R: (может, стоит сдаться и проверить обогреватель.)
+41 r2
+ E: (I don't have time for this right now...)
+ R: (у меня сейчас нет на это \n времени...)
+42 r3
+ E: (I can't keep hanging around here. Gotta get moving.)
+ R: (я не могу здесь больше задерживаться. \n нужно двигаться дальше.)
+43 r4
+ E: (Doesn't look like anyone's in here.)
+ R: (похоже, здесь никого нет.)
+44 r5
+ E: (I need to find Murase.)
+ R: (мне нужно найти мурасе.)
+45 r6
+ E: (Doesn't look like this door'll open.)
+ R: (похоже, эта дверь не откроется.)
+46 r7
+ E: (I have to take advantage of Kaito's diversion.)
+ R: (я должен воспользоваться отвлекающим манёвром кайто.)
+47 r8
+ E: (I have to rescue Seiya's sister while they're distracted.)
+ R: (я должен спасти сестру сейи, пока \n они отвлечены.)
+48 r9
+ E: (Yes, got it open.)
+ R: (да, открыл.)
+49 r10
+ E: (Wait... Did I put the code in wrong?)
+ R: (стоп... я неправильно ввёл код?)
+50 r11
+ E: (It's dangerous when it's this dark.)
+ R: (в такой темноте опасно.)
+51 r12
+ E: (Hard to move around, too. Gotta find the lights.)
+ R: (и трудно передвигаться. нужно найти выключатели.)
+52 r13
+ E: (Shono's lab has to be in this abandoned building somewhere. Gotta find it.)
+ R: (лаборатория шоно должна быть где-то в \n этом заброшенном здании. нужно её найти.)
+53 r14
+ E: (I can't turn back now. Gotta keep moving.)
+ R: (я не могу повернуть назад. нужно \n двигаться дальше.)
+54 r15
+ E: (It'd be too risky to try and go back down now.)
+ R: (слишком рискованно пытаться спуститься вниз сейчас.)
+55 r16
+ E: (The code might be 8919. Time to give it a try.)
+ R: (код может быть 8919. пора попробовать.)
+56 r17
+ E: (The code might be 708. Time to give it a try.)
+ R: (код может быть 708. пора попробовать.)
+57 r18
+ E: (The code might be either 8919 or 708. Time to give 'em a try.)
+ R: (код может быть 8919 или 708. \n пора попробовать.)
+58 r19
+ E: (No idea what the code is, but I can try pushing some buttons.)
+ R: (понятия не имею, какой код, но \n я могу попробовать понажимать кнопки.)
+59 r20
+ E: (No sign of Murase here. Gotta keep moving.)
+ R: (здесь нет никаких следов мурасе. нужно \n двигаться дальше.)

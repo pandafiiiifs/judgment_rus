@@ -1,0 +1,300 @@
+## speech_list_judge_main_c11
+1 r388#6
+ E: Yagami-kun. What happened last night?\nAre you all right?
+ R: ягами-кун. что случилось прошлой ночью?\nс тобой всё в порядке?
+2 r390#4
+ E: Listen, Mafuyu.
+ R: послушай, мафую.
+3 r390#6
+ E: Hey, Mafuyu.
+ R: слушай, мафую.
+4 r391#4
+ E: Hm?
+ R: хм?
+5 r391#6
+ E: What?
+ R: что?
+6 r392#4
+ E: It's Kuroiwa.\nHe's the Mole.
+ R: это куроива.\nон крот.
+7 r392#6
+ E: It's Kuroiwa. He's the Mole.
+ R: это куроива. он крот.
+8 r393#4
+ E: Huh?
+ R: а?
+9 r393#6
+ E: Huh...?
+ R: а...?
+10 r394
+ E: What!?
+ R: что!?
+11 r395#4
+ E: Apparently he and Hamura have been\nworking together for years.
+ R: по-видимому, он и хамура\nработают вместе уже много лет.
+12 r395#6
+ E: He and Captain Hamura...\nThey've been working together for years.
+ R: он и капитан хамура...\nони работают вместе уже много лет.
+13 r396#4
+ E: At first he was just a dirty cop.\nNot too different from Ayabe, I'd guess.
+ R: сначала он был просто грязным копом.\nне сильно отличался от аябе, я полагаю.
+14 r396#6
+ E: At first... he wasn't too different from Ayabe.\nJust another dirty cop.
+ R: сначала... он не сильно отличался от аябе.\nпросто ещё один грязный коп.
+15 r397#4
+ E: But eventually he found\nmurder was profitable.
+ R: но в конце концов он обнаружил,\nчто убийство может быть прибыльным.
+16 r397#6
+ E: But eventually he decided murder's\nwhere the money is.
+ R: но в конце концов он решил, что убийство — это\nто, на чём можно заработать.
+17 r399#4
+ E: That's not all. Shono from the ADDC is the one\nwho's been hiring him to do his dirty laundry.
+ R: это ещё не всё. сёно из addc — это тот, кто\nнанимал его для выполнения своей грязной работы.
+18 r399#6
+ E: On top of that, the Mole's just following orders.\nFor Shono, from the ADDC.
+ R: более того, крот просто следовал приказам.\nдля сёно, из addc.
+19 r400#4
+ E: And these corpses with their eyes gouged out?\nHuman experiments, every one of them. All for AD-9.
+ R: а эти трупы с выколотыми глазами?\nвсе они — жертвы экспериментов над людьми. всё ради ад-9.
+20 r400#6
+ E: And these corpses with their eyes gouged out?\nAll human experiments in the name of AD-9.
+ R: а эти трупы с выколотыми глазами?\nвсе жертвы экспериментов над людьми во имя ад-9.
+## speech_list_judge_main_c12
+21 r0#4
+ E: Shintani's dead.\nKilled by Ayabe, so they claim.
+ R: синтани мёртв.\nговорят, что его убил аябэ.
+22 r0#6
+ E: Shintani was killed with a policeman's gun.\nThey say Ayabe did it.
+ R: синтани был убит из полицейского пистолета.\nговорят, что это сделал аябэ.
+23 r1#4
+ E: This is the pretrial conference for that case.
+ R: это предварительное совещание по тому делу.
+24 r1#6
+ E: This is the pretrial conference\nfor that case.
+ R: это предварительное совещание\nпо тому делу.
+25 r2#4
+ E: Basically, we sit in here and hammer out the flow of the trial.\nTry to keep things as simple as possible for the jury, y'know.
+ R: по сути, мы сидим здесь и прорабатываем ход судебного процесса.\nстараемся сделать всё как можно проще для присяжных, понимаешь?
+26 r2#6
+ E: Basically, we sit in here and hammer out the flow of the trial.\nTry to keep things as simple as possible for the jury, y'know.
+ R: по сути, мы сидим здесь и прорабатываем ход судебного процесса.\nстараемся сделать всё как можно проще для присяжных, понимаешь.
+27 r3#4
+ E: According to the law, both the prosecution and the defense\nhave to submit all their evidence before even going to court.
+ R: по закону, и обвинение, и защита\nдолжны представить все свои доказательства ещё до начала суда.
+28 r3#6
+ E: Both the prosecution and the defense have to submit\nall their evidence before even going to court.
+ R: и обвинение, и защита должны представить\nвсе свои доказательства ещё до начала суда.
+29 r4
+ E4: You can't burst in mid-trial with\nnew info like they do in the movies.
+ E6: You can't burst in mid-trial with new info,\nlike they do in the movies.
+ R: нельзя ворваться в зал суда с новой информацией,\nкак это делают в кино.
+30 r5
+ E: In other words, we need to make sure all our cards\nare in order... then show the other side our hand.
+ R: другими словами, мы должны убедиться, что все наши карты\nв порядке... а затем показать другой стороне наши карты.
+31 r6#4
+ E: We've been going in circles\nfor a while now.
+ R: мы уже некоторое время\nходим по кругу.
+32 r6#6
+ E: We've been going in circles for a while now.
+ R: мы уже некоторое время ходим по \n кругу.
+33 r7
+ E: We'll never get anywhere like this.
+ R: так мы никогда ни к чему \n не придём.
+34 r8#4
+ E: You say that, yes. But we're only trying\nto protect the defendant's best interests.
+ R: вы так говорите, да. но мы лишь пытаемся\nзащитить интересы подсудимого.
+35 r8#6
+ E: You say that, but we're only trying to protect\nthe defendant's best interests.
+ R: вы так говорите, но мы лишь пытаемся защитить\nинтересы подсудимого.
+36 r9#4
+ E: The rifling marks on the bullet are\nunshakable proof of guilt.
+ R: следы нарезов на пуле являются\nнеопровержимым доказательством вины.
+37 r9#6
+ E: The rifling marks on the bullet\nare undeniable proof of guilt.
+ R: следы нарезов на пуле являются\nнеоспоримым доказательством вины.
+38 r10#4
+ E: You really want to plead innocent\nwith such a severe disadvantage?
+ R: вы действительно хотите признать себя невиновным\nс таким серьёзным недостатком?
+39 r10#6
+ E: You really want to plead innocent\nat that kind of disadvantage?
+ R: вы действительно хотите признать себя невиновным\nс таким серьёзным минусом?
+40 r11#4
+ E: How does the defense respond? You can also bargain\nfor a lesser sentence if you so desire.
+ R: что скажет защита? вы также можете поторговаться\nо смягчении приговора, если захотите.
+41 r11#6
+ E: Your response? Remember that you can\nbargain for a lesser sentence.
+ R: ваш ответ? помните, что вы можете\nпоторговаться о смягчении приговора.
+42 r12
+ E4: No, we still contend that Detective Ayabe\nwas set up. Our stance remains unchanged.
+ E6: No, we still contend that Detective Ayabe was set up.\nOur stance remains unchanged.
+ R: нет, мы по-прежнему утверждаем, что детектива аябэ подставили.\nнаша позиция остаётся неизменной.
+43 r13#4
+ E: Seriously?
+ R: серьёзно?
+44 r13#6
+ E: ...Got it.
+ R: ...понятно.
+45 r14#4
+ E: So it was Kuroiwa all along.
+ R: так всё это время это был \n куроива.
+46 r14#6
+ E: So it was Kuroiwa...\nHe's the Mole.
+ R: так всё это время это был куроива...\nон — крот.
+47 r15#4
+ E: Everything makes sense now.
+ R: теперь всё встаёт на свои места.
+48 r15#6
+ E: That explains a lot.
+ R: это многое объясняет.
+49 r16
+ E: Were there ever any warning signs?
+ R: были ли вообще какие-нибудь тревожные сигналы?
+50 r17
+ E: This might have nothin' to do with it,\nbut I heard a story about the guy once.
+ R: возможно, это не имеет никакого отношения к делу,\nно я как-то раз слышал историю об этом парне.
+51 r18#4
+ E: Go on.
+ R: продолжайте.
+52 r18#6
+ E: Hm?
+ R: хм?
+53 r19#4
+ E: Back when he was startin' out, his boss on the force\nwas working as a Tojo Clan go-between on the side.
+ R: когда он только начинал, его босс в полиции\nподрабатывал посредником у клана тодзё.
+54 r19#6
+ E: Back when Kuroiwa started out, his boss on the force\nhad a side job, too. Workin' as a Tojo Clan go-between.
+ R: когда куроива только начинал, его босс в полиции\nтоже подрабатывал. работал посредником у клана тодзё.
+55 r20#4
+ E: In exchange for kickbacks and whores, of course.\nKinda shit you see every day in Kamurocho.
+ R: в обмен на откаты и шлюх, конечно.\nтакое дерьмо ты видишь каждый день в камурочо.
+56 r20#6
+ E: In exchange for kickbacks and whores.\nKinda shit you see every day in Kamurocho.
+ R: в обмен на откаты и шлюх.\nтакое дерьмо ты видишь каждый день в камурочо.
+57 r22
+ E4: But one day, that boss went and threw himself off a roof.\nRight when they were gonna haul him in, too.
+ E6: But one day, that boss went and threw himself off a roof.\nRight when they were gonna arrest him.
+ R: но однажды этот босс взял и выбросился с крыши.\nкак раз когда его собирались арестовать.
+58 r23#4
+ E: Guess some goody two shoes on the force\nwent and ratted him out.
+ R: похоже, какой-то святоша из полиции\nвзял и сдал его.
+59 r23#6
+ E: ...Guess some hotshot on the force\nwent and ratted him out.　
+ R: ...похоже, какой-то выскочка из полиции\nвзял и сдал его.
+60 r24#4
+ E: One of his own coworkers?\nWas it Kuroiwa?
+ R: кто-то из его собственных коллег?\nэто был куроива?
+61 r24#6
+ E: One of his own coworkers betrayed him...?\nKuroiwa?
+ R: кто-то из его собственных коллег предал его...?\nкуроива?
+62 r25
+ E: Nope. Funny enough, they found the snitch\nwith a noose 'round his neck just a day later.
+ R: нет. что забавно, стукача нашли\nс петлёй на шее всего день спустя.
+63 r26#4
+ E: So it was a double suicide...?
+ R: так это было двойное самоубийство...?
+64 r26#6
+ E: Oh... So it was a double suicide...?
+ R: о... так это было двойное самоубийство...?
+65 r27
+ E: What the hell...
+ R: какого чёрта...
+66 r28#4
+ E: From what I've heard, it's possible\nthat hanging was actually a homicide.
+ R: насколько я слышал, возможно,\nчто повешение на самом деле было убийством.
+67 r28#6
+ E: Some people think the hanging\nwas actually a homicide.
+ R: некоторые люди думают, что повешение\nна самом деле было убийством.
+68 r29#4
+ E: Maybe, just maybe...\nSomeone wanted revenge on the snitch.
+ R: может быть, просто может быть...\nкто-то хотел отомстить стукачу.
+69 r29#6
+ E: Just maybe... someone wanted revenge\non the snitch.
+ R: просто может быть... кто-то хотел отомстить\nстукачу.
+70 r30#4
+ E: After the dust cleared, a new dirty cop had risen\nfrom the ashes. With his boss's connections, and then some.
+ R: когда пыль улеглась, из пепла восстал\nновый продажный коп. со связями своего босса и даже больше.
+71 r30#6
+ E: After that... a new dirty cop rose from the ashes.\nWith his boss's connections, and then some.
+ R: после этого... из пепла восстал новый продажный коп.\nсо связями своего босса и даже больше.
+72 r31#4
+ E: He's been in bed with the yakuza ever since.\nTurns out, this guy's our top detective, too.
+ R: с тех пор он в сговоре с якудза.\nоказывается, этот парень ещё и наш лучший детектив.
+73 r31#6
+ E: He's been in bed with the yakuza ever since.\nOn top of being our ace detective, too.
+ R: с тех пор он в сговоре с якудза.\nи вдобавок ко всему, он наш лучший детектив.
+74 r32
+ E: And you're saying that's Kuroiwa?
+ R: и ты говоришь, что это куроива?
+75 r33#4
+ E: Hey, I'm just telling you what I heard.\nYou're the one who asked about warning signs.
+ R: эй, я просто говорю тебе то, что слышал.\nты же сам спросил о тревожных сигналах.
+76 r33#6
+ E: That's just what I heard.\nYou asked about warning signs.
+ R: это просто то, что я слышал.\nты спросил о тревожных сигналах.
+77 r35#4
+ E: Let's split up, Hoshino-kun. Sticking with me\nis just gonna put you in more danger.
+ R: давай разделимся, хосино-кун. если ты будешь со мной,\nто окажешься в ещё большей опасности.
+78 r35#6
+ E: We should probably split up. If you stick with me,\nyou'll just be in more danger.
+ R: нам, наверное, стоит разделиться. если ты будешь со мной,\nто окажешься в ещё большей опасности.
+79 r36
+ E: Come on, I'll be fine.\nI'm not a little kid.
+ R: да ладно, со мной всё будет в порядке.\nя не маленький ребёнок.
+80 r37#4 [кальк]
+ E: I know that.\nEither way, we're done for today.
+ R: я знаю.\nв любом случае, на сегодня мы закончили.
+81 r37#6 [кальк]
+ E: I know that. Either way,\nwe're done for today.
+ R: я знаю. в любом случае,\nна сегодня мы закончили.
+82 r38#4
+ E: Oh. Okay then.\nI'll see you around, Yagami-san.
+ R: ох. хорошо.\nувидимся, ягами-сан.
+83 r38#6
+ E: Are we...? Okay...
+ R: мы...? хорошо...
+84 r39#4
+ E: Yagami-san!
+ R: ягами-сан!
+85 r39#6
+ E: Yagami-san.
+ R: ягами-сан.
+86 r40
+ E: ...Hattori?
+ R: ...хаттори?
+87 r41
+ E: Someone's got eyes on your place.
+ R: кто-то следит за твоим домом.
+88 r42
+ E4: Smells like it does when\na journalist stakes out a shoot.
+ E6: Smells like it does when a journalist\nstakes out a shoot.
+ R: пахнет так же, как когда журналист\nвыслеживает съёмку.
+89 r43
+ E: How can you tell?
+ R: откуда ты знаешь?
+90 r44#4
+ E: Eh, I have a nose for these things.
+ R: эх, у меня нюх на такие \n вещи.
+91 r44#6
+ E: I have a nose for these things.
+ R: у меня нюх на такие вещи.
+92 r45#4
+ E: So? What do you want?
+ R: и что? чего ты хочешь?
+93 r45#6
+ E: ...What do you want?
+ R: ...чего ты хочешь?
+94 r46#4
+ E: Not me. Chairman Kajihira. He needs to know\nwhat's up with your investigation.
+ R: не я. председатель кадзихира. ему нужно знать,\nкак продвигается твоё расследование.
+95 r46#6
+ E: Chairman Kajihira's the one who's looking for you.\nHe needs to know what's up with your investigation.
+ R: тебя ищет председатель кадзихира.\nему нужно знать, как продвигается твоё расследование.
+96 r47#4
+ E: Honmaruen's burnt to a crisp.\nShioya-san's dead.
+ R: "хонмаруэн" сгорел дотла.\nсиоя-сан мёртв.
+97 r47#6
+ E: Honmaruen's burnt to a crisp,\nShioya-san's dead...
+ R: "хонмаруэн" сгорел дотла,\nсиоя-сан мёртв...
+98 r48#4
+ E: The chairman is very interested\nto know what happened.
+ R: председателю очень интересно\nузнать, что произошло.

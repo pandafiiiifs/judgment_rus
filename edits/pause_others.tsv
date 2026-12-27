@@ -1,0 +1,9 @@
+﻿file	id	en	current_raw	proposed_ru	bytes_old	bytes_new	explanation
+en/pause_others.bin	return_to_title:name	Return to Title	Return to Title	главное меню	15	14	пункт меню; в кодировке игры: FÄABHOE MEHÒ; 14 из 15 байт
+en/pause_others.bin	return_to_title:explanation	Quit playing and return to the title screen.	Quit playing and return to the title screen.	вернуться в главное меню.	44	29	описание пункта; в кодировке игры: BEPHYTÈCÓ B FÄABHOE MEHÒ.; 29 из 44 байт
+en/pause_others.bin	audio_language:name	Audio Language	Audio Language	язык озвучки	14	14	пункт меню; в кодировке игры: ÓZÔK OZBYSKN; 14 из 14 байт (ровно по длине оригинала)
+en/pause_others.bin	audio_language:explanation	Change what language the voices are in.	Change what language the voices are in.	выбрать язык озвучки.	39	25	описание пункта; в кодировке игры: BÔDPATÈ ÓZÔK OZBYSKN.; 25 из 39 байт
+en/pause_others.bin	key_config:name	Change Controls	Change Controls	управление	15	11	пункт меню; в кодировке игры: YQPABÄEHNE; 11 из 15 байт
+en/pause_others.bin	key_config:explanation	Change control settings.	Change control settings.	настроить управление.	24	23	описание пункта; в кодировке игры: HACTPONTÈ YQPABÄEHNE.; 23 из 24 байт
+en/pause_others.bin	quit_game:name	Exit Game	Exit Game	выход	9	6	пункт меню; в кодировке игры: BÔXOG; 6 из 9 байт
+en/pause_others.bin	quit_game:explanation	End game and return to the desktop.	End game and return to the desktop.	выйти из игры на рабочий стол.	35	35	описание пункта; в кодировке игры: BÔÀTN NZ NFPÔ HA PADOSNÀ CTOÄ.; 35 из 35 байт (ровно по длине оригинала)

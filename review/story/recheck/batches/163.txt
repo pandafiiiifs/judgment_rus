@@ -1,0 +1,65 @@
+## speech_list_judge_main_c13
+1 r1081#4 [грамматика; ты/вы, род, склонение]
+ -1 Hm? | хм?
+ E: Just now, I...\nI heard Emi talking to me.
+ O: только что я...\nя слышала, как эми говорила со мной.
+ N: только что я...\nя слышал, как эми говорила со мной.
+ W: говорит брат эми — «слышал»
+ +1 It felt too real to just be my imagination.\nDid you notice anything? | это было слишком реально для простой игры воображения.\nты ничего не заметил?
+2 r1081#6 [грамматика; ты/вы, род, склонение]
+ -1 Hm? | хм?
+ E: Just now, I...\nI heard Emi talking to me.
+ O: только что я...\nя слышала, как эми говорила со мной.
+ N: только что я...\nя слышал, как эми говорила со мной.
+ W: говорит брат эми — «слышал»
+ +1 It felt too real to just be my imagination.\nDid you notice anything? | это было слишком реально для простой игры воображения.\nты ничего не заметил?
+3 r1083#4 [калька; калька]
+ -1 It felt too real to just be my imagination.\nDid you notice anything? | это было слишком реально для простой игры воображения.\nты ничего не заметил?
+ E: I can tell you all about it later.\nWe've got work to do.
+ O: я могу рассказать тебе всё об этом позже.\nу нас есть дела.
+ N: расскажу потом.\nу нас есть дела.
+ W: «я могу рассказать тебе всё об этом позже» — дословно
+ +1 Huh? | а?
+## speech_list_judge_tailing
+4 r6#4 [калька; калька]
+ -1 Yes, I assure you! | да, я уверяю вас!
+ E: It better be!\nBye for now, then!
+ O: чтобы это было так!\nтогда пока!
+ N: уж постарайся!\nну, пока!
+ W: «it better be» → не «чтобы это было так»
+ +1 Whew, that was close. | фух, чуть не попались.
+5 r6#6 [калька; калька]
+ -1 Yes, I assure you! | да, я уверяю вас!
+ E: It better be!\nBye for now, then!
+ O: чтобы это было так!\nтогда пока!
+ N: уж постарайся!\nну, пока!
+ W: «it better be» → не «чтобы это было так»
+ +1 Whew, that was close. | фух, чуть не попались.
+6 r10#6 [смысл; смысл]
+ -1 What is it? | в чём дело?
+ E: All right. I'll be right over.
+ O: всё. я сейчас же приду.
+ N: хорошо. я сейчас же приду.
+ W: «all right» — «хорошо», а не «всё.»
+ +1 A-Aniki! U-Um...\nIt's them again... | б-братан! н-ну...\nэто снова они...
+7 r24#4 [калька; калька]
+ -1 (Oh, nice. One disappeared.) | (о, отлично. один исчез.)
+ E: (Oh, another one left...\nEventually it'll be just Higashi, I suppose.)
+ O: (о, ещё один ушёл...\nв конце концов, останется только хигаси, я полагаю.)
+ N: (о, ещё один ушёл...\nрано или поздно останется один хигаси.)
+ W: «в конце концов... я полагаю» — дословно
+ +1 Hey, how about a few drinks tonight? | эй, как насчёт того, чтобы выпить\nсегодня вечером?
+8 r24#6 [калька; калька]
+ -1 (Oh, nice. One disappeared.) | (о, отлично. один исчез.)
+ E: (Oh, another one left...\nEventually it'll be just Higashi, I suppose.)
+ O: (о, ещё один ушёл...\nв конце концов, останется только хигаси, я полагаю.)
+ N: (о, ещё один ушёл...\nрано или поздно останется один хигаси.)
+ W: «в конце концов... я полагаю» — дословно
+ +1 Would you like to come play? | не хотите развлечься?
+9 r25#6 [калька; калька]
+ -1 (Oh, another one left...\nEventually it'll be just Higashi, I suppose.) | (о, ещё один ушёл...\nрано или поздно останется один хигаси.)
+ E: Would you like to come play?
+ O: хочешь прийти поиграть?
+ N: не хотите развлечься?
+ W: зазывала: «would you like to come play?» → не «хочешь прийти поиграть?»
+ +1 N-No, I'm in a hurry, so... | н-нет, я спешу, так что...

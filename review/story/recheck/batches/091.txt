@@ -1,0 +1,148 @@
+## speech_list_judge_main_c07
+1 r730#4 [калька; калька]
+ -1 So true!\nI can't look away! | так и есть!\nне могу оторвать глаз!
+ E: Wow, I didn't realize you had such a good eye!\nMaybe I'll check that brand out myself someday.
+ O: вау, я не знал, что у тебя такой хороший вкус!\nможет, я сам когда-нибудь посмотрю этот бренд.
+ N: вау, я не знал, что у тебя такой хороший вкус!\nможет, и я когда-нибудь присмотрюсь к этой марке.
+ W: «check that brand out» → не «посмотрю этот бренд»
+ +1 Hahaha! Just warning you,\nthey're not cheap! | ха-ха-ха! просто предупреждаю,\nони недешевые!
+2 r730#6 [калька; калька]
+ -1 So true!\nI can't look away! | так и есть!\nне могу оторвать глаз!
+ E: Wow, I didn't realize you had such a good eye!\nMaybe I'll check that brand out myself someday.
+ O: вау, я не знал, что у тебя такой хороший вкус!\nможет, я сам когда-нибудь посмотрю этот бренд.
+ N: вау, я не знал, что у тебя такой хороший вкус!\nможет, и я когда-нибудь присмотрюсь к этой марке.
+ W: «check that brand out» → не «посмотрю этот бренд»
+ +1 Hahaha!\nJust warning you, they're not cheap! | ха-ха-ха!\nпросто предупреждаю, они недешевые!
+3 r736#4 [калька; калька]
+ -1 <color=ｍonologue>(I was so focused on talking to them\nthat I couldn't focus on the investigation...)</color> | <color=ｍonologue>(я была так сосредоточена на разговоре с ними,\nчто не могла сосредоточиться на расследовании...)</color>
+ E: I'm so sorry about that.\nYou were covering for me that whole time.
+ O: извини за это.\nты все это время меня прикрывала.
+ N: прости меня, пожалуйста.\nты все это время меня прикрывала.
+ W: «I'm so sorry about that» → не «извини за это»
+ +1 Don't worry about it. I'm used to paying\nattention to my surroundings. | не беспокойся об этом. я привыкла замечать,\nчто происходит вокруг.
+4 r736#6 [калька; калька]
+ -1 <color=ｍonologue>(I was so focused on talking to them\nthat I couldn't focus on the investigation...)</color> | <color=ｍonologue>(я была так сосредоточена на разговоре с ними,\nчто не могла сосредоточиться на расследовании...)</color>
+ E: I'm so sorry about that.\nYou were covering for me that whole time.
+ O: извини за это.\nты всё это время меня прикрывала.
+ N: прости меня, пожалуйста.\nты всё это время меня прикрывала.
+ W: то же, вариант #6
+ +1 Oh, no... Don't worry about it.\nI'm used to having an eye for details. | не беспокойся... не бери в голову.\nя привыкла обращать внимание на детали.
+5 r737#4 [калька; калька]
+ -1 I'm so sorry about that.\nYou were covering for me that whole time. | прости меня, пожалуйста.\nты все это время меня прикрывала.
+ E: Don't worry about it. I'm used to paying\nattention to my surroundings.
+ O: не беспокойся об этом. я привыкла обращать\nвнимание на свое окружение.
+ N: не беспокойся об этом. я привыкла замечать,\nчто происходит вокруг.
+ W: «paying attention to my surroundings» → не «обращать внимание на свое окружение»
+ +1 You really have what it takes,\nSaori-san... Way more than me. | у тебя правда талант,\nсаори-сан... куда больше, чем у меня.
+6 r738#4 [калька; калька]
+ -1 Don't worry about it. I'm used to paying\nattention to my surroundings. | не беспокойся об этом. я привыкла замечать,\nчто происходит вокруг.
+ E: You really have what it takes,\nSaori-san... Way more than me.
+ O: у тебя действительно есть все необходимое,\nсаори-сан... гораздо больше, чем у меня.
+ N: у тебя правда талант,\nсаори-сан... куда больше, чем у меня.
+ W: «you really have what it takes» → не «у тебя действительно есть все необходимое»
+ +1 I don't know, you seem to be far better adjusted.\nHow long have you been working here? | не знаю, мне кажется, ты здесь куда лучше освоилась.\nкак давно ты здесь работаешь?
+7 r739#4 [калька; калька]
+ -1 You really have what it takes,\nSaori-san... Way more than me. | у тебя правда талант,\nсаори-сан... куда больше, чем у меня.
+ E: I don't know, you seem to be far better adjusted.\nHow long have you been working here?
+ O: не знаю, ты кажешься гораздо более адаптированной.\nкак давно ты здесь работаешь?
+ N: не знаю, мне кажется, ты здесь куда лучше освоилась.\nкак давно ты здесь работаешь?
+ W: «better adjusted» → не «гораздо более адаптированной»
+ +1 Hmmm, maybe six months?\nAt least I'm better now than I was back then. | хмм, может, шесть месяцев?\nпо крайней мере, сейчас я лучше, чем была тогда.
+8 r739#6 [калька; калька]
+ -1 You really are a natural hostess.\nWay better than me... | ты прирождённая хостесс.\nгораздо лучше меня...
+ E: I don't know, you seem to be far better adjusted.\nHow long have you been working here?
+ O: не знаю, ты кажешься гораздо более адаптированной.\nкак давно ты здесь работаешь?
+ N: не знаю, мне кажется, ты здесь куда лучше освоилась.\nкак давно ты здесь работаешь?
+ W: «better adjusted» → не «гораздо более адаптированной»
+ +1 Hmmm, maybe six months?\nBut at least I'm better now than I used to be. | хмм, может, шесть месяцев?\nпо крайней мере, сейчас я лучше, чем была раньше.
+9 r745#4 [калька; калька]
+ -1 It's okay. We all have down days\nat work every so often. | всё в порядке. у всех нас бывают плохие дни\nна работе.
+ E: About that customer, um... \nWell, after he left the club that day, he... died.
+ O: что касается того клиента, хм...\nну, после того, как он в тот день ушёл из клуба, он... умер.
+ N: а тот клиент, ну...\nв тот день, когда он ушёл из клуба, он... умер.
+ W: «about that customer» → не «что касается того клиента»
+ +1 What!? | что!?
+10 r749#4 [формат; имя/термин]
+ -1 He was apparently pretty important, too.\nInvolved in researching this new drug called AD-9. | он, видимо, был довольно важной персоной.\nучаствовал в исследовании нового препарата под названием ad-9.
+ E: You mean Shono-san from the ADDC!?
+ O: ты имеешь в виду шооно-сана из \n addc!?
+ N: ты про шоно-сана из\naddc!?
+ W: опечатка «шооно»; «ты имеешь в виду» — калька
+ +1 Huh? Shono...? | а? шоно...?
+11 r749#6 [формат; имя/термин]
+ -1 He was apparently pretty important, too.\nSome bigwig on that new drug, AD-9. | он, видимо, был довольно важной персоной.\nкакая-то большая шишка, работавшая над новым препаратом, ad-9.
+ E: You mean Shono-san from the ADDC!?
+ O: ты имеешь в виду шооно-сана из \n addc!?
+ N: ты про шоно-сана из\naddc!?
+ W: опечатка «шооно»; «ты имеешь в виду» — калька
+ +1 Huh? Shono...? | а? шоно...?
+12 r750#4 [формат; имя/термин]
+ -1 You mean Shono-san from the ADDC!? | ты про шоно-сана из\naddc!?
+ E: Huh? Shono...?
+ O: а? шооно...?
+ N: а? шоно...?
+ W: опечатка «шооно»
+ +1 Oh yeah! He was there, too! \nThat's the guy who was drinking with Hashiki-san. | о да! он тоже там был!\nэто тот парень, который пил с хашики-саном.
+13 r750#6 [формат; имя/термин]
+ -1 You mean Shono-san from the ADDC!? | ты про шоно-сана из\naddc!?
+ E: Huh? Shono...?
+ O: а? шооно...?
+ N: а? шоно...?
+ W: опечатка «шооно»
+ +1 Oh yeah, he was there, too!\nThat's the guy who was drinking with Hashiki-san. | о да, он тоже там был!\nэто тот парень, который пил с хашики-саном.
+14 r756#4 [единообразие; единообразие]
+ -1 Oh, um... yes.\nIt was all over the news. | о, хм... да.\nоб этом везде писали в новостях.
+ E: You mean Hashiki-san from the ADDC!?
+ O: ты имеешь в виду хашики-сана из \n addc!?
+ N: ты про хашики-сана из\naddc!?
+ W: «ты имеешь в виду» — калька
+ +1 Yeah, that's the guy!\nYou knew him? | да, это он!\nты его знала?
+15 r756#6 [единообразие; единообразие]
+ -1 Oh, um... yes.\nIt was all over the news. | о, хм... да.\nоб этом везде писали в новостях.
+ E: You mean Hashiki-san from the ADDC!?
+ O: ты имеешь в виду хашики-сана из \n addc!?
+ N: ты про хашики-сана из\naddc!?
+ W: «ты имеешь в виду» — калька
+ +1 Right, him.\nSo, you know about it? | точно, он.\nтак ты знаешь об этом?
+16 r762#4 [калька; калька]
+ -1 I was talking about a man named Hashiki.\nHe used to work at the ADDC. | я говорила о человеке по имени хашики.\nон раньше работал в addc.
+ E: Oh, right.\nSorry, that's my mistake.
+ O: о, точно.\nизвини, это моя ошибка.
+ N: о, точно.\nизвини, я ошиблась.
+ W: «that's my mistake» → не «это моя ошибка»
+ +1 <color=ｍonologue>(Why did I bring up Hoshino-kun?\nThis is too important to mess up...)</color> | <color=ｍonologue>(зачем я упомянула хошино-куна?\nэто слишком важно, чтобы всё испортить...)</color>
+17 r762#6 [калька; калька]
+ -1 I was talking about a man named Hashiki.\nHe used to work at the ADDC. | я говорила о человеке по имени хашики.\nон раньше работал в addc.
+ E: Oh, is that right?\nSorry, that's my mistake.
+ O: о, правда?\nизвини, это моя ошибка.
+ N: ах, вот как?\nизвини, я ошиблась.
+ W: «oh, is that right?» → не «о, правда?»
+ +1 <color=ｍonologue>(Why did I bring up Hoshino-kun?\nThis is too important to mess up...)</color> | <color=ｍonologue>(зачем я упомянула хошино-куна?\nэто слишком важно, чтобы всё испортить...)</color>
+18 r774#4 [калька; калька]
+ -1 Sorry, that got kinda dark, huh. | извини, как-то мрачно получилось, да.
+ E: <color=ｍonologue>(I need to hear more of what Mika-san has to say.)</color>
+ O: <color=ｍonologue>(мне нужно услышать больше о том, \n что хочет сказать мика-сан.)</color>
+ N: <color=ｍonologue>(надо выслушать мику-сан\nдо конца.)</color>
+ W: «I need to hear more of what Mika-san has to say» → не «услышать больше о том, что хочет сказать»
+ +1 <color=ｍonologue>(It didn't sound like a very good experience for her, though.\nI could upset her more if I pry too much.)</color> | <color=ｍonologue>(похоже, это был не очень приятный опыт для неё.\nя могу её ещё больше расстроить, если начну слишком выспрашивать.)</color>
+19 r774#6 [калька; калька]
+ -1 Sorry, didn't mean to get weird. | извини, не хотела тебя нагружать.
+ E: <color=ｍonologue>(I need to hear more of what Mika-san has to say.)</color>
+ O: <color=ｍonologue>(мне нужно услышать больше о том, \n что хочет сказать мика-сан.)</color>
+ N: <color=ｍonologue>(надо выслушать мику-сан\nдо конца.)</color>
+ W: «I need to hear more of what Mika-san has to say» → не «услышать больше о том, что хочет сказать»
+ +1 <color=ｍonologue>(It didn't sound like a very good experience for her, though.\nI could upset her more if I pry too much.)</color> | <color=ｍonologue>(похоже, это был не очень приятный опыт для неё.\nя могу её ещё больше расстроить, если начну слишком выспрашивать.)</color>
+20 r775#4 [калька; калька]
+ -1 <color=ｍonologue>(I need to hear more of what Mika-san has to say.)</color> | <color=ｍonologue>(надо выслушать мику-сан\nдо конца.)</color>
+ E: <color=ｍonologue>(It didn't sound like a very good experience for her, though.\nI could upset her more if I pry too much.)</color>
+ O: <color=ｍonologue>(похоже, это был не очень приятный опыт для неё.\nя могу её ещё больше расстроить, если буду слишком любопытной.)</color>
+ N: <color=ｍonologue>(похоже, это был не очень приятный опыт для неё.\nя могу её ещё больше расстроить, если начну слишком выспрашивать.)</color>
+ W: «if I pry too much» → не «если буду слишком любопытной»
+ +1 <color=ｍonologue>(What should I do...?)</color> | <color=ｍonologue>(что же мне делать...?)</color>
+21 r775#6 [калька; калька]
+ -1 <color=ｍonologue>(I need to hear more of what Mika-san has to say.)</color> | <color=ｍonologue>(надо выслушать мику-сан\nдо конца.)</color>
+ E: <color=ｍonologue>(It didn't sound like a very good experience for her, though.\nI could upset her more if I pry too much.)</color>
+ O: <color=ｍonologue>(похоже, это был не очень приятный опыт для неё.\nя могу её ещё больше расстроить, если буду слишком любопытной.)</color>
+ N: <color=ｍonologue>(похоже, это был не очень приятный опыт для неё.\nя могу её ещё больше расстроить, если начну слишком выспрашивать.)</color>
+ W: «if I pry too much» → не «если буду слишком любопытной»
+ +1 <color=ｍonologue>(What should I do...?)</color> | <color=ｍonologue>(что же мне делать...?)</color>

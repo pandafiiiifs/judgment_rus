@@ -1,0 +1,305 @@
+## speech_list_judge_main_c05
+1 r404#4
+ E: So they're one in the same kinda?
+ R: то есть это одно и то \n же?
+2 r404#6
+ E: So we're just mincing words, right?
+ R: то есть мы просто играем словами, \n да?
+3 r405#4
+ E: Anyway. Do what you gotta do, Yagami.
+ R: ладно. делай, что должен, ягами.
+4 r405#6
+ E: All right, Yagami...\nDo what you gotta do.
+ R: хорошо, ягами...\nделай, что должен.
+5 r406#4
+ E: Has anyone else slept here\nsince Waku-san's death?
+ R: кто-нибудь ещё спал здесь\nпосле смерти ваку-сана?
+6 r406#6
+ E: Since Waku-san's death, has anyone else\nslept in this room?
+ R: после смерти ваку-сана кто-нибудь ещё\nспал в этой палате?
+7 r407
+ E: Nobody, no.
+ R: нет, никто.
+8 r408#4
+ E: And Waku-san was missing from his room\nthe morning of the incident, yes?
+ R: и ваку-сан пропал из своей палаты\nутром в день инцидента, верно?
+9 r408#6
+ E: And on the morning of the incident,\nWaku-san was missing from his room, yes?
+ R: и утром в день инцидента\nваку-сан пропал из своей палаты, верно?
+10 r409#4
+ E: That's right.
+ R: верно.
+11 r409#6
+ E: Yes.
+ R: да.
+12 r410
+ E: So he was murdered here,\nthen carried out.
+ R: значит, его убили здесь,\nа потом вынесли.
+13 r411
+ E4: I can't say for sure...\nBut it's likely.
+ E6: I can't say for sure...\nbut it's likely.
+ R: не могу сказать наверняка...\nно это вероятно.
+14 r412
+ E: (Working on that assumption,\nhow was his body carried outside?)
+ R: (исходя из этого предположения,\nкак его тело вынесли наружу?)
+15 r413
+ E: (I should look a little closer.)
+ R: (стоит осмотреться повнимательнее.)
+16 r414#4
+ E: Waku-san was here until the morning of the incident,\nthen he just up and disappeared...
+ R: ваку-сан был здесь до утра в день инцидента,\nа потом просто исчез...
+17 r414#6
+ E: Waku-san was here until\nthe morning of the incident...
+ R: ваку-сан был здесь до\nутра в день инцидента...
+18 r415
+ E: All the rooms have windows\nlike this, right?
+ R: во всех палатах есть окна\nтакие же, да?
+19 r416#4
+ E: It seems like people would notice\nif something was going on in here.
+ R: кажется, люди бы заметили,\nесли бы здесь что-то происходило.
+20 r416#6
+ E: If something was going on in here,\nsurely someone outside would notice.
+ R: если бы здесь что-то происходило,\nкто-нибудь снаружи бы заметил.
+21 r417#4
+ E: Well, we only have so many\nemployees in this ward...
+ R: ну, у нас не так много\nсотрудников в этом отделении...
+22 r417#6
+ E: I'm not sure how quickly.\nThis ward has a smaller staff...
+ R: не уверен, насколько быстро.\nв этом отделении меньше персонала...
+23 r418#4
+ E: The halls stay fairly busy, but it's mostly\ndementia patients moving between appointments.
+ R: в коридорах довольно оживленно, но в основном это\nпациенты с деменцией, перемещающиеся между процедурами.
+24 r418#6
+ E: People do walk the halls often,\nbut that's mostly just other dementia patients.
+ R: люди часто ходят по коридорам,\nно в основном это другие пациенты с деменцией.
+25 r419
+ E: I see. I wonder how the room\nlooks from the hallway.
+ R: понятно. интересно, как палата\nвыглядит из коридора.
+26 r420#4
+ E: I wonder how well you can see\nin here from the hallway...
+ R: интересно, насколько хорошо видно\nсюда из коридора...
+27 r420#6
+ E: Can you really tell what's going on from out there?
+ R: хорошо ли видно, что происходит внутри, \n из коридора?
+28 r421#4
+ E: The window's sealed shut. There's no way\nWaku-san could have escaped through here.
+ R: окно запечатано. ваку-сан никак не мог\nсбежать через него.
+29 r421#6
+ E: This window doesn't even open.\nThere's no way anyone got out here.
+ R: это окно даже не открывается.\nникто не мог выбраться отсюда.
+30 r422#4
+ E: You got all you need from here, yeah?
+ R: ты всё, что нужно, здесь посмотрел?
+31 r422#6
+ E: I think you've looked at everything. Satisfied?
+ R: ты всё осмотрел? доволен?
+32 r423#4
+ E: I think so.
+ R: думаю, да.
+33 r423#6
+ E: Yeah.
+ R: да.
+34 r424
+ E: (Terasawa-san...\nA nurse at the ADDC hospital.)
+ R: (терасава-сан...\nмедсестра в больнице addc.)
+35 r425
+ E: (Doesn't look too happy. Probably because Shintani-sensei\nhas been a creep since he laid eyes on her.)
+ R: (выглядит не очень довольной. наверное, потому что синтани-сенсей\nведёт себя как придурок с тех пор, как увидел её.)
+36 r426
+ E: (Or maybe she's just always tense.)
+ R: (или, может быть, она всегда такая \n напряженная.)
+37 r427
+ E: (Is this a standard nurse uniform these days?\nWait... Why am I investigating this?)
+ R: (это стандартная форма медсестры в наши дни?\nподождите... почему я это расследую?)
+38 r428
+ E: (I... really shouldn't stare like this.)
+ R: (мне... правда не стоит так пялиться.)
+39 r429
+ E: (She's gonna think I'm no better\nthan Shintani-sensei.)
+ R: (она подумает, что я ничем не лучше\nсинтани-сенсея.)
+40 r430
+ E: (Masamichi Shintani, self-proclaimed king\nof the Genda Law Office.)
+ R: (масамичи синтани, самопровозглашенный король\nюридической фирмы "генда".)
+41 r431
+ E: (40 years old, single and looking.\nHobbies include leering and being condescending.)
+ R: (40 лет, холост и в активном поиске.\nхобби: глазеть на женщин и вести себя снисходительно.)
+42 r432
+ E: (An attorney's badge. Lots of people don't even bother\nto wear theirs.)
+ R: (значок адвоката. многие даже не заморачиваются\nносить его.)
+43 r433
+ E: (Shintani-sensei always keeps his\nfront and center, though.)
+ R: (синтани-сенсей всегда носит свой\nна самом видном месте.)
+44 r434#4
+ E: Hm, you can definitely see what's\ngoing on from out here.
+ R: хм, отсюда определенно видно, что\nпроисходит внутри.
+45 r434#6
+ E: Seems about right.\nYou can definitely see in from the hallway.
+ R: вполне ожидаемо.\nиз коридора определенно всё видно.
+46 r435
+ E: Shintani-sensei, can you\nlay on the bed for me?
+ R: синтани-сенсей, не могли бы вы\nлечь на кровать?
+47 r436#6
+ E: Sure thing.\nYou wanna join me, Terasawa-chan?
+ R: конечно.\nхочешь присоединиться, терасава-чан?
+48 r437#4
+ E: Uh, I guess so. Care to join me,\nTerasawa-san? What have you got to lose?
+ R: конечно. хотите присоединиться ко мне,\nтерасава-сан? чего терять?
+49 r437#6
+ E: Sure, want me to just take a nap?\nHey, care to join me, Terasawa-chan?
+ R: конечно, может, просто вздремнуть?\nэй, не хочешь присоединиться, терасава-чан?
+50 r439
+ E: It was a joke!
+ R: это была шутка!
+51 r440#4
+ E: So from this vantage point,\nyou can't make out the person's face...
+ R: с этой точки,\nне разглядеть лицо человека...
+52 r440#6
+ E: So you can't see the person's face...\nNot from the hallway, at least.
+ R: так что лица не видно...\nпо крайней мере, из коридора.
+53 r441
+ E: (I've gotta go check out\nWaku-san's room.)
+ R: (надо проверить\nпалату ваку-сана.)
+54 r442#4
+ E: So, was this the collossal waste\nof time I knew it'd be?
+ R: ну что, это была колоссальная трата\nвремени, как я и думал?
+55 r442#6
+ E: Well? This whole thing was\na waste of time, right?
+ R: ну? все это было\nпустой тратой времени, да?
+56 r443#4
+ E: Nope. I got something I'd only\nget from being here.
+ R: нет. я получил кое-что, что мог получить\nтолько здесь.
+57 r443#6
+ E: Nope. I found some clues I could only get\nfrom the scene of the crime.
+ R: нет. я нашел улики, которые мог найти\nтолько на месте преступления.
+58 r444#4
+ E: Does it matter? It's been days.\nThe case is practically closed.
+ R: какая разница? прошло много дней.\nдело практически закрыто.
+59 r444#6
+ E: This murder happened weeks ago.\nThe cops are closing the book.
+ R: это убийство произошло несколько недель назад.\nполиция уже закрывает дело.
+60 r445#4
+ E: Shinpei Okubo is guilty as hell.
+ R: шинпей окубо виновен, как пить дать.
+61 r445#6
+ E: Shinpei Okubo is a guilty man.
+ R: шинпей окубо виновен.
+62 r446#4
+ E: According to him, he's not.
+ R: по его словам, нет.
+63 r446#6
+ E: Last I heard, he's pleading innocent.
+ R: насколько я знаю, он не признает \n вину.
+64 r447#4
+ E: Well of course that's what he says.\nConsider the facts though, man.
+ R: ну конечно, это то, что он говорит.\nно учти факты, чувак.
+65 r447#6
+ E: That seems like a pretty long shot,\nconsidering the facts.
+ R: это кажется маловероятным,\nучитывая факты.
+66 r448#4
+ E: You wanna review the case?
+ R: хочешь пересмотреть дело?
+67 r448#6
+ E: So, you wanna review the case?
+ R: итак, ты хочешь пересмотреть дело?
+68 r449
+ E: Sure, let's go over\nwhat we know so far.
+ R: конечно, давай пройдемся\nпо тому, что нам известно.
+69 r450#4
+ E: Whatever you want.
+ R: как хочешь.
+70 r450#6
+ E: Okay, let's run the facts.
+ R: хорошо, давай рассмотрим факты.
+71 r451#4
+ E: You can't see person's face\nfrom the hallway...
+ R: не видно лица человека\nиз коридора...
+72 r451#6
+ E: You can't see the patient's face\nfrom the hallway...
+ R: не видно лица пациента\nиз коридора...
+73 r452#4
+ E: All right, here we go.
+ R: ладно, поехали.
+74 r452#6
+ E: Here we go.
+ R: поехали.
+75 r453#4
+ E: Our victim was the patient staying in this room:\nKoichi Waku. Male. Age 66.
+ R: наша жертва - пациент, находившийся в этой палате:\nкоичи ваку. мужчина. 66 лет.
+76 r453#6
+ E: Our victim was the patient staying in this room:\nKoichi Waku. Age 66.
+ R: наша жертва - пациент, находившийся в этой палате:\nкоичи ваку. 66 лет.
+77 r454
+ E: At 8:30 AM on the morning of the crime,\nthe nurses noticed he was missing from his bed.
+ R: в 8:30 утра в день преступления\nмедсестры заметили, что его нет в кровати.
+78 r455#4
+ E: Given Waku's degenerative state, they assumed\nhe was wandering around the hospital somewhere.
+ R: учитывая дегенеративное состояние ваку, они предположили,\nчто он где-то бродит по больнице.
+79 r455#6
+ E: Given Waku's degenerative state,\nthey assumed he was wandering around somewhere.
+ R: учитывая дегенеративное состояние ваку,\nони предположили, что он где-то бродит.
+80 r456#4
+ E: But after being unable to track him down,\nhospital staff filed a missing person's report.
+ R: но, не сумев его найти,\nсотрудники больницы подали заявление о пропаже.
+81 r456#6
+ E: But when they couldn't find him,\nhospital staff filed a missing persons report.
+ R: но, когда они не смогли его найти,\nсотрудники больницы заявили о пропаже.
+82 r457
+ E: Right.
+ R: верно.
+83 r458#4
+ E: You know what a dementia patient's like, though.\nHard to imagine they'd make it outside on their own.
+ R: ты же знаешь, что такое пациент с деменцией.\nтрудно представить, что он сам выбрался наружу.
+84 r458#6
+ E: You know what a dementia patient's like, though.\nHard to imagine they'd make it outside.
+ R: ты же знаешь, что такое пациент с деменцией.\nтрудно представить, что он сам выбрался.
+85 r459#4
+ E: The only conclusion, then, was that somebody\nmust've taken him out of the hospital.
+ R: единственный вывод, следовательно, был таков, что кто-то\nдолжен был вывезти его из больницы.
+86 r459#6
+ E: With that in mind, the police concluded that\nsomebody must've taken him out of the hospital.
+ R: учитывая это, полиция пришла к выводу, что\nкто-то должен был вывезти его из больницы.
+87 r460#4
+ E: After inspecting all the cars that came in and out\nof the Center, they were left with one possible suspect.
+ R: после проверки всех машин, въезжавших и выезжавших\nиз центра, у них остался один возможный подозреваемый.
+88 r460#6
+ E: After inspecting all cars that came in and out of the Center,\nthey were left with one possible suspect.
+ R: после проверки всех машин, въезжавших и выезжавших из центра,\nу них остался один возможный подозреваемый.
+89 r461#4
+ E: A laundry man by the name of Shinpei Okubo.
+ R: прачечник по имени шинпей окубо.
+90 r461#6
+ E: A laundry man, by the name\nof Shinpei Okubo.
+ R: прачечник по имени\nшинпей окубо.
+91 r462
+ E: It didn't take much prodding for Okubo to confess\nburying Waku's body out in the mountains.
+ R: окубо без особых уговоров признался,\nчто закопал тело ваку в горах.
+92 r463#4
+ E: And lo and behold, three months after Waku disappeared,\nthe cops found his body rotting away right where Okubo said it'd be.
+ R: и вот, спустя три месяца после исчезновения ваку,\nполиция нашла его разлагающееся тело там, где указал окубо.
+93 r463#6
+ E: And three months after Waku disappeared, the cops\nfound the body right where Okubo said it'd be.
+ R: и спустя три месяца после исчезновения ваку, полиция\nнашла тело там, где указал окубо.
+94 r464
+ E: Cause of death was most likely suffocation,\nbut they still don't know for sure.
+ R: причиной смерти, скорее всего, была асфиксия,\nно они до сих пор не уверены.
+95 r465#4
+ E: Any objections to this so far...\nYagami-sensei?
+ R: есть возражения по этому поводу...\nягами-сенсей?
+96 r465#6
+ E: Any objections so far... Yagami-sensei?
+ R: есть возражения по этому поводу... ягами-сенсей?
+97 r466
+ E: Actually, yeah.\nYou're forgetting something.
+ R: вообще-то, да.\nвы что-то забываете.
+98 r467
+ E: And what's that?
+ R: и что же это?
+99 r468#4
+ E: Okubo-kun insists he didn't kill anyone.
+ R: окубо-кун настаивает, что никого не убивал.
+100 r468#6
+ E: Okubo-kun still insists he didn't\nkill anyone.
+ R: окубо-кун все еще настаивает, что не\nубивал никого.
+101 r469#4
+ E: All he admits to is dumping the body.
+ R: он признает только то, что избавился \n от тела.

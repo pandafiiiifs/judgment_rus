@@ -1,0 +1,155 @@
+## speech_list_judge_main_c09
+1 r107#6 [калька; калька]
+ -1 When doctors asked a dementia patient the date,\nthey had no problem producing the correct answer. | когда врачи спросили пациента с деменцией о дате,\nон без проблем назвал правильный ответ.
+ E: But when asked the year, the patient said "1952."\nTheir mind was stuck decades in the past.
+ O: но когда его спросили о годе, пациент сказал: "1952".\nего разум застрял в прошлом на десятилетия.
+ N: но на вопрос о годе пациент сказал: "1952".\nего сознание застряло на десятки лет в прошлом.
+ W: то же
+ +1 You see, dementia inhibits new memories\nand <font_kind=yakuza_italic>may</font_kind> jumble the ones you have. | видишь ли, деменция мешает появлению новых воспоминаний\nи может путать уже имеющиеся.
+2 r108#6 [грамматика; ты/вы, род, склонение]
+ -1 But when asked the year, the patient said "1952."\nTheir mind was stuck decades in the past. | но на вопрос о годе пациент сказал: "1952".\nего сознание застряло на десятки лет в прошлом.
+ E: You see, dementia inhibits new memories\nand <font_kind=yakuza_italic>may</font_kind> jumble the ones you have.
+ O: видите ли, деменция препятствует формированию новых воспоминаний\nи может искажать уже имеющиеся.
+ N: видишь ли, деменция мешает появлению новых воспоминаний\nи может путать уже имеющиеся.
+ W: хаттори говорит ягами «ты»
+ +1 Hm... | хм...
+3 r111#4 [смысл; смысл]
+ -1 Think you can repeat that?\nI'm not sure I caught it all. | можешь повторить?\nя не уверен, что всё уловил.
+ E: If you say so.
+ O: если ты так считаешь.
+ N: ну, раз ты просишь.
+ W: ответ на просьбу повторить — не «если ты так считаешь»
+ +1 I think I understand. | кажется, я понял.
+4 r111#6 [смысл; смысл]
+ -1 Think you can repeat that?\nI'm not sure I caught it all. | можешь повторить?\nя не уверен, что все понял.
+ E: If you say so.
+ O: если ты так считаешь.
+ N: ну, раз ты просишь.
+ W: ответ на просьбу повторить — не «если ты так считаешь»
+ +1 I think I understand. | кажется, я понял.
+5 r118#6 [калька; калька]
+ -1 Which is what? | что это такое?
+ E: It's a Greek word that means "self-devouring."\nThat's when your body consumes its own proteins.
+ O: это греческое слово, означающее "самопожирание".\nэто когда ваше тело поглощает свои собственные белки.
+ N: это греческое слово, означающее "самопожирание".\nэто когда организм поглощает собственные белки.
+ W: «ваше тело... свои собственные» — дословно
+ +1 In other words, all the amyloid beta built up\nin the mice's brains began to instantly break down. | другими словами, весь накопленный бета-амилоид\nв мозге мышей начал мгновенно разрушаться.
+6 r123#4 [калька; калька]
+ -1 Their Alzheimer's stopped\nprogressing entirely. | их болезнь альцгеймера полностью\nперестала прогрессировать.
+ E: The most shocking thing is that even brain cells\nwhich had lost function were able to recover.
+ O: самое шокирующее, что даже клетки мозга,\nкоторые утратили свою функцию, смогли восстановиться.
+ N: самое поразительное, что даже клетки мозга,\nкоторые утратили свою функцию, смогли восстановиться.
+ W: «shocking» здесь — поразительно, а не «шокирующе»
+ +1 As one researcher put it, it's as though\nthe brain turns on a backup generator. | как сказал один исследователь, это как если бы\nмозг включил резервный генератор.
+7 r123#6 [калька; калька]
+ -1 ...the mice's Alzheimer's stopped\nprogressing entirely. | ...болезнь альцгеймера у мышей полностью\nперестала прогрессировать.
+ E: The most shocking thing is even the deadened\nbrain cells were able to recover.
+ O: самое шокирующее, что даже отмершие\nклетки мозга смогли восстановиться.
+ N: самое поразительное, что даже отмершие\nклетки мозга смогли восстановиться.
+ W: то же
+ +1 As one scientist put it, "It's like the brain's\nemergency power got turned on." | как сказал один ученый: "как будто в мозге\nвключилось аварийное питание".
+8 r131#4 [калька; калька]
+ -1 <color=ｍonologue>(I see. If that's true, it really would be\na dream drug. But...)</color> | <color=ｍonologue>(понятно. если это правда, то это действительно было бы\nлекарством мечты. но...)</color>
+ E: If you ask me...\nIt sounds too good to be true.
+ O: если меня спросить...\nзвучит слишком хорошо, чтобы быть правдой.
+ N: по-моему...\nзвучит слишком хорошо, чтобы быть правдой.
+ W: «if you ask me» → не «если меня спросить»
+ +1 Excuse me? | простите?
+9 r133#4 [калька; калька]
+ -1 Excuse me? | простите?
+ E: I mean...
+ O: я имею в виду...
+ N: в смысле...
+ W: «I mean» → не «я имею в виду»
+ +1 The vice director of the ADDC suspected\nsomething fishy was going on with it. | заместитель директора addc подозревал,\nчто с ним что-то нечисто.
+10 r133#6 [калька; калька]
+ -1 Excuse me? | простите?
+ E: I mean...
+ O: я имею в виду...
+ N: в смысле...
+ W: «I mean» → не «я имею в виду»
+ +1 The vice director of the ADDC suspected\nsomething fishy was going on with AD-9. | заместитель директора addc подозревал,\nчто с ad-9 что-то не так.
+11 r138#4 [калька; калька]
+ -1 What kind of secret are we talking? | что за секрет?
+ E: Like the drug's effects being falsified.
+ O: например, фальсификация эффектов препарата.
+ N: например, что результаты испытаний подделаны.
+ W: «фальсификация эффектов препарата» — дословно
+ +1 Oh, there's no chance of that. | о, такого быть не может.
+12 r138#6 [калька; калька]
+ -1 What kind of secret are we talking? | что за секрет?
+ E: Like the drug's effects being falsified.
+ O: например, фальсификация эффектов препарата.
+ N: например, что результаты испытаний подделаны.
+ W: «фальсификация эффектов препарата» — дословно
+ +1 Oh, there's no chance of that. | о, такого быть не может.
+13 r143#4 [калька; калька]
+ -1 It's no fabrication. | это не фальшивка.
+ E: One test after another,\nthey've proven its viability.
+ O: одно испытание за другим\nдоказали его жизнеспособность.
+ N: испытание за испытанием\nподтверждало его эффективность.
+ W: «одно испытание за другим доказали его жизнеспособность» — неграмотно
+ +1 And you're sure? | и ты уверен?
+14 r143#6 [калька; калька]
+ -1 Those results are no fabrication. | эти результаты не фальшивка.
+ E: They've already scientifically proven\nit's a viable medicine.
+ O: они уже научно доказали\nего жизнеспособность как лекарства.
+ N: они уже научно доказали,\nчто это действующее лекарство.
+ W: «viable medicine» → не «жизнеспособность как лекарства»
+ +1 And you're sure? | и ты уверен?
+15 r146#4 [калька; калька]
+ -1 Yes. | да.
+ E: I'm of the mind they should push forward faster.\nEven if the paper was a little rough around the edges.
+ O: я считаю, что им следует продвигаться быстрее.\nдаже если статья была немного грубоватой.
+ N: я считаю, что им следует продвигаться быстрее.\nдаже если статья была сыроватой.
+ W: «rough around the edges» → не «грубоватой»
+ +1 After all, dementia drugs are being\ndeveloped all around the world. | ведь лекарства от деменции разрабатывают\nпо всему миру.
+16 r146#6 [калька; калька]
+ -1 Very sure. | абсолютно уверен.
+ E: Honestly, I think they should push forward faster,\neven if the paper was a little rough around the edges.
+ O: честно говоря, я думаю, что им следует продвигаться быстрее,\nдаже если статья была немного грубоватой.
+ N: честно говоря, я думаю, что им следует продвигаться быстрее,\nдаже если статья была сыроватой.
+ W: то же
+ +1 Dementia drugs are being\ndeveloped all around the world. | лекарства от деменции разрабатываются\nпо всему миру.
+17 r147#4 [калька; калька]
+ -1 I'm of the mind they should push forward faster.\nEven if the paper was a little rough around the edges. | я считаю, что им следует продвигаться быстрее.\nдаже если статья была сыроватой.
+ E: After all, dementia drugs are being\ndeveloped all around the world.
+ O: в конце концов, лекарства от деменции разрабатываются\nпо всему миру.
+ N: ведь лекарства от деменции разрабатывают\nпо всему миру.
+ W: «after all» → «ведь», не «в конце концов»
+ +1 It would be a shame if someone beat them\nto the punch. Both for the ADDC and for Japan. | будет обидно, если их кто-то опередит.\nи для addc, и для японии.
+18 r148#4 [калька; калька]
+ -1 After all, dementia drugs are being\ndeveloped all around the world. | ведь лекарства от деменции разрабатывают\nпо всему миру.
+ E: It would be a shame if someone beat them\nto the punch. Both for the ADDC and for Japan.
+ O: было бы стыдно, если бы кто-то опередил их.\nи для addc, и для японии.
+ N: будет обидно, если их кто-то опередит.\nи для addc, и для японии.
+ W: «it would be a shame» — обидно, а не «стыдно»
+ +1 Kido-san is far too cautious.\nThis is no time to be testing on animals. | кидо-сан слишком осторожен.\nсейчас не время проводить испытания на животных.
+19 r151#4 [калька; калька]
+ -1 Kido-san is far too cautious.\nThis is no time to be testing on animals. | кидо-сан слишком осторожен.\nсейчас не время проводить испытания на животных.
+ E: They need to move to clinical trials\nand get this thing out.
+ O: им нужно переходить к клиническим испытаниям\nи выпускать эту вещь.
+ N: им нужно переходить к клиническим испытаниям\nи выводить препарат на рынок.
+ W: «get this thing out» → не «выпускать эту вещь»
+ +1 By which you mean... | то есть...
+20 r164#4 [калька; калька]
+ -1 The key researcher was someone else entirely.\nA guy you know, too. Man by the name of Shono. | ключевым исследователем был совсем другой человек.\nпарень, которого ты тоже знаешь. человек по имени шоно.
+ E: So you're saying...\nShono's the creator of AD-9?
+ O: значит, ты говоришь...\nшоно - создатель ad-9?
+ N: значит, ты хочешь сказать...\nчто ad-9 создал шоно?
+ W: «so you're saying» → не «значит, ты говоришь»; дефис вместо тире
+ +1 Seems so. The paper would never have gained such\nworldwide traction without Kido-san, though. | похоже на то. однако статья никогда бы не получила такого\nмирового признания без кидо-сана.
+21 r166#4 [калька; калька]
+ -1 Seems so. The paper would never have gained such\nworldwide traction without Kido-san, though. | похоже на то. однако статья никогда бы не получила такого\nмирового признания без кидо-сана.
+ E: They needed a leading expert to rubberstamp\nthe research and make it seem more official.
+ O: им нужен был ведущий эксперт, чтобы одобрить\nисследование и сделать его более официальным.
+ N: им нужен был ведущий эксперт, чтобы одобрить\nисследование и придать ему официальный вес.
+ W: «make it seem more official» → не «сделать его более официальным»
+ +1 That kinda thing is pretty common,\nthough. Not really a cause for concern. | такое довольно часто случается.\nне повод для беспокойства.
+22 r166#6 [калька; калька]
+ -1 Seems so. But the paper would never have gained\nsuch worldwide traction without Kido-san. | похоже на то. однако статья никогда бы не получила\nтакого мирового признания без кидо-сана.
+ E: Naturally, they needed a leading expert to rubberstamp\nthe research, make it seem more official.
+ O: естественно, им нужен был ведущий эксперт, чтобы одобрить\nисследование и сделать его более официальным.
+ N: естественно, им нужен был ведущий эксперт, чтобы одобрить\nисследование и придать ему официальный вес.
+ W: то же
+ +1 That kinda thing is pretty common.\nNot really a cause for concern. | такое довольно часто случается.\nне повод для беспокойства.

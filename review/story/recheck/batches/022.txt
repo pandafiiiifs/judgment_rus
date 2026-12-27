@@ -1,0 +1,148 @@
+## speech_list_judge_main_c01
+1 r1579#4 [калька; калька]
+ -1 Plus what? | к тому же что?
+ E: I bet there's a reason all the blinds are down.\nIf anything, that makes it more suspicious.
+ O: готов поспорить, есть причина, по которой все жалюзи опущены.\nесли уж на то пошло, это делает всё ещё более подозрительным.
+ N: жалюзи опущены не просто так, готов поспорить.\nэто как раз подозрительно.
+ W: «there's a reason... if anything, that makes it more suspicious» — громоздкая калька
+ +1 I guess you've got a point. | пожалуй, ты прав.
+2 r1579#6 [калька; калька]
+ -1 Plus what? | к тому же что?
+ E: I bet there's a reason all the blinds are down.\nIf anything, that makes it <font_kind=yakuza_italic>more</font_kind> likely they have her.
+ O: готов поспорить, есть причина, по которой все жалюзи опущены.\nесли уж на то пошло, это повышает вероятность того, что она у них.
+ N: жалюзи опущены не просто так, готов поспорить.\nтем вероятнее, что она у них.
+ W: то же, вариант #6
+ +1 Yeah, true... You got a point there. | да, верно... ты прав.
+3 r1581#4 [калька; калька]
+ -1 I guess you've got a point. | пожалуй, ты прав.
+ E: Anyways, I'll be up on the roof again.\nSee you soon.
+ O: в любом случае, я снова буду на крыше.\nскоро увидимся.
+ N: ладно, я снова буду на крыше.\nскоро увидимся.
+ W: «anyways» → не «в любом случае»
+ +1 Still can't get eyes on what's in there.\nGot any bright ideas? | всё ещё не могу разглядеть, что там внутри.\nесть какие-нибудь светлые идеи?
+4 r1581#6 [калька; калька]
+ -1 Yeah, true... You got a point there. | да, верно... ты прав.
+ E: Anyways, I'll be up on the roof again.\nMeet me where we spied on KJ Art before. See you soon.
+ O: в любом случае, я снова буду на крыше.\nвстретимся там, где мы раньше шпионили за "кей джей арт". скоро увидимся.
+ N: ладно, я снова буду на крыше.\nвстретимся там, где мы раньше шпионили за "кей джей арт". скоро увидимся.
+ W: то же, вариант #6
+ +1 There you are. Still can't see inside...\nAny ideas? | а вот и ты. всё ещё не видно, что внутри...\nесть идеи?
+5 r1585#4 [калька; калька]
+ -1 No way I'm getting away\nwith a disguise now, either. | мне уже не сойдёт с рук\nмаскировка.
+ E: Then... I guess we gotta sneak in?
+ O: тогда... полагаю, нам нужно прокрасться внутрь?
+ N: тогда... значит, придётся прокрасться внутрь?
+ W: «I guess we gotta» → не «полагаю, нам нужно»
+ +1 That's the only way. | это единственный выход.
+6 r1585#6 [калька; калька]
+ -1 No way I'm getting away with\na disguise now, either. | мне уже не сойдёт с рук\nмаскировка.
+ E: Then... I guess we gotta sneak in?\nDo things all stealthy?
+ O: тогда... полагаю, нам нужно прокрасться внутрь?\nсделать всё скрытно?
+ N: тогда... значит, придётся прокрасться внутрь?\nтихо и незаметно?
+ W: то же, вариант #6; «do things all stealthy» → не «сделать всё скрытно»
+ +1 Yeah. That's the only way. | да. это единственный выход.
+7 r1589#4 [калька; калька]
+ -1 Yeah, lay it on me. | да, выкладывай.
+ E: First, I'll make a big scene out front. Then when\nthey're distracted, you sneak in and get the girl.
+ O: сначала я устрою большую сцену снаружи. затем, когда\nони отвлекутся, ты прокрадёшься внутрь и заберёшь девушку.
+ N: сначала я устрою переполох у входа. а когда\nони отвлекутся, ты прокрадёшься внутрь и заберёшь девушку.
+ W: «make a big scene» → не «устрою большую сцену»
+ +1 That's your big plan? | и это весь твой план?
+8 r1589#6 [калька; калька]
+ -1 Oh? Lay it on me. | о? выкладывай.
+ E: First, I'll make a big scene out front. Then, when\nthey're distracted, you sneak in and get the girl.
+ O: сначала я устрою большую сцену снаружи. затем, когда\nони отвлекутся, ты прокрадёшься внутрь и заберёшь девушку.
+ N: сначала я устрою переполох у входа. а когда\nони отвлекутся, ты прокрадёшься внутрь и заберёшь девушку.
+ W: «make a big scene» → не «устрою большую сцену»
+ +1 <font_kind=yakuza_italic>That's</font_kind> your plan!? | это твой план!?
+9 r1590#4 [калька; калька]
+ -1 First, I'll make a big scene out front. Then when\nthey're distracted, you sneak in and get the girl. | сначала я устрою переполох у входа. а когда\nони отвлекутся, ты прокрадёшься внутрь и заберёшь девушку.
+ E: That's your big plan?
+ O: это твой большой план?
+ N: и это весь твой план?
+ W: «that's your big plan?» → не «это твой большой план?»
+ +1 Pretty good, huh? | неплохо, да?
+10 r1604#6 [калька; калька]
+ -1 Go, Tak!\nThis is your chance! | иди, так!\nэто твой шанс!
+ E: Right.\nDon't die on me, Kaito-san.
+ O: так точно.\nне умирай там, кайто-сан.
+ N: понял.\nсмотри не умри, кайто-сан.
+ W: «don't die on me» → не «так точно. не умирай там»
+ +1 You got some serious guts stickin' around!\nI thought you'd be halfway 'cross town by now! | у тебя яйца стальные, раз ты ещё здесь!\nя думал, ты уже на другом конце города!
+11 r1623#6 [калька; калька]
+ -1 Huh? Then you're useless to me. | а? тогда от тебя нет толку.
+ E: ...In that case, no way to go but up.
+ O: ...в таком случае, остаётся только идти \n наверх.
+ N: ...значит, остаётся только идти\nнаверх.
+ W: «in that case» → не «в таком случае»
+ +1 Die! | сдохни!
+12 r1641#6 [калька; калька]
+ -1 Like I'd tell you. | как будто я тебе скажу.
+ E: I'm done playing around here.\nWe understand each other?
+ O: я закончил с играми.\nмы друг друга понимаем?
+ N: хватит игр.\nмы друг друга понимаем?
+ W: «I'm done playing around» → не «я закончил с играми»
+ +1 Now, I'm gonna ask you again. This is your last chance.\nWhat's the code to the reception room? | а теперь я спрошу тебя ещё раз. это твой последний шанс.\nкакой код от приёмной?
+13 r1642#4 [калька; калька]
+ -1 I don't have time for your games.\nUnderstand? | у меня нет времени на твои игры.\nпонял?
+ E: Now, I'm gonna ask you again.\nWhat's the code to the reception room?
+ O: сейчас я спрошу тебя ещё раз.\nкакой код от приёмной?
+ N: а теперь я спрошу тебя ещё раз.\nкакой код от приёмной?
+ W: «now, I'm gonna ask» → не «сейчас я спрошу»
+ +1 Well that wasn't so hard.\nThanks. | это было не так уж и сложно.\nспасибо.
+14 r1642#6 [калька; калька]
+ -1 I'm done playing around here.\nWe understand each other? | хватит игр.\nмы друг друга понимаем?
+ E: Now, I'm gonna ask you again. This is your last chance.\nWhat's the code to the reception room?
+ O: сейчас я спрошу тебя ещё раз. это твой последний шанс.\nкакой код от приёмной?
+ N: а теперь я спрошу тебя ещё раз. это твой последний шанс.\nкакой код от приёмной?
+ W: то же, вариант #6
+ +1 ...1370, then. Thanks. | ...1370, значит. спасибо.
+15 r1649#6 [калька; калька]
+ -1 (I'll need to figure out the code somehow...!) | (нужно как-то узнать код...!)
+ E: (1370. Time to give it a try.)
+ O: (1370. время попробовать.)
+ N: (1370. пора попробовать.)
+ W: «time to give it a try» → не «время попробовать»; как в варианте #4
+ +1 Heh, I knew you'd be back! | хех, я знал, что ты вернёшься!
+16 r1651#4 [калька; калька]
+ -1 Heh, I knew you'd be back! | хех, я знал, что ты вернёшься!
+ E: Why didn't you tell me there was a code?\nCough it up.
+ O: почему ты не сказал мне, что там был код?\nвыкладывай.
+ N: почему ты не сказал, что там нужен код?\nвыкладывай.
+ W: «there was a code» → не «что там был код»
+ +1 Not happening, dumbass.\nYou're dead meat! | не дождёшься, придурок.\nты труп!
+17 r1651#6 [калька; калька]
+ -1 Heh, I knew you'd be back! | хех, я знал, что ты вернёшься!
+ E: Why didn't you tell me there was a code?\nCough it up.
+ O: почему ты не сказал мне, что там был код?\nвыкладывай.
+ N: почему ты не сказал, что там нужен код?\nвыкладывай.
+ W: «there was a code» → не «что там был код»
+ +1 Dumbass! I don't have to tell you shit!\nYou're dead meat! | придурок! я не обязан тебе ничего говорить!\nты труп!
+18 r1657#4 [смысл; смысл]
+ -1 Whaddya mean, let her go? | в смысле, отпустить?
+ E: The girl can leave whenever she wants.\nWe don't have her tied up or nothing.
+ O: девушка может уйти, когда захочет.\nмы её не держим или типа того.
+ N: девушка может уйти, когда захочет.\nмы её даже не связывали.
+ W: «we don't have her tied up or nothing» — «не связывали», а не «не держим или типа того»
+ +1 I get it. It's all fine if you aren't\nkeeping her "captive," right? | я понял. всё в порядке, если вы не\nдержите её "взаперти", верно?
+19 r1657#6 [смысл; смысл]
+ -1 Let her go? What do you mean? | отпустить? в смысле?
+ E: The girl can leave whenever she wants.\nWe don't have her tied up or nothing.
+ O: девушка может уйти, когда захочет.\nмы её не держим или типа того.
+ N: девушка может уйти, когда захочет.\nмы её даже не связывали.
+ W: «we don't have her tied up or nothing» — «не связывали», а не «не держим или типа того»
+ +1 I get it. It's all fine if you aren't\nkeeping her "captive," right? | я понял. всё в порядке, если вы не\nдержите её "взаперти", верно?
+20 r1669#4 [калька; калька]
+ -1 You piece of... | ах ты кусок...
+ E: C'mon, let's make sure this asshole\nnever talks again!
+ O: давай, позаботимся о том, чтобы этот ублюдок\nбольше никогда не заговорил!
+ N: давай, сделаем так, чтобы этот ублюдок\nбольше никогда не заговорил!
+ W: «let's make sure» → не «позаботимся о том, чтобы»
+ +1 Come on. | давай.
+21 r1669#6 [калька; калька]
+ -1 You piece of... | ах ты кусок...
+ E: C'mon, let's make sure this asshole\nnever talks again!
+ O: давай, позаботимся о том, чтобы этот ублюдок\nбольше никогда не заговорил!
+ N: давай, сделаем так, чтобы этот ублюдок\nбольше никогда не заговорил!
+ W: «let's make sure» → не «позаботимся о том, чтобы»
+ +1 Come on. | давай.

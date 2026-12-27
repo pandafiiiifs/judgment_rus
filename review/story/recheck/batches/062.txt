@@ -1,0 +1,141 @@
+## speech_list_judge_main_c05
+1 r653#6 [калька; калька]
+ -1 It's the hospital room that the victim\nwas staying in. | это больничная палата, в которой\nнаходился пострадавший.
+ E: Their witness claims he saw\nWaku-san lying in his bed here.
+ O: их свидетель утверждает, что видел\nваку-сана лежащим в своей постели здесь.
+ N: их свидетель утверждает, что видел здесь\nваку-сана лежащим в постели.
+ W: «lying in his bed here» → не «в своей постели здесь»
+ +1 But at the time... | но в то время...
+2 r655#4 [калька; калька]
+ -1 At the time... | в то время...
+ E: The witness would have seen Waku-san from\nthis angle through the window in the door.
+ O: свидетель видел бы ваку-сана под\nэтим углом через окно в двери.
+ N: свидетель должен был видеть ваку-сана\nчерез окно в двери вот под таким углом.
+ W: «would have seen» → не «видел бы»
+ +1 But the cabinet here would have\nbeen blocking his face. | но этот шкаф\nзакрывал бы его лицо.
+3 r655#6 [калька; калька]
+ -1 But at the time... | но в то время...
+ E: The witness would have seen Waku-san\nfrom this angle through the window in the door.
+ O: свидетель видел бы ваку-сана\nпод этим углом через окно в двери.
+ N: свидетель должен был видеть ваку-сана\nчерез окно в двери вот под таким углом.
+ W: то же, вариант #6
+ +1 But the cabinet here would\nhave been blocking his face. | но этот шкаф\nзакрывал бы его лицо.
+4 r659#4 [калька; калька]
+ -1 In other words, there's room to argue that the witness\nnever actually saw Waku-san to begin with. | другими словами, есть основания утверждать, что свидетель\nвообще не видел ваку-сана.
+ E: It might've just looked like there was somebody in there.\nOr maybe the killer set it up to look that way.
+ O: могло просто показаться, что там кто-то есть.\nили, может быть, убийца подстроил это так, чтобы так казалось.
+ N: могло просто показаться, что там кто-то есть.\nили убийца нарочно всё так подстроил.
+ W: «set it up to look that way» → не «подстроил это так, чтобы так казалось»
+ +1 And how would that impact the trial? | и как это повлияет на судебное\nразбирательство?
+5 r659#6 [калька; калька]
+ -1 In other words, there's room to argue that the witness\nnever actually saw Waku-san to begin with. | другими словами, есть основания утверждать, что свидетель\nвообще не видел ваку-сана.
+ E: It might've just looked like there was somebody in there.\nOr maybe the killer set it up to look that way.
+ O: могло просто показаться, что там кто-то есть.\nили, может быть, убийца подстроил это так, чтобы так казалось.
+ N: могло просто показаться, что там кто-то есть.\nили убийца нарочно всё так подстроил.
+ W: «set it up to look that way» → не «подстроил это так, чтобы так казалось»
+ +1 And how would that impact the trial? | и как это повлияет на судебное\nразбирательство?
+6 r661#4 [калька; калька]
+ -1 And how would that impact the trial? | и как это повлияет на судебное\nразбирательство?
+ E: Well, the premise that the victim was still alive\nat 8 o'clock would no longer be on the table.
+ O: ну, предпосылка о том, что жертва была ещё жива\nв 8 часов, больше не будет рассматриваться.
+ N: ну, тогда отпадает допущение, что жертва\nбыла ещё жива в 8 часов.
+ W: «the premise... would no longer be on the table» → не «предпосылка... больше не будет рассматриваться»
+ +1 Meaning the crime could have occurred\nduring a much wider time range. | значит, промежуток, когда могло произойти\nпреступление, гораздо шире.
+7 r661#6 [калька; калька]
+ -1 And how would that impact the trial? | и как это повлияет на судебное\nразбирательство?
+ E: Well, the premise that the victim was still alive at 8 o'clock\nwould no longer be on the table.
+ O: ну, предпосылка о том, что жертва была ещё жива в 8 часов,\nбольше не будет рассматриваться.
+ N: ну, тогда отпадает допущение, что жертва\nбыла ещё жива в 8 часов.
+ W: то же, вариант #6
+ +1 Meaning the timeframe could be much wider\nthan we initially thought. | значит, временные рамки могут быть гораздо шире,\nчем мы думали изначально.
+8 r662#4 [калька; калька]
+ -1 Well, the premise that the victim was still alive\nat 8 o'clock would no longer be on the table. | ну, тогда отпадает допущение, что жертва\nбыла ещё жива в 8 часов.
+ E: Meaning the crime could have occurred\nduring a much wider time range.
+ O: значит, преступление могло произойти\nв гораздо более широком временном диапазоне.
+ N: значит, промежуток, когда могло произойти\nпреступление, гораздо шире.
+ W: «a much wider time range» → не «в гораздо более широком временном диапазоне»
+ +1 With that in mind, we could claim there's no proof\nthat Okubo took Waku-san out of the room. | учитывая это, мы могли бы утверждать, что нет никаких доказательств\nтого, что окубо вывел ваку-сана из палаты.
+9 r667#4 [калька; калька]
+ -1 Suffocation is the apparent cause of death,\nbut they still haven't nailed it down conclusively. | удушье — очевидная причина смерти,\nно они до сих пор не установили её окончательно.
+ E: As for his body,\nit was found buried in the mountains of Okutama.
+ O: что касается его тела,\nоно было найдено захороненным в горах окутамы.
+ N: а тело нашли закопанным\nв горах окутамы.
+ W: «as for his body, it was found» → не «что касается его тела, оно было найдено»
+ +1 And Okubo's the one who told them\nwhere it was, right? | и это окубо сказал им,\nгде оно, верно?
+10 r667#6 [калька; калька]
+ -1 Suffocation is the apparent cause of death,\nbut they still haven't nailed it down conclusively. | удушье — очевидная причина смерти,\nно они до сих пор не установили её окончательно.
+ E: As for his body, it was found in\nthe mountains of Okutama.
+ O: что касается его тела, оно было найдено в\nгорах окутамы.
+ N: а тело нашли\nв горах окутамы.
+ W: то же, вариант #6
+ +1 And Okubo's the one who told them\nwhere it was, right? | и это окубо сказал им,\nгде оно, верно?
+11 r668#4 [калька; калька]
+ -1 As for his body,\nit was found buried in the mountains of Okutama. | а тело нашли закопанным\nв горах окутамы.
+ E: And Okubo's the one who told them\nwhere it was, right?
+ O: и окубо тот, кто сказал им,\nгде оно находится, верно?
+ N: и это окубо сказал им,\nгде оно, верно?
+ W: «Okubo's the one who told them» → не «окубо тот, кто сказал им»
+ +1 As I've seen,\nhe's admitted to that much at least. | насколько я знаю,\nв этом он, по крайней мере, признался.
+12 r668#6 [калька; калька]
+ -1 As for his body, it was found in\nthe mountains of Okutama. | а тело нашли\nв горах окутамы.
+ E: And Okubo's the one who told them\nwhere it was, right?
+ O: и окубо тот, кто сказал им,\nгде оно находится, верно?
+ N: и это окубо сказал им,\nгде оно, верно?
+ W: «Okubo's the one who told them» → не «окубо тот, кто сказал им»
+ +1 You must be aware he even admitted\nto dumping it there. | ты ведь знаешь, что он даже признался,\nчто бросил его там.
+13 r669#4 [калька; калька]
+ -1 And Okubo's the one who told them\nwhere it was, right? | и это окубо сказал им,\nгде оно, верно?
+ E: As I've seen,\nhe's admitted to that much at least.
+ O: насколько я видел,\nон, по крайней мере, в этом признался.
+ N: насколько я знаю,\nв этом он, по крайней мере, признался.
+ W: «as I've seen» → не «насколько я видел»
+ +1 Yes, but he insists he didn't\ncommit the murder. | да, но он настаивает, что не\nсовершал убийства.
+14 r669#6 [калька; калька]
+ -1 And Okubo's the one who told them\nwhere it was, right? | и это окубо сказал им,\nгде оно, верно?
+ E: You must be aware he even admitted\nto dumping it there.
+ O: ты должен знать, что он даже признался,\nчто выбросил его там.
+ N: ты ведь знаешь, что он даже признался,\nчто бросил его там.
+ W: «you must be aware» → не «ты должен знать»
+ +1 Yes. But he insists he didn't\ncommit the murder. | да. но он настаивает, что не\nсовершал убийства.
+15 r671#4 [калька; калька]
+ -1 Yes, but he insists he didn't\ncommit the murder. | да, но он настаивает, что не\nсовершал убийства.
+ E: Maybe so, but you're gonna need evidence\nif you wanna prove it.
+ O: может быть, но тебе понадобятся доказательства,\nесли ты хочешь это доказать.
+ N: может быть, но для этого\nнужны улики.
+ W: «you're gonna need evidence if you wanna prove it» — тавтология «доказательства... доказать»
+ +1 They find anything on the body? | они что-нибудь нашли на теле?
+16 r671#6 [калька; калька]
+ -1 Yes. But he insists he didn't\ncommit the murder. | да. но он настаивает, что не\nсовершал убийства.
+ E: Well, whatever the case, you'll need proof.
+ O: что ж, в любом случае, тебе \n понадобятся доказательства.
+ N: что ж, так или иначе, тебе\nпонадобятся улики.
+ W: «whatever the case» → не «в любом случае»
+ +1 They find anything on the body? | они что-нибудь нашли на теле?
+17 r681#4 [калька; калька]
+ -1 It was in the flatbed of the truck\nOkubo-kun used for work. | он был в кузове грузовика,\nкоторый окубо-кун использовал для работы.
+ E: Right, that's why they went after\nOkubo in the first place.
+ O: точно, поэтому они сначала\nпошли за окубо.
+ N: точно, поэтому подозрение\nи пало на окубо.
+ W: «that's why they went after Okubo in the first place» → не «поэтому они сначала пошли за окубо»
+ +1 As for Waku-san's body, it was hidden in the pile\nof sheets that had been loaded into the truck. | а тело ваку-сана было спрятано в куче\nпростыней, загруженных в грузовик.
+18 r681#6 [калька; калька]
+ -1 It was in the flatbed of the truck\nOkubo-kun used for work. | он был в кузове грузовика,\nкоторый окубо-кун использовал для работы.
+ E: Right. That's why they went after Okubo\nin the first place.
+ O: верно. поэтому они сначала пошли за \n окубо.
+ N: верно. поэтому подозрение\nи пало на окубо.
+ W: то же, вариант #6
+ +1 As for Waku-san's body, it was hidden in the pile of sheets\nthat had been loaded into the truck. | а тело ваку-сана было спрятано в куче простыней,\nзагруженных в грузовик.
+19 r682#6 [калька; калька]
+ -1 Right. That's why they went after Okubo\nin the first place. | верно. поэтому подозрение\nи пало на окубо.
+ E: As for Waku-san's body, it was hidden in the pile of sheets\nthat had been loaded into the truck.
+ O: что касается тела ваку-сана, оно было спрятано в куче простыней,\nкоторые были загружены в грузовик.
+ N: а тело ваку-сана было спрятано в куче простыней,\nзагруженных в грузовик.
+ W: «as for» → не «что касается..., оно было»
+ +1 Okubo-kun said he didn't notice it until\nhe got to the linen supplier's factory. | окубо-кун сказал, что не заметил его, пока\nне добрался до фабрики поставщика белья.
+20 r684#4 [калька; калька]
+ -1 Right, that's why they went after\nOkubo in the first place. | точно, поэтому подозрение\nи пало на окубо.
+ E: As for Waku-san's body, it was hidden in the pile\nof sheets that had been loaded into the truck.
+ O: что касается тела ваку-сана, оно было спрятано в куче\nпростыней, которые были загружены в грузовик.
+ N: а тело ваку-сана было спрятано в куче\nпростыней, загруженных в грузовик.
+ W: то же
+ +1 He said he noticed it when he was\njust about to leave the ADDC. | он сказал, что заметил его, когда\nсобирался покинуть addc.

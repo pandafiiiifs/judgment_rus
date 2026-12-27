@@ -1,0 +1,360 @@
+## speech_list_judge_main_c04
+1 r26#6
+ E: Went into hiding even\nbefore the cops came.
+ R: скрылся ещё\nдо приезда полиции.
+2 r27#4
+ E: So? Whaddya want?
+ R: так? чего ты хочешь?
+3 r27#6
+ E: So?\nWhaddya want?
+ R: так?\nчего ты хочешь?
+4 r28#4
+ E: Don't just stand there.\nYou're a guest. Take a seat.
+ R: не стой столбом.\nты гость. присаживайся.
+5 r28#6
+ E: It's rude to keep a guest standing.\nSit down, would ya?
+ R: невежливо держать гостя стоя.\nсадись, будь добр.
+6 r29
+ E4: Didn't you wanna talk about\nsomething? Take a seat.
+ E6: Didn't you wanna talk about something?\nTake a seat.
+ R: разве ты не хотел поговорить о чем-то?\nприсаживайся.
+7 r30
+ E: Higashi was in the office\nwhen the shooting happened.
+ R: хигаси был в офисе,\nкогда произошла стрельба.
+8 r31#4
+ E: Probably wouldn't hurt to swing\nby the arcade and get the scoop.
+ R: наверное, не помешает заглянуть\nв игровую залу и разузнать всё.
+9 r31#6
+ E: If you want my opinion, it couldn't hurt\nto swing by the arcade.
+ R: если хочешь мое мнение, не помешает\nзаглянуть в игровую залу.
+10 r32
+ E: Hey.
+ R: эй.
+11 r33
+ E: I heard someone got shot at\nthe Matsugane Family Office last night.
+ R: я слышал, что вчера вечером в офисе\nсемьи мацугане кого-то застрелили.
+12 r34#4
+ E: Yeah.
+ R: да.
+13 r34#6
+ E: Yup.
+ R: ага.
+14 r35#4
+ E: Was it someone you knew?
+ R: это был кто-то, кого ты знал?
+15 r35#6
+ E: Was it someone you knew, Yagami-san?
+ R: это был кто-то, кого ты знал, \n ягами-сан?
+16 r36#4
+ E: Nah, just a name I'd heard.
+ R: нет, просто имя, которое я слышал.
+17 r36#6
+ E: No, nobody I'd met.
+ R: нет, никого, с кем я встречался.
+18 r37#4
+ E: Wait, were you actually worried about me?
+ R: подожди, ты что, правда обо мне \n беспокоился?
+19 r37#6
+ E: Wait. Were you worried about me?
+ R: подожди. ты беспокоился обо мне?
+20 r38#4
+ E: Nope. Not at all.
+ R: нет. вовсе нет.
+21 r38#6
+ E: No, not especially.
+ R: нет, не особо.
+22 r39#4
+ E: Great.
+ R: отлично.
+23 r39#6
+ E: Oh. Okay.
+ R: о. ладно.
+24 r40#4
+ E: You sure you don't wanna start\npracticing again, Yagami?
+ R: ты уверен, что не хочешь снова начать\nпрактиковать, ягами?
+25 r40#6
+ E: Say, Yagami. You sure you don't\nwanna start practicing again?
+ R: слушай, ягами. ты уверен, что не хочешь\nснова начать практиковать?
+26 r41
+ E: Huh?
+ R: а?
+27 r42#4
+ E: We've had so many new clients lately.\nWe don't have the manpower to deal with them all!
+ R: у нас в последнее время так много новых клиентов.\nу нас не хватает людей, чтобы со всеми ними справиться!
+28 r42#6
+ E: We've had so many new clients lately.\nWe don't have the manpower to deal with this!
+ R: у нас в последнее время так много новых клиентов.\nу нас не хватает людей, чтобы со всем этим справиться!
+29 r43#4
+ E: You think it's 'cause\nShintani won that case?
+ R: думаешь, это потому, что\nсинтани выиграл то дело?
+30 r43#6
+ E: Lucky you. Think it's 'cause\nShintani won that case?
+ R: повезло тебе. думаешь, это потому, что\nсинтани выиграл то дело?
+31 r44#4
+ E: Yeah.
+ R: да.
+32 r44#6
+ E: Uh-huh.
+ R: ага.
+33 r45
+ E: Though that was almost entirely\nbecause of you, Yagami-san.
+ R: хотя это почти полностью\nблагодаря тебе, ягами-сан.
+34 r46#4 [кальк]
+ E: Either way, Shintani's reputation\nhas really skyrocketed.
+ R: в любом случае, репутация синтани\nвзлетела до небес.
+35 r46#6 [кальк]
+ E: Either way, Shintani-sensei's reputation\nhas skyrocketed since then.
+ R: в любом случае, репутация синтани-сенсея\nс тех пор взлетела до небес.
+36 r47
+ E: Hey, Yagami.
+ R: эй, ягами.
+37 r48#4
+ E: Are you butting heads with Hamura?\nHe called me to complain about it.
+ R: ты что, с хамурой бодаешься?\nон мне жаловался.
+38 r48#6
+ E: You and Hamura are butting heads, yeah?\nHe called me, specifically to complain about you.
+ R: ты с хамурой что ли не ладишь?\nон мне звонил, специально чтобы пожаловаться на тебя.
+39 r49#4
+ E: Said to keep your nose out of his case.
+ R: сказал, чтобы ты не лез в \n его дело.
+40 r49#6
+ E: The captain wants you off his case.
+ R: капитан хочет, чтобы ты не совался \n в его дело.
+41 r50#4
+ E: Oh... Sorry about that.
+ R: о... извини.
+42 r50#6
+ E: Yeah, sorry about that.
+ R: да, извини.
+43 r51#4
+ E: Fine by me. Just wanted\nto make sure you're okay.
+ R: меня это устраивает. просто хотел\nубедиться, что ты в порядке.
+44 r51#6
+ E: It's fine by me.\nJust wanted to make sure you're okay.
+ R: меня это устраивает.\nпросто хотел убедиться, что ты в порядке.
+45 r52#4 [кальк]
+ E: I'm good. He's a little\npreoccupied now anyway.
+ R: я в порядке. он сейчас немного\nзанят в любом случае.
+46 r52#6 [кальк]
+ E: Yeah. He's a little preoccupied\nat the moment, anyway.
+ R: да. он сейчас немного занят\nв любом случае.
+47 r53#4
+ E: There was a shooting\nat the Matsugane Family office.
+ R: там была стрельба\nв офисе семьи мацугане.
+48 r53#6
+ E: Last night, someone got shot\noutside the Matsugane office.
+ R: вчера вечером кого-то подстрелили\nу офиса мацугане.
+49 r54#4
+ E: Yeah, I heard. This damn city\ngets rougher every day...
+ R: да, слышал. этот чертов город\nстановится все хуже с каждым днем...
+50 r54#6
+ E: For crying out loud...\nKamurocho's getting rougher every day.
+ R: господи...\nкамурочо становится все хуже с каждым днем.
+51 r55#4
+ E: Move along!\nNothing to see here!
+ R: проходите!\nздесь не на что смотреть!
+52 r55#6
+ E: Nothing to see here!\nCome on, keep moving! Keep moving!
+ R: здесь не на что смотреть!\nпроходите! проходите!
+53 r56
+ E: (This place is a mess.\nMakes sense after the shooting last night...)
+ R: (это место – бардак.\nлогично, после вчерашней стрельбы...)
+54 r57
+ E: (I wonder what Hoshino-kun was talking about.\nOnly one way to find out.)
+ R: (интересно, о чем говорил хошино-кун.\nесть только один способ узнать.)
+55 r58#4
+ E: Sounds like the family's\na mess right now.
+ R: похоже, в семье сейчас\nполный бардак.
+56 r58#6
+ E: Sounds like the Matsugane Family's\na mess right now.
+ R: похоже, в семье мацугане сейчас\nполный бардак.
+57 r59#4
+ E: Got that right.\nThe office is crawling with cops.
+ R: верно.\nофис кишит копами.
+58 r59#6
+ E: Yeah. The office is crawling with cops.
+ R: ага. офис кишит копами.
+59 r60#4
+ E: Gonna head over there myself\nonce I'm done with this.
+ R: сам туда направлюсь,\nкак только с этим закончу.
+60 r60#6
+ E: Gonna head over there myself\nin a bit.
+ R: сам туда направлюсь\nчуть позже.
+61 r61
+ E: Why?
+ R: зачем?
+62 r62
+ E4: Gotta shore up the defensive line.
+ E6: Gotta shore up defenses.
+ R: нужно укрепить оборону.
+63 r63
+ E: The whole family's on duty\nfor this shit.
+ R: вся семья на дежурстве\nиз-за этого дерьма.
+64 r64#4
+ E: Right. I'm just wondering...\nWhy'd the Kyorei decide to come after you now?
+ R: понятно. мне просто интересно...\nпочему кёрей решили напасть на вас сейчас?
+65 r64#6
+ E: Makes sense. I gotta wonder...\nWhy are the Kyorei so worked up all of a sudden?
+ R: понятно. мне вот интересно...\nпочему кёрей вдруг так взбесились?
+66 r65#4
+ E: They've been pretty quiet.
+ R: они были довольно тихими.
+67 r65#6
+ E: They've been pretty quiet\nup until now.
+ R: они были довольно тихими\nдо сих пор.
+68 r66#4
+ E: It's obvious. Their second-in-command's\nin town and ready for war.
+ R: это очевидно. их второй командир\nв городе и готов к войне.
+69 r66#6
+ E: Because their number two just got into Kamurocho,\nand he's ready for war.
+ R: потому что их номер два только что приехал в камурочо,\nи он готов к войне.
+70 r67#4
+ E: Took the train up from Kansai\nand everything.
+ R: приехал на поезде из кансай\nи все такое.
+71 r67#6
+ E: He's here all the way from Kansai.
+ R: он приехал аж из кансай.
+72 r68#4
+ E: Who is this guy?
+ R: кто этот парень?
+73 r68#6
+ E: Number two?
+ R: номер два?
+74 r69#4
+ E: Name's Satoshi Shioya. The guy's a natural born fighter,\nand soon enough, he'll be chairman.
+ R: его зовут сатоши шиоя. парень прирожденный боец,\nи скоро он станет председателем.
+75 r69#6
+ E: Satoshi Shioya, clan captain of the Kyorei.\nThe guy's a bruiser, and one day he'll be chairman.
+ R: сатоши шиоя, капитан клана кёрей.\nпарень – громила, и однажды он станет председателем.
+76 r70#4
+ E: And he's the one who ordered the shooting?
+ R: и это он приказал стрелять?
+77 r70#6
+ E: So, he's the one who\nordered the shooting?
+ R: так это он\nприказал стрелять?
+78 r71#4
+ E: No doubt. Though he was targeting Hamura,\nnot Kurimoto.
+ R: без сомнения. хотя его целью был хамура,\nа не куримото.
+79 r71#6
+ E: No doubt. Though I'm thinking Shioya's\nreal target... was Captain Hamura.
+ R: без сомнения. хотя я думаю, что настоящей целью шиои\nбыл капитан хамура.
+80 r72#4
+ E: What makes you say that?
+ R: с чего ты взял?
+81 r72#6
+ E: Hm? What makes you say that?
+ R: хм? с чего ты взял?
+82 r73#4
+ E: Take a look at this. It's a shot of Kurimoto\nright after the shooting.
+ R: взгляни на это. это снимок куримото\nсразу после стрельбы.
+83 r73#6
+ E: Take a look at this.\nThis is Kurimoto right after the shooting.
+ R: взгляни на это.\nэто куримото сразу после стрельбы.
+84 r74#4
+ E: Tough to look at.
+ R: тяжело смотреть.
+85 r74#6
+ E: Ugh. Gruesome.
+ R: ужасно.
+86 r75#4
+ E: Man got bullets through both eyes. But that's not\nwhat I wanna show you. Look at his clothes.
+ R: мужику пули в оба глаза. но это не то,\nчто я хочу тебе показать. посмотри на его одежду.
+87 r75#6
+ E: Man got a bullet through both eyes.\nBut that's not the point. Look at his clothes.
+ R: мужику пуля в оба глаза.\nно дело не в этом. посмотри на его одежду.
+88 r76
+ E: Hm?
+ R: хм?
+89 r77
+ E: His clothes?\nWhat about them?
+ R: его одежда?\nчто с ней?
+90 r78#4
+ E: The captain was wearing\nthe same jacket yesterday.
+ R: капитан был в такой же куртке\nвчера.
+91 r78#6
+ E: Yesterday, the captain was wearing\na jacket just like his.
+ R: вчера капитан был в\nтакой же куртке.
+92 r79#4
+ E: Wait...
+ R: подожди...
+93 r79#6
+ E: Huh?
+ R: а?
+94 r80#4
+ E: They're about the same age,\nand they look the same from behind, too.
+ R: они примерно одного возраста,\nи сзади тоже выглядят одинаково.
+95 r80#6
+ E: They're about the same age,\nsame kinda build...
+ R: они примерно одного возраста,\nодинакового телосложения...
+96 r81#4
+ E: Safe to say the captain knows\nwho they were really after.
+ R: можно с уверенностью сказать, что капитан знает,\nна кого они охотились на самом деле.
+97 r81#6
+ E: The cap's already figured it out.\nHe was the real target.
+ R: капитан уже все понял.\nон был настоящей целью.
+98 r82
+ E: <color=ｍonologue>(So the Kyorei attack was meant\nfor Hamura specifically, not the Tojo Clan?)</color>
+ R: <color=ｍonologue>(значит, атака кёрей была направлена\nименно на хамуру, а не на клан тодзё?)</color>
+99 r83#4
+ E: Explains why he went into\nhiding so quick.
+ R: объясняет, почему он так быстро\nскрылся.
+100 r83#6
+ E: I get it... Explains why he went\ninto hiding so quick.
+ R: понятно... объясняет, почему он так быстро\nскрылся.
+101 r84#4
+ E: Heh. Funny how this all worked out.
+ R: хех. забавно, как все обернулось.
+102 r84#6
+ E: Funny how things work out, huh?
+ R: забавно, как все обернулось, да?
+103 r85#4
+ E: You don't look very worried.
+ R: ты не выглядишь особо обеспокоенным.
+104 r85#6
+ E: What, you think this shit\ndoesn't affect you?
+ R: что, думаешь, это дерьмо\nтебя не касается?
+105 r86#4
+ E: If the Kyorei are gunning for Captain Hamura, why wouldn't\nthey go for the guys who set him free, too?
+ R: если кёрей охотятся за капитаном хамурой, почему бы им не пойти\nза теми, кто его освободил?
+106 r86#6
+ E: If the captain's on the Kyorei shitlist, why wouldn't they\ngo for the guys who set him free? Think about it.
+ R: если капитан в черном списке кёрей, почему бы им не\nпойти за теми, кто его освободил? подумай об этом.
+107 r87#4
+ E: What, you think they're coming for me?
+ R: что, думаешь, они идут за мной?
+108 r87#6
+ E: You think they'll come for me next?
+ R: думаешь, они придут за мной следующим?
+109 r88
+ E: Nah. If anything,\nShintani's the one who should worry.
+ R: неа. если уж на то пошло,\nсинтани должен волноваться.
+110 r89#4
+ E: After all, he was Hamura's lawyer.
+ R: в конце концов, он был адвокатом \n хамуры.
+111 r89#6
+ E: After all, he was the actual defense\nin that case.
+ R: в конце концов, он был его защитником\nв этом деле.
+112 r90#4
+ E: Yeah.
+ R: да.
+113 r90#6
+ E: Right.
+ R: верно.
+114 r91#4
+ E: He won't stand a chance\nwith yakuza gunning for him.
+ R: у него не будет ни единого шанса,\nесли якудза будут на него охотиться.
+115 r91#6
+ E: A civvie won't stand a chance if\nthe yakuza are gunning for him.
+ R: у штатского не будет ни единого шанса, если\nякудза будут на него охотиться.
+116 r92#4
+ E: If I were you,\nI'd at least give him a heads up.
+ R: на твоем месте я бы хотя бы\nпредупредил его.
+117 r92#6
+ E: If you can get ahold of Shintani,\nyou should probably give him a heads-up.
+ R: если сможешь связаться с синтани,\nтебе стоит его предупредить.
+118 r94
+ E: Kim-san?
+ R: ким-сан?
+119 r95#4
+ E: How's my favorite know-it-all doin'?\nGood?
+ R: как поживает мой любимый всезнайка?\nхорошо?

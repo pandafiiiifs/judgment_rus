@@ -1,0 +1,314 @@
+## speech_list_judge_main_c13
+1 r978#6
+ E: Shintani-sensei knew about the serial murders\ngoing on in Kamurocho...
+ R: синтани-сэнсэй знал о серийных убийствах, \n, происходящих в камурочо...
+2 r979#4
+ E: And that someone at the ADDC\nwas deeply involved.
+ R: и что кто-то из циан \n, был глубоко замешан.
+3 r979#6
+ E: ...And that someone at the ADDC\nwas involved.
+ R: ...и что кто-то из циан \n, был замешан.
+4 r980#4
+ E: And so, Shintani-sensei\nhad to be silenced.
+ R: и поэтому синтани-сэнсэя \n, пришлось заставить замолчать.
+5 r980#6
+ E: And when the ADDC found out about that,\nthey silenced Shintani-sensei.
+ R: и когда в циан узнали об этом, \n, они заставили синтани-сэнсэя замолчать.
+6 r981#4
+ E: Not so fast.
+ R: не так быстро.
+7 r981#6
+ E: Wait, hold on.
+ R: погодите-ка.
+8 r982#4
+ E: Wait, what?
+ R: что, простите?
+9 r982#6
+ E: Hm?
+ R: хм?
+10 r983#4 *
+ E: You need some evidence if you're going to accuse\nthe ADDC of murdering Shintani-sensei.
+ R: вам нужны доказательства, если вы хотите обвинить\naddc в убийстве синтани-сэнсэя.
+11 r983#6
+ E: If you believe the ADDC is culpable for Shintani-sensei's death,\nyou'll need some evidence to back that up.
+ R: если вы считаете, что циан виновен в смерти синтани-сэнсэя, \n, вам понадобятся доказательства, чтобы подкрепить это.
+12 r984#4
+ E: And from the way you're grasping at straws,\nit doesn't sound like you have it.
+ R: и судя по тому, как вы хватаетесь за соломинки, \n, не похоже, что они у вас есть.
+13 r984#6
+ E: From what you've been saying,\nI don't think you have that.
+ R: судя по тому, что вы говорите, \n, я не думаю, что они у вас есть.
+14 r985#4
+ E: Oh... right.
+ R: ох... точно.
+15 r985#6
+ E: Huh? Really?
+ R: а? серьёзно?
+16 r986
+ E: This is a photo of Shintani-sensei's corpse.
+ R: это фотография трупа синтани-сэнсэя.
+17 r987#4
+ E: The Mole murdered him to keep the information\nhe knew from getting out.
+ R: крот убил его, чтобы информация, \n, которую он знал, не вышла наружу.
+18 r987#6
+ E: Shintani-sensei learned some information about the human experiments.\nSo the Mole killed him, and gouged his eyes out.
+ R: синтани-сэнсэй узнал некую информацию об экспериментах над людьми. \n, поэтому крот убил его и выколол ему глаза.
+19 r988#4
+ E: This is the bullet extracted\nfrom Shintani-sensei's chest.
+ R: это пуля, извлечённая \n, из груди синтани-сэнсэя.
+20 r988#6
+ E: This is the bullet that was extracted\nfrom Shintani-sensei's body.
+ R: это пуля, которая была извлечена \n, из тела синтани-сэнсэя.
+21 r989#4
+ E: The rifling marks confirm it was fired\nfrom Detective Ayabe's handgun.
+ R: следы нарезов подтверждают, что она была выпущена \n, из пистолета детектива аябэ.
+22 r989#6
+ E: Based on the rifling marks, it was indeed fired\nfrom the gun of the defendant, Detective Ayabe.
+ R: основываясь на следах нарезов, она действительно была выпущена \n, из пистолета обвиняемого, детектива аябэ.
+23 r990#4
+ E: As for how that connects to Shintani-sensei's\nknowledge of the experiments... Well... Um...
+ R: что касается того, как это связано со \n, знанием синтани-сэнсэя об экспериментах... ну... эм...
+24 r990#6
+ E: You may well ask: how do the rifling marks connect to\nthe victim's knowledge of human experiments...? Uh... good question.
+ R: вы можете спросить: как следы нарезов связаны со \n, знанием жертвы об экспериментах над людьми...? э... хороший вопрос.
+25 r991#4
+ E: Consider the research paper on AD-9,\nthe dream drug said to be a cure for dementia.
+ R: рассмотрим исследовательскую работу по ад-9, \n, чудо-препарату, который считается лекарством от деменции.
+26 r991#6
+ E: The announcement of a supposed cure for Alzheimer's...\nThe research paper on AD-9.
+ R: объявление о предполагаемом лекарстве от болезни альцгеймера... \n, исследовательская работа по ад-9.
+27 r992#4
+ E: Dr. Kido of the ADDC presented\nthese findings to the world.
+ R: доктор кидо из циан представил \n, эти результаты миру.
+28 r992#6
+ E: Dr. Kido of the ADDC presented\nthis paper to the world.
+ R: доктор кидо из циан представил \n, эту работу миру.
+29 r993#4
+ E: As for how that connects to Shintani-sensei's knowledge\nof the experiments... Well... It uh...
+ R: что касается того, как это связано со знанием синтани-сэнсэя \n, об экспериментах... ну... э-э...
+30 r993#6
+ E: Perhaps you're wondering, how does this paper connect to\nthe victim's knowledge of human experiments...? Uh... How <font_kind=yakuza_italic>do</font_kind> they?
+ R: возможно, вы задаётесь вопросом: как эта работа связана со \n, знанием жертвы об экспериментах над людьми...? э... как же?
+31 r994#4
+ E: Your Honor.\nI offer the data I received into evidence.
+ R: ваша честь. \n, я представляю полученные мной данные в качестве доказательства.
+32 r994#6
+ E: Your Honor. I offer the data\nI received into evidence.
+ R: ваша честь. я представляю полученные мной данные \n, в качестве доказательства.
+33 r995
+ E: <color=ｍonologue>(Wait, was this it?)</color>
+ R: <color=ｍonologue>(погодите, это было оно?)</color>
+34 r996
+ E: Take a listen to this.
+ R: послушайте это.
+35 r997
+ E: Did you tell someone about Shono?
+ R: ты кому-нибудь рассказывал про сёно?
+36 r998#4
+ E: That lawyer, Shintani.\nWord has it he just called the ADDC.
+ R: этот адвокат, синтани. \n, по слухам, он только что звонил в циан.
+37 r998#6
+ E: That lawyer, Shintani. Word has it\nhe just called the ADDC.
+ R: этот адвокат, синтани. по слухам, \n, он только что звонил в циан.
+38 r999#4
+ E: Well, uh... yeah I might've\nsaid something. But it's fine.
+ R: ну, э-э... да, возможно, я кое-что и \n\nсказал. но всё в порядке.
+39 r999#6
+ E: Well, uh... I might've said something.\nBut Shintani's no threat.
+ R: ну, э-э... возможно, я кое-что и сказал.\n но синтани не представляет угрозы.
+40 r1000#4
+ E: Shintani'll keep quiet if I tell him to.
+ R: синтани будет молчать, если я ему \n прикажу.
+41 r1000#6
+ E: He'll keep quiet if I tell him to.
+ R: он будет молчать, если я ему \n прикажу.
+42 r1001
+ E: How can you be so naive!?\nThis is unacceptable!
+ R: как ты можешь быть таким наивным!?\n это неприемлемо!
+43 r1002#4
+ E: You must deal with this, Hamura-san.\nImmediately.
+ R: ты должен разобраться с этим, хамура-сан.\n немедленно.
+44 r1002#6
+ E: This is your mess to clean up.
+ R: это твоя проблема, тебе её и \n решать.
+45 r1003#4
+ E: Do what needs to be done.\nHave Kuroiwa-san handle the dirty details.
+ R: делай, что нужно.\n пусть куроива-сан займётся грязными деталями.
+46 r1003#6
+ E: Hamura-san. Do what needs to be done.\nHave Kuroiwa-san handle the dirty details.
+ R: хамура-сан. делай, что нужно.\n пусть куроива-сан займётся грязными деталями.
+47 r1004
+ E: It'll cost you another hundred mil.
+ R: это будет стоить тебе ещё сто \n миллионов.
+48 r1005#4
+ E: This mistake was yours and yours alone.\nDon't anger me further.
+ R: это была только твоя ошибка.\n не зли меня ещё больше.
+49 r1005#6
+ E: This mistake was <font_kind=yakuza_italic>yours</font_kind> and yours alone.\nFix it, and don't anger me further.
+ R: это была только твоя ошибка.\n исправь её и не зли меня ещё больше.
+50 r1006#4
+ E: It's Yagami. I'm almost back in the city.\nAny idea where Kuroiwa is?
+ R: это ягами. я почти вернулся в город.\n есть идеи, где куроива?
+51 r1006#6
+ E: It's me. I'm almost back in Kamurocho.\nMafuyu... any idea where Kuroiwa is?
+ R: это я. я почти вернулся в камуро-тё.\n мафую... есть идеи, где куроива?
+52 r1007#4
+ E: Not yet. We're having trouble\ngetting in touch with him.
+ R: пока нет. у нас проблемы\n со связью с ним.
+53 r1007#6
+ E: Don't know yet.\nI can't reach him...
+ R: пока нет.\n я не могу с ним связаться...
+54 r1008
+ E: Oh, and... I'm not sure if this is related,\nbut there's been a shooting in Theater Square.
+ R: и ещё... не уверена, что это связано,\n но на театральной площади была стрельба.
+55 r1009
+ E: What?
+ R: что?
+56 r1010#4
+ E: I wonder if Kuroiwa is involved somehow...
+ R: интересно, куроива как-то замешан...
+57 r1010#6
+ E: Yes. I wonder if Kuroiwa\nis involved somehow...
+ R: да. интересно, куроива\n как-то замешан...
+58 r1011
+ E: (I need to head to Theater Square.)
+ R: (мне нужно на театральную площадь.)
+59 r1012
+ E: Kaito-san and Higashi-san'll be okay!\nWe've gotta get after Kuroiwa!
+ R: кайто-сан и хигаси-сан будут в порядке!\n надо поймать куроиву!
+60 r1013#4
+ E: That bastard...\nThere's nothing he won't do.
+ R: этот ублюдок...\n он ни перед чем не остановится.
+61 r1013#6
+ E: That goddamn Kuroiwa...\nThere's nothing he won't do.
+ R: этот чёртов куроива...\n он ни перед чем не остановится.
+62 r1014
+ E: Dammit, the door's not opening!\nIt's locked!
+ R: чёрт, дверь не открывается!\n заперто!
+63 r1015
+ E: Locked...?
+ R: заперто...?
+64 r1016#4
+ E: Hm. When I was here with Emi-chan...
+ R: хм. когда я был здесь с \n эми-тян...
+65 r1016#6
+ E: I remember when I was here\nwith Emi-chan...
+ R: помню, когда я был здесь\n с эми-тян...
+66 r1017#4
+ E: That's the research wing where they\ndevelop all our new drugs.
+ R: это исследовательское крыло, где\n разрабатывают все наши новые лекарства.
+67 r1017#6
+ E: That's the research wing\nwhere they develop all our new drugs.
+ R: это исследовательское крыло,\n где разрабатывают все наши новые лекарства.
+68 r1018
+ E: You can't get in without\na gold keycard, though.
+ R: правда, без золотой ключ-карты\n туда не попасть.
+69 r1019
+ E: We need a gold keycard!\nLet's find one!
+ R: нам нужна золотая ключ-карта!\n давайте найдём её!
+70 r1020#4
+ E: Security system activated.
+ R: система безопасности активирована.
+71 r1020#6
+ E: An emergency situation has occurred.\nActivating security system.
+ R: произошла чрезвычайная ситуация.\n активация системы безопасности.
+72 r1021#4
+ E: Three minutes to full lockdown. 
+ R: три минуты до полной блокировки.
+73 r1021#6
+ E: Security measures are now activating.\nThree minutes until total gate lockdown.
+ R: включается система безопасности.\n три минуты до полной блокировки ворот.
+74 r1022#4
+ E: Two minutes to full lockdown.
+ R: две минуты до полной блокировки.
+75 r1022#6
+ E: Security activation in progress.\nTwo minutes until gate lockdown.
+ R: активация системы безопасности.\n две минуты до блокировки ворот.
+76 r1023#4
+ E: One minute to full lockdown.
+ R: одна минута до полной блокировки.
+77 r1023#6
+ E: Security activation in progress.\nOne minute until gate lockdown.
+ R: активация системы безопасности.\n одна минута до блокировки ворот.
+78 r1024#4
+ E: Lockdown engaged.
+ R: блокировка включена.
+79 r1024#6
+ E: Locking gate.
+ R: блокировка ворот.
+80 r1025
+ E: (What!? Seriously!? I gotta hurry!)
+ R: (что!? серьёзно!? надо спешить!)
+81 r1026
+ E: We're lookin' for a gold one, right?\nDammit, this one's not what we want.
+ R: мы ищем золотую, верно?\n чёрт, эта не та, что нам нужна.
+82 r1027
+ E: <color=ｍonologue>(It's a police baton. I don't think I could\nget the gate down with this.)</color>
+ R: <color=ｍonologue>(это полицейская дубинка. не думаю, что\n смогу пробить ею ворота.)</color>
+83 r1028
+ E: <color=ｍonologue>(Must've been a quick death.\nKuroiwa, that bastard...)</color>
+ R: <color=ｍonologue>(должно быть, быстрая смерть.\n куроива, ублюдок...)</color>
+84 r1029
+ E: <color=ｍonologue>(The cervical spine is broken.\nDeath had to have been instant.)</color>
+ R: <color=ｍonologue>(шейный отдел позвоночника сломан.\n смерть должна была быть мгновенной.)</color>
+85 r1030
+ E: <color=ｍonologue>(Hm...)</color>
+ R: <color=ｍonologue>(хм...)</color>
+86 r1031
+ E: <color=ｍonologue>(A gold keycard! This is it!\nThis'll open the gate to the research wing!)</color>
+ R: <color=ｍonologue>(золотая ключ-карта! это она!\n она откроет ворота в исследовательское крыло!)</color>
+87 r1032
+ E: <color=ｍonologue>(Hm...)</color>
+ R: <color=ｍonologue>(хм...)</color>
+88 r1033
+ E: <color=ｍonologue>(This is just a regular key.\nGuess he doesn't have a keycard.)</color>
+ R: <color=ｍonologue>(это просто обычный ключ.\n похоже, у него нет ключ-карты.)</color>
+89 r1034
+ E: <color=ｍonologue>(Hm...)</color>
+ R: <color=ｍonologue>(хм...)</color>
+90 r1035
+ E: <color=ｍonologue>(Nope, just a watch.)</color>
+ R: <color=ｍonologue>(не, просто часы.)</color>
+91 r1036#4
+ E: Sorry buddy, I need to borrow this for a bit.
+ R: извини, приятель, мне нужно одолжить это \n ненадолго.
+92 r1036#6
+ E: Sorry, man.
+ R: извини, приятель.
+93 r1037#4
+ E: I found one!\nWe can get through the gate!
+ R: я нашёл!\n мы можем пройти через ворота!
+94 r1037#6
+ E: I found one!\nWe can get through.
+ R: я нашёл!\n мы можем пройти.
+95 r1038#4
+ E: Look, on the skyway!
+ R: смотри, на эстакаде!
+96 r1038#6
+ E: Look out there!
+ R: смотри, что там!
+97 r1039#4
+ E: That bastard's murdering them!
+ R: этот ублюдок убивает их!
+98 r1039#6
+ E: He straight up shot them!
+ R: он просто застрелил их!
+99 r1040#4
+ E: We've gotta put an end to this!
+ R: надо положить этому конец!
+100 r1040#6
+ E: Dammit, let's get after him!
+ R: чёрт, давай за ним!
+101 r1041
+ E: Good to see you again, detective!
+ R: рад снова тебя видеть, детектив!
+102 r1042#4
+ E: You're, uh... Mashiko, right?
+ R: ты, э-э... масико, верно?
+103 r1042#6
+ E: Mashiko-san, wasn't it?
+ R: масико-сан, не так ли?
+104 r1043
+ E4: You little shit!
+ E6: You little shit...!
+ R: ах ты мелкий...!

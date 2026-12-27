@@ -1,0 +1,148 @@
+## speech_list_judge_main_c05
+1 r797#6 [калька; калька]
+ -1 And this is...? | и это...?
+ E: ...Well, it's an important piece of evidence,\nbut the vital part is what I'm going to show you next.
+ O: ...ну, это важная улика,\nно по-настоящему важная часть - это то, что я вам сейчас покажу.
+ N: ...ну, это важная улика,\nно главное — то, что я покажу вам сейчас.
+ W: то же, вариант #6
+ +1 Please look at this. | пожалуйста, взгляните на это.
+2 r800#4 [формат; имя/термин]
+ -1 It's a photograph of the victim's room,\nas viewed from the hallway. | это фотография палаты жертвы,\nвид из коридора.
+ E: In other words, this is what Shono-san\nwould have seen when he checked in on Waku-san.
+ O: другими словами, это то, что шoно-сан\nвидел, когда проверял ваку-сана.
+ N: другими словами, вот что должен был увидеть шоно-сан,\nкогда заглянул к ваку-сану.
+ W: латинская «o» в «шоно»; «would have seen» → не «видел»
+ +1 <color=ｍonologue>(And this evidence points to this fact...)</color> | <color=ｍonologue>(и это доказательство указывает на этот\nфакт...)</color>
+3 r800#6 [формат; имя/термин]
+ -1 It's a photograph of the victim's room\nas viewed from the hallway door. | это фотография палаты жертвы,\nвид с двери из коридора.
+ E: In other words, this is what Shono-san would have seen\nwhen he checked in on Waku-san.
+ O: другими словами, это то, что шoно-сан видел,\nкогда проверял ваку-сана.
+ N: другими словами, вот что должен был увидеть шоно-сан,\nкогда заглянул к ваку-сану.
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(And this evidence points to this fact...)</color> | <color=ｍonologue>(и эти улики указывают на этот\nфакт...)</color>
+4 r803#4 [калька; калька]
+ -1 Waku-san was already dead\nwhen Shono-san went to check on him. | ваку-сан был уже мертв,\nкогда шоно-сан пошел его проверить.
+ E: What are you implying?
+ O: что вы подразумеваете?
+ N: на что вы намекаете?
+ W: «what are you implying?» → не «что вы подразумеваете?»
+ +1 At the time, the defendant hadn't yet collected\nthe linens. In fact, he hadn't even arrived at the ADDC. | в то время подсудимый еще не собрал\nпостельное белье. более того, он еще даже не прибыл в addc.
+5 r804#4 [единообразие; единообразие, имя/термин]
+ -1 What are you implying? | на что вы намекаете?
+ E: At the time, the defendant hadn't yet collected\nthe linens. In fact, he hadn't even arrived at the ADDC.
+ O: в то время подсудимый еще не собрал\nпостельное белье. фактически, он еще даже не прибыл в цдл.
+ N: в то время подсудимый еще не собрал\nпостельное белье. более того, он еще даже не прибыл в addc.
+ W: «цдл» — ошибочная аббревиатура; «in fact» → не «фактически»
+ +1 Meaning Okubo-san could not\nhave been the murderer.  | значит, окубо-сан не мог\nбыть убийцей.
+6 r807#6 [калька; калька]
+ -1 If the defendant isn't the killer... | если подсудимый не убийца...
+ E: ...then why did he go to the trouble of hiding the body\nin his laundry cart and taking it out of the room?
+ O: ...тогда зачем он стал прятать тело\nв своей тележке для белья и вывозить его из комнаты?
+ N: ...тогда зачем он стал прятать тело\nв своей тележке для белья и вывозить его из палаты?
+ W: больничная «room» → «палата»
+ +1 Huh? Well, you see, that's... Um... | а? ну, видите ли, это... эм...
+7 r809#4 [калька; калька]
+ -1 Huh? Well, depending on how you look at it... | а? ну, смотря как посмотреть...
+ E: Please. You know this is\na court of law, don't you?
+ O: пожалуйста. вы же знаете, что это\nзал суда, не так ли?
+ N: пожалуйста. вы же понимаете, что находитесь\nв зале суда?
+ W: «don't you?» → не «не так ли?»
+ +1 <color=ｍonologue>(Shoot, I have to calm down.\nLet's try this again!)</color> | <color=ｍonologue>(черт, мне нужно успокоиться.\nпопробую еще раз!)</color>
+8 r811#4 [калька; калька]
+ -1 <color=ｍonologue>(Shoot, I have to calm down.\nLet's try this again!)</color> | <color=ｍonologue>(черт, мне нужно успокоиться.\nпопробую еще раз!)</color>
+ E: The murderer was already\nhiding in the room.
+ O: убийца уже\nпрятался в комнате.
+ N: убийца уже\nпрятался в палате.
+ W: «room» → «палата»
+ +1 He then killed Waku-san after Shono-san left. | затем он убил ваку-сана после ухода\nшоно-сана.
+9 r811#6 [калька; калька]
+ -1 <color=ｍonologue>(Shoot, I have to calm down.\nLet's try this again!)</color> | <color=ｍonologue>(черт, мне нужно успокоиться.\nпопробую еще раз!)</color>
+ E: The killer was hiding in the room.
+ O: убийца прятался в комнате.
+ N: убийца прятался в палате.
+ W: то же, вариант #6
+ +1 Then, they killed the victim\nafter Shono-san left. | затем он убил потерпевшего\nпосле ухода шоно-сана.
+10 r813#4 [калька; калька]
+ -1 He then killed Waku-san after Shono-san left. | затем он убил ваку-сана после ухода\nшоно-сана.
+ E: After that, he used a laundry cart to carry\nthe body down to Okubo-san's truck in the garage.
+ O: после этого он использовал тележку для белья, чтобы отвезти\nтело к грузовику окубо-сана в гараже.
+ N: потом он отвёз тело в тележке для белья\nк грузовику окубо-сана в гараже.
+ W: «he used a laundry cart to carry» → не «он использовал тележку, чтобы отвезти»
+ +1 But there was only one person seen taking\na laundry cart from Waku-san's room... | но видели только одного человека, вывозящего\nтележку для белья из палаты ваку-сана...
+11 r814#4 [калька; калька]
+ -1 After that, he used a laundry cart to carry\nthe body down to Okubo-san's truck in the garage. | потом он отвёз тело в тележке для белья\nк грузовику окубо-сана в гараже.
+ E: But there was only one person seen taking\na laundry cart from Waku-san's room...
+ O: но видели только одного человека, вывозящего\nтележку для белья из комнаты ваку-сана...
+ N: но видели только одного человека, вывозящего\nтележку для белья из палаты ваку-сана...
+ W: «room» → «палата»
+ +1 ...And that's Okubo-san himself! | ...и это сам окубо-сан!
+12 r816#4 [калька; калька]
+ -1 ...And that's Okubo-san himself! | ...и это сам окубо-сан!
+ E: Are you saying he really is the culprit?
+ O: вы хотите сказать, что он действительно \n виновник?
+ N: вы хотите сказать, что преступник —\nдействительно он?
+ W: «he really is the culprit» → не «он действительно виновник»
+ +1 Huh? I, um... | а? я, эм...
+13 r816#6 [калька; калька]
+ -1 ...Was the man you're defending! | ...был тот, кого вы защищаете!
+ E: So that means he <font_kind=yakuza_italic>is</font_kind> the culprit\nafter all, right?
+ O: значит, он все-таки виновник,\nверно?
+ N: значит, преступник всё-таки он,\nверно?
+ W: то же, вариант #6
+ +1 Huh? Wait, hold on... | а? подождите, постойте...
+14 r818#4 [калька; калька]
+ -1 Huh? I, um... | а? я, эм...
+ E: The one who killed Waku-san...\nis actually our witness, Shono-san.
+ O: тот, кто убил ваку-сана...\nна самом деле наш свидетель, шоно-сан.
+ N: тот, кто убил ваку-сана...\nэто наш свидетель, шоно-сан.
+ W: «is actually» → не «на самом деле»
+ +1 Excuse me? What grounds do you\nhave for that assertion!? | простите? на каком основании вы\nделаете такое заявление!?
+15 r822#6 [калька; калька]
+ -1 My apologies. Let me start over. | прошу прощения. позвольте мне начать сначала.
+ E: The witness, Shono-san, said that\nWaku-san was sleeping in his room.
+ O: свидетель, шоно-сан, сказал, что\nваку-сан спал в своей комнате.
+ N: свидетель, шоно-сан, сказал, что\nваку-сан спал в своей палате.
+ W: «room» → «палата»
+ +1 However, it should be impossible\nfor him to testify to that. | однако он никак не мог\nэтого утверждать.
+16 r823#6 [калька; калька]
+ -1 The witness, Shono-san, said that\nWaku-san was sleeping in his room. | свидетель, шоно-сан, сказал, что\nваку-сан спал в своей палате.
+ E: However, it should be impossible\nfor him to testify to that.
+ O: однако для него должно быть невозможно\nдать такие показания.
+ N: однако он никак не мог\nэтого утверждать.
+ W: «it should be impossible for him to testify to that» → не «для него должно быть невозможно дать такие показания»
+ +1 Correct. As such, there's no way he could have known\nwhether or not it was Waku-san in the bed. | верно. а значит, он никак не мог знать,\nваку-сан ли лежал в постели.
+17 r824#6 [калька; калька]
+ -1 However, it should be impossible\nfor him to testify to that. | однако он никак не мог\nэтого утверждать.
+ E: Correct. As such, there's no way he could have known\nwhether or not it was Waku-san in the bed.
+ O: верно. таким образом, он никак не мог знать,\nбыл ли это ваку-сан в постели или нет.
+ N: верно. а значит, он никак не мог знать,\nваку-сан ли лежал в постели.
+ W: «whether or not it was» → не «был ли это ваку-сан в постели или нет»
+ +1 Shono-san testified that he saw Waku-san,\nbut that's untrue. | шоно-сан показал, что видел ваку-сана,\nно это неправда.
+18 r827#4 [смысл; смысл]
+ -1 Excuse me? | простите?
+ E: What he saw from the door was likely\nnothing more than a bulge of sheets.
+ O: то, что он увидел из-за двери, вероятно,\nбыло не более чем грудой простыней.
+ N: то, что он увидел через окно двери, вероятно,\nбыло всего лишь горкой простыней.
+ W: «from the door» — через окно в двери, а «из-за двери» значит «спрятавшись»
+ +1 He couldn't have been able to identify\nit specifically as Waku-san. | он не мог точно определить,\nчто это именно ваку-сан.
+19 r828#6 [калька; калька]
+ -1 Shono-san believes he saw someone,\nbut what he saw was not necessarily Waku-san. | шоно-сан считает, что видел кого-то,\nно это не обязательно был ваку-сан.
+ E: The sheets could have been\nruffled for all he knew.
+ O: простыни могли быть просто\nскомканы, насколько ему известно.
+ N: откуда ему знать — может, там\nпросто были скомканы простыни.
+ W: «for all he knew» → не «насколько ему известно»
+ +1 Despite that, testifying that he saw Waku-san sleeping\nis quite an exaggeration. | и всё же утверждать, что он видел спящего ваку-сана, —\nявное преувеличение.
+20 r830#4 [калька; калька]
+ -1 So, to claim as much in his testimony\nseems like quite an exaggeration, don't you think? | поэтому утверждать такое в показаниях —\nявное преувеличение, вы не находите?
+ E: But common sense would dictate otherwise, would it not?\nWho would be in the bed other than Waku-san?
+ O: но здравый смысл подсказывает обратное, не так ли?\nкто бы мог быть в постели, кроме ваку-сана?
+ N: но здравый смысл подсказывает обратное, разве нет?\nкто бы мог быть в постели, кроме ваку-сана?
+ W: «would it not?» → не «не так ли?»
+ +1 The staff nurses are trained to always enter\na room when checking in on a patient. | медсестры обучены всегда входить\nв палату при осмотре пациента.
+21 r830#6 [калька; калька]
+ -1 Despite that, testifying that he saw Waku-san sleeping\nis quite an exaggeration. | и всё же утверждать, что он видел спящего ваку-сана, —\nявное преувеличение.
+ E: How so? It would be common sense\nto suppose Waku-san is in his own bed.
+ O: как так? здравый смысл подсказывает,\nчто ваку-сан находится в своей собственной кровати.
+ N: как так? здравый смысл подсказывает,\nчто в кровати лежит сам ваку-сан.
+ W: «is in his own bed» → не «находится в своей собственной кровати»
+ +1 In our training as nurses, we always enter a room\nwhen checking in on a patient. | нас, медсестёр, учат всегда заходить\nв палату при осмотре пациента.

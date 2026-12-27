@@ -1,0 +1,353 @@
+## speech_list_judge_main_c12
+1 r465#4
+ E: He'd be a fool not to. I just sent him\nthe footage under Saori-san's name.
+ R: он был бы дураком, если бы не пришёл. я только что отправил ему\nвидео под именем саори-сан.
+2 r465#6
+ E: He'll have to, since I just sent him\nthe footage under Saori-san's name.
+ R: он должен, раз я только что отправил ему\nвидео под именем саори-сан.
+3 r466
+ E: Said we'd put it online\nif he didn't show.
+ R: мы сказали, что выложим это в сеть, \n, если он не придёт.
+4 r467#4
+ E: Heh, guess he doesn't have a choice then.\nWhere'd you tell him to go?
+ R: хех, похоже, у него нет выбора. \n. куда ты сказал ему идти?
+5 r467#6
+ E: That'll do it. Guess he doesn't have a choice then.\nSo, where in Kamurocho is he?
+ R: ну вот. похоже, у него нет выбора. \n. так, где он в камурочо?
+6 r468
+ E4: The batting center. Sugiura and Higashi\nwent ahead to keep an eye on the place.
+ E6: The batting center. Sugiura and Higashi\nwent ahead, to keep an eye on the place.
+ R: бейсбольный центр. сугиура и хигаси \n. пошли вперёд, чтобы присматривать за этим местом.
+7 r469#4
+ E: What's gotten into you, man?\nI dunno if I've ever seen you this organized.
+ R: что на тебя нашло, чувак? \n. не знаю, видел ли я тебя когда-нибудь таким организованным.
+8 r469#6
+ E: Geez, man. I dunno if I've ever\nseen you this organized.
+ R: черт, чувак. не знаю, видел ли я тебя когда-нибудь \n. таким организованным.
+9 r470#4
+ E: I can't afford to take my time with this.\nOkubo-kun's execution date is coming up fast.
+ R: я не могу позволить себе не торопиться с этим. \n. дата казни окубо-куна быстро приближается.
+10 r470#6
+ E: Okubo-kun's execution date is coming up fast.\nI can't waste any time.
+ R: дата казни окубо-куна быстро приближается. \n. я не могу терять время.
+11 r471#4
+ E: Yeah, good point.
+ R: да, верно.
+12 r471#6
+ E: Good point.
+ R: верно.
+13 r472#4
+ E: Come on.\nWe should go.
+ R: пойдем. \n. нам пора.
+14 r472#6
+ E: Come on, we should go.
+ R: пойдем, нам пора.
+15 r473#4
+ E: It's Sugiura.\nHey, what's up?
+ R: это сугиура. \n. эй, что случилось?
+16 r473#6
+ E: It's Sugiura... What's up?
+ R: это сугиура... что случилось?
+17 r474
+ E: I'm bringing the van around.\nYou see me?
+ R: я подгоняю фургон. \n. ты меня видишь?
+18 r475
+ E: Hm?
+ R: хм?
+19 r476
+ E: There he is.
+ R: вот он.
+20 r477#4
+ E: Welcome aboard.
+ R: добро пожаловать на борт.
+21 r477#6
+ E: Get in.
+ R: залезай.
+22 r478
+ E: Where's Higashi?
+ R: где хигаси?
+23 r479#4
+ E: Already inside. I haven't noticed\nanything weird out here.
+ R: уже внутри. я не заметил \n. ничего странного снаружи.
+24 r479#6
+ E: Already inside the batting center.\nEverything's been pretty calm out here.
+ R: уже внутри бейсбольного центра. \n. здесь все было довольно спокойно.
+25 r480
+ E4: Kido should be showing up any minute.
+ E6: Kido should show up any minute.
+ R: кидо должен появиться с минуты на \n минуту.
+26 r481
+ E: And what happens when he does?
+ R: и что будет, когда он появится?
+27 r482#4
+ E: We'll shove him in the van\nand drag him over to Charles.
+ R: мы затолкаем его в фургон \n. и отвезем в "шарль".
+28 r482#6
+ E: We'll shove him in the van,\nand bring him over to Charles.
+ R: мы затолкаем его в фургон \n. и привезём в "шарль".
+29 r483#4
+ E: What, Higashi's arcade?
+ R: что, игровой зал хигаси?
+30 r483#6
+ E: Charles?\nWhat, Higashi's arcade?
+ R: "шарль"? \n. что, игровой зал хигаси?
+31 r484#4
+ E: It's not like we had a lot of time\nto think about it.
+ R: у нас не было много времени, \n. чтобы подумать об этом.
+32 r484#6
+ E: Not like we had time\nto give it much thought.
+ R: не то чтобы у нас было время, \n. чтобы все обдумать.
+33 r485#4
+ E: We'll interrogate him once we get there.\nRight, Yagami-san?
+ R: мы допросим его, как только доберёмся туда. \n. верно, ягами-сан?
+34 r485#6
+ E: We'll interrogate Kido over there.\nSound good, Yagami-san?
+ R: мы допросим кидо там. \n. звучит неплохо, ягами-сан?
+35 r486
+ E: Yup. And speak of the devil.
+ R: ага. кстати, лёгок на помине.
+36 r487
+ E: Surprised he actually showed.
+ R: удивлен, что он действительно пришёл.
+37 r488#4
+ E: All right, let's move out.
+ R: ладно, выдвигаемся.
+38 r488#6
+ E: All right, show time.
+ R: ладно, время шоу.
+39 r489#4
+ E: What are you doing here!?
+ R: что вы здесь делаете!?
+40 r489#6
+ E: Wh... What are you doing here!?
+ R: чт... что вы здесь делаете!?
+41 r490#4
+ E: Not sure what you mean.\nMy agency's just a couple blocks away.
+ R: не совсем понимаю, что ты имеешь в виду. \n. мое агентство всего в паре кварталов отсюда.
+42 r490#6
+ E: What do you mean? My agency's\njust a couple blocks away.
+ R: не понимаю, о чем ты. мое агентство \n. всего в паре кварталов отсюда.
+43 r491#4
+ E: It's strange to see you here, though.\nWhat brings you out to Kamurocho?
+ R: странно видеть вас здесь. \n. что привело вас в камурочо?
+44 r491#6
+ E: It's strange to see <font_kind=yakuza_italic>you</font_kind> here, Kido-san.\nWhat brings you out to Kamurocho?
+ R: странно видеть вас здесь, кидо-сан. \n. что привело вас в камурочо?
+45 r492#4
+ E: Er, well, I...
+ R: э-э, ну, я...
+46 r492#6
+ E: Er, well...
+ R: э-э, ну...
+47 r493#4
+ E: Maybe meeting a seductive journalist?
+ R: может, встреча с соблазнительной журналисткой?
+48 r493#6
+ E: Let me take a guess.\nMaybe meeting a seductive journalist?
+ R: дай угадаю. \n. может, встреча с соблазнительной журналисткой?
+49 r494
+ E: I understand now. You're the ones behind all this.\nWhat'll you do with that video?
+ R: теперь я понял. это вы стоите за всем этим. \n. что вы будете делать с этим видео?
+50 r495#4
+ E: Nothing...\nIf you give us what we want.
+ R: ничего... \n. если вы дадите нам то, что мы хотим.
+51 r495#6
+ E: Nothing, if you give us what we want.
+ R: ничего, если вы дадите нам то, \n что мы хотим.
+52 r496#4
+ E: What is it? Money?
+ R: что это? деньги?
+53 r496#6
+ E: What, money?
+ R: что, деньги?
+54 r497
+ E: No, we're after something else entirely.
+ R: нет, мы ищем совсем другое.
+55 r498#4
+ E: What are you going to do to me?
+ R: что вы собираетесь со мной делать?
+56 r498#6
+ E: ...What are you going to do to me?
+ R: ...что вы собираетесь со мной делать?
+57 r499#4
+ E: We're just taking you\nfor a little trip.
+ R: мы просто берем тебя \n. в небольшое путешествие.
+58 r499#6
+ E: Not much.\nJust taking you on a trip.
+ R: не особо много. \n. просто берём тебя в поездку.
+59 r500#4
+ E: No. No, I'm afraid you're not.
+ R: нет. нет, боюсь, что нет.
+60 r500#6
+ E: No. I'm afraid you're not.
+ R: нет. боюсь, что нет.
+61 r501#4
+ E: Hm?
+ R: хм?
+62 r501#6
+ E: Oh?
+ R: а?
+63 r502
+ E4: You forget I'm a powerful man.
+ E6: You forget, I'm a powerful man.
+ R: вы забыли, что я влиятельный человек.
+64 r503
+ E: Hmph. Who are these assholes?
+ R: хм. кто эти мудаки?
+65 r504#4
+ E: Health Ministry thugs,\nif I had to guess.
+ R: головорезы из министерства здравоохранения, \n. если мне нужно угадывать.
+66 r504#6
+ E: A mob of Health Ministry thugs,\nif I had to guess.
+ R: толпа головорезов из министерства здравоохранения, \n. если мне нужно угадывать.
+67 r505#4
+ E: Ugh. Do they have 'em all\nover the city or something...?
+ R: тьфу. они что, по всему \n. городу что ли...?
+68 r505#6
+ E: The Ministry been tapping\ninto the city gutters?
+ R: министерство пронюхало \n. о городских стоках?
+69 r506
+ E: Delete that video, Yagami!
+ R: удали это видео, ягами!
+70 r507#4
+ E: Stay back!\nDon't come any closer!
+ R: назад! \n. не подходите ближе!
+71 r507#6
+ E: S-Stay back! Get away!
+ R: н-назад! прочь!
+72 r508
+ E: Look where all that power got you.
+ R: посмотри, к чему тебя привела вся \n эта власть.
+73 r509#4
+ E: Nobody's running to help now.\nNot the ADDC, not the Ministry of Health...
+ R: никто не бежит на помощь. \n. ни ацдз, ни министерство здравоохранения...
+74 r509#6
+ E: You're beyond the reach of the ADDC\nand the Ministry of Health...
+ R: ты вне досягаемости ацдз \n. и министерства здравоохранения...
+75 r510
+ E4: I've been waiting a long time for this moment.
+ E6: I've been waiting a long time for this.
+ R: я долго ждал этого момента.
+76 r511#4
+ E: If you kill me... think what will happen to AD-9!\nTheir research will come to a screeching halt!
+ R: если вы убьете меня... подумайте, что будет с ад-9! \n. их исследования зайдут в тупик!
+77 r511#6
+ E: If you kill me... think what will happen to AD-9!\nThe research will grind to a stop!
+ R: если вы убьете меня... подумайте, что будет с ад-9! \n. исследования остановятся!
+78 r513#4
+ E: Don't worry.\nNobody's killing anybody.
+ R: не волнуйся. \n. никто никого не убивает.
+79 r513#6
+ E: Lucky for you, nobody's dying today.
+ R: к счастью для тебя, сегодня никто \n не умрет.
+80 r514#4
+ E: But I suggest you learn a little humility.\nI never said I wouldn't hurt you.
+ R: но я предлагаю тебе научиться смирению. \n. я не говорил, что не причиню тебе боль.
+81 r514#6
+ E: But still... I suggest you learn a little humility.\nI never said I wouldn't hurt you.
+ R: но все же... я предлагаю тебе научиться смирению. \n. я не говорил, что не причиню тебе боль.
+82 r516
+ E: C'mon, we're outta here.
+ R: пойдем, мы уходим отсюда.
+83 r517
+ E4: Man, it's been a while since\nI did something like this.
+ E6: Man, it's been a while since\nI've done this stuff.
+ R: чувак, давно я не занимался \n. чем-то подобным.
+84 r518#4
+ E: Feels good gettin' back\nin the groove, y'know?
+ R: приятно вернуться \n. в колею, знаешь ли.
+85 r518#6
+ E: Feels good gettin' back in the groove.
+ R: приятно вернуться в колею.
+86 r519#4
+ E: You always did have a habit\nof strippin' 'em down.
+ R: у тебя всегда была привычка \n. раздевать их догола.
+87 r519#6
+ E: Strippin' em down was always\na nice personal touch.
+ R: раздевать их догола всегда \n. было твоей фишкой.
+88 r520#4
+ E: Well yeah. Everyone's the same\nunderneath all this bullshit.
+ R: ну да. все одинаковы \n. под всем этим дерьмом.
+89 r520#6
+ E: Well yeah. Everyone's the same\nunderneath all the bullshit.
+ R: ну да. все одинаковы \n. под всей этой чушью.
+90 r521#4
+ E: Scientist, doctor, whatever.
+ R: ученый, доктор, без разницы.
+91 r521#6
+ E: Whether you're a scientist\nor some fancy director.
+ R: будь ты учёным \n. или каким-нибудь модным директором.
+92 r522#4
+ E: Listen here. It's not too late for you.\nBut if you don't release me...
+ R: послушай. для тебя ещё не поздно. \n. но если ты меня не отпустишь...
+93 r522#6
+ E: Listen, it's not too late for you.\nBut if you don't release me...
+ R: послушай, для тебя ещё не поздно. \n. но если ты меня не отпустишь...
+94 r523#4
+ E: You'll have your assassin hunt us down?
+ R: ты натравишь на нас своего убийцу?
+95 r523#6
+ E: You'll have your assassin\nhunt us down?
+ R: ты натравишь на нас \n. своего убийцу?
+96 r524#4
+ E: I'll take extensive legal\naction against you.
+ R: я подам на тебя \n. серьёзный иск.
+97 r524#6
+ E: No, moron...\nI'll take legal action!
+ R: нет, идиот... \n. я подам в суд!
+98 r525#4
+ E: Hmm, who knows what'd happen if you did that?\nI might accidentally let that video loose to the press.
+ R: хм, кто знает, что случилось бы, если бы ты это сделал? \n. я мог бы случайно слить это видео прессе.
+99 r525#6
+ E: I wouldn't if I were you. Otherwise, I might\naccidentally release that video to the press.
+ R: я бы не стал на твоем месте. иначе я могу \n. случайно слить это видео прессе.
+100 r526
+ E: What!?
+ R: что!?
+101 r527#4
+ E: If that doesn't sound good to you... start talking.\nYou're gonna tell us everything you know about AD-9.
+ R: если тебе это не нравится... начинай говорить. \n. ты расскажешь нам всё, что знаешь об ад-9.
+102 r527#6
+ E: If you don't want that... start talking AD-9.\nYou're gonna tell us everything you know.
+ R: если не хочешь этого... начинай говорить про ад-9. \n. ты расскажешь нам всё, что знаешь.
+103 r529
+ E: Why me? What do you people want!?
+ R: почему я? что вам нужно!?
+104 r530
+ E: This is gonna be a while.
+ R: это надолго.
+105 r531
+ E4: Guess we can take turns headin'\nout to grab food.
+ E6: Guess we can take turns\nheadin' out to grab food.
+ R: думаю, мы можем по очереди \n. выходить за едой.
+106 r532
+ E: I'm ready when you are, man.
+ R: я готов, когда ты будешь готов, \n чувак.
+107 r533
+ E: Or you wanna rough him up\nsome more first?
+ R: или ты хочешь сначала \n. ещё помучить его?
+108 r534
+ E4: Hey, remind me what we're\ntrying to get outta him.
+ E6: Hey, remind me what\nwe're trying to get outta him.
+ R: эй, напомни мне, что мы \n. пытаемся из него вытащить.
+109 r535#4
+ E: Where we can get proof\nof the AD-9 experiments.
+ R: где мы можем получить доказательства \n. экспериментов ад-9.
+110 r535#6
+ E: Where we can get proof of\nAD-9's human experiments.
+ R: где мы можем получить доказательства \n. экспериментов над людьми ад-9.
+111 r536#4
+ E: Whether or not we actually get\nthat proof depends on us.
+ R: получим ли мы на самом деле \n. это доказательство, зависит от нас.
+112 r536#6
+ E: After that, it's up to us to get it.
+ R: а после этого, уже от нас \n зависит, как его получить.
+113 r537
+ E: Who were those guys\nat the batting center?
+ R: кто были те парни \n. в бейсбольном центре?
+114 r538#4
+ E: Well, I— er...
+ R: ну, я— э-э...
+115 r538#6
+ E: Well, er...
+ R: ну, э-э...

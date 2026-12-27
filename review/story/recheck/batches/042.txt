@@ -1,0 +1,146 @@
+## speech_list_judge_main_c03
+1 r488#4 [калька; калька]
+ -1 Tak was at a friend's house\nwhen it happened. | так был в гостях у друга,\nкогда это случилось.
+ E: He was there to avoid them,\npissed about the hours they were working.
+ O: он был там, чтобы избежать их,\nзлясь на то, сколько они работают.
+ N: он ушёл туда, чтобы не видеться с ними:\nзлился, что они столько работают.
+ W: «he was there to avoid them» → не «чтобы избежать их»
+ +1 But maybe if he'd been home...\nMaybe he could've done something. Anything. | но, может быть, если бы он был дома...\nможет быть, он мог бы что-то сделать. что угодно.
+2 r491#4 [калька; калька]
+ -1 Maybe his parents would still be alive. | может быть, его родители были бы\nеще живы.
+ E: So this guy who killed the family...\nThey ever catch him?
+ O: так этот парень, который убил семью...\nего поймали?
+ N: а того, кто убил его родителей...\nего поймали?
+ W: «this guy who killed the family» → не «этот парень, который убил семью»
+ +1 He hung himself at the scene of the crime.\n"Tragic" doesn't even begin to describe it. | он повесился на месте преступления.\n"трагедия" — это ещё мягко сказано.
+3 r491#6 [смысл; смысл]
+ -1 Maybe they'd still be alive. | может быть, они были бы еще\nживы.
+ E: So this guy kills the Yagamis, and then what?\nThey caught him?
+ O: так этот парень убил ягами, и что потом?\nего поймали?
+ N: так этот парень убил родителей ягами, и что потом?\nего поймали?
+ W: «the Yagamis» — семья ягами, а не сам ягами
+ +1 Hung himself at the scene of the crime.\n"Tragic" hardly describes it. | он повесился на месте преступления.\n"трагедия" — это слабо сказано.
+4 r492#4 [калька; калька]
+ -1 So this guy who killed the family...\nThey ever catch him? | а того, кто убил его родителей...\nего поймали?
+ E: He hung himself at the scene of the crime.\n"Tragic" doesn't even begin to describe it.
+ O: он повесился на месте преступления.\n"трагедия" - это даже не начало описания.
+ N: он повесился на месте преступления.\n"трагедия" — это ещё мягко сказано.
+ W: «doesn't even begin to describe it» → не «это даже не начало описания»; тире
+ +1 Tak ended up comin' to Kamurocho right after that.\nDidn't want any help from his relatives, neither. | так приехал в камурочо сразу после этого.\nи помощи от родственников принимать не захотел.
+5 r494#4 [грамматика; ты/вы, род, склонение]
+ -1 He hung himself at the scene of the crime.\n"Tragic" doesn't even begin to describe it. | он повесился на месте преступления.\n"трагедия" — это ещё мягко сказано.
+ E: Tak ended up comin' to Kamurocho right after that.\nDidn't want any help from his relatives, neither.
+ O: так приехал в камурочо сразу после этого.\nне хотел помощи от родственников тоже.
+ N: так приехал в камурочо сразу после этого.\nи помощи от родственников принимать не захотел.
+ W: «не хотел помощи от родственников тоже» — неверный порядок
+ +1 So, he lied about his age\nand snagged a job at Tender. | он соврал о своем возрасте\nи устроился на работу в тендер.
+6 r495#4 [калька; калька]
+ -1 Tak ended up comin' to Kamurocho right after that.\nDidn't want any help from his relatives, neither. | так приехал в камурочо сразу после этого.\nи помощи от родственников принимать не захотел.
+ E: So, he lied about his age\nand snagged a job at Tender.
+ O: итак, он солгал о своем возрасте\nи устроился на работу в тендер.
+ N: он соврал о своем возрасте\nи устроился на работу в тендер.
+ W: «so,» → не «итак,»
+ +1 Got it.\nSo that's when he met you, huh? | понятно.\nтак вот тогда вы и познакомились?
+7 r506#6 [калька; калька]
+ -1 Then one day, I dunno why...\nMatsugane-san took a shine to him. | а потом в один прекрасный день, без понятия почему...\nмацугане-сан к нему привязался.
+ E: And Tak gradually started\nactually listening to the old man.
+ O: и так постепенно начал\nдействительно прислушиваться к старику.
+ N: и так постепенно начал\nпо-настоящему прислушиваться к старику.
+ W: «actually listening» → не «действительно прислушиваться»
+ +1 He was different. Guys like us got the yakuza\nlife in our blood, but not him. | он был другим. у таких парней, как мы, жизнь якудза\nв крови, но не у него.
+8 r508#4 [калька; калька]
+ -1 This weird father-son thing just kinda happened.\nTak wouldn't listen to anyone else. | и у них как-то сами собой сложились\nтакие странные отношения отца и сына. так никого, кроме него, не слушал.
+ E: For me n' you, becoming yakuza was our only choice.\nBut for him? It was different.
+ O: для меня и тебя стать якудза было единственным выбором.\nно для него? всё было иначе.
+ N: для нас с тобой стать якудза было единственным выходом.\nно для него? всё было иначе.
+ W: «for me n' you» → не «для меня и тебя»; «choice» → «выход»
+ +1 And if I had to guess, the boss could see that,\nand that's why he took him in. | думаю, босс это видел\nи поэтому взял его к себе.
+9 r509#4 [калька; калька]
+ -1 For me n' you, becoming yakuza was our only choice.\nBut for him? It was different. | для нас с тобой стать якудза было единственным выходом.\nно для него? всё было иначе.
+ E: And if I had to guess, the boss could see that,\nand that's why he took him in.
+ O: и если бы мне пришлось гадать, босс это видел,\nи поэтому он его взял к себе.
+ N: думаю, босс это видел\nи поэтому взял его к себе.
+ W: «if I had to guess» → не «если бы мне пришлось гадать»
+ +1 Tak didn't let him down, though.\nEnded up passing the bar exam not long after. | так его не подвел.\nсдал экзамен на адвоката вскоре после этого.
+10 r509#6 [калька; калька]
+ -1 He was different. Guys like us got the yakuza\nlife in our blood, but not him. | он был другим. у таких парней, как мы, жизнь якудза\nв крови, но не у него.
+ E: If I had to guess, that's probably why\nthe boss decided to take him in.
+ O: если бы мне пришлось гадать, наверное, поэтому\nбосс решил взять его к себе.
+ N: думаю, поэтому\nбосс и решил взять его к себе.
+ W: то же, вариант #6
+ +1 Tak didn't let him down, though.\nPassed the bar exam not long after. | так его не подвел.\nсдал экзамен на адвоката вскоре после этого.
+11 r516#6 [грамматика; ты/вы, род, склонение]
+ -1 I dunno. What do you and Matsugane-san\nstill see in him? | не знаю. что вы с мацугане-саном\nвсё ещё в нём видите?
+ E: Well, I mean... What do <font_kind=yakuza_italic>you</font_kind> see in a guy who\ngot kicked out for letting his safe get robbed?
+ O: ну, то есть... что вы видите в парне, которого\nвыгнали за то, что у него ограбили сейф?
+ N: ну, то есть... а что ты видишь в парне, которого\nвыгнали за то, что у него ограбили сейф?
+ W: хигаси обращается к кайто на «ты»
+ +1 Just another day in Kamurocho. | просто очередной день в камурочо.
+12 r519#4 [грамматика; ты/вы, род, склонение]
+ -1 Kamurocho chews up guys like us. | камурочо перемалывает таких парней, как мы.
+ E: And when it spits you out,\nyou're right back on the street.
+ O: а когда оно тебя выплёвывает,\nты снова оказываешься на улице.
+ N: а когда он тебя выплёвывает,\nты снова оказываешься на улице.
+ W: камурочо — город, мужской род
+ +1 But me and him, we grew up here.\nWe don't have another home. | но мы с ним выросли здесь.\nу нас нет другого дома.
+13 r521#4 [калька; калька]
+ -1 But me and him, we grew up here.\nWe don't have another home. | но мы с ним выросли здесь.\nу нас нет другого дома.
+ E: So even if it means butting heads with Captain Hamura...\nWe're gonna see this shit through.
+ O: так что, даже если это означает столкновение с капитаном хамурой...\nмы доведем это дело до конца.
+ N: так что, даже если придётся пойти против капитана хамуры...\nмы доведём это дело до конца.
+ W: «even if it means butting heads with» → не «даже если это означает столкновение с»
+ +1 Aniki... | аники...
+14 r521#6 [калька; калька]
+ -1 But me and him... We grew up here.\nGot nowhere else to go. | но мы с ним... мы выросли здесь.\nнам больше некуда идти.
+ E: So no matter how much we gotta butt heads with Hamura...\nwe're gonna do this our way.
+ O: так что, неважно, сколько нам придется спорить с хамурой...\nмы сделаем это по-своему.
+ N: так что, сколько бы нам ни пришлось бодаться с хамурой...\nмы сделаем всё по-своему.
+ W: «no matter how much» → не «неважно, сколько»
+ +1 Aniki. | аники.
+15 r523#6 [калька; калька]
+ -1 Aniki. | аники.
+ E: As it stands now...\nCaptain Hamura's word is absolute.
+ O: в данный момент...\nслово капитана хамуры — закон.
+ N: пока что...\nслово капитана хамуры — закон.
+ W: «as it stands now» → не «в данный момент»
+ +1 But if he ever told me to off you... | но если он когда-нибудь прикажет мне\nубрать тебя...
+16 r526#4 [калька; калька]
+ -1 But if he ever gave the order\nto off you... | но если он когда-нибудь прикажет\nубрать тебя...
+ E: I might have to think twice about it.
+ O: мне, возможно, придется дважды подумать об \n этом.
+ N: мне, пожалуй, пришлось бы\nкрепко подумать.
+ W: «think twice» → не «дважды подумать об этом»
+ +1 I think I can live with that. | что ж, меня это устраивает.
+17 r526#6 [калька; калька]
+ -1 But if he ever told me to off you... | но если он когда-нибудь прикажет мне\nубрать тебя...
+ E: Maybe I'd have to think twice.
+ O: возможно, мне придется дважды подумать.
+ N: пожалуй, мне пришлось бы крепко подумать.
+ W: то же, вариант #6
+ +1 Glad to hear.\nI'll take it. | рад слышать.\nменя устраивает.
+18 r527#4 [калька; калька]
+ -1 I might have to think twice about it. | мне, пожалуй, пришлось бы\nкрепко подумать.
+ E: I think I can live with that.
+ O: думаю, я с этим могу жить.
+ N: что ж, меня это устраивает.
+ W: «I can live with that» → не «я с этим могу жить»
+19 r527#6 [смысл; смысл]
+ -1 Maybe I'd have to think twice. | пожалуй, мне пришлось бы крепко подумать.
+ E: Glad to hear.\nI'll take it.
+ O: рад слышать.\nя это учту.
+ N: рад слышать.\nменя устраивает.
+ W: «I'll take it» — «меня устраивает», а не «я это учту»
+## speech_list_judge_main_c04
+20 r0#4 [смысл; смысл]
+ E: One dead, one wounded in the Tojo Clan's\nMatsugane office shooting...
+ O: один погибший, один раненый в результате стрельбы\nв офисе клана мацугане тодзё...
+ N: один погибший, один раненый в результате стрельбы\nв офисе семьи мацугане клана тодзё...
+ W: «the Tojo Clan's Matsugane office» — офис семьи мацугане в клане тодзё, а не «клана мацугане тодзё»
+ +1 Dead guy's name was Kurimoto.\nBeen in the family for years. | имя погибшего — куримото.\nмного лет был в семье.
+21 r4#4 [калька; калька]
+ -1 Doubt it. He didn't make a habit\nof standing out. | сомневаюсь. он не имел привычки\nвыделяться.
+ E: At least they got the killer.\nApparently he says he's just an office worker.
+ O: по крайней мере, они поймали убийцу.\nпохоже, он говорит, что он просто офисный работник.
+ N: по крайней мере, они поймали убийцу.\nтот, похоже, утверждает, что он простой офисный работник.
+ W: «apparently he says he's» → не «похоже, он говорит, что он»
+ +1 Bullshit. Guy's a Kyorei assassin,\nno doubt. | чушь собачья. парень — убийца из кёрей,\nбез сомнения.

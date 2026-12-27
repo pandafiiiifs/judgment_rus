@@ -1,0 +1,300 @@
+## speech_list_judge_main_c09
+1 r23#4
+ E: Well, that expert I found...\nIt's Hattori-san, that journalist you kinda hate.
+ R: ну, тот эксперт, которого я нашел...\nэто хаттори-сан, тот журналист, которого ты вроде как ненавидишь.
+2 r23#6
+ E: That expert I found...\nIt's Hattori-san, the journalist.
+ R: тот эксперт, которого я нашел...\nэто хаттори-сан, журналист.
+3 r24
+ E: What?
+ R: что?
+4 r25#4
+ E: Please, he's written a lot of articles on AD-9\nand has interviewed all the top medical researchers.
+ R: пожалуйста, он написал много статей об ad-9\nи взял интервью у всех ведущих медицинских исследователей.
+5 r25#6
+ E: Hattori-san's written a lot of articles on AD-9, and\nhe's interviewed all the top medicinal researchers.
+ R: хаттори-сан написал много статей об ad-9 и\nвзял интервью у всех ведущих медицинских исследователей.
+6 r26#4
+ E: That guy? Seriously?\nThis has gotta be some kind of joke.
+ R: этот парень? серьезно?\nэто должно быть какая-то шутка.
+7 r26#6
+ E: That guy? Seriously?\nYou gotta be kidding.
+ R: этот парень? серьезно?\nты, должно быть, шутишь.
+8 r27#4
+ E: He said he'd tell us what we want to know\nif you asked him nicely...
+ R: он сказал, что расскажет нам все, что мы хотим знать,\nесли ты вежливо его попросишь...
+9 r27#6
+ E: He said he'd tell us what we want to know\nif you asked him <font_kind=yakuza_italic>really</font_kind> nicely...
+ R: он сказал, что расскажет нам все, что мы хотим знать,\nесли ты очень вежливо его попросишь...
+10 r28#4
+ E: Yeah, you know what? Let's drop it.\nI don't care about the paper.
+ R: да, знаешь что? давай бросим это.\nмне все равно на эту статью.
+11 r28#6
+ E: Nope. You know, I think we'll be fine without.\nI don't care about the paper.
+ R: нет. знаешь, я думаю, мы справимся и без этого.\nмне все равно на эту статью.
+12 r29
+ E: Yagami-san!
+ R: ягами-сан!
+13 r30
+ E: ...What?
+ R: ...что?
+14 r31
+ E: That research could contain vital information\nfor this case we're building.
+ R: это исследование может содержать жизненно важную информацию\nдля дела, которое мы ведем.
+15 r32
+ E: This isn't an opportunity\nwe can afford to miss.
+ R: это возможность,\nкоторую мы не можем упустить.
+16 r33#4
+ E: But if we ask him for help now,\nhe's gonna want something in return later...
+ R: но если мы попросим его о помощи сейчас,\nон захочет что-то взамен позже...
+17 r33#6
+ E: Yeah, but when you\nask the devil for a favor...
+ R: да, но когда ты\nпросишь дьявола об услуге...
+18 r34
+ E: Hattori-san's waiting for you at Kyushu No. 1 Star.\nApparently he's doing a story on them.
+ R: хаттори-сан ждет тебя в "звезде кюсю н.1".\nпохоже, он делает о них репортаж.
+19 r35#4
+ E: Come on, Yagami-san.\nGet going.
+ R: давай, ягами-сан.\nиди.
+20 r35#6
+ E: Sound good?\nPlease, we need this.
+ R: договорились?\nпожалуйста, нам это нужно.
+21 r36
+ E: ...Hattori-san.
+ R: ...хаттори-сан.
+22 r37#4
+ E: Hm? Oh, I didn't notice\nyou there, Yagami-san.
+ R: хм? о, я не заметил\nтебя здесь, ягами-сан.
+23 r37#6
+ E: Hm? Oh, I didn't notice you\nthere, Yagami-san.
+ R: хм? о, я не заметил тебя\nздесь, ягами-сан.
+24 r38
+ E: Don't tell me you're using a phone camera\nto take pictures for your article.
+ R: не говори мне, что ты используешь камеру телефона,\nчтобы делать снимки для своей статьи.
+25 r39#4
+ E: The resolution on these things is plenty high\nnowadays. You have a problem?
+ R: разрешение на этих штуках сейчас достаточно высокое.\nу тебя есть проблема?
+26 r39#6
+ E: Yes. The resolution on these things is plenty high nowadays.\nThat a problem?
+ R: да. разрешение на этих штуках сейчас достаточно высокое.\nэто проблема?
+27 r40
+ E: Not really, no.
+ R: не совсем, нет.
+28 r41#4
+ E: Just didn't know sensationalist\nfood columns were a thing.
+ R: просто не знал, что сенсационные\nкулинарные колонки - это вещь.
+29 r41#6
+ E: Turning into a gourmet reporter\nor something?
+ R: превращаешься в ресторанного критика\nили что-то в этом роде?
+30 r42
+ E: I only report on things that interest me.\nThat's my professional philosophy.
+ R: я пишу только о том, что мне интересно.\nэто моя профессиональная философия.
+31 r43
+ E: Well is it gonna take a while?\nI'm here to talk.
+ R: ну, это займет много времени?\nя здесь, чтобы поговорить.
+32 r44#4
+ E: Don't worry,\nI'll be done soon.
+ R: не волнуйся,\nя скоро закончу.
+33 r44#6
+ E: I'll be done in a sec.
+ R: я закончу через секунду.
+34 r45#4
+ E: Do I seriously have to go alone for this?
+ R: мне серьезно придется идти одному?
+35 r45#6
+ E: Hattori-san's bad enough,\nbut I have deal with him alone?
+ R: хаттори-сан и так ужасен,\nа мне еще и иметь с ним дело одному?
+36 r46#4
+ E: Yes. Hattori-san is making\ntime especially for you.
+ R: да. хаттори-сан выделяет\nвремя специально для тебя.
+37 r46#6
+ E: Yes, he's making time\nespecially for you, Yagami-san.
+ R: да, он выделяет время\nспециально для тебя, ягами-сан.
+38 r47#4
+ E: There's no reason for me to come along.
+ R: нет причин, чтобы я шел с \n тобой.
+39 r47#6
+ E: There's no reason for me\nto come along.
+ R: мне незачем\nс тобой идти.
+40 r48#4
+ E: Just imagine you're going for a nice bowl of ramen.\nYou'll be done before you know it.
+ R: представь, что ты идешь за вкусной порцией рамэна.\nмигом обернешься.
+41 r48#6
+ E: If it helps, just imagine you're going to this\nKyushu No. 1 Star for a bowl of ramen? Yeah?
+ R: если это поможет, представь, что ты идешь в этот\n"кюсю н.1 стар" за порцией рамэна? ну?
+42 r49#4
+ E: All right, I'm done.\nThanks for stopping by, Yagami-san.
+ R: ладно, я закончил.\nспасибо, что заглянул, ягами-сан.
+43 r49#6
+ E: All right, I'm done.\nThanks for coming by.
+ R: ладно, я закончил.\nспасибо, что пришел.
+44 r50
+ E4: Kinda strange sharing a bowl\nof ramen with you.
+ E6: Kinda strange, sharing a bowl\nof ramen with you.
+ R: как-то странно делить миску\nрамэна с тобой.
+45 r51
+ E: I thought the day would never come.
+ R: я думал, этот день никогда не \n настанет.
+46 r52#4
+ E: Can you not?
+ R: можно этого не делать?
+47 r52#6
+ E: Can we skip this part?
+ R: может, пропустим эту часть?
+48 r53#4
+ E: Heh. Relax, Yagami-san.
+ R: хех. расслабься, ягами-сан.
+49 r53#6
+ E: Heh. You can relax, Yagami-san.
+ R: хех. можешь расслабиться, ягами-сан.
+50 r54#4
+ E: Are you still working for Kajihira?
+ R: ты всё ещё работаешь на кадзихиру?
+51 r54#6
+ E: So? You still working for Chairman Kajihira?
+ R: так что? ты всё ещё работаешь \n на председателя кадзихиру?
+52 r55
+ E: I'm not sure I'd go that far.
+ R: не уверен, что зашел бы так \n далеко.
+53 r56#4
+ E: He just calls me in for favors every now and again.
+ R: он просто просит меня об услугах \n время от времени.
+54 r56#6
+ E: He just calls me in for favors\nevery now and again.
+ R: он просто просит меня об услугах\nвремя от времени.
+55 r57#4
+ E: Helps to be on good terms with the guy.\nFor my job, you know?
+ R: полезно быть в хороших отношениях с этим парнем.\nдля моей работы, понимаешь?
+56 r57#6
+ E: Helps to be on good terms with the guy.\nGoes hand-in-hand with the job.
+ R: полезно быть в хороших отношениях с этим парнем.\nэто часть моей работы.
+57 r58
+ E: Uh-huh...
+ R: ага...
+58 r59#4
+ E: It'd be nice to be close with you too, Yagami-san.
+ R: было бы неплохо сблизиться и с \n тобой, ягами-сан.
+59 r59#6
+ E: It'd be nice to be close\nwith you too, Yagami-san.
+ R: было бы неплохо сблизиться\nи с тобой, ягами-сан.
+60 r60#4
+ E: I heard you were the one who discovered\nShintani-sensei's corpse, after all.
+ R: я слышал, что это ты обнаружил\nтело синтани-сенсея, в конце концов.
+61 r60#6
+ E: After all... I heard about Shintani-sensei's death.\nHow you were the one who found him.
+ R: в конце концов... я слышал о смерти синтани-сенсея.\nо том, что это ты его нашел.
+62 r61#4
+ E: I'm here to talk AD-9.
+ R: я здесь, чтобы поговорить об ad-9.
+63 r61#6
+ E: I thought you called me here\nto talk about AD-9.
+ R: я думал, ты позвал меня сюда,\nчтобы поговорить об ad-9.
+64 r62#4
+ E: If that's not what this is about,\nI'm not sticking around.
+ R: если это не об этом,\nя не останусь.
+65 r62#6
+ E: If not, I've got places to be.
+ R: если нет, мне нужно идти.
+66 r63#4
+ E: All right, all right.\nBut you'll owe me for this.
+ R: ладно, ладно.\nно ты будешь мне должен за это.
+67 r63#6
+ E: Fine, I get it.\nBut... you'll owe me for this.
+ R: хорошо, я понял.\nно... ты будешь мне должен за это.
+68 r64
+ E: <color=ｍonologue>(Ugh. This is why I didn't\nwant to talk to him.)</color>
+ R: <color=ｍonologue>(уф. вот почему я не\nхотел с ним разговаривать.)</color>
+69 r65#4
+ E: Generally, drug development starts with the discovery\nof a compound that can treat a given disease.
+ R: как правило, разработка лекарств начинается с открытия\nсоединения, которое может лечить данное заболевание.
+70 r65#6
+ E: Generally, when they develop new drugs, it's based on\nthe discovery of a compound that can treat a disease.
+ R: как правило, при разработке новых лекарств они основываются на\nоткрытии соединения, способного лечить заболевание.
+71 r66#4
+ E: That compound becomes the candidate for a drug.
+ R: это соединение становится кандидатом на лекарство.
+72 r66#6
+ E: That compound becomes the\ncandidate for a drug.
+ R: это соединение становится\nкандидатом на лекарство.
+73 r67#4
+ E: Mmhm.
+ R: ммм.
+74 r67#6
+ E: Uh-huh.
+ R: ага.
+75 r68
+ E: They then test its effects on animals,\nafter which the drug heads to clinical trials.
+ R: затем они проверяют его действие на животных,\nпосле чего препарат направляется на клинические испытания.
+76 r69#4
+ E: Which is a nicer way of saying\nhuman experimentation, by the way.
+ R: что, кстати, является более приятным способом сказать\n"эксперименты на людях".
+77 r69#6
+ E: "Clinical trials" being their diplomatic name\nfor human experimentation, of course.
+ R: "клинические испытания" - это их дипломатичное название\nдля экспериментов на людях, конечно.
+78 r70
+ E: As for the process...
+ R: что касается процесса...
+79 r71#4
+ E: It can take years, sometimes even longer,\nto ensure a drug is truly safe for public consumption.
+ R: это может занять годы, иногда даже больше,\nчтобы убедиться, что препарат действительно безопасен для общественного потребления.
+80 r71#6
+ E: Well, making a drug truly safe for public consumption\ntakes a lot of time. Years, or even longer.
+ R: что ж, чтобы сделать препарат действительно безопасным для общественного потребления,\nтребуется много времени. годы, а то и больше.
+81 r72#4
+ E: Yeah, yeah.\nIt's tough, I get it.
+ R: да, да.\nэто сложно, я понимаю.
+82 r72#6
+ E: Sure, it's tough, I get it.
+ R: конечно, это сложно, я понимаю.
+83 r73#4
+ E: Before now, Alzheimer's drugs have only\nbeen able to slow the progress of the disease.
+ R: до сих пор лекарства от болезни альцгеймера могли лишь\nзамедлить прогрессирование заболевания.
+84 r73#6
+ E: Before now, we've had some drugs for Alzheimer's,\nbut they've only ever slowed the disease down.
+ R: до сих пор у нас были лекарства от болезни альцгеймера,\nно они лишь замедляли развитие болезни.
+85 r74#4
+ E: None can cure it completely.
+ R: ни одно из них не может \n полностью вылечить.
+86 r74#6
+ E: None of them have been able to\ncure it completely.
+ R: ни одно из них не могло\nполностью вылечить.
+87 r75#4
+ E: But Director Kido's AD-9 proved remarkably\neffective at doing just that when tested on mice.
+ R: но ad-9 директора кидо оказался удивительно\nэффективным в этом, когда его испытали на мышах.
+88 r75#6
+ E: But then Director Kido's AD-9 turned up.\nAnd it's worked perfectly in tests on mice, at least.
+ R: но тут появился ad-9 директора кидо.\nи он отлично сработал в тестах на мышах, по крайней мере.
+89 r76
+ E4: If it can work on humans as well...\nMaybe we can finally kiss Alzheimer's goodbye.
+ E6: If it can work on humans as well...\nmaybe we can finally kiss Alzheimer's goodbye.
+ R: если он сможет работать и на людях...\nможет быть, мы наконец-то сможем попрощаться с болезнью альцгеймера.
+90 r77#4
+ E: At least, that's what the paper\nthey published a year ago claimed.
+ R: по крайней мере, так утверждалось в статье,\nкоторую они опубликовали год назад.
+91 r77#6
+ E: That was the thesis of the paper, anyway...\nThe one you found, published a year ago.
+ R: по крайней мере, это был тезис статьи...\nтой, которую ты нашел, опубликованной год назад.
+92 r78#4
+ E: Interesting.
+ R: интересно.
+93 r78#6
+ E: I see.
+ R: понятно.
+94 r79#4
+ E: Yagami-san!
+ R: ягами-сан!
+95 r79#6
+ E: Yagami-san.
+ R: ягами-сан.
+96 r80
+ E: In this country, one in four people\nover the age of eighty is affected by dementia.
+ R: в этой стране каждый четвертый человек\nстарше восьмидесяти лет страдает деменцией.
+97 r81
+ E: Hm?
+ R: хм?
+98 r82#4
+ E: That means for a couple in their fifties,\nthere's a good chance that one of their parents has it.
+ R: это означает, что для пары пятидесятилетних\nесть большая вероятность, что один из их родителей страдает этим заболеванием.
+99 r82#6
+ E: By those numbers, for an average couple in their fifties,\nthere's a good chance that one of their parents has it.
+ R: судя по этим цифрам, для среднестатистической пары пятидесятилетних\nесть большая вероятность, что один из их родителей страдает этим заболеванием.

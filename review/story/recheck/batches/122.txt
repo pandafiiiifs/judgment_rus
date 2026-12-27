@@ -1,0 +1,176 @@
+## speech_list_judge_main_c09
+1 r578#4 [калька; калька]
+ -1 So. Shono's looking more\nsuspicious every day. | итак. шоно с каждым днём\nвыглядит всё подозрительнее.
+ E: 'Bout time for a good old face-to-face?
+ O: не пора ли нам устроить старую \n добрую встречу лицом к лицу?
+ N: не пора ли поговорить с ним\nпо-старому, с глазу на глаз?
+ W: «a good old face-to-face» → не «старую добрую встречу лицом к лицу»
+ +1 <color=ｍonologue>(Yeah... We'll just have to\nconfront Shono about it directly.)</color> | <color=ｍonologue>(да... нам просто придется\nспросить об этом напрямую у шоно.)</color>
+2 r578#6 [калька; калька]
+ -1 So. Shono's looking more\nsuspicious every day. | итак. шоно с каждым днём\nвыглядит всё подозрительнее.
+ E: Whatcha think? 'Bout time for\na good old face-to-face?
+ O: как думаешь? не пора ли нам устроить\nстарую добрую встречу лицом к лицу?
+ N: как думаешь? не пора ли поговорить\nс ним по-старому, с глазу на глаз?
+ W: то же
+ +1 <color=ｍonologue>(Yeah... We'll just have to\nconfront Shono about it directly.)</color> | <color=ｍonologue>(да... нам просто придется\nспросить об этом напрямую у шоно.)</color>
+3 r581#4 [калька; калька]
+ -1 Judging from our last visit, we won't be able\nto get an appointment. With Shono or Kido. | судя по нашему последнему визиту, мы не сможем\nзаписаться на прием. ни к шоно, ни к кидо.
+ E: Then we won't make an appointment.
+ O: тогда мы не будем записываться на \n прием.
+ N: значит, обойдёмся без записи.
+ W: «then we won't make an appointment» → не «тогда мы не будем записываться на прием»
+ +1 All we do is wait in the lobby,\nthen ambush Shono when he comes out. | мы просто подождём в вестибюле,\nа потом перехватим шоно, когда он выйдет.
+4 r581#6 [калька; калька]
+ -1 I doubt we'd be able to make an appointment.\nWith Shono <font_kind=yakuza_italic>or</font_kind> Kido. | сомневаюсь, что мы сможем записаться на прием.\nни к шоно, ни к кидо.
+ E: Then we won't make\nan appointment.
+ O: тогда мы не будем записываться\nна прием.
+ N: значит, обойдёмся\nбез записи.
+ W: то же
+ +1 All we do is wait for Shono in the lobby,\nthen ambush him when he comes out. | мы просто подождём шоно в вестибюле,\nа потом перехватим его, когда он выйдет.
+5 r582#4 [калька; калька]
+ -1 Then we won't make an appointment. | значит, обойдёмся без записи.
+ E: All we do is wait in the lobby,\nthen ambush Shono when he comes out.
+ O: мы просто подождем в вестибюле,\nа потом устроим засаду на шоно, когда он выйдет.
+ N: мы просто подождём в вестибюле,\nа потом перехватим шоно, когда он выйдет.
+ W: «ambush» здесь — перехватить, а не «устроить засаду»
+ +1 A stakeout, huh?\nThat's my kinda job. | слежка, да?\nэто по мне.
+6 r582#6 [калька; калька]
+ -1 Then we won't make\nan appointment. | значит, обойдёмся\nбез записи.
+ E: All we do is wait for Shono in the lobby,\nthen ambush him when he comes out.
+ O: мы просто подождем шоно в вестибюле,\nа потом устроим на него засаду, когда он выйдет.
+ N: мы просто подождём шоно в вестибюле,\nа потом перехватим его, когда он выйдет.
+ W: то же
+ +1 A stakeout, huh?\nWell, if I gotta do it... | слежка, да?\nну, если надо...
+7 r583#4 [калька; калька]
+ -1 All we do is wait in the lobby,\nthen ambush Shono when he comes out. | мы просто подождём в вестибюле,\nа потом перехватим шоно, когда он выйдет.
+ E: A stakeout, huh?\nThat's my kinda job.
+ O: наблюдение, да?\nэто работа по мне.
+ N: слежка, да?\nэто по мне.
+ W: «stakeout» — слежка; «это работа по мне» — дословно
+ +1 Actually, you're gonna be staying back. | вообще-то, ты останешься.
+8 r583#6 [калька; калька]
+ -1 All we do is wait for Shono in the lobby,\nthen ambush him when he comes out. | мы просто подождём шоно в вестибюле,\nа потом перехватим его, когда он выйдет.
+ E: A stakeout, huh?\nWell, if I gotta do it...
+ O: наблюдение, да?\nну, если надо...
+ N: слежка, да?\nну, если надо...
+ W: то же
+ +1 Nope. You're gonna be staying back. | нет. ты останешься.
+9 r586#4 [калька; калька]
+ -1 Huh? | а?
+ E: I mean, they'd catch on in a heartbeat\nif they saw a tough guy like you standing around.
+ O: я имею в виду, они сразу же поймут,\nесли увидят такого крутого парня, как ты, слоняющегося без дела.
+ N: ну, они сразу всё поймут,\nесли тут будет слоняться такой громила, как ты.
+ W: «I mean» → не «я имею в виду»; вторая строка была слишком длинной
+ +1 And Hoshino-kun.\nYou should go back to Genda's. | а ты, хошино-кун,\nвозвращайся к генде.
+10 r587#4 [калька; калька]
+ -1 I mean, they'd catch on in a heartbeat\nif they saw a tough guy like you standing around. | ну, они сразу всё поймут,\nесли тут будет слоняться такой громила, как ты.
+ E: And Hoshino-kun.\nYou should go back to Genda's.
+ O: и хошино-кун.\nтебе следует вернуться к генде.
+ N: а ты, хошино-кун,\nвозвращайся к генде.
+ W: «you should go back» → не «тебе следует вернуться»
+ +1 Okay, but... | хорошо, но...
+11 r598#6 [калька; калька]
+ -1 Excuse me, do you mind\nif I ask you something? | извините, вы не возражаете,\nесли я вас кое о чём спрошу?
+ E: Go ahead.
+ O: вперед.
+ N: слушаю.
+ W: «go ahead» → не «вперед»
+ +1 Has Shono-san from the\nAD-9 team already left? | шёно-сан из команды\nad-9 уже ушёл?
+12 r600#4 [калька; калька]
+ -1 Is Shono-san from the AD-9 team\nstill here? | здесь ещё шёно-сан\nиз команды ad-9?
+ E: Oh, um, most likely.\nHe's always one of the last researchers to leave.
+ O: о, хм, скорее всего.\nон всегда один из последних исследователей, кто уходит.
+ N: о, хм, скорее всего.\nон всегда уходит одним из последних.
+ W: «один из последних исследователей, кто уходит» — неграмотно
+ +1 Do you have an appointment\nwith him, sir? | у вас назначена встреча\nс ним, сэр?
+13 r600#6 [калька; калька]
+ -1 Has Shono-san from the\nAD-9 team already left? | шёно-сан из команды\nad-9 уже ушёл?
+ E: No... He's always one of the\nlast researchers to leave.
+ O: нет... он всегда один из\nпоследних исследователей, кто уходит.
+ N: нет... он всегда уходит\nодним из последних.
+ W: то же
+ +1 Do you have an appointment? | у вас назначена встреча?
+14 r602#4 [калька; калька]
+ -1 Do you have an appointment\nwith him, sir? | у вас назначена встреча\nс ним, сэр?
+ E: Not exactly, no.
+ O: не совсем, нет.
+ N: ну, не то чтобы.
+ W: «not exactly, no» → не «не совсем, нет»
+ +1 Oh, Yagami-san.\nGood evening. | о, ягами-сан.\nдобрый вечер.
+15 r602#6 [калька; калька]
+ -1 Do you have an appointment? | у вас назначена встреча?
+ E: Not exactly, no.
+ O: не совсем, нет.
+ N: ну, не то чтобы.
+ W: «not exactly, no» → не «не совсем, нет»
+ +1 Good evening, Yagami-san. | добрый вечер, ягами-сан.
+16 r629#4 [калька; калька]
+ -1 Of course. The success of AD-9\nis a matter of national importance. | конечно. успех ad-9\n— вопрос государственной важности.
+ E: As such, there are a great many discussions\nthat need to be had. Patents, legislation, the like.
+ O: поэтому необходимо провести множество обсуждений\nпо поводу патентов, законодательства и тому подобного.
+ N: поэтому многое нужно обсудить:\nпатенты, законодательство и прочее.
+ W: «необходимо провести множество обсуждений» — канцелярит
+ +1 Now, I suggest you leave before\nI call the guards to escort you out. | а теперь я предлагаю вам уйти, прежде чем\nя вызову охрану, чтобы вас выпроводить.
+17 r629#6 [калька; калька]
+ -1 Of course. The success of AD-9\nis a matter of national importance. | конечно. успех ad-9\n— вопрос государственной важности.
+ E: As such, there are a great many discussions to be had\nabout patents, legislation, and the like.
+ O: поэтому необходимо провести множество обсуждений\nпо поводу патентов, законодательства и тому подобного.
+ N: поэтому многое нужно обсудить:\nпатенты, законодательство и прочее.
+ W: «необходимо провести множество обсуждений» — канцелярит
+ +1 Now, I suggest you leave before\nI call security. | а теперь я предлагаю вам уйти, прежде чем\nя вызову охрану.
+18 r633#4 [калька; калька]
+ -1 So much for the plan.\nShono's gonna be on red alert after that. | вот и весь план.\nшёно теперь будет настороже.
+ E: Doubt he'll be coming down through\nthe lobby now. What do we do?
+ O: сомневаюсь, что он теперь спустится\nчерез вестибюль. что будем делать?
+ N: сомневаюсь, что теперь он пойдёт\nчерез вестибюль. что будем делать?
+ W: «спустится через вестибюль» — дословно
+ +1 Hashimoto-san.\nSorry for running off earlier. | хашимото-сан.\nизвините, что тогда убежал.
+19 r635#4 [калька; калька]
+ -1 Doubt he'll be coming down through\nthe lobby now. What do we do? | сомневаюсь, что теперь он пойдёт\nчерез вестибюль. что будем делать?
+ E: Hashimoto-san.\nSorry for running off earlier.
+ O: хашимото-сан.\nизвините, что убежал раньше.
+ N: хашимото-сан.\nизвините, что тогда убежал.
+ W: «earlier» → не «раньше»
+ +1 It's all right.\nI, um... saw what happened. | всё в порядке.\nя, хм... видел, что произошло.
+20 r635#6 [калька; калька]
+ -1 Doubt he'll be visiting the lobby now.\nWhat do we do? | сомневаюсь, что он теперь появится в вестибюле.\nчто будем делать?
+ E: Hashimoto-san.\nSorry for running off earlier.
+ O: хашимото-сан.\nизвините, что убежал раньше.
+ N: хашимото-сан.\nизвините, что тогда убежал.
+ W: «earlier» → не «раньше»
+ +1 It's all right.\nI actually saw what happened... | всё в порядке.\nя, собственно, видел, что произошло...
+21 r642#4 [калька; калька]
+ -1 Even so, he makes his morning rounds\nat the hospital every single day without fail. | и всё же он каждое утро без исключения\nобходит пациентов в больнице.
+ E: I can't overstate how much respect\nI have for him.
+ O: не могу не выразить своего уважения\nк нему.
+ N: я им бесконечно восхищаюсь.
+ W: «I can't overstate how much respect» → не «не могу не выразить своего уважения»
+ +1 <color=ｍonologue>(Shono makes his rounds every morning?)</color> | <color=ｍonologue>(шёно каждое утро обходит пациентов?)</color>
+22 r644#4 [калька; калька]
+ -1 <color=ｍonologue>(Shono makes his rounds every morning?)</color> | <color=ｍonologue>(шёно каждое утро обходит пациентов?)</color>
+ E: What do you mean, "rounds"?
+ O: что вы имеете в виду под \n "обходом"?
+ N: что значит "обход"?
+ W: «what do you mean, "rounds"?» → не «что вы имеете в виду под "обходом"?»
+ +1 It's a little custom of his. He takes a walk around\nthe hospital every morning. Been doing it for years. | это его маленькая традиция. он каждое утро прогуливается\nпо больнице. делает это уже много лет.
+23 r644#6 [калька; калька]
+ -1 <color=ｍonologue>(Shono makes his rounds every morning?)</color> | <color=ｍonologue>(шёно каждое утро обходит пациентов?)</color>
+ E: Uh... What do you mean, "rounds"?
+ O: э... что вы имеете в виду \n под "обходом"?
+ N: э... что значит "обход"?
+ W: то же
+ +1 Right... Shono-sensei considers it his morning walk\naround the hospital. He's been doing it for years now. | верно... шёно-сэнсэй считает это своей утренней прогулкой\nпо больнице. он делает это уже много лет.
+24 r647#4 [калька; калька]
+ -1 Right.\nHe did the same three years ago. | точно.\nон делал то же самое три года назад.
+ E: Passion like his is what's going\nto make or break our research.
+ O: такая страсть, как у него, — это то, что сделает\nнаше исследование успешным или провальным.
+ N: от такой увлечённости, как у него,\nзависит судьба нашего исследования.
+ W: «сделает наше исследование успешным или провальным» — дословно
+ +1 And with that, I should be going.\nSorry to be so curt. | ну, на этом я, пожалуй, пойду.\nизвините, что так спешу.
+25 r648#4 [калька; калька]
+ -1 Passion like his is what's going\nto make or break our research. | от такой увлечённости, как у него,\nзависит судьба нашего исследования.
+ E: And with that, I should be going.\nSorry to be so curt.
+ O: ну, на этом я, пожалуй, пойду. \nизвините за краткость.
+ N: ну, на этом я, пожалуй, пойду.\nизвините, что так спешу.
+ W: «sorry to be so curt» → не «извините за краткость»
+ +1 It's fine. | ничего страшного.

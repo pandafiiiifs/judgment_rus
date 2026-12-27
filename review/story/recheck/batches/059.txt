@@ -1,0 +1,162 @@
+## speech_list_judge_main_c05
+1 r511#6 [калька; калька]
+ -1 That's proof enough that the body was there. | этого достаточно, чтобы доказать, что тело\nбыло там.
+ E: And when they confronted him,\nOkubo flat out admitted it.
+ O: и когда они его допросили,\nокубо во всем признался.
+ N: а когда его прижали,\nокубо во всём признался.
+ W: то же, вариант #6
+ +1 So as far as we know, he took the body\nout through here in a laundry cart... | насколько нам известно, он вывез тело отсюда\nв тележке для белья...
+2 r514#4 [грамматика; ты/вы, род, склонение]
+ -1 There was evidence that the body\nwas in Okubo's truck... | были доказательства того, что тело\nнаходилось в грузовике окубо...
+ E: When was Waku-san last seen?
+ O: когда ваку-сан видели в последний раз?
+ N: когда ваку-сана видели в последний раз?
+ W: «ваку-сан» — не склонено
+ +1 Just before 8 AM on the day of the crime. | незадолго до 8 утра в день\nпреступления.
+3 r516#4 [калька; калька]
+ -1 Just before 8 AM on the day of the crime. | незадолго до 8 утра в день\nпреступления.
+ E: Yeah. 7:50, to be precise.\nAn ADDC scientist will be testifying to that.
+ O: ага. в 7:50, если быть точным.\nученый из addc будет свидетельствовать об этом.
+ N: ага. в 7:50, если быть точным.\nоб этом даст показания учёный из addc.
+ W: «will be testifying» → не «будет свидетельствовать»
+ +1 He claims he saw him\nnice and cozy in his bed. | он утверждает, что видел его\nмирно спящим в своей кровати.
+4 r516#6 [калька; калька]
+ -1 Just before 8 AM on the day of the crime. | незадолго до 8 утра в день\nпреступления.
+ E: Yeah. 7:50, to be precise.\nAn ADDC scientist will be testifying to that.
+ O: ага. в 7:50, если быть точным.\nученый из addc будет свидетельствовать об этом.
+ N: ага. в 7:50, если быть точным.\nоб этом даст показания учёный из addc.
+ W: «will be testifying» → не «будет свидетельствовать»
+ +1 He claims he saw him\nnice and cozy in his bed. | он утверждает, что видел его\nмирно спящим в своей кровати.
+5 r518#4 [калька; калька]
+ -1 He claims he saw him\nnice and cozy in his bed. | он утверждает, что видел его\nмирно спящим в своей кровати.
+ E: I see. Can we talk to this witness?
+ O: понятно. можем мы поговорить с этим \n свидетелем?
+ N: понятно. можно поговорить\nс этим свидетелем?
+ W: «can we talk» → не «можем мы поговорить»
+ +1 I tried to get an appointment, but they shut me down.\nSaid they don't want us interfering with their research anymore. | я пытался договориться о встрече, но они мне отказали.\nсказали, что не хотят, чтобы мы вмешивались в их исследования.
+6 r518#6 [калька; калька]
+ -1 He claims he saw him\nnice and cozy in his bed. | он утверждает, что видел его\nмирно спящим в своей кровати.
+ E: I see. And can we talk to this witness?
+ O: понятно. а можем мы поговорить с \n этим свидетелем?
+ N: понятно. а можно поговорить\nс этим свидетелем?
+ W: то же, вариант #6
+ +1 Nope. I couldn't get an appointment.\nSaid they couldn't have their research interrupted. | нет. мне не удалось договориться о встрече.\nсказали, что их исследования нельзя прерывать.
+7 r520#4 [калька; калька]
+ -1 I tried to get an appointment, but they shut me down.\nSaid they don't want us interfering with their research anymore. | я пытался договориться о встрече, но они мне отказали.\nсказали, что не хотят, чтобы мы вмешивались в их исследования.
+ E: They're not willing to make\nan exception this once?
+ O: они не готовы сделать\nисключение на этот раз?
+ N: они не готовы сделать\nисключение хоть раз?
+ W: «this once» → не «на этот раз»
+ +1 This isn't an issue you wanna push, Yagami. Worst-case\nscenario, you get charged with witness intimidation. | не стоит на этом настаивать, ягами. в худшем случае\nтебя обвинят в запугивании свидетелей.
+8 r520#6 [калька; калька]
+ -1 Nope. I couldn't get an appointment.\nSaid they couldn't have their research interrupted. | нет. мне не удалось договориться о встрече.\nсказали, что их исследования нельзя прерывать.
+ E: What, they can't make\nan exception this once?
+ O: что, они не могут сделать\nисключение на этот раз?
+ N: что, они не могут сделать\nисключение хоть раз?
+ W: то же, вариант #6
+ +1 Fact is, we can't be that emphatic about it.\nWe could get charged with witness intimidation, so drop it. | дело в том, что мы не можем так напирать.\nнас могут обвинить в запугивании свидетелей, так что брось это.
+9 r521#6 [калька; калька]
+ -1 What, they can't make\nan exception this once? | что, они не могут сделать\nисключение хоть раз?
+ E: Fact is, we can't be that emphatic about it.\nWe could get charged with witness intimidation, so drop it.
+ O: правда в том, что мы не можем так на этом настаивать.\nнас могут обвинить в запугивании свидетелей, так что брось это.
+ N: дело в том, что мы не можем так напирать.\nнас могут обвинить в запугивании свидетелей, так что брось это.
+ W: «fact is» → не «правда в том, что»
+ +1 I get it. Well...\nAnyway. The victim was last seen at 7:50. | понял. ну...\nитак. жертву в последний раз видели в 7:50.
+10 r522#4 [калька; калька]
+ -1 This isn't an issue you wanna push, Yagami. Worst-case\nscenario, you get charged with witness intimidation. | не стоит на этом настаивать, ягами. в худшем случае\nтебя обвинят в запугивании свидетелей.
+ E: All right, all right. Anyway.\nThe victim was last seen at 7:50.
+ O: ладно, ладно. в любом случае.\nжертву видели в последний раз в 7:50.
+ N: ладно, ладно. итак.\nжертву в последний раз видели в 7:50.
+ W: «anyway» → не «в любом случае»
+ +1 That's right. Breakfast is at 8 o'clock, so the patients\nwho can walk on their own gather in the break room. | верно. завтрак в 8 часов, поэтому пациенты,\nкоторые могут ходить самостоятельно, собираются в комнате отдыха.
+11 r522#6 [калька; калька]
+ -1 Fact is, we can't be that emphatic about it.\nWe could get charged with witness intimidation, so drop it. | дело в том, что мы не можем так напирать.\nнас могут обвинить в запугивании свидетелей, так что брось это.
+ E: I get it. Well...\nAnyway. The victim was last seen at 7:50.
+ O: понял. ну...\nв любом случае. жертву видели в последний раз в 7:50.
+ N: понял. ну...\nитак. жертву в последний раз видели в 7:50.
+ W: то же, вариант #6
+ +1 Breakfast is at 8 o'clock, so the patients who can walk\non their own gather in the day room. | завтрак в 8 часов, поэтому пациенты, которые могут ходить\nсамостоятельно, собираются в общей комнате.
+12 r524#4 [калька; калька]
+ -1 That's right. Breakfast is at 8 o'clock, so the patients\nwho can walk on their own gather in the break room. | верно. завтрак в 8 часов, поэтому пациенты,\nкоторые могут ходить самостоятельно, собираются в комнате отдыха.
+ E: But on the day of his disappearance, 8:30\ncame and went with no sign of Waku-san.
+ O: но в день его исчезновения 8:30\nпришло и ушло, а ваку-сан так и не появился.
+ N: но в день его исчезновения наступило 8:30,\nа ваку-сан так и не появился.
+ W: «8:30 came and went» → не «8:30 пришло и ушло»
+ +1 You thought you'd find him quickly.\nDidn't exactly turn out that way. | ты думал, что быстро его найдешь.\nно вышло иначе.
+13 r524#6 [калька; калька]
+ -1 Breakfast is at 8 o'clock, so the patients who can walk\non their own gather in the day room. | завтрак в 8 часов, поэтому пациенты, которые могут ходить\nсамостоятельно, собираются в общей комнате.
+ E: But on the day of his disappearance,\n8:30 came and went with no sign of Waku-san.
+ O: но в день его исчезновения\n8:30 пришло и ушло, а ваку-сан так и не появился.
+ N: но в день его исчезновения\nнаступило 8:30, а ваку-сан так и не появился.
+ W: то же, вариант #6
+ +1 You thought you'd find him quickly...\nBut it didn't exactly turn out that way. | ты думал, что быстро его найдешь...\nно вышло иначе.
+14 r525#4 [калька; калька]
+ -1 But on the day of his disappearance, 8:30\ncame and went with no sign of Waku-san. | но в день его исчезновения наступило 8:30,\nа ваку-сан так и не появился.
+ E: You thought you'd find him quickly.\nDidn't exactly turn out that way.
+ O: ты думал, что быстро его найдешь.\nне совсем так получилось.
+ N: ты думал, что быстро его найдешь.\nно вышло иначе.
+ W: «didn't exactly turn out that way» → не «не совсем так получилось»
+ +1 Right. | верно.
+15 r525#6 [калька; калька]
+ -1 But on the day of his disappearance,\n8:30 came and went with no sign of Waku-san. | но в день его исчезновения\nнаступило 8:30, а ваку-сан так и не появился.
+ E: You thought you'd find him quickly...\nBut it didn't exactly turn out that way.
+ O: ты думал, что быстро его найдешь...\nно не совсем так получилось.
+ N: ты думал, что быстро его найдешь...\nно вышло иначе.
+ W: то же, вариант #6
+ +1 Uh-huh. | ага.
+16 r528#4 [калька; калька]
+ -1 Right. | верно.
+ E: Got that, Yagami?\nHere, let's go over some more details.
+ O: понял, ягами?\nдавай пройдемся по некоторым деталям.
+ N: понял, ягами?\nвот, давай разберём ещё кое-какие детали.
+ W: «let's go over some more details» → не «пройдемся по некоторым деталям»
+ +1 <color=ｍonologue>(Sure, let's hear what the great\nShintani-sensei has to say.)</color> | <color=ｍonologue>(что ж, послушаем, что скажет великий\nсинтани-сенсей.)</color>
+17 r528#6 [калька; калька]
+ -1 Uh-huh. | ага.
+ E: Got that?\nHere, let's go over some more details.
+ O: понял?\nдавай пройдемся по некоторым деталям.
+ N: понял?\nвот, давай разберём ещё кое-какие детали.
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(Sure, let's hear what the great\nShintani-sensei has to say.)</color> | <color=ｍonologue>(что ж, послушаем, что скажет великий\nсинтани-сенсей.)</color>
+18 r529#4 [калька; калька]
+ -1 Got that, Yagami?\nHere, let's go over some more details. | понял, ягами?\nвот, давай разберём ещё кое-какие детали.
+ E: <color=ｍonologue>(Sure, let's hear what the great\nShintani-sensei has to say.)</color>
+ O: <color=ｍonologue>(конечно, давайте послушаем, что скажет великий\nсинтани-сенсей.)</color>
+ N: <color=ｍonologue>(что ж, послушаем, что скажет великий\nсинтани-сенсей.)</color>
+ W: монолог: «давайте послушаем» — не к месту
+ +1 With me?\nThis thing's airtight, Yagami. | со мной?\nвсе сходится, ягами.
+19 r529#6 [калька; калька]
+ -1 Got that?\nHere, let's go over some more details. | понял?\nвот, давай разберём ещё кое-какие детали.
+ E: <color=ｍonologue>(Sure, let's hear what the great\nShintani-sensei has to say.)</color>
+ O: <color=ｍonologue>(конечно, давайте послушаем, что скажет великий\nсинтани-сенсей.)</color>
+ N: <color=ｍonologue>(что ж, послушаем, что скажет великий\nсинтани-сенсей.)</color>
+ W: монолог: «давайте послушаем» — не к месту
+ +1 See? The story's airtight, Yagami. | видишь? все сходится, ягами.
+20 r531#4 [калька; калька]
+ -1 With me?\nThis thing's airtight, Yagami. | со мной?\nвсе сходится, ягами.
+ E: I know you're getting into this,\nbut come on.
+ O: я знаю, что ты втягиваешься в это,\nно давай же.
+ N: понимаю, ты увлёкся,\nно брось.
+ W: «I know you're getting into this, but come on» → не «ты втягиваешься в это, но давай же»
+ +1 Just give it up already.\nYou don't have a chance. | просто сдавайся уже.\nу тебя нет шансов.
+21 r531#6 [калька; калька]
+ -1 See? The story's airtight, Yagami. | видишь? все сходится, ягами.
+ E: I know you're getting into this,\nbut come on.
+ O: я знаю, что ты втягиваешься в это,\nно давай же.
+ N: понимаю, ты увлёкся,\nно брось.
+ W: «I know you're getting into this, but come on» → не «ты втягиваешься в это, но давай же»
+ +1 Just give it up already.\nYou don't have a chance. | просто сдавайся уже.\nу тебя нет шансов.
+22 r533#4 [грамматика; ты/вы, род, склонение]
+ -1 Just give it up already.\nYou don't have a chance. | просто сдавайся уже.\nу тебя нет шансов.
+ E: Even though Okubo says he's innocent?
+ O: даже если окубо говорит, что он \n невиновен?
+ N: даже несмотря на то, что окубо\nутверждает, что невиновен?
+ W: «даже если окубо говорит» — неверный союз
+ +1 I promised him we'd do\neverything we could. | я обещал ему, что мы сделаем\nвсе возможное.
+23 r533#6 [грамматика; ты/вы, род, склонение]
+ -1 Just give it up already.\nYou don't have a chance. | просто сдавайся уже.\nу тебя нет шансов.
+ E: Even though Okubo says he's innocent?
+ O: даже если окубо говорит, что он \n невиновен?
+ N: даже несмотря на то, что окубо\nутверждает, что невиновен?
+ W: «даже если окубо говорит» — неверный союз
+ +1 I promised him we'd do\neverything we could. | я обещал ему, что мы сделаем\nвсе возможное.

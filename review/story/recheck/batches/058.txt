@@ -1,0 +1,176 @@
+## speech_list_judge_main_c05
+1 r461#6 [калька; калька]
+ -1 After inspecting all cars that came in and out of the Center,\nthey were left with one possible suspect. | после проверки всех машин, въезжавших и выезжавших из центра,\nу них остался один возможный подозреваемый.
+ E: A laundry man, by the name\nof Shinpei Okubo.
+ O: прачечник по имени\nшинпей окубо.
+ N: работник прачечной по имени\nшинпей окубо.
+ W: то же, вариант #6
+ +1 It didn't take much prodding for Okubo to confess\nburying Waku's body out in the mountains. | окубо без особых уговоров признался,\nчто закопал тело ваку в горах.
+2 r465#4 [калька; калька]
+ -1 Cause of death was most likely suffocation,\nbut they still don't know for sure. | причиной смерти, скорее всего, была асфиксия,\nно они до сих пор не уверены.
+ E: Any objections to this so far...\nYagami-sensei?
+ O: есть возражения по этому поводу...\nягами-сенсей?
+ N: пока есть возражения...\nягами-сенсей?
+ W: «any objections to this so far» → не «есть возражения по этому поводу»
+ +1 Actually, yeah.\nYou're forgetting something. | вообще-то, да.\nвы кое-что упускаете.
+3 r465#6 [калька; калька]
+ -1 Cause of death was most likely suffocation,\nbut they still don't know for sure. | причиной смерти, скорее всего, была асфиксия,\nно они до сих пор не уверены.
+ E: Any objections so far... Yagami-sensei?
+ O: есть возражения по этому поводу... ягами-сенсей?
+ N: пока есть возражения... ягами-сенсей?
+ W: то же, вариант #6
+ +1 Actually, yeah.\nYou're forgetting something. | вообще-то, да.\nвы кое-что упускаете.
+4 r466#4 [калька; калька]
+ -1 Any objections to this so far...\nYagami-sensei? | пока есть возражения...\nягами-сенсей?
+ E: Actually, yeah.\nYou're forgetting something.
+ O: вообще-то, да.\nвы что-то забываете.
+ N: вообще-то, да.\nвы кое-что упускаете.
+ W: «you're forgetting something» → не «вы что-то забываете»
+ +1 And what's that? | и что же это?
+5 r466#6 [калька; калька]
+ -1 Any objections so far... Yagami-sensei? | пока есть возражения... ягами-сенсей?
+ E: Actually, yeah.\nYou're forgetting something.
+ O: вообще-то, да.\nвы что-то забываете.
+ N: вообще-то, да.\nвы кое-что упускаете.
+ W: «you're forgetting something» → не «вы что-то забываете»
+ +1 And what's that? | и что же это?
+6 r468#6 [калька; калька]
+ -1 And what's that? | и что же это?
+ E: Okubo-kun still insists he didn't\nkill anyone.
+ O: окубо-кун все еще настаивает, что не\nубивал никого.
+ N: окубо-кун все еще настаивает,\nчто никого не убивал.
+ W: порядок «не убивал никого» — калька
+ +1 He confessed, but only to\ndumping the body itself. | он признался, но только в том, что\nизбавился от тела.
+7 r473#4 [калька; калька]
+ -1 Oh, sure. | ах да, конечно.
+ E: But come on, Yagami. The guy's got a history\nof assault, and it's on record.
+ O: но да ладно, ягами. у парня есть история\nнападений, и это зафиксировано.
+ N: но да ладно, ягами. за парнем уже числится\nнападение, и это задокументировано.
+ W: «has a history of assault» → не «есть история нападений»
+ +1 Roughed up his girlfriend.\nAccidentally broke her finger. | избил свою девушку.\nслучайно сломал ей палец.
+8 r473#6 [калька; калька]
+ -1 Sure. | конечно.
+ E: Think about the context, though.\nThe guy's got a history of assault, right?
+ O: подумай о контексте.\nу парня есть история нападений, верно?
+ N: но вспомни обстоятельства.\nза парнем ведь числится нападение, верно?
+ W: то же; «think about the context» → не «подумай о контексте»
+ +1 He broke his girlfriend's finger. | он сломал палец своей девушке.
+9 r477#6 [калька; калька]
+ -1 He was just a kid.\nCould've gotten drunk, made a mistake. | он был всего лишь ребенком.\nмог напиться, совершить ошибку.
+ E: So it's okay to hit a girl if you're a <font_kind=yakuza_italic>kid</font_kind>?
+ O: так что бить девушку можно, если \n ты ребенок?
+ N: значит, если ты ребёнок,\nдевушку бить можно?
+ W: «so it's okay to hit a girl if you're a kid?» — порядок слов калькирован
+ +1 No. The law might not have\njudged him for it, but I do. | нет. закон, может, и не\nосудил его за это, но я осуждаю.
+10 r488#4 [калька; калька]
+ -1 Hmph. We're meeting with\nOkubo after this, right? | хм. мы встретимся с\nокубо после этого, верно?
+ E: You should just be honest with him.\nTell him the case is unwinnable.
+ O: тебе следует быть с ним честным.\nскажи ему, что дело безнадежно.
+ N: просто скажи ему честно:\nдело безнадёжно.
+ W: «you should just be honest with him» → не «тебе следует быть с ним честным»
+ +1 Are you two done here? | вы закончили?
+11 r490#4 [калька; калька]
+ -1 You should just be honest with him.\nTell him the case is unwinnable. | просто скажи ему честно:\nдело безнадёжно.
+ E: Are you two done here?
+ O: вы двое закончили здесь?
+ N: вы закончили?
+ W: «are you two done here?» → не «вы двое закончили здесь?»
+ +1 Yup. Can you show us the garage next?\nThe one where Okubo-kun parked his truck. | ага. можешь показать нам гараж?\nтот, где окубо-кун припарковал свой грузовик.
+12 r490#6 [калька; калька]
+ -1 Just be honest with him.\nTell him the case is unwinnable. | просто будь с ним честен.\nскажи ему, что дело безнадежно.
+ E: Are you two done here?
+ O: вы двое закончили здесь?
+ N: вы закончили?
+ W: «are you two done here?» → не «вы двое закончили здесь?»
+ +1 Yup. How about you show us the parking garage\nwhere Okubo-kun parked his truck, Terasawa-chan? | ага. покажешь нам гараж, где окубо-кун\nставил свой грузовик, терасава-тян?
+13 r491#6 [калька; калька]
+ -1 Are you two done here? | вы закончили?
+ E: Yup. How about you show us the parking garage\nwhere Okubo-kun parked his truck, Terasawa-chan?
+ O: ага. как насчет того, чтобы показать нам гараж,\nгде окубо-кун припарковал свой грузовик, терасава-тян?
+ N: ага. покажешь нам гараж, где окубо-кун\nставил свой грузовик, терасава-тян?
+ W: «how about you show us» → не «как насчет того, чтобы показать»
+ +1 The service entrance, right? | служебный вход, верно?
+14 r493#4 [смысл; смысл]
+ -1 The service entrance, I think it was. | служебный вход, кажется.
+ E: That's the only other place\nwe'll need to see today.
+ O: это единственное место,\nкоторое нам нужно осмотреть сегодня.
+ N: это последнее место,\nкоторое нам нужно сегодня осмотреть.
+ W: «the only other place» — ещё одно, последнее, а не «единственное»
+ +1 We'll need to take an elevator\ndown there. Follow me. | нам нужно спуститься туда на лифте.\nза мной.
+15 r495#4 [единообразие; единообразие, имя/термин]
+ -1 We'll need to take an elevator\ndown there. Follow me. | нам нужно спуститься туда на лифте.\nза мной.
+ E: (I need to follow Terasawa-san.)
+ O: (мне нужно следовать за тэрасавой-сан.)
+ N: (мне нужно идти за терасавой-сан.)
+ W: в сцене «терасава», здесь «тэрасава»; «следовать за» — калька
+ +1 Looks like a regular old garage to me. | по-моему, гараж как гараж.
+16 r495#6 [единообразие; единообразие, имя/термин]
+ -1 We'll need to take an elevator down to the\nservice entrance garage. Follow me. | нам нужно спуститься на лифте в\nгараж служебного входа. за мной.
+ E: (I need to follow Terasawa-san.)
+ O: (мне нужно следовать за тэрасавой-сан.)
+ N: (мне нужно идти за терасавой-сан.)
+ W: в сцене «терасава», здесь «тэрасава»; «следовать за» — калька
+ +1 Seems like a regular old garage to me. | по-моему, гараж как гараж.
+17 r496#4 [калька; калька]
+ -1 (I need to follow Terasawa-san.) | (мне нужно идти за терасавой-сан.)
+ E: Looks like a regular old garage to me.
+ O: выглядит как обычный старый гараж.
+ N: по-моему, гараж как гараж.
+ W: «a regular old garage» → не «обычный старый гараж»
+ +1 Hm. You'd make it out with no problem if you\nput a body into your truck down here. It's quiet. | хм. если погрузить тело в грузовик здесь,\nвывезти его — не проблема. тут тихо.
+18 r496#6 [калька; калька]
+ -1 (I need to follow Terasawa-san.) | (мне нужно идти за терасавой-сан.)
+ E: Seems like a regular old garage to me.
+ O: похоже на обычный старый гараж.
+ N: по-моему, гараж как гараж.
+ W: то же, вариант #6
+ +1 Look. You'd make it out no problem\nif you put a body in a truck down here. | смотри. если погрузить тело в грузовик здесь,\nвывезти его — не проблема.
+19 r497#4 [калька; калька]
+ -1 Looks like a regular old garage to me. | по-моему, гараж как гараж.
+ E: Hm. You'd make it out with no problem if you\nput a body into your truck down here. It's quiet.
+ O: хм. без проблем можно было бы \n вывезти тело в грузовике отсюда. тихо.
+ N: хм. если погрузить тело в грузовик здесь,\nвывезти его — не проблема. тут тихо.
+ W: «you'd make it out with no problem if you put a body» — громоздкая калька
+ +1 It is. | и правда.
+20 r497#6 [калька; калька]
+ -1 Seems like a regular old garage to me. | по-моему, гараж как гараж.
+ E: Look. You'd make it out no problem\nif you put a body in a truck down here.
+ O: смотри. без проблем можно было бы \n вывезти тело в грузовике отсюда.
+ N: смотри. если погрузить тело в грузовик здесь,\nвывезти его — не проблема.
+ W: то же, вариант #6
+ +1 I suppose. | возможно.
+21 r501#4 [смысл; смысл]
+ -1 These are the carts they use\nto collect sheets and linens. | это тележки, которые используют\nдля сбора простыней и белья.
+ E: Day of the crime, Okubo was all over\nthe hospital with one of these things.
+ O: в день преступления окубо снова и снова\nтаскал одну из этих штук по больнице.
+ N: в день преступления окубо возил одну\nиз этих тележек по всей больнице.
+ W: «all over the hospital» — по всей больнице, а не «снова и снова»
+ +1 It would've been simple for him to sneak\na body in there and cart it right out. | ему ничего не стоило спрятать\nтуда тело и вывезти его.
+22 r501#6 [смысл; смысл]
+ -1 These are the carts they use\nto collect sheets and linens. | это тележки, которые используют\nдля сбора простыней и белья.
+ E: Okubo took one of these\nall over the hospital.
+ O: окубо снова и снова\nтаскал одну из этих штук по больнице.
+ N: окубо возил одну из этих тележек\nпо всей больнице.
+ W: то же, вариант #6
+ +1 With one of these on hand, he could easily\nsneak a body in there and cart it right out. | с одной из этих тележек он мог легко\nспрятать тело и вывезти его.
+23 r504#4 [калька; калька]
+ -1 Maybe so. | возможно.
+ E: Where was Okubo parked\non the day of the incident?
+ O: где окубо парковался\nв день инцидента?
+ N: где стоял грузовик окубо\nв день инцидента?
+ W: «where was Okubo parked» → не «где окубо парковался»
+ +1 Oh, um... | ох, эм...
+24 r504#6 [калька; калька]
+ -1 Guess so. | наверное.
+ E: On the day of the incident, where was\nOkubo specifically parked?
+ O: в день инцидента, где именно\nпарковался окубо?
+ N: где именно стоял грузовик окубо\nв день инцидента?
+ W: то же; лишняя запятая
+ +1 Uh... | э...
+25 r511#4 [калька; калька]
+ -1 That's proof enough that the body was there. | этого достаточно, чтобы доказать, что тело\nбыло там.
+ E: And when they confronted Okubo,\nhe flat out admitted it.
+ O: и когда они допросили окубо,\nон во всем признался.
+ N: а когда окубо прижали,\nон во всём признался.
+ W: безличное «they confronted» → не «когда они допросили»
+ +1 So the body was hidden in a laundry basket,\nand taken out through here... | значит, тело было спрятано в корзине для белья\nи вывезено отсюда...

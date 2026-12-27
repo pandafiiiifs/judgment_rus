@@ -1,0 +1,353 @@
+## speech_list_judge_main_c13
+1 r218#4
+ E: All he got from his mother in return was abuse.\nVerbal... and sometimes physical.
+ R: всё, что он получал от матери взамен, было оскорблениями.\nсловесными... а иногда и физическими.
+2 r218#6
+ E: But in return, all he got was abuse.\nWasn't always just verbal, either. Sometimes physical.
+ R: но взамен он получал только оскорбления.\nиногда не только словесные. иногда и физические.
+3 r219
+ E: The hell'd she do that for...?
+ R: какого черта она так поступала...?
+4 r220
+ E: It's a side effect of dementia,\nthough not all patients exhibit it.
+ R: это побочный эффект деменции,\nхотя и не у всех пациентов он проявляется.
+5 r221
+ E: Some cases can be suppressed,\nbut it doesn't always work out.
+ R: в некоторых случаях его можно подавить,\nно это не всегда срабатывает.
+6 r222#4
+ E: At the time of the incident, Morita's brother\nwas in the midst of a serious mental breakdown.
+ R: во время инцидента брат мориты\nбыл на грани серьезного нервного срыва.
+7 r222#6
+ E: At the time of the incident, Morita's brother\nwas having a serious mental breakdown.
+ R: во время инцидента брат мориты\nпереживал серьезный нервный срыв.
+8 r223#4
+ E: If I had to guess,\nhe'd probably been about to break for months...
+ R: если бы мне пришлось угадывать,\nон, вероятно, был на грани срыва уже несколько месяцев...
+9 r223#6
+ E: Honestly, he'd probably already reached\nhis limit months earlier.
+ R: честно говоря, он, вероятно, достиг\nсвоего предела ещё несколько месяцев назад.
+10 r224#4
+ E: And the result...\nwas him murdering his own mother.
+ R: и в результате...\nон убил свою собственную мать.
+11 r224#6
+ E: And so, under all that weight...\nhe snapped.
+ R: и так, под всем этим грузом...\nон сорвался.
+12 r225#4
+ E: What ever became of him?\nAfter all that.
+ R: что с ним стало?\nпосле всего этого.
+13 r225#6
+ E: What then? What'd he do after\nhe killed her?
+ R: что тогда? что он сделал после того, как\nубил её?
+14 r226#4
+ E: Well... not long afterward,\nhe tried to hang himself and failed.
+ R: ну... вскоре после этого,\nон попытался повеситься, но неудачно.
+15 r226#6
+ E: Well... not long after, he tried and failed\nto hang himself.
+ R: ну... вскоре после этого он попытался \n повеситься, но неудачно.
+16 r227#4
+ E: So they suspended his sentence\nuntil he was more stable.
+ R: поэтому они приостановили его приговор,\nпока он не станет более стабильным.
+17 r227#6
+ E: He was too unstable to be sentenced...
+ R: он был слишком нестабилен, чтобы выносить \n приговор...
+18 r228#4
+ E: And where is he now?
+ R: и где он сейчас?
+19 r228#6
+ E: So, where is he now?
+ R: так, и где он сейчас?
+20 r229#4
+ E: It says here he died a year later,\nby his own hand.
+ R: здесь говорится, что он умер год спустя,\nпокончив с собой.
+21 r229#6
+ E: ...Well, it says here he died a year later,\nby his own hand.
+ R: ...ну, здесь говорится, что он умер год спустя,\nпокончив с собой.
+22 r230
+ E: Dude...
+ R: чувак...
+23 r231
+ E: <color=ｍonologue>(His own brother killed his ailing mother\nand then committed suicide on top of that.)</color>
+ R: <color=ｍonologue>(его собственный брат убил его больную мать,\nа затем покончил с собой.)</color>
+24 r232
+ E4: After everything his brother did, Morita was removed\nfrom the spotlight for a while.
+ E6: After everything his brother did, Morita was\nremoved from the spotlight for a while.
+ R: после всего, что сделал его брат, мориту на некоторое время\nубрали из поля зрения.
+25 r233#4
+ E: But it seems that's\nall in the past now.
+ R: но, похоже, это\nвсё теперь в прошлом.
+26 r233#6
+ E: But it seems that's all\nin the past now.
+ R: но, похоже, это всё\nв прошлом.
+27 r234#4
+ E: Everyone recognizes him as an\nunquestionable leader on the force.
+ R: все признают в нём\nнепререкаемого лидера.
+28 r234#6
+ E: Everyone on the force respects him.\nHe's an unquestionable leader.
+ R: все в отделе его уважают.\nон непререкаемый лидер.
+29 r235#4
+ E: So then... Morita blames Alzheimer's for all\nthe suffering his family faced.
+ R: выходит... морита винит болезнь альцгеймера во всех\nстраданиях, через которые прошла его семья.
+30 r235#6
+ E: So then... Morita blames Alzheimer's for\nall the suffering his family faced.
+ R: выходит... морита винит болезнь альцгеймера во\nвсех страданиях, через которые прошла его семья.
+31 r236
+ E: Most likely, yes.
+ R: скорее всего, да.
+32 r237#4
+ E: The tragedy could have been prevented\nif only AD-9 had existed at the time.
+ R: трагедию можно было бы предотвратить,\nесли бы в то время существовал ад-9.
+33 r237#6
+ E: And if AD-9 had existed,\nthey'd have been fine.
+ R: и если бы ад-9 существовал,\nвсё было бы хорошо.
+34 r238#4
+ E: And once it does, who knows how many situations\njust like it could be avoided?
+ R: а как только он появится, кто знает, скольких\nподобных ситуаций удастся избежать?
+35 r238#6
+ E: Countless other families would be fine too.\nAD-9 would put a stop to all that.
+ R: и множество других семей тоже.\nад-9 положил бы всему этому конец.
+36 r239#4
+ E: With a tragedy like that...\nNo wonder he's defending it.
+ R: после такой трагедии...\nнеудивительно, что он его защищает.
+37 r239#6
+ E: With all that behind him...\nmaybe that's why he defends it.
+ R: со всем, что у него за спиной...\nнаверное, поэтому он его и защищает.
+38 r240
+ E: He's sure as hell not in it for the cash.\nNot for reputation either.
+ R: он точно не ради денег старается.\nи не ради репутации.
+39 r241
+ E: Guy's just doin' what he thinks\nneeds to be done.
+ R: парень просто делает то,\nчто считает нужным.
+40 r242
+ E: I suppose I can understand that.
+ R: полагаю, я могу это понять.
+41 r243#4
+ E: Hm? You can?
+ R: хм? можешь?
+42 r243#6
+ E: Oh? Can you?
+ R: а? можешь?
+43 r244
+ E: Huh?
+ R: а?
+44 r245#4
+ E: You think that excuses\neverything that monster has done?
+ R: думаешь, это оправдывает\nвсё, что натворил этот монстр?
+45 r245#6
+ E: You think that excuses everything\nthat monster has done?
+ R: думаешь, это оправдывает всё,\nчто натворил этот монстр?
+46 r246#4
+ E: He framed Ayabe. Turned a blind eye to\nEmi-chan's murder. Left Okubo-kun out in the cold.
+ R: он подставил аябэ. закрыл глаза на\nубийство эми-тян. бросил окубо-куна на произвол судьбы.
+47 r246#6
+ E: He framed Ayabe. Turned a blind eye to\nEmi-chan's murder. Left Okubo-kun to rot.
+ R: он подставил аябэ. закрыл глаза на\nубийство эми-тян. оставил окубо-куна гнить.
+48 r247#4
+ E: All because this fucking drug\nneeds to get fast-tracked!?
+ R: и всё ради того, чтобы этот чёртов препарат\nпобыстрее пустили в производство!?
+49 r247#6
+ E: All for the sake of this\none fucking drug!
+ R: и всё ради этого\nодного чёртового препарата!
+50 r249
+ E: How can you begin to think\nthat's right!? How!?
+ R: как ты вообще можешь считать,\nчто это правильно!? как!?
+51 r251#4
+ E: If Morita can decide what\n"needs to be done", then so can we.
+ R: если морита может решать,\nчто "нужно сделать", то и мы можем.
+52 r251#6
+ E: Morita may have his ideals,\nbut so do I.
+ R: у мориты могут быть свои идеалы,\nно у меня тоже.
+53 r252#4
+ E: I'm gonna protect every last person they've\ntrampled. I'm gonna get revenge for Emi-chan.
+ R: я защищу каждого, кого они\nрастоптали. я отомщу за эми-тян.
+54 r252#6
+ E: I'm going to protect everyone they've trampled.\nAnd I'm going to avenge Emi-chan.
+ R: я защищу всех, кого они растоптали.\nи я отомщу за эми-тян.
+55 r253
+ E: Interesting...
+ R: интересно...
+56 r254
+ E: What is?
+ R: что?
+57 r255
+ E: Oh, it's just... really obvious\nyou used to be a lawyer.
+ R: да так... просто очень заметно,\nчто ты раньше был адвокатом.
+58 r256#4
+ E: Used to?\nI've still got my badge.
+ R: раньше?\nу меня до сих пор есть значок.
+59 r256#6
+ E: I still am.\nGot my badge and everything.
+ R: я и сейчас адвокат.\nзначок и всё такое.
+60 r257#4
+ E: Heh, yeah that's right.
+ R: хех, точно.
+61 r257#6
+ E: Heh. I remember it.
+ R: хех. я помню.
+62 r258#4
+ E: Hey, lay off the gamblin', yeah?\nYa lose more than you win.
+ R: слушай, завязывай с азартными играми, а?\nты больше проигрываешь, чем выигрываешь.
+63 r258#6
+ E: Hey, lay off the gamblin', yeah?\nYou'd be better off without it.
+ R: слушай, завязывай с азартными играми, а?\nтебе без них лучше будет.
+64 r259#4
+ E: Whatever you say.
+ R: как скажешь.
+65 r259#6
+ E: Lay off.
+ R: завязывай.
+66 r260#4
+ E: Yagami-kun. I think it'd be best\nif you hold onto these files.
+ R: ягами-кун. думаю, будет лучше,\nесли эти файлы останутся у тебя.
+67 r260#6
+ E: Here, take this... I think it belongs\nin your hands, Yagami-kun.
+ R: вот, возьми... думаю, это должно быть\nв твоих руках, ягами-кун.
+68 r261#4
+ E: Yo Tak.
+ R: йо, так.
+69 r261#6
+ E: Tak.
+ R: так.
+70 r262#4
+ E: Make sure she gets\nhome safe, would ya?
+ R: проследи, чтобы она\nдобралась до дома, ладно?
+71 r262#6
+ E: Make sure Mafuyu gets home safe.
+ R: проследи, чтобы мафую добралась до дома.
+72 r263#4
+ E: Um... Can you walk me to a taxi?\nSorry to intrude.
+ R: эм... не проводишь меня до такси?\nизвини, что отвлекаю.
+73 r263#6
+ E: Um... Can you walk with me to a taxi?\nSorry to impose...
+ R: эм... не проводишь меня до такси?\nизвини, что отвлекаю...
+74 r264#4
+ E: No problem.
+ R: без проблем.
+75 r264#6
+ E: Sure.
+ R: конечно.
+76 r265#4
+ E: Hey, since we're close,\ndo you mind if we drop in on Saori?
+ R: слушай, раз уж мы рядом,\nможет, заглянем к саори?
+77 r265#6
+ E: Oh... hey, do you mind if we stop by\nto see Saori?
+ R: о... слушай, может, заглянем\nк саори?
+78 r266#4
+ E: Oh sure, what's up?
+ R: о, конечно, а что?
+79 r266#6
+ E: Sure, what's up?
+ R: конечно, а что?
+80 r267#4
+ E: Oh, no reason, she just likes seeing\nthe two of us together.
+ R: да ни, просто ей нравится,\nкогда мы вдвоём.
+81 r267#6
+ E: Well, she just likes seeing\nthe two of us together.
+ R: ну, ей просто нравится,\nкогда мы вдвоём.
+82 r268#4
+ E: Uhh... What now?
+ R: эээ... что?
+83 r268#6
+ E: Wait, what?
+ R: чего, чего?
+84 r269#4
+ E: Eh, whatever. I was gonna go fill her in\non what happened tonight anyway.
+ R: да ладно. я всё равно собирался рассказать ей,\nчто сегодня произошло.
+85 r269#6
+ E: Eh, whatever. I was gonna go let Saori-san know\nwhat happened tonight anyway.
+ R: да ладно. я всё равно собирался рассказать саори-сан,\nчто сегодня произошло.
+86 r270
+ E: Why?
+ R: зачем?
+87 r271#4
+ E: Kido never would've ended up in Kamurocho\nif not for Saori... and her honey trap.
+ R: кидо бы ни за что не оказался в камуро,\nесли бы не саори... и её медовая ловушка.
+88 r271#6
+ E: Kido never would've ended up in Kamurocho\nif not for Saori-san... and her honey trap.
+ R: кидо бы ни за что не оказался в камуро,\nесли бы не саори-сан... и её медовая ловушка.
+89 r272#4
+ E: A honey trap?\nYou can't be serious.
+ R: медовая ловушка?\nты шутишь?
+90 r272#6
+ E: Her what? You're joking!
+ R: её что? ты шутишь!
+91 r273#4
+ E: Ah!
+ R: а!
+92 r273#6
+ E: Ah!?
+ R: а!?
+93 r274
+ E: Hm?
+ R: хм?
+94 r275#4
+ E: Oh, I, uh...!
+ R: ой, я, эээ...!
+95 r275#6
+ E: Oh, whoaaa!
+ R: ой, воааа!
+96 r276#4
+ E: Yagami-san! I didn't realize\nyou'd be stopping by...
+ R: ягами-сан! я не думала,\nчто вы зайдёте...
+97 r276#6
+ E: Yagami-san! I didn't know you\nwere coming! U-Um...
+ R: ягами-сан! я не знала, что вы\nзайдёте! э-эм...
+98 r277#4
+ E: Awfully suspicious! Just what\nwere you two up to in here?
+ R: очень подозрительно! и чем же\nвы тут вдвоём занимались?
+99 r277#6
+ E: Oh yeah? Just what were you two\nup to, anyway?
+ R: о да? и чем же вы тут вдвоём\nзанимались, а?
+100 r278
+ E: Er, not much...
+ R: э, да ничем...
+101 r279#4
+ E: Guess we should go then.
+ R: наверное, нам пора.
+102 r279#6
+ E: Maybe we should go, Mafuyu.
+ R: может, нам пора, мафую.
+103 r280#4
+ E: Hm? Why?
+ R: хм? почему?
+104 r280#6
+ E: Why?
+ R: почему?
+105 r281
+ E: I think we're kinda ruining the mood.
+ R: мне кажется, мы портим атмосферу.
+106 r282#4
+ E: Hey, how did everything go with Kido?
+ R: слушай, как всё прошло с кидо?
+107 r282#6
+ E: Wait. How did everything\ngo with Kido?
+ R: подожди. как всё прошло\nс кидо?
+108 r283#4
+ E: Hold on. I wanna know what\nyou two were up to first.
+ R: подожди. я хочу сначала узнать,\nчем вы тут вдвоём занимались.
+109 r283#6
+ E: Oh, right. First, why don't you tell me\nwhat we just walked in on?
+ R: а, точно. сначала, может, расскажешь,\nчто мы тут прервали?
+110 r284#4
+ E: Well, Hoshino-kun was just—
+ R: ну, хосино-кун просто—
+111 r284#6
+ E: What, this? Hoshino-kun was just—
+ R: что, вот это? хосино-кун просто—
+112 r285#4
+ E: Okay, okay, okay! This is all just\na big misunderstanding! Or... maybe not?
+ R: так, так, так! это всё просто\nбольшое недоразумение! или... может, и нет?
+113 r285#6
+ E: Hoooold on! It's not's like that!\nOr... maybe it is!?
+ R: подождиииите! всё не так!\nили... может, и так!?
+114 r286#4
+ E: Or maybe it is!?
+ R: или, может, и так!?
+115 r286#6
+ E: Maybe it <font_kind=yakuza_italic>isn't</font_kind>!
+ R: может, и не так!
+116 r287#4
+ E: Maybe you'll get further next time.
+ R: может, в следующий раз повезёт больше.
+117 r287#6
+ E: Better luck next time.
+ R: в другой раз повезёт.

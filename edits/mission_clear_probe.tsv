@@ -1,0 +1,2 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+проверка шрифта	en/ui_text.bin	#986:text	Clear	QPOÀGEHO	clear	Диагностика: короткое латинское слово для элемента интерфейса с неподдерживаемым кириллическим шрифтом

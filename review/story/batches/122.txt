@@ -1,0 +1,336 @@
+## speech_list_judge_main_c12
+1 r48#6
+ E: As the losses pile up,\nthe chairman's upset to say the least.
+ R: потери растут,\nи председатель, мягко говоря, расстроен.
+2 r49#4
+ E: No surprise there.
+ R: неудивительно.
+3 r49#6
+ E: ...I bet.
+ R: ...ещё бы.
+4 r50#4
+ E: Heh. Nice work.
+ R: хех. неплохая работа.
+5 r50#6
+ E: How about that.
+ R: как тебе такое.
+6 r51#4
+ E: A police detective\ncum serial murderer.
+ R: полицейский детектив,\nсерийный убийца.
+7 r51#6
+ E: So the Mole was a police detective\nall along?
+ R: так крот всё это время был детективом\nполиции?
+8 r52#4
+ E: If you're telling the truth... There's a trail\nof death following AD-9 every step of the way.
+ R: если ты говоришь правду... за ad-9 тянется\nцелый шлейф смертей.
+9 r52#6
+ E: If everything you're telling me is true...\nAD-9 has a lot of bodies in its wake.
+ R: если всё, что ты мне говоришь, правда...\nто за ad-9 тянется длинный шлейф трупов.
+10 r53#4
+ E: It all leads back to the human experiments.\nThe patient Shono killed, Waku-san. Emi Terasawa.
+ R: всё сводится к экспериментам над людьми.\nпациент, которого убил сёно, ваку-сан. эми тэрасава.
+11 r53#6
+ E: Yoji Shono's the one behind all the deaths.\nEmi Terasawa, Vice-director Hashiki, Shintani...
+ R: ёдзи сёно стоит за всеми смертями.\nэми тэрасава, замдиректора хасики, синтани...
+12 r54#4
+ E: Hashiki from the ADDC. Shintani.\nEvery single one of them.
+ R: хасики из цимп. синтани.\nкаждый из них.
+13 r54#6
+ E: Every last one of them was a\nhuman experiment for AD-9.
+ R: все до единого стали жертвами\nэкспериментов с ad-9.
+14 r55#4
+ E: Maybe so... but without evidence, this is nothing\nmore than a well-crafted hypothesis.
+ R: возможно... но без доказательств это всего лишь\nхорошо продуманная гипотеза.
+15 r55#6
+ E: But without evidence, all this is just\na well-crafted hypothesis.
+ R: но без доказательств всё это лишь\nхорошо продуманная гипотеза.
+16 r56
+ E: Believe me, I know that already.
+ R: поверь мне, я это уже знаю.
+17 r57#4
+ E: All right, I've heard what you have to say.\nBut Chairman Kajihira still wants to meet with you.
+ R: хорошо, я выслушал всё, что вы хотели сказать.\nно председатель кадзихира всё ещё хочет встретиться с вами.
+18 r57#6
+ E: Well, you've made your point. But...\nChairman Kajihira still wants to meet with you.
+ R: что ж, вы высказались. но...\nпредседатель кадзихира всё ещё хочет встретиться с вами.
+19 r58
+ E: I just told you everything I know.
+ R: я только что рассказал вам всё, \n что знаю.
+20 r59#4
+ E: Then you can tell it to him, too.
+ R: тогда ты можешь рассказать это и \n ему.
+21 r59#6
+ E: In that case, you can tell him as well.
+ R: в таком случае, ты можешь рассказать \n и ему тоже.
+22 r60#4
+ E: I'm little more than a messenger, after all.
+ R: в конце концов, я всего лишь \n посланник.
+23 r60#6
+ E: I'm just the messenger here.
+ R: я здесь всего лишь гонец.
+24 r61
+ E: And if I refuse?
+ R: а если я откажусь?
+25 r62#4
+ E: Listen, Yagami-san.\nChairman Kajihira isn't your enemy.
+ R: послушайте, ягами-сан.\nпредседатель кадзихира вам не враг.
+26 r62#6
+ E: You should know he isn't your enemy.
+ R: вы должны знать, что он вам \n не враг.
+27 r63#4
+ E: He may even have details\nyou wouldn't otherwise be privy to.
+ R: возможно, у него даже есть информация,\nкоторой у вас нет.
+28 r63#6
+ E: He may even help you fill in some details that\nyou wouldn't otherwise be privy to.
+ R: возможно, он даже поможет вам узнать детали,\nкоторых у вас нет.
+29 r64
+ E: I suggest you milk that\nfor what it's worth.
+ R: предлагаю вам выжать из этого\nвсё, что можно.
+30 r65#4
+ E: Oh, and put a good word in for me,\nhuh? If you don't mind.
+ R: да, и замолвите за меня словечко,\nа? если не возражаете.
+31 r65#6
+ E: And if you don't mind...\nput in a good word for me?
+ R: и если не возражаете...\nзамолвите за меня словечко?
+32 r67#4
+ E: Are you free to meet now? You'll need\nto bring Kaito-san too, of course.
+ R: вы свободны сейчас? вам нужно\nвзять с собой кайто-сана, конечно.
+33 r67#6
+ E: Are you free to meet now?\nYou'll need to bring Kaito-san.
+ R: вы свободны сейчас?\nвам нужно взять с собой кайто-сана.
+34 r68#4
+ E: It seems his bullet wound\nhas almost fully healed.
+ R: похоже, его пулевое ранение\nпочти полностью зажило.
+35 r68#6
+ E: From the sounds of things,\nhe's back on his feet...
+ R: судя по всему,\nон снова на ногах...
+36 r69
+ E: You really do know everything.
+ R: вы действительно всё знаете.
+37 r70#4 [кальк]
+ E: What can I say, comes with the job.\nAnyway, grab Kaito-san and head to Kikunoya.
+ R: что я могу сказать, издержки профессии.\nв любом случае, заберите кайто-сана и направляйтесь в "кикуноя".
+38 r70#6
+ E: Comes with the job. Grab Kaito-san and\nhead to Kikunoya when you're ready.
+ R: издержки профессии. заберите кайто-сана и\nнаправляйтесь в "кикуноя", когда будете готовы.
+39 r71
+ E: Kikunoya...?
+ R: "кикуноя"...?
+40 r72#4
+ E: I hear Patriarch Matsugane loved the place.\nCoincidentally, so does the chairman.
+ R: я слышал, что патриарх мацуганэ любил это место.\nпо совпадению, председатель тоже.
+41 r72#6
+ E: I hear Patriarch Matsugane loved the place.\nCoincidentally, so does Chairman Kajihira.
+ R: я слышал, что патриарх мацуганэ любил это место.\nпо совпадению, председателю кадзихире оно тоже нравится.
+42 r74#4
+ E: Goodbye, Yagami-san.
+ R: до свидания, ягами-сан.
+43 r74#6
+ E: Bye then.
+ R: что ж, пока.
+44 r75#4 [кальк]
+ E: Yo, I'm gonna make some coffee.\nYou want a cup?
+ R: йо, я собираюсь сварить кофе.\nхочешь чашечку?
+45 r75#6
+ E: Yo. I'm makin' coffee.\nWant some?
+ R: йо. я сварю кофе.\nбудешь?
+46 r76#4
+ E: Hey, aren't you supposed\nto be recovering?
+ R: эй, разве тебе не нужно\nвосстанавливаться?
+47 r76#6
+ E: Sure, but aren't you recovering?
+ R: слушай, а разве тебе не надо \n восстанавливаться?
+48 r77#4
+ E: Eh, it's fine.\nC'mon, drink with me.
+ R: да всё нормально.\nдавай, выпей со мной.
+49 r77#6
+ E: Eh, I'm fine.\nHave a cup.
+ R: да я в порядке.\nвыпей чашечку.
+50 r78#4
+ E: If you say so...\nBy the way, Hattori just dropped by.
+ R: как скажешь...\nкстати, хаттори только что заходил.
+51 r78#6
+ E: Sure. By the way,\nHattori just dropped by.
+ R: ладно. кстати,\nхаттори только что заходил.
+52 r79
+ E: The journalist?
+ R: журналист?
+53 r80#4
+ E: Yeah. Apparently Chairman Kajihira\nis asking for us.
+ R: ага. по-видимому, председатель кадзихира\nвызывает нас.
+54 r80#6
+ E: Chairman Kajihira wants us,\naccording to him.
+ R: председатель кадзихира хочет нас видеть,\nпо его словам.
+55 r81#4
+ E: What I hear, Kajihira's\nin a pretty tough spot right now.
+ R: я слышал, что у кадзихиры сейчас\nдовольно сложная ситуация.
+56 r81#6
+ E: From what I hear, Chairman Kajihira's got\na real situation on his hands.
+ R: я слышал, что у председателя кадзихиры сейчас\nреальные проблемы.
+57 r82#4
+ E: Hm?
+ R: хм?
+58 r82#6
+ E: Yeah?
+ R: да?
+59 r83
+ E4: Chairman Koba from the Kyorei Clan's putting the pressure on.\nI mean, their captain Shioya just got his eyes gouged out.
+ E6: Chairman Koba from the Kyorei Clan's pressuring him.\nI mean, Captain Shioya just got his eyes gouged out.
+ R: председатель коба из клана кёрэй давит на него.\nих капитан сиоя лишился глаз.
+60 r84#4
+ E: Never woulda happened if Kajihira\nhadn't shipped him up to Kamurocho.
+ R: этого бы никогда не случилось, если бы кадзихира\nне отправил его в камуротё.
+61 r84#6
+ E: If Kajihira didn't ship him out to Kamurocho,\nit never would've happened.
+ R: если бы кадзихира не отправил его в камуротё,\nэтого бы никогда не случилось.
+62 r85#4
+ E: Yeah... I guess so.
+ R: да... наверное, так.
+63 r85#6
+ E: True.
+ R: верно.
+64 r86
+ E: First a couple of their rookies die in Kamurocho,\nthen a captain turns up dead...
+ R: сначала пара их новичков погибает в камуротё,\nзатем находят мёртвым капитана...
+65 r87
+ E4: Chairman Koba's probably freaking\nthe fuck out.
+ E6: Chairman Koba's probably\nfreaking the fuck out.
+ R: председатель коба, наверное,\nохреневает.
+66 r88#4
+ E: Guess Kajihira's calling us\nto fix it, then?
+ R: полагаю, кадзихира вызывает нас,\nчтобы мы всё уладили?
+67 r88#6
+ E: So Kajihira calls us? Are we really\ngetting involved in that?
+ R: так кадзихира вызывает нас? мы правда\nввязываемся в это?
+68 r89#4
+ E: Dunno.\nWe'll find out when we get there.
+ R: не знаю.\nузнаем, когда прибудем на место.
+69 r89#6
+ E: Dunno. We'll find out\nwhen we get there.
+ R: не знаю. узнаем,\nкогда прибудем на место.
+70 r90#4
+ E: ...We?
+ R: ...мы?
+71 r90#6
+ E: You're coming too?
+ R: ты тоже идёшь?
+72 r91#4
+ E: I'm sick of sittin' around watching Kuroiwa,\nman. We're not getting anywhere with this shit.
+ R: мне надоело сидеть и наблюдать за куроивой,\nчувак. мы ни к чему не придём с этим дерьмом.
+73 r91#6
+ E: Yeah. I can't just sit and watch Kuroiwa.\nAin't gettin' us anywhere.
+ R: ага. я не могу просто сидеть и наблюдать за куроивой.\nэто ни к чему нас не приведёт.
+74 r92#4
+ E: It's time we try somethin' new.
+ R: пора попробовать что-то новое.
+75 r92#6
+ E: It's about time we try somethin' new.
+ R: пора уже попробовать что-то новое.
+76 r93#4
+ E: Hell, I'll do whatever it takes\nto avenge Matsugane-san.
+ R: чёрт, я сделаю всё, что угодно,\nчтобы отомстить за мацуганэ-сана.
+77 r93#6
+ E: I gotta get revenge for the boss somehow.\nI'll do whatever it takes.
+ R: я должен отомстить за босса.\nя сделаю всё, что угодно.
+78 r94#4
+ E: Damn right.
+ R: чёртовски верно.
+79 r94#6
+ E: ...Yeah.
+ R: ...ага.
+80 r95
+ E: We goin' to Kikunoya?\nAll right.
+ R: мы идём в "кикуноя"?\nладно.
+81 r96
+ E: Welcome. I've been waiting for you.
+ R: добро пожаловать. я ждал вас.
+82 r97
+ E: Long time no see.
+ R: давно не виделись.
+83 r98#4
+ E: It's truly horrible what\nhappened to Matsugane-san.
+ R: то, что случилось с\nмацуганэ-саном, ужасно.
+84 r98#6
+ E: The loss of Matsugane-san was a tragedy.
+ R: потеря мацуганэ-сана — это трагедия.
+85 r99#4
+ E: Yes.
+ R: да.
+86 r99#6
+ E: ...Yeah.
+ R: ...ага.
+87 r100#4
+ E: To his memory.
+ R: в его память.
+88 r100#6
+ E: A toast to his memory.
+ R: за его память.
+89 r102#4
+ E: Chairman Kajihira. I assume you've\nalready heard about AD-9?
+ R: председатель кадзихира. полагаю, вы\nуже слышали об ad-9?
+90 r102#6
+ E: Chairman Kajihira. I assume you've already\nheard about AD-9?
+ R: председатель кадзихира. полагаю, вы уже\nслышали об ad-9?
+91 r103
+ E: Yes. Hattori-san told me everything.
+ R: да. хаттори-сан мне всё рассказал.
+92 r104#4
+ E: The incident three years ago\nwas a human experiment gone awry, huh?
+ R: инцидент трёхлетней давности\nбыл неудачным экспериментом над людьми, да?
+93 r104#6
+ E: The incident three years ago was\nhuman experiment gone awry?
+ R: инцидент трёхлетней давности был\nнеудачным экспериментом над людьми?
+94 r105
+ E: I'm impressed you figured that out.\nQuite impressed.
+ R: я впечатлён, что вы это выяснили.\nвесьма впечатлён.
+95 r107
+ E: I heard about Shinpei Okubo, too.
+ R: я слышал и про симпэя окубо.
+96 r108#4
+ E: The murderer you let loose upon the world\ndidn't actually kill anyone.
+ R: убийца, которого вы выпустили на волю,\nна самом деле никого не убивал.
+97 r108#6
+ E: The murderer you let loose upon the world...\nWell, I suppose he didn't actually kill anyone?
+ R: убийца, которого вы выпустили на волю...\nчто ж, полагаю, он на самом деле никого не убивал?
+98 r110#4
+ E: Yeah. Emi died at the hands of Shono,\nthe AD-9 researcher.
+ R: да. эми умерла от рук сёно,\nисследователя ad-9.
+99 r110#6
+ E: Yeah. It was Shono. Emi Terasawa died\nfor the sake of AD-9.
+ R: да. это был сёно. эми тэрасава умерла\nради ad-9.
+100 r111#4
+ E: I'm not so sure about that.\nDo you have any proof? No?
+ R: я не совсем в этом уверен.\nу вас есть доказательства? нет?
+101 r111#6
+ E: I'm not so sure about that. I don't suppose\nyou have any proof to back that up?
+ R: я не совсем в этом уверен. у вас же\nнет доказательств, чтобы подкрепить свои слова?
+102 r112#4
+ E: If I did I'd be making\nyou eat those words.
+ R: если бы они у меня были, я бы заставил\nвас съесть свои слова.
+103 r112#6
+ E: If I had solid proof, I'd already have\nthrown it in your face.
+ R: если бы у меня были веские доказательства, я бы уже\nткнул вас в них лицом.
+104 r113
+ E: Come now, no fighting.\nMy old heart can't handle the stress.
+ R: тише, не ссорьтесь.\nмоё старое сердце не выдержит напряжения.
+105 r114#4
+ E: Hold on a sec.
+ R: погоди-ка.
+106 r114#6
+ E: Hold on a sec, old man.
+ R: погоди-ка, старик.
+107 r115
+ E: If you already know what's goin' on,\nwhy'd you go n' call us out here?
+ R: если ты уже знаешь, что происходит,\nзачем ты нас сюда вызвал?
+108 r116
+ E: What do you really want?
+ R: чего ты хочешь на самом деле?
+109 r117#4
+ E: Heh, you're sharper than you look. To be honest,\nI have a bit of a problem on my hands.
+ R: хех, ты сообразительнее, чем кажешься. честно говоря,\nу меня есть небольшая проблема.
+110 r117#6
+ E: You're sharper than you look.\nI do have one problem...
+ R: ты сообразительнее, чем кажешься.\nу меня есть одна проблема...
+111 r118
+ E: Oh yeah?
+ R: да ладно?

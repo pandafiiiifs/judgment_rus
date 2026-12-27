@@ -1,0 +1,288 @@
+## speech_list_judge_main_c09
+1 r258#6
+ E: But Shono's plan backfired in the worst way.\nIts potential doesn't matter if the side effect is death.
+ R: но план шёно дал обратный результат наихудшим образом.\nего потенциал не имеет значения, если побочный эффект - смерть.
+2 r259#4
+ E: The more I think about it, the more it feels\nlike this is how it all went down.
+ R: чем больше я думаю об этом, тем больше мне кажется,\nчто всё так и было.
+3 r259#6
+ E: The more I think about the case three years ago,\nthe more it feels like this is how it all went down.
+ R: чем больше я думаю о деле трёхлетней давности,\nтем больше мне кажется, что всё так и было.
+4 r260#4
+ E: It's startin' to make sense...
+ R: это начинает иметь смысл...
+5 r260#6
+ E: Makes some sense.
+ R: имеет смысл.
+6 r261#4
+ E: But now, even though he knows the risks...\nHe's still experimenting, and using the Mole to do it.
+ R: но теперь, даже зная о рисках...\nон всё ещё экспериментирует, используя крота.
+7 r261#6
+ E: But now, since he knows the risks of his\nexperiments... he's using the Mole.
+ R: но теперь, зная о рисках своих\nэкспериментов... он использует крота.
+8 r262
+ E4: I know this is all just a theory...\nBut the pieces all seem to fit together.
+ E6: I know this is all just a theory...\nbut the pieces all seem to fit together.
+ R: я знаю, что это всего лишь теория...\nно все части головоломки, похоже, складываются.
+9 r263#4
+ E: Going down that path, Yagami-san.\nThat means Okubo really was innocent, yeah?
+ R: следуя этой логике, ягами-сан.\nэто значит, что окубо действительно был невиновен, да?
+10 r263#6
+ E: Going down that path, Yagami-san.\nThat'd mean Okubo really <font_kind=yakuza_italic>is</font_kind> innocent, yeah?
+ R: следуя этой логике, ягами-сан.\nэто значит, что окубо действительно невиновен, да?
+11 r264#4
+ E: But he murdered his girlfriend right after.\nI mean, that's why he's on death row.
+ R: но он убил свою девушку сразу после этого.\nв смысле, поэтому он в камере смертников.
+12 r264#6
+ E: But if I recall, he murdered his girlfriend right after.\nThat's why he's on death row.
+ R: но если я не ошибаюсь, он убил свою девушку сразу после этого.\nпоэтому он в камере смертников.
+13 r265
+ E: Quit it, Sugiura.\nWe'll get to that later.
+ R: прекрати, сугиура.\nмы вернёмся к этому позже.
+14 r266#4
+ E: Yeah.
+ R: ага.
+15 r266#6
+ E: Hrgh.
+ R: хргх.
+16 r267
+ E: So to summarize our theory so far...
+ R: итак, подведём итог нашей теории...
+17 r268#4
+ E: It all started three years ago, when Shono accidentally\nkilled a patient during an AD-9 test.
+ R: всё началось три года назад, когда шёно случайно\nубил пациента во время испытания ad-9.
+18 r268#6
+ E: It all started three years ago, when Shono performed\na test of AD-9... accidentally killing a patient.
+ R: всё началось три года назад, когда шёно проводил\nиспытание ad-9... случайно убив пациента.
+19 r269#4
+ E: But those tests are still ongoing.\nThat's why Hamura had all those Kyorei guys killed.
+ R: но эти испытания всё ещё продолжаются.\nвот почему хамура убил всех этих парней из кёрей.
+20 r269#6
+ E: But similar tests are still ongoing even now.\nThat's why Hamura had all those Kyorei guys killed.
+ R: но подобные испытания всё ещё продолжаются.\nвот почему хамура убил всех этих парней из кёрей.
+21 r270
+ E: But wait. How would a guy like Shono\nget wrapped up with yakuza and assassins?
+ R: но подождите. как такой парень, как шёно,\nмог связаться с якудза и убийцами?
+22 r271#4
+ E: Your run-of-the-mill researcher wouldn't have\nthe cash or connections for that shit.
+ R: у обычного исследователя не было бы\nни денег, ни связей для такого дерьма.
+23 r271#6
+ E: Your run-of-the-mill researcher wouldn't have\nthe cash or connections.
+ R: у обычного исследователя не было бы\nни денег, ни связей.
+24 r272#4
+ E: But what if someone close to him did?
+ R: но что, если бы кто-то близкий \n к нему имел?
+25 r272#6
+ E: Doesn't have to be Shono himself.\nMaybe someone close to him.
+ R: не обязательно сам шёно.\nможет быть, кто-то из его окружения.
+26 r273
+ E: Someone Shono knows who's got yakuza ties?\nThe hell could that be?
+ R: кто-то, кого знает шёно, у кого есть связи с якудза?\nчто это, чёрт возьми, может быть?
+27 r274#4
+ E: Shigeru Kajihira, chairman of the Kajihira Group.
+ R: шигеру каджихира, председатель kajihira group.
+28 r274#6
+ E: The contact between Shono and Hamura must be...\nShigeru Kajihira, chairman of the Kajihira Group.
+ R: связующим звеном между шёно и хамурой должен быть...\nшигеру каджихира, председатель kajihira group.
+29 r275#4
+ E: I'm not so sure about that, Yagami-san.
+ R: я не совсем уверен в этом, \n ягами-сан.
+30 r275#6
+ E: No, I'm not so sure...
+ R: нет, я не совсем уверен...
+31 r276
+ E: Hm?
+ R: хм?
+32 r277#4
+ E: Think about it. The murdered Kyorei yakuza\nare Kajihira's men.
+ R: подумайте об этом. убитые якудза из кёрей\n- люди каджихиры.
+33 r277#6
+ E: The Mole's victims have mostly been Kyorei.\nThey're already on Kajihira's side.
+ R: жертвами крота были в основном люди кёрей.\nони уже на стороне кадзихиры.
+34 r278#4
+ E: Besides, there's no evidence of any\nconnection between him and Shono.
+ R: кроме того, нет никаких доказательств какой-либо\nсвязи между ним и шоно.
+35 r278#6
+ E: Besides, there's no evidence of any connection\nbetween him and Shono.
+ R: кроме того, нет никаких доказательств связи\nмежду ним и шоно.
+36 r279#4
+ E: I guess you have a point there...
+ R: пожалуй, в этом есть смысл...
+37 r279#6
+ E: That's true. I guess you have\na point there...
+ R: это верно. пожалуй, в этом есть\nсмысл...
+38 r280#4
+ E: Well we can rule Kajihira out.\nWho was Shono's go-between, then?
+ R: что ж, мы можем исключить кадзихиру.\nкто тогда был посредником шоно?
+39 r280#6
+ E: Well, there's gotta be some connection between\nShono and Hamura. Question is, who?
+ R: должна быть какая-то связь между\nшоно и хамурой. вопрос в том, кто?
+40 r281
+ E: The Minister of Health, Naohisa Kazami.
+ R: министр здравоохранения, наохиса кадзами.
+41 r282#4
+ E: You think an active cabinet member\nis out hooking Shono up with yakuza? Seriously?
+ R: ты думаешь, что действующий член кабинета министров\nсвязывает шоно с якудза? серьезно?
+42 r282#6
+ E: An active cabinet member, out\nhooking Shono up with yakuza? Seriously?
+ R: действующий член кабинета министров\nсвязывает шоно с якудза? серьезно?
+43 r283#4
+ E: Hm... I suppose the minister\nwould have enough power.
+ R: хм... полагаю, у министра\nбыло бы достаточно власти.
+44 r283#6
+ E: Hm... I suppose the minister <font_kind=yakuza_italic>would</font_kind>\nhave enough power.
+ R: хм... полагаю, у министра было бы\nдостаточно власти.
+45 r284#4
+ E: But I'm not sure he has the motive.\nEspecially not for such a risky move.
+ R: но я не уверен, что у него есть мотив.\nособенно для такого рискованного шага.
+46 r284#6
+ E: But I don't know if he'd be willing\nto take that kind of political risk.
+ R: но я не знаю, готов ли он был бы пойти\nна такой политический риск.
+47 r285
+ E: Who else do we have, then?
+ R: кто у нас еще есть?
+48 r286#4
+ E: Someone who could get\nHamura and Shono in touch...
+ R: кто-то, кто мог бы\nсвязать хамуру и шоно...
+49 r286#6
+ E: Someone who could get Hamura\nand Shono in touch... Let's see...
+ R: кто-то, кто мог бы связать хамуру\nи шоно... посмотрим...
+50 r287#4
+ E: Ryusuke Kido, director of the ADDC.
+ R: рюсуке кидо, директор addc.
+51 r287#6
+ E: Director of the ADDC. Ryusuke Kido.
+ R: директор addc. рюсуке кидо.
+52 r288#4
+ E: Oh, I see what you mean!
+ R: о, я понимаю, что ты имеешь \n в виду!
+53 r288#6
+ E: ...Interesting.
+ R: ...интересно.
+54 r289
+ E4: Kido would have access to ADDC funding.
+ E6: Kido <font_kind=yakuza_italic>would</font_kind> have access to ADDC funding.
+ R: у кидо был бы доступ к \n финансированию addc.
+55 r290#4
+ E: There's even been talk of him having\nties to the yakuza somehow, right?
+ R: даже ходили слухи, что у него как-то\nсвязи с якудза, верно?
+56 r290#6
+ E: There's even been talk of him having ties\nto the yakuza somehow, right?
+ R: даже ходили слухи, что у него есть связи\nс якудза, верно?
+57 r291#4
+ E: I think you've cracked it,\nYagami-san! It had to be Kido!
+ R: я думаю, ты разгадал это,\nягами-сан! это точно кидо!
+58 r291#6
+ E: Of course! It had to be Kido!
+ R: конечно! это точно кидо!
+59 r292
+ E: Uh, I dunno if that's really true.
+ R: э-э, я не знаю, правда ли \n это.
+60 r293#4
+ E: Why?
+ R: почему?
+61 r293#6
+ E: Why not?
+ R: почему нет?
+62 r294#4
+ E: Think back to the AD-9 press conference.\nYou remember the look on Kido's face?
+ R: вспомни пресс-конференцию по ad-9.\nпомнишь выражение лица кидо?
+63 r294#6
+ E: Well, think back. Remember the AD-9 press conference?\nDid you look at Kido's face?
+ R: вспомни. помнишь пресс-конференцию по ad-9?\nты видел лицо кидо?
+64 r295#4
+ E: He was so proud. Innocent, even.
+ R: он был так горд. даже невинен.
+65 r295#6
+ E: The guy was practically beaming, wasn't he?
+ R: он просто сиял, не так ли?
+66 r296#4
+ E: But if he knew about all this human experiment\nshit? No way he'd look like that.
+ R: но если бы он знал обо всех этих экспериментах\nнад людьми? он бы так не выглядел.
+67 r296#6
+ E: But if he knew about all this human experiment shit?\nNo way Kido would be so peppy.
+ R: но если бы он знал обо всех этих экспериментах над людьми?\nкидо бы так не радовался.
+68 r297
+ E: Kid's got a point.
+ R: в этом есть смысл.
+69 r298#4
+ E: Hm, then maybe he was only told about the\nexperiments after the conference took place.
+ R: хм, тогда, может быть, ему рассказали об\nэкспериментах после конференции.
+70 r298#6
+ E: Then... maybe he found out about the experiments\nlater. After the conference took place.
+ R: тогда... может быть, он узнал об экспериментах\nпозже. после конференции.
+71 r299
+ E: That would still make sense, right?
+ R: это все еще имело бы смысл, \n верно?
+72 r300
+ E: Uh...
+ R: э-э...
+73 r301#4
+ E: First, Shono gets Kido to sign off on the AD-9\npaper and publicly gives him all the credit.
+ R: сначала шоно заставляет кидо подписать документы\nпо ad-9 и публично приписывает ему все заслуги.
+74 r301#6
+ E: For Shono's first move, he gets Kido to sign off on the\nAD-9 paper, and lets him take the public credit.
+ R: для начала шоно заставляет кидо подписать документы\nпо ad-9 и позволяет ему получить публичное признание.
+75 r302#4
+ E: Thrilled about the possibilities, Kido proudly\npresents the research at that press conference.
+ R: воодушевленный перспективами, кидо гордо\nпредставляет исследование на пресс-конференции.
+76 r302#6
+ E: Thrilled about the possibilities, Kido proudly presents\nthe research at that press conference.
+ R: воодушевленный перспективами, кидо гордо представляет\nисследование на пресс-конференции.
+77 r303#4
+ E: There's no turning back after that,\neven if he found out about the experiments.
+ R: после этого пути назад нет,\nдаже если он узнал об экспериментах.
+78 r303#6
+ E: That way, even if he found out about the experiments,\nthere'd be no turning back for him.
+ R: таким образом, даже если он узнал об экспериментах,\nпути назад для него не было.
+79 r304#4
+ E: That's probably how\nShono got Kido on his side.
+ R: вероятно, так\nшоно перетянул кидо на свою сторону.
+80 r304#6
+ E: I'd guess that's probably how\nShono got Kido on his side.
+ R: я думаю, вероятно, так\nшоно перетянул кидо на свою сторону.
+81 r305#4
+ E: He then used Kido's funding and connections\nto bring in Hamura and the Mole.
+ R: затем он использовал финансирование и связи кидо,\nчтобы привлечь хамуру и крота.
+82 r305#6
+ E: He then used Kido's funding and connections,\npulling in Hamura and the Mole.
+ R: затем он использовал финансирование и связи кидо,\nпривлекая хамуру и крота.
+83 r306#4
+ E: It feels like all the pieces\nare falling into place.
+ R: похоже, все части\nголоволомки встают на свои места.
+84 r306#6
+ E: It sounds plausible. All the pieces\nare falling into place.
+ R: звучит правдоподобно. все части\nголоволомки встают на свои места.
+85 r307#4
+ E: Mmhm.
+ R: ммм.
+86 r307#6
+ E: Yeah, yeah.
+ R: да, да.
+87 r308#4
+ E: That means...\nKido's not actually the one in charge.
+ R: это значит...\nкидо на самом деле не главный.
+88 r308#6
+ E: That means... Kido's not actually\nthe one in charge.
+ R: это значит... кидо на самом деле\nне главный.
+89 r309#4
+ E: Right. Shono is behind everything.
+ R: верно. шоно стоит за всем.
+90 r309#6
+ E: Right. Shono is behind the Mole\nand everything else.
+ R: верно. шоно стоит за кротом\nи всем остальным.
+91 r310
+ E: Hmmm...
+ R: хммм...
+92 r311#4
+ E: Let's say you're right.\nWhen did Shono start usin' this guy?
+ R: предположим, ты прав.\nкогда шоно начал использовать этого парня?
+93 r311#6
+ E: Well, let's say you're right.\nWhen did Shono start usin' this assassin?
+ R: предположим, ты прав.\nкогда шоно начал использовать этого убийцу?
+94 r312
+ E: When was the Mole's first murder?
+ R: когда было первое убийство крота?
+95 r313
+ E: <color=ｍonologue>(The first time Shono actually used an assassin\nwould have to be...)</color>
+ R: <color=ｍonologue>(первый раз, когда шоно действительно использовал убийцу,\nдолжен был быть...)</color>

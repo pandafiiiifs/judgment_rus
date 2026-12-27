@@ -1,0 +1,162 @@
+## speech_list_judge_main_c04
+1 r113#4 [смысл; смысл]
+ -1 So this is our guy, huh? | так это он и есть, да?
+ E: I've heard a lot about you, Yagami-san.\nRumor has it you're a skilled little skullbuster.
+ O: я много о вас слышал, ягами-сан.\nходят слухи, что вы искусный головорез.
+ N: я много о вас слышал, ягами-сан.\nходят слухи, что вы мастер помахать кулаками.
+ W: «skullbuster» — драчун; «головорез» значит убийца
+ +1 Uh, thanks? | эм, спасибо?
+2 r113#6 [смысл; смысл]
+ -1 So this is Yagami-san, huh? | так это ягами-сан, да?
+ E: Yagami-san! I've heard a lot about you.\nRumor has it you're a skilled little skullbuster.
+ O: ягами-сан! я много о вас слышал.\nходят слухи, что вы умелый громила.
+ N: ягами-сан! я много о вас слышал.\nходят слухи, что вы мастер помахать кулаками.
+ W: то же, вариант #6; «громила» — о внешности
+ +1 Well, thank you. | ну, спасибо.
+3 r123#4 [калька; калька]
+ -1 I was lookin' forward to this fight.\nNot gonna waste it by just dogpilin' the guy. | я ждал этого боя.\nне собираюсь его портить, наваливаясь толпой.
+ E: ...Be glad to give you a taste\ntoo if you disagree.
+ O: ...буду рад дать тебе попробовать\nтоже, если ты не согласен.
+ N: ...если не согласен,\nмогу и тебе навалять.
+ W: «give you a taste too» → не «дать тебе попробовать тоже»
+ +1 Hey, what's your deal? | эй, тебе чего надо?
+4 r123#6 [калька; калька]
+ -1 I was lookin' forward to this fight.\nIt'd be a waste to dogpile the guy. | я ждал этого боя.\nбыло бы жалко наваливаться толпой.
+ E: ...If you don't like it,\nI can give you a taste too.
+ O: ...если тебе не нравится,\nя могу дать тебе попробовать тоже.
+ N: ...если тебе не нравится,\nмогу и тебе навалять.
+ W: то же, вариант #6
+ +1 Hey. What's your deal, man? | эй. что с тобой не так, чувак?
+5 r125#4 [калька; калька]
+ -1 ...Be glad to give you a taste\ntoo if you disagree. | ...если не согласен,\nмогу и тебе навалять.
+ E: Hey, what's your deal?
+ O: эй, в чем дело?
+ N: эй, тебе чего надо?
+ W: «what's your deal?» → не «в чем дело?»
+ +1 Just wanna fight you, that's all. | просто хочу подраться с тобой, вот\nи все.
+6 r125#6 [калька; калька]
+ -1 ...If you don't like it,\nI can give you a taste too. | ...если тебе не нравится,\nмогу и тебе навалять.
+ E: Hey. What's your deal, man?
+ O: эй. в чем дело, чувак?
+ N: эй. что с тобой не так, чувак?
+ W: то же, вариант #6
+ +1 Just wanna fight you, that's all. | просто хочу подраться с тобой, вот\nи все.
+7 r128#6 [калька; калька]
+ -1 Huh? | а?
+ E: Whole reason I joined up was to\nlock fists with tough guys like you.
+ O: вступил, чтобы скрестить кулаки\nс такими крутыми парнями, как ты.
+ N: я вступил, чтобы схлестнуться\nс такими крутыми парнями, как ты.
+ W: «lock fists» → не «скрестить кулаки»
+ +1 So c'mon, let's tango. | так что давай, станцуем танго.
+8 r131#4 [калька; калька]
+ -1 Sorry, but I really don't\nhave time for this. | извини, но у меня правда нет\nна это времени.
+ E: Fighting's the only thing that keeps the world\nspinning, Yagami-san. I know you agree.
+ O: драки — это единственное, что держит мир\nна плаву, ягами-сан. я знаю, ты согласен.
+ N: только драки и заставляют мир\nвертеться, ягами-сан. я знаю, ты согласен.
+ W: «keeps the world spinning» → не «держит мир на плаву»
+ +1 Now enough talk.\nI'm ready for some fun! | хватит разговоров.\nя готов к веселью!
+9 r131#6 [калька; калька]
+ -1 Sorry, but I really don't\nhave time for this. | извини, но у меня правда нет\nна это времени.
+ E: Come on, Yagami-san. You and I know fighting's\nthe only thing that keeps the world spinnin'. Right?
+ O: да ладно, ягами-сан. мы оба знаем, что драки —\nэто единственное, что держит мир на плаву. верно?
+ N: да ладно, ягами-сан. мы оба знаем, что только драки\nи заставляют мир вертеться. верно?
+ W: то же, вариант #6
+ +1 Uh... | эм...
+10 r140#4 [калька; калька]
+ -1 What? | что?
+ E: Random bystander phoned the coppers on us.\nThey'll be here any second.
+ O: случайный прохожий позвонил копам.\nони будут здесь с минуты на минуту.
+ N: какой-то прохожий позвонил копам.\nони будут здесь с минуты на минуту.
+ W: «random bystander» → не «случайный прохожий»
+ +1 ...Go. | ...иди.
+11 r140#6 [калька; калька]
+ -1 What? | что?
+ E: Random bystander snitched on us.\nCops'll be here any second.
+ O: случайный прохожий настучал на нас.\nкопы будут здесь с минуты на минуту.
+ N: какой-то прохожий настучал на нас.\nкопы будут здесь с минуты на минуту.
+ W: то же, вариант #6
+ +1 ...Go. | ...иди.
+12 r142#4 [калька; калька]
+ -1 ...Go. | ...иди.
+ E: What about your fight? I thought that's\nwhat keeps the world spinning.
+ O: а как насчет твоего боя? я думал, это\nто, что держит мир на плаву.
+ N: а как же твой бой? я думал, только\nдраки и заставляют мир вертеться.
+ W: согласовано с #54
+ +1 Heh. Can't exactly fight you\nif you're rotting away behind bars. | хех. с тобой не подерёшься,\nесли ты будешь гнить за решёткой.
+13 r142#6 [калька; калька]
+ -1 ...Go. | ...иди.
+ E: I thought fighting was the only thing\nkeeping the world spinning.
+ O: я думал, драки — это единственное, что\nдержит мир на плаву.
+ N: я думал, только драки\nи заставляют мир вертеться.
+ W: согласовано с #54
+ +1 Heh. Can't exactly fight you\nif you're rotting away behind bars! | хех. с тобой не подерёшься,\nесли ты будешь гнить за решёткой!
+14 r149#4 [единообразие; единообразие]
+ -1 Who was that guy, Kim-san? | кто это был, ким-сан?
+ E: You do not know?
+ O: ты не знаешь?
+ N: вы не знаете?
+ W: ким обращается к ягами на «вы»
+ +1 That was Honda.\nOne of the Keihin Four. | это был хонда.\nодин из четверки кейхин.
+15 r149#6 [единообразие; единообразие]
+ -1 ...Kim-san, what was all that?\nWho was he? | ...ким-сан, что это было?\nкто он?
+ E: You mean you don't know?
+ O: ты хочешь сказать, что не знаешь?
+ N: вы что, не знаете?
+ W: то же; «ты хочешь сказать» — калька
+ +1 That was Honda.\nI heard he's one of the Keihin Four. | это был хонда.\nя слышал, он один из четверки кейхин.
+16 r151#6 [калька; калька]
+ -1 That was Honda.\nI heard he's one of the Keihin Four. | это был хонда.\nя слышал, он один из четверки кейхин.
+ E: Keihin Four?\nShould I know them?
+ O: четверка кейхин?\nдолжен ли я их знать?
+ N: четверка кейхин?\nа я должен их знать?
+ W: «should I know them?» → не «должен ли я их знать?»
+ +1 Yes! It's what they call the four highest\nranking members of the Keihin Gang. | да! так называют четырех самых высокопоставленных\nчленов банды кейхин.
+17 r156#6 [калька; калька]
+ -1 So there's two more of those\nwhackjobs besides those guys? | значит, есть еще два таких\nпсиха, кроме этих парней?
+ E: And there's more... I hear Koga's faction\nis the strongest of them all.
+ O: и их больше... я слышал, что фракция коги\nсамая сильная из всех.
+ N: и это ещё не всё... я слышал, что фракция коги\nсамая сильная из всех.
+ W: «and there's more» → не «и их больше»
+ +1 People say they make millions, all from\nselling weapons on the black market. | говорят, они зарабатывают миллионы, продавая\nоружие на черном рынке.
+18 r158#4 [калька; калька]
+ -1 Word on the street is that they line their pockets\nselling weapons on the black market. | ходят слухи, что они набивают карманы,\nпродавая оружие на черном рынке.
+ E: Not even the yakuza are keeping up\nwith how powerful they've become.
+ O: даже якудза не поспевают\nза тем, насколько могущественными они стали.
+ N: даже якудза уже не могут\nс ними тягаться.
+ W: «not even the yakuza are keeping up» → не «не поспевают за тем, насколько»
+ +1 Well then let's hope this \nKoga guy stays far away from us. | ну тогда будем надеяться, что этот\nкога будет держаться от нас подальше.
+19 r159#6 [калька; калька]
+ -1 With that power, not even the yakuza\ncan match their might. | с такой силой даже якудза\nне могут сравниться с ними.
+ E: Koga, huh?\nLet's just hope he keeps his distance.
+ O: кога, да?\nбудем надеяться, что он будет держаться подальше.
+ N: кога, да?\nбудем надеяться, что он к нам не сунется.
+ W: «keeps his distance» → не «будет держаться подальше»
+ +1 I'm sorry... | простите...
+20 r160#4 [смысл; смысл]
+ -1 Well then let's hope this \nKoga guy stays far away from us. | ну тогда будем надеяться, что этот\nкога будет держаться от нас подальше.
+ E: So sorry...
+ O: очень жаль...
+ N: мне так жаль...
+ W: извинение, а не сочувствие «очень жаль»
+ +1 I am afraid it's my fault\nthat they are coming after you. | боюсь, это моя вина,\nчто они преследуют вас.
+21 r165#4 [калька; калька]
+ -1 You too, Kim-san. | ты тоже, ким-сан.
+ E: (Glad that's over.\nNow for Shintani.)
+ O: (рад, что это закончилось.\nтеперь к шинтани.)
+ N: (хорошо, что всё позади.\nтеперь к шинтани.)
+ W: «glad that's over» → не «рад, что это закончилось»
+ +1 You have a sec, Shintani-sensei? | у вас есть минутка, шинтани-сенсей?
+22 r165#6 [калька; калька]
+ -1 I will. You too, Kim-san. | хорошо. ты тоже, ким-сан.
+ E: (Glad that's over.\nNow for Shintani.)
+ O: (рад, что это закончилось.\nтеперь к шинтани.)
+ N: (хорошо, что всё позади.\nтеперь к шинтани.)
+ W: «glad that's over» → не «рад, что это закончилось»
+ +1 Shintani-sensei, you have a sec? | шинтани-сенсей, у вас есть минутка?
+23 r172#4 [калька; калька]
+ -1 Come on. | пойдемте.
+ E: If you're gonna fight, take it outside.\nDon't make Hoshino-kun clean up a mess.
+ O: если собираетесь драться, выйдите на улицу.\nне заставляйте хошино-куна убирать беспорядок.
+ N: если собираетесь драться, выйдите на улицу.\nне заставляйте хошино-куна убирать за вами.
+ W: «clean up a mess» → не «убирать беспорядок»
+ +1 I wonder what Shintani-sensei has to say... | интересно, что хочет сказать шинтани-сенсей...

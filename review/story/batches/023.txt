@@ -1,0 +1,325 @@
+## speech_list_judge_main_c01
+1 r1358#6
+ E: The other day, I mentioned I had a customer\nwho had a job for you. Remember?
+ R: на днях я упоминал, что у меня есть клиент,\nу которого есть для тебя работа. помнишь?
+2 r1359#4
+ E: Yeah, what of it?
+ R: да, и что?
+3 r1359#6
+ E: I guess so.\nWhat's your point?
+ R: кажется, да.\nк чему ты клонишь?
+4 r1360#4
+ E: Well, turns out they won't have\none for you after all. Sorry.
+ R: ну, оказалось, что у них не будет\nдля тебя работы. извини.
+5 r1360#6
+ E: Unfortunately, it turns out\nthey want to cancel.
+ R: к сожалению, оказалось, что\nони хотят отменить заказ.
+6 r1361#4
+ E: Apparently the client was trying to get back\nat some yakuza who sucker punched him.
+ R: видимо, клиент пытался отомстить\nкакому-то якудза, который ударил его.
+7 r1361#6
+ E: The way I heard it, the client was trying to\nget back at some yakuza who punched him.
+ R: насколько я слышал, клиент пытался\nотомстить какому-то якудза, который ударил его.
+8 r1362#4
+ E: And he wanted me to do... what?
+ R: и он хотел, чтобы я... что \n сделал?
+9 r1362#6
+ E: Yikes. What could I even do about that?
+ R: ого. и что я вообще мог \n с этим поделать?
+10 r1363 [кальк]
+ E: Not sure.\nDoesn't matter now anyway.
+ R: не знаю.\nв любом случае, теперь это не имеет значения.
+11 r1364#4
+ E: Why, did he go all vigilante on him?
+ R: что, он решил устроить самосуд?
+12 r1364#6
+ E: Did they hit the guy back?\nThat wouldn't turn out well.
+ R: они дали тому парню сдачи?\nничем хорошим это бы не кончилось.
+13 r1365#4
+ E: Not exactly.\nSounds like the yakuza ended up behind bars.
+ R: не совсем.\nпохоже, якудза в итоге оказался за решёткой.
+14 r1365#6
+ E: Not exactly... Sounds like the yakuza\nended up behind bars.
+ R: не совсем... похоже, якудза\nв итоге оказался за решёткой.
+15 r1366
+ E: For killing a man\nand gouging his eyes out.
+ R: за убийство человека\nи выкалывание глаз.
+16 r1367#4
+ E: Huh? Wait a second...
+ R: а? погоди-ка...
+17 r1367#6
+ E: Huh? Wait, that yakuza was...
+ R: а? постой, тот якудза был...
+18 r1368
+ E: Captain Hamura. Surprised?
+ R: капитан хамура. удивлён?
+19 r1370#4
+ E: Though now that you mention it... I remember something\nabout a host getting smacked in the face that night.
+ R: хотя, раз уж ты об этом заговорил... я припоминаю, что\nв ту ночь какому-то хосту врезали по лицу.
+20 r1370#6
+ E: A yakuza around here on the 3rd, huh?\nI did hear a host got smacked down that night.
+ R: якудза ошивался здесь третьего числа, да?\nя слышал, что в тот вечер хоста ударили.
+21 r1371
+ E: By a yakuza?
+ R: якудза?
+22 r1372
+ E: Yup. Don't think he got hurt too bad, though.\nPretty sure it happened right around midnight.
+ R: ага. не думаю, что он сильно пострадал.\nуверен, это случилось примерно в полночь.
+23 r1373#4
+ E: Anything else you can tell me?
+ R: можешь ещё что-нибудь рассказать?
+24 r1373#6
+ E: I think I'd better hear the rest of this.
+ R: думаю, мне лучше выслушать всё до \n конца.
+25 r1374#4
+ E: Sorry, but that's all I've got.\nYou'll have to ask the guy directly.
+ R: извини, но это всё, что я знаю.\nтебе придётся спросить у него напрямую.
+26 r1374#6
+ E: Sorry, but that's all I've got.\nAsk the client for more details.
+ R: извини, но это всё, что я знаю.\nспроси у клиента подробности.
+27 r1375
+ E: <color=ｍonologue>(If the yakuza who punched the host by the sauna\nwas Hamura...)</color>
+ R: <color=ｍonologue>(если якудза, ударивший хоста у сауны, —\nэто хамура...)</color>
+28 r1376
+ E: <color=ｍonologue>(Then that might help establish his alibi\nthat he went into Sauna Goten afterwards.)</color>
+ R: <color=ｍonologue>(тогда это может помочь установить его алиби, что\nон после этого отправился в сауну "готэн".)</color>
+29 r1377
+ E: <color=ｍonologue>(I should ask the host.)</color>
+ R: <color=ｍonologue>(надо расспросить хоста.)</color>
+30 r1378
+ E: Who is he?
+ R: кто он?
+31 r1379
+ E: Man by the name of Seiya.
+ R: парень по имени сейя.
+32 r1380#4
+ E: He's a host over at Club Stardust on\nTenkaichi Street. That's where I'd look.
+ R: он хост в клубе stardust на\nулице тенкаичи. я бы поискал там.
+33 r1380#6
+ E: He works over at Club Stardust on\nTenkaichi Street. One of their hosts.
+ R: он работает в клубе stardust на\nулице тенкаичи. один из их хостов.
+34 r1381
+ E: You wanna find an informant\nby the name of Ayabe.
+ R: тебе нужно найти информатора\nпо имени аябэ.
+35 r1382#4
+ E: Your buddy over at Tender\nshould know more.
+ R: твой приятель из tender\nдолжен знать больше.
+36 r1382#6
+ E: Masuda over at Tender\nshould know more.
+ R: масуда из tender\nдолжен знать больше.
+37 r1383#4
+ E: Hey, you have a sec?
+ R: эй, есть секунда?
+38 r1383#6
+ E: You got a minute?
+ R: у тебя есть минутка?
+39 r1384#4
+ E: Depends. Whaddya need?
+ R: смотря для чего. что тебе нужно?
+40 r1384#6
+ E: Huh? Whaddya need?
+ R: а? что тебе нужно?
+41 r1385#4
+ E: I'm looking for someone who works here.\nThink I could talk to Seiya for a sec?
+ R: я ищу кое-кого, кто здесь работает.\nдумаю, я могу поговорить с сейей?
+42 r1385#6
+ E: I'm looking for a host by the name of Seiya.\nCan you go get him for me?
+ R: я ищу хоста по имени сейя.\nможешь позвать его для меня?
+43 r1386#4
+ E: Seiya-san, huh?
+ R: сейя-сан, да?
+44 r1386#6
+ E: Seiya-san?
+ R: сейя-сан?
+45 r1387#4
+ E: No can do. Not today.
+ R: не выйдет. не сегодня.
+46 r1387#6
+ E: Ah... I'm afraid he's not here.
+ R: а... боюсь, его здесь нет.
+47 r1388#4
+ E: Is he off today?
+ R: у него сегодня выходной?
+48 r1388#6
+ E: What, took the day off?
+ R: что, взял выходной?
+49 r1389#4
+ E: Not quite, he's out on a date\nwith a customer.
+ R: не совсем, он на свидании\nс клиенткой.
+50 r1389#6
+ E: Actually, he's out on a date\nwith a customer.
+ R: вообще-то, он на свидании\nс клиенткой.
+51 r1390#4
+ E: Damn, he could be practically\nanywhere, then.
+ R: чёрт, он может быть\nгде угодно.
+52 r1390#6
+ E: A date? So what you're saying is... he could be\njust about anywhere in the city.
+ R: свидание? то есть ты хочешь сказать... он может быть\nгде угодно в городе.
+53 r1391#4
+ E: Third day in a row, too.\nHe's got her wrapped around his finger!
+ R: уже третий день подряд.\nон полностью в её власти!
+54 r1391#6
+ E: Third day in a row, too.\nSeiya's really on a roll this time!
+ R: уже третий день подряд.\nсейя в этот раз не промах!
+55 r1392#4
+ E: Yeah that's great.\nAny idea when he'll be back?
+ R: да, это здорово.\nесть идеи, когда он вернётся?
+56 r1392#6
+ E: I'm sure.\nAny idea when he'll be back?
+ R: конечно.\nесть идеи, когда он вернётся?
+57 r1393#4
+ E: No clue.\nI doubt he went far, but that's all I've got.
+ R: понятия не имею.\nсомневаюсь, что он ушёл далеко, но это всё, что я знаю.
+58 r1393#6
+ E: Well, hard to say... I doubt he went far,\nbut that's all I've got.
+ R: ну, сложно сказать... сомневаюсь, что он ушёл далеко,\nно это всё, что я знаю.
+59 r1394#4 [кальк]
+ E: All right, cool.\nThanks anyway.
+ R: ладно, понял.\nв любом случае спасибо.
+60 r1394#6
+ E: All right.\nWell, thanks anyway.
+ R: ладно.\nну, всё равно спасибо.
+61 r1395#4
+ E: (First the owner of Amour, now this guy.\nWhy can't people just stay at their clubs?)
+ R: (сначала владелец amour, теперь этот парень.\nпочему люди не могут просто сидеть в своих клубах?)
+62 r1395#6
+ E: (First the owner of Amour, now this guy.\nWhy can't people just stay at their clubs?)
+ R: (сначала владелец "амура", теперь этот парень. \n почему люди просто не сидят в своих клубах?)
+63 r1396
+ E: (Wait, maybe I can find him the same way as before.\nIt's worth a shot.)
+ R: (подождите, может быть, я смогу найти \n его так же, как и раньше. стоит попробовать.)
+64 r1397#4
+ E: Seiya works over at Club Stardust.
+ R: сэйя работает в клубе "стардаст".
+65 r1397#6
+ E: Seiya works as a host\nover at Club Stardust.
+ R: сэйя работает хостес\nв клубе "стардаст".
+66 r1398#4
+ E: Talk to him yourself if you wanna know more\nabout his run-in with Captain Hamura.
+ R: поговори с ним сам, если хочешь узнать больше\nо его столкновении с капитаном хамурой.
+67 r1398#6
+ E: Talk to him if you wanna know more.
+ R: поговори с ним, если хочешь узнать \n больше.
+68 r1399#4
+ E: Yo, Tsukumo?
+ R: йо, цукумо?
+69 r1399#6
+ E: Hey, Tsukumo.
+ R: эй, цукумо.
+70 r1400#4
+ E: Oh, hey Yagami-shi. What's up?
+ R: о, привет, ягами-сан. что случилось?
+71 r1400#6
+ E: Yagami-shi! What's up?
+ R: ягами-сан! что случилось?
+72 r1401#4
+ E: I, uh, I need something. Think you can\ndo another message search for me?
+ R: мне, э-э, кое-что нужно. думаю, ты можешь\nсделать еще один поиск сообщений для меня?
+73 r1401#6
+ E: Well, I'm out of options again. I think I'll\nneed another search. Can you help me out?
+ R: ну, у меня снова нет вариантов. думаю, мне\nпонадобится еще один поиск. ты можешь мне помочь?
+74 r1402#4
+ E: Sure. Just hit me with\nthe keywords you need!
+ R: конечно. просто скажи мне\nключевые слова, которые тебе нужны!
+75 r1402#6
+ E: Sure. Just give me a word!
+ R: конечно. просто дай мне слово!
+76 r1403#4
+ E: Hm. Let's go with "Stardust" and "Seiya".
+ R: хм. давай возьмем "стардаст" и "сэйя".
+77 r1403#6
+ E: Let's see... We'll start with\n"Stardust" and "Seiya."
+ R: посмотрим... начнем с\n"стардаст" и "сэйя".
+78 r1404#4
+ E: Oh, and let's limit the search history\nto just today.
+ R: о, и давай ограничим историю поиска\nтолько сегодняшним днем.
+79 r1404#6
+ E: And it's gotta be from today.\nAnything else isn't gonna help me.
+ R: и это должно быть от сегодняшнего дня.\nвсё остальное мне не поможет.
+80 r1405#4
+ E: You got it.\nGimme just a second here...
+ R: понял.\nдай мне секундочку...
+81 r1405#6
+ E: You got it.\nJust a second here...
+ R: понял.\nсекундочку...
+82 r1406#4
+ E: It's working, it's working!\nI'll just push this to your screen.
+ R: работает, работает!\nя просто отправлю это на твой экран.
+83 r1406#6
+ E: Hehe! There we go, there we go...\nYagami-shi, I'll toss these beauties to your screen.
+ R: хе-хе! вот так, вот так...\nягами-сан, я отправлю эти прелести на твой экран.
+84 r1407#4
+ E: It mighta worked too well. Any other keywords\nyou want to narrow this down by?
+ R: возможно, это сработало слишком хорошо. есть ли другие ключевые слова,\nпо которым ты хочешь сузить поиск?
+85 r1407#6
+ E: Mmm, that's still a whole ton of hits...\nMaybe you've got another keyword for me to narrow it down?
+ R: ммм, это всё ещё целая тонна совпадений...\nможет быть, у тебя есть другое ключевое слово, чтобы я мог сузить поиск?
+86 r1408#4
+ E: Hmmm.
+ R: хммм.
+87 r1408#6
+ E: What a shame.
+ R: какая жалость.
+88 r1409#4
+ E: Hmm. That helped, but there's a metric ton.\nWanna try a different word maybe?
+ R: хмм. это помогло, но их всё ещё уйма.\nможет, попробуем другое слово?
+89 r1409#6
+ E: Hmmmm. That helped, but there's still way too many.\nLet's try a different word.
+ R: хмммм. это помогло, но их всё ещё слишком много.\nдавай попробуем другое слово.
+90 r1410#4
+ E: Oh, damn.
+ R: о, чёрт.
+91 r1410#6
+ E: Okay, how about...
+ R: ладно, как насчёт...
+92 r1411
+ E: Oho! That did the trick!
+ R: охо! вот это сработало!
+93 r1412#4
+ E: Great. Should be easy to check\nthese out myself. Thanks, Tsukumo.
+ R: отлично. должно быть легко проверить\nих самому. спасибо, цукумо.
+94 r1412#6
+ E: Great. Should be easy to check these out myself.\nI'll get working on these. Thanks!
+ R: отлично. должно быть легко проверить их самому.\nя займусь этим. спасибо!
+95 r1413#4
+ E: I'm sure you'll find your\npretty boy in no time!
+ R: я уверен, ты найдешь своего\nкрасавчика в мгновение ока!
+96 r1413#6
+ E: Yeah, three leads should be a cake-walk!\nHehe!
+ R: да, три зацепки — это раз плюнуть!\nхе-хе!
+97 r1414
+ E: (Damn, I got nothing...)
+ R: (чёрт, у меня ничего нет...)
+98 r1415#4
+ E: Oh, Yagami-shi. Did you manage to\ntrack down that host of yours?
+ R: о, ягами-сан. тебе удалось\nвыследить того хоста?
+99 r1415#6
+ E: Yagami-shi. Did you find your host,\nthat Seiya guy...?
+ R: ягами-сан. ты нашёл своего хоста,\nэтого парня, сэйю...?
+100 r1416
+ E: Nope. Struck out on all three leads.
+ R: нет. не повезло со всеми тремя \n зацепками.
+101 r1417#4
+ E: Hmmmm.\nHow about giving it another try?
+ R: хмммм.\nкак насчёт того, чтобы попробовать ещё раз?
+102 r1417#6
+ E: Hmmm, really... How about\ngiving it another try?
+ R: хммм, правда... как насчёт\nтого, чтобы попробовать ещё раз?
+103 r1418#4
+ E: Nah, I'm good.\nI'll figure out some other way.
+ R: не, я пас.\nя найду другой способ.
+104 r1418#6
+ E: Huh? Nah, I'm good.\nI'll figure out some other way.
+ R: а? не, я пас.\nя найду другой способ.
+105 r1419#4
+ E: Don't be such a sourpuss, Yagami-shi!\nI bet there have been more posts since earlier!
+ R: не будь таким занудой, ягами-сан!\nдержу пари, с тех пор было больше постов!
+106 r1419#6
+ E: Don't be such a soursport! I bet if we just check,\nwe'll find at least a couple more posts!
+ R: не будь таким занудой! держу пари, если мы просто проверим,\nто найдём ещё как минимум пару постов!
+107 r1420#4
+ E: Doubt that's gonna change much... But sure,\nwhy not? Let's see what you've got.
+ R: сомневаюсь, что это сильно что-то изменит... но ладно,\nпочему бы и нет? давай посмотрим, что у тебя есть.
+108 r1420#6
+ E: Doubt that's gonna change much...\nBut sure. Let's see...
+ R: сомневаюсь, что это сильно что-то изменит...\nно ладно. давай посмотрим...

@@ -1,0 +1,169 @@
+## speech_list_judge_main_c01
+1 r484#4 [калька; калька]
+ -1 Look, don't worry 'bout it.\nI'm the one who fucked up, not him. | слушай, не беспокойся об этом.\nэто я облажался, а не он.
+ E: Either way, we've got the case.\nCount me in.
+ O: в любом случае, у нас есть дело.\nрассчитывай на меня.
+ N: так или иначе, дело у нас есть.\nрассчитывай на меня.
+ W: «either way, we've got the case» → не «в любом случае, у нас есть дело»
+ +1 Heh, good. | хех, хорошо.
+2 r484#6 [калька; калька]
+ -1 Don't worry 'bout it. He didn't just "kick me out."\nI know I fucked up. | не беспокойся об этом. он не просто "выгнал меня".\nя знаю, что облажался.
+ E: Either way, we've got the case.\nI'll help out.
+ O: в любом случае, у нас есть дело.\nя помогу.
+ N: так или иначе, дело у нас есть.\nя помогу.
+ W: то же, вариант #6
+ +1 Heh, good. | хех, хорошо.
+3 r486#4 [калька; калька]
+ -1 Heh, good. | хех, хорошо.
+ E: (Well, I should get some rest.)
+ O: (что ж, мне следует немного отдохнуть.)
+ N: (что ж, пора бы немного отдохнуть.)
+ W: «I should get some rest» → не «мне следует»
+ +1 What's up, Shintani? | что случилось, синтани?
+4 r486#6 [калька; калька]
+ -1 Heh, good. | хех, хорошо.
+ E: (Well, I should get some rest.)
+ O: (что ж, мне следует немного отдохнуть.)
+ N: (что ж, пора бы немного отдохнуть.)
+ W: «I should get some rest» → не «мне следует»
+ +1 Hello? | алло?
+5 r491#4 [калька; калька]
+ -1 You know Mijore?\nLittle cafe, killer coffee? C'mere. | знаешь "мидзёре"?\nмаленькое кафе, убойный кофе? иди сюда.
+ E: Another impromptu meeting?
+ O: еще одна импровизированная встреча?
+ N: опять внезапная встреча?
+ W: «impromptu meeting» → не «импровизированная встреча»
+ +1 Don't whine.\nI thought you liked keeping busy. | не ной.\nя думал, тебе нравится быть занятым.
+6 r494#4 [калька; калька]
+ -1 Hey, over here.\nTake a seat. | эй, иди сюда.\nприсаживайся.
+ E: ...Right. Anyway,\nI asked around near Sauna Goten.
+ O: ...ладно. в любом случае,\nя поспрашивал возле сауны "готэн".
+ N: ...ладно. так вот,\nя поспрашивал возле сауны "готэн".
+ W: «anyway» → не «в любом случае»
+ +1 Couldn't get anyone to\nback up Hamura's alibi, though. | правда, никто не захотел\nподтверждать алиби хамуры.
+7 r497#4 [калька; калька]
+ -1 All right. Good work. | ладно. хорошая работа.
+ E: So? What'd you call me out here for?
+ O: так? и зачем ты вызвал меня \n сюда?
+ N: ну? и зачем ты вызвал меня сюда?
+ W: «so?» → «ну?», не «так?»
+ +1 Something came up.\nTake a look at this. | кое-что произошло.\nвзгляни на это.
+8 r497#6 [калька; калька]
+ -1 All right. Good work. | ладно. хорошая работа.
+ E: ...So? What'd you call me out here for?
+ O: ...так? и зачем ты вызвал меня \n сюда?
+ N: ...ну? и зачем ты вызвал меня сюда?
+ W: то же, вариант #6
+ +1 I got some new info.\nHere, look at this. | у меня есть новая информация.\nвот, взгляни на это.
+9 r503#4 [калька; калька]
+ -1 Ready? I'm gonna play it. | готов? я включаю.
+ E: Explains why Kume's buddy there\nis running for his life.
+ O: объясняет, почему приятель кумэ\nулепётывает оттуда.
+ N: вот почему приятель кумэ\nулепётывает оттуда.
+ W: «explains why» без подлежащего — калька
+ +1 Yup. Got a name, too.\nAkira Murase. Another Kyorei thug. | ага. и имя известно.\nакира мурасэ. ещё один головорез из "кёрэй".
+10 r504#4 [калька; калька]
+ -1 Explains why Kume's buddy there\nis running for his life. | вот почему приятель кумэ\nулепётывает оттуда.
+ E: Yup. Got a name, too.\nAkira Murase. Another Kyorei thug.
+ O: ага. и у него есть имя.\nакира мурасэ. ещё один головорез из "кёрэй".
+ N: ага. и имя известно.\nакира мурасэ. ещё один головорез из "кёрэй".
+ W: «got a name, too» → не «и у него есть имя»
+ +1 Word is, he hasn't left Kamurocho\nafter getting interrogated by the cops. | говорят, он не покидал камуро,\nпосле того как его допросили копы.
+11 r504#6 [калька; калька]
+ -1 So, the guy running away from the fight...\nThat's Kume's buddy, huh? | так, парень, убегающий от драки...\nэто приятель кумэ, да?
+ E: Yup. Got a name, too. Akira Murase.\nAnother Kyorei thug like Kume.
+ O: ага. и у него есть имя. акира мурасэ.\nещё один головорез из "кёрэй", как и кумэ.
+ N: ага. и имя известно. акира мурасэ.\nещё один головорез из "кёрэй", как и кумэ.
+ W: то же, вариант #6
+ +1 The cops already got through questioning him,\nbut he's apparently still in Kamurocho. | копы уже допросили его,\nно, судя по всему, он всё ещё в камуро.
+12 r518#4 [калька; калька]
+ -1 <color=ｍonologue>(So, there's no doubt that Hamura was\nalone with Kume right before he died.)</color> | <color=ｍonologue>(итак, нет сомнений, что хамура был\nнаедине с кумэ прямо перед его смертью.)</color>
+ E: <color=ｍonologue>(What did Hamura say he did\nwith Kume, again?)</color>
+ O: <color=ｍonologue>(что хамура говорил о том, что он делал\nс кумэ, ещё раз?)</color>
+ N: <color=ｍonologue>(что там хамура говорил, что он делал\nс кумэ?)</color>
+ W: «again» в вопросе → не «ещё раз?»
+ +1 Hamura said he threw Kume\nout of the club around midnight. | хамура сказал, что вышвырнул кумэ\nиз клуба около полуночи.
+13 r527#4 [калька; калька]
+ -1 But don't tell me how to do my job. | но не указывай мне, как делать\nмою работу.
+ E: Yeah, but...\nAren't you gonna talk to him either way?
+ O: да, но...\nразве ты не собираешься поговорить с ним в любом случае?
+ N: да, но...\nты ведь всё равно с ним поговоришь?
+ W: «either way» → не «в любом случае» в конце вопроса
+ +1 All the same. I'd appreciate it\nif you'd stop barking orders at me. | и всё же. будь добр, перестань\nраздавать мне приказы.
+14 r528#4 [калька; калька]
+ -1 Yeah, but...\nAren't you gonna talk to him either way? | да, но...\nты ведь всё равно с ним поговоришь?
+ E: All the same. I'd appreciate it\nif you'd stop barking orders at me.
+ O: всё равно. я был бы признателен,\nесли бы ты перестал на меня гавкать.
+ N: и всё же. будь добр, перестань\nраздавать мне приказы.
+ W: «I'd appreciate it if» → не «я был бы признателен»; «barking orders» — командовать
+ +1 <color=ｍonologue>(Club Amour. This is where everything went down\nbetween Hamura and Kume...)</color> | <color=ｍonologue>(клуб "амур". здесь всё и произошло\nмежду хамурой и кумэ...)</color>
+15 r528#6 [калька; калька]
+ -1 Sure, but... you'll talk to him\neither way, right? | ну да, но... ты ведь всё равно\nпоговоришь с ним, так?
+ E: All the same. I'd appreciate it\nif you'd stop barking orders at me.
+ O: всё равно. я был бы признателен,\nесли бы ты перестал на меня гавкать.
+ N: и всё же. будь добр, перестань\nраздавать мне приказы.
+ W: «I'd appreciate it if» → не «я был бы признателен»; «barking orders» — командовать
+ +1 <color=ｍonologue>(Club Amour. This is where everything went down\nbetween Hamura and Kume...)</color> | <color=ｍonologue>(клуб "амур". здесь всё и произошло\nмежду хамурой и кумэ...)</color>
+16 r548#4 [калька; калька]
+ -1 Aragaki. | арагаки.
+ E: Think you could get in touch with him\nfor me? We need to have a chat.
+ O: думаю, ты мог бы связаться с ним\n ради меня? нам нужно поговорить.
+ N: можешь с ним связаться?\nнам нужно поговорить.
+ W: «for me» → не «ради меня»; «думаю, ты мог бы» — калька
+ +1 I could try. Hold on. | я могу попробовать. подожди.
+17 r550#4 [калька; калька]
+ -1 I could try. Hold on. | я могу попробовать. подожди.
+ E: I knew this was gonna happen.\nHe never has his phone on during the day.
+ O: я так и знал, что это произойдёт.\n он никогда не включает телефон днём.
+ N: так я и знал.\nон никогда не включает телефон днём.
+ W: «I knew this was gonna happen» → не «я так и знал, что это произойдёт»
+ +1 He usually hangs out near here, though. | хотя обычно он тусуется где-то рядом.
+18 r550#6 [калька; калька]
+ -1 I could try? Hold on. | я могу попробовать? подожди.
+ E: I knew this was gonna happen.\nHe never has his phone on during the day.
+ O: я так и знал, что это произойдёт.\n он никогда не включает телефон днём.
+ N: так я и знал.\nон никогда не включает телефон днём.
+ W: «I knew this was gonna happen» → не «я так и знал, что это произойдёт»
+ +1 He usually hangs out\nnear here, though. | хотя обычно он тусуется\nгде-то рядом.
+19 r552#4 [калька; калька]
+ -1 He usually hangs out near here, though. | хотя обычно он тусуется где-то рядом.
+ E: You mean in Kamurocho?
+ O: ты имеешь в виду в камурочо?
+ N: в смысле, в камурочо?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 Yup. Usually. | ага. обычно.
+20 r552#6 [калька; калька]
+ -1 He usually hangs out\nnear here, though. | хотя обычно он тусуется\nгде-то рядом.
+ E: You mean in Kamurocho?
+ O: ты имеешь в виду в камурочо?
+ N: в смысле, в камурочо?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 Usually. | обычно.
+21 r555#4 [калька; калька]
+ -1 All right, I'll go take a look around. | ладно, я пойду осмотрюсь.
+ E: If you don't mind me asking... how?\nYou're just gonna walk the whole city?
+ O: если ты не против, что я спрошу... как?\n ты просто собираешься обойти весь город?
+ N: можно спросить... как?\nты что, весь город обойдёшь?
+ W: «if you don't mind me asking» → не «если ты не против, что я спрошу»
+ +1 Nah, I have a plan.\nSomeone I can use to help me find him. | не, у меня есть план.\nкое-кто поможет мне его найти.
+22 r555#6 [калька; калька]
+ -1 All right, I'll go take a look around. | ладно, я пойду осмотрюсь.
+ E: If you don't mind me asking... how?\nYou're gonna walk the whole city?
+ O: если ты не против, что я спрошу... как?\n ты собираешься обойти весь город?
+ N: можно спросить... как?\nты собираешься обойти весь город?
+ W: то же, вариант #6
+ +1 Nah, I've got a plan to find him.\nI know someone who can help me out. | не, у меня есть план, как его найти.\nя знаю кое-кого, кто может мне помочь.
+23 r564#4 [калька; калька]
+ -1 <color=ｍonologue>(Oh! It's a security camera.)</color> | <color=ｍonologue>(о! это камера наблюдения.)</color>
+ E: <color=ｍonologue>(Oh wait, it's broken? Damn.)</color>
+ O: <color=ｍonologue>(ой, подождите, она сломана? чёрт.)</color>
+ N: <color=ｍonologue>(так, стоп, она сломана? чёрт.)</color>
+ W: «oh wait» в мысленной реплике → не «подождите»
+ +1 <color=ｍonologue>(The night of the crime, Hamura said he and Kume\nleft the club from this door.)</color> | <color=ｍonologue>(по словам хамуры, в ночь преступления он и кумэ\nвышли из клуба через эту дверь.)</color>
+24 r564#6 [калька; калька]
+ -1 <color=ｍonologue>(Oh! It's a security camera.)</color> | <color=ｍonologue>(о! это камера наблюдения.)</color>
+ E: <color=ｍonologue>(Oh wait, it's broken? Damn.)</color>
+ O: <color=ｍonologue>(ой, подождите, она сломана? чёрт.)</color>
+ N: <color=ｍonologue>(так, стоп, она сломана? чёрт.)</color>
+ W: «oh wait» в мысленной реплике → не «подождите»
+ +1 <color=ｍonologue>(The night of the crime, Hamura said he and Kume\nleft the club from this door.)</color> | <color=ｍonologue>(по словам хамуры, в ночь преступления он и кумэ\nвышли из клуба через эту дверь.)</color>

@@ -1,0 +1,190 @@
+## speech_list_judge_main_c03
+1 r19#6 [калька; калька]
+ -1 Something wrong? Way I heard it,\nyou were all about bein' Hamura's lapdog. | что-то не так? насколько я слышал,\nты верная шавка хамуры.
+ E: He's got the treats,\nso I do his tricks.
+ O: у него есть лакомства,\nпоэтому я выполняю его трюки.
+ N: у него лакомства,\nвот я и выполняю команды.
+ W: то же, вариант #6
+ +1 And hell, he's a better leader\nthan you were... Kaito-aniki. | и, чёрт, он лидер получше,\nчем был ты... кайто-аники.
+2 r27#4 [калька; калька]
+ -1 I'll have to be ready to kill you. | мне придётся быть готовым убить тебя.
+ E: Looking forward to it.
+ O: с нетерпением жду этого.
+ N: жду не дождусь.
+ W: «looking forward to it» → не «с нетерпением жду этого»
+ +1 We're done here.\nCome on. | мы закончили.\nпошли.
+3 r27#6 [калька; калька]
+ -1 I'll have to be ready to kill you. | мне придётся быть готовым убить тебя.
+ E: Fine. Looking forward to it.
+ O: отлично. с нетерпением жду этого.
+ N: отлично. жду не дождусь.
+ W: то же, вариант #6
+ +1 We're done here.\nCome on. | мы закончили.\nпошли.
+4 r30#6 [смысл; смысл]
+ -1 Remember what I told you. | помни, что я тебе сказал.
+ E: Yagami here is like a goddamn disease.\nGet over him if you wanna survive.
+ O: этот ягами как чёртова болезнь.\nизбавься от него, если хочешь выжить.
+ N: этот ягами как чёртова болезнь.\nзабудь о нём, если хочешь выжить.
+ W: «get over him» — «переболей/забудь», а не «избавься»
+ +1 Higashi. You're finally looking like\na real yakuza. | хигаси. ты наконец-то выглядишь как\nнастоящий якудза.
+5 r32#4 [калька; калька]
+ -1 Damn, Higashi. You're finally looking\nlike a real yakuza these days. | чёрт, хигаси. ты наконец-то выглядишь\nкак настоящий якудза.
+ E: Whatever, asshole.
+ O: да что угодно, мудак.
+ N: да пошёл ты, мудак.
+ W: «whatever» → не «да что угодно»
+ +1 Tak, think you can tail\nHigashi real quick? | так, сможешь по-быстрому\nпроследить за хигаси?
+6 r33#4 [калька; калька]
+ -1 Whatever, asshole. | да пошёл ты, мудак.
+ E: Tak, think you can tail\nHigashi real quick?
+ O: так, думаешь, сможешь проследить\nза хигаси?
+ N: так, сможешь по-быстрому\nпроследить за хигаси?
+ W: «think you can» → не «думаешь, сможешь»
+ +1 Huh? | а?
+7 r37#4 [калька; калька]
+ -1 Yeah, he's changed a lot. | да, он сильно изменился.
+ E: I couldn't tell you what he's been through,\nbut it's pretty clear he's had it rough.
+ O: не могу сказать, через что он прошёл,\nно ясно, что ему пришлось нелегко.
+ N: не знаю, через что он прошёл,\nно ясно, что ему пришлось нелегко.
+ W: «I couldn't tell you» → не «не могу сказать»
+ +1 It's like you said.\nHe's changed a lot. | как ты и сказал.\nон сильно изменился.
+8 r37#6 [калька; калька]
+ -1 Yeah. He's like a different person... | да. он как будто другой человек...
+ E: Can't argue with you there.\nI barely even recognized him.
+ O: не могу с тобой не согласиться.\nя его едва узнал.
+ N: тут не поспоришь.\nя его едва узнал.
+ W: «can't argue with you there» → не «не могу с тобой не согласиться»
+ +1 It's just like you said.\nHe's changed. | как ты и сказал.\nон изменился.
+9 r40#4 [калька; калька]
+ -1 All right. I'm on it. | хорошо. я займусь этим.
+ E: Here, lemme pay you.\nIt's the least I can do.
+ O: вот, позволь мне заплатить тебе.\nэто наименьшее, что я могу сделать.
+ N: вот, давай я тебе заплачу.\nэто самое малое, что я могу сделать.
+ W: «lemme pay you» → не «позволь мне заплатить тебе»; «the least» → не «наименьшее»
+ +1 You really think I want your money? | ты правда думаешь, что мне нужны\nтвои деньги?
+10 r40#6 [калька; калька]
+ -1 Sure, I'll go after him. | конечно, я пойду за ним.
+ E: Here, lemme pay you.\nIt's the least I can do.
+ O: вот, позволь мне заплатить тебе.\nэто наименьшее, что я могу сделать.
+ N: вот, давай я тебе заплачу.\nэто самое малое, что я могу сделать.
+ W: «lemme pay you» → не «позволь мне заплатить тебе»; «the least» → не «наименьшее»
+ +1 You think I want your money? | ты думаешь, мне нужны твои деньги?
+11 r50#4 [калька; калька]
+ -1 (That's definitely not Higashi.\nWhat am I, blind?) | (это точно не хигаси.\nя что, слепой?)
+ E: (I'll wait here for Higashi\nto start moving.) 
+ O: (я подожду здесь, пока хигаси\nне начнёт двигаться.)
+ N: (подожду здесь, пока хигаси\nне двинется с места.)
+ W: «start moving» → не «начнёт двигаться»
+ +1 This is Kaito. | это кайто.
+12 r50#6 [калька; калька]
+ -1 (That's definitely not Higashi.\nWhat am I, blind?) | (это точно не хигаси.\nя что, слепой?)
+ E: (I'll wait here for Higashi\nto start moving.) 
+ O: (я подожду здесь, пока хигаси\nне начнёт двигаться.)
+ N: (подожду здесь, пока хигаси\nне двинется с места.)
+ W: «start moving» → не «начнёт двигаться»
+ +1 It's Kaito. | это кайто.
+13 r55#4 [смысл; смысл]
+ -1 Yeah. Looks like it's called Charles? | ага. кажется, он называется "чарльз"?
+ E: Oh, that. I used to manage the place.\nGuess the family has him running it now.
+ O: о, это. я раньше управлял этим местом.\nпохоже, теперь им заправляет семья.
+ N: а, этот. я раньше им управлял.\nвидать, теперь семья поставила туда его.
+ W: «the family has him running it» — им заведует хигаси, а не «заправляет семья»
+ +1 A yakuza arcade?\nThey have a casino in the back or something? | якудзовский игровой зал?\nу них там казино в подвале или что-то типа того?
+14 r55#6 [смысл; смысл]
+ -1 Yeah. Looks like it's called Charles? | ага. кажется, он называется "чарльз"?
+ E: Oh, that. I used to manage the place.\nGuess the family has him running it now.
+ O: о, это. я раньше управлял этим местом.\nпохоже, теперь им заправляет семья.
+ N: а, этот. я раньше им управлял.\nвидать, теперь семья поставила туда его.
+ W: «the family has him running it» — им заведует хигаси, а не «заправляет семья»
+ +1 A yakuza arcade?\nThey have a casino in the back or something? | якудзовский игровой зал?\nу них там казино в подвале или что-то типа того?
+15 r57#4 [калька; калька]
+ -1 A yakuza arcade?\nThey have a casino in the back or something? | якудзовский игровой зал?\nу них там казино в подвале или что-то типа того?
+ E: Naw, we just used it for deals every so often.\nIt's pretty much a regular shop. Y'know, for kids.
+ O: не, мы просто использовали его для сделок время от времени.\nв основном это обычный магазин. ну, знаешь, для детей.
+ N: не, мы просто иногда проворачивали там сделки.\nа так это обычный зал. ну, знаешь, для детей.
+ W: «pretty much a regular shop» → не «в основном это обычный магазин»
+ +1 Okay. I'll see what I can find. | хорошо. посмотрю, что смогу найти.
+16 r57#6 [калька; калька]
+ -1 A yakuza arcade?\nThey have a casino in the back or something? | якудзовский игровой зал?\nу них там казино в подвале или что-то типа того?
+ E: Naw, we just used it for deals every so often.\nOther than that, it's still all family-friendly.
+ O: не, мы просто использовали его для сделок время от времени.\nв остальном, это всё ещё место для семейного отдыха.
+ N: не, мы просто иногда проворачивали там сделки.\nа так там всё прилично, хоть с детьми приходи.
+ W: «family-friendly» → не «место для семейного отдыха»
+ +1 Okay. I'll see what I can find. | хорошо. посмотрю, что смогу найти.
+17 r63#4 [калька; калька]
+ -1 Right, I'll change real quick. | точно, я быстро переоденусь.
+ E: I was thinking maybe school uniform?\nYou'd blend in perfectly.
+ O: я думал, может быть, школьная форма?\nты идеально впишешься.
+ N: может, школьная форма?\nидеально впишешься.
+ W: «I was thinking maybe» → не «я думал, может быть»
+ +1 You do know how old I am, right? | ты в курсе, сколько мне лет?
+18 r63#6 [калька; калька]
+ -1 Makes sense, but what kind...? | логично, но во что...?
+ E: I was thinking maybe school uniform?\nYou'd blend in perfectly.
+ O: я думал, может быть, школьная форма?\nты идеально впишешься.
+ N: может, школьная форма?\nидеально впишешься.
+ W: «I was thinking maybe» → не «я думал, может быть»
+ +1 You know how old I am, right? | ты в курсе, сколько мне лет?
+19 r66#4 [калька; калька]
+ -1 Look, you're never gonna get anywhere as a detective\nif you're too embarrassed to dress like a kid. | слушай, ты никогда не станешь хорошим детективом,\nесли тебе слишком стыдно одеваться как ребёнок.
+ E: ...If you say so.
+ O: ...если ты так говоришь.
+ N: ...ну, раз ты так считаешь.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 Got it. | понял.
+20 r66#6 [калька; калька]
+ -1 Look, you're never gonna get anywhere as a detective\nif you're too embarrassed to dress like a kid. | слушай, ты никогда не станешь хорошим детективом,\nесли тебе слишком стыдно одеваться как ребёнок.
+ E: ...If you say so.
+ O: ...если ты так говоришь.
+ N: ...ну, раз ты так считаешь.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 All right. | хорошо.
+21 r76#4 [калька; калька]
+ -1 Sorry about that, kid.\nHere, go have some fun. | извини, малыш.\nвот, иди повеселись.
+ E: Whoa, really!?\nThanks, mister!
+ O: вау, правда!?\nспасибо, мистер!
+ N: ух ты, правда!?\nспасибо, дяденька!
+ W: «mister» от ребёнка → не «мистер»
+ +1 Heh. | хех.
+22 r76#6 [калька; калька]
+ -1 Sorry about that, kid.\nHere, go have some fun. | извини, малыш.\nвот, иди, развлекись.
+ E: Really!?\nThanks, mister!
+ O: правда!?\nспасибо, мистер!
+ N: правда!?\nспасибо, дяденька!
+ W: то же, вариант #6
+ +1 ...Heh. | ...хех.
+23 r86#4 [калька; калька]
+ -1 Let's not worry about that now. | давай не будем об этом сейчас.
+ E: So? What do you want?
+ O: так? чего ты хочешь?
+ N: ну? чего тебе?
+ W: «so?» → не «так?»
+ +1 Kaito-san's worried\nabout you, you know. | кайто-сан волнуется\nза тебя, знаешь ли.
+24 r88#4 [калька; калька]
+ -1 Kaito-san's worried\nabout you, you know. | кайто-сан волнуется\nза тебя, знаешь ли.
+ E: Oh yeah?
+ O: ах да?
+ N: вот как?
+ W: «oh yeah?» → не «ах да?»
+ +1 Far as he can tell, you're nothing\nlike you were in the old days. | насколько он может судить, ты совсем\nне такой, как раньше.
+25 r88#6 [калька; калька]
+ -1 Kaito-san's worried about you. | кайто-сан волнуется за тебя.
+ E: Oh yeah?
+ O: ах да?
+ N: вот как?
+ W: «oh yeah?» → не «ах да?»
+ +1 You were like a brother to him.\nBut you're not the guy he used to know. | ты был ему как брат.\nно ты уже не тот парень, которого он знал.
+26 r90#4 [калька; калька]
+ -1 Far as he can tell, you're nothing\nlike you were in the old days. | насколько он может судить, ты совсем\nне такой, как раньше.
+ E: Why the fuck would I be?
+ O: с чего бы мне быть таким \n же?
+ N: а с какого хрена мне быть\nпрежним?
+ W: «why the fuck would I be?» — «с чего бы мне быть таким же» неясно
+ +1 And who the fuck cares?\nThis is how the yakuza roll. | и кого это волнует?\nтак живут якудза.
+27 r92#4 [калька; калька]
+ -1 And who the fuck cares?\nThis is how the yakuza roll. | и кого это волнует?\nтак живут якудза.
+ E: Right.\nExcept it's all a big act, isn't it?
+ O: верно.\nтолько это всё игра, не так ли?
+ N: ну-ну.\nтолько это всё напускное, да?
+ W: «it's all a big act, isn't it?» → не «не так ли?»
+ +1 Huh? | а?

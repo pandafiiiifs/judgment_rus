@@ -1,0 +1,148 @@
+## speech_list_judge_main_c07
+1 r352#4 [калька; калька]
+ -1 (Though with how much time he spends at Tender,\nhe probably knows more about booze than bakeries.) | (хотя, учитывая, сколько времени он проводит в "тендере",\nон, вероятно, знает больше о выпивке, чем о выпечке.)
+ E: (Either way, Kuroiwa's got him on lockdown right now.\nWouldn't be very smart to be seen together.)
+ O: (в любом случае, куроива сейчас держит его на коротком поводке.\nне очень умно было бы показываться вместе.)
+ N: (к тому же куроива сейчас держит его на коротком поводке.\nпоказываться вместе было бы неразумно.)
+ W: «either way» → не «в любом случае»
+ +1 (But who else would be able to help...?) | (но кто ещё сможет помочь...?)
+2 r352#6 [калька; калька]
+ -1 (Though with how much time he spends at Tender,\nhe probably knows more about booze than bakeries.) | (хотя, учитывая, сколько времени он проводит в "тендере",\nон, вероятно, знает больше о выпивке, чем о выпечке.)
+ E: (Either way, Kuroiwa's got him on lockdown right now.\nWouldn't be very smart to be seen together.)
+ O: (в любом случае, куроива сейчас держит его на коротком поводке.\nне очень умно было бы показываться вместе.)
+ N: (к тому же куроива сейчас держит его на коротком поводке.\nпоказываться вместе было бы неразумно.)
+ W: «either way» → не «в любом случае»
+ +1 (But who else would be able to help...?) | (но кто ещё сможет помочь...?)
+3 r356#4 [калька; калька]
+ -1 (Though I'm sure she'd just\nget suspicious if I did that.) | (хотя я уверен, что она просто\nзаподозрит что-то, если я это сделаю.)
+ E: (I can't talk to her about it\nuntil I actually have the dessert in question.)
+ O: (я не могу говорить с ней об этом,\nпока у меня на самом деле нет этого десерта.)
+ N: (я не могу говорить с ней об этом,\nпока у меня нет этого самого десерта.)
+ W: «until I actually have the dessert in question» → не «пока у меня на самом деле нет этого десерта»
+ +1 (But who else would be able to help...?) | (но кто ещё сможет помочь...?)
+4 r356#6 [калька; калька]
+ -1 (Though I'm sure she'd just\nget suspicious if I did that.) | (хотя я уверен, что она просто\nзаподозрит что-то, если я это сделаю.)
+ E: (I can't talk to her about it\nuntil I actually have the dessert in question.)
+ O: (я не могу говорить с ней об этом,\nпока у меня на самом деле нет этого десерта.)
+ N: (я не могу говорить с ней об этом,\nпока у меня нет этого самого десерта.)
+ W: «until I actually have the dessert in question» → не «пока у меня на самом деле нет этого десерта»
+ +1 (But who else would be able to help...?) | (но кто ещё сможет помочь...?)
+5 r358#4 [калька; калька]
+ -1 (But who else would be able to help...?) | (но кто ещё сможет помочь...?)
+ E: (I bet Tsukumo could find something\nreally easily.)
+ O: (спорим, цукумо мог бы найти что-нибудь\nочень легко.)
+ N: (цукумо наверняка без труда\nнайдёт что-нибудь.)
+ W: «I bet Tsukumo could find something really easily» → не «спорим, цукумо мог бы найти очень легко»
+ +1 (Hey, that's a good idea!\nI can have him do another search for me!) | (эй, отличная мысль!\nпопрошу его ещё раз поискать!)
+6 r358#6 [калька; калька]
+ -1 (But who else would be able to help...?) | (но кто ещё сможет помочь...?)
+ E: (I bet Tsukumo could find something\nreally easily.)
+ O: (спорим, цукумо мог бы найти что-нибудь\nочень легко.)
+ N: (цукумо наверняка без труда\nнайдёт что-нибудь.)
+ W: «I bet Tsukumo could find something really easily» → не «спорим, цукумо мог бы найти очень легко»
+ +1 (Hey, that's a good idea!\nI can have him do another search for me!) | (эй, отличная мысль!\nпопрошу его ещё раз поискать!)
+7 r359#4 [калька; калька]
+ -1 (I bet Tsukumo could find something\nreally easily.) | (цукумо наверняка без труда\nнайдёт что-нибудь.)
+ E: (Hey, that's a good idea!\nI can have him do another search for me!)
+ O: (эй, это хорошая идея!\nя могу попросить его ещё раз поискать для меня!)
+ N: (эй, отличная мысль!\nпопрошу его ещё раз поискать!)
+ W: «I can have him do another search for me» → не «я могу попросить его ещё раз поискать для меня»
+ +1 (Just gotta give him a call.) | (просто нужно ему позвонить.)
+8 r359#6 [калька; калька]
+ -1 (I bet Tsukumo could find something\nreally easily.) | (цукумо наверняка без труда\nнайдёт что-нибудь.)
+ E: (Hey, that's a good idea!\nI can have him do another search for me!)
+ O: (эй, это хорошая идея!\nя могу попросить его ещё раз поискать для меня!)
+ N: (эй, отличная мысль!\nпопрошу его ещё раз поискать!)
+ W: «I can have him do another search for me» → не «я могу попросить его ещё раз поискать для меня»
+ +1 (Just gotta give him a call.) | (просто нужно ему позвонить.)
+9 r362#4 [калька; калька]
+ -1 How's it going, Yagami-shi? | как дела, ягами-ши?
+ E: There's something I need help finding.
+ O: мне нужно найти кое-что.
+ N: помоги мне кое-что найти.
+ W: «there's something I need help finding» → не «мне нужно найти кое-что»
+ +1 What is it this time? | что на этот раз?
+10 r365#4 [калька; калька]
+ -1 I need the king of desserts. Something that\na sweet tooth hound would do anything to get. | мне нужен король десертов. что-то,\nради чего сладкоежка пошёл бы на всё.
+ E: Hehehe, that's the oldest trick in the book!\nYou think a modern woman's gonna fall for that one?
+ O: хе-хе, это самый старый трюк в книге!\nдумаешь, современная женщина на это поведётся?
+ N: хе-хе, это же старо как мир!\nдумаешь, современная женщина на это поведётся?
+ W: «the oldest trick in the book» → не «самый старый трюк в книге»
+ +1 Oh yeah. Guys still do it,\nand girls still eat it up. | о да. парни так до сих пор делают,\nа девушки до сих пор ведутся.
+11 r365#6 [калька; калька]
+ -1 I need something for a real hardcore sweet tooth.\nSome dessert that a girl would just about die for. | мне нужно что-то для настоящей сладкоежки.\nдесерт, ради которого девушка готова умереть.
+ E: Hehehe! Yagami-shi, that's the oldest trick in the book!\nYou think a modern woman would really fall for that?
+ O: хе-хе! ягами-ши, это самый старый трюк в книге!\nдумаешь, современная женщина на это поведётся?
+ N: хе-хе! ягами-ши, это же старо как мир!\nдумаешь, современная женщина на это поведётся?
+ W: то же, вариант #6
+ +1 Oh yeah. Guys still do it,\nand girls still eat it up. | о да. парни так до сих пор делают,\nа девушки до сих пор ведутся.
+12 r366#4 [калька; калька]
+ -1 Hehehe, that's the oldest trick in the book!\nYou think a modern woman's gonna fall for that one? | хе-хе, это же старо как мир!\nдумаешь, современная женщина на это поведётся?
+ E: Oh yeah. Guys still do it,\nand girls still eat it up.
+ O: о да. парни всё ещё делают это,\nа девушки всё ещё ведутся.
+ N: о да. парни так до сих пор делают,\nа девушки до сих пор ведутся.
+ W: «guys still do it» → не «парни всё ещё делают это»
+ +1 Really? Dating sounds pretty stupid. But anyway,\nI'm up for a search. Hit me with some keywords. | серьёзно? эти свидания — какая-то глупость. ну ладно,\nпоищу. давай ключевые слова.
+13 r366#6 [калька; калька]
+ -1 Hehehe! Yagami-shi, that's the oldest trick in the book!\nYou think a modern woman would really fall for that? | хе-хе! ягами-ши, это же старо как мир!\nдумаешь, современная женщина на это поведётся?
+ E: Oh yeah. Guys still do it,\nand girls still eat it up.
+ O: о да. парни всё ещё делают это,\nа девушки всё ещё ведутся.
+ N: о да. парни так до сих пор делают,\nа девушки до сих пор ведутся.
+ W: «guys still do it» → не «парни всё ещё делают это»
+ +1 Is that so? Well, give me some keywords\nand I'll scan Chatter for you again. | вот как? ну, давай ключевые слова,\nи я снова просканирую "чаттер".
+14 r367#4 [калька; калька]
+ -1 Oh yeah. Guys still do it,\nand girls still eat it up. | о да. парни так до сих пор делают,\nа девушки до сих пор ведутся.
+ E: Really? Dating sounds pretty stupid. But anyway,\nI'm up for a search. Hit me with some keywords.
+ O: серьёзно? свидания кажутся довольно глупыми. но в любом случае,\nя готов к поиску. давай ключевые слова.
+ N: серьёзно? эти свидания — какая-то глупость. ну ладно,\nпоищу. давай ключевые слова.
+ W: «but anyway» → не «но в любом случае»; «я готов к поиску» — калька
+ +1 Hm, let's try "sweets" and "limited." | хм, давай попробуем "сладости" и "лимитированные".
+15 r367#6 [калька; калька]
+ -1 Oh yeah. Guys still do it,\nand girls still eat it up. | о да. парни так до сих пор делают,\nа девушки до сих пор ведутся.
+ E: Is that so? Well, give me some keywords\nand I'll scan Chatter for you again.
+ O: в самом деле? ну, давай ключевые слова,\nи я снова просканирую "чаттер" для тебя.
+ N: вот как? ну, давай ключевые слова,\nи я снова просканирую "чаттер".
+ W: «is that so?» → не «в самом деле?»; лишнее «для тебя»
+ +1 Okay... How about:\n"sweets" and "limited"? | хорошо... как насчёт:\n"сладости" и "лимитированные"?
+16 r375#4 [калька; калька]
+ -1 Nope, barely made a dent.\nGuess the whole country's dying for matcha. | нет, почти ничего не изменилось.\nпохоже, вся страна сходит с ума по матче.
+ E: It's the only damn flavor anyone makes!
+ O: это единственный чёртов вкус, который кто-либо \n делает!
+ N: сейчас все только этот\nчёртов вкус и делают!
+ W: «the only damn flavor anyone makes» → не «единственный чёртов вкус, который кто-либо делает»
+ +1 Well, looks like that's out of the question.\nLet's uh, try something else. | ну, похоже, это не подходит.\nдавай, э-э, попробуем что-нибудь другое.
+17 r375#6 [калька; калька]
+ -1 No good there. Barely made a dent.\nGuess the whole country's dying for matcha. | ничего хорошего. почти ничего не изменилось.\nпохоже, вся страна сходит с ума по матче.
+ E: For crying out loud, it's the only goddamn flavor\nanyone makes these days!
+ O: господи, это единственный чёртов вкус,\nкоторый кто-либо делает в эти дни!
+ N: господи, сейчас все только этот\nчёртов вкус и делают!
+ W: то же, вариант #6; «в эти дни» — калька
+ +1 Well, looks like matcha's out of the question.\nLet's try something else. | ну, похоже, матча не подходит.\nдавай попробуем что-нибудь другое.
+18 r379#4 [калька; калька]
+ -1 Nah, she's not too picky. | не, она не слишком привередлива.
+ E: How about we try something else then?
+ O: как насчёт того, чтобы попробовать что-нибудь \n ещё?
+ N: тогда, может, попробуем\nчто-нибудь ещё?
+ W: «how about we try» → не «как насчёт того, чтобы попробовать»
+ +1 Incredible!\nYou narrowed it down to one result! | невероятно!\nты сузил поиск до одного результата!
+19 r379#6 [калька; калька]
+ -1 Nah, not especially. | нет, не особо.
+ E: Mm, well... How about we try\nsomething else, then?
+ O: хм, ну... как насчёт того, чтобы попробовать\nчто-нибудь ещё?
+ N: хм, ну... тогда, может,\nпопробуем что-нибудь ещё?
+ W: то же, вариант #6
+ +1 Whoa, awesome!\nYou narrowed it down to one result! | ух ты, потрясающе!\nты сузил поиск до одного результата!
+20 r382#4 [калька; калька]
+ -1 Really!? Nice! | серьёзно!? отлично!
+ E: (Wait, this is Hoshino's account!\nThis is what he posts about?)
+ O: (подожди, это аккаунт хошино!\nвот о чём он пишет?)
+ N: (стоп, это аккаунт хошино!\nтак вот о чём он пишет?)
+ W: «wait» в мыслях → не «подожди»
+ +1 ...Yagami-shi? | ...ягами-ши?
+21 r382#6 [калька; калька]
+ -1 Seriously? Great! | серьёзно? здорово!
+ E: (Wait, this is Hoshino's account!\nThis is what he posts about?)
+ O: (подожди, это аккаунт хошино!\nвот о чём он пишет?)
+ N: (стоп, это аккаунт хошино!\nтак вот о чём он пишет?)
+ W: «wait» в мыслях → не «подожди»
+ +1 ...Yagami-shi? | ...ягами-ши?

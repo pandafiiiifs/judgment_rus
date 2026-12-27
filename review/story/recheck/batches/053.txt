@@ -1,0 +1,176 @@
+## speech_list_judge_main_c05
+1 r179#6 [калька; калька]
+ -1 I mean, he went through the trouble of\nhiding it in my office of all places. | в смысле, он же постарался\nспрятать его именно в моём кабинете.
+ E: He probably just wanted to stir up\nsome fast, messy chaos... I guess.
+ O: он, наверное, просто хотел устроить\nбыстрый и грязный хаос... наверное.
+ N: он, наверное, просто хотел\nпоскорее устроить переполох... видимо.
+ W: «fast, messy chaos» → не «быстрый и грязный хаос»
+ +1 ...Ah! I found the number.\nIt's listed on the internet... | ...а! я нашёл номер.\nон есть в интернете...
+2 r189#4 [калька; калька]
+ -1 Okubo, Okubo... | окубо, окубо...
+ E: Wait, he was your client, wasn't he?
+ O: погоди, он был твоим клиентом, не \n так ли?
+ N: погоди, он ведь был\nтвоим клиентом?
+ W: «wasn't he?» → не «не так ли?»
+ +1 Yeah, exactly. | да, точно.
+3 r189#6 [калька; калька]
+ -1 Okubo...? | окубо...?
+ E: Wait, he was your client... wasn't he?
+ O: погоди, он был твоим клиентом... не \n так ли?
+ N: погоди, он ведь был\nтвоим клиентом...?
+ W: то же, вариант #6
+ +1 Yeah, that's him. | да, это он.
+4 r192#4 [калька; калька]
+ -1 Yeah, exactly. | да, точно.
+ E: He worked as a contract laundry man\nfor the center.
+ O: он работал в центре по контракту \n прачечником.
+ N: он работал по контракту в прачечной,\nкоторая обслуживала центр.
+ W: «contract laundry man» → не «прачечником»
+ +1 Every two or three days, he'd stop by\nto pick up their dirty linens. | каждые два-три дня он заезжал,\nчтобы забрать их грязное бельё.
+5 r195#6 [калька; калька]
+ -1 And, according to the police report,\nhe carried the body out in a bundle of sheets. | и, согласно полицейскому отчету,\nон вынес тело в тюке с простынями.
+ E: ...Right. And you were the one responsible\nfor clearing Okubo's name. 
+ O: ...верно. и ты был тем, кто\nочистил имя окубо.
+ N: ...верно. и именно ты добился\nоправдания окубо.
+ W: «you were the one responsible for clearing» → не «ты был тем, кто очистил имя»
+ +1 But then, once he was free... | но потом, когда он вышел на\nсвободу...
+6 r197#4 [калька; калька]
+ -1 But then he...\nHe got free and... | но потом он...\nон вышел на свободу и...
+ E: You can stop there.
+ O: можешь остановиться.
+ N: можешь не продолжать.
+ W: «you can stop there» → не «можешь остановиться»
+ +1 But why would Shintani-sensei have called the ADDC?\nWho would he even talk to? | но зачем шинтани-сенсею звонить в цпрл?\nс кем бы он там говорил?
+7 r197#6 [калька; калька]
+ -1 But then, once he was free... | но потом, когда он вышел на\nсвободу...
+ E: You can stop there.
+ O: можешь остановиться.
+ N: можешь не продолжать.
+ W: «you can stop there» → не «можешь остановиться»
+ +1 But then... why would Shintani-sensei call the ADDC?\nWho would he even talk to? | но зачем шинтани-сенсею звонить в цпрл?\nс кем бы он там говорил?
+8 r202#4 [калька; калька]
+ -1 But it's getting late. | но уже поздно.
+ E: You should go home.\nWe both need some shut eye, yeah?
+ O: тебе следует идти домой.\nнам обоим нужно поспать, да?
+ N: тебе пора домой.\nнам обоим нужно поспать, да?
+ W: «you should go home» → не «тебе следует идти домой»
+ +1 Yeah, we can start fresh tomorrow.\nWhere do we want to meet? | да, завтра начнём на свежую голову.\nгде встретимся?
+9 r202#6 [калька; калька]
+ -1 Then again, it's getting late. | с другой стороны, уже поздно.
+ E: You should go home, Hoshino-kun.\nWe both need some shuteye, yeah?
+ O: тебе следует идти домой, хошино-кун.\nнам обоим нужно поспать, да?
+ N: тебе пора домой, хошино-кун.\nнам обоим нужно поспать, да?
+ W: то же, вариант #6
+ +1 Yeah, we can start fresh tomorrow.\nWhere do we want to meet? | да, завтра начнём на свежую голову.\nгде встретимся?
+10 r203#4 [калька; калька]
+ -1 You should go home.\nWe both need some shut eye, yeah? | тебе пора домой.\nнам обоим нужно поспать, да?
+ E: Yeah, we can start fresh tomorrow.\nWhere do we want to meet?
+ O: да, мы можем начать завтра с чистого листа.\nгде мы хотим встретиться?
+ N: да, завтра начнём на свежую голову.\nгде встретимся?
+ W: «start fresh» → не «начать с чистого листа»; «где мы хотим встретиться» — калька
+ +1 Oh right... | ах да...
+11 r203#6 [калька; калька]
+ -1 You should go home, Hoshino-kun.\nWe both need some shuteye, yeah? | тебе пора домой, хошино-кун.\nнам обоим нужно поспать, да?
+ E: Yeah, we can start fresh tomorrow.\nWhere do we want to meet?
+ O: да, мы можем начать завтра с чистого листа.\nгде мы хотим встретиться?
+ N: да, завтра начнём на свежую голову.\nгде встретимся?
+ W: «start fresh» → не «начать с чистого листа»; «где мы хотим встретиться» — калька
+ +1 Oh, right. | ах, точно.
+12 r205#4 [калька; калька]
+ -1 Oh right... | ах да...
+ E: We wanna keep this a secret\nfrom Genda-sensei, after all.
+ O: мы же хотим сохранить это в секрете\nот генды-сенсея, в конце концов.
+ N: мы же хотим, чтобы генда-сенсей\nни о чём не узнал.
+ W: «keep this a secret... after all» → не «сохранить в секрете... в конце концов»
+ +1 There's an arcade called Charles up on\nPark Boulevard. That should work for now. | на парк-бульваре есть игровой зал\n"чарльз". пока сойдёт.
+13 r205#6 [калька; калька]
+ -1 Oh, right. | ах, точно.
+ E: Gotta keep this a secret from\nGenda-sensei, after all.
+ O: надо сохранить это в секрете от\nгенды-сенсея, в конце концов.
+ N: надо, чтобы генда-сенсей\nни о чём не узнал.
+ W: то же, вариант #6
+ +1 There's an arcade called Charles up on\nPark Boulevard. That should work for now. | на парк-бульваре есть игровой зал\n"чарльз". пока сойдёт.
+14 r206#4 [смысл; смысл]
+ -1 We wanna keep this a secret\nfrom Genda-sensei, after all. | мы же хотим, чтобы генда-сенсей\nни о чём не узнал.
+ E: There's an arcade called Charles up on\nPark Boulevard. That should work for now.
+ O: есть игровая площадка под названием "чарльз" на\nпарк-бульваре. это должно пока подойти.
+ N: на парк-бульваре есть игровой зал\n"чарльз". пока сойдёт.
+ W: «arcade» — игровой зал, а не «игровая площадка»
+ +1 Okay, I'll let Kaito-san know. | хорошо, я сообщу кайто-сану.
+15 r206#6 [смысл; смысл]
+ -1 Gotta keep this a secret from\nGenda-sensei, after all. | надо, чтобы генда-сенсей\nни о чём не узнал.
+ E: There's an arcade called Charles up on\nPark Boulevard. That should work for now.
+ O: есть игровая площадка под названием "чарльз" на\nпарк-бульваре. это должно пока подойти.
+ N: на парк-бульваре есть игровой зал\n"чарльз". пока сойдёт.
+ W: «arcade» — игровой зал, а не «игровая площадка»
+ +1 Okay, I'll be sure to let\nKaito-san know. | хорошо, я обязательно сообщу\nкайто-сану.
+16 r218#4 [калька; калька]
+ -1 It's okay, Higashi-san. I think we all know\nyou're nicer than you let on. | всё в порядке, хигаши-сан. я думаю, мы все знаем,\nчто ты добрее, чем кажешься.
+ E: What the hell!?
+ O: что за черт!?
+ N: чего-о!?
+ W: возмущённое «what the hell!?» → не «что за черт!?»
+ +1 Damn, and you're braver than you look,\nHoshino-kun. | черт, а ты смелее, чем кажешься,\nхошино-кун.
+17 r218#6 [смысл; смысл]
+ -1 It's all right, really! We can all tell\nyou're nicer than you let on. | всё в порядке, правда! мы все видим,\nчто ты добрее, чем кажешься.
+ E: What was that!?
+ O: что это было!?
+ N: что ты сказал!?
+ W: «what was that!?» — возмущённый переспрос
+ +1 Wow. You're braver than\nyou look, Hoshino. | ого. ты смелее, чем\nкажешься, хошино.
+18 r220#4 [калька; калька]
+ -1 Damn, and you're braver than you look,\nHoshino-kun. | черт, а ты смелее, чем кажешься,\nхошино-кун.
+ E: You got the skills to back it up?
+ O: у тебя есть навыки, чтобы подтвердить \n это?
+ N: а подкрепить это умением\nможешь?
+ W: «you got the skills to back it up?» → не «есть навыки, чтобы подтвердить»
+ +1 Just a third degree blackbelt. | всего лишь третий дан по карате.
+19 r220#6 [калька; калька]
+ -1 Wow. You're braver than\nyou look, Hoshino. | ого. ты смелее, чем\nкажешься, хошино.
+ E: You have the skill\nto back that bravery up?
+ O: у тебя есть навыки,\nчтобы подтвердить эту смелость?
+ N: а подкрепить свою смелость\nумением можешь?
+ W: то же, вариант #6
+ +1 Just a third degree\nblack belt in karate. | всего лишь третий дан\nпо карате.
+20 r225#4 [калька; калька]
+ -1 Not that I've ever had to use it. | не то чтобы мне когда-либо приходилось\nим пользоваться.
+ E: Well, wanna call this meeting to order?
+ O: что ж, хотите начать собрание?
+ N: ну что, начнём собрание?
+ W: «wanna call this meeting to order?» → не «хотите начать собрание?»
+ +1 Sure, I'll do the honors. | давай, начну я.
+21 r226#4 [калька; калька]
+ -1 Well, wanna call this meeting to order? | ну что, начнём собрание?
+ E: Sure, I'll do the honors.
+ O: конечно, я возьму на себя эту \n честь.
+ N: давай, начну я.
+ W: «I'll do the honors» → не «я возьму на себя эту честь»
+ +1 Masamichi Shintani of the Genda Law Office,\nhas been murdered. | масамичи шинтани из юридической фирмы "генда"\nбыл убит.
+22 r230#4 [калька; калька]
+ -1 And I'll need all of your help\nto track him down. | и мне понадобится ваша помощь,\nчтобы выследить его.
+ E: The ADDC, huh?\nWeird time for that to come up again.
+ O: цпрл, да?\nстранное время, чтобы это всплыло снова.
+ N: цпрл, да?\nстранно, что это снова всплыло именно сейчас.
+ W: «weird time for that to come up again» → не «странное время, чтобы это всплыло»
+ +1 Again? It's come up before? | снова? это уже всплывало раньше?
+23 r230#6 [калька; калька]
+ -1 Everyone... I'll need your help\nto track him down. | ребята... мне понадобится ваша помощь,\nчтобы выследить его.
+ E: The ADDC, huh?\nWeird time for that to come up again.
+ O: цпрл, да?\nстранное время, чтобы это всплыло снова.
+ N: цпрл, да?\nстранно, что это снова всплыло именно сейчас.
+ W: «weird time for that to come up again» → не «странное время, чтобы это всплыло»
+ +1 You're already familiar\nwith them, Yagami-san? | ты уже знаком\nс ними, ягами-сан?
+24 r235#4 [калька; калька]
+ -1 Hm. I think I remember them being\nin the news a lot last year. | хм. кажется, я помню, что о\nних много писали в прошлом году.
+ E: Something about a new drug\nthat could win a Nobel Prize.
+ O: что-то о новом лекарстве,\nкоторое может получить нобелевскую премию.
+ N: что-то о новом лекарстве,\nза которое могут дать нобелевскую премию.
+ W: «a drug that could win a Nobel Prize» — лекарство премию не получает
+ +1 Yeah, here it is. | да, вот оно.
+25 r235#6 [калька; калька]
+ -1 I heard a little about the ADDC.\nWeren't they in the news a lot last year? | я немного слышал о цпрл.\nразве о них не много писали в прошлом году?
+ E: Something like... a new drug\nthat could win a Nobel Prize?
+ O: что-то вроде... нового лекарства,\nкоторое может получить нобелевскую премию?
+ N: что-то вроде... нового лекарства,\nза которое могут дать нобелевскую премию?
+ W: то же, вариант #6
+ +1 Yes. Here it is. | да. вот оно.

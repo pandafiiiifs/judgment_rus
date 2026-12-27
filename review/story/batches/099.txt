@@ -1,0 +1,265 @@
+## speech_list_judge_main_c09
+1 r83#4
+ E: And the odds that one member of that couple will\ndevelop it themselves is 50-50.
+ R: а вероятность того, что один из членов этой пары\nзаболеет сам, составляет 50 на 50.
+2 r83#6
+ E: And the odds that one member of that couple\nwill develop it themselves...? 50-50.
+ R: а вероятность того, что один из членов этой пары\nзаболеет сам...? 50 на 50.
+3 r85#4
+ E: No matter how you look at it,\ndementia is an inescapable issue.
+ R: как ни посмотри,\nдеменция - это неизбежная проблема.
+4 r85#6
+ E: There's no denying that dementia\nis an inescapable issue.
+ R: нельзя отрицать, что деменция\nявляется неизбежной проблемой.
+5 r86#4
+ E: If I ever experienced symptoms myself,\nI'd go to the doctor straight away.
+ R: если бы у меня когда-нибудь появились симптомы,\nя бы сразу пошел к врачу.
+6 r86#6
+ E: If I ever experienced symptoms myself...\nI'd go straight to the doctor.
+ R: если бы у меня когда-нибудь появились симптомы...\nя бы сразу пошел к врачу.
+7 r87#4
+ E: In some cases, they can slow the progress\nenough that you can even keep working.
+ R: в некоторых случаях они могут замедлить прогрессирование\nнастолько, что вы даже сможете продолжать работать.
+8 r87#6
+ E: In some cases, the docs can slow the disease down.\nEnough that you can even keep working.
+ R: в некоторых случаях врачи могут замедлить развитие болезни.\nнастолько, что вы даже сможете продолжать работать.
+9 r89#4
+ E: I guess my point is, dementia's not something\nto fear. It's a possibility to prepare for.
+ R: я хочу сказать, что деменция - это не то,\nчего стоит бояться. это возможность подготовиться.
+10 r89#6
+ E: My point is, dementia's not some farfetched horror story.\nIt's a fact of life.
+ R: я хочу сказать, что деменция - это не какая-то надуманная страшилка.\nэто факт жизни.
+11 r90#4
+ E: Our biggest enemy is ignorance and apathy.\nKinda reminds me of someone.
+ R: наш главный враг - невежество и апатия.\nчем-то напоминает мне кое-кого.
+12 r90#6
+ E: The way I see it... The real dangers here are\nignorance and apathy. Reminds me of someone... 
+ R: на мой взгляд... настоящая опасность здесь - это\nневежество и апатия. напоминает мне кое-кого...
+13 r91#4
+ E: ...If you say so.
+ R: ...если ты так говоришь.
+14 r91#6
+ E: I'm listening.
+ R: я слушаю.
+15 r92#4
+ E: Good. I'd like to give you a rundown of what\nexactly Alzheimer's is, then. You interested?
+ R: хорошо. тогда я хотел бы вкратце рассказать тебе о том,\nчто такое болезнь альцгеймера. тебе интересно?
+16 r92#6
+ E: I'd like to give you a rundown of what exactly\nAlzheimer's is, then. You interested?
+ R: тогда я хотел бы вкратце рассказать тебе о том,\nчто такое болезнь альцгеймера. тебе интересно?
+17 r93#4
+ E: You're gonna even if I say no, right?
+ R: ты всё равно это сделаешь, даже \n если я скажу нет, верно?
+18 r93#6
+ E: You'd do it even\nif I said no, right?
+ R: ты бы это сделал, даже если \n бы я сказал нет, верно?
+19 r94#4
+ E: You bet I would.\nNow, let's begin.
+ R: ещё бы. а теперь начнём.
+20 r94#6
+ E: You bet.\nNow, let's begin.
+ R: ещё бы. начнём.
+21 r95#4
+ E: Out of all the diseases that can cause dementia,\nAlzheimer's accounts for roughly 70% of cases.
+ R: из всех заболеваний, которые могут вызвать деменцию,\nболезнь альцгеймера составляет примерно 70% случаев.
+22 r95#6
+ E: Out of all the diseases that can cause dementia,\nAlzheimer's accounts for roughly 70% of cases.
+ R: из всех заболеваний, которые могут вызвать деменцию,\nна болезнь альцгеймера приходится примерно 70% случаев.
+23 r96#4
+ E: It's believed to be brought about by build-up of\na protein called amyloid beta in the brain.
+ R: считается, что это происходит из-за накопления\nбелка под названием бета-амилоид в мозге.
+24 r96#6
+ E: It's believed to be brought about by build-up\nof a protein called amyloid beta in the brain.
+ R: считается, что это вызвано накоплением\nбелка, называемого бета-амилоидом, в мозге.
+25 r97#4
+ E: When that happens, nerve cells start dying off\nand the brain begins to atrophy.
+ R: когда это происходит, нервные клетки начинают отмирать,\nи мозг начинает атрофироваться.
+26 r97#6
+ E: Nerve cells start dying off,\nand the brain begins to atrophy.
+ R: нервные клетки начинают отмирать,\nи мозг начинает атрофироваться.
+27 r98#4
+ E: So to put this in layman's terms...\nWaste buildup kind of shrinks the brain.
+ R: проще говоря...\nиз-за накопления отходов мозг как бы сжимается.
+28 r98#6
+ E: So basically, with all that waste buildup in the brain...\nit starts to shrink?
+ R: так, в общем, из-за всех этих накоплений отходов в мозге...\nон начинает сжиматься?
+29 r99#4
+ E: That's one way to put it, yes.
+ R: можно и так сказать, да.
+30 r99#6
+ E: ...To put it roughly, yes.
+ R: ...грубо говоря, да.
+31 r100
+ E: But even that is just a theory at this point.\nThere's still much to learn about Alzheimer's.
+ R: но даже это пока только теория.\nо болезни альцгеймера еще многое предстоит узнать.
+32 r101#4
+ E: And when your brain shrinks?
+ R: а когда твой мозг сжимается?
+33 r101#6
+ E: And what happens when\nyour brain shrinks?
+ R: а что происходит, когда\nтвой мозг сжимается?
+34 r102
+ E: Your memory is impaired.
+ R: твоя память ухудшается.
+35 r103#4
+ E: Let me explain. There are three processes\ninvolved in memory: encoding, storage, and retrieval.
+ R: позвольте объяснить. в памяти участвуют три процесса:\nкодирование, хранение и извлечение.
+36 r103#6
+ E: Let me explain. There are three processes involved\nin memory: encoding, storage, and retrieval.
+ R: позвольте объяснить. в памяти задействованы три процесса:\nкодирование, хранение и воспроизведение.
+37 r104#4
+ E: Alzheimer's impairs the first step, encoding.\nThis makes it near impossible to remember new things.
+ R: болезнь альцгеймера нарушает первый этап — кодирование.\nэто делает практически невозможным запоминание новых вещей.
+38 r104#6
+ E: Usually the disease impairs the first step, encoding.\nThis makes it near impossible to remember new things.
+ R: обычно болезнь поражает первый этап — кодирование.\nэто делает практически невозможным запоминание новых вещей.
+39 r105#4
+ E: I'll give you an example\nthat's stuck with me.
+ R: приведу пример,\nкоторый мне запомнился.
+40 r105#6
+ E: I'll give you an example\nthat stuck with me.
+ R: приведу пример,\nкоторый засел у меня в голове.
+41 r106#4
+ E: When doctors asked a dementia patient the date,\nthey had no problem producing the correct answer.
+ R: когда врачи спросили пациента с деменцией о дате,\nтот без труда дал правильный ответ.
+42 r106#6
+ E: When doctors asked a dementia patient the date,\nthey had no problem producing the correct answer.
+ R: когда врачи спросили пациента с деменцией о дате,\nон без проблем назвал правильный ответ.
+43 r107#4
+ E: But when asked the year, the patient said "1952."\nTheir mind was stuck decades in the past.
+ R: но когда его спросили о годе, пациент ответил: "1952".\nего разум застрял в прошлом на десятилетия.
+44 r107#6
+ E: But when asked the year, the patient said "1952."\nTheir mind was stuck decades in the past.
+ R: но когда его спросили о годе, пациент сказал: "1952".\nего разум застрял в прошлом на десятилетия.
+45 r108#4
+ E: You see, dementia not only inhibits new memories,\nbut jumbles the ones you already have as well.
+ R: видите ли, деменция не только препятствует появлению новых воспоминаний,\nно и путает те, что у вас уже есть.
+46 r108#6
+ E: You see, dementia inhibits new memories\nand <font_kind=yakuza_italic>may</font_kind> jumble the ones you have.
+ R: видите ли, деменция препятствует формированию новых воспоминаний\nи может искажать уже имеющиеся.
+47 r109
+ E: Hm...
+ R: хм...
+48 r110#4
+ E: Think you can repeat that?\nI'm not sure I caught it all.
+ R: можешь повторить?\nя не уверен, что всё уловил.
+49 r110#6
+ E: Think you can repeat that?\nI'm not sure I caught it all.
+ R: можешь повторить?\nя не уверен, что все понял.
+50 r111
+ E: If you say so.
+ R: если ты так считаешь.
+51 r112
+ E: I think I understand.
+ R: кажется, я понял.
+52 r113
+ E: Good.
+ R: хорошо.
+53 r114#4
+ E: So, how exactly does AD-9\ncure Alzheimer's?
+ R: итак, как именно ad-9\nизлечивает болезнь альцгеймера?
+54 r114#6
+ E: So, how exactly does AD-9\ncure Alzheimer's?
+ R: итак, как именно ad-9\nлечит болезнь альцгеймера?
+55 r115#4
+ E: According to their research,\nwhen they injected AD-9 into the test mice...
+ R: согласно их исследованиям,\nкогда они ввели ad-9 подопытным мышам...
+56 r115#6
+ E: Well... according to their research,\nwhen they injected AD-9 into the test mice...
+ R: ну... согласно их исследованиям,\nкогда они ввели ad-9 подопытным мышам...
+57 r116#4
+ E: It brought about a process\nknown as autophagy.
+ R: это вызвало процесс,\nизвестный как аутофагия.
+58 r116#6
+ E: ...It brought about a process\nknown as autophagy.
+ R: ...это вызвало процесс,\nизвестный как аутофагия.
+59 r117
+ E: Which is what?
+ R: что это такое?
+60 r118#4
+ E: It's a Greek word that means "self-devouring."\nThat's what your body starts to do to its own proteins.
+ R: это греческое слово, которое означает "самопожирание".\nэто то, что ваше тело начинает делать со своими собственными белками.
+61 r118#6
+ E: It's a Greek word that means "self-devouring."\nThat's when your body consumes its own proteins.
+ R: это греческое слово, означающее "самопожирание".\nэто когда ваше тело поглощает свои собственные белки.
+62 r119#4
+ E: In other words, all the amyloid beta built up\nin the mice's brains began to instantly break down.
+ R: другими словами, весь бета-амилоид, накопленный\nв мозге мышей, начал мгновенно распадаться.
+63 r119#6
+ E: In other words, all the amyloid beta built up\nin the mice's brains began to instantly break down.
+ R: другими словами, весь накопленный бета-амилоид\nв мозге мышей начал мгновенно разрушаться.
+64 r120#4
+ E: Instantly...
+ R: мгновенно...
+65 r120#6
+ E: Instantly...?
+ R: мгновенно...?
+66 r121#4
+ E: Yes. And once it was all gone...
+ R: да. и как только он исчез...
+67 r121#6
+ E: Yes. And once the amyloid beta\nwas all gone...
+ R: да. и как только весь бета-амилоид\nисчез...
+68 r122#4
+ E: Their Alzheimer's stopped\nprogressing entirely.
+ R: их болезнь альцгеймера полностью\nперестала прогрессировать.
+69 r122#6
+ E: ...the mice's Alzheimer's stopped\nprogressing entirely.
+ R: ...болезнь альцгеймера у мышей полностью\nперестала прогрессировать.
+70 r123#4
+ E: The most shocking thing is that even brain cells\nwhich had lost function were able to recover.
+ R: самое шокирующее, что даже клетки мозга,\nкоторые утратили свою функцию, смогли восстановиться.
+71 r123#6
+ E: The most shocking thing is even the deadened\nbrain cells were able to recover.
+ R: самое шокирующее, что даже отмершие\nклетки мозга смогли восстановиться.
+72 r124#4
+ E: As one researcher put it, it's as though\nthe brain turns on a backup generator.
+ R: как сказал один исследователь, это как если бы\nмозг включил резервный генератор.
+73 r124#6
+ E: As one scientist put it, "It's like the brain's\nemergency power got turned on."
+ R: как сказал один ученый: "как будто в мозге\nвключилось аварийное питание".
+74 r125#4
+ E: If they can bring about similar effects in humans...
+ R: если они смогут добиться аналогичных результатов \n у людей...
+75 r125#6
+ E: If they can bring about\nsimilar effects in humans...
+ R: если они смогут добиться\nподобных результатов у людей...
+76 r126#4
+ E: They'll have a cure for Alzheimer's.
+ R: у них будет лекарство от болезни \n альцгеймера.
+77 r126#6
+ E: They'll have a cure for Alzheimer's?
+ R: у них будет лекарство от болезни \n альцгеймера?
+78 r127
+ E: That's right. There are millions of patients worldwide,\nand that number is growing steadily every day.
+ R: верно. миллионы пациентов по всему миру,\nи это число неуклонно растет с каждым днем.
+79 r128#4
+ E: If they actually complete this drug,\nit could truly change the world as we know it.
+ R: если они действительно завершат разработку этого препарата,\nон может по-настоящему изменить мир, каким мы его знаем.
+80 r128#6
+ E: If they can actually perfect AD-9,\nit could truly change the world as we know it.
+ R: если им действительно удастся усовершенствовать ad-9,\nэто может по-настоящему изменить мир до неузнаваемости.
+81 r129#4
+ E: It's nothing short of a dream drug\nfor both buyers and sellers.
+ R: это не что иное, как лекарство мечты\nкак для покупателей, так и для продавцов.
+82 r129#6
+ E: It's nothing short of a dream drug\nfor both buyers and sellers.
+ R: это просто лекарство мечты\nкак для покупателей, так и для продавцов.
+83 r130
+ E: <color=ｍonologue>(I see. If that's true, it really would be\na dream drug. But...)</color>
+ R: <color=ｍonologue>(понятно. если это правда, то это действительно было бы\nлекарством мечты. но...)</color>
+84 r131#4
+ E: If you ask me...\nIt sounds too good to be true.
+ R: если меня спросить...\nзвучит слишком хорошо, чтобы быть правдой.
+85 r131#6
+ E: Can it really do everything they say?\nIt sounds too good to be true.
+ R: неужели он действительно может делать все, что они говорят?\nзвучит слишком хорошо, чтобы быть правдой.
+86 r132
+ E: Excuse me?
+ R: простите?
+87 r133 [кальк]
+ E: I mean...
+ R: я имею в виду...
+88 r134#4
+ E: The vice director of the ADDC suspected\nsomething fishy was going on with it.
+ R: заместитель директора addc подозревал,\nчто с ним что-то нечисто.

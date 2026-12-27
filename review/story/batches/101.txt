@@ -1,0 +1,286 @@
+## speech_list_judge_main_c09
+1 r200#6
+ E: Maybe they didn't actually\nmean to kill anyone.
+ R: может, они на самом деле\nне хотели никого убивать.
+2 r201
+ E4: It was perfectly fine when they\ntested it on mice, though.
+ E6: It was perfectly fine\nwhen they tested it on mice, though.
+ R: на мышах же всё было отлично.
+3 r202#4
+ E: If it ended up killing someone, then...\nWait a sec...
+ R: если в итоге кто-то умер, то...\nподожди...
+4 r202#6
+ E: If it ended up killing a human,\nthen... Wait...
+ R: если в итоге умер человек,\nто... подожди...
+5 r203#4
+ E: Yeah, wait a sec is right.\nWe're on the same page here.
+ R: да, правильно, подожди.\nмы на одной волне.
+6 r203#6
+ E: I know what you're thinking.
+ R: я знаю, о чём ты думаешь.
+7 r204
+ E4: What if AD-9 was completely harmless to mice...\nBut lethal when introduced into the human body?
+ E6: What if AD-9 was completely harmless to mice...\nbut lethal when introduced into the human body?
+ R: что, если ad-9 был совершенно безвреден для мышей...\nно смертелен для человека?
+8 r205#4
+ E: If that was the case, they'd need to perform\na ton of experiments to make sure it was fixed.
+ R: в таком случае им нужно провести\nмножество экспериментов, чтобы убедиться, что он исправлен.
+9 r205#6
+ E: Right. They'd need to perform a ton of\nexperiments to make sure it was fixed.
+ R: верно. им нужно провести множество\nэкспериментов, чтобы убедиться, что он исправлен.
+10 r206#4
+ E: Which is why they killed all those Kyorei guys.
+ R: вот почему они убили всех этих \n ребят из кёрей.
+11 r206#6
+ E: Maybe... that's why they killed\nall those Kyorei guys.
+ R: может быть... вот почему они убили\nвсех этих ребят из кёрей.
+12 r207
+ E: <color=ｍonologue>(If Shono needed to silence those yakuza,\nhe might have resorted to using the Mole...)</color>
+ R: <color=ｍonologue>(если шоно нужно было заставить замолчать этих якудза,\nон мог прибегнуть к услугам крота...)</color>
+13 r208#4
+ E: Back it up. If they're testing a drug,\nwouldn't they wanna use it on an actual patient?
+ R: погоди. если они тестируют препарат,\nразве они не захотят использовать его на настоящем пациенте?
+14 r208#6
+ E: Hold on. If they're testing a drug,\nwouldn't they wanna use it on an actual patient?
+ R: постой. если они тестируют препарат,\nразве они не захотят использовать его на настоящем пациенте?
+15 r209#4
+ E: I mean, it's not like those Kyorei guys\nall had Alzheimer's or anything.
+ R: в смысле, не все эти ребята из кёрей\nстрадали болезнью альцгеймера.
+16 r209#6
+ E: I mean, it's not like all the Mole's victims\nhad Alzheimer's or anything.
+ R: в смысле, не все жертвы крота\nстрадали болезнью альцгеймера.
+17 r210
+ E: That's true...
+ R: это правда...
+18 r211#4
+ E: Actually, it says here that they test\nnew drugs on healthy humans as well.
+ R: вообще-то, здесь написано, что они тестируют\nновые препараты и на здоровых людях.
+19 r211#6
+ E: Actually, it says here that they test new drugs\non healthy humans as well.
+ R: вообще-то, здесь написано, что они тестируют новые препараты\nи на здоровых людях.
+20 r212#4
+ E: They're the control group to make\nsure the drug is safe.
+ R: они контрольная группа, чтобы убедиться,\nчто препарат безопасен.
+21 r212#6
+ E: They're the control group\nto make sure the drug is safe.
+ R: они контрольная группа,\nчтобы убедиться, что препарат безопасен.
+22 r213#4
+ E: Yeah, eventually. It wouldn't make any damn sense\nfor 'em to start on anyone but real patients, though.
+ R: ага, в конце концов. но, чёрт возьми, не имеет никакого смысла\nначинать с кого-либо, кроме настоящих пациентов.
+23 r213#6
+ E: I could see that after a while, sure.\nBut they gotta <font_kind=yakuza_italic>start</font_kind> with patients, right?
+ R: со временем, конечно.\nно начинать надо с пациентов, верно?
+24 r214
+ E: But...
+ R: но...
+25 r215
+ E: Just give it a rest.\nTry takin' this seriously for once.
+ R: да отстань ты.\nпопробуй отнестись к этому серьёзно хоть раз.
+26 r216#4
+ E: We are taking this seriously!
+ R: мы серьёзно к этому относимся!
+27 r216#6
+ E: We <font_kind=yakuza_italic>are</font_kind> being serious!
+ R: мы серьёзно!
+28 r217#4
+ E: Says the dumbass kid who keeps spouting tinfoil hat shit\nabout goddamn human experiments!
+ R: говорит тупой ребёнок, который продолжает нести чушь\nпро чёртовы эксперименты на людях!
+29 r217#6
+ E: Serious about this crazy human experiment BS?\nYou dumbasses buying this whack job shit!?
+ R: серьёзно насчёт этой безумной чуши про эксперименты на людях?\nвы, тупицы, верите в эту бредятину!?
+30 r218#4
+ E: The only dumbass here is the guy who can't\nconsider all the possible options!
+ R: единственный тупица здесь — это тот, кто не может\nрассмотреть все возможные варианты!
+31 r218#6
+ E: Dumbasses!? The only <font_kind=yakuza_italic>dumbass</font_kind> here is the guy\nwho can't consider all the possible options!
+ R: тупицы!? единственный тупица здесь — это тот,\nкто не может рассмотреть все возможные варианты!
+32 r219
+ E: Oh, is that right!?
+ R: ах, так!?
+33 r220#4
+ E: Next you're gonna tell me they experimented\non old man Waku, too! Fuckin' idiots.
+ R: дальше ты скажешь, что они экспериментировали\nи на старике ваку! придурки.
+34 r220#6
+ E: Well, hey, that Waku guy from the Center died too!\nHuman fuckin' experiments, right!?
+ R: ну, эй, тот парень ваку из центра тоже умер!\nчёртовы эксперименты на людях, да!?
+35 r221
+ E: Hm?
+ R: хм?
+36 r222#4
+ E: ...What?
+ R: ...что?
+37 r222#6
+ E: What is it now?
+ R: что теперь?
+38 r223#4
+ E: That incident three years ago at the ADDC.
+ R: тот инцидент три года назад в \n addc.
+39 r223#6
+ E: That was your case three years ago\nat the ADDC.
+ R: это было твоё дело три года назад\nв addc.
+40 r224
+ E: The guy who died, Waku-san...\nDidn't he have Alzheimer's?
+ R: умерший парень, ваку-сан...\nразве он не болел альцгеймером?
+41 r225
+ E: Hey, I think you're onto something!
+ R: эй, кажется, ты нащупал что-то!
+42 r226#4
+ E: Whaddya mean?
+ R: что ты имеешь в виду?
+43 r226#6
+ E: What?
+ R: что?
+44 r227#4
+ E: Think about it, Kaito-san.
+ R: подумай, кайто-сан.
+45 r227#6
+ E: The victim in that case...
+ R: жертва в том деле...
+46 r228
+ E4: Waku-san was an Alzheimer's\npatient at the Center.
+ E6: Waku-san was an Alzheimer's patient\nat the Center.
+ R: ваку-сан был пациентом с альцгеймером\nв центре.
+47 r229
+ E: We know for a fact that Okubo didn't kill him,\nbut they never tracked the real murderer down.
+ R: мы точно знаем, что окубо его не убивал,\nно настоящего убийцу так и не нашли.
+48 r230#6
+ E: ...This might be the answer.
+ R: ...возможно, это ответ.
+49 r231
+ E: <color=ｍonologue>(What if the motivation for that murder\nwas a human experiment for AD-9?)</color>
+ R: <color=ｍonologue>(что, если мотивом для этого убийства\nбыл эксперимент на людях с ad-9?)</color>
+50 r232#4
+ E: All right, cool your fuckin' jets.\nThat happened three years ago.
+ R: ладно, попридержи коней.\nэто случилось три года назад.
+51 r232#6
+ E: All right, cool your fuckin' jets.\nThat happened three years ago, right?
+ R: ладно, попридержи коней.\nэто случилось три года назад, верно?
+52 r233#4
+ E: AD-9 didn't even exist back then!
+ R: ad-9 тогда ещё даже не существовал!
+53 r233#6
+ E: Back then, I'm pretty sure AD-9\ndidn't even exist.
+ R: тогда, я уверен, ad-9\nещё даже не существовал.
+54 r234#4
+ E: True, it was only announced last year.
+ R: верно, его объявили только в прошлом \n году.
+55 r234#6
+ E: True, AD-9 was only formally\nannounced last year.
+ R: верно, ad-9 был официально\nобъявлен только в прошлом году.
+56 r235#4
+ E: But all the research that went into that paper\nwould have reached way further back.
+ R: но все исследования, которые вошли в эту статью,\nначались гораздо раньше.
+57 r235#6
+ E: All the same, the research would have been\ngoing on much further back.
+ R: всё равно, исследование должно было\nидти гораздо раньше.
+58 r236#4
+ E: Huh... Wait, are we really onto somethin'?
+ R: хм... погоди, мы правда на что-то \n наткнулись?
+59 r236#6
+ E: Huh...? Wait...\nSeriously? We're onto something?
+ R: хм...? погоди...\nсерьёзно? мы на что-то наткнулись?
+60 r237#4
+ E: It's hard to say for sure, but it's worth\nlooking into at the very least.
+ R: трудно сказать наверняка, но как минимум\nстоит изучить.
+61 r237#6
+ E: It's hard to say for sure,\nbut it's worth looking into, at the very least.
+ R: трудно сказать наверняка,\nно как минимум стоит изучить.
+62 r238#4
+ E: I have a few more thoughts about\nthis whole human experimentation theory.
+ R: у меня есть ещё несколько мыслей по поводу\nвсей этой теории об экспериментах на людях.
+63 r238#6
+ E: About that human experimentation theory...\nI have some more ideas.
+ R: насчёт теории об экспериментах на людях...\nу меня есть ещё несколько идей.
+64 r239
+ E: Mind if we continue?
+ R: не возражаешь, если мы продолжим?
+65 r240
+ E: Sure, let's do it.
+ R: конечно, давай.
+66 r241
+ E: Actually, gimme a second.
+ R: вообще-то, дай мне секунду.
+67 r242#4
+ E: If AD-9's really what killed Waku-san\nthree years ago... the ADDC's finished.
+ R: если ad-9 действительно то, что убило ваку-сана\nтри года назад... с addc покончено.
+68 r242#6
+ E: If that's really what killed Waku-san three years ago...\nAD-9 would be finished.
+ R: если это действительно то, что убило ваку-сана три года назад...\nс ad-9 будет покончено.
+69 r243#4
+ E: Shit would be the scandal of the century.
+ R: это будет скандал века.
+70 r243#6
+ E: Shit would be the\nscandal of the century.
+ R: это будет\nскандал века.
+71 r244#4
+ E: Y'know, I'm starting to see things\na little clearer now...
+ R: знаешь, я начинаю видеть вещи\nнемного яснее...
+72 r244#6
+ E: Y'know, I'm coming around\non team whack job...
+ R: знаешь, я начинаю склоняться\nк версии с чокнутым...
+73 r245#4
+ E: Okay, so...
+ R: хорошо, так...
+74 r245#6
+ E: So...
+ R: итак...
+75 r246#4
+ E: Let's say Shono did experiment on Waku-san.\nWhy would he do that?
+ R: допустим, шёно экспериментировал на ваку-сане.\nзачем бы он это сделал?
+76 r246#6
+ E: Let's say Shono <font_kind=yakuza_italic>did</font_kind> experiment on Waku-san.\nWhy would he go that far?
+ R: допустим, шёно экспериментировал на ваку-сане.\nзачем бы он зашёл так далеко?
+77 r247#4
+ E: They normally do a lot more to ensure a drug\nis safe before it enters clinical trials.
+ R: обычно они делают гораздо больше, чтобы убедиться, что препарат\nбезопасен, прежде чем он поступит в клинические испытания.
+78 r247#6
+ E: They normally do a lot more to ensure a drug is safe\nbefore it enters clinical trials.
+ R: обычно они делают гораздо больше, чтобы убедиться, что препарат безопасен,\nпрежде чем он поступит в клинические испытания.
+79 r248#4
+ E: What was his motive for testing it then?
+ R: каков был его мотив для его \n испытания тогда?
+80 r248#6
+ E: Why would Shono test it this way?
+ R: зачем шёно испытывал его таким образом?
+81 r249
+ E: <color=ｍonologue>(Let me think. Why would Shono have broken protocol\nand experimented on Waku?)</color>
+ R: <color=ｍonologue>(дай подумать. зачем шёно нарушил протокол\nи экспериментировал на ваку?)</color>
+82 r250#4
+ E: Maybe he wanted to try his groundbreaking new drug\non a real live human as soon as possible.
+ R: может быть, он хотел как можно скорее испытать свой революционный новый препарат\nна живом человеке.
+83 r250#6
+ E: Mm... Maybe... he wanted to try his groundbreaking new drug\non a real live human as soon as possible.
+ R: мм... может быть... он хотел как можно скорее испытать свой революционный новый препарат\nна живом человеке.
+84 r252
+ E: If it worked, he'd have the cure.
+ R: если бы он сработал, у него \n было бы лекарство.
+85 r253
+ E: And he'd have it without dealing with all the red tape\nthese things go through. It would've saved him years.
+ R: и у него было бы оно без всей этой бюрократии,\nчерез которую проходят эти вещи. это сэкономило бы ему годы.
+86 r254#4
+ E: That's possible.
+ R: это возможно.
+87 r254#6
+ E: I suppose...
+ R: полагаю...
+88 r255#4
+ E: I guess Shono was surrounded\nby dementia patients.
+ R: думаю, шёно был окружён\nпациентами с деменцией.
+89 r255#6
+ E: Shono <font_kind=yakuza_italic>was</font_kind> perpetually surrounded\nby dementia patients.
+ R: шёно был постоянно окружён\nпациентами с деменцией.
+90 r256#4
+ E: One little test wouldn't be a big deal,\nand if it succeeded, his drug would save the world.  
+ R: один маленький тест не был бы большой проблемой,\nа если бы он удался, его препарат спас бы мир.
+91 r256#6
+ E: One little test wouldn't raise any eyebrows,\nbut it could potentially save the world.
+ R: один маленький тест не вызвал бы подозрений,\nно он мог бы потенциально спасти мир.
+92 r257#4
+ E: If it meant curing Alzheimer's sooner,\nhe might've been okay accepting the risk.
+ R: если бы это означало более быстрое излечение болезни альцгеймера,\nон мог бы принять риск.
+93 r257#6
+ E: If it meant curing Alzheimer's sooner,\nhe might've been okay with the risk.
+ R: если бы это означало более быстрое излечение болезни альцгеймера,\nон мог бы смириться с риском.
+94 r258#4
+ E: But instead of doing what it was meant to do,\nAD-9 had a horrible side effect. Death.
+ R: но вместо того, чтобы делать то, что он должен был делать,\nad-9 имел ужасный побочный эффект. смерть.

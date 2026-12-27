@@ -1,0 +1,325 @@
+## speech_list_judge_main_c04
+1 r172#4
+ E: If you're gonna fight, take it outside.\nDon't make Hoshino-kun clean up a mess.
+ R: если собираетесь драться, выйдите на улицу.\nне заставляйте хошино-куна убирать беспорядок.
+2 r172#6
+ E: Take it outside if you're going to fight.\nI'd feel bad if Hoshino-kun had to clean up your mess.
+ R: выйдите на улицу, если собираетесь драться.\nмне будет жаль, если хошино-куну придется убирать ваш беспорядок.
+3 r173#4
+ E: I wonder what Shintani-sensei has to say...
+ R: интересно, что хочет сказать шинтани-сенсей...
+4 r173#6
+ E: What's going on?\nShintani-sensei sounds serious...
+ R: что происходит?\nшинтани-сенсей говорит серьезно...
+5 r174#4
+ E: You boys play nice, okay?  Business hasn't\nbeen booming like this for years.
+ R: ребята, ведите себя хорошо, ладно? бизнес так\nне процветал уже много лет.
+6 r174#6
+ E: Hey, you boys play nice, okay?\nBusiness hasn't been booming like this for years.
+ R: эй, ребята, ведите себя хорошо, ладно?\nбизнес так не процветал уже много лет.
+7 r175#4
+ E: Sounds like Hamura's not too happy.\nWith you.
+ R: похоже, хамура не очень доволен.\nтобой.
+8 r175#6
+ E: Sounds like Hamura's not too happy.\nSpecifically with you.
+ R: похоже, хамура не очень доволен.\nв частности тобой.
+9 r176
+ E: Hm?
+ R: хм?
+10 r177#4
+ E: He says to quit digging around.\nWe won the case. It's done.
+ R: он говорит, чтобы ты перестал копаться.\nмы выиграли дело. все кончено.
+11 r177#6
+ E: He says to quit digging around\nin a case that's already solved.
+ R: он говорит, чтобы ты перестал копаться\nв деле, которое уже закрыто.
+12 r178
+ E: And I've gotta say,\nI agree with him.
+ R: и должен сказать,\nя с ним согласен.
+13 r179
+ E: Or was my victory\nnot good enough for you?
+ R: или моей победы\nтебе недостаточно?
+14 r180#4
+ E: Oh, your victory\nand yours alone, huh?
+ R: о, твоей победы\nи только твоей, да?
+15 r180#6
+ E: Your victory, huh?
+ R: твоей победы, да?
+16 r181#4
+ E: You heard me. I was the lawyer.\nMy victory.
+ R: ты меня слышал. я был адвокатом.\nмоя победа.
+17 r181#6
+ E: You heard me.\nI was the lawyer who won that case.
+ R: ты меня слышал.\nя был адвокатом, который выиграл это дело.
+18 r182
+ E: And thanks to that,\nwork's been just flooding in.
+ R: и благодаря этому,\nработа просто валится из рук.
+19 r183#4
+ E: It's over, Yagami.\nLet it die.
+ R: все кончено, ягами.\nоставь это.
+20 r183#6
+ E: It's over, so just let it die.
+ R: все кончено, так что просто оставь \n это.
+21 r184#4
+ E: Your work might be over,\nbut the murderer is still out there.
+ R: твоя работа, может, и закончилась,\nно убийца все еще на свободе.
+22 r184#6
+ E: Your work might be over in the courtroom,\nbut the murderer is still out there.
+ R: твоя работа в суде, может, и закончилась,\nно убийца все еще на свободе.
+23 r185#4
+ E: This "Mole" you're dying to catch?
+ R: этот "крот", которого ты так хочешь \n поймать?
+24 r185#6 [кальк]
+ E: Hmph. And <font_kind=yakuza_italic>you're</font_kind> gonna catch this "Mole"?
+ R: хмпф. и ты собираешься поймать этого \n "крота"?
+25 r187#4
+ E: Well fuck right off! Your little detective\ngame has done enough damage!
+ R: да пошёл ты! твоя маленькая детективная\nигра уже натворила достаточно бед!
+26 r187#6
+ E: Time to back the fuck off!\nYou playing detective helps nobody!
+ R: пора отвалить!\nтвои игры в детектива никому не помогают!
+27 r188#4
+ E: Why don't you just leave this alone!?\nHuh!?
+ R: почему бы тебе просто не оставить это дело!?\nа!?
+28 r188#6
+ E: Why won't you just leave this alone?\nHuh!?
+ R: почему ты просто не оставишь это дело!?\nа!?
+29 r189#4
+ E: Hamura knows who the murderer is.\nHe hid it from us the whole trial.
+ R: хамура знает, кто убийца.\nон скрывал это от нас весь процесс.
+30 r189#6
+ E: This whole time, Hamura's known the real murderer.\nHe hid it from us the whole trial.
+ R: всё это время хамура знал настоящего убийцу.\nон скрывал это от нас весь процесс.
+31 r190#4
+ E: And that "innocent" verdict\nmade fools of us all.
+ R: и этот "оправдательный" приговор\nсделал дураками нас всех.
+32 r190#6
+ E: He made fools of us\nwith that verdict.
+ R: он сделал из нас дураков\nэтим приговором.
+33 r191#4
+ E: Maybe you're okay with that,\nbut I'm not about to give this up.
+ R: может, тебя это устраивает,\nно я не собираюсь сдаваться.
+34 r191#6
+ E: Maybe that doesn't bother you...\nbut I'm not about to give this up.
+ R: может, тебя это не беспокоит...\nно я не собираюсь сдаваться.
+35 r192#4
+ E: Hah! You talk big, but you're just a mouse,\nand Hamura's a hungry fucking cat.
+ R: ха! ты много говоришь, но ты всего лишь мышь,\nа хамура - голодный чёртов кот.
+36 r192#6
+ E: Hah! You can certainly talk a big game,\nbut all you're doing is running from him.
+ R: ха! ты, конечно, можешь болтать,\nно всё, что ты делаешь, это бегаешь от него.
+37 r193#4
+ E: Funny, he's the one in hiding.
+ R: забавно, это он скрывается.
+38 r193#6
+ E: Last I heard,\nHamura's the one in hiding.
+ R: насколько я знаю,\nхамура сейчас скрывается.
+39 r194
+ E: The Kyorei are gunning for him.\nThat's what the shooting was about.
+ R: кёрей охотятся за ним.\nвот из-за чего была стрельба.
+40 r196
+ E: You know, Shintani-sensei has been talking\nto Hamura-san quite often lately.
+ R: знаешь, шинтани-сенсей довольно часто\nразговаривал с хамурой-сан в последнее время.
+41 r197#4
+ E: About what exactly?
+ R: о чём именно?
+42 r197#6
+ E: About what?
+ R: о чём?
+43 r198#4
+ E: Well... Mostly about how\nthey both hate your guts.
+ R: ну... в основном о том, как\nони оба тебя ненавидят.
+44 r198#6
+ E: Well... Mostly about how they\ncan't stand you.
+ R: ну... в основном о том, как они\nтебя терпеть не могут.
+45 r199#4
+ E: Huh. Cool.
+ R: хм. круто.
+46 r199#6
+ E: Oh. Cool.
+ R: о. круто.
+47 r200#4
+ E: Can you and Shintani at least try to get along,\nespecially in my office?
+ R: вы с шинтани можете хотя бы попытаться ладить,\nособенно в моём кабинете?
+48 r200#6
+ E: You and Shintani are always at each other's throats.\nCan't you two try to get along?
+ R: вы с шинтани вечно грызётесь.\nне могли бы вы попытаться ладить?
+49 r201#4
+ E: Or do I need to drag you both\noutside and box your ears in?
+ R: или мне нужно вытащить вас обоих\nна улицу и надрать уши?
+50 r201#6
+ E: Keep a lid on it next time,\nor I might just knock you one myself.
+ R: в следующий раз держите себя в руках,\nа то я сам вам врежу.
+51 r202#4
+ E: You think Shintani-sensei knows something\nabout the Mole that he's keeping from us?
+ R: думаешь, шинтани-сенсей что-то знает\nо кроте, что он скрывает от нас?
+52 r202#6
+ E: About Shintani-sensei... You think he\nknows something about the Mole?
+ R: насчёт шинтани-сенсея... думаешь, он\nзнает что-то о кроте?
+53 r203#4
+ E: Nah, probably not.\nHe'd never shut up about it if he did.
+ R: неа, наверное, нет.\nон бы никогда не молчал об этом, если бы знал.
+54 r203#6
+ E: I'm sure if he did,\nhe'd share it with us.
+ R: уверен, если бы он знал,\nон бы поделился с нами.
+55 r204
+ E: Hello?
+ R: алло?
+56 r205#4
+ E: Yo, it's me.\nI'm out front of the Matsugane office.
+ R: йоу, это я.\nя перед офисом мацугане.
+57 r205#6
+ E: It's Kaito. I'm standing out front\nof the Matsugane office.
+ R: это кайто. я стою перед\nофисом мацугане.
+58 r206#4
+ E: Looking into the shooting?
+ R: расследуешь стрельбу?
+59 r206#6
+ E: Looking into last night's shooting?
+ R: расследуешь вчерашнюю стрельбу?
+60 r207#4
+ E: Yup. Place is absolutely swarming with cops.\nKuroiwa's runnin' the investigation.
+ R: ага. место просто кишит копами.\nкуроива руководит расследованием.
+61 r207#6
+ E: Yup. The place is like a big, blue swarm.\nKuroiwa's runnin' the investigation.
+ R: ага. тут как в большом синем улье.\nкуроива руководит расследованием.
+62 r208#4
+ E: Kuroiwa, Kuroiwa...\nYou mean Ayabe's boss?
+ R: куроива, куроива...\nты имеешь в виду начальника аябе?
+63 r208#6
+ E: Kuroiwa...?\nOh yeah, you mean Ayabe's boss?
+ R: куроива...?\nа, точно, ты имеешь в виду начальника аябе?
+64 r209#4
+ E: That's him.\nSpeaking of, Ayabe's here too.
+ R: он самый.\nкстати, аябе тоже здесь.
+65 r209#6
+ E: That's him.\nAyabe's actually here too.
+ R: он самый.\nаябе тоже здесь.
+66 r210
+ E: Makes a convincing cop when he tries.
+ R: убедительно косит под копа, когда старается.
+67 r212#4
+ E: I was actually thinking\nI'd invite him over to Tender.
+ R: я как раз думал\nпригласить его в "тендер".
+68 r212#6
+ E: Speaking of, I was thinking some\nmore police info might help us.
+ R: кстати, я подумал, что немного\nполицейской информации нам не помешает.
+69 r213#4
+ E: Try and get my hands on that\njuicy police info, y'know?
+ R: попробовать добыть эту\nсочную полицейскую информацию, понимаешь?
+70 r213#6
+ E: I figured I'd invite him to Tender.
+ R: я решил пригласить его в "тендер".
+71 r214
+ E: You mind coming along?
+ R: не хочешь пойти со мной?
+72 r215#4
+ E: Not at all.\nSee you over there.
+ R: конечно.\nувидимся там.
+73 r215#6
+ E: Got it. See you at Tender.
+ R: понял. увидимся в "тендере".
+74 r216#4
+ E: You must be making a killing with the state this\ncity's in. Ain't that right, Ayabe?
+ R: должно быть, ты гребёшь деньги лопатой в таком\nсостоянии города. не так ли, аябе?
+75 r216#6
+ E: With things this bad, you must be\nmaking a killing... Officer Ayabe.
+ R: в такой ситуации ты, должно быть,\nгребёшь деньги лопатой... офицер аябе.
+76 r217
+ E: And it's all thanks to you.
+ R: и всё благодаря тебе.
+77 r218#4
+ E: Do you know anything about\nthe Matsugane shooting last night?
+ R: ты что-нибудь знаешь о\nвчерашней стрельбе в мацугане?
+78 r218#6
+ E: So that Matsugane shooting last night...\nYou know anything?
+ R: насчёт вчерашней стрельбы в мацугане...\nты что-нибудь знаешь?
+79 r219
+ E: Not too much, no.
+ R: не особо, нет.
+80 r220#4
+ E: But hey, I thought you got Higashi\nfor all your Matsugane needs now.
+ R: но, послушай, я думал, у тебя теперь есть хигаши\nдля всех твоих дел с мацугане.
+81 r220#6
+ E: But hey, I thought you had Higashi\nfor all your Matsugane needs now.
+ R: но, послушай, я думал, у тебя есть хигаши\nдля всех твоих дел с мацугане.
+82 r221
+ E: ...Word travels fast.\nWho told you that?
+ R: ...слухи быстро распространяются.\nкто тебе это сказал?
+83 r222#4
+ E: Kaito, just now.
+ R: кайто, только что.
+84 r222#6
+ E: That'd be... Kaito, just now.
+ R: это был... кайто, только что.
+85 r223#4
+ E: Huh? You forget how to keep a secret Kaito-san?\nOr are you trying to get your buddy killed?
+ R: ха? ты разучился хранить секреты, кайто-сан?\nили ты пытаешься подставить своего приятеля?
+86 r223#6
+ E: Huh? What were you thinking, Kaito-san?\nYou really want that getting out?
+ R: ха? о чём ты думал, кайто-сан?\nты хочешь, чтобы это всплыло?
+87 r224#4
+ E: Higashi's screwed if Hamura\nfinds out he's been helping us.
+ R: хигаши конец, если хамура\nузнает, что он нам помогает.
+88 r224#6
+ E: If Hamura finds out he's helping us,\nhe's good as dead.
+ R: если хамура узнает, что он нам помогает,\nон труп.
+89 r225#4
+ E: Look, man. There's no point\nkeepin' stuff from Ayabe.
+ R: слушай, чувак. нет смысла\nскрывать что-то от аябе.
+90 r225#6
+ E: Look, it's Ayabe.\nThere's no point keepin' stuff from him.
+ R: слушай, это же аябе.\nнет смысла скрывать что-то от него.
+91 r226#4
+ E: Better to just tell him up front\nthan have him find out somewhere else.
+ R: лучше сразу ему всё рассказать,\nчем он узнает это где-то ещё.
+92 r226#6
+ E: Better to tell him up front\nthan let him dig it up.
+ R: лучше рассказать ему напрямую,\nчем позволить ему самому докопаться.
+93 r227#4
+ E: What can I say? I'm a professional.
+ R: что я могу сказать? я профессионал.
+94 r227#6
+ E: What can I say?\nI'm a pro.
+ R: что я могу сказать?\nя профи.
+95 r228#4
+ E: Sure, professional snitch.
+ R: конечно, профессиональный стукач.
+96 r228#6
+ E: A pro...?\nA professional snitch, maybe.
+ R: профи...?\nпрофессиональный стукач, может быть.
+97 r229#4
+ E: If the shoe fits.
+ R: если подходит описание.
+98 r229#6
+ E: Phrasing, man!
+ R: подбор слов, мужик!
+99 r230#4
+ E: But sorry.\nI really don't have much for you today.
+ R: но извини.\nу меня сегодня для тебя не так много информации.
+100 r230#6
+ E: But I really don't have much\nfor you today. Sorry.
+ R: но у меня сегодня для тебя не так много\nинформации. извини.
+101 r231#4
+ E: Say what? You telling me\nI bought you a drink for nothing?
+ R: что? ты говоришь мне,\nчто я купил тебе выпивку зря?
+102 r231#6
+ E: Nothing!? I bought you a drink\nfor nothin' then?
+ R: ничего!? я купил тебе выпивку\nзря тогда?
+103 r232#4
+ E: What, are times too tough\nto buy a round?
+ R: что, времена слишком тяжёлые,\nчтобы купить круг?
+104 r232#6
+ E: Come on, that's a low blow.
+ R: да ладно, это удар ниже пояса.
+105 r233#4
+ E: Here, lemme at least repay\nyou for the booze.
+ R: ладно, дай мне хотя бы отплатить\nтебе за выпивку.
+106 r233#6
+ E: Fine...\nI'll give you a drink's worth of intel.
+ R: ладно...\nя дам тебе информацию на стоимость выпивки.
+107 r234
+ E: Go on.
+ R: продолжай.
+108 r235#4
+ E: Did you know Hamura's in hiding?\nHe's been outta the office ever since last night.
+ R: ты знал, что хамура скрывается?\nон не появлялся в офисе с прошлой ночи.

@@ -1,0 +1,382 @@
+## speech_list_judge_main_c09
+1 r498
+ E: Yagami-san...
+ R: ягами-сан…
+2 r499#4
+ E: I'll be all right.\nLater, Hoshino-kun.
+ R: со мной все будет в порядке.\nпока, хошино-кун.
+3 r499#6
+ E: I'll be all right.\nYou better get going.
+ R: со мной все будет в порядке.\nтебе лучше идти.
+4 r501
+ E: So, I hear you're defending Ayabe.
+ R: итак, я слышал, ты защищаешь аябе.
+5 r502#4
+ E: Kuroiwa...
+ R: куроива…
+6 r502#6
+ E: Kuroiwa.
+ R: куроива.
+7 r503#4
+ E: I had to come congratulate you myself on your\ntriumphant return to the courtroom.
+ R: я должен был лично поздравить тебя с твоим\nтриумфальным возвращением в зал суда.
+8 r503#6
+ E: Which makes this your grand return to the courtroom.\nCongratulations are in order.
+ R: что делает это твое грандиозное возвращение в зал суда.\nпоздравления уместны.
+9 r504
+ E: I'm not gonna be the one defending him.\nJust helping with the investigation.
+ R: я не буду его защищать.\nпросто помогаю со следствием.
+10 r505#4
+ E: Wasn't Shintani-sensei your mentor?\nYou're "helping" to free the man who murdered him.
+ R: разве шинтани-сенсей не был твоим наставником?\nты "помогаешь" освободить человека, который его убил.
+11 r505#6
+ E: Wasn't Shintani-sensei your mentor?\nYou're "helping" to free the man who murdered him?
+ R: разве шинтани-сенсей не был твоим наставником?\nты "помогаешь" освободить человека, который его убил?
+12 r506#4
+ E: Hmph. Are you confused or just desperate\nfor a few scraps off the table?
+ R: хмф. ты запутался или просто отчаянно\nпытаешься урвать крошки со стола?
+13 r506#6
+ E: Hmph. Figures. I doubt you realize\njust how confused you are.
+ R: хмф. понятно. сомневаюсь, что ты понимаешь,\nнасколько ты запутался.
+14 r507#4
+ E: But it wouldn't be the first murderer\nyou've set loose in our city. Not a good look. 
+ R: но это не первый убийца,\nкоторого ты выпустил на свободу в нашем городе. нехорошо это выглядит.
+15 r507#6
+ E: You keep setting murderers loose in our city.\nIt's getting annoying.
+ R: ты продолжаешь выпускать убийц на свободу в нашем городе.\nэто начинает раздражать.
+16 r508
+ E: Ayabe didn't kill Shintani.
+ R: аябе не убивал шинтани.
+17 r509
+ E: His gun begs to differ.\nThe rifling matches the marks on the bullet.
+ R: его пистолет говорит об обратном.\nнарезы совпадают со следами на пуле.
+18 r510#4
+ E: Yeah, that's how the real killer\nframed him for it.
+ R: да, вот так настоящий убийца\nего подставил.
+19 r510#6
+ E: Yeah. That's how the real killer\nframed Ayabe.
+ R: да. вот так настоящий убийца\nподставил аябе.
+20 r511#4
+ E: If you seriously can't see that,\nthen I'm not the confused one here.
+ R: если ты серьезно этого не видишь,\nто запутался здесь не я.
+21 r511#6
+ E: If you seriously can't see that...\nthen I'm not the confused one here.
+ R: если ты серьезно этого не видишь…\nто запутался здесь не я.
+22 r512
+ E: Say what you will.
+ R: говори что хочешь.
+23 r514#4
+ E: Um, hello? \nYou need something?
+ R: эм, привет? \nвам что-то нужно?
+24 r514#6
+ E: And what's your problem?\nYou need something?
+ R: и в чем твоя проблема?\nтебе что-то нужно?
+25 r515#4
+ E: More or less.
+ R: более или менее.
+26 r515#6
+ E: Guess I do.
+ R: наверное, да.
+27 r516#4
+ E: Doesn't look like you're here to talk.
+ R: не похоже, что ты здесь, чтобы \n поговорить.
+28 r516#6
+ E: ...Doesn't look like you're here to talk.
+ R: …не похоже, что ты здесь, чтобы \n поговорить.
+29 r517#4
+ E: That's right. Your little\ndetective game's over, Yagami.
+ R: верно. твоя маленькая\nдетективная игра окончена, ягами.
+30 r517#6
+ E: Your little detective game's\nover, Yagami.
+ R: твоя маленькая детективная игра\nокончена, ягами.
+31 r518
+ E: Wait, is that... Yagami-san!
+ R: подождите, это… ягами-сан!
+32 r519#4
+ E: Hoshino-kun, stay back!
+ R: хошино-кун, назад!
+33 r519#6
+ E: Hoshino-kun, stop! Get back!
+ R: хошино-кун, стой! назад!
+34 r520
+ E: Huh?
+ R: а?
+35 r521#4
+ E: This guy's dangerous.
+ R: этот парень опасен.
+36 r521#6
+ E: Stay away. This guy's dangerous.
+ R: держись подальше. этот парень опасен.
+37 r522
+ E: I can see that...
+ R: я вижу…
+38 r523
+ E: Hehehe...
+ R: хе-хе-хе…
+39 r524
+ E: Die, Yagami!
+ R: умри, ягами!
+40 r525
+ E: (Need to get my mind off the case.\nI could use a drink right about now.)
+ R: (нужно отвлечься от дела.\nсейчас бы выпить.)
+41 r526
+ E: Hrgh, dammit!
+ R: ах, черт!
+42 r527#4
+ E: Yagami-san! Are you okay!?
+ R: ягами-сан! ты в порядке!?
+43 r527#6
+ E: Are you okay, Yagami-san!?
+ R: ты в порядке, ягами-сан!?
+44 r528#4
+ E: I'm fine. But that guy...\nwasn't messing around.
+ R: я в порядке. но этот парень…\nне шутил.
+45 r528#6
+ E: ...Yeah. Turns out...\nhe wasn't messing around.
+ R: …да. оказывается…\nон не шутил.
+46 r529#4
+ E: What do you mean?
+ R: что ты имеешь в виду?
+47 r529#6
+ E: Huh?
+ R: а?
+48 r530#4
+ E: He would have killed me\nfor sure if I'd let him.
+ R: он бы точно убил меня,\nесли бы я ему позволил.
+49 r530#6
+ E: That guy really wanted to kill me.
+ R: этот парень действительно хотел меня убить.
+50 r531#4
+ E: Hm. Maybe one of Hamura's men?
+ R: хм. может, один из людей хамуры?
+51 r531#6
+ E: Maybe one of Hamura's men?
+ R: может, один из людей хамуры?
+52 r532#4
+ E: What's up, Tak?\nHow'd your chat with Okubo go?
+ R: что там, так?\nкак прошла твоя беседа с окубо?
+53 r532#6
+ E: Kaito here. You saw Okubo, right?\nHow'd it go?
+ R: кайто на связи. ты видел окубо, да?\nкак все прошло?
+54 r533
+ E: Listen, someone just tried to murder me.\nProbably sent by Hamura.
+ R: слушай, кто-то только что пытался меня убить.\nнаверное, хамура послал.
+55 r534
+ E: What!?
+ R: что!?
+56 r535
+ E: Watch your back, Kaito-san.\nWhere are you now?
+ R: береги себя, кайто-сан.\nгде ты сейчас?
+57 r536
+ E: Right by the office.\nGot Sugiura with me, too.
+ R: рядом с офисом.\nсугиура тоже со мной.
+58 r537#4
+ E: Don't go back there.\nNot now.
+ R: не возвращайся туда.\nне сейчас.
+59 r537#6
+ E: Better stay somewhere else\nfor now.
+ R: лучше пережди где-нибудь еще\nпока что.
+60 r538#4
+ E: Hm. All right,\nI got a place.
+ R: хм. ладно,\nесть местечко.
+61 r538#6
+ E: All right... I got a place.
+ R: ладно... есть местечко.
+62 r539
+ E4: Oh yeah?
+ E6: Yeah?
+ R: да?
+63 r540#4
+ E: KJ Art. The Kyorei HQ.\nHamura ain't gonna touch us there.
+ R: kj art. штаб-квартира кёрей.\nхамура нас там не тронет.
+64 r540#6
+ E: The Kyorei HQ. KJ Art.\nHamura ain't gonna touch us there.
+ R: штаб-квартира кёрей. kj art.\nхамура нас там не тронет.
+65 r541#4
+ E: Wait, you're gonna go there after we beat the crap\nout of Shioya and his whole crew in that club?
+ R: погоди, ты собираешься туда пойти после того, как мы наваляли\nшиое и всей его команде в том клубе?
+66 r541#6
+ E: I dunno... After we beat the crap out of\nShioya in that club?
+ R: не знаю... после того, как мы наваляли\nшиое в том клубе?
+67 r542#4
+ E: You think they'll just let us hang out?
+ R: думаешь, они просто позволят нам там \n зависать?
+68 r542#6
+ E: You really think they'll just let us in?
+ R: ты серьезно думаешь, что они нас \n просто так впустят?
+69 r543#4
+ E: 'Course I do.\nWe've got Kajihira on our side.
+ R: конечно.\nу нас каджихира на нашей стороне.
+70 r543#6
+ E: 'Course I do. Now that we've got\nthe big bad chairman on our side.
+ R: конечно. теперь, когда у нас\nбольшой и страшный председатель на нашей стороне.
+71 r544#4
+ E: We'll go on ahead.\nGet your ass over there quick, yeah?
+ R: мы пойдем вперед.\nподтягивайся побыстрее, ладно?
+72 r544#6
+ E: We'll go on ahead.\nDon't take too long.
+ R: мы пойдем вперед.\nне задерживайся.
+73 r545#4
+ E: Sounds like we're meeting at KJ Art.
+ R: похоже, встречаемся в kj art.
+74 r545#6
+ E: Sounds like we're\nmeeting at KJ Art.
+ R: похоже, встречаемся\nв kj art.
+75 r546
+ E4: I heard.
+ E6: I heard as much.
+ R: слышал.
+76 r547
+ E: Well, let's go.
+ R: ну, пошли.
+77 r548#4
+ E: This is, um... \nThe Kyorei Clan headquarters, right?
+ R: это, эм... \nштаб-квартира клана кёрей, да?
+78 r548#6
+ E: So... this is the Kyorei Clan\nheadquarters, right?
+ R: так... это штаб-квартира клана кёрей,\nверно?
+79 r549#4
+ E: Last I checked.
+ R: в последний раз, когда я проверял.
+80 r549#6
+ E: Yup.
+ R: ага.
+81 r550#4
+ E: This is gonna shave\nsome years off my life...
+ R: это мне\nлет жизни сократит...
+82 r550#6
+ E: Man, I'm so nervous...
+ R: блин, я так нервничаю...
+83 r551#4
+ E: I'm nervous too.
+ R: я тоже нервничаю.
+84 r551#6
+ E: Me too.
+ R: я тоже.
+85 r552#4
+ E: Yagami-san.\nWho's your little buddy?
+ R: ягами-сан.\nкто твой маленький приятель?
+86 r552#6
+ E: Yagami-san. Who's your friend?
+ R: ягами-сан. кто твой друг?
+87 r553#4
+ E: I'm uh, Hoshino... sir.\nFrom the Genda Law Office.
+ R: я, э, хошино... сэр.\nиз юридической фирмы "генда".
+88 r553#6
+ E: I'm from the Genda Law Office...\nMy name's Hoshino.
+ R: я из юридической фирмы "генда"...\nменя зовут хошино.
+89 r554#4
+ E: Uh-huh. Well, Kaito-san's already here.
+ R: ага. ну, кайто-сан уже здесь.
+90 r554#6
+ E: Oh yeah? Well, Kaito-san's already here.
+ R: да? ну, кайто-сан уже здесь.
+91 r555
+ E: Sorry to say Shioya's outta the office,\nbut Murase'll be glad to entertain ya. Come on in.
+ R: извини, шиоя сейчас не в офисе,\nно мурасе будет рад вас принять. заходите.
+92 r556
+ E4: Well if it isn't Yagami-sensei!\nCome in, come in.
+ E6: Well if it ain't Yagami-sensei!\nCome in, come in.
+ R: а вот и ягами-сенсей!\nзаходите, заходите.
+93 r557#4
+ E: Huh?
+ R: а?
+94 r557#6
+ E: ...Huh?
+ R: ...а?
+95 r558#4
+ E: Sorry 'bout how rude we've been\nto you 'til now.
+ R: извините за то, как грубо мы себя вели\nс вами до сих пор.
+96 r558#6
+ E: And... sorry 'bout how rude\nwe treated you before.
+ R: и... извините за то, как грубо\nмы с вами обращались раньше.
+97 r559#4
+ E: Chairman Kajihira's told us\nto do whatever you say.
+ R: председатель каджихира сказал нам\nделать все, что вы скажете.
+98 r559#6
+ E: From now on, your wish is our command.\nChairman Kajihira's orders.
+ R: теперь ваше желание — наш закон.\nприказ председателя каджихиры.
+99 r560#4
+ E: Listen to this, Tak. I asked for a massage,\nand he actually gave me one!
+ R: слушай, так. я попросил массаж,\nи он мне его сделал!
+100 r560#6
+ E: Man, I asked for a massage,\nand he actually gave me one!
+ R: чувак, я попросил массаж,\nи он мне его сделал!
+101 r561#4
+ E: I had you all wrong, Murase.\nYou're just a big teddy bear.
+ R: я был о тебе не того мнения, мурасе.\nты просто большой плюшевый мишка.
+102 r561#6
+ E: Murase, I had you pegged all wrong!\nYou're downright squishy.
+ R: мурасе, я тебя совсем не так представлял!\nты прямо-таки мягкий.
+103 r562#4
+ E: Don't get too carried away, Kaito-san.
+ R: не увлекайся, кайто-сан.
+104 r562#6
+ E: Let's not get carried away...
+ R: давай не будем увлекаться...
+105 r563#4
+ E: Maybe I'll see if Shioya'll\nmassage me next.
+ R: может, я посмотрю, сделает ли мне шиоя\nмассаж потом.
+106 r563#6
+ E: Maybe I oughta ask Shioya\nfor a massage next.
+ R: может, мне стоит попросить шиою\nсделать мне массаж потом.
+107 r564#4
+ E: Um, I'm gonna say that's\nprobably a bad idea.
+ R: эм, я бы сказал, что это\nплохая идея.
+108 r564#6
+ E: Eh, that might not go over so well.
+ R: э, это может не очень хорошо \n закончиться.
+109 r565#4 [кальк]
+ E: Anyway, go on and take a load off.
+ R: в любом случае, присаживайтесь и отдыхайте.
+110 r565#6 [кальк]
+ E: Anyway. Go on, take a load off!
+ R: в любом случае. присаживайтесь и отдыхайте!
+111 r566#4
+ E: Hm. So Okubo really didn't kill\nWaku-san all those years ago.
+ R: хм. так окубо действительно не убивал\nваку-сана все эти годы.
+112 r566#6
+ E: ...I see. So all those years ago...\nOkubo really <font_kind=yakuza_italic>didn't</font_kind> kill him.
+ R: ...понятно. так все эти годы...\nокубо действительно его не убивал.
+113 r567#4
+ E: If his reaction's anything to go by.
+ R: если судить по его реакции.
+114 r567#6
+ E: If his reaction's anything\nto go by.
+ R: если судить по его реакции.\n
+115 r568
+ E: He might not have even killed his girlfriend.\nAt least, that's how it looked to me.
+ R: он мог даже не убивать свою девушку.\nпо крайней мере, мне так показалось.
+116 r569
+ E: ...Huh?
+ R: ...а?
+117 r570#4
+ E: I'd rather not go there right now.
+ R: я бы предпочел не говорить об \n этом сейчас.
+118 r570#6
+ E: Eh, I think that can wait.
+ R: э, думаю, это может подождать.
+119 r572
+ E: I've been wonderin', Yagami-sensei.\nWho is that guy?
+ R: мне вот интересно, ягами-сенсей.\nкто этот парень?
+120 r573
+ E: You curious?
+ R: любопытно?
+121 r574#4
+ E: Can't blame a guy for asking, can ya?
+ R: нельзя же винить человека за то, \n что он спрашивает, правда?
+122 r574#6
+ E: Can ya blame me for asking?
+ R: можно ли меня винить за то, \n что я спрашиваю?
+123 r575#4
+ E: Apparently he's afraid of yakuza.\nBetter to just leave him alone.
+ R: похоже, он боится якудза.\nлучше его не трогать.
+124 r575#6
+ E: From the sounds of things, he's afraid of yakuza.\nBetter to leave him be.
+ R: судя по всему, он боится якудза.\nлучше его оставить в покое.
+125 r576#4
+ E: Huh. Well okay then...
+ R: хм. ну ладно тогда...
+126 r576#6
+ E: That so? Just as well...
+ R: вот как? ну и ладно...

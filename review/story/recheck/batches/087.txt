@@ -1,0 +1,176 @@
+## speech_list_judge_main_c07
+1 r482#6 [калька; калька]
+ -1 Good, aren't they? By the way...\nThere's something I need to ask you. | хороши, не правда ли? кстати...\nмне нужно кое-что у тебя спросить.
+ E: Absolutely not.
+ O: абсолютно нет.
+ N: ни за что.
+ W: «absolutely not» → не «абсолютно нет»
+ +1 But it's guaranteed!\nLook, you ate all that mochi, didn't you? | но это же наверняка!\nсмотри, ты же съела все эти моти?
+2 r483#4 [калька; калька]
+ -1 Absolutely not. | ни за что.
+ E: Come on, Saori-san.\nYou ate all that mochi, didn't you?
+ O: ну же, саори-сан.\nты же съела все эти моти, не так ли?
+ N: ну же, саори-сан.\nты же съела все эти моти?
+ W: «didn't you?» → не «не так ли?»
+ +1 Those were a trap?\nI don't approve of such trickery. | это была ловушка?\nя не одобряю такие уловки.
+3 r483#6 [калька; калька]
+ -1 Absolutely not. | ни за что.
+ E: But it's guaranteed!\nLook, you ate all that mochi, didn't you?
+ O: но это гарантировано!\nсмотри, ты же съела все эти моти, не так ли?
+ N: но это же наверняка!\nсмотри, ты же съела все эти моти?
+ W: то же
+ +1 That was a trap, then...?\nYou're playing dirty. | это была ловушка...?\nты играешь нечестно.
+4 r485#4 [смысл; смысл]
+ -1 Those were a trap?\nI don't approve of such trickery. | это была ловушка?\nя не одобряю такие уловки.
+ E: C'mon, could be fun being\na hostess for a day.
+ O: да ладно, может быть, будет весело побыть\nхозяйкой в течение дня.
+ N: да ладно, может быть весело\nпобыть один день хостес.
+ W: «hostess» в клубе — хостес, а не «хозяйка»
+ +1 Though what that club owner sees in you\nis beyond me, that's for sure... | хотя что владелец клуба в тебе видит,\nя не понимаю, это уж точно...
+5 r485#6 [смысл; смысл]
+ -1 That was a trap, then...?\nYou're playing dirty. | это была ловушка...?\nты играешь нечестно.
+ E: C'mon, it could be fun\nbeing a hostess for a day.
+ O: да ладно, может быть весело\nпобыть хозяйкой в течение дня.
+ N: да ладно, может быть весело\nпобыть один день хостес.
+ W: то же, вариант #6
+ +1 Though I have to wonder,\nwhat did the club manager see in you...? | хотя мне интересно,\nчто владелец клуба в тебе увидел...?
+6 r494#4 [калька; калька]
+ -1 No. | нет.
+ E: I don't think she's\ngonna budge, Yagami.
+ O: я не думаю, что она\nсдвинется с места, ягами.
+ N: не думаю, что она\nпередумает, ягами.
+ W: «she's not gonna budge» → не «сдвинется с места»
+ +1 Guess not. I don't even know if\nthe manager was that serious anyway... | наверное, нет. я даже не знаю, был ли\nменеджер вообще настроен серьёзно...
+7 r494#6 [калька; калька]
+ -1 No. | нет.
+ E: ...She's not gonna budge.
+ O: ...она не сдвинется с места.
+ N: ...она не передумает.
+ W: то же, вариант #6
+ +1 Guess not. Though I dunno if the manager\nwas that serious anyway... | наверное, нет. хотя не знаю, был ли менеджер\nвообще настроен серьёзно...
+8 r499#6 [калька; калька]
+ -1 But, uh...\nSaori-san doesn't seem too into it. | но, э-э...\nсаори-сан, похоже, не очень-то в восторге.
+ E: That's because you two\ncouldn't be ruder about it!
+ O: это потому, что вы двое\nне могли быть грубее!
+ N: это потому, что вы двое\nведёте себя ужасно бестактно!
+ W: «you two couldn't be ruder» → не «вы двое не могли быть грубее»
+ +1 Huh? | а?
+9 r501#4 [смысл; смысл]
+ -1 Huh? | а?
+ E: Talking about how she doesn't have to be\nthe number one girl or giving her a makeover...
+ O: говорить о том, что ей не обязательно быть\nдевушкой номер один или делать ей макияж...
+ N: говорить о том, что ей не обязательно быть\nдевушкой номер один, или о преображении...
+ W: «giving her a makeover» — преображение, а не «делать ей макияж»
+ +1 If you'd look a little closer,\nmaybe you'd understand! | если бы вы посмотрели немного внимательнее,\nможет быть, вы бы поняли!
+10 r503#4 [смысл; смысл]
+ -1 If you'd look a little closer,\nmaybe you'd understand! | если бы вы посмотрели немного внимательнее,\nможет быть, вы бы поняли!
+ E: Saori-san could be the best hostess in this\nwhole damn town if she wanted to!
+ O: саори-сан могла бы быть лучшей хозяйкой во всем\nэтом чертовом городе, если бы захотела!
+ N: саори-сан могла бы стать лучшей хостес во всем\nэтом чертовом городе, если бы захотела!
+ W: «hostess» — хостес, а не «хозяйка»
+ +1 Isn't that right, Saori-san? | разве не так, саори-сан?
+11 r503#6 [смысл; смысл]
+ -1 Try looking closer\nand maybe you'll understand! | попробуйте посмотреть внимательнее,\nи может быть, вы поймете!
+ E: Saori-san could be the number one hostess in\nall Kamurocho if she wanted to!
+ O: саори-сан могла бы быть хозяйкой номер один во всем\nкамурочо, если бы захотела!
+ N: саори-сан могла бы стать хостес номер один во всем\nкамурочо, если бы захотела!
+ W: то же, вариант #6
+ +1 Isn't that right, Saori-san? | разве не так, саори-сан?
+12 r505#4 [калька; калька]
+ -1 Isn't that right, Saori-san? | разве не так, саори-сан?
+ E: ...If you really believe that,\nI guess I could give it a try.
+ O: ...если ты действительно так считаешь,\nя думаю, я могла бы попробовать.
+ N: ...если ты действительно так считаешь,\nпожалуй, я могла бы попробовать.
+ W: «I guess I could» → не «я думаю, я могла бы»
+ +1 Wait, what!? | подожди, что!?
+13 r508#4 [смысл; смысл]
+ -1 Wait, what!? | подожди, что!?
+ E: I'll do it.\nI'll be Kamurocho's number one hostess.
+ O: я сделаю это.\nя буду хозяйкой номер один в камурочо.
+ N: я сделаю это.\nя стану хостес номер один в камурочо.
+ W: «hostess» → «хостес»
+ +1 That's what I'm talking about! | вот о чем я говорю!
+14 r508#6 [смысл; смысл]
+ -1 Huh!? | а!?
+ E: I'll do it.\nI'll be Kamurocho's number one hostess.
+ O: я сделаю это.\nя буду хозяйкой номер один в камурочо.
+ N: я сделаю это.\nя стану хостес номер один в камурочо.
+ W: «hostess» → «хостес»
+ +1 See what I mean!? | вот видишь!?
+15 r509#6 [калька; калька]
+ -1 I'll do it.\nI'll be Kamurocho's number one hostess. | я сделаю это.\nя стану хостес номер один в камурочо.
+ E: See what I mean!?
+ O: видишь, что я имею в виду!?
+ N: вот видишь!?
+ W: «see what I mean!?» → не «видишь, что я имею в виду!?»
+ +1 You can pick out a dress, Yagami-san.\nShe'll need a haircut and makeup, too. | ты можешь выбрать платье, ягами-сан.\nей также понадобятся стрижка и макияж.
+16 r511#4 [калька; калька]
+ -1 Okay, uh, you can pick out a dress, Yagami-san.\nA-And she'll need a haircut and makeup, too. | хорошо, э-э, ты можешь выбрать платье, ягами-сан.\nи ей нужна будет стрижка и макияж.
+ E: You don't mind shelling out\nfor this, do you?
+ O: ты не против раскошелиться\nна это, не так ли?
+ N: ты ведь не против раскошелиться\nна это?
+ W: «do you?» → не «не так ли?»
+ +1 Hm? No, it's fine.\nBut... I have to pick the dress? | хм? нет, все в порядке.\nно... платье выбирать мне?
+17 r511#6 [калька; калька]
+ -1 You can pick out a dress, Yagami-san.\nShe'll need a haircut and makeup, too. | ты можешь выбрать платье, ягами-сан.\nей также понадобятся стрижка и макияж.
+ E: You don't mind shelling out\nfor this, do you?
+ O: ты не против раскошелиться\nна это, не так ли?
+ N: ты ведь не против раскошелиться\nна это?
+ W: «do you?» → не «не так ли?»
+ +1 Hm? No, but...\ndo I have to pick the dress? | хм? нет, но...\nплатье выбирать мне?
+18 r512#4 [калька; калька]
+ -1 You don't mind shelling out\nfor this, do you? | ты ведь не против раскошелиться\nна это?
+ E: Hm? No, it's fine.\nBut... I have to pick the dress?
+ O: хм? нет, все в порядке.\nно... я должен выбирать платье?
+ N: хм? нет, все в порядке.\nно... платье выбирать мне?
+ W: «I have to pick the dress?» → не «я должен выбирать платье?»
+ +1 Don't worry, there's a shop around here that caters\nexclusively to hostesses looking for outfits. | не волнуйся, здесь есть магазин, который обслуживает\nисключительно хостес.
+19 r512#6 [калька; калька]
+ -1 You don't mind shelling out\nfor this, do you? | ты ведь не против раскошелиться\nна это?
+ E: Hm? No, but...\ndo I have to pick the dress?
+ O: хм? нет, но...\nя должен выбирать платье?
+ N: хм? нет, но...\nплатье выбирать мне?
+ W: то же, вариант #6
+ +1 Don't worry, this is Kamurocho! There's a shop here\nwith clothes especially for hostesses. | не волнуйся, это камурочо! здесь есть магазин\nс одеждой специально для хостес.
+20 r513#4 [смысл; смысл]
+ -1 Hm? No, it's fine.\nBut... I have to pick the dress? | хм? нет, все в порядке.\nно... платье выбирать мне?
+ E: Don't worry, there's a shop around here that caters\nexclusively to hostesses looking for outfits.
+ O: не волнуйся, здесь есть магазин, который обслуживает\nисключительно хозяек, ищущих наряды.
+ N: не волнуйся, здесь есть магазин, который обслуживает\nисключительно хостес.
+ W: «hostesses» → «хостес»; «ищущих наряды» — лишнее
+ +1 You can't go wrong at a place like that. | в таком месте ты не ошибешься.
+21 r513#6 [смысл; смысл]
+ -1 Hm? No, but...\ndo I have to pick the dress? | хм? нет, но...\nплатье выбирать мне?
+ E: Don't worry, this is Kamurocho! There's a shop here\nwith clothes especially for hostesses.
+ O: не волнуйся, это камурочо! здесь есть магазин\nс одеждой специально для хозяек.
+ N: не волнуйся, это камурочо! здесь есть магазин\nс одеждой специально для хостес.
+ W: то же
+ +1 You can't go wrong\nat a place like that. | в таком месте ты не ошибешься.
+22 r525#4 [смысл; смысл, имя/термин]
+ -1 I'm sure it'll go great.\nKnowing Saori-san, how could it not? | уверен, все будет отлично.\nзная саори-сан, как может быть иначе?
+ E: Genda-sensei wants to speak to you.
+ O: учитель генда хочет поговорить с тобой.
+ N: генда-сенсей хочет поговорить с тобой.
+ W: «-sensei» — почётный суффикс, а не «учитель»
+ +1 Hey there, Yagami-san.\nTake a seat. | привет, ягами-сан.\nприсаживайся.
+23 r525#6 [смысл; смысл, имя/термин]
+ -1 It'll be fine. Knowing her,\nshe's got this! | все будет хорошо. зная ее,\nона справится!
+ E: Genda-sensei wants to speak to you.
+ O: учитель генда хочет поговорить с тобой.
+ N: генда-сенсей хочет поговорить с тобой.
+ W: «-sensei» — почётный суффикс, а не «учитель»
+ +1 Hey there, Yagami-san.\nYou should go sit. | привет, ягами-сан.\nсадись.
+24 r535#6 [калька; калька]
+ -1 Based on the cut, I'll recommend\na good stylist. | в зависимости от фасона я порекомендую\nхорошего стилиста.
+ E: I really gotta say, you should be\nthe one going...
+ O: я правда должен сказать, тебе стоит\nсамому этим заняться...
+ N: честное слово, тебе стоило бы\nсамому этим заняться...
+ W: «I really gotta say» → не «я правда должен сказать»
+ +1 Yagami-san, I'm ready. | ягами-сан, я готова.
+25 r537#4 [калька; калька]
+ -1 I'm ready, Yagami-san. | я готова, ягами-сан.
+ E: Yup, let's do it.\nWe should start with the dress.
+ O: ага, давай сделаем это.\nначнем с платья.
+ N: ага, давай.\nначнем с платья.
+ W: «let's do it» → не «давай сделаем это»
+ +1 Good afternoon, sir.\nWelcome to Le Marche. | добрый день, сэр.\nдобро пожаловать в le marche.

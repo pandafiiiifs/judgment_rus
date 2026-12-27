@@ -1,0 +1,188 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/stage1:#1	Stage 1	Stage 1	этап 1	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/stage2:#1	Stage 2	Stage 2	этап 2	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/stage3:#1	Stage 3	Stage 3	этап 3	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/stage4:#1	Stage 4	Stage 4	этап 4	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/stage5:#1	Stage 5	Stage 5	этап 5	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/stage6:#1	Stage 6	Stage 6	этап 6	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/final_stage:#1	Final Stage	Final Stage	финальный этап	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf5fs_clear_stage:table/bonus_stage:#1	Bonus Stage	Bonus Stage	бонусный этап	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_darts_play_all_rule:table/cricket:#1	Cricket	Cricket	крикет	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_darts_play_all_rule:table/countup:#1	Count-Up	Count-Up	count-up	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_homerun:table/grade_1:#1	Home Run Course: King of Kamurocho	Home Run Course: King of Kamurocho	курс хоум-ранов: король камуротё	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_homerun:table/grade_2:#1	Home Run Course: Titan of Tokyo	Home Run Course: Titan of Tokyo	курс хоум-ранов: титан токио	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_homerun:table/grade_3:#1	Home Run Course: Ace of Japan	Home Run Course: Ace of Japan	курс хоум-ранов: ас японии	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_homerun:table/grade_4:#1	Home Run Course: Global Goliath	Home Run Course: Global Goliath	курс хоум-ранов: мировой гигант	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_homerun:table/grade_5:#1	Home Run Hell Course	Home Run Hell Course	адский курс хоум-ранов	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_1_level1:#1	Challenge Course: King of Kamurocho Lv. 1	Challenge Course: King of Kamurocho Lv. 1	курс испытаний: король камуротё ур. 1	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_1_level2:#1	Challenge Course: King of Kamurocho Lv. 2	Challenge Course: King of Kamurocho Lv. 2	курс испытаний: король камуротё ур. 2	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_1_level3:#1	Challenge Course: King of Kamurocho Lv. 3	Challenge Course: King of Kamurocho Lv. 3	курс испытаний: король камуротё ур. 3	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_2_level1:#1	Challenge Course: Titan of Tokyo Lv. 1	Challenge Course: Titan of Tokyo Lv. 1	курс испытаний: титан токио ур. 1	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_2_level2:#1	Challenge Course: Titan of Tokyo Lv. 2	Challenge Course: Titan of Tokyo Lv. 2	курс испытаний: титан токио ур. 2	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_2_level3:#1	Challenge Course: Titan of Tokyo Lv. 3	Challenge Course: Titan of Tokyo Lv. 3	курс испытаний: титан токио ур. 3	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_3_level1:#1	Challenge Course: Ace of Japan Lv. 1	Challenge Course: Ace of Japan Lv. 1	курс испытаний: ас японии ур. 1	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_3_level2:#1	Challenge Course: Ace of Japan Lv. 2	Challenge Course: Ace of Japan Lv. 2	курс испытаний: ас японии ур. 2	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_3_level3:#1	Challenge Course: Ace of Japan Lv. 3	Challenge Course: Ace of Japan Lv. 3	курс испытаний: ас японии ур. 3	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_4_level1:#1	Challenge Course: Global Goliath Lv. 1	Challenge Course: Global Goliath Lv. 1	курс испытаний: мировой гигант ур. 1	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_4_level2:#1	Challenge Course: Global Goliath Lv. 2	Challenge Course: Global Goliath Lv. 2	курс испытаний: мировой гигант ур. 2	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_4_level3:#1	Challenge Course: Global Goliath Lv. 3	Challenge Course: Global Goliath Lv. 3	курс испытаний: мировой гигант ур. 3	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_batting_challenge:table/grade_5_level1:#1	Chaotic Challenge Course	Chaotic Challenge Course	хаотичный курс испытаний	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_kindai_get_no1:table/kindai_strong_win:#1	Place 1st at Modern Mahjong's hard table	Place 1st at Modern Mahjong's hard table	1-е место: сложный стол «современный маджонг»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_kindai_get_no1:table/kindai_normal_win:#1	Place 1st at Modern Mahjong's medium table	Place 1st at Modern Mahjong's medium table	1-е место: средний стол «современный маджонг»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_rarabai_get_no1:table/rarabai_weak_win:#1	Place 1st at Lullaby Mahjong's easy table	Place 1st at Lullaby Mahjong's easy table	1-е место: лёгкий стол «колыбельная»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_rarabai_get_no1:table/rarabai_normal_win:#1	Place 1st at Lullaby Mahjong's medium table	Place 1st at Lullaby Mahjong's medium table	1-е место: средний стол «колыбельная»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_rarabai_get_no1:table/rarabai_super_strong_win:#1	Place 1st at Lullaby Mahjong's hard table	Place 1st at Lullaby Mahjong's hard table	1-е место: сложный стол «колыбельная»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A01:#1	The Twisted Trio: Panty Professor	The Twisted Trio: Panty Professor	извращенное трио: профессор в трусиках	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A02:#1	The Twisted Trio: Ass Catchem	The Twisted Trio: Ass Catchem	извращенное трио: ловец задниц	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A03:#1	The Twisted Trio: Judge Creep 'n Peep	The Twisted Trio: Judge Creep 'n Peep	извращённое трио: судья-подглядыш	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A04:#1	The Pervert King	The Pervert King	король извращенцев	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A05:#1	Kamurocho's Mad Bomber	Kamurocho's Mad Bomber	безумный бомбист камуротё	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A06:#1	The Mad Bomber Strikes Again	The Mad Bomber Strikes Again	безумный подрывник наносит новый удар	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A07:#1	Return of the Mad Bomber	Return of the Mad Bomber	возвращение безумного бомбиста	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A08:#1	The Mystery Writer's Stratagem	The Mystery Writer's Stratagem	стратегия автора детективов	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A09:#1	The Mystery Writer's Gambit	The Mystery Writer's Gambit	гамбит автора детективов	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A10:#1	The Mystery Writer's Masterstroke	The Mystery Writer's Masterstroke	мастерский ход автора детективов	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A11:#1	The Darkest Place	The Darkest Place	самое темное место	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A12:#1	Under the Table Politics	Under the Table Politics	скрытая политика	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A13:#1	Way of the Detective	Way of the Detective	путь детектива	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A14:#1	Morale and Morals	Morale and Morals	боевой дух и нравы	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A15:#1	Amidst a Dream	Amidst a Dream	посреди сна	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A16:#1	Reckless Aspirations	Reckless Aspirations	безрассудные устремления	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A17:#1	Queen of Hearts	Queen of Hearts	королева червей	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A18:#1	The Black Calamity	The Black Calamity	черное бедствие	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A19:#1	The Black and White Calamity	The Black and White Calamity	черно-белое бедствие	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A20:#1	The Fire Calamity	The Fire Calamity	огненное бедствие	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A21:#1	The Ghost Tenant	The Ghost Tenant	призрачный жилец	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A22:#1	Gone in 20 Minutes	Gone in 20 Minutes	исчезнувший за 20 минут	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A23:#1	Gone with the Breeze	Gone with the Breeze	унесенный ветром	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A24:#1	Gone with the Gust	Gone with the Gust	унесенный порывом ветра	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A25:#1	Gone with the Gale	Gone with the Gale	унесенные бурей	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A26:#1	Underneath the Mask	Underneath the Mask	под маской	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A27:#1	The Socialite's Secret	The Socialite's Secret	секрет светской львицы	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A28:#1	Captain Cop	Captain Cop	капитан коп	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A29:#1	The Circle of Law	The Circle of Law	круг закона	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A30:#1	The Bird Takes Flight	The Bird Takes Flight	птица улетает	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A31:#1	A VR Pair of Dice	A VR Pair of Dice	пара кубиков в vr	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A32:#1	Revenge of the Keihin Gang	Revenge of the Keihin Gang	месть банды кейхин	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A33:#1	Worst Birthday Ever	Worst Birthday Ever	худший день рождения	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A34:#1	Partners	Partners	партнеры	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A35:#1	Interview with a Detective	Interview with a Detective	интервью с детективом	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A36:#1	Entrapment	Entrapment	ловушка	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A37:#1	Justice is Sweet	Justice is Sweet	сладкое правосудие	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A38:#1	Dangerous Hide-and-seek	Dangerous Hide-and-seek	опасные прятки	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A39:#1	Perilous Hide-and-seek	Perilous Hide-and-seek	опасная игра в прятки	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A40:#1	Treacherous Hide-and-seek	Treacherous Hide-and-seek	коварные прятки	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A41:#1	Honey Trap	Honey Trap	медовая ловушка	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A43:#1	A Final Request	A Final Request	последняя просьба	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A44:#1	Secrets of Cats	Secrets of Cats	секреты кошек	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A45:#1	The Devil Wife	The Devil Wife	жена дьявола	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A46:#1	Smart Watching	Smart Watching	умное наблюдение	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A47:#1	Tiger Jacket	Tiger Jacket	тигровая куртка	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A48:#1	The Ono Michio Bandit	The Ono Michio Bandit	бандит оно мичио	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A49:#1	Love and Madness	Love and Madness	любовь и безумие	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A50:#1	Burger Fugitive	Burger Fugitive	беглец с бургером	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_clear_side_case:table/judge_side_A42:#1	Sashimi of the Fallen	Sashimi of the Fallen	сашими из павших	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_001:#1	Makoto Tsukumo	Makoto Tsukumo	макото цукумо	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_003:#1	Morio Onodera	Morio Onodera	морио онодэра	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_004:#1	Takeo Inose	Takeo Inose	такэо иносэ	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_005:#1	Yoshida	Yoshida	ёсида	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_006:#1	Shuichi Hatano	Shuichi Hatano	сюити хатано	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_007:#1	Ryan Acosta	Ryan Acosta	райан акоста	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_008:#1	Mari	Mari	мари	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_009:#1	Kyushu No. 1 Star Owner	Kyushu No. 1 Star Owner	владелец «звезды кюсю № 1»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_010:#1	Rie Tomioka	Rie Tomioka	риэ томиока	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_011:#1	Yasuhiro Furuya	Yasuhiro Furuya	ясухиро фуруя	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_012:#1	Toshikazu Sagara	Toshikazu Sagara	тосикадзу сагара	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_013:#1	Sakura Amamiya	Sakura Amamiya	сакура амамия	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_014:#1	Bantam Owner	Bantam Owner	хозяин «бантама»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_015:#1	Fumio Matsuzaki	Fumio Matsuzaki	фумио мацудзаки	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_016:#1	Ryo Suzaki	Ryo Suzaki	рё судзаки	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_017:#1	Kim Won-soon	Kim Won-soon	ким вонсун	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_018:#1	Tashiro-kun	Tashiro-kun	тасиро-кун	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_019:#1	Masakazu Nekomiya	Masakazu Nekomiya	масакадзу нэкомия	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_020:#1	Takumi Katagiri	Takumi Katagiri	такуми катагири	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_022:#1	Sebastian Hutton	Sebastian Hutton	себастьян хаттон	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_023:#1	Haoyu Xiu	Haoyu Xiu	хаоюй сю	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_025:#1	Voluptuous Woman	Voluptuous Woman	пышнотелая женщина	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_026:#1	Kenta Uozumi	Kenta Uozumi	кэнта уодзуми	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_028:#1	Mami Sakuma	Mami Sakuma	мами сакума	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_029:#1	Hiroto Nasugawa	Hiroto Nasugawa	хирото насугава	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_030:#1	Kenji Tanago	Kenji Tanago	кэндзи танаго	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_031:#1	Hanae Ida	Hanae Ida	ханаэ ида	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_032:#1	Alice Ino	Alice Ino	алиса ино	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_033:#1	Sota Nonomura	Sota Nonomura	сота нономура	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_034:#1	Kiyoshiro Asamura	Kiyoshiro Asamura	киёсиро асамура	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_035:#1	Dwayne Cruise	Dwayne Cruise	дуэйн круз	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_036:#1	Noboru Hiranuma	Noboru Hiranuma	нобору хиранума	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_037:#1	Noboru Tateyama	Noboru Tateyama	нобору татэяма	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_038:#1	Kaede Sanada	Kaede Sanada	каэдэ санада	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_039:#1	Naotaro Terahara	Naotaro Terahara	наотаро тэрахара	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_040:#1	Goro Moroboshi	Goro Moroboshi	горо моробоси	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_041:#1	Takemitsu Owner	Takemitsu Owner	хозяин «такэмицу»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_042:#1	Shin Fujimori	Shin Fujimori	син фудзимори	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_043:#1	Kazuhisa Norimoto	Kazuhisa Norimoto	кадзухиса норимото	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_044:#1	Miharu Shima	Miharu Shima	михару сима	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_045:#1	Shun Isaka	Shun Isaka	сюн исака	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_046:#1	Ebisu Pawn Owner, Fukutsu	Ebisu Pawn Owner, Fukutsu	фукуцу, хозяин ломбарда «эбису»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_047:#1	Toshiro Koizuka	Toshiro Koizuka	тосиро коидзука	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_048:#1	The Hermit of the Dragon's Palace, Iyama	The Hermit of the Dragon's Palace, Iyama	отшельник из дворца дракона, ияма	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_049:#1	Yosuke Saotome	Yosuke Saotome	ёсукэ саотомэ	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_050:#1	Shinzato Madoka	Shinzato Madoka	мадока синдзато	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_051:#1	Kazufumi Kamaguchi	Kazufumi Kamaguchi	кадзуфуми камагути	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_052:#1	Hideaki Deguchi	Hideaki Deguchi	хидэаки дэгути	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_053:#1	Kunio Ichinose	Kunio Ichinose	кунио итиносэ	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_friend:table/friend_054:#1	Yurika Tachibana	Yurika Tachibana	юрика татибана	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_01:#1	Puzzle Shogi 1	Puzzle Shogi 1	задача по сёги 1	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_02:#1	Puzzle Shogi 2	Puzzle Shogi 2	задача по сёги 2	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_03:#1	Puzzle Shogi 3	Puzzle Shogi 3	задача по сёги 3	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_04:#1	Puzzle Shogi 4	Puzzle Shogi 4	задача по сёги 4	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_05:#1	Puzzle Shogi 5	Puzzle Shogi 5	задача по сёги 5	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_06:#1	Puzzle Shogi 6	Puzzle Shogi 6	задача по сёги 6	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_07:#1	Puzzle Shogi 7	Puzzle Shogi 7	задача по сёги 7	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_08:#1	Puzzle Shogi 8	Puzzle Shogi 8	задача по сёги 8	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_09:#1	Puzzle Shogi 9	Puzzle Shogi 9	задача по сёги 9	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_shogi_win_tsume_shogi:table/shogi_tsume_10:#1	Puzzle Shogi 10	Puzzle Shogi 10	задача по сёги 10	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_tachibana_get_no1:table/tachibana_weak_win:#1	Place 1st at Tachibana Mahjong's easy table	Place 1st at Tachibana Mahjong's easy table	1-е место: лёгкий стол «тачибана»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_tachibana_get_no1:table/tachibana_normal_win:#1	Place 1st at Tachibana Mahjong's medium table	Place 1st at Tachibana Mahjong's medium table	1-е место: средний стол «тачибана»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_mahjong_tachibana_get_no1:table/tachibana_strong_win:#1	Place 1st at Tachibana Mahjong's hard table	Place 1st at Tachibana Mahjong's hard table	1-е место: сложный стол «тачибана»	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_sugoroku_stage_clear:table/standard_short:#1	Standard Rule: Short Course	Standard Rule: Short Course	обычные правила: короткий курс	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_sugoroku_stage_clear:table/standard_middle:#1	Standard Rule: Middle Course	Standard Rule: Middle Course	обычные правила: средний курс	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_sugoroku_stage_clear:table/standard_long:#1	Standard Rule: Long Course	Standard Rule: Long Course	обычные правила: длинный курс	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_sugoroku_stage_clear:table/challenge_short:#1	Challenge Rule: Short Course	Challenge Rule: Short Course	правила испытания: короткий курс	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_sugoroku_stage_clear:table/challenge_middle:#1	Challenge Rule: Middle Course	Challenge Rule: Middle Course	правила испытания: средний курс	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_sugoroku_stage_clear:table/challenge_long:#1	Challenge Rule: Long Course	Challenge Rule: Long Course	правила испытания: длинный курс	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season1:table/gacha_001:#1	Tuna	Tuna	тунец	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season1:table/gacha_002:#1	Fugu	Fugu	рыба-фугу	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season1:table/gacha_003:#1	Red Snapper	Red Snapper	морской окунь	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season1:table/gacha_004:#1	Salmon	Salmon	лосось	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season1:table/gacha_005:#1	Blowfish	Blowfish	иглобрюх	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season1:table/gacha_006:#1	Megalodon	Megalodon	мегалодон	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season2:table/gacha_007:#1	Flounder	Flounder	камбала	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season2:table/gacha_008:#1	Marlin	Marlin	марлин	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season2:table/gacha_009:#1	Crab	Crab	краб	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season2:table/gacha_010:#1	Goby	Goby	бычок	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season2:table/gacha_011:#1	Squid	Squid	кальмар	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_season2:table/gacha_012:#1	Coelacanth	Coelacanth	целакант	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_001:#1	Tuna	Tuna	тунец	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_002:#1	Fugu	Fugu	рыба-фугу	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_003:#1	Red Snapper	Red Snapper	морской окунь	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_004:#1	Salmon	Salmon	лосось	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_005:#1	Blowfish	Blowfish	иглобрюх	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_006:#1	Megalodon	Megalodon	мегалодон	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_007:#1	Flounder	Flounder	камбала	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_008:#1	Marlin	Marlin	марлин	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_009:#1	Crab	Crab	краб	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_010:#1	Goby	Goby	бычок	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_011:#1	Squid	Squid	кальмар	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_capsule_all:table/gacha_012:#1	Coelacanth	Coelacanth	целакант	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage1:#1	Stage 1	Stage 1	этап 1	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage2:#1	Stage 2	Stage 2	этап 2	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage3:#1	Stage 3	Stage 3	этап 3	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage4:#1	Stage 4	Stage 4	этап 4	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage5:#1	Stage 5	Stage 5	этап 5	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage6:#1	Stage 6	Stage 6	этап 6	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage7:#1	Stage 7	Stage 7	этап 7	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage8:#1	Stage 8	Stage 8	этап 8	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage9:#1	Stage 9	Stage 9	этап 9	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/stage10:#1	Stage 10	Stage 10	этап 10	пункт списка завершения игры
+непереведённое	en/complete_checklist.bin	judge_vf2_clear_stage:table/bonus_stage:#1	Bonus Stage	Bonus Stage	бонусный этап	пункт списка завершения игры

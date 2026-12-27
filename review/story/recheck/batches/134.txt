@@ -1,0 +1,162 @@
+## speech_list_judge_main_c11
+1 r167#6 [калька; калька]
+ -1 When I asked, it sounded like you weren't that involved\nin the Mole's killings. But that's not the whole truth, is it? | по твоим словам, ты почти не участвовал\nв убийствах крота. но это ведь не вся правда?
+ E: In fact, I have proof that shows you\nactively helped carry out the Kyorei killings. Here...
+ O: на самом деле, у меня есть доказательство, что ты\nактивно участвовал в убийствах кёрэй. вот...
+ N: более того, у меня есть доказательство, что ты\nактивно участвовал в убийствах кёрэй. вот...
+ W: то же
+ +1 <color=ｍonologue>(The proof that Hamura took part in\nattacking the Kyorei Clan is...)</color> | <color=ｍonologue>(доказательство того, что хамура принимал участие в\nнападении на клан кёрэй, это...)</color>
+2 r174#4 [калька; калька]
+ -1 Hm? Actually, hold on a sec. | хм? вообще-то, погоди секунду.
+ E: That's not what I wanted to show you.
+ O: это не то, что я хотел \n тебе показать.
+ N: я не это хотел\nтебе показать.
+ W: «это не то, что я хотел» — дословно
+ +1 The hell are you doing, Yagami? | какого чёрта ты творишь, ягами?
+3 r174#6 [калька; калька]
+ -1 Hm? Actually, hold on a sec. | хм? вообще-то, погоди секунду.
+ E: That's not what I wanted to show you.
+ O: это не то, что я хотел \n тебе показать.
+ N: я не это хотел\nтебе показать.
+ W: «это не то, что я хотел» — дословно
+ +1 Hey. The hell are ya\ndoing, Yagami? | эй. какого чёрта ты творишь,\nягами?
+4 r176#4 [калька; калька]
+ -1 The hell are you doing, Yagami? | какого чёрта ты творишь, ягами?
+ E: Now then. I have something that shows you\nactively helped carry out the Kyorei killings.
+ O: ну а теперь. у меня есть доказательство, что ты\nактивно участвовал в убийствах кёрэй.
+ N: итак. у меня есть доказательство, что ты\nактивно участвовал в убийствах кёрэй.
+ W: «now then» → не «ну а теперь.»
+ +1 The autopsy report for\nthe third victim, Toshiro Kume. | отчёт о вскрытии\nтретьей жертвы, тосиро кумэ.
+5 r178#4 [смысл; смысл]
+ -1 The autopsy report for\nthe third victim, Toshiro Kume. | отчёт о вскрытии\nтретьей жертвы, тосиро кумэ.
+ E: It says the cause of death was an ice-pick-shaped\ninstrument piercing his brain through the eye socket. 
+ O: в нем говорится, что причиной смерти стал\nинструмент в форме ледоруба, пронзивший его мозг через глазницу.
+ N: там сказано, что его убили, вонзив в мозг\nчерез глазницу что-то вроде шила для льда.
+ W: «ice pick» — шило для льда, а не «ледоруб»; вторая строка была слишком длинной
+ +1 Yup. But that was the Mole.\nI didn't have anything to do with it. | ага. но это был крот.\nя не имею к этому никакого отношения.
+6 r178#6 [смысл; смысл]
+ -1 The autopsy report for the\nthird victim, Toshiro Kume. | отчет о вскрытии\nтретьей жертвы, тоширо куме.
+ E: It says the cause of death was an ice-pick-shaped\ninstrument, piercing his brain through the eye socket. 
+ O: в нем говорится, что причиной смерти стал\nинструмент в форме ледоруба, пронзивший его мозг через глазницу.
+ N: там сказано, что его убили, вонзив в мозг\nчерез глазницу что-то вроде шила для льда.
+ W: «ice pick» — шило для льда, а не «ледоруб»; вторая строка была слишком длинной
+ +1 Yup. But that was the Mole.\nNothing to do with me. | ага. но это был крот.\nя тут ни при чем.
+7 r192#6 [калька; калька]
+ -1 Let's hear it. | давай, рассказывай.
+ E: At the time, we'd just axed two Kyorei guys.\nKilling two in a row made 'em wise.
+ O: в то время мы как раз прикончили двух парней из кёрэй.\nубив двоих подряд, мы их спугнули.
+ N: тогда мы как раз прикончили двух парней из кёрэй.\nпосле двух убийств подряд они насторожились.
+ W: «убив двоих подряд, мы их спугнули» — деепричастие при другом подлежащем
+ +1 After that... they started catching on.\nWouldn't go 'round town alone anymore. | после этого... они начали что-то подозревать.\nбольше не ходили по городу в одиночку.
+8 r195#4 [калька; калька]
+ -1 Keep going. | продолжай.
+ E: When your mark's that on guard, nobody's\nlaying a hand on 'em. Not even a trained assassin.
+ O: когда твоя цель настолько настороже, никто\nне сможет на нее руку поднять. даже обученный убийца.
+ N: когда цель так насторожена,\nк ней не подобраться. даже обученному убийце.
+ W: «никто не сможет на нее руку поднять» — дословно
+ +1 So, the Mole needed a hand.\nSomeone he could trust to get the ball rolling. | значит, кроту нужна была помощь.\nкто-то надёжный, чтобы сдвинуть дело с мёртвой точки.
+9 r214#4 [единообразие; единообразие, имя/термин]
+ -1 Loaded him in the trunk of a car. Took him\nto Shono. Just like all the other AD-9 tests. | он погрузил его в багажник машины. отвёз\nк шоно. как и всех остальных подопытных для ad-9.
+ E: To the ADDC?
+ O: в цисс?
+ N: в addc?
+ W: «цисс» — ошибочная аббревиатура; addc — по словарю
+ +1 Nah, not the Center. | не, не в центр.
+10 r214#6 [единообразие; единообразие, имя/термин]
+ -1 Just like all the other AD-9 guinea pigs... we threw him\nin the trunk of a car, then took him to Shono. | как и всех остальных подопытных для ad-9... мы бросили его\nв багажник машины, а потом отвезли к шоно.
+ E: To the ADDC?
+ O: в цисс?
+ N: в addc?
+ W: «цисс» — ошибочная аббревиатура; addc — по словарю
+ +1 Nah, not the Center. | не, не в центр.
+11 r216#6 [калька; калька]
+ -1 Nah, not the Center. | не, не в центр.
+ E: Don't know exactly. Some hidden drop-off.\nThe Mole knew where to go.
+ O: точно не знаю. какой-то скрытый пункт.\nкрот знал, куда ехать.
+ N: точно не знаю. какое-то тайное место.\nкрот знал, куда ехать.
+ W: «hidden drop-off» → не «скрытый пункт»
+ +1 So the human experiments... All those went down\nin some kinda secret lab? | значит, эксперименты над людьми... все это происходило\nв какой-то секретной лаборатории?
+12 r222#4 [калька; калька]
+ -1 Maybe he wanted to make it look like a yakuza killing.\nOr maybe the Mole's just into some sick shit. | может, он хотел, чтобы это выглядело как разборка якудза.\nили кроту просто нравится всякая больная хрень.
+ E: Okay, so about how the owner of Amour and your men\nleft the club on the night of Kume's murder...
+ O: ладно, а как насчет того, как владелец амура и твои люди\nпокинули клуб в ночь убийства куме...
+ N: ладно, теперь о том, как владелец амура и твои люди\nушли из клуба в ночь убийства куме...
+ W: «а как насчет того, как» — дословно
+ +1 Next up... is Shintani. | следующий... это синтани.
+13 r225#6 [калька; калька]
+ -1 I've been turnin' this whole situation over in my head, but I just can't figure it out. | я все вертел в голове эту\nситуацию, но никак не могу понять.
+ E: Good point. Let's see what we can learn.
+ O: хороший вопрос. давай посмотрим, что мы \n можем узнать.
+ N: хороший вопрос. посмотрим, что\nудастся выяснить.
+ W: «давай посмотрим, что мы можем узнать» — дословно
+ +1 We have a lot of new info.\nLet's try and figure out what happened to Kume. | у нас много новой информации.\nдавай попробуем выяснить, что случилось с куме.
+14 r229#6 [калька; калька]
+ -1 Impressive, Tak. You're really something. | впечатляет, так. ты и правда нечто.
+ E: Lemme rest a bit.\nI'm gonna light up real quick.
+ O: дай мне передохнуть немного.\nя сейчас закурю.
+ N: дай-ка я передохну.\nбыстренько покурю.
+ W: «дай мне передохнуть немного. я сейчас закурю» — дословно
+ +1 But in reality it was different? | но на самом деле все было\nпо-другому?
+15 r235#6 [смысл; смысл]
+ -1 Wait, hold on. | погоди, стой.
+ E: That's not it?
+ O: дело не в этом?
+ N: не так?
+ W: «that's not it?» — «не так?», а не «дело не в этом?»
+ +1 Murase did in fact take some guys and go to Amour to rescue Kume. | мурасэ действительно взял нескольких ребят и\nпошел в амур спасать куме.
+16 r252#4 [смысл; смысл]
+ -1 He had nothing to do with the Kyorei Clan,\nbut you guys still used him as an AD-9 test subject. | он не имел никакого отношения к клану кёрэй,\nно вы все равно использовали его как подопытного для ad-9.
+ E: Or was there some other reason\nyou had him killed?
+ O: или была какая-то другая причина,\nпо которой вы его убили?
+ N: или была какая-то другая причина,\nпо которой вы заказали его убийство?
+ W: «had him killed» — заказали убийство, а не «убили»
+ +1 Shintani's death...\nThat was my fault. | смерть синтани...\nэто моя вина.
+17 r252#6 [смысл; смысл]
+ -1 Shintani had nothing to do with the Kyorei,\nbut you guys still used him as a test subject for AD-9. | синтани не имел никакого отношения к кёрэй,\nно вы все равно использовали его как подопытного для ad-9.
+ E: Or maybe... was there some other reason\nyou had him killed?
+ O: или, может... была какая-то другая причина,\nпо которой вы его убили?
+ N: или, может... была какая-то другая причина,\nпо которой вы заказали его убийство?
+ W: то же
+ +1 That particular death...\nThat was my fault. | именно та смерть...\nэто моя вина.
+18 r255#6 [калька; калька]
+ -1 Huh? | а?
+ E: What's next on Hamura here?\nKeep the pressure on.
+ O: что там дальше по хамуре?\nпродолжай давить на него.
+ N: что у тебя ещё на хамуру?\nпродолжай давить на него.
+ W: «что там дальше по хамуре» — неграмотно
+ +1 When we took care of Kume,\nI was the one on the hook for it. | когда мы разобрались с кумэ,\nвзяли за это меня.
+19 r256#4 [смысл; смысл]
+ -1 What's next on the list?\nKeep the fuckin' pressure on this shithead. | что там дальше по списку?\nпродолжай давить на этого мудака.
+ E: When we took care of Kume,\nI was the one on the hook for it.
+ O: когда мы разобрались с кумэ,\nя был на крючке.
+ N: когда мы разобрались с кумэ,\nвзяли за это меня.
+ W: «I was the one on the hook» — обвинили его, а не «я был на крючке»
+ +1 Lemme tell you, endin' up in the slammer\nfor a murder you didn't do is scary shit. | знаешь, угодить в тюрягу\nза убийство, которого ты не совершал, — то ещё дерьмо.
+20 r256#6 [смысл; смысл]
+ -1 What's next on Hamura here?\nKeep the pressure on. | что у тебя ещё на хамуру?\nпродолжай давить на него.
+ E: When we took care of Kume,\nI was the one on the hook for it.
+ O: когда мы разобрались с кумэ,\nя был на крючке.
+ N: когда мы разобрались с кумэ,\nвзяли за это меня.
+ W: «I was the one on the hook» — обвинили его, а не «я был на крючке»
+ +1 But... | но...
+21 r259#4 [калька; калька]
+ -1 Lemme tell you, endin' up in the slammer\nfor a murder you didn't do is scary shit. | знаешь, угодить в тюрягу\nза убийство, которого ты не совершал, — то ещё дерьмо.
+ E: Made me think,\nwouldn't hurt to have some insurance.
+ O: заставило меня задуматься:\nне помешала бы страховка.
+ N: тогда я и подумал:\nне помешала бы страховка.
+ W: «made me think» → не «заставило меня задуматься»
+ +1 Insurance? | страховка?
+22 r259#6 [калька; калька]
+ -1 Goin' to jail for a hit\nyou didn't do is scary shit. | сесть за убийство,\nкоторого не совершал, — то ещё дерьмо.
+ E: Made me think... wouldn't hurt\nto have some insurance.
+ O: заставило меня задуматься... не помешала бы\nстраховка.
+ N: тогда я и подумал... не помешала бы\nстраховка.
+ W: то же
+ +1 Insurance...? | страховка...?
+23 r261#6 [калька; калька]
+ -1 Insurance...? | страховка...?
+ E: Before the trial, I sat down with Shintani.\nTold him this:
+ O: перед судом я сел с синтани.\nсказал ему вот что:
+ N: перед судом я поговорил с синтани.\nсказал ему вот что:
+ W: «sat down with» → не «я сел с синтани»
+ +1 "If the pieces fall into place, and I hang for this...\nlook into Shono at the ADDC." | если всё сложится так, что меня повесят...\nкопни под сёно из addc.

@@ -1,0 +1,141 @@
+## speech_list_judge_main_c01
+1 r783#4 [калька; калька]
+ -1 Mafuyu said they're already\npressing charges. | мафую сказала, что они уже\nвыдвигают обвинения.
+ E: We should go to Genda's. Let Shintani know\nwhat's going on. I want you there, too.
+ O: нам следует пойти к генде. пусть шинтани знает, \n что происходит. ты тоже должен быть там.
+ N: надо сходить к генде, ввести шинтани\nв курс дела. ты тоже должен быть там.
+ W: «let Shintani know» → не «пусть шинтани знает»; «нам следует»
+ +1 Got it.\nSee you over there, then. | понял.\nтогда увидимся там.
+2 r783#6 [калька; калька]
+ -1 Mafuyu said they're already\npressing charges. | мафую сказала, что они уже\nвыдвигают обвинения.
+ E: I should go to Genda's. Let Shintani know\nwhat's going on. Kaito-san, you come too.
+ O: мне следует пойти к генде. пусть шинтани знает, \n что происходит. кайто-сан, ты тоже пойдёшь.
+ N: мне надо сходить к генде, ввести шинтани\nв курс дела. кайто-сан, ты тоже пойдёшь.
+ W: то же, вариант #6
+ +1 Got it. I'll go on ahead, then. | понял. тогда я пойду первым.
+3 r784#6 [калька; калька]
+ -1 I should go to Genda's. Let Shintani know\nwhat's going on. Kaito-san, you come too. | мне надо сходить к генде, ввести шинтани\nв курс дела. кайто-сан, ты тоже пойдёшь.
+ E: Got it. I'll go on ahead, then.
+ O: понял. тогда я пойду вперёд.
+ N: понял. тогда я пойду первым.
+ W: «go on ahead» → не «пойду вперёд»
+ +1 Huh? Why? | а? почему?
+4 r793#6 [калька; калька]
+ -1 So, we finally have some details\nfrom the cops. | итак, у нас наконец-то есть кое-какие подробности\nот копов.
+ E: Murder specifics, forensic results...\nBest of all, their "proof" that Hamura's the one who did it.
+ O: детали убийства, результаты экспертизы... \n и, что самое лучшее, их "доказательства" того, что это сделал хамура.
+ N: детали убийства, результаты экспертизы...\nа главное, их "доказательства" того, что это сделал хамура.
+ W: «best of all» → не «что самое лучшее»
+ +1 Good stuff. | отлично.
+5 r798#4 [калька; калька]
+ -1 Hm? | хм?
+ E: Just, don't forget your role in all of this.\nEspecially you, Yagami.
+ O: просто, не забывай о своей роли во всём этом. \n особенно ты, ягами.
+ N: только не забывайте, кто здесь за что отвечает.\nособенно ты, ягами.
+ W: «don't forget your role in all of this» — калька
+ +1 At the end of the day, you're just a mercenary. The one who\ndecides how this investigation goes... is me. Understand? | в конце концов, ты всего лишь наёмник. тот, кто\nрешает, как пойдёт это расследование... это я. понятно?
+6 r798#6 [калька; калька]
+ -1 Hm? | хм?
+ E: Just, don't forget your role in all this.\nEspecially Yagami.
+ O: просто, не забывай о своей роли во всём этом. \n особенно ягами.
+ N: только не забывайте, кто здесь за что отвечает.\nособенно ягами.
+ W: то же, вариант #6
+ +1 At the end of the day, you're just a freelancer.\nI'm the one actually running this investigation. Understand? | в конце концов, ты всего лишь внештатный сотрудник.\nрасследование веду я. понятно?
+7 r799#6 [калька; калька]
+ -1 Just, don't forget your role in all this.\nEspecially Yagami. | только не забывайте, кто здесь за что отвечает.\nособенно ягами.
+ E: At the end of the day, you're just a freelancer.\nI'm the one actually running this investigation. Understand?
+ O: в конце концов, ты всего лишь внештатный сотрудник. \n я тот, кто на самом деле ведёт это расследование. понятно?
+ N: в конце концов, ты всего лишь внештатный сотрудник.\nрасследование веду я. понятно?
+ W: «I'm the one actually running» → не «я тот, кто на самом деле ведёт»
+ +1 Yup, got it. You're the boss. | да, понял. ты главный.
+8 r801#4 [калька; калька]
+ -1 You got it.\nIt's your show. | понял.\nты за главного.
+ E: Now why don't we look at\nthose documents, Shintani-sensei?
+ O: а теперь, почему бы нам не взглянуть на \n эти документы, шинтани-сенсей?
+ N: так, может, взглянем на\nэти документы, шинтани-сенсей?
+ W: «why don't we» → не «почему бы нам не»
+ +1 That's more like it.\nFirst up is the crime scene. | вот это уже другой разговор.\nпервым делом место преступления.
+9 r801#6 [калька; калька]
+ -1 Yup, got it. You're the boss. | да, понял. ты главный.
+ E: Now why don't we look at those documents...\n Shintani-<font_kind=yakuza_italic>sensei</font_kind>?
+ O: а теперь, почему бы нам не взглянуть на эти документы... \n шинтани-сенсей?
+ N: так, может, взглянем на эти документы...\nшинтани-сенсей?
+ W: то же, вариант #6
+ +1 That's more like it.\nNow, first up is the crime scene. | вот это уже другой разговор.\nитак, первым делом место преступления.
+10 r804#4 [грамматика; ты/вы, род, склонение]
+ -1 That's more like it.\nFirst up is the crime scene. | вот это уже другой разговор.\nпервым делом место преступления.
+ E: Just got the call from Mafuyu-kun.
+ O: только что позвонил мафую-кун.
+ N: только что позвонила мафую-кун.
+ W: мафую — женщина: «позвонила»
+ +1 Sounds like they're seriously gearing up\nfor this trial. You and Shintani better be ready. | похоже, они всерьез готовятся\nк этому суду. вы с синтани тоже будьте готовы.
+11 r810#4 [смысл; смысл]
+ -1 Body had a few bruises, but the cause of death is pretty\nobvious. Two puncture wounds, straight through the eyes. | на теле было несколько синяков, но причина смерти\nочевидна. два колотых ранения прямо в глаза.
+ E: The cops think the murderer used something\nlike an ice pick, pierced right into his brain.
+ O: копы думают, что убийца использовал что-то\n вроде ледоруба, пронзив прямо в мозг.
+ N: копы думают, что убийца использовал что-то\nвроде ножа для колки льда, пробив мозг насквозь.
+ W: «ice pick» — нож для колки льда, а не ледоруб
+ +1 My eyes hurt just thinking about it. | у меня от одной мысли\nглаза болят.
+12 r810#6 [смысл; смысл]
+ -1 The body had a few noticeable bruises, but the actual\ncause of death... Two puncture wounds straight through the eyes. | на теле было несколько заметных синяков, но фактическая\nпричина смерти... два колотых ранения прямо в глаза.
+ E: The impact and depth of the wounds suggest\nit was done with something like an ice pick.
+ O: судя по удару и глубине ран, это было\n сделано чем-то вроде ледоруба.
+ N: судя по силе удара и глубине ран,\nэто сделали чем-то вроде ножа для колки льда.
+ W: то же, вариант #6
+ +1 ...My eyes hurt just thinking about it. | ...у меня от одной мысли\nглаза болят.
+13 r811#4 [калька; калька]
+ -1 The cops think the murderer used something\nlike an ice pick, pierced right into his brain. | копы думают, что убийца использовал что-то\nвроде ножа для колки льда, пробив мозг насквозь.
+ E: My eyes hurt just thinking about it.
+ O: у меня болят глаза, когда я \n думаю об этом.
+ N: у меня от одной мысли\nглаза болят.
+ W: «my eyes hurt just thinking about it» → не «у меня болят глаза, когда я думаю»
+ +1 You're telling me. | и не говори.
+14 r811#6 [калька; калька]
+ -1 The impact and depth of the wounds suggest\nit was done with something like an ice pick. | судя по силе удара и глубине ран,\nэто сделали чем-то вроде ножа для колки льда.
+ E: ...My eyes hurt just thinking about it.
+ O: ...у меня болят глаза, когда я \n думаю об этом.
+ N: ...у меня от одной мысли\nглаза болят.
+ W: то же, вариант #6
+ +1 You're telling me. | и не говори.
+15 r812#4 [калька; калька]
+ -1 My eyes hurt just thinking about it. | у меня от одной мысли\nглаза болят.
+ E: You're telling me.
+ O: это ты мне говоришь.
+ N: и не говори.
+ W: «you're telling me» → не «это ты мне говоришь»
+ +1 The cause of death was severe brain trauma, directly through\nthe eye sockets. Weapon must've been long and pointed, like an ice pick. | причиной смерти стала тяжёлая травма головного мозга, нанесённая прямо\nчерез глазницы. оружием, видимо, был длинный острый предмет вроде ножа для колки льда.
+16 r812#6 [калька; калька]
+ -1 ...My eyes hurt just thinking about it. | ...у меня от одной мысли\nглаза болят.
+ E: You're telling me.
+ O: это ты мне говоришь.
+ N: и не говори.
+ W: «you're telling me» → не «это ты мне говоришь»
+ +1 The cause of death was severe brain trauma through the eye sockets.\nWeapon must've been long and pointed, like an ice pick. | причиной смерти стала тяжёлая травма головного мозга, нанесённая через глазницы.\nоружием, видимо, был длинный острый предмет вроде ножа для колки льда.
+17 r813#4 [смысл; смысл]
+ -1 You're telling me. | и не говори.
+ E: The cause of death was severe brain trauma, directly through\nthe eye sockets. Weapon must've been long and pointed, like an ice pick.
+ O: причиной смерти стала тяжелая травма головного мозга, нанесенная прямо\n через глазницы. оружие должно быть длинным и заостренным, как ледоруб.
+ N: причиной смерти стала тяжёлая травма головного мозга, нанесённая прямо\nчерез глазницы. оружием, видимо, был длинный острый предмет вроде ножа для колки льда.
+ W: «ice pick» — нож для колки льда, а не ледоруб
+ +1 Looks like the murder weapon went through Kume's eyes,\nthen tore 'em out when the killer took it back. | похоже, орудие убийства прошло через глаза кумэ,\nа затем вырвало их, когда убийца вытащил его обратно.
+18 r813#6 [смысл; смысл]
+ -1 You're telling me. | и не говори.
+ E: The cause of death was severe brain trauma through the eye sockets.\nWeapon must've been long and pointed, like an ice pick.
+ O: причиной смерти стала тяжелая травма головного мозга, нанесенная через глазницы.\n оружие должно быть длинным и заостренным, как ледоруб.
+ N: причиной смерти стала тяжёлая травма головного мозга, нанесённая через глазницы.\nоружием, видимо, был длинный острый предмет вроде ножа для колки льда.
+ W: то же, вариант #6
+ +1 Looks like the murder weapon went through Kume's eyes,\nthen tore 'em out when the killer took it back. | похоже, орудие убийства прошло через глаза кумэ,\nа затем вырвало их, когда убийца вытащил его обратно.
+19 r815#4 [калька; калька]
+ -1 Looks like the murder weapon went through Kume's eyes,\nthen tore 'em out when the killer took it back. | похоже, орудие убийства прошло через глаза кумэ,\nа затем вырвало их, когда убийца вытащил его обратно.
+ E: Only natural to think the Tojo was trying to make\nan example out of him. You know, threaten the Kyorei.
+ O: естественно предположить, что тодзё пытались\n сделать из него пример. знаешь, чтобы запугать кёрэй.
+ N: естественно предположить, что тодзё хотели\nна его примере запугать кёрэй. понимаешь?
+ W: «make an example out of him» → не «сделать из него пример»
+ +1 So, even if Hamura didn't do it,\nit's damn likely that someone from the Tojo Clan did. | так что, даже если хамура этого не делал,\nчертовски вероятно, что это сделал кто-то из клана тодзё.
+20 r815#6 [символы; имя/термин]
+ -1 Looks like the murder weapon went through Kume's eyes,\nthen tore 'em out when the killer took it back. | похоже, орудие убийства прошло через глаза кумэ,\nа затем вырвало их, когда убийца вытащил его обратно.
+ E: It'd be easy to think the Tojo wanted to scare off the Kyorei,\nand get them to back out of Kamurocho.
+ O: было бы легко подумать, что тодзё хотели отпугнуть кёрэй\n и заставить их уйти из камуроcho.
+ N: было бы легко подумать, что тодзё хотели отпугнуть кёрэй\nи заставить их уйти из камурочо.
+ W: в «камуроcho» латинские c, h, o вперемешку с кириллицей
+ +1 So, even if Hamura isn't the actual murderer here,\nit's damn likely <font_kind=yakuza_italic>someone</font_kind> from the Tojo Clan is. | так что, даже если хамура не является настоящим убийцей,\nчертовски вероятно, что это сделал кто-то из клана тодзё.

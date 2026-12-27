@@ -1,0 +1,145 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+покер	en/minigame_poker_com_1.bin	judge_idx1:name	Urbanite Makoto	Urbanite Makoto	горожанин макото	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx1:bluff	I dunno about this...	I dunno about this...	не уверен, что стоит...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx1:game_message	Bringin' home a nice haul tonight!	Bringin' home a nice haul tonight!	сегодня сорву куш!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx1:retire_message	Shit, I'm outta chips...	Shit, I'm outta chips...	чёрт, фишки кончились...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx2:bluff	Why I gotta deal with this shit?	Why I gotta deal with this shit?	почему мне приходится с этим возиться?	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx2:game_message	Bahah! Gotta take my money and run!	Bahah! Gotta take my money and run!	ха-ха! пора забирать деньги и уходить!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx2:retire_message	Wanted to keep going.	Wanted to keep going.	хотелось бы ещё сыграть.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx3:bluff	Think I can win this.	Think I can win this.	думаю, я выиграю.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_1.bin	judge_idx4:bluff	I'm 'bout to take you down!	I'm 'bout to take you down!	сейчас я тебя разделаю!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx1:name	Timid Iwaki	Timid Iwaki	робкий иваки	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx1:bluff	I'm so nervous...	I'm so nervous...	как же я нервничаю...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx1:game_message	L-Let's play.	L-Let's play.	д-давайте сыграем.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx1:ritire_message	No more chips, huh...	No more chips, huh...	фишек больше нет, да...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx2:bluff	Hmm, this is bad.	Hmm, this is bad.	хм, дела плохи.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx2:game_message	I'm no match for you.	I'm no match for you.	мне с тобой не тягаться.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx2:ritire_message	Guess it's time to go...	Guess it's time to go...	похоже, пора уходить...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx3:bluff	Maybe I can win now...	Maybe I can win now...	может, сейчас выиграю...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_2.bin	judge_idx4:bluff	Hope I can rack up some cash.	Hope I can rack up some cash.	надеюсь заработать немного денег.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx1:name	Diva Hitomi	Diva Hitomi	дива хитоми	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx1:bluff	Disappointed.	Disappointed.	разочарована.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx1:game_message	Ready when you are!	Ready when you are!	я готова!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx1:ritire_message	I am so over you.	I am so over you.	ты мне уже надоел.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx2:bluff	Still got a long way to go.	Still got a long way to go.	мне ещё многому учиться.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx2:game_message	Bye bye! See you later!	Bye bye! See you later!	пока! увидимся!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx2:ritire_message	Goodbyes are always so sad.	Goodbyes are always so sad.	прощаться всегда так грустно.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx3:bluff	Ahh, feels good.	Ahh, feels good.	ах, как приятно.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_3.bin	judge_idx4:bluff	Oh my goodness!	Oh my goodness!	боже мой!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx1:name	Joji of Spades	Joji of Spades	пиковый дзёдзи	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx1:bluff	This ain't good.	This ain't good.	дела плохи.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx1:game_message	Let's get this shit crackin'!	Let's get this shit crackin'!	ну, начнём!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx1:ritire_message	Fuckin' stupid.	Fuckin' stupid.	чёртова глупость.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx2:bluff	Take it nice and slow...	Take it nice and slow...	не будем спешить...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx2:game_message	Damn, I got my ass handed to me.	Damn, I got my ass handed to me.	чёрт, меня разгромили.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx2:ritire_message	Welp, I'm out!	Welp, I'm out!	ну всё, я пошёл!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx3:bluff	Things're lookin' up!	Things're lookin' up!	дела налаживаются!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_4.bin	judge_idx4:bluff	This's some ol' bull...!	This's some ol' bull...!	что за ерунда!?	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx1:name	Sickly Kento	Sickly Kento	болезненный кэнто	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx1:bluff	I think I'm gonna lose...	I think I'm gonna lose...	кажется, я проиграю...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx1:game_message	...Shall we?	...Shall we?	...начнём?	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx1:ritire_message	You're done for...	You're done for...	тебе конец...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx2:bluff	Just can't catch a break...	Just can't catch a break...	что-то мне совсем не везёт...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx2:game_message	See you later...	See you later...	ещё увидимся...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx2:ritire_message	Maybe I'll see you again...	Maybe I'll see you again...	может, мы ещё встретимся...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx3:bluff	I think I can win...	I think I can win...	кажется, я смогу выиграть...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_5.bin	judge_idx4:bluff	My nose won't stop runnin'...	My nose won't stop runnin'...	нос никак не перестанет течь...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx1:name	Troublesome Kotaro	Troublesome Kotaro	беспокойный котаро	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx1:bluff	I should quit while I'm ahead.	I should quit while I'm ahead.	лучше уйти, пока в выигрыше.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx1:game_message	Let's rumble!	Let's rumble!	ну, поборемся!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx1:ritire_message	What, broke already?	What, broke already?	что, уже без денег?	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx2:bluff	Tch, that's lame.	Tch, that's lame.	тьфу, какая скука.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx2:game_message	Bye now.	Bye now.	ну, пока.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx2:ritire_message	Hehe, that was awesome!	Hehe, that was awesome!	хе-хе, здорово вышло!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx3:bluff	Here it comes!	Here it comes!	сейчас начнётся!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_6.bin	judge_idx4:bluff	Well isn't this something!	Well isn't this something!	вот это поворот!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx1:name	Hungry Honekawa	Hungry Honekawa	голодный хонэкава	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx1:bluff	All crust and no bread.	All crust and no bread.	корка есть, а хлеба нет.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx1:game_message	It's munch time!	It's munch time!	пора перекусить!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx1:ritire_message	Ah, nice and full!	Ah, nice and full!	ох, наелся от души!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx2:bluff	Wonton noodles would be nice right now.	Wonton noodles would be nice right now.	сейчас бы лапши с вонтонами.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx2:game_message	I wanna go home and eat.	I wanna go home and eat.	хочу домой, поесть.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx2:ritire_message	I'm starving...	I'm starving...	умираю с голоду...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx3:bluff	Maybe I should order some sushi...	Maybe I should order some sushi...	может, заказать суши...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_1.bin	judge_idx4:bluff	Ooh, I should get some steak today!	Ooh, I should get some steak today!	о, сегодня надо съесть стейк!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx1:name	Mystical Minami	Mystical Minami	загадочный минами	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx1:bluff	Should've used psychokinesis on this one...	Should've used psychokinesis on this one...	надо было применить телекинез...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx1:game_message	I shall channel my way to victory.	I shall channel my way to victory.	направлю силу мысли к победе.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx1:ritire_message	I foresaw your defeat.	I foresaw your defeat.	я предвидел твоё поражение.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx2:bluff	I need to focus...	I need to focus...	нужно сосредоточиться...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx2:game_message	It seems I've strained my third eye... Oww.	It seems I've strained my third eye... Oww.	кажется, я перенапряг третий глаз... ой.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx2:ritire_message	I foresee a rematch in our future.	I foresee a rematch in our future.	предвижу, что мы ещё сыграем.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx3:bluff	Telepathy's not cheating.	Telepathy's not cheating.	телепатия — не жульничество.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_2.bin	judge_idx4:bluff	My victory was written in the stars!	My victory was written in the stars!	моя победа была написана на звёздах!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx1:name	Horrifying Hacchan	Horrifying Hacchan	грозный хаттян	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx1:bluff	This sucks!	This sucks!	вот отстой!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx1:game_message	Come at me, bro!	Come at me, bro!	давай, нападай!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx1:ritire_message	What, is that all you got?	What, is that all you got?	и это всё, на что ты способен?	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx2:bluff	Get the fuck outta here!	Get the fuck outta here!	да пошёл ты!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx2:game_message	Aw shit, my bad!	Aw shit, my bad!	ой, чёрт, виноват!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx2:ritire_message	See you around, sucka!	See you around, sucka!	ещё увидимся, неудачник!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx3:bluff	Mama said knock you out!	Mama said knock you out!	мама велела тебя вырубить!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_3.bin	judge_idx4:bluff	I got so much game, it'll blow your brain!	I got so much game, it'll blow your brain!	я так играю, что у тебя мозги взорвутся!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx1:name	Genteel Masuda	Genteel Masuda	учтивый масуда	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx1:bluff	Oh my word...	Oh my word...	боже мой...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx1:game_message	This tea is absolutely delightful.	This tea is absolutely delightful.	какой восхитительный чай.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx1:ritire_message	Mind your chips, now.	Mind your chips, now.	следите за своими фишками.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx2:bluff	Whatever shall I do...	Whatever shall I do...	что же мне делать...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx2:game_message	I shall return once more...	I shall return once more...	я ещё вернусь...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx2:ritire_message	This was a game of chance.	This was a game of chance.	это было дело случая.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx3:bluff	How splendid.	How splendid.	как прекрасно.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_4.bin	judge_idx4:bluff	Quite lovely, if I do say so myself.	Quite lovely, if I do say so myself.	очень мило, позволю себе заметить.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx1:name	Accountant Fujimiya	Accountant Fujimiya	бухгалтер фудзимия	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx1:bluff	The numbers just aren't adding up...	The numbers just aren't adding up...	цифры не сходятся...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx1:game_message	Gotta minimize your losses.	Gotta minimize your losses.	нужно сократить убытки.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx1:ritire_message	Can't go bankrupt now.	Can't go bankrupt now.	нельзя же обанкротиться.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx2:bluff	All according to my calculations.	All according to my calculations.	всё по моим расчётам.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx2:game_message	My funds are drying up.	My funds are drying up.	средства на исходе.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx2:ritire_message	Appreciate the match.	Appreciate the match.	благодарю за игру.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx3:bluff	Not letting up now.	Not letting up now.	не собираюсь уступать.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_5.bin	judge_idx4:bluff	Let's see how things play out.	Let's see how things play out.	посмотрим, что будет.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx1:name	Madame Nijioka	Madame Nijioka	мадам нидзиока	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx1:bluff	I've had quite enough of this.	I've had quite enough of this.	с меня хватит.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx1:game_message	Be gentle, now.	Be gentle, now.	будьте нежнее.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx1:ritire_message	It appears I'm out of chips.	It appears I'm out of chips.	похоже, у меня закончились фишки.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx2:bluff	My, what a misstep.	My, what a misstep.	какая досадная ошибка.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx2:game_message	I won't forget this!	I won't forget this!	я этого не забуду!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx2:ritire_message	Let us parlay again sometime!	Let us parlay again sometime!	сыграем ещё как-нибудь!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx3:bluff	My, this is quite a problem.	My, this is quite a problem.	вот незадача.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_high_6.bin	judge_idx4:bluff	Ah, 'tis wonderful to be alive!	Ah, 'tis wonderful to be alive!	ах, как прекрасно жить!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx1:name	Voluptuous Woman	Voluptuous Woman	пышная дама	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx1:bluff	Ooh, what should I do...	Ooh, what should I do...	ох, что же делать...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx1:game_message	Why don't we get started?	Why don't we get started?	ну что, начнём?	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx1:ritire_message	I believe you're out of chips.	I believe you're out of chips.	кажется, у вас кончились фишки.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx2:bluff	Don't count me out just yet...	Don't count me out just yet...	меня ещё рано списывать со счетов...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx2:game_message	Let's play again soon.	Let's play again soon.	скоро сыграем снова.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx2:ritire_message	I need to rethink my strategy.	I need to rethink my strategy.	нужно пересмотреть стратегию.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx3:bluff	I think I can pull it off...	I think I can pull it off...	думаю, я справлюсь...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_1.bin	idx4:bluff	Ho ho, I can win with this...	Ho ho, I can win with this...	хи-хи, с этим я выиграю...	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx1:name	Amane	Amane	аманэ	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx1:bluff	How disappointing.	How disappointing.	как досадно.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx1:game_message	I am very much looking forward to this.	I am very much looking forward to this.	я очень этого жду.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx1:ritire_message	There is naught else I can do.	There is naught else I can do.	больше я ничего не могу сделать.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx2:bluff	You still have much to learn.	You still have much to learn.	тебе ещё многому учиться.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx2:game_message	Farewell.	Farewell.	прощай.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx2:ritire_message	Looks like this is the end.	Looks like this is the end.	похоже, это конец.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx3:bluff	Looking good!	Looking good!	неплохо!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_2.bin	idx4:bluff	Oh wow!	Oh wow!	ух ты!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx1:name	Tsukino Saotome	Tsukino Saotome	цукино саотомэ	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx1:bluff	Hmm, could be better.	Hmm, could be better.	хм, могло быть лучше.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx1:game_message	Guess we're doing this!	Guess we're doing this!	ну что, играем!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx1:ritire_message	I guess I'm done.	I guess I'm done.	похоже, я закончила.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx2:bluff	Hah, no problem!	Hah, no problem!	ха, без проблем!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx2:game_message	It's over.	It's over.	всё кончено.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx2:ritire_message	Aww. It's all over for me.	Aww. It's all over for me.	эх, для меня всё кончено.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx3:bluff	Just what I needed!	Just what I needed!	то, что нужно!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_3.bin	idx4:bluff	No way!	No way!	не может быть!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx1:name	Daichi Ryuzenji	Daichi Ryuzenji	дайти рюдзэндзи	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx1:bluff	How unfortunate.	How unfortunate.	как прискорбно.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx1:game_message	Hahaha! Let us commence!	Hahaha! Let us commence!	ха-ха-ха! приступим!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx1:ritire_message	It all ends here.	It all ends here.	здесь всё и закончится.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx2:bluff	Hah. This is far from over!	Hah. This is far from over!	ха! это ещё далеко не конец!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx2:game_message	The hammer of judgment has fallen.	The hammer of judgment has fallen.	суд вынес свой приговор.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx2:ritire_message	Our duel has come to a close.	Our duel has come to a close.	наш поединок завершён.	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx3:bluff	Great!	Great!	отлично!	реплика или имя соперника в покере
+покер	en/minigame_poker_com_special_4.bin	idx4:bluff	How can this be...?	How can this be...?	как это возможно...?	реплика или имя соперника в покере

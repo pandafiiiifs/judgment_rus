@@ -1,0 +1,162 @@
+## speech_list_judge_main_c04
+1 r268#6 [калька; калька]
+ -1 Kajihira's leaving all that shit to the Kyorei.\nLeast that's the rumor. | кадзихира поручает всё это дерьмо кёрей.\nпо крайней мере, ходят такие слухи.
+ E: Well, rumor or not...\nThat was a helluva tip. Thanks a lot.
+ O: ну, слухи или нет...\nэто был чертовски хороший совет. большое спасибо.
+ N: ну, слухи или нет...\nэто была чертовски ценная наводка. большое спасибо.
+ W: «a helluva tip» → наводка, а не «совет»
+ +1 The chairman of Kajihira's been coming to\nTokyo for a while. That much I know. | председатель кадзихиры уже какое-то время\nнаведывается в токио. это я знаю точно.
+2 r269#6 [калька; калька]
+ -1 Well, rumor or not...\nThat was a helluva tip. Thanks a lot. | ну, слухи или нет...\nэто была чертовски ценная наводка. большое спасибо.
+ E: The chairman of Kajihira's been coming to\nTokyo for a while. That much I know.
+ O: председатель кадзихиры приезжает в\nтокио уже некоторое время. вот что я знаю.
+ N: председатель кадзихиры уже какое-то время\nнаведывается в токио. это я знаю точно.
+ W: «that much I know» → не «вот что я знаю»
+ +1 Schmoozing with politicians, government officials.\nEven Minister Kazami, head of the Ministry of Health. | обхаживает политиков, государственных чиновников.\nдаже министра казами, главу минздрава.
+3 r270#4 [калька; калька]
+ -1 Well what I know for sure is that the\nKajihira CEO's been up in Tokyo a lot lately. | ну, что я точно знаю, так это то, что\nгенеральный директор кадзихиры в последнее время часто бывает в токио.
+ E: Schmoozing with politicians, government officials.\nEven Kazami, the head of the Ministry of Health.
+ O: заигрывает с политиками, государственными чиновниками.\nдаже с казами, главой минздрава.
+ N: обхаживает политиков, государственных чиновников.\nдаже казами, главу минздрава.
+ W: «schmoozing with» → не «заигрывает»
+ +1 Why would a construction guy be talking to someone\nfrom the Health Ministry? What's the connection? | зачем строителю общаться с кем-то\nиз минздрава? какая связь?
+4 r270#6 [калька; калька]
+ -1 The chairman of Kajihira's been coming to\nTokyo for a while. That much I know. | председатель кадзихиры уже какое-то время\nнаведывается в токио. это я знаю точно.
+ E: Schmoozing with politicians, government officials.\nEven Minister Kazami, head of the Ministry of Health.
+ O: заигрывает с политиками, государственными чиновниками.\nдаже с министром казами, главой минздрава.
+ N: обхаживает политиков, государственных чиновников.\nдаже министра казами, главу минздрава.
+ W: то же, вариант #6
+ +1 A construction guy kissing that kind of ass?\nWhat's he trying to accomplish? | строитель лижет такую задницу?\nчего он пытается добиться?
+5 r273#6 [калька; калька]
+ -1 Beats me. But the Kyorei aren't just here\nfor yakuza shit. That's all I'm trying to say. | понятия не имею. но кёрей здесь не только\nради якудзовских дел. вот всё, что я пытаюсь сказать.
+ E: It's way more complicated\nthan that.
+ O: всё гораздо сложнее\nэтого.
+ N: всё гораздо\nсложнее.
+ W: «more complicated than that» → не «сложнее этого»
+ +1 How are things in the\nMatsugane Family? | как дела в\nсемье мацуганэ?
+6 r276#4 [калька; калька]
+ -1 Well, you already know\nabout the shooting. | ну, ты уже знаешь\nо стрельбе.
+ E: Their hands are tied\nwhile the cops are running the show.
+ O: их руки связаны,\nпока копы всем заправляют.
+ N: у них связаны руки,\nпока всем заправляют копы.
+ W: «their hands are tied» → не «их руки связаны»
+ +1 So, yeah.\nThey've been pretty quiet. | так что да.\nони затихли.
+7 r276#6 [калька; калька]
+ -1 Well, you already know\nabout the shooting. | ну, ты уже знаешь\nо стрельбе.
+ E: Their hands are tied\nwhile the cops run the show.
+ O: их руки связаны,\nпока копы всем заправляют.
+ N: у них связаны руки,\nпока всем заправляют копы.
+ W: «their hands are tied» → не «их руки связаны»
+ +1 So yeah, they've been pretty quiet. | так что да, они затихли.
+8 r277#4 [калька; калька]
+ -1 Their hands are tied\nwhile the cops are running the show. | у них связаны руки,\nпока всем заправляют копы.
+ E: So, yeah.\nThey've been pretty quiet.
+ O: так что да.\nони довольно тихие.
+ N: так что да.\nони затихли.
+ W: «they've been pretty quiet» → не «они довольно тихие»
+ +1 How's Kamurocho seemed to you lately? | как тебе камурочо в последнее\nвремя?
+9 r277#6 [калька; калька]
+ -1 Their hands are tied\nwhile the cops run the show. | у них связаны руки,\nпока всем заправляют копы.
+ E: So yeah, they've been pretty quiet.
+ O: так что да, они довольно тихие.
+ N: так что да, они затихли.
+ W: то же, вариант #6
+ +1 As far as you can tell,\nhow's Kamurocho been in general? | насколько ты можешь судить,\nкак обстоят дела в камурочо в целом?
+10 r278#4 [калька; калька]
+ -1 So, yeah.\nThey've been pretty quiet. | так что да.\nони затихли.
+ E: How's Kamurocho seemed to you lately?
+ O: как тебе показался камурочо в последнее \n время?
+ N: как тебе камурочо в последнее\nвремя?
+ W: «how's Kamurocho seemed to you» → не «как тебе показался»
+ +1 Tense. And that shooting\nonly made things worse. | напряжённо. и эта стрельба\nтолько ухудшила ситуацию.
+11 r282#4 [калька; калька]
+ -1 Right. And our killer's only gone for yakuza so far,\nbut he could target anyone next. | верно. и наш убийца пока охотится только на якудза,\nно он может выбрать следующей целью кого угодно.
+ E: Gunfights, a murderer on the loose...\nThis city's a mess.
+ O: перестрелки, убийца на свободе...\nэтот город в хаосе.
+ N: перестрелки, убийца на свободе...\nв городе полный бардак.
+ W: «this city's a mess» → не «этот город в хаосе»
+ +1 Heh, you got that right.\nBy the way... | хех, ты прав.\nкстати...
+12 r282#6 [калька; калька]
+ -1 Right. The Mole's only gone for yakuza so far,\nbut he could target anyone next. | верно. "крот" пока охотится только на якудза,\nно он может выбрать следующей целью кого угодно.
+ E: We've got gunfights, a murderer on the loose...\nThis city's a mess.
+ O: у нас перестрелки, убийца на свободе...\nэтот город в хаосе.
+ N: у нас перестрелки, убийца на свободе...\nв городе полный бардак.
+ W: то же, вариант #6
+ +1 Heh. Ah, by the way... | хех. ах, кстати...
+13 r284#4 [калька; калька]
+ -1 Heh, you got that right.\nBy the way... | хех, ты прав.\nкстати...
+ E: Hamura might've walked, but the cops're still\npretty fixated on this Mole case.
+ O: хамура, может, и вышел, но копы всё ещё\nдовольно зациклены на этом деле "крота".
+ N: хамуру, может, и отпустили, но копы всё ещё\nне отстают от дела "крота".
+ W: «pretty fixated on» → не «довольно зациклены»
+ +1 Even the public's wondering\nwho'll be next. | даже общественность задаётся вопросом,\nкто будет следующим.
+14 r285#6 [калька; калька]
+ -1 That "Mole" nickname you cooked up?\nMade it into the police casefiles.  | эта кличка "крот", которую ты придумал?\nпопала в полицейские дела.
+ E: Even the public's picking it up.
+ O: даже общественность подхватывает это.
+ N: даже публика её подхватила.
+ W: «picking it up» → не «подхватывает это»
+ +1 Niiice. | отлично.
+15 r287#4 [калька; калька]
+ -1 ...Huh. | ...хм.
+ E: Just wondering... How does it feel\nwhen people call you a dirty cop?
+ O: просто интересно... каково это,\nкогда тебя называют грязным копом?
+ N: просто интересно... каково это,\nкогда тебя называют продажным копом?
+ W: «dirty cop» → «продажный коп», как в остальных сценах
+ +1 Eh, anyone who knows that side of me\nain't exactly a saint either, y'know? | э, любой, кто знает эту мою сторону,\nтоже не святой, понимаешь?
+16 r287#6 [калька; калька]
+ -1 Niiice. | отлично.
+ E: Not to make a thing of it, but... How does it\nfeel when people call you a dirty cop?
+ O: не то чтобы я хотел раздувать из этого дело, но... каково это,\nкогда тебя называют грязным копом?
+ N: не хочу раздувать, но... каково это,\nкогда тебя называют продажным копом?
+ W: то же; «не то чтобы я хотел раздувать из этого дело» — громоздко
+ +1 Way I see it, anyone who knows that side of me\nain't exactly a saint either, y'know? | на мой взгляд, любой, кто знает эту мою сторону,\nтоже не святой, понимаешь?
+17 r289#6 [смысл; смысл]
+ -1 Way I see it, anyone who knows that side of me\nain't exactly a saint either, y'know? | на мой взгляд, любой, кто знает эту мою сторону,\nтоже не святой, понимаешь?
+ E: ...I guess not.
+ O: ...наверное, нет.
+ N: ...пожалуй, так.
+ W: «I guess not» — согласие («святых нет»), а «наверное, нет» звучит как возражение
+ +1 So if they wanna call me a bad guy,\nwho are they to talk? | так что, если они хотят назвать меня плохим парнем,\nпусть сначала на себя посмотрят.
+18 r290#4 [калька; калька]
+ -1 Good point. | хорошая мысль.
+ E: That's the pot calling the kettle black.\nOr the kettle calling the pot black. Whatever.
+ O: это как горшок обзывает чайник чёрным.\nили чайник обзывает горшок чёрным. неважно.
+ N: чья бы корова мычала...\nили как там говорится. неважно.
+ W: дословная идиома «горшок обзывает чайник чёрным» по-русски не работает
+ +1 Yeah, guess so. | да, пожалуй.
+19 r290#6 [калька; калька]
+ -1 ...I guess not. | ...пожалуй, так.
+ E: So if they wanna call me a bad guy,\nwho are they to talk?
+ O: так что, если они хотят назвать меня плохим парнем,\nкто они такие, чтобы говорить?
+ N: так что, если они хотят назвать меня плохим парнем,\nпусть сначала на себя посмотрят.
+ W: «who are they to talk?» → не «кто они такие, чтобы говорить?»
+ +1 Ha, I'll give you that. | ха, согласен.
+20 r295#6 [калька; калька]
+ -1 What was Kuroiwa doin' there anyway? | что вообще куроива там делал?
+ E: If I had to guess, he knows\nabout Ayabe's little side gig.
+ O: если бы мне пришлось гадать, он знает\nо маленькой подработке аябе.
+ N: сдаётся мне, он знает\nо маленькой подработке аябе.
+ W: «if I had to guess» → не «если бы мне пришлось гадать»
+ +1 So, probably came to keep him\nfrom chirping too much. | значит, наверное, пришёл, чтобы помешать ему\nслишком много болтать.
+21 r299#4 [калька; калька]
+ -1 Or maybe he wanted to keep\nan eye on us. | или, может быть, он хотел\nприсматривать за нами.
+ E: Hope not. I don't need that guy\nbreathin' down our necks.
+ O: надеюсь, что нет. мне не нужен этот парень,\nдышащий мне в затылок.
+ N: надеюсь, что нет. не хватало ещё,\nчтобы этот тип дышал нам в затылок.
+ W: «I don't need that guy breathin' down our necks» → не «мне не нужен этот парень, дышащий мне в затылок»
+ +1 Anyway, you wanna head home? | ладно, домой?
+22 r299#6 [калька; калька]
+ -1 Either that, or he wanted to\nkeep an eye on us. | либо это, либо он хотел\nприсматривать за нами.
+ E: I don't need that guy\nbreathin' down our necks.
+ O: мне не нужен этот парень,\nдышащий мне в затылок.
+ N: не хватало ещё, чтобы этот тип\nдышал нам в затылок.
+ W: то же, вариант #6
+ +1 Anyway, you figure it's time\nto head home? | ладно, думаешь, пора\nдомой?
+23 r300#4 [калька; калька]
+ -1 Hope not. I don't need that guy\nbreathin' down our necks. | надеюсь, что нет. не хватало ещё,\nчтобы этот тип дышал нам в затылок.
+ E: Anyway, you wanna head home?
+ O: в любом случае, хочешь домой?
+ N: ладно, домой?
+ W: «anyway» → не «в любом случае»
+ +1 Not yet. Something's bugging me\nabout the Kyorei Clan. | ещё нет. меня что-то беспокоит\nнасчёт клана кёрей.

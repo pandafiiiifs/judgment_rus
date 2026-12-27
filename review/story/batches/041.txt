@@ -1,0 +1,317 @@
+## speech_list_judge_main_c03
+1 r491#6
+ E: So this guy kills the Yagamis, and then what?\nThey caught him?
+ R: так этот парень убил ягами, и что потом?\nего поймали?
+2 r492#4
+ E: He hung himself at the scene of the crime.\n"Tragic" doesn't even begin to describe it.
+ R: он повесился на месте преступления.\n"трагедия" - это даже не начало описания.
+3 r492#6
+ E: Hung himself at the scene of the crime.\n"Tragic" hardly describes it.
+ R: он повесился на месте преступления.\n"трагедия" - это слабо сказано.
+4 r494#4
+ E: Tak ended up comin' to Kamurocho right after that.\nDidn't want any help from his relatives, neither.
+ R: так приехал в камурочо сразу после этого.\nне хотел помощи от родственников тоже.
+5 r494#6
+ E: Not long after that, Tak left the rest of his\nfamily behind and came to Kamurocho.
+ R: вскоре после этого так оставил остальных своих\nродственников и приехал в камурочо.
+6 r495#4
+ E: So, he lied about his age\nand snagged a job at Tender.
+ R: итак, он солгал о своем возрасте\nи устроился на работу в тендер.
+7 r495#6
+ E: He lied about his age\nand snagged a job at Tender.
+ R: он солгал о своем возрасте\nи устроился на работу в тендер.
+8 r496#4
+ E: Got it.\nSo that's when he met you, huh?
+ R: понятно.\nтак вот тогда вы и познакомились?
+9 r496#6
+ E: I see. So... that's where it all began?\nYou met each other there?
+ R: понятно. так... вот где все началось?\nвы познакомились там?
+10 r497#4
+ E: Yeah. And if you want the truth,\nI wasn't too big on the guy at first either.
+ R: да. и если хочешь знать правду,\nя тоже сначала не очень хорошо к нему относился.
+11 r497#6
+ E: Yeah, well... If I'm bein' honest,\nI wasn't big on the guy at first either.
+ R: да, ну... если честно,\nя тоже сначала не очень хорошо к нему относился.
+12 r498#4
+ E: I was pretty green at the time too.
+ R: я тогда был довольно зеленый.
+13 r498#6
+ E: I was pretty green at the time myself.
+ R: я тогда сам был довольно зеленый.
+14 r499#4
+ E: But here comes this 15 year old punk picking a fight\nwith a yakuza my size. The balls on that one.
+ R: но тут появляется этот 15-летний сопляк и лезет в драку\nс якудза моего размера. вот это наглость.
+15 r499#6
+ E: And here comes this 15-year-old-punk\npicking a fight with a yakuza my size.
+ R: и тут появляется этот 15-летний сопляк\nи лезет в драку с якудза моего размера.
+16 r500
+ E: Probably thought he stood a chance.
+ R: наверное, думал, что у него есть \n шанс.
+17 r501#4
+ E: Probably.\n'Til I broke his nose.
+ R: наверное.\nпока я не сломал ему нос.
+18 r501#6
+ E: Probably, 'til I broke his nose.
+ R: наверное, пока я не сломал ему \n нос.
+19 r502#4
+ E: But no matter how much he gets beaten down,\nTak's not the kinda guy to give up.
+ R: но как бы сильно его ни били,\nтак не из тех, кто сдается.
+20 r502#6
+ E: But every time, he bounced back. No matter what you\nthrow at him, he's not the kinda guy to give up.
+ R: но каждый раз он приходил в себя. что бы ты ему\nни сделал, он не из тех, кто сдается.
+21 r503#4
+ E: Every time I beat the crap outta him,\nhe'd act like it was no big deal.
+ R: каждый раз, когда я его избивал,\nон вел себя так, будто ничего не случилось.
+22 r503#6
+ E: I'd beat the shit out of him,\nand he'd just brush it off.
+ R: я бы ему всю морду набил,\nа ему хоть бы хны.
+23 r505#4
+ E: Then one day, and I couldn't tell you why...\nMatsugane-san took a shine to him.
+ R: а потом однажды, и я не знаю почему...\nмацугане-сан к нему привязался.
+24 r505#6
+ E: Then one day, I dunno why...\nMatsugane-san took a shine to him.
+ R: а потом в один прекрасный день, без понятия почему...\nмацугане-сан к нему привязался.
+25 r506#4
+ E: This weird father-son thing just kinda happened.\nTak wouldn't listen to anyone else.
+ R: и у них как-то сами собой сложились\nтакие странные отношения отца и сына. так никого, кроме него, не слушал.
+26 r506#6
+ E: And Tak gradually started\nactually listening to the old man.
+ R: и так постепенно начал\nдействительно прислушиваться к старику.
+27 r508#4
+ E: For me n' you, becoming yakuza was our only choice.\nBut for him? It was different.
+ R: для меня и тебя стать якудза было единственным выбором.\nно для него? всё было иначе.
+28 r508#6
+ E: He was different. Guys like us got the yakuza\nlife in our blood, but not him.
+ R: он был другим. у таких парней, как мы, жизнь якудза\nв крови, но не у него.
+29 r509#4
+ E: And if I had to guess, the boss could see that,\nand that's why he took him in.
+ R: и если бы мне пришлось гадать, босс это видел,\nи поэтому он его взял к себе.
+30 r509#6
+ E: If I had to guess, that's probably why\nthe boss decided to take him in.
+ R: если бы мне пришлось гадать, наверное, поэтому\nбосс решил взять его к себе.
+31 r510
+ E4: Tak didn't let him down, though.\nEnded up passing the bar exam not long after.
+ E6: Tak didn't let him down, though.\nPassed the bar exam not long after.
+ R: так его не подвел.\nсдал экзамен на адвоката вскоре после этого.
+32 r511#4
+ E: I remember.\nWasn't too pleased with it myself.
+ R: помню.\nсам был не очень доволен этим.
+33 r511#6
+ E: I remember being kinda\npissed about that, myself.
+ R: помню, сам был немного\nзол из-за этого.
+34 r512
+ E: Heh.
+ R: хех.
+35 r513#4
+ E: But that's all in the past.\nIt's different now.
+ R: но это всё в прошлом.\nсейчас всё по-другому.
+36 r513#6
+ E: But it doesn't matter.\nThat's all in the past.
+ R: но это неважно.\nвсё это в прошлом.
+37 r514#4
+ E: He's a dead man walking.
+ R: он ходячий мертвец.
+38 r514#6
+ E: Yagami's a dead man walking now.
+ R: теперь ягами — ходячий мертвец.
+39 r515#4
+ E: What do you and Matsugane-san\nstill see in him?
+ R: что вы с мацугане-саном\nвсё ещё в нём видите?
+40 r515#6
+ E: I dunno. What do you and Matsugane-san\nstill see in him?
+ R: не знаю. что вы с мацугане-саном\nвсё ещё в нём видите?
+41 r516#4
+ E: I could ask the same question about a guy\nwho got kicked out for letting his safe get robbed.
+ R: я мог бы задать тот же вопрос о парне,\nкоторого выгнали за то, что у него ограбили сейф.
+42 r516#6
+ E: Well, I mean... What do <font_kind=yakuza_italic>you</font_kind> see in a guy who\ngot kicked out for letting his safe get robbed?
+ R: ну, то есть... что вы видите в парне, которого\nвыгнали за то, что у него ограбили сейф?
+43 r518#4
+ E: Kamurocho chews up guys like us.
+ R: камурочо перемалывает таких парней, как мы.
+44 r518#6
+ E: Just another day in Kamurocho.
+ R: просто очередной день в камурочо.
+45 r519#4
+ E: And when it spits you out,\nyou're right back on the street.
+ R: а когда оно тебя выплёвывает,\nты снова оказываешься на улице.
+46 r519#6
+ E: It chews us up and spits us\nright back out.
+ R: оно перемалывает нас и выплёвывает\nобратно на улицу.
+47 r520#4
+ E: But me and him, we grew up here.\nWe don't have another home.
+ R: но мы с ним выросли здесь.\nу нас нет другого дома.
+48 r520#6
+ E: But me and him... We grew up here.\nGot nowhere else to go.
+ R: но мы с ним... мы выросли здесь.\nнам больше некуда идти.
+49 r521#4
+ E: So even if it means butting heads with Captain Hamura...\nWe're gonna see this shit through.
+ R: так что, даже если это означает столкновение с капитаном хамурой...\nмы доведем это дело до конца.
+50 r521#6
+ E: So no matter how much we gotta butt heads with Hamura...\nwe're gonna do this our way.
+ R: так что, неважно, сколько нам придется спорить с хамурой...\nмы сделаем это по-своему.
+51 r522#4
+ E: Aniki...
+ R: аники...
+52 r522#6
+ E: Aniki.
+ R: аники.
+53 r523#4
+ E: The captain's word is absolute,\nat least for now.
+ R: слово капитана — закон,\nпо крайней мере, сейчас.
+54 r523#6
+ E: As it stands now...\nCaptain Hamura's word is absolute.
+ R: в данный момент...\nслово капитана хамуры — закон.
+55 r525#4
+ E: But if he ever gave the order\nto off you...
+ R: но если он когда-нибудь прикажет\nубрать тебя...
+56 r525#6
+ E: But if he ever told me to off you...
+ R: но если он когда-нибудь прикажет мне \n убрать тебя...
+57 r526#4
+ E: I might have to think twice about it.
+ R: мне, возможно, придется дважды подумать об \n этом.
+58 r526#6
+ E: Maybe I'd have to think twice.
+ R: возможно, мне придется дважды подумать.
+59 r527#4
+ E: I think I can live with that.
+ R: думаю, я с этим могу жить.
+60 r527#6
+ E: Glad to hear.\nI'll take it.
+ R: рад слышать.\nя это учту.
+## speech_list_judge_main_c04
+61 r0#4
+ E: One dead, one wounded in the Tojo Clan's\nMatsugane office shooting...
+ R: один погибший, один раненый в результате стрельбы\nв офисе клана мацугане тодзё...
+62 r0#6
+ E: "One Dead, One Wounded in\nMatsugane Office Shooting"...
+ R: "один погибший, один раненый в результате стрельбы\nв офисе мацугане"...
+63 r1
+ E: Dead guy's name was Kurimoto.\nBeen in the family for years.
+ R: имя погибшего — куримото.\nмного лет был в семье.
+64 r2#4
+ E: Did I know him?
+ R: я его знал?
+65 r2#6
+ E: Kurimoto?
+ R: куримото?
+66 r3#4
+ E: Doubt it. He didn't make a habit\nof standing out.
+ R: сомневаюсь. он не имел привычки\nвыделяться.
+67 r3#6
+ E: Eh, I don't think you'd know him.\nHe didn't make a habit of standing out.
+ R: вряд ли ты его знаешь.\nон не имел привычки выделяться.
+68 r4#4
+ E: At least they got the killer.\nApparently he says he's just an office worker.
+ R: по крайней мере, они поймали убийцу.\nпохоже, он говорит, что он просто офисный работник.
+69 r4#6
+ E: At least they got the killer.\nHe claims he's just an office worker.
+ R: по крайней мере, они поймали убийцу.\nон утверждает, что он просто офисный работник.
+70 r5
+ E: Bullshit. Guy's a Kyorei assassin,\nno doubt.
+ R: чушь собачья. парень — убийца из кёрей,\nбез сомнения.
+71 r6
+ E: You're sure?
+ R: ты уверен?
+72 r7
+ E: Yup. Least, that's what\nHigashi told me.
+ R: ага. по крайней мере, так\nсказал мне хигаси.
+73 r8#4
+ E: Oh, you mean the guy who was ready\nto shoot me the other day?
+ R: а, ты имеешь в виду того парня, который был готов\nпристрелить меня на днях?
+74 r8#6
+ E: Right... You mean, the guy\nwho was ready to shoot me?
+ R: точно... ты имеешь в виду того парня,\nкоторый был готов пристрелить меня?
+75 r9
+ E4: You still sore about that?
+ E6: You still sore 'bout that?
+ R: ты всё ещё злишься из-за этого?
+76 r10#4 *
+ E: Anyway. According to Higashi, this guy shot\nKurimoto three times in the torso.
+ R: так вот. по словам хигаси, этот парень трижды\nвыстрелил куримото в туловище.
+77 r10#6
+ E: According to Higashi, this guy shot\nKurimoto four times in the torso.
+ R: по словам хигаси, этот парень выстрелил\nкуримото четыре раза в туловище.
+78 r11
+ E: Then...\nHe shot both his eyes out.
+ R: потом...\nон выстрелил ему в оба глаза.
+79 r12#4
+ E: Why?
+ R: зачем?
+80 r12#6
+ E: But why?
+ R: но зачем?
+81 r13#4
+ E: Must be the Kyorei's idea of revenge.
+ R: должно быть, это идея кёрей отомстить.
+82 r13#6
+ E: Must be the Kyorei's idea of taking\nrevenge on the Mole.
+ R: должно быть, это идея кёрей отомстить\nза крота.
+83 r14#4
+ E: If things keep going like this though...\nEven the Tojo Clan proper might end up getting involved.
+ R: если всё так пойдет и дальше...\nдаже сам клан тодзё может быть вовлечен.
+84 r14#6
+ E: But if this keeps escalating,\nit might go all the way up to the Tojo Clan proper.
+ R: но если это будет продолжаться,\nто может дойти и до самого клана тодзё.
+85 r15#4
+ E: So the Kyorei Clan wants a war.
+ R: значит, клан кёрей хочет войны.
+86 r15#6
+ E: So the Kyorei Clan's trying to\nstart a war, huh?
+ R: значит, клан кёрей пытается\nразвязать войну, да?
+87 r16#4
+ E: Looks like it.\nKamurocho's turning into a goddamn battlefield.
+ R: похоже на то.\nкамурочо превращается в чертово поле боя.
+88 r16#6
+ E: Yep. Kamurocho's turning into a goddamn battlefield.\nSo Higashi says, anyway.
+ R: ага. камурочо превращается в чертово поле боя.\nпо крайней мере, так говорит хигаси.
+89 r17#4
+ E: ...Yagami?
+ R: ...ягами?
+90 r17#6
+ E: Huh...? Yagami!?
+ R: а...? ягами!?
+91 r18#4
+ E: What're you doing here?
+ R: что ты здесь делаешь?
+92 r18#6
+ E: Hey— Wh-What're you doing here?
+ R: эй— ч-что ты здесь делаешь?
+93 r19
+ E4: Just here to chat.
+ E6: Just came to chat.
+ R: просто пришел поболтать.
+94 r20#4
+ E: To chat!?\nIf Captain Hamura knew this, he'd...
+ R: поболтать!?\nесли бы капитан хамура узнал об этом, он бы...
+95 r20#6
+ E: You want a "chat"!?\nIf Hamura saw you here, he'd...
+ R: поболтать!?\nесли бы хамура увидел тебя здесь, он бы...
+96 r21#4
+ E: What?
+ R: что?
+97 r21#6
+ E: Hm?
+ R: хм?
+98 r22#4
+ E: Never mind.\nDon't gotta worry about that now.
+ R: неважно.\nне нужно об этом беспокоиться сейчас.
+99 r22#6
+ E: Never mind. Don't gotta\nworry about that now.
+ R: неважно. не нужно\nоб этом беспокоиться сейчас.
+100 r23
+ E: He's in no position to be\ncomin' after you anymore.
+ R: он больше не в том положении, чтобы\nпреследовать тебя.
+101 r24
+ E: You mean 'cause of the shooting?
+ R: ты имеешь в виду из-за стрельбы?
+102 r25#4
+ E: Yeah, it really shook him up.\nHe's been MIA ever since that night.
+ R: да, это его очень потрясло.\nон пропал без вести с той самой ночи.
+103 r25#6
+ E: Yup. Ever since it happened,\nthe captain's been totally MIA.
+ R: ага. с тех пор, как это случилось,\nкапитан пропал без вести.
+104 r26#4
+ E: Went into hiding even before the cops came.
+ R: скрылся ещё до приезда полиции.

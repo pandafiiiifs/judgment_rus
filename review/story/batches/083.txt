@@ -1,0 +1,336 @@
+## speech_list_judge_main_c07
+1 r934#4
+ E: Yeah. What were they like?
+ R: да. какими они были?
+2 r934#6
+ E: Yup. What were they like?
+ R: ага. какими они были?
+3 r935#4
+ E: I guess nothing stood out about them more than\nany other pair of businessman types.
+ R: пожалуй, ничем особенным они не выделялись среди\nдругих бизнесменов.
+4 r935#6
+ E: Well... I guess not too different from the usual\nsalarymen clients we get.
+ R: ну... в общем, не сильно отличаются от обычных\nклерков, которые к нам приходят.
+5 r936
+ E: Hashiki-san complained about his boss,\nwhile Shono-san just nodded and smiled.
+ R: хашики-сан жаловался на своего начальника,\nа шёно-сан только кивал и улыбался.
+6 r937
+ E: What was Hashiki saying?
+ R: что говорил хашики?
+7 r938#4
+ E: He was going on and on\nabout this Kido-san guy.
+ R: он без умолку говорил\nоб этом кидо-сане.
+8 r938#6
+ E: Mostly... stuff about\nthis guy Kido-san.
+ R: в основном... что-то об этом\nкидо-сане.
+9 r939#4
+ E: Have you heard about that\nnew dementia drug? AD-9?
+ R: слышали о новом препарате\nот деменции? ad-9?
+10 r939#6
+ E: Ever heard of "AD-9"?\nIt's this new dementia drug.
+ R: слышали об "ad-9"?\nэто новый препарат от деменции.
+11 r940
+ E: Uh... Yeah, I'm kinda familiar.
+ R: э... да, что-то такое припоминаю.
+12 r941#4
+ E: Not surprised. They used to talk\nabout it on TV a bunch.
+ R: неудивительно. о нем постоянно\nговорили по телевизору.
+13 r941#6
+ E: Not surprised.\nThey used to talk about it on TV a bunch.
+ R: неудивительно.\nо нем постоянно говорили по телевизору.
+14 r942#4
+ E: Anyway. Apparently Kido-san's kind of\na big shot guy on the AD-9 research team.
+ R: так вот. похоже, этот кидо-сан\nбольшая шишка в команде разработчиков ad-9.
+15 r942#6
+ E: This Kido-san's apparently a higher-up\non the AD-9 research team.
+ R: этот кидо-сан, похоже, занимает высокий пост\nв команде разработчиков ad-9.
+16 r943
+ E4: And Hashiki and Shono\nwere talking shit about him?
+ E6: And Hashiki and Shono were\ntalking shit about him?
+ R: и хашики с шёно\nполивали его грязью?
+17 r944
+ E4: Yeah.
+ E6: Yup.
+ R: ага.
+18 r945#4
+ E: Sounds like Kido-san was getting wined and dined\nby all sorts of people who wanted to profit off AD-9.
+ R: похоже, кидо-сана задабривали\nвсе, кто хотел нажиться на ad-9.
+19 r945#6
+ E: So, Kido-san... He was getting wined and dined\nby all sorts of people who wanted to profit off AD-9.
+ R: значит, кидо-сана... задабривали\nвсе, кто хотел нажиться на ad-9.
+20 r946#4
+ E: From what I heard,\nnot all those deals were above board.
+ R: судя по тому, что я слышала,\nне все эти сделки были чисты.
+21 r946#6
+ E: Not all those deals were above board.\nThat's what Hashiki-san said, anyway.
+ R: не все эти сделки были чисты.\nпо крайней мере, так говорил хашики-сан.
+22 r947#4
+ E: Secret deals, huh?\nIs Kido-san working with the yakuza?
+ R: тайные сделки, да?\nкидо-сан работает с якудза?
+23 r947#6
+ E: Secret deals, huh?\nIs Kido-san working with the yakuza...?
+ R: тайные сделки, да?\nкидо-сан работает с якудза...?
+24 r948#4
+ E: Hashiki-san didn't give specifics.\nBut he did say AD-9 could buy a lot of influence.
+ R: хашики-сан не вдавался в подробности.\nно он сказал, что ad-9 может купить много влияния.
+25 r948#6
+ E: He didn't give specifics.\nBut he said it'd buy a lot of influence?
+ R: он не вдавался в подробности.\nно он сказал, что это купит много влияния?
+26 r949#4
+ E: And about the cut he'd be getting later...\nHe seemed like a really shady guy, actually.
+ R: и о своей доле, которую он получит позже...\nон показался мне очень подозрительным типом.
+27 r949#6
+ E: And he mentioned the "slice of the pie" he'd be getting later on.\nHe... actually seemed kinda shady.
+ R: и он упомянул о своей "доле пирога", которую он получит позже.\nон... показался мне довольно подозрительным.
+28 r950#4
+ E: Interesting.
+ R: интересно.
+29 r950#6
+ E: I see.
+ R: понятно.
+30 r951#4
+ E: How was Shono acting\nthat night at the club?
+ R: как вел себя шёно\nтем вечером в клубе?
+31 r951#6
+ E: That night in the club,\nhow was Shono acting?
+ R: в тот вечер в клубе,\nкак вел себя шёно?
+32 r952#4
+ E: Well... He spent most of the night\nstaring at my chest.
+ R: ну... он почти весь вечер\nпялился на мою грудь.
+33 r952#6
+ E: Well, um...\nHis eyes were practically glued to my chest.
+ R: ну, эм...\nего взгляд практически не отрывался от моей груди.
+34 r953#4
+ E: Hashiki-san kept going on about\nKido-san all the same, though.
+ R: хашики-сан все равно продолжал\nговорить о кидо-сане.
+35 r953#6
+ E: Hashiki-san kept going on about Kido-san\nall the same, though.
+ R: хашики-сан продолжал говорить о кидо-сане,\nнесмотря ни на что.
+36 r954#4
+ E: You don't say...
+ R: надо же...
+37 r954#6
+ E: Whoa...
+ R: вот это да...
+38 r955#4
+ E: Maintain eye contact, Yagami-san.
+ R: смотрите в глаза, ягами-сан.
+39 r955#6
+ E: That's enough "whoa" out of you.
+ R: хватит уже "вот это да".
+40 r956#4
+ E: Shono-san seemed more interested in being\na creep than indulging him, though...
+ R: шёно-сан, похоже, был больше заинтересован в том, чтобы\nбыть извращенцем, чем слушать его...
+41 r956#6
+ E: He would sneak glances like I wouldn't notice.\nIt was degrading, to say the least.
+ R: он бросал взгляды украдкой, будто я не замечу.\nэто было унизительно, мягко говоря.
+42 r957
+ E: You don't think he was listening\nto Hashiki-san, then?
+ R: вы думаете, он не слушал\nхашики-сана?
+43 r958
+ E: Nope, didn't seem like it.
+ R: нет, не похоже.
+44 r959#4
+ E: Disgruntled boss on one side,\ncloset perv on the other...
+ R: недовольный начальник с одной стороны,\nскрытый извращенец с другой...
+45 r959#6
+ E: Disgruntled exec on one arm,\ncloset perv on the other...
+ R: недовольный директор с одной стороны,\nскрытый извращенец с другой...
+46 r960#4
+ E: But then, out of the blue... Hashiki-san said this:
+ R: но потом, совершенно неожиданно... хашики-сан сказал \n вот что:
+47 r960#6
+ E: But then, out of the blue,\nHashiki-san said this:
+ R: но потом, совершенно неожиданно,\nхашики-сан сказал вот что:
+48 r961#4
+ E: There's something fishy going on\nwith AD-9, I just know it!
+ R: с ad-9 что-то нечисто, я просто \n знаю это!
+49 r961#6
+ E: "There's something fishy going on with AD-9,\nI just know it!"
+ R: "с ad-9 что-то нечисто,\nя просто знаю это!"
+50 r962#4
+ E: Did he have any idea what it was?
+ R: он знал, что именно?
+51 r962#6
+ E: Did he know for sure?
+ R: он знал наверняка?
+52 r963
+ E: Umm, what did he say again?\nSomething about fabrication? Or falsification?
+ R: хмм, что он сказал?\nчто-то о фальсификации? или подделке?
+53 r964
+ E: Data fabrication?\nFalsifying the effects of the drug?
+ R: фальсификация данных?\nподделка результатов действия препарата?
+54 r965
+ E: Yeah, that was it!
+ R: да, точно!
+55 r966#4
+ E: He kept going on about how\nAD-9 was too good to be true.
+ R: он продолжал твердить, что\nad-9 слишком хорош, чтобы быть правдой.
+56 r966#6
+ E: Like, something like that. He kept saying how\nAD-9 was too good to be true.
+ R: что-то вроде того. он продолжал твердить, что\nad-9 слишком хорош, чтобы быть правдой.
+57 r967
+ E4: And how weird it is that it\njust came out of nowhere.
+ E6: And like, how weird it is that\nit just came out of nowhere.
+ R: и как странно, что он\nпросто появился из ниоткуда.
+58 r968#4
+ E: So he brought Shono to the club\nto try and figure out if AD-9 was real.
+ R: так он привел шёно в клуб,\nчтобы выяснить, реален ли ad-9.
+59 r968#6
+ E: So Hashiki brought Shono to the club\nto try and learn the truth.
+ R: так хашики привел шёно в клуб,\nчтобы выяснить правду.
+60 r969#4
+ E: Right.
+ R: верно.
+61 r969#6
+ E: Uh-huh.
+ R: ага.
+62 r970#4
+ E: What did Shono say?
+ R: что сказал шёно?
+63 r970#6
+ E: And what did Shono say?
+ R: и что сказал шёно?
+64 r971
+ E4: Just, "There's nothing fishy about it!"
+ E6: Just, "There's nothing fishy going on!"
+ R: просто: "с ним все чисто!"
+65 r972
+ E: But then Hashiki-san yelled back,\n"I don't believe that for a second!"
+ R: но потом хашики-сан закричал в ответ:\n"я ни на секунду в это не верю!"
+66 r973
+ E4: It was kinda awkward seeing\nhow desperate he was.
+ E6: It was kinda awkward,\nseeing how desperate he was.
+ R: было немного неловко видеть,\nнасколько он отчаянный.
+67 r974#4
+ E: Makes sense he'd be desperate, though...
+ R: вполне понятно, почему он отчаивался...
+68 r974#6
+ E: Makes sense Hashiki would be\ndesperate, though...
+ R: вполне понятно, почему хашики\nотчаивался...
+69 r975#4
+ E: Why?
+ R: почему?
+70 r975#6
+ E: Eh?
+ R: а?
+71 r976#4
+ E: He promised this guy Kajihira\nhe'd shut down the ADDC.
+ R: он пообещал какому-то каджихире,\nчто закроет addc.
+72 r976#6
+ E: He made a deal with this guy Kajihira.\nSaid he'd shut down the ADDC.
+ R: он заключил сделку с каким-то каджихирой.\nсказал, что закроет addc.
+73 r977
+ E: Hm...
+ R: хм...
+74 r978#4
+ E: I gotta say, you remember a lot for\na conversation that happened six months ago.
+ R: должен сказать, ты много помнишь для\nразговора, который состоялся шесть месяцев назад.
+75 r978#6
+ E: I gotta say, you remember a lot\nfor a conversation six months ago.
+ R: должен сказать, ты много помнишь\nдля разговора шесть месяцев назад.
+76 r979#4
+ E: Can you blame me?\nThe poor man got beaten to death right afterward.
+ R: а ты можешь меня винить?\nбеднягу забили до смерти сразу после этого.
+77 r979#6
+ E: When I heard Hashiki-san got beaten to death\nafter he left, I <font_kind=yakuza_italic>couldn't</font_kind> forget.
+ R: когда я узнала, что хашики-сана забили до смерти\nпосле того, как он ушел, я не смогла забыть.
+78 r980#4
+ E: I replay this a lot...
+ R: я часто это вспоминаю...
+79 r980#6
+ E: It was a real shock.
+ R: это был настоящий шок.
+80 r981#4
+ E: Right, sorry.
+ R: да, прости.
+81 r981#6
+ E: Can't argue with that.
+ R: с этим не поспоришь.
+82 r982
+ E4: And at that point,\nI already knew about AD-9.
+ E6: And at that point, I already knew\nabout AD-9.
+ R: и в тот момент я уже знала\nоб ad-9.
+83 r983
+ E4: See, my grandma\nhas pretty bad Alzheimer's.
+ E6: See, my grandma has\npretty bad Alzheimer's.
+ R: видите ли, у моей бабушки\nдовольно тяжелая форма болезни альцгеймера.
+84 r984#4
+ E: So... I was hoping they'd\nrelease it to the public soon.
+ R: так что... я надеялась, что они\nскоро выпустят его для широкой публики.
+85 r984#6
+ E: So AD-9... could help us a lot\nif they finish it quick.
+ R: так что ad-9... мог бы нам очень помочь,\nесли бы они закончили его побыстрее.
+86 r985#4
+ E: I'm sure that made\nthe conversation stick out to you.
+ R: уверен, это заставило\nвас запомнить этот разговор.
+87 r985#6
+ E: Which is why you remembered\ntheir conversation so well.
+ R: поэтому вы так хорошо запомнили\nих разговор.
+88 r986
+ E: Yeah.
+ R: да.
+89 r987#4
+ E: When I heard Kido-san\nwas just another slimeball, I dunno...
+ R: когда я услышала, что кидо-сан\nпросто очередной мерзавец, я не знаю...
+90 r987#6
+ E: So, when I heard Kido-san\nwas corrupt...
+ R: так что, когда я услышала, что кидо-сан\nкоррумпирован...
+91 r988
+ E4: Kinda broke my heart.
+ E6: It kinda broke my heart.
+ R: это разбило мне сердце.
+92 r989#4
+ E: Tragic.
+ R: трагично.
+93 r989#6
+ E: Right.
+ R: верно.
+94 r990#4
+ E: Did you ever hear Hashiki\nmention a "Kajihira"?
+ R: ты когда-нибудь слышала, чтобы хашики\nупоминал "каджихиру"?
+95 r990#6
+ E: In Hashiki and Shono's conversation,\ndid either of them mention a "Kajihira"?
+ R: в разговоре хашики и шёно\nкто-нибудь из них упоминал "каджихиру"?
+96 r991
+ E: Kajihira...?
+ R: каджихира...?
+97 r992#4
+ E: It's a big construction company\nbased out of Kansai.
+ R: это крупная строительная компания\nиз кансая.
+98 r992#6
+ E: It's a big Kansai construction company.
+ R: это крупная строительная компания из кансая.
+99 r993#4
+ E: Basically, Hashiki was working for this Kajihira.\nTrying to shut down the ADDC.
+ R: по сути, хашики работал на этого каджихиру.\nпытался закрыть addc.
+100 r993#6
+ E: Basically, Hashiki was Kajihira's spy.\nTrying to shut down the ADDC.
+ R: по сути, хашики был шпионом каджихиры.\nпытался закрыть addc.
+101 r994#4
+ E: Wait, I thought Hashiki-san was super important.\nLike, vice director or something.
+ R: подождите, я думала, хашики-сан очень важная персона.\nзаместитель директора или что-то вроде того.
+102 r994#6
+ E: Shut them down? But I thought Hashiki-san was\nthe ADDC's vice director or something.
+ R: закрыть? но я думала, хашики-сан\nзаместитель директора addc или что-то вроде того.
+103 r995
+ E: He was. Kajihira's money was too much\nfor him to refuse, though.
+ R: так и было. но деньги каджихиры были слишком большими,\nчтобы он мог отказаться.
+104 r996#4 [кальк]
+ E: Hm... Either way, I don't remember\nhearing them talk about a Kajihira.
+ R: хм... в любом случае, я не помню,\nчтобы они говорили о каджихире.
+105 r996#6
+ E: Hm... but... I don't remember\nhearing them talk about Kajihira.
+ R: хм... но... я не помню,\nчтобы они говорили о каджихире.
+106 r997#4
+ E: Thanks for this, Mika-chan.\nYou must be exhausted.
+ R: спасибо тебе, мика-тян.\nты, должно быть, устала.
+107 r997#6
+ E: You must be pretty tired out...\nThanks.
+ R: ты, должно быть, очень устала...\nспасибо.
+108 r998#4
+ E: That's all then?
+ R: это все?
+109 r998#6
+ E: ...That's it?
+ R: ...это все?

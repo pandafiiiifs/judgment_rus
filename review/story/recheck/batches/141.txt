@@ -1,0 +1,169 @@
+## speech_list_judge_main_c12
+1 r273#4 [калька; калька]
+ -1 Well, yeah, your life might not be in danger... But what if\nKido tries to... you know, cop a feel or something? | ну да, твоей жизни, может, ничего не грозит...\nно что, если кидо попытается тебя... ну, полапать?
+ E: If that's what needs to happen,\nthat's what will happen.
+ O: если это то, что должно произойти,\nто это произойдёт.
+ N: если так нужно —\nзначит, так тому и быть.
+ W: «если это то, что должно произойти» — дословно
+ +1 What!? But... | что!? но...
+2 r291#6 [калька; калька]
+ -1 That's why... | поэтому...
+ E: I can leave the flirting to you, then?\nI'd appreciate that.
+ O: значит, я могу оставить флирт на тебя?\nя была бы признательна.
+ N: значит, флирт я могу доверить тебе?\nя была бы признательна.
+ W: «оставить флирт на тебя» — дословно
+ +1 Wait, I have to? | подожди, мне что, придётся?
+3 r292#6 [калька; калька]
+ -1 I can leave the flirting to you, then?\nI'd appreciate that. | значит, флирт я могу доверить тебе?\nя была бы признательна.
+ E: Wait, I have to?
+ O: подожди, я должен?
+ N: подожди, мне что, придётся?
+ W: «wait, I have to?» → не «я должен?»
+ +1 Of course. Wooing a man\nisn't exactly my area of expertise. | конечно. обольщение мужчин\n— это не совсем моя область знаний.
+4 r303#4 [калька; калька]
+ -1 Think you can handle it? | думаешь, ты справишься?
+ E: Don't worry. The more perverted things\nKido does, the more he'll suffer later.
+ O: не волнуйся. чем более извращённые вещи\nбудет делать кидо, тем больше он пострадает позже.
+ N: не волнуйся. чем больше кидо будет распускать руки,\nтем дороже ему это потом обойдётся.
+ W: «чем более извращённые вещи... тем больше он пострадает» — дословно
+ +1 Yeah, I guess. | да, наверное.
+5 r303#6 [калька; калька]
+ -1 Think you can handle it? | думаешь, ты справишься?
+ E: Don't worry. The more perverted things he does,\nthe more he'll suffer later.
+ O: не волнуйся. чем более извращённые вещи он будет делать,\nтем больше он пострадает позже.
+ N: не волнуйся. чем больше он будет распускать руки,\nтем дороже ему это потом обойдётся.
+ W: то же
+ +1 True, I guess. | наверное, да.
+6 r306#4 [калька; калька]
+ -1 I'd rather keep his hands off of me as much as possible,\nthough. That'll be on you and your direction, Yagami-san. | но я бы не хотела, чтобы он меня трогал.\nтут всё зависит от твоих подсказок, ягами-сан.
+ E: Right. Anyway, you should head in.
+ O: верно. ладно, давай сделаем это.
+ N: верно. ну что, за дело.
+ W: «let's do this thing» → не «давай сделаем это»
+ +1 Can you hear me, Saori-san? First you're\ngonna want to go to the reception desk. | ты меня слышишь, саори-сан? сначала тебе нужно\nподойти к стойке регистрации.
+7 r306#6 [калька; калька]
+ -1 I'd rather keep his hands off of me if I can, though.\nThat'll be on you and your direction. | но я бы не хотела, чтобы он меня трогал.\nтут всё зависит от твоих подсказок.
+ E: Right. Well, let's do this thing.
+ O: верно. ладно, давай сделаем это.
+ N: верно. ну что, за дело.
+ W: «let's do this thing» → не «давай сделаем это»
+ +1 Okay, can you hear me, Saori-san?\nFirst, take a look around the lobby. | хорошо, ты меня слышишь, саори-сан?\nсначала осмотрись в вестибюле.
+8 r311#4 [калька; калька]
+ -1 Sounds good. | хорошо.
+ E: Welcome, ma'am.\nDo you have an appointment?
+ O: добро пожаловать, мэм.\nу вас назначена встреча?
+ N: добро пожаловать.\nвам назначено?
+ W: «ma'am» → не «мэм»
+ +1 No. I was wondering if Director Kido\nwould be available for an interview. | нет. я хотела узнать, может ли директор кидо\nдать интервью.
+9 r316#4 [калька; калька]
+ -1 I wanted to speak with him about AD-9. | я хотела поговорить с ним об\nad-9.
+ E: I'm terribly sorry, ma'am.\nI can't let you in without an appointment.
+ O: мне ужасно жаль, мэм.\nя не могу впустить вас без записи.
+ N: мне очень жаль.\nбез записи я не могу вас пропустить.
+ W: «ma'am» → не «мэм»
+ +1 Oh, I see. In that case, um... | о, понятно. в таком случае, гм...
+10 r316#6 [калька; калька]
+ -1 I wanted to speak with him\nabout AD-9. | я хотела поговорить с ним\nоб ad-9.
+ E: I'm terribly sorry, ma'am.\nI can't let you in without an appointment.
+ O: мне ужасно жаль, мэм.\nя не могу впустить вас без записи.
+ N: мне очень жаль.\nбез записи я не могу вас пропустить.
+ W: «ma'am» → не «мэм»
+ +1 Oh, I see. In that case, um... | о, понятно. в таком случае, гм...
+11 r320#6 [грамматика; ты/вы, род, склонение]
+ -1 I, um... | я, гм...
+ E: I'm sure you understand.\nDirector Kido is a very busy man.
+ O: уверен, ты понимаешь. \nдиректор кидо очень занятой человек.
+ N: уверена, вы понимаете.\nдиректор кидо очень занятой человек.
+ W: администратор говорит саори «вы» (как в #4)
+ +1 But... I assure you, it won't take long... | но... уверяю вас, это не займёт\nмного времени...
+12 r321#4 [грамматика; ты/вы, род, склонение]
+ -1 Director Kido is a very busy man.\nI'm sure you understand. | директор кидо очень занятой человек.\nя уверена, вы понимаете.
+ E: It won't take long, I assure you.
+ O: уверяю тебя, это не займёт много \n времени.
+ N: уверяю вас, это не займёт много\nвремени.
+ W: саори говорит администратору «вы» (как в #6)
+ +1 And I can wait if need be. | и я могу подождать, если потребуется.
+13 r325#4 [калька; калька]
+ -1 Please. Can I at least see\nKido-san and ask him myself? | пожалуйста. могу ли я хотя бы увидеть\nкидо-сана и спросить его лично?
+ E: I'm sorry, ma'am. We decline all\nrequests without a prior appointment.
+ O: прошу прощения, мэм. мы отклоняем все \nзапросы без предварительной записи.
+ N: прошу прощения. мы отклоняем все\nзапросы без предварительной записи.
+ W: «ma'am» → не «мэм»
+ +1 Oh, I think I could make an exception\nfor such a pretty girl. | о, думаю, я мог бы сделать исключение\nдля такой милой девушки.
+14 r333#4 [калька; калька]
+ -1 Come, I'll show you to my office. A beautiful woman\nlike yourself deserves VIP treatment. | пойдёмте, я провожу вас в свой кабинет. такая красивая женщина,\nкак вы, заслуживает vip-приёма.
+ E: Are you sure, sir?\nThank you very much.
+ O: вы уверены, сэр? \nбольшое спасибо.
+ N: правда можно?\nбольшое спасибо.
+ W: «are you sure, sir?» → не «вы уверены, сэр?»
+ +1 Ugh, Kido-san... | тьфу, кидо-сан...
+15 r333#6 [калька; калька]
+ -1 Well, aren't you a pretty one?\nHere, let me show you to my office. | а вы довольно миловидны.\nпозвольте, я провожу вас в свой кабинет.
+ E: You'd do that? Thank you so much!
+ O: вы так любезны? большое спасибо!
+ N: вы правда это сделаете? большое спасибо!
+ W: «вы так любезны?» — вопросительный знак не к месту
+ +1 Please, Director... | пожалуйста, директор...
+16 r340#4 [калька; калька]
+ -1 Saori-san.\nPut the camera on the table. | саори-сан.\nположи камеру на стол.
+ E: You really must excuse me. I should have made an\nappointment instead of just showing up on your doorstep.
+ O: вы действительно должны извинить меня. мне следовало \nназначить встречу, а не просто появляться у вас на пороге.
+ N: прошу прощения. надо было договориться\nо встрече, а не являться к вам без предупреждения.
+ W: «вы действительно должны извинить меня» — дословно
+ +1 Move it a little to the right.\nAbout fifteen degrees. | сдвинь её немного вправо.\nпримерно на пятнадцать градусов.
+17 r340#6 [калька; калька]
+ -1 Saori-san. Put the camera\non the table. | саори-сан. положи камеру\nна стол.
+ E: You really must excuse me\nfor showing up unannounced...
+ O: вы действительно должны извинить меня \nза то, что я появилась без предупреждения...
+ N: прошу прощения, что явилась\nбез предупреждения...
+ W: то же
+ +1 Move it a little to the right.\nAbout fifteen degrees. | сдвинь её немного вправо.\nпримерно на пятнадцать градусов.
+18 r345#4 [калька; калька]
+ -1 Maybe a glass of brandy? There's one I found\nrecently that's truly top-shelf. | может, бокал бренди? недавно я нашёл\nодин — поистине высшего класса.
+ E: Well... sure, I'll have some.\nIt's a special occasion, after all.
+ O: ну... конечно, я выпью немного. \nв конце концов, это особый случай.
+ N: ну... хорошо, немного выпью.\nвсё-таки особый случай.
+ W: «after all» → не «в конце концов»
+ +1 Here you are. I think I'm going\nto enjoy this interview. | вот, пожалуйста. думаю, я получу\nудовольствие от этого интервью.
+19 r345#6 [калька; калька]
+ -1 Maybe a glass of brandy? There's one\nI found recently that's truly top-shelf. | может, бокал бренди? недавно я нашёл\nодин — поистине высшего класса.
+ E: Sure, if you're offering.\nOne glass sounds fine.
+ O: конечно, раз уж вы предлагаете. \nодин бокал - это нормально.
+ N: конечно, раз уж вы предлагаете.\nодин бокал можно.
+ W: «один бокал - это нормально» — дословно
+ +1 Excellent... I think I'm going to\nenjoy this interview. | превосходно... думаю, я получу\nудовольствие от этого интервью.
+20 r352#4 [грамматика; ты/вы, род, склонение]
+ -1 Take him up on it, Saori-san.\nWe need him to let his guard down. | соглашайся, саори-сан.\nнам нужно, чтобы он потерял бдительность.
+ E: Are you sure?\nJust one small glass.
+ O: ты уверена? \nвсего один маленький бокал.
+ N: вы уверены?\nвсего один маленький бокал.
+ W: кидо говорит саори «вы»
+ +1 I dunno... Why do you want\nto get me drunk so bad? | не знаю... почему вы так хотите,\nчтобы я напилась?
+21 r371#4 [смысл; смысл]
+ -1 Mm, it's incredible. | ммм, это невероятно.
+ E: Really warms you up,\ndeep in your core, right?
+ O: согревает \nдо глубины души, верно?
+ N: согревает изнутри,\nверно?
+ W: «warms you up deep in your core» — о тепле в теле, а не «до глубины души»
+ +1 Yes. | да.
+22 r371#6 [смысл; смысл]
+ -1 Mm, it's incredible. | ммм, это невероятно.
+ E: Good brandy warms you up\ndown to your core, right?
+ O: хороший бренди согревает \nдо глубины души, верно?
+ N: хороший бренди согревает\nизнутри, верно?
+ W: то же
+ +1 Yes. | да.
+23 r373#6 [калька; калька]
+ -1 Yes. | да.
+ E: Saori-san. Time to undo a button\non your blouse.
+ O: саори-сан. пора расстегнуть пуговицу \nна твоей блузке.
+ N: саори-сан. пора расстегнуть\nпуговицу на блузке.
+ W: «на твоей блузке» — притяжательное местоимение по-английски
+ +1 Already!? | уже!?
+24 r380#4 [калька; калька]
+ -1 Now then, er...\nWhat is this interview about? | итак, э...\nо чём это интервью?
+ E: I want to know...\nevery little detail about you.
+ O: я хочу знать... \nкаждую твою маленькую деталь.
+ N: я хочу знать...\nо тебе всё до мелочей.
+ W: «каждую твою маленькую деталь» — дословно
+ +1 You're not here to discuss AD-9? | вы здесь не для того, чтобы\nобсуждать ad-9?

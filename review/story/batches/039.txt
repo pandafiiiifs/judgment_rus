@@ -1,0 +1,333 @@
+## speech_list_judge_main_c03
+1 r360#6
+ E: It's Kaito.\nWhere are you, Tak?
+ R: это кайто.\nгде ты, так?
+2 r361
+ E: On my way to the Children's Park.\nThink I might run into the thief.
+ R: иду в детский парк.\nдумаю, что могу наткнуться на вора.
+3 r362#4
+ E: You mean the guy who robbed\nus is still in town?
+ R: ты имеешь в виду, что тот, кто ограбил\nнас, всё ещё в городе?
+4 r362#6
+ E: Wait, you mean the thief is still in Kamurocho?\nEven after pissing off the yakuza?
+ R: погоди, ты хочешь сказать, что вор всё ещё в камурочо?\nдаже после того, как разозлил якудза?
+5 r363#4
+ E: Not sure. But even if he isn't,\nI might find a lead or two.
+ R: не уверен. но даже если его нет,\nя могу найти пару зацепок.
+6 r363#6
+ E: Even if he isn't,\nI might find a lead or two.
+ R: даже если его нет,\nя могу найти пару зацепок.
+7 r364#4
+ E: According to Ayabe, the thief\nwas a homeless guy by the name of Red Nose.
+ R: по словам аябе, вор\nбыл бездомным по имени красный нос.
+8 r364#6
+ E: According to Ayabe, the Matsugane's thief was a\nhomeless guy by the name of Red Nose.
+ R: по словам аябе, вор мацугане был\nбездомным по имени красный нос.
+9 r365#4
+ E: You're saying a bum took our money?
+ R: ты хочешь сказать, что какой-то бомж \n забрал наши деньги?
+10 r365#6
+ E: Red Nose? You're saying some homeless guy\ntook our money?
+ R: красный нос? ты хочешь сказать, что какой-то бомж\nзабрал наши деньги?
+11 r366
+ E: Looks like it.
+ R: похоже на то.
+12 r367#4
+ E: No clue if he's still alive, though.\nAfter Higashi got to him, that is.
+ R: не знаю, жив ли он ещё.\nпосле того, как хигаши добрался до него.
+13 r367#6
+ E: Thing is, Higashi got to him before we did.\nNo clue if the guy's still alive.
+ R: дело в том, что хигаши добрался до него раньше нас.\nне знаю, жив ли этот парень ещё.
+14 r368#4
+ E: Right. Well, I'm in.\nSee you at the Children's Park, yeah?
+ R: хорошо. ну, я в деле.\nувидимся в детском парке, ладно?
+15 r368#6
+ E: Got it. Well, I'm in.\nSee you at the Children's Park, yeah?
+ R: понял. ну, я в деле.\nувидимся в детском парке, ладно?
+16 r369
+ E: You heading to the Children's Park, too?
+ R: ты тоже идёшь в детский парк?
+17 r370#4
+ E: Me? Nah, I already ate.
+ R: я? не, я уже поел.
+18 r370#6
+ E: Mm? Nah, I'm good.\nAlready ate.
+ R: мм? не, я в порядке.\nуже поел.
+19 r371#4
+ E: By the way, this guy I'm looking for.\nName's Red Nose. You know him?
+ R: кстати, этот парень, которого я ищу.\nего зовут красный нос. ты его знаешь?
+20 r371#6
+ E: By the way, the guy I'm looking for is called Red Nose.\nYou know him?
+ R: кстати, парня, которого я ищу, зовут красный нос.\nты его знаешь?
+21 r372#4
+ E: Naw, man. If you wanna find him,\nyou should go check that food handout.
+ R: не, чувак. если хочешь его найти,\nтебе стоит проверить эту раздачу еды.
+22 r372#6
+ E: Naw, man. If you wanna find him,\nyou probably wanna get goin' to that food handout.
+ R: не, чувак. если хочешь его найти,\nтебе, наверное, стоит пойти на эту раздачу еды.
+23 r373#4
+ E: It's gonna end soon, y'know.\nChildren's Park. Don't forget.
+ R: она скоро закончится, знаешь ли.\nдетский парк. не забудь.
+24 r373#6
+ E: It's gonna end soon, y'know.\nDon't forget, Children's Park.
+ R: она скоро закончится, знаешь ли.\nне забудь, детский парк.
+25 r374#4
+ E: Hey, sorry about this.
+ R: эй, извини за это.
+26 r374#6
+ E: Well, sorry 'bout this.
+ R: ну, извини за это.
+27 r375#4
+ E: Looks like they weren't handing\nout food after all. My bad.
+ R: похоже, они всё-таки не раздавали\nеду. мой косяк.
+28 r375#6
+ E: Looks like they weren't handing out food\nafter all. My bad.
+ R: похоже, они всё-таки не раздавали еду.\nмой косяк.
+29 r376#4
+ E: So we're doing this instead?
+ R: значит, мы делаем это вместо этого?
+30 r376#6
+ E: You want something?
+ R: ты хочешь чего-то?
+31 r377#4
+ E: Yup.
+ R: ага.
+32 r377#6
+ E: Yeah.
+ R: да.
+33 r378
+ E: Red Nose sends his regards!
+ R: красный нос передаёт привет!
+34 r379#4
+ E: You guys are getting old for this.\nWhy'd you attack me?
+ R: вы, ребята, староваты для этого.\nзачем вы напали на меня?
+35 r379#6
+ E: I didn't realize you were all so old.\nWhy'd you attack me?
+ R: я не думал, что вы все такие старые.\nзачем вы напали на меня?
+36 r380#4
+ E: We wanted...\nto know who you are...
+ R: мы хотели...\nзнать, кто ты...
+37 r380#6
+ E: We just wanted...\nto know who you are...
+ R: мы просто хотели...\nзнать, кто ты...
+38 r381#4
+ E: Why would someone wanna know\nabout Red Nose now?
+ R: зачем кому-то хотеть знать\nо красном носе сейчас?
+39 r381#6
+ E: Why would someone wanna\nknow about Red Nose now?
+ R: зачем кому-то хотеть\nзнать о красном носе сейчас?
+40 r382#4
+ E: So you're a friend of his?\nIs he still alive?
+ R: так ты его друг?\nон ещё жив?
+41 r382#6
+ E: So, you're connected to Red Nose?\nIs he still alive?
+ R: так ты связан с рыжим носом?\nон ещё жив?
+42 r383
+ E: ...No.\nHasn't been for a while now.
+ R: ...нет.\nуже давно нет.
+43 r384
+ E: When'd he die?
+ R: когда он умер?
+44 r385
+ E: 'Bout a year ago.\nSomeone found him floating face-up in the sewer.
+ R: около года назад.\nкто-то нашёл его плавающим лицом вверх в канализации.
+45 r386#4
+ E: Body was all shot up with bullet holes.
+ R: тело было всё в пулевых отверстиях.
+46 r386#6
+ E: Body was all shot up with holes.
+ R: тело было всё в дырах.
+47 r387#4
+ E: Shot?\nDid you go the police?
+ R: застрелили?\nвы обращались в полицию?
+48 r387#6
+ E: Shot?\nDid you go to the police?
+ R: застрелили?\nвы ходили в полицию?
+49 r388
+ E: No. Of course not.
+ R: нет. конечно, нет.
+50 r389
+ E: What're the cops gonna do for us?\nDead bum in a ditch is just more paperwork for them.
+ R: что копы для нас сделают?\nмёртвый бомж в канаве — это просто лишняя бумажная работа для них.
+51 r390 [кальк]
+ E4: Either way, his body's long gone.
+ E6: Either way, his body's long gone now.
+ R: в любом случае, его тела уже \n давно нет.
+52 r391#4
+ E: But we still wanna find out what happened to him.\nThat's the best funeral we can give him now.
+ R: но мы всё ещё хотим выяснить, что с ним случилось.\nэто лучшие похороны, которые мы можем ему сейчас устроить.
+53 r391#6
+ E: All the same, we just wanna find out what happened.\nIt's the least we can do for him.
+ R: всё равно, мы просто хотим выяснить, что случилось.\nэто меньшее, что мы можем для него сделать.
+54 r392
+ E: ...Right.
+ R: ...верно.
+55 r393
+ E: <color=ｍonologue>(So their friend got murdered\nand they couldn't do a damn thing about it...)</color> 
+ R: <color=ｍonologue>(значит, их друга убили,\nи они ничего не могли с этим поделать...)</color>
+56 r394#4
+ E: Don't have a clue who killed him,\nthough. Or why.
+ R: понятия не имеем, кто его убил,\nи почему.
+57 r394#6
+ E: Don't have a clue who killed him,\nor why...
+ R: понятия не имеем, кто его убил,\nи почему...
+58 r395#4
+ E: All we remember is that a year ago,\nsome Tojo Clan yakuza was looking for him.
+ R: всё, что мы помним, это то, что год назад,\nкакой-то якудза из клана тодзё искал его.
+59 r395#6
+ E: But... what we do know is that a year ago,\nsome Tojo Clan yakuza was looking for him.
+ R: но... что мы знаем точно, так это то, что год назад,\nкакой-то якудза из клана тодзё искал его.
+60 r396#4
+ E: Must be Higashi...\nAnd is that yakuza the one who killed Red Nose?
+ R: должно быть, хигаси...\nи этот якудза — тот, кто убил рыжего носа?
+61 r396#6
+ E: Higashi...?\nSo this yakuza... He's the killer?
+ R: хигаси...?\nтак этот якудза... он убийца?
+62 r397#4
+ E: Not sure. Those types're kinda\nout of our league, y'know?
+ R: не уверен. эти типы немного\nне по нашей части, понимаешь?
+63 r397#6
+ E: Not sure. Those types are kind of\nout of our league, y'know?
+ R: не уверен. эти типы нам немного\nне по зубам, понимаешь?
+64 r398#4
+ E: We thought if anyone would know something,\nit'd be you. That's why we...
+ R: мы подумали, что если кто-то и знает что-то,\nто это ты. вот почему мы...
+65 r398#6
+ E: So, we thought if anyone would know something,\nit'd be you...
+ R: мы подумали, что если кто-нибудь что-то знает,\nто это ты...
+66 r399#4
+ E: Sorry, but my buddy here's got more fight\nin him than some random yakuza.
+ R: извини, но в моём приятеле больше драчливости,\nчем в каком-то случайном якудзе.
+67 r399#6
+ E: Too bad for you. My buddy here's got more fight in him\nthan some random yakuza.
+ R: очень жаль. в моём друге больше драчливости,\nчем в каком-то случайном якудзе.
+68 r400
+ E4: Fighting's been the only constant\nthing in his life.
+ E6: Fighting's been the only constant\nin his life.
+ R: драки — единственное постоянное\nв его жизни.
+69 r401#4
+ E: Heh, that's Kamurocho for you.
+ R: хех, это камурочо для тебя.
+70 r401#6
+ E: ...That's Kamurocho for you.
+ R: ...это камурочо для тебя.
+71 r402
+ E: You're late, Kaito-san.
+ R: ты опоздал, кайто-сан.
+72 r403#4
+ E: Is this the guy who was\nlooking for Red Nose?
+ R: это тот парень, который\nискал рыжего носа?
+73 r403#6
+ E: I think we know the guy who\nhad it out for Red Nose. This him?
+ R: кажется, мы знаем парня, который\nимел зуб на рыжего носа. это он?
+74 r404#4
+ E: Yup, that's him.\nNot a doubt in my mind.
+ R: ага, это он.\nникаких сомнений.
+75 r404#6
+ E: Ah... That's him.\nNo doubt in my mind.
+ R: а... это он.\nв этом нет никаких сомнений.
+76 r405#4
+ E: So. A year ago, Higashi took the money back\nfrom Red Nose and returned it to the Matsugane Family.
+ R: итак. год назад хигаси забрал деньги\nу рыжего носа и вернул их семье мацугане.
+77 r405#6
+ E: So a year ago, Higashi took the money back\nfrom Red Nose and returned it to the Matsugane Family.
+ R: итак, год назад хигаси забрал деньги\nу рыжего носа и вернул их семье мацугане.
+78 r406#4
+ E: Around the same time,\nRed Nose turns up ice-cold in the sewer.
+ R: примерно в то же время,\nрыжий нос всплывает холодным в канализации.
+79 r406#6
+ E: And Red Nose turns up\ncold in the sewer.
+ R: и рыжий нос всплывает\nхолодным в канализации.
+80 r407
+ E: Who do you think killed him?
+ R: как ты думаешь, кто его убил?
+81 r408#4
+ E: I... I just can't believe it.\nHigashi's not a murderer.
+ R: я... я просто не могу в это поверить.\nхигаси не убийца.
+82 r408#6
+ E: I dunno. I... just can't believe it.\nHigashi's not a murderer.
+ R: я не знаю. я... просто не могу в это поверить.\nхигаси не убийца.
+83 r409#4
+ E: Where would he have even gotten a gun?
+ R: где бы он вообще взял пистолет?
+84 r409#6
+ E: Where would he even have\ngotten a gun?
+ R: где бы он вообще\nвзял пистолет?
+85 r410#4
+ E: There're ways.\nThis is Kamurocho, remember?
+ R: есть способы.\nэто камурочо, помнишь?
+86 r410#6
+ E: There're plenty of ways.\nThis is Kamurocho, remember?
+ R: есть много способов.\nэто камурочо, помнишь?
+87 r412
+ E: I'm gonna go talk to Higashi.
+ R: я пойду поговорю с хигаси.
+88 r413#4
+ E: You're coming too, right Kaito-san?
+ R: ты тоже идёшь, кайто-сан?
+89 r413#6
+ E: You coming with, Kaito-san?
+ R: ты идёшь со мной, кайто-сан?
+90 r415#4
+ E: Don't you wanna know what happened?
+ R: ты же хочешь знать, что случилось?
+91 r415#6
+ E: You do wanna know\nwhat really happened, right?
+ R: ты же хочешь знать,\nчто на самом деле произошло, верно?
+92 r416#4
+ E: Okay. I'll come.
+ R: хорошо. я пойду.
+93 r416#6
+ E: Fine. I'll come.
+ R: ладно. я пойду.
+94 r417#4
+ E: Let's head to Charles then.
+ R: тогда отправимся в чарльз.
+95 r417#6
+ E: Higashi should be at Charles.
+ R: хигаси должен быть в чарльзе.
+96 r418#4
+ E: I didn't...\nI didn't kill him.
+ R: я не...\nя не убивал его.
+97 r418#6
+ E: Look... I didn't kill him.
+ R: слушай... я не убивал его.
+98 r419#4
+ E: What?
+ R: что?
+99 r419#6
+ E: Huh?
+ R: а?
+100 r420#4
+ E: I'm not the one who murdered Red Nose.
+ R: я не тот, кто убил рыжего \n носа.
+101 r420#6
+ E: I didn't kill Red Nose.\nIt wasn't me.
+ R: я не убивал рыжего носа.\nэто был не я.
+102 r421
+ E: Then who the hell was it?
+ R: тогда кто, чёрт возьми, это был?
+103 r423
+ E: Red Nose must have had a contact in the Matsugane Family.\nThat's the only way he got away with it.
+ R: у рыжего носа, должно быть, был контакт в семье мацугане.\nтолько так он мог выйти сухим из воды.
+104 r425#4
+ E: And whoever that contact was\ngave him all sorts of info.
+ R: и кто бы ни был этим контактом,\nон дал ему всякую информацию.
+105 r425#6
+ E: And whoever that contact was\ngave him all kinds of info.
+ R: и кто бы ни был этим контактом,\nон дал ему всевозможную информацию.
+106 r426
+ E: When security was light. Where the safe was.\nNot to mention when there'd be the most money.
+ R: когда охрана была слабой. где был сейф.\nне говоря уже о том, когда там будет больше всего денег.
+107 r427#4
+ E: There's no way you steal from\nthe yakuza without some help.
+ R: нельзя украсть у\nякудзы без посторонней помощи.
+108 r427#6
+ E: I figure... there's no way to steal from\nthe yakuza without some help.
+ R: я полагаю... нельзя украсть у\nякудзы без посторонней помощи.
+109 r428#4
+ E: So, is Red Nose's contact the one\nwho killed him? To cover it all up?
+ R: значит, контакт рыжего носа — тот,\nкто убил его? чтобы всё скрыть?
+110 r428#6
+ E: So Red Nose's killer... It's got to be his contact, right?\nThey killed him to hide the truth.
+ R: значит, убийца рыжего носа... это должен быть его контакт, верно?\nони убили его, чтобы скрыть правду.

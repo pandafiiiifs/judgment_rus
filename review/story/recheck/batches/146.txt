@@ -1,0 +1,169 @@
+## speech_list_judge_main_c12
+1 r659#4 [единообразие; единообразие, имя/термин]
+ -1 My only role in all of this was obtaining\nthe funds required. | моя роль во всём этом сводилась\nк добыванию нужных средств.
+ E: And so, money flowed into the ADDC\nfrom the Ministry of Health.
+ O: итак, деньги поступали в ацри \n, из министерства здравоохранения.
+ N: так деньги и шли в addc\nиз министерства здравоохранения.
+ W: «ацри» — ошибочная аббревиатура; addc — по словарю
+ +1 Money which I gave to Shono...\nAllowing him to build a secret lab in Kamurocho. | деньги, которые я передавал сёно... на них\nон построил секретную лабораторию в камурочо.
+2 r659#6 [единообразие; единообразие, имя/термин]
+ -1 All I did... was keep the cash flowing in\nfor their endeavors. | я лишь... обеспечивал\nденьгами их затеи.
+ E: Money flowed into the ADDC,\ndirect from the Ministry of Health.
+ O: деньги поступали в ацри \n, напрямую из министерства здравоохранения.
+ N: деньги шли в addc\nпрямо из министерства здравоохранения.
+ W: то же
+ +1 Money which I gave to Shono... allowing him\nto build a secret lab in Kamurocho. | деньги, которые я передавал сёно... на них\nон построил секретную лабораторию в камурочо.
+3 r669#6 [калька; калька]
+ -1 So that's where all the killings happen.\nWhere those Kyorei guys were slaughtered. | значит, все убийства происходят там.\nтам и погибли эти парни из кёрэй.
+ E: If we want evidence, that's where\nwe're gonna find it.
+ O: если мы хотим найти улики, то именно там \n, мы их и найдём.
+ N: если нам нужны улики,\nискать их надо там.
+ W: «если мы хотим найти улики, то именно там мы их и найдём» — дословно
+ +1 Hey. You sure you don't know\nwhere it is? | эй. ты уверен, что не знаешь,\nгде она находится?
+4 r673#4 [калька; калька]
+ -1 He's not as talkative as you, though. | но он не такой разговорчивый, как\nты.
+ E: In that case...
+ O: в таком случае...
+ N: тогда...
+ W: «in that case» → не «в таком случае» (тот же текст и оригинал, что у speech_list_judge_main_c06:table/#191:#4)
+ +1 There was another person involved\nin setting up the lab. | был ещё один человек, причастный\nк созданию лаборатории.
+5 r673#6 [калька; калька]
+ -1 Slight hitch there.\nHe's not as talkative as you. | небольшая загвоздка.\nон не такой разговорчивый, как ты.
+ E: In that case...
+ O: в таком случае...
+ N: тогда...
+ W: «in that case» → не «в таком случае» (тот же текст и оригинал, что у speech_list_judge_main_c06:table/#191:#4)
+ +1 There was another person\ninvolved in setting up the lab. | был ещё один человек,\nпричастный к созданию лаборатории.
+6 r682#4 [смысл; смысл]
+ -1 Wait, the Millennium Tower? | подожди, в миллениум тауэр?
+ E: That's where they oversee Shono's secret lab.\nNobody knows the office is there.
+ O: там они наблюдают за секретной лабораторией сёно. \n, никто не знает, что там есть офис.
+ N: оттуда они курируют секретную лабораторию сёно.\nникто не знает, что там есть их офис.
+ W: «oversee» — курируют, а не «наблюдают за»; запятая после переноса
+ +1 The sign out front even\nhas a different name. | на вывеске снаружи даже\nдругое название.
+7 r682#6 [смысл; смысл]
+ -1 What? Like a branch office? | что? типа филиал?
+ E: That's where they oversee Shono's secret lab.\nNobody knows the office is there.
+ O: там они наблюдают за секретной лабораторией сёно. \n, никто не знает, что там есть офис.
+ N: оттуда они курируют секретную лабораторию сёно.\nникто не знает, что там есть их офис.
+ W: «oversee» — курируют, а не «наблюдают за»; запятая после переноса
+ +1 The sign out front even has\na different name. | на вывеске снаружи даже\nдругое название.
+8 r689#4 [калька; калька]
+ -1 Hm? | хм?
+ E: First, we give this Ishimatsu guy some\nkinda reason to go to the lab.
+ O: сначала мы дадим этому ишимацу какую-то \n, причину пойти в лабораторию.
+ N: сначала дадим этому ишимацу\nповод пойти в лабораторию.
+ W: «какую-то причину пойти» — дословно; запятая после переноса
+ +1 Then we just, follow him\nfrom the Millennium Tower. | потом мы просто проследим за ним\nот миллениум тауэр.
+9 r689#6 [калька; калька]
+ -1 Hm? | хм?
+ E: First, we give this Ishimatsu guy some kinda reason\nto go to the lab.
+ O: сначала мы дадим этому ишимацу какую-то причину \n, пойти в лабораторию.
+ N: сначала дадим этому ишимацу повод\nпойти в лабораторию.
+ W: то же
+ +1 Then, we just follow him\nfrom the Millennium Tower. | потом мы просто проследим за ним\nот миллениум тауэр.
+10 r696#4 [калька; калька]
+ -1 Huh...? | а...?
+ E: Say something about how we're\nclosing in on the lab.
+ O: скажи что-нибудь о том, что мы \n, приближаемся к лаборатории.
+ N: скажи что-нибудь о том, что мы\nподбираемся к лаборатории.
+ W: «closing in» → не «приближаемся»
+ +1 Tell him you need him over\nthere to stand guard. | скажи ему, что он нужен там\nдля охраны.
+11 r696#6 [калька; калька]
+ -1 Huh...? | а...?
+ E: Say something about how we're\nclosing in on Shono's hideout.
+ O: скажи что-нибудь о том, что мы \n, приближаемся к убежищу сёно.
+ N: скажи что-нибудь о том, что мы\nподбираемся к убежищу сёно.
+ W: то же
+ +1 Then, tell him you need a guy\nover there to stand guard. | потом скажи ему, что там нужен человек\nдля охраны.
+12 r700#4 [калька; калька]
+ -1 And what, you think I'll just agree to this? | и что, ты думаешь, я просто\nсоглашусь на это?
+ E: You better. If you don't want us\nspreadin' your little video, that is.
+ O: лучше позвони. если не хочешь, чтобы мы\nраспространили твоё маленькое видео.
+ N: лучше позвони. если не хочешь, чтобы мы\nпустили по рукам твоё видео.
+ W: «распространили твоё маленькое видео» — дословно
+ +1 That settles it, then.\nWhat does Ishimatsu look like? | тогда решено.\nкак выглядит ишимацу?
+13 r700#6 [калька; калька]
+ -1 You... You want me to call Ishimatsu!? | ты... ты хочешь, чтобы я позвонил\nишимацу!?
+ E: Better do it right. If you don't want us\nspreadin' your little video, that is.
+ O: лучше сделай это как надо. если не хочешь, чтобы мы\nраспространили твоё маленькое видео.
+ N: лучше сделай это как надо. если не хочешь, чтобы мы\nпустили по рукам твоё видео.
+ W: то же
+ +1 That settles it, then.\nWhat does Ishimatsu look like? | тогда решено.\nкак выглядит ишимацу?
+14 r703#4 [калька; калька]
+ -1 That settles it, then.\nWhat does Ishimatsu look like? | тогда решено.\nкак выглядит ишимацу?
+ E: ...He's in his fifties, always wears a gray suit.\nA short man. Not that much over five feet.
+ O: ...ему за пятьдесят, всегда носит серый костюм.\nневысокий мужчина. чуть выше пяти футов.
+ N: ...ему за пятьдесят, всегда носит серый костюм.\nневысокий. ростом чуть больше полутора метров.
+ W: «five feet» → метрическая мера
+ +1 Ah, and he always wears gloves! | а, и он всегда носит перчатки!
+15 r703#6 [калька; калька]
+ -1 That settles it, then.\nWhat does Ishimatsu look like? | тогда решено.\nкак выглядит ишимацу?
+ E: ...He's in his fifties. Always wears a gray suit.\nA short man. Not much over five feet.
+ O: ...ему за пятьдесят. всегда носит серый костюм.\nневысокий мужчина. чуть выше пяти футов.
+ N: ...ему за пятьдесят. всегда носит серый костюм.\nневысокий. ростом чуть больше полутора метров.
+ W: то же
+ +1 Ah, and he always wears gloves! | а, и он всегда носит перчатки!
+16 r708#4 [калька; калька]
+ -1 There may be photos of him\non the internet. | в интернете могут быть его\nфотографии.
+ E: You seriously telling\nus to just... search him?
+ O: ты серьёзно говоришь\nнам просто... поискать его?
+ N: ты серьёзно предлагаешь\nнам просто... погуглить его?
+ W: «ты серьёзно говоришь нам просто поискать» — дословно
+ +1 Yes. Er, well, not exactly.\nTry looking up Vice Minister Ichinose. | да. э-э, ну, не совсем.\nпопробуйте поискать вице-министра ичиносэ.
+17 r711#4 [калька; калька]
+ -1 Ishimatsu might have ended up\nin a photo of his at some point. | ишимацу мог попасть\nна его фотографию в какой-то момент.
+ E: Mm, gotcha. Could take a while,\nbut I should be able to find somethin'.
+ O: м-м, понятно. это может занять некоторое время,\nно я должен что-нибудь найти.
+ N: м-м, понятно. это может занять некоторое время,\nно что-нибудь я найду.
+ W: «но я должен что-нибудь найти» — двусмысленно («должен»)
+ +1 Kaito. Higashi.\nMind hanging back here with Kido? | кайто. хигаши.\nне против остаться здесь с кидо?
+18 r714#4 [калька; калька]
+ -1 Sure. | конечно.
+ E: What about me then?
+ O: а что насчёт меня?
+ N: а я?
+ W: «what about me» → не «а что насчёт меня»
+ +1 You get to tail Ishimatsu with me.\nYou're good at that kinda stuff, right? | ты пойдёшь за ишимацу со мной.\nу тебя хорошо получается такое, верно?
+19 r722#4 [калька; калька]
+ -1 So this is Ishimatsu, huh?\nGray suit, gloves... | так это ишимацу, да?\nсерый костюм, перчатки...
+ E: We should be able to tell when\nhe's leaving from here.
+ O: мы сможем понять, когда\nон уйдёт отсюда.
+ N: отсюда мы увидим,\nкогда он выйдет.
+ W: «мы сможем понять, когда он уйдёт отсюда» — дословно
+ +1 Once he takes us there, we'll be ready\nto raid the lab. You good to go? | как только он приведёт нас туда, мы будем готовы\nк штурму лаборатории. ты готов?
+20 r722#6 [калька; калька]
+ -1 So that's our guy, huh?\nGray suit, gloves... | так вот наш парень, да?\nсерый костюм, перчатки...
+ E: We'll see him leaving from\nup here no problem.
+ O: мы без проблем увидим его, уходящего\nотсюда.
+ N: отсюда мы без проблем\nувидим, как он выходит.
+ W: «увидим его, уходящего» — причастный оборот по-английски
+ +1 ...There's no turning back once we start\ntailin' Ishimatsu to the lab. You ready? | ...как только мы пойдём за ишимацу к лаборатории,\nпути назад не будет. ты готов?
+21 r724#4 [калька; калька]
+ -1 Once he takes us there, we'll be ready\nto raid the lab. You good to go? | как только он приведёт нас туда, мы будем готовы\nк штурму лаборатории. ты готов?
+ E: Not just yet.\nWe can't afford to fail now.
+ O: ещё нет.\nмы не можем позволить себе провалиться сейчас.
+ N: ещё нет.\nсейчас нам нельзя провалиться.
+ W: «мы не можем позволить себе провалиться» — дословно
+ +1 Right. I'll be on standby here in case\nhe comes out in the meantime. | верно. я буду ждать здесь на случай,\nесли он выйдет тем временем.
+22 r724#6 [калька; калька]
+ -1 ...There's no turning back once we start\ntailin' Ishimatsu to the lab. You ready? | ...как только мы пойдём за ишимацу к лаборатории,\nпути назад не будет. ты готов?
+ E: Not just yet.\nWe can't afford to fail now.
+ O: ещё нет.\nмы не можем позволить себе провалиться сейчас.
+ N: ещё нет.\nсейчас нам нельзя провалиться.
+ W: «мы не можем позволить себе провалиться» — дословно
+ +1 Guess not. Let me know—\nI'll be here on standby. | пожалуй, нет. дай мне знать —\nя буду здесь в режиме ожидания.
+23 r726#4 [калька; калька]
+ -1 Right. I'll be on standby here in case\nhe comes out in the meantime. | верно. я буду ждать здесь на случай,\nесли он выйдет тем временем.
+ E: Yeah, let's do it.
+ O: да, давай сделаем это.
+ N: да, давай.
+ W: «let's do it» → не «давай сделаем это»
+ +1 We're in position, Kaito-san.\nTell Kido to make the call. | мы на позиции, кайто-сан.\nскажи кидо, чтобы звонил.
+24 r726#6 [калька; калька]
+ -1 Guess not. Let me know—\nI'll be here on standby. | пожалуй, нет. дай мне знать —\nя буду здесь в режиме ожидания.
+ E: Yeah, let's do it.
+ O: да, давай сделаем это.
+ N: да, давай.
+ W: «let's do it» → не «давай сделаем это»
+ +1 Kaito-san. We're in position.\nTell Kido to make the call. | кайто-сан. мы на позиции.\nскажи кидо, чтобы звонил.

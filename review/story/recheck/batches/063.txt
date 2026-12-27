@@ -1,0 +1,169 @@
+## speech_list_judge_main_c05
+1 r684#6 [калька; калька]
+ -1 Okubo-kun said he didn't notice it until\nhe got to the linen supplier's factory. | окубо-кун сказал, что не заметил его, пока\nне добрался до фабрики поставщика белья.
+ E: As for Waku-san's body, it was hidden in the pile of sheets\nthat had been loaded into the truck.
+ O: что касается тела ваку-сана, оно было спрятано в куче простыней,\nкоторые были загружены в грузовик.
+ N: а тело ваку-сана было спрятано в куче простыней,\nзагруженных в грузовик.
+ W: то же
+ +1 According to Okubo-kun,\nhe didn't notice it until he was leaving the ADDC. | по словам окубо-куна,\nон заметил его, только когда выезжал из addc.
+2 r685#4 [единообразие; единообразие]
+ -1 As for Waku-san's body, it was hidden in the pile\nof sheets that had been loaded into the truck. | а тело ваку-сана было спрятано в куче\nпростыней, загруженных в грузовик.
+ E: He said he noticed it when he was\njust about to leave the ADDC.
+ O: он сказал, что заметил это, когда\nсобирался покинуть addc.
+ N: он сказал, что заметил его, когда\nсобирался покинуть addc.
+ W: «заметил это» — тело
+ +1 And then he panicked and buried\nthe body in the mountains of Okutama. | а потом он запаниковал и закопал\nтело в горах окутамы.
+3 r685#6 [смысл; смысл]
+ -1 As for Waku-san's body, it was hidden in the pile of sheets\nthat had been loaded into the truck. | а тело ваку-сана было спрятано в куче простыней,\nзагруженных в грузовик.
+ E: According to Okubo-kun,\nhe didn't notice it until he was leaving the ADDC.
+ O: по словам окубо-куна,\nон не заметил этого, пока не уехал из addc.
+ N: по словам окубо-куна,\nон заметил его, только когда выезжал из addc.
+ W: «didn't notice it until he was leaving» — заметил при выезде, а не «пока не уехал»
+ +1 So, he panicked and buried the body\nin the mountains of Okutama? | и тогда он запаниковал и закопал тело\nв горах окутамы?
+4 r686#6 [калька; калька]
+ -1 According to Okubo-kun,\nhe didn't notice it until he was leaving the ADDC. | по словам окубо-куна,\nон заметил его, только когда выезжал из addc.
+ E: So, he panicked and buried the body\nin the mountains of Okutama?
+ O: итак, он запаниковал и закопал тело\nв горах окутамы?
+ N: и тогда он запаниковал и закопал тело\nв горах окутамы?
+ W: «so,» → не «итак,»
+ +1 He admitted to that much, didn't he? | в этом-то он признался?
+5 r687#6 [калька; калька]
+ -1 So, he panicked and buried the body\nin the mountains of Okutama? | и тогда он запаниковал и закопал тело\nв горах окутамы?
+ E: He admitted to that much, didn't he?
+ O: он признался в этом, не так \n ли?
+ N: в этом-то он признался?
+ W: «didn't he?» → не «не так ли?»
+ +1 Well, whatever the case, you'll need proof. | так или иначе, тебе понадобятся улики.
+6 r688#4 [калька; калька]
+ -1 As I've seen, he's admitted\nto that much at least, right? | насколько я вижу, он признался\nхотя бы в этом, верно?
+ E: Maybe so, but you're gonna\nneed evidence if you wanna prove it.
+ O: может быть, но тебе понадобятся\nдоказательства, если ты хочешь это доказать.
+ N: может быть, но для этого\nнужны улики.
+ W: то же, что #4
+ +1 Did we get anything else from that truck? | мы нашли что-нибудь еще в этом\nгрузовике?
+7 r688#6 [калька; калька]
+ -1 He admitted to that much, didn't he? | в этом-то он признался?
+ E: Well, whatever the case, you'll need proof.
+ O: в любом случае, тебе понадобятся доказательства.
+ N: так или иначе, тебе понадобятся улики.
+ W: «whatever the case» → не «в любом случае»
+ +1 Did we get anything else from the truck? | мы нашли что-нибудь еще в этом\nгрузовике?
+8 r692#4 [калька; калька]
+ -1 This is the laundry bin that was thought\nto have been used to transport Waku-san's body. | это корзина для белья, которую, как предполагалось,\nиспользовали для перевозки тела ваку-сана.
+ E: Okubo-kun, the laundry man,\nwould have been responsible for it.
+ O: окубо-кун, прачечник,\nбыл бы за это ответственен.
+ N: за неё отвечал окубо-кун,\nработник прачечной.
+ W: «would have been responsible for it» → не «был бы за это ответственен»; «прачечник» — калька
+ +1 Where exactly are you going\nwith this, Yagami? | к чему ты клонишь,\nягами?
+9 r692#6 [калька; калька]
+ -1 This is the laundry cart thought to have been used\nto transport Waku-san's body. | это тележка для белья, которую, как предполагалось, использовали\nдля перевозки тела ваку-сана.
+ E: Okubo-kun would have been\nresponsible for it.
+ O: окубо-кун был бы\nза это ответственен.
+ N: за неё отвечал\nокубо-кун.
+ W: то же, вариант #6
+ +1 I understand that, just...\nWhere are you going with this? | я понимаю, просто...\nк чему ты клонишь?
+10 r693#4 [калька; калька]
+ -1 Okubo-kun, the laundry man,\nwould have been responsible for it. | за неё отвечал окубо-кун,\nработник прачечной.
+ E: Where exactly are you going\nwith this, Yagami?
+ O: куда именно ты ведешь,\nягами?
+ N: к чему ты клонишь,\nягами?
+ W: «where are you going with this» → не «куда именно ты ведешь»
+ +1 It was only about 40 minutes between when\nWaku-san was last seen and when he disappeared. | прошло всего около 40 минут с тех пор, как\nваку-сана видели в последний раз, и до его исчезновения.
+11 r695#6 [калька; калька]
+ -1 It was only about 40 minutes between when\nWaku-san was last seen and his disappearance. | прошло всего около 40 минут между тем, как\nваку-сана видели в последний раз, и его исчезновением.
+ E: So, we know the corpse was removed\nwithout anyone noticing.
+ O: итак, мы знаем, что труп был вывезен,\nи никто этого не заметил.
+ N: мы знаем, что труп вывезли\nнезаметно.
+ W: «so, we know the corpse was removed without anyone noticing» → не «итак... и никто этого не заметил»
+ +1 And Okubo-kun had his laundry cart.\nIt would have been a perfect hiding place. | а у окубо-куна была тележка для белья.\nидеальное укрытие.
+12 r696#6 [калька; калька]
+ -1 So, we know the corpse was removed\nwithout anyone noticing. | мы знаем, что труп вывезли\nнезаметно.
+ E: And Okubo-kun had his laundry cart.\nIt would have been a perfect hiding place.
+ O: и у окубо-куна была его тележка для белья.\nэто было бы идеальным укрытием.
+ N: а у окубо-куна была тележка для белья.\nидеальное укрытие.
+ W: «it would have been a perfect hiding place» → не «это было бы идеальным укрытием»
+ +1 The victim was in his room one minute\nand then gone the next. | жертва была в своей палате, а в следующую минуту\nисчезла.
+13 r697#6 [калька; калька]
+ -1 And Okubo-kun had his laundry cart.\nIt would have been a perfect hiding place. | а у окубо-куна была тележка для белья.\nидеальное укрытие.
+ E: The victim was in his room one minute\nand then gone the next.
+ O: жертва была в своей комнате, а в следующую минуту\nисчезла.
+ N: жертва была в своей палате, а в следующую минуту\nисчезла.
+ W: больничная «room» → «палата»
+ +1 His window didn't open, so the only way he could\nhave been taken out was through the door. | его окно не открывалось, поэтому вынести его\nмогли только через дверь.
+14 r698#6 [калька; калька]
+ -1 The victim was in his room one minute\nand then gone the next. | жертва была в своей палате, а в следующую минуту\nисчезла.
+ E: His window didn't open, so the only way he could\nhave been taken out was through the door.
+ O: его окно не открывалось, поэтому единственный способ, которым его\nмогли вынести, был через дверь.
+ N: его окно не открывалось, поэтому вынести его\nмогли только через дверь.
+ W: «the only way he could have been taken out was» — громоздкая калька
+ +1 But nobody saw that happen, even though\nthere were people in the hallway. | но никто этого не видел, хотя\nв коридоре были люди.
+15 r700#4 [калька; калька]
+ -1 No one saw him leave though, even though\nthere are always people in the halls. | никто не видел, как он уходил, хотя\nв коридорах всегда есть люди.
+ E: And the only one who entered the room\nwas Okubo with his laundry cart.
+ O: и единственный, кто вошел в комнату,\nбыл окубо со своей тележкой для белья.
+ N: и единственный, кто вошел в палату,\nбыл окубо со своей тележкой для белья.
+ W: «room» → «палата»
+ +1 Hey, I don't wanna be a downer... \nBut doesn't that point to Okubo being the killer? | эй, я не хочу тебя расстраивать...\nно разве это не указывает на то, что окубо — убийца?
+16 r700#6 [калька; калька]
+ -1 But nobody saw that happen, even though\nthere were people in the hallway. | но никто этого не видел, хотя\nв коридоре были люди.
+ E: And the only one who went in the victim's room\nwas Shinpei Okubo with his laundry cart.
+ O: и единственный, кто вошел в комнату жертвы,\nбыл шинпей окубо со своей тележкой для белья.
+ N: и единственный, кто вошел в палату жертвы,\nбыл шинпей окубо со своей тележкой для белья.
+ W: то же, вариант #6
+ +1 Right. Not to interrupt you, of course, but...\ndoesn't that point to Okubo being the killer? | да. не хочу перебивать, но...\nразве это не указывает на то, что окубо — убийца?
+17 r701#6 [калька; калька]
+ -1 And the only one who went in the victim's room\nwas Shinpei Okubo with his laundry cart. | и единственный, кто вошел в палату жертвы,\nбыл шинпей окубо со своей тележкой для белья.
+ E: Right. Not to interrupt you, of course, but...\ndoesn't that point to Okubo being the killer?
+ O: да. не перебиваю, конечно, но...\nразве это не указывает на то, что окубо - убийца?
+ N: да. не хочу перебивать, но...\nразве это не указывает на то, что окубо — убийца?
+ W: «not to interrupt you» → не «не перебиваю, конечно»; тире
+ +1 Hey! What the hell's your problem!? | эй! какого черта ты творишь!?
+18 r714#4 [калька; калька]
+ -1 What!? | что!?
+ E: Aren't you... Terasawa-san!?
+ O: разве ты не... терасава-сан!?
+ N: это же... терасава-сан!?
+ W: «aren't you...» → не «разве ты не...»
+ +1 Let me go! | отпусти меня!
+19 r714#6 [калька; калька]
+ -1 What the!? | что за!?
+ E: Wait, you're Terasawa-san!\nAren't you?
+ O: подожди, ты терасава-сан!\nне так ли?
+ N: постой, ты ведь терасава-сан!\nтак?
+ W: «aren't you?» → не «не так ли?»
+ +1 Let go of me! | отпусти меня!
+20 r717#4 [калька; калька]
+ -1 We got a groper out here!?\nScum of the earth! | у нас тут извращенец!?\nотброс общества!
+ E: Not on my watch,\nyou son of a bitch!
+ O: не на моем посту,\nсукин ты сын!
+ N: только не при мне,\nсукин ты сын!
+ W: «not on my watch» → не «не на моем посту»
+ +1 Can all lawyers fight like that? | все адвокаты так дерутся?
+21 r718#4 [калька; калька]
+ -1 Not on my watch,\nyou son of a bitch! | только не при мне,\nсукин ты сын!
+ E: Can all lawyers fight like that?
+ O: все ли адвокаты так дерутся?
+ N: все адвокаты так дерутся?
+ W: «can all lawyers fight like that?» → не «все ли адвокаты»
+ +1 Did you really need to run away like that? | зачем было так убегать?
+22 r718#6 [калька; калька]
+ -1 You're gonna pay for that! Come on! | ты за это заплатишь! ну же!
+ E: Can all lawyers fight like that?
+ O: все ли адвокаты так дерутся?
+ N: все адвокаты так дерутся?
+ W: «can all lawyers fight like that?» → не «все ли адвокаты»
+ +1 Did you really need to run away? | зачем было убегать?
+23 r720#4 [калька; калька]
+ -1 Can all lawyers fight like that? | все адвокаты так дерутся?
+ E: Did you really need to run away like that?
+ O: тебе действительно нужно было так убегать?
+ N: зачем было так убегать?
+ W: «did you really need to» → не «тебе действительно нужно было»
+ +1 I assume you came to see me. | полагаю, ты пришла ко мне.
+24 r720#6 [калька; калька]
+ -1 Can all lawyers fight like that? | все адвокаты так дерутся?
+ E: Did you really need to run away?
+ O: тебе действительно нужно было убегать?
+ N: зачем было убегать?
+ W: то же, вариант #6
+ +1 I assume you came to see me. | полагаю, ты пришла ко мне.

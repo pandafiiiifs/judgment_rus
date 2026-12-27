@@ -1,0 +1,336 @@
+## speech_list_judge_main_c01
+1 r1554#6
+ E: But why not!?\nYou were all ready to go this morning!
+ R: но почему нет!?\nты же был готов пойти этим утром!
+2 r1555
+ E: I... got a phone call earlier.
+ R: мне... мне позвонили ранее.
+3 r1556#4
+ E: Go on.
+ R: продолжай.
+4 r1556#6
+ E: A call?
+ R: звонок?
+5 r1557#4
+ E: It said it was from my sister...\nBut there was a strange man on the line.
+ R: сказали, что звонит моя сестра...\nно на линии был незнакомый мужчина.
+6 r1557#6
+ E: It said it was from my sister...\nbut when I picked up, it was a man's voice.
+ R: сказали, что звонит моя сестра...\nно когда я поднял трубку, это был мужской голос.
+7 r1558#4
+ E: He said his name was Murase.\nTold me you'd know him, Yagami-san.
+ R: он сказал, что его зовут мурасэ.\nсказал, что ты его знаешь, ягами-сан.
+8 r1558#6
+ E: He said he was Murase of the Kyorei Clan.\nTold me you'd know him, Yagami-san.
+ R: он представился мурасэ из клана кёрэй.\nсказал, что ты его знаешь, ягами-сан.
+9 r1559#4
+ E: Murase...\nAnd he told you not to testify?
+ R: мурасэ...\nи он сказал тебе не давать показания?
+10 r1559#6
+ E: And Murase...\nHe told you not to testify?
+ R: а мурасэ...\nон сказал тебе не давать показания?
+11 r1560#4
+ E: Yes. He said if I did...\nIf I did... I'd never see my sister again.
+ R: да. он сказал, что если я...\nесли я это сделаю... я больше никогда не увижу свою сестру.
+12 r1560#6
+ E: Yes. He said if I did...\nIf I did... I'd never see my sister again...
+ R: да. он сказал, что если я это сделаю...\nесли я это сделаю... я больше никогда не увижу свою сестру...
+13 r1561#4
+ E: Got it.
+ R: ясно.
+14 r1561#6
+ E: I see.
+ R: понятно.
+15 r1562#4
+ E: What are you doing, Yagami?\nCalling the police?
+ R: что ты делаешь, ягами?\nзвонишь в полицию?
+16 r1562#6
+ E: Hey, what are you doing, Yagami?\nCalling the police?
+ R: эй, что ты делаешь, ягами?\nзвонишь в полицию?
+17 r1563#4
+ E: Kaito-san. It's me.\nThose KJ Art guys took Seiya's sister.
+ R: кайто-сан. это я.\nэти ребята из "кей джей арт" забрали сестру сейи.
+18 r1563#6
+ E: Kaito-san. It's Yagami.\nWe're paying the Kyorei a visit at KJ Art.
+ R: кайто-сан. это ягами.\nмы нанесём визит кёрэй в "кей джей арт".
+19 r1564#4
+ E: I'm heading over there now.\nCould use a hand.
+ R: я сейчас туда направляюсь.\nмне бы не помешала помощь.
+20 r1564#6
+ E: They kidnapped our witness's sister.\nCould use a hand.
+ R: они похитили сестру нашего свидетеля.\nмне бы не помешала помощь.
+21 r1565
+ E: The hell are you doing?\nWe're in the middle of a trial here!
+ R: какого чёрта ты творишь?\nу нас тут суд идёт!
+22 r1566#4
+ E: A trial doesn't mean shit\nif you can't protect your witness!
+ R: суд ни хрена не значит,\nесли ты не можешь защитить своего свидетеля!
+23 r1566#6
+ E: A trial doesn't mean shit if you\ncan't protect your witness!
+ R: суд ни хрена не значит, если ты не\nможешь защитить своего свидетеля!
+24 r1568#4
+ E: Buy me as much time as you can.\nI'll get Seiya's sister back.
+ R: выиграй мне столько времени, сколько сможешь.\nя верну сестру сейи.
+25 r1568#6
+ E: Buy me as much time as you can.\nI'll get Seiya's sister back, no matter what.
+ R: выиграй мне столько времени, сколько сможешь.\nя верну сестру сейи, чего бы это ни стоило.
+26 r1569#4
+ E: I'm the one who dragged you into this.\nI'll be the one to drag you out. Promise.
+ R: это я втянул тебя в это.\nи я вытащу тебя. обещаю.
+27 r1569#6
+ E: I'm the one who dragged you into this.\nI'll be the one to drag you and your sister out. Promise.
+ R: это я втянул тебя в это.\nи я вытащу тебя и твою сестру. обещаю.
+28 r1570#4
+ E: Buy time he says...\nHe knows this is a court, right!?
+ R: выиграй время, говорит...\nон вообще понимает, что это суд!?
+29 r1570#6
+ E: Like I can just "buy time"...\nWhat now?
+ R: как будто я могу просто "выиграть время"...\nчто теперь?
+30 r1571
+ E: (The Kyorei have Seiya's sister at KJ Art.\nI need to hurry.)
+ R: (кёрэй держат сестру сейи в "кей джей арт".\nмне нужно поторопиться.)
+31 r1572
+ E: (No time for detours.\nI need to save Seiya's sister before the recess ends!)
+ R: (нет времени на обходные пути.\nмне нужно спасти сестру сейи до окончания перерыва!)
+32 r1573#4
+ E: Yo, it's Kaito. I'm here.\nWhere are you?
+ R: эй, это кайто. я здесь.\nгде ты?
+33 r1573#6
+ E: It's Kaito. I'm at KJ Art.\nWhere are you?
+ R: это кайто. я у "кей джей арт".\nгде ты?
+34 r1574#4
+ E: I'm right around the corner.
+ R: я уже за углом.
+35 r1574#6
+ E: On my way. Almost there.
+ R: я в пути. почти на месте.
+36 r1575#4
+ E: Place looks kinda deserted, blinds down and everything.\nAre we sure this is where they've got her?
+ R: место выглядит пустынно, жалюзи опущены и всё такое.\nмы уверены, что они держат её здесь?
+37 r1575#6
+ E: Place looks kinda deserted, blinds down and everything.\nDunno if anyone's even here. You sure they've got her?
+ R: место выглядит пустынно, жалюзи опущены и всё такое.\nне уверен, что тут вообще кто-то есть. ты уверен, что они держат её здесь?
+38 r1576#4
+ E: They're from Kansai, remember?\nThey can't have that many hideouts.
+ R: они из кансая, помнишь?\nу них не может быть много укрытий.
+39 r1576#6
+ E: The Kyorei aren't from around here.\nThey can't have that many hideouts.
+ R: кёрэй не здешние.\nу них не может быть много укрытий.
+40 r1577
+ E: Plus...
+ R: плюс...
+41 r1578
+ E: Plus what?
+ R: плюс что?
+42 r1579#4
+ E: I bet there's a reason all the blinds are down.\nIf anything, that makes it more suspicious.
+ R: готов поспорить, есть причина, по которой все жалюзи опущены.\nесли уж на то пошло, это делает всё ещё более подозрительным.
+43 r1579#6
+ E: I bet there's a reason all the blinds are down.\nIf anything, that makes it <font_kind=yakuza_italic>more</font_kind> likely they have her.
+ R: готов поспорить, есть причина, по которой все жалюзи опущены.\nесли уж на то пошло, это повышает вероятность того, что она у них.
+44 r1580#4
+ E: I guess you've got a point.
+ R: пожалуй, ты прав.
+45 r1580#6
+ E: Yeah, true... You got a point there.
+ R: да, верно... ты прав.
+46 r1581#4 [кальк]
+ E: Anyways, I'll be up on the roof again.\nSee you soon.
+ R: в любом случае, я снова буду на крыше.\nскоро увидимся.
+47 r1581#6 [кальк]
+ E: Anyways, I'll be up on the roof again.\nMeet me where we spied on KJ Art before. See you soon.
+ R: в любом случае, я снова буду на крыше.\nвстретимся там, где мы раньше шпионили за "кей джей арт". скоро увидимся.
+48 r1582#4
+ E: Still can't get eyes on what's in there.\nGot any bright ideas?
+ R: всё ещё не могу разглядеть, что там внутри.\nесть какие-нибудь светлые идеи?
+49 r1582#6
+ E: There you are. Still can't see inside...\nAny ideas?
+ R: а вот и ты. всё ещё не видно, что внутри...\nесть идеи?
+50 r1583
+ E: Well we can't just barge in.\nWho knows how many of them are in there.
+ R: ну, мы не можем просто ворваться.\nкто знает, сколько их там.
+51 r1584
+ E4: No way I'm getting away\nwith a disguise now, either.
+ E6: No way I'm getting away with\na disguise now, either.
+ R: мне уже не сойдёт с рук\nмаскировка.
+52 r1585#4
+ E: Then... I guess we gotta sneak in?
+ R: тогда... полагаю, нам нужно прокрасться внутрь?
+53 r1585#6
+ E: Then... I guess we gotta sneak in?\nDo things all stealthy?
+ R: тогда... полагаю, нам нужно прокрасться внутрь?\nсделать всё скрытно?
+54 r1586#4
+ E: That's the only way.
+ R: это единственный выход.
+55 r1586#6
+ E: Yeah. That's the only way.
+ R: да. это единственный выход.
+56 r1587
+ E: Heh, I had a feeling.\nI've got a plan.
+ R: хех, я так и думал.\nу меня есть план.
+57 r1588#4
+ E: Yeah, lay it on me.
+ R: да, выкладывай.
+58 r1588#6
+ E: Oh? Lay it on me.
+ R: о? выкладывай.
+59 r1589
+ E4: First, I'll make a big scene out front. Then when\nthey're distracted, you sneak in and get the girl.
+ E6: First, I'll make a big scene out front. Then, when\nthey're distracted, you sneak in and get the girl.
+ R: сначала я устрою большую сцену снаружи. затем, когда\nони отвлекутся, ты прокрадёшься внутрь и заберёшь девушку.
+60 r1590#4
+ E: That's your big plan?
+ R: это твой большой план?
+61 r1590#6
+ E: <font_kind=yakuza_italic>That's</font_kind> your plan!?
+ R: это твой план!?
+62 r1591
+ E: Pretty good, huh?
+ R: неплохо, да?
+63 r1592#4
+ E: Uh. Sure.\nHow you gonna do it?
+ R: э-э. конечно.\nкак ты собираешься это сделать?
+64 r1592#6
+ E: Uh, sure.\nBut how are you gonna distract them?
+ R: э-э, конечно.\nно как ты собираешься их отвлечь?
+65 r1593#4
+ E: You'll see soon enough. Just remember,\nboth our asses are on the line here.
+ R: скоро сам всё увидишь. только помни,\nна кону наши задницы.
+66 r1593#6
+ E: Well, uh... You'll see soon enough.\nJust remember, both our lives are on the line here.
+ R: ну, э-э... скоро сам всё увидишь.\nтолько помни, на кону наши жизни.
+67 r1594#4
+ E: I won't forget.
+ R: я не забуду.
+68 r1594#6
+ E: Got it.
+ R: понял.
+69 r1595#4
+ E: So... the girl's in there, yeah?\nLet's go bring her home.
+ R: итак... девушка там, да?\nдавай вернём её домой.
+70 r1595#6
+ E: So the girl's in there, yeah?\nLet's go bring her home.
+ R: итак, девушка там, да?\nдавай вернём её домой.
+71 r1596#4
+ E: Right. I'll go look for a way in.\nLet you know when I find one.
+ R: верно. я пойду поищу вход.\nдам тебе знать, когда найду.
+72 r1596#6
+ E: Got it. I'll go look for a way in.\nLet you know when I find one.
+ R: понял. я пойду поищу вход.\nдам тебе знать, когда найду.
+73 r1599#4
+ E: What the fuck!?
+ R: какого чёрта!?
+74 r1599#6
+ E: The hell was that?
+ R: что это, чёрт возьми, было?
+75 r1600#4
+ E: Hey! Where's that asshole Murase!?\nName's Kaito! Ex-Matsugane!
+ R: эй! где этот ублюдок мурасэ!?\nменя зовут кайто! бывший мацуганэ!
+76 r1600#6
+ E: Hey, where's that asshole Murase!?\nName's Kaito! Ex-Matsugane!
+ R: эй, где этот ублюдок мурасэ!?\nменя зовут кайто! бывший мацуганэ!
+77 r1601#4
+ E: Bring him out,\nor I'll burn this shit down!
+ R: выводите его,\nили я сожгу это дерьмо дотла!
+78 r1601#6
+ E: Get fuckin' Murase out here or I'll\nburn this goddamn building down!
+ R: тащите сюда грёбаного мурасэ, или я\nспалю это чёртово здание дотла!
+79 r1602#4
+ E: Oh yeah!? Go on, I dare you!\nJust stay right there, punk!
+ R: да неужели!? давай, я жду!\nтолько стой прямо там, сопляк!
+80 r1602#6
+ E: Oh, just fuckin' try it!\nYou stay right there, punk!
+ R: да ты только попробуй, блядь!\nстой прямо там, сопляк!
+81 r1603
+ E: Go, Tak!\nThis is your chance!
+ R: иди, так!\nэто твой шанс!
+82 r1604#4
+ E: On it. Don't die, okay?
+ R: понял. не умирай, ладно?
+83 r1604#6
+ E: Right.\nDon't die on me, Kaito-san.
+ R: так точно.\nне умирай там, кайто-сан.
+84 r1605#4
+ E: You really stuck around?\nYou shoulda bailed when you had the chance!
+ R: ты и правда остался?\nтебе надо было сваливать, пока была возможность!
+85 r1605#6
+ E: You got some serious guts stickin' around!\nI thought you'd be halfway 'cross town by now!
+ R: у тебя яйца стальные, раз ты ещё здесь!\nя думал, ты уже на другом конце города!
+86 r1606#4
+ E: You're pretty fucked now... Dumbass!
+ R: тебе конец... придурок!
+87 r1606#6
+ E: Get ready to die, fuckhead!
+ R: готовься сдохнуть, ублюдок!
+88 r1607#4
+ E: Who the fuck are you!?\nI said I wanted Murase!
+ R: ты кто такой, блядь!?\nя же сказал, мне нужен мурасэ!
+89 r1607#6
+ E: Who the hell are you?\nI thought I said I want Murase.
+ R: ты кто такой, блядь!?\nмне нужен мурасэ, я же сказал.
+90 r1608#4
+ E: You fuckin' scrubs ain't worth\nmy time. Get Murase!
+ R: вы, сраные лохи, не стоите\nмоего времени. позовите мурасэ!
+91 r1608#6
+ E: I'm not here for the scrubs!\nBring that asshole out!
+ R: я здесь не ради шестёрок!\nтащите сюда этого мудака!
+92 r1609
+ E: Hey, the hell's going on!?
+ R: эй, какого чёрта здесь творится!?
+93 r1610
+ E: Bastards're attacking us!
+ R: на нас нападают!
+94 r1611
+ E: Someone grab a gun!
+ R: кто-нибудь, хватайте пушку!
+95 r1612
+ E: Is it the Tojo!?
+ R: это тодзё!?
+96 r1613
+ E: What's he take us for,\ncoming here alone!?
+ R: за кого он нас принимает,\nявляясь сюда в одиночку!?
+97 r1615
+ E: Dammit, this guy's got balls!
+ R: чёрт, а у этого парня есть \n яйца!
+98 r1616
+ E: (It's locked, but I should be able to open it with\na simple thumb turn bypass.)
+ R: (дверь заперта, но я смогу открыть её\nпростым обходом засова.)
+99 r1618
+ E: Who the hell're you?
+ R: ты кто такой?
+100 r1619
+ E: You're not getting outta here alive!
+ R: тебе отсюда живым не выбраться!
+101 r1620
+ E: You! Where's the girl you took?
+ R: ты! где девушка, которую вы похитили?
+102 r1621#4
+ E: I don't know nothing, honest!\nI'm new here. They don't tell me shit!
+ R: я ничего не знаю, честно!\nя здесь новенький. мне ни хрена не говорят!
+103 r1621#6
+ E: I-I dunno! I'm new here.\nThey don't tell me shit!
+ R: я-я не знаю! я здесь новенький.\nмне ни хрена не говорят!
+104 r1622
+ E: Huh? Then you're useless to me.
+ R: а? тогда от тебя нет толку.
+105 r1623#4
+ E: ...No way to go but up.
+ R: ...остаётся только идти наверх.
+106 r1623#6
+ E: ...In that case, no way to go but up.
+ R: ...в таком случае, остаётся только идти \n наверх.
+107 r1624
+ E: Die!
+ R: сдохни!
+108 r1625
+ E: You're done for, bitch!
+ R: тебе конец, сучка!
+109 r1626
+ E: (She might be on this floor...)
+ R: (возможно, она на этом этаже...)
+110 r1627#4
+ E: Oh shit!
+ R: вот дерьмо!
+111 r1627#6
+ E: Dammit!
+ R: чёрт!

@@ -1,0 +1,283 @@
+## speech_list_judge_main_c03
+1 r233#4
+ E: So. To avoid getting seen by the security camera,\nthe thief snuck in behind a guy coming in.
+ R: итак. чтобы не попасться на камеру наблюдения,\nвор проскользнул внутрь за одним из входящих.
+2 r233#6
+ E: Now, the robbery. To avoid the cameras,\nthe thief snuck in behind a Matsugane guy coming in.
+ R: итак, ограбление. чтобы не попасться на камеру,\nвор проскользнул внутрь за одним из людей мацугане.
+3 r234#4
+ E: Once they were in the camera's blind spot,\nhe pistol-whipped the guy and knocked him out cold.
+ R: как только они оказались в мертвой зоне камеры,\nон ударил парня пистолетом и вырубил его.
+4 r234#6
+ E: Then, once they were in the camera's blind spot,\nhe pistol-whipped the guy and knocked him out cold.
+ R: как только они оказались в мертвой зоне камеры,\nон оглушил парня рукояткой пистолета и вырубил его.
+5 r235
+ E: At the time, Kaito was the only one\nwatching over the office.
+ R: в то время кайто был единственным,\nкто следил за офисом.
+6 r236#4
+ E: That's why the thief went in at 3 PM.\nBarely any guards to deal with.
+ R: вот почему вор вошел в 3 часа дня.\nпочти никакой охраны.
+7 r236#6
+ E: That's why the thief went in at 3 PM,\nwhen there were barely any guards to deal with.
+ R: вот почему вор вошел в 3 часа дня,\nкогда охраны почти не было.
+8 r237#4
+ E: All he had to do was point his gun\nat Kaito and get him to open the safe.
+ R: все, что ему нужно было сделать, это направить пистолет\nна кайто и заставить его открыть сейф.
+9 r237#6
+ E: And so, he pointed his gun at Kaito...\nand made him open the safe.
+ R: и вот, он направил пистолет на кайто...\nи заставил его открыть сейф.
+10 r238
+ E: But there was only one thief.\nWhy didn't Kaito-san fight back?
+ R: но вор был один.\nпочему кайто-сан не сопротивлялся?
+11 r239#4
+ E: What would you do if a guy pointed a gun at your head,\nthen shot the ceiling to prove his point?
+ R: что бы ты сделал, если бы тебе в голову уперли пистолет,\nа потом выстрелили в потолок, чтобы доказать свою точку зрения?
+12 r239#6
+ E: What would you do if a guy had you at gunpoint,\nthen took a shot at the ceiling?
+ R: что бы ты сделал, если бы тебе в голову уперли пистолет,\nа потом выстрелили в потолок, чтобы показать серьезность намерений?
+13 r240#4
+ E: Even a guy like him would freeze up under that kind\nof pressure. You really gonna chance playing hero?
+ R: даже такой парень, как он, оцепенеет под таким\nдавлением. ты действительно хочешь рискнуть и изобразить героя?
+14 r240#6
+ E: Doesn't matter who you are.\nAnyone would freeze up under that kinda pressure.
+ R: неважно, кто ты.\nлюбой бы оцепенел под таким давлением.
+15 r241#4
+ E: Once the safe was open, the thief smacked Kaito, too.\nKnocked him out just like the last guy.
+ R: как только сейф был открыт, вор ударил и кайто.\nвырубил его, как и предыдущего парня.
+16 r241#6
+ E: Then, once the safe was open,\nthe thief knocked Kaito out cold.
+ R: как только сейф был открыт,\nвор вырубил кайто.
+17 r242#4
+ E: And that's how the story ends.
+ R: и на этом история заканчивается.
+18 r242#6
+ E: And that about sums it up.
+ R: вот и вся история.
+19 r243
+ E: <color=ｍonologue>(So he broke in specifically when nobody was around.\nBallsy, raiding a yakuza office with just a pistol.)</color> 
+ R: <color=ｍonologue>(значит, он вломился именно тогда, когда никого не было.\nсмело, грабить офис якудза с одним лишь пистолетом.)</color>
+20 r244#4
+ E: Sounds a little too well thought-out.
+ R: звучит слишком продуманно.
+21 r244#6
+ E: A lot of planning went into this.\nMight even be a little too planned out.
+ R: в это было вложено много планирования.\nможет быть, даже слишком много.
+22 r245#4
+ E: This guy was a pro.\nAnd consider this.
+ R: этот парень был профи.\nи учти вот что.
+23 r245#6
+ E: Yeah. Not only was this guy a pro...
+ R: да. мало того, что этот парень \n был профи...
+24 r246
+ E: If he didn't know when the office would be empty,\nhe'd never have been able to pull it off.
+ R: если бы он не знал, когда офис будет пуст,\nон бы никогда не смог провернуть это.
+25 r247#4
+ E: Clearly he had a contact on the inside.
+ R: очевидно, у него был информатор внутри.
+26 r247#6
+ E: Way I see it, this guy must have had\na contact on the inside.
+ R: на мой взгляд, у этого парня должен был быть\nинформатор внутри.
+27 r248#4
+ E: Maybe, but still...
+ R: возможно, но все же...
+28 r248#6
+ E: I see your point, but...
+ R: я понимаю твою точку зрения, но...
+29 r249#4
+ E: I don't understand why Kaito-san reacted like that.\nNormally he'd have killed the guy or died trying.
+ R: я не понимаю, почему кайто-сан так отреагировал.\nобычно он бы убил этого парня или умер, пытаясь.
+30 r249#6
+ E: I don't get why Kaito-san reacted like that.\nNormally he'd put up way more of a fight.
+ R: я не понимаю, почему кайто-сан так отреагировал.\nобычно он бы оказал гораздо большее сопротивление.
+31 r250
+ E4: Heh, thought you'd say that.
+ E6: Heh. Thought you'd say that.
+ R: хех, так и думал, что ты \n это скажешь.
+32 r251
+ E: Hm?
+ R: хм?
+33 r252#4
+ E: That was all just a warm-up.\nThis next bit is what's worth the 100 grand.
+ R: это была всего лишь разминка.\nследующая часть стоит тех самых 100 штук.
+34 r252#6
+ E: See, everything I just told you was the leadup.\nThis next bit is what's worth the 100 grand.
+ R: видишь ли, все, что я тебе только что рассказал, было прелюдией.\nследующая часть стоит тех самых 100 штук.
+35 r253#4
+ E: Hm?
+ R: хм?
+36 r254
+ E4: So. I said Kaito was alone\nin the office, right?
+ E6: I said Kaito was alone\nin the office, right?
+ R: итак. я сказал, что кайто был один\nв офисе, верно?
+37 r255#4
+ E: Well... Turns out someone\nelse was there, too.
+ R: ну... оказывается, кто-то\nеще там был.
+38 r255#6
+ E: The truth is, there was someone else\nthere with him.
+ R: правда в том, что там был еще кто-то\nвместе с ним.
+39 r256
+ E: Huh?
+ R: а?
+40 r257
+ E: Higashi.
+ R: хигаши.
+41 r258#4
+ E: He saw the whole thing go down, but Kaito's\nthe guy who took the proverbial bullet.
+ R: он видел все своими глазами, но кайто\nпринял на себя удар, так сказать.
+42 r258#6
+ E: He was right at the scene of the crime,\nand he saw the whole thing go down.
+ R: он был прямо на месте преступления,\nи видел все своими глазами.
+43 r259#4
+ E: Kaito never did tell anyone else that Higashi\nfroze like a deer in the headlights.
+ R: кайто никому не рассказал, что хигаси\nзастыл как олень в свете фар.
+44 r259#6
+ E: You can figure out the rest.\nKaito never told anyone about Higashi.
+ R: ты и сам можешь догадаться.\nкайто никому не рассказывал о хигаси.
+45 r260#4
+ E: Instead, he took the fall for the missing\n100 mil and got himself tossed out of the family.
+ R: вместо этого он взял вину за пропавшие\n100 миллионов на себя и был изгнан из семьи.
+46 r260#6
+ E: He just took the fall for the missing 100 mil,\nand got himself kicked out.
+ R: он просто взял вину за пропавшие 100 миллионов на себя\nи был вышвырнут.
+47 r261#4
+ E: Tch, why am I not surprised? That sounds\nexactly like what Kaito-san would do.
+ R: тц, почему я не удивлен? это очень похоже\nна то, что сделал бы кайто-сан.
+48 r261#6
+ E: Everything makes more sense now... And yeah.\nThat sounds like Kaito-san.
+ R: теперь все стало понятнее... и да.\nэто похоже на кайто-сана.
+49 r262#4
+ E: Right?
+ R: правда?
+50 r262#6
+ E: Don't it?
+ R: не так ли?
+51 r263#4
+ E: But what happened next? How did Higashi\nget the money back? It couldn't have been easy.
+ R: но что случилось потом? как хигаси\nвернул деньги? это не могло быть легко.
+52 r263#6
+ E: But what happened next? Higashi got that 100 million\nback somehow. What did he do?
+ R: но что случилось потом? хигаси каким-то образом вернул\nэти 100 миллионов. что он сделал?
+53 r264
+ E4: He chased the thief down\nand took it back.
+ E6: He chased the thief down,\nand <font_kind=yakuza_italic>took</font_kind> it back.
+ R: он выследил вора\nи забрал деньги обратно.
+54 r265#4
+ E: Thought that'd get Kaito back into\nthe fold. Which it obviously didn't.
+ R: думал, что это поможет кайто вернуться\nв семью. что, очевидно, не произошло.
+55 r265#6
+ E: Thought that'd get Kaito back into the fold,\nthough it obviously didn't.
+ R: думал, что это поможет кайто вернуться в семью,\nхотя, очевидно, не помогло.
+56 r266#4
+ E: Thing is, he needed access to\nthe police database to search for faces.
+ R: дело в том, что ему нужен был доступ к\nполицейской базе данных для поиска лиц.
+57 r266#6
+ E: Anyway, he wanted to use the police database\nto search for the guy's face.
+ R: в общем, он хотел использовать полицейскую базу данных\nдля поиска лица этого парня.
+58 r267
+ E: <color=ｍonologue>(The police database? That means...)</color> 
+ R: <color=ｍonologue>(полицейская база данных? это значит...)</color>
+59 r268#4
+ E: I see it now. That's why\nyou know what you do, huh?
+ R: теперь я понимаю. вот почему\nты знаешь то, что знаешь, да?
+60 r268#6
+ E: I get it. So... that's when Higashi\nwent to you.
+ R: я понял. так вот... тогда хигаси\nобратился к тебе.
+61 r269#4
+ E: You think so?
+ R: ты так думаешь?
+62 r269#6
+ E: What makes you so sure?
+ R: почему ты так уверен?
+63 r270
+ E: That's the only way you'd know about this case.\nThey never filed a police report, after all.
+ R: это единственный способ, которым ты мог узнать об этом деле.\nв конце концов, они не подавали заявление в полицию.
+64 r271#4
+ E: Haha, ding ding ding.
+ R: ха-ха, динь-динь-динь.
+65 r271#6
+ E: Pretty sharp.
+ R: довольно сообразительно.
+66 r272#4
+ E: Long story short, Higashi used\nthe database and found his man.
+ R: короче говоря, хигаси использовал\nбазу данных и нашел своего человека.
+67 r272#6
+ E: Well, Higashi used the database\nand found his man.
+ R: в общем, хигаси использовал базу данных\nи нашел своего человека.
+68 r273
+ E: A homeless guy living on the streets of Kamurocho.\nKnown around town as Red Nose.
+ R: бездомный, живущий на улицах камурочо.\nизвестный в городе как красный нос.
+69 r274#4
+ E: Here, just sent you a pic. That's what he looked\nlike before his life went to shit.
+ R: вот, только сейчас отправил тебе фотку. так он выглядел\nдо того, как его жизнь пошла под откос.
+70 r274#6
+ E: Here, just sent you a photo. That's him\nbefore he was homeless, at least.
+ R: вот, только сейчас отправил тебе фото. это он,\nпо крайней мере, до того, как стал бездомным.
+71 r275
+ E: <color=ｍonologue>(...This is Red Nose?)</color> 
+ R: <color=ｍonologue>(...это красный нос?)</color>
+72 r276#4
+ E: I don't think his nose is all that red.
+ R: не думаю, что его нос такой \n уж красный.
+73 r276#6
+ E: Huh. Is his nose really that red?
+ R: хм. его нос действительно такой красный?
+74 r277#4
+ E: Not my name, don't ask me.
+ R: это не мое имя, не спрашивай \n меня.
+75 r277#6
+ E: Not my nickname, don't ask me.
+ R: это не моя кличка, не спрашивай \n меня.
+76 r278#4 [кальк]
+ E: Anyway, I think you know what came next.
+ R: в общем, думаю, ты знаешь, что \n было дальше.
+77 r278#6 [кальк]
+ E: Well, anyway...\nI think you know what came next.
+ R: ну, в общем...\nдумаю, ты знаешь, что было дальше.
+78 r279
+ E: He tracked Red Nose down and took the money back.\nBut Kaito-san's still out in the cold.
+ R: он выследил красного носа и забрал деньги.\nно кайто-сан все еще в опале.
+79 r280#4
+ E: Ain't that funny? Meanwhile Higashi's shooting up\nthe ranks. Guess he got on Hamura's good side.
+ R: забавно, правда? а тем временем хигаси поднимается\nпо служебной лестнице. похоже, он понравился хамуре.
+80 r280#6
+ E: Higashi's climbed the ranks in the meantime, though.\nAll that work got him on the captain's good side.
+ R: хигаси тем временем поднялся по служебной лестнице.\nвся эта работа помогла ему завоевать расположение капитана.
+81 r281#4
+ E: And Red Nose?
+ R: а красный нос?
+82 r281#6
+ E: And Red Nose? Where'd he go?
+ R: а красный нос? куда он делся?
+83 r282#4
+ E: Haven't heard a peep about him.\nAnd I'm keen to keep it that way.
+ R: ничего о нем не слышал.\nи я очень хочу, чтобы так и оставалось.
+84 r282#6
+ E: Higashi never talked much about him.\nI wasn't too keen on asking, either.
+ R: хигаси никогда особо о нем не говорил.\nи я не очень хотел спрашивать.
+85 r283#4
+ E: Higashi didn't... kill him, did he?
+ R: хигаси не... убил его, не так \n ли?
+86 r283#6
+ E: You don't think Higashi... killed him, do you?
+ R: ты не думаешь, что хигаси... убил \n его, не так ли?
+87 r284
+ E: Beats me.
+ R: понятия не имею.
+88 r285#4
+ E: Well? How was it?\nWorth the hundred Gs?
+ R: ну? как оно?\nстоило своих сто тысяч йен?
+89 r285#6
+ E: So how was it?\nWorth the hundred Gs?
+ R: ну, как оно?\nстоило своих сто тысяч йен?
+90 r286#4
+ E: A year ago, Higashi must have turned the city\nupside down looking for Red Nose...
+ R: год назад хигаси, должно быть, перевернул весь город\nвверх дном в поисках красного носа...
+91 r286#6
+ E: Back then... Higashi must have scoured the city to\ntrack down Red Nose. Probably asked the homeless.
+ R: тогда... хигаси, должно быть, обыскал весь город, чтобы\nнайти красного носа. наверное, спрашивал у бездомных.
+92 r287#4
+ E: If a guy like him could\npull that off, so can I.
+ R: если такой парень, как он, смог\nс этим справиться, то и я смогу.
+93 r287#6
+ E: ...If he can do it, so can I.\nRed Nose, huh...?
+ R: ...если он смог это сделать, то и я смогу.\nкрасный нос, да...?

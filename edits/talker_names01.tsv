@@ -1,0 +1,482 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+имя говорящего	en/talk_talker.bin	テスト:talk_talker	Test	Test	тест	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	テスト:change_talk_talker_1	Switch Test	Switch Test	тест переключения	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	八神:talk_talker	Yagami	Yagami	ягами	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ガラの悪い男:talk_talker	Rude Dude	Rude Dude	грубый парень	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_男性客:talk_talker	Male Customer	Male Customer	посетитель	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_女性客:talk_talker	Female Customer	Female Customer	посетительница	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_女:talk_talker	Woman	Woman	женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	player:talk_talker	Player	Player	игрок	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_葉山:talk_talker	Hayama	Hayama	хаяма	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_志島:talk_talker	Shijima	Shijima	шиджима	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_マスコミ:talk_talker	Mass Media	Mass Media	пресса	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ファン:talk_talker	Fan	Fan	фанат	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_星野:talk_talker	Hoshino	Hoshino	хосино	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_さおり:talk_talker	Saori	Saori	саори	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_源田:talk_talker	Genda	Genda	генда	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_雨宮:talk_talker	Amamiya	Amamiya	амамия	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_いい年のチンピラ:talk_talker	Grown-ass Thug	Grown-ass Thug	взрослый бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_寺原:talk_talker	Terahara	Terahara	тэрахара	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_極道風の男:talk_talker	Yakuza-esque Man	Yakuza-esque Man	похожий на якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若い女性客:talk_talker	Young Female Customer	Young Female Customer	молодая посетительница	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若い男性客:talk_talker	Young Male Customer	Young Male Customer	молодой посетитель	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ワン:talk_talker	Wang	Wang	ван	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_黒服の男:talk_talker	Man in Black	Man in Black	человек в чёрном	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_禿頭の男:talk_talker	Undercut Mafioso	Undercut Mafioso	бритоголовый мафиози	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ツァンシィ:talk_talker	Zhuang Shi	Zhuang Shi	чжуан ши	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_店長:talk_talker	Manager	Manager	управляющий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_牧原:talk_talker	Makihara	Makihara	макихара	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_むろた:talk_talker	Azuma	Azuma	адзума	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_イケイケなチンピラ:talk_talker	Exuberant Thug	Exuberant Thug	развязный бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_セクシー美女:talk_talker	Gorgeous Girl	Gorgeous Girl	красавица	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_タクシー運転手:talk_talker	Taxi Driver	Taxi Driver	таксист	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ぷりん:talk_talker	Pudding	Pudding	пудинг	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_解放された男:talk_talker	Released Man	Released Man	освобождённый	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_海藤:talk_talker	Kaito	Kaito	кайто	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_強引なチンピラ:talk_talker	Pushy Punk	Pushy Punk	нахальный хулиган	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_助けを求める声:talk_talker	Cry for Help	Cry for Help	крик о помощи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_田口紀子:talk_talker	Noriko Taguchi	Noriko Taguchi	норико тагучи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_陽気なチンピラ:talk_talker	Peppy Punk	Peppy Punk	весёлый хулиган	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_テンダーマスター:talk_talker	Jo Masuda	Jo Masuda	дзё масуда	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_徳永:talk_talker	Tokunaga	Tokunaga	токунага	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小学生男子:talk_talker	Elementary Student	Elementary Student	школьник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_巨漢のヤクザ:talk_talker	Large Yakuza	Large Yakuza	здоровяк-якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_さな:talk_talker	Sana	Sana	сана	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_西東:talk_talker	Saito	Saito	сайто	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ガラ悪部下１:talk_talker	Uncivil Underling	Uncivil Underling	грубый подручный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ガラ悪部下２:talk_talker	Meddling Minion	Meddling Minion	назойливый подручный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ガラ悪部下３:talk_talker	Foul-mannered Flunky	Foul-mannered Flunky	невоспитанный подручный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ガラ悪部下４:talk_talker	Loutish Lackey	Loutish Lackey	неотёсанный подручный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_太田:talk_talker	Ota	Ota	ота	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_綱渡:talk_talker	Tsunawatari	Tsunawatari	цунаватари	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_北村:talk_talker	Kitamura	Kitamura	китамура	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ファン一同:talk_talker	Fans	Fans	фанаты	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＯＬ:talk_talker	Office Lady	Office Lady	служащая	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_達郎:talk_talker	Tatsuro	Tatsuro	тацуро	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_直子:talk_talker	Naoko	Naoko	наоко	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_蒲生:talk_talker	Gamo	Gamo	гамо	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金髪の男:talk_talker	Blonde Man	Blonde Man	блондин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_背の高い男:talk_talker	Tall Man	Tall Man	верзила	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_不良風の少年:talk_talker	Uncouth Youth	Uncouth Youth	невоспитанный юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_熟練刑事:talk_talker	Veteran Detective	Veteran Detective	опытный детектив	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ニュースキャスター:talk_talker	Newscaster	Newscaster	ведущий новостей	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_島津:talk_talker	Shimazu	Shimazu	симадзу	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_由香子:talk_talker	Yukako	Yukako	юкако	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_長谷川:talk_talker	Hasegawa	Hasegawa	хасэгава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_黒髪の女:talk_talker	Black-haired Lady	Black-haired Lady	черноволосая женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_日向:talk_talker	Hyuga	Hyuga	хюга	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_平沼:talk_talker	Hiranuma	Hiranuma	хиранума	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ハンチングの男:talk_talker	Hunting Man	Hunting Man	мужчина в кепке	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_明日香:talk_talker	Asuka	Asuka	асука	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_パンツルックの女性:talk_talker	Lady with Suave Pants	Lady with Suave Pants	женщина в стильных брюках	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_メガネの女性:talk_talker	Woman with Glasses	Woman with Glasses	женщина в очках	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_日暮:talk_talker	Higurashi	Higurashi	хигураси	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_真冬:talk_talker	Mafuyu	Mafuyu	мафую	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_川田:talk_talker	Kawada	Kawada	кавада	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_片桐:talk_talker	Katagiri	Katagiri	катагири	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_司会者:talk_talker	Host	Host	ведущий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_那須川:talk_talker	Nasugawa	Nasugawa	насугава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小柄な男:talk_talker	Small Man	Small Man	коротышка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_冨岡:talk_talker	Tomioka	Tomioka	томиока	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_大畑:talk_talker	Ohata	Ohata	охата	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_歩:talk_talker	Ayumu	Ayumu	аюму	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_強面の男:talk_talker	Tough Guy	Tough Guy	крепкий парень	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小野寺:talk_talker	Onodera	Onodera	онодэра	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金の皿な店員:talk_talker	Gold Plate Employee	Gold Plate Employee	сотрудник «золотой тарелки»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_銀の皿な店員:talk_talker	Silver Plate Employee	Silver Plate Employee	сотрудник «серебряной тарелки»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_銅の皿な店員:talk_talker	Bronze Plate Employee	Bronze Plate Employee	сотрудник «бронзовой тарелки»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_鉄の皿な店員:talk_talker	Steel Plate Employee	Steel Plate Employee	сотрудник «стальной тарелки»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_コンビニ店員:talk_talker	Convenience Store Clerk	Convenience Store Clerk	продавец магазина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_猫缶店員:talk_talker	Cat Food Aficionado	Cat Food Aficionado	любитель кошачьего корма	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_爆弾犯:talk_talker	The Mad Bomber	The Mad Bomber	безумный подрывник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_コンビニ店員_爆弾犯:talk_talker	Convenience Store Clerk	Convenience Store Clerk	продавец магазина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_迷子の少年:talk_talker	Lost Boy	Lost Boy	потеряшка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_迷子の少年の母:talk_talker	Lost Boy's Mother	Lost Boy's Mother	мать мальчика	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_サラリーマン風の通行人:talk_talker	Commuting Businessman	Commuting Businessman	служащий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_学生風の通行人:talk_talker	Strolling Student	Strolling Student	студент	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホスト風の通行人:talk_talker	Meandering Host	Meandering Host	хост	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ツクモ:talk_talker	Tsukumo	Tsukumo	цукумо	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_目黒:talk_talker	Meguro	Meguro	мегуро	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_キャッチの若者:talk_talker	Young Barker	Young Barker	молодой зазывала	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ぼったくりバーの男:talk_talker	Man from the Rip-off Bar	Man from the Rip-off Bar	мужчина из бара-мошенника	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_黒服のチンピラ:talk_talker	Black-suited Hooligan	Black-suited Hooligan	хулиган в чёрном	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_白服のチンピラ:talk_talker	White-suited Hooligan	White-suited Hooligan	хулиган в белом	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_魚住:talk_talker	Uozumi	Uozumi	уодзуми	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_マミ:talk_talker	Mami	Mami	мами	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_アリス:talk_talker	Alice	Alice	алиса	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若女将:talk_talker	Young Woman	Young Woman	молодая женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_三木:talk_talker	Miki	Miki	мики	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_法橋:talk_talker	Hohashi	Hohashi	хохаси	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_給仕係:talk_talker	Server	Server	официант	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_陽介:talk_talker	Yosuke	Yosuke	йоске	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_月乃:talk_talker	Tsukino	Tsukino	цукино	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小野上:talk_talker	Panty Professor	Panty Professor	профессор в трусиках	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ルマルシェ店員:talk_talker	Le Marche Employee	Le Marche Employee	сотрудник «ле марше»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_警察:talk_talker	Police	Police	полиция	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_諸星:talk_talker	Moroboshi	Moroboshi	моробоси	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス近藤:talk_talker	Homeless Kondo	Homeless Kondo	бездомный кондо	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス浜中:talk_talker	Homeless Hamanaka	Homeless Hamanaka	бездомный хаманака	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス村尾:talk_talker	Homeless Murao	Homeless Murao	бездомный мурао	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス寺岡:talk_talker	Homeless Teraoka	Homeless Teraoka	бездомный тэраока	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス福原:talk_talker	Homeless Fukuhara	Homeless Fukuhara	бездомный фукухара	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_マッチョな男:talk_talker	Muscular Man	Muscular Man	мускулистый мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_松崎:talk_talker	Matsuzaki	Matsuzaki	мацудзаки	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_シュウ:talk_talker	Xiu	Xiu	сю	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_食い逃げ犯:talk_talker	Dine-and-Dasher	Dine-and-Dasher	сбежавший без оплаты	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_竹蜜店長:talk_talker	Takemitsu Owner	Takemitsu Owner	хозяин «такэмицу»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_みかじめ兄貴分:talk_talker	Shakedown Superior	Shakedown Superior	главарь вымогателей	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_みかじめ弟分:talk_talker	Shakedown Subordinate	Shakedown Subordinate	подручный вымогателя	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ノリカ:talk_talker	Norika	Norika	норика	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ノリカの父:talk_talker	Norika's Dad	Norika's Dad	отец норики	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ノリカの母:talk_talker	Norika's Mom	Norika's Mom	мать норики	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若いチンピラ01:talk_talker	Young Thug	Young Thug	молодой бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若いチンピラ02:talk_talker	Juvenile Delinquent	Juvenile Delinquent	малолетний хулиган	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若いチンピラ03:talk_talker	Fledgling Hoodlum	Fledgling Hoodlum	начинающий бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_九州一番星店長:talk_talker	Kyushu No. 1 Star Owner	Kyushu No. 1 Star Owner	хозяин «звезды кюсю № 1»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_グルメ気取りの大学生:talk_talker	Self-professed Foodie	Self-professed Foodie	самозваный гурман	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小洒落た大学生:talk_talker	Fancypants Freshman	Fancypants Freshman	щеголеватый новичок	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_則本:talk_talker	Norimoto	Norimoto	норимото	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_美晴:talk_talker	Miharu	Miharu	михару	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_キム:talk_talker	Kim	Kim	ким	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_韓来店長:talk_talker	Kanrai Owner	Kanrai Owner	хозяин «канрая»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_赤川:talk_talker	Akagawa	Akagawa	акагава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_くたびれた中年:talk_talker	Weary Middle-aged Man	Weary Middle-aged Man	усталый мужчина средних лет	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金髪の若者:talk_talker	Young Blonde Guy	Young Blonde Guy	молодой блондин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_長髪の若者:talk_talker	Long-haired Loafer	Long-haired Loafer	длинноволосый бездельник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_気さくなキャッチ:talk_talker	Outgoing Barker	Outgoing Barker	общительный зазывала	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_背の低いホームレス:talk_talker	Diminutive Vagabond	Diminutive Vagabond	невысокий бродяга	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_川崎:talk_talker	Kawasaki	Kawasaki	кавасаки	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_タクシー強盗:talk_talker	Taxi Robber	Taxi Robber	грабитель такси	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_トム:talk_talker	Judge Creep 'n Peep	Judge Creep 'n Peep	судья-подглядыш	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_畑野:talk_talker	Hatano	Hatano	хатано	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_吉田支配人:talk_talker	Yoshida Owner	Yoshida Owner	хозяин «ёсида»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_外国人旅行客:talk_talker	Tourist from Overseas	Tourist from Overseas	иностранный турист	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_バンタムマスター:talk_talker	Bantam Owner	Bantam Owner	хозяин «бантама»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若い男性:talk_talker	Young Man	Young Man	молодой мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若い女性:talk_talker	Young Women	Young Women	молодые женщины	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ハットン:talk_talker	Hutton	Hutton	хаттон	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_古谷:talk_talker	Furuya	Furuya	фуруя	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_猪瀬:talk_talker	Inose	Inose	иносэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_稲光:talk_talker	Shun	Shun	сюн	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_めぐみ:talk_talker	Megumi	Megumi	мэгуми	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_丘:talk_talker	Oka	Oka	ока	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_武文:talk_talker	Takefumi	Takefumi	такэфуми	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_マリ姉の友達:talk_talker	Mari's Friend	Mari's Friend	подруга мари	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_サラリーマン風の男:talk_talker	Businessman	Businessman	бизнесмен	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_マリ姉:talk_talker	Mari	Mari	мари	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_本山:talk_talker	Ass Catchem	Ass Catchem	ловец задниц	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_月乃の声:talk_talker	Voice of Tsukino	Voice of Tsukino	голос цукино	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_女の悲鳴:talk_talker	Female Scream	Female Scream	женский крик	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_変態:talk_talker	Pervert	Pervert	извращенец	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_Ｇ．Ｉ:talk_talker	G.I.	G.I.	гигант	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_石川:talk_talker	Ishikawa	Ishikawa	исикава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_クロウ:talk_talker	Crow	Crow	ворон	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_のろま警官:talk_talker	Dopey Cop	Dopey Cop	коп-растяпа	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_窃盗団のファン:talk_talker	Burglary Ring Supporter	Burglary Ring Supporter	сторонник банды грабителей	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ノウメン:talk_talker	Man in Noh Mask	Man in Noh Mask	человек в маске но	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_フォックス:talk_talker	Fox	Fox	лис	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_マスケラ:talk_talker	Mascara	Mascara	тушь	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_緋山:talk_talker	Hiyama	Hiyama	хияма	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_真面目な警官:talk_talker	Serious Cop	Serious Cop	строгий коп	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ドウェイン:talk_talker	Dwayne	Dwayne	дуэйн	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_清四郎:talk_talker	Kiyoshiro	Kiyoshiro	киёсиро	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_えびす屋店長・福津:talk_talker	Fukutsu	Fukutsu	фукуцу	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_相良:talk_talker	Sagara	Sagara	сагара	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_志津絵:talk_talker	Shizue	Shizue	сидзуэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_南:talk_talker	Minami	Minami	минами	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_平澤:talk_talker	Hirasawa	Hirasawa	хирасава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_幸次郎:talk_talker	Kojiro	Kojiro	кодзиро	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_桐子:talk_talker	Kiriko	Kiriko	кирико	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_文江:talk_talker	Fumie	Fumie	фумиэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_出口:talk_talker	Deguchi	Deguchi	дегучи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_セイヤ:talk_talker	Seiya	Seiya	сэйя	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_パンチパーマの男:talk_talker	Blond-haired Yakuza	Blond-haired Yakuza	светловолосый якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_西村:talk_talker	Nishimura	Nishimura	нисимура	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小野ミチオ:talk_talker	Ono Michio	Ono Michio	оно мичио	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_広中:talk_talker	Hironaka	Hironaka	хиронака	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_稲峰:talk_talker	Inamine	Inamine	инаминэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金田:talk_talker	Kaneda	Kaneda	канэда	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_大浦:talk_talker	Daisuke	Daisuke	дайсукэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_熊倉:talk_talker	Kumakura	Kumakura	кумакура	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_子供:talk_talker	Child	Child	ребёнок	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_男子高校生:talk_talker	Highschooler	Highschooler	старшеклассник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_赤牛丸店員:talk_talker	Akaushimaru Employee	Akaushimaru Employee	сотрудник «акаусимару»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_赤牛丸店員:change_talk_talker_1	Nasugawa	Nasugawa	насугава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫茶アルプス店員:talk_talker	Café Alps Employee	Café Alps Employee	сотрудник кафе «альпы»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_亜天使店員:talk_talker	Mama	Mama	хозяйка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_バンタム店員:talk_talker	Bantam Staff	Bantam Staff	сотрудник «бантама»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ドン・キホーテ店員:talk_talker	Don Quijote Clerk	Don Quijote Clerk	продавец «дон кихот»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_えびすや店員:talk_talker	Ebisu Pawn Employee	Ebisu Pawn Employee	сотрудник ломбарда «эбису»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_えびすや店員:change_talk_talker_1	Fukutsu	Fukutsu	фукуцу	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_富士そば店員:talk_talker	Fuji Soba Employee	Fuji Soba Employee	сотрудник «фудзи соба»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_銀だこハイボール酒場店員:talk_talker	Gindaco Highball Tavern Employee	Gindaco Highball Tavern Employee	сотрудник «гиндако»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_韓来店員:talk_talker	Kanrai Employee	Kanrai Employee	сотрудник «канрая»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_韓来店員:change_talk_talker_1	Matsuzaki	Matsuzaki	мацудзаки	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_九州一番星店員:talk_talker	Kyushu No. 1 Star Owner	Kyushu No. 1 Star Owner	хозяин «звезды кюсю № 1»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_いきなり！ステーキ店員:talk_talker	Ikinari Steak Employee	Ikinari Steak Employee	сотрудник «икинари стейк»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ店員:talk_talker	Poppo Employee	Poppo Employee	сотрудник «поппо»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ店員:change_talk_talker_1	Alice	Alice	алиса	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_リンガーハット店員:talk_talker	Ringer Hut Staff	Ringer Hut Staff	сотрудник «рингер хат»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_シェラック店員:talk_talker	Shellac Employee	Shellac Employee	сотрудник «шеллака»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_スマイルバーガー店員:talk_talker	Smile Burger Employee	Smile Burger Employee	сотрудник «смайл бургера»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_寿司吟店員:talk_talker	Sushi Gin Owner	Sushi Gin Owner	хозяин «суши гин»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_すしざんまい店員:talk_talker	Sushi Zanmai Employee	Sushi Zanmai Employee	сотрудник «суши дзанмай»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ヴェッテキッチン店員:talk_talker	Wette Kitchen Employee	Wette Kitchen Employee	сотрудник «ветте китчен»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ヴェッテキッチン店員:change_talk_talker_1	Furuya	Furuya	фуруя	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ワイルドジャクソン店員:talk_talker	Wild Jackson Employee	Wild Jackson Employee	сотрудник «вайлд джексон»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_養老乃瀧店員:talk_talker	Yoronotaki Staff	Yoronotaki Staff	сотрудник «ёронотаки»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_早乙女誠也:talk_talker	Seiya Saotome	Seiya Saotome	сэйя саотоме	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ル・マルシェ店員:talk_talker	Le Marche Employee	Le Marche Employee	сотрудник «ле марше»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ル・マルシェ店員:change_talk_talker_1	Terahara	Terahara	тэрахара	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_田代:talk_talker	Tashiro	Tashiro	таширо	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_スーツ姿のヤクザ:talk_talker	Dapper Yakuza	Dapper Yakuza	щеголеватый якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_エメラルド・ヒルズの黒服:talk_talker	Emerald Hills Employee	Emerald Hills Employee	сотрудник «эмеральд хиллс»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_猫宮:talk_talker	Nekomiya	Nekomiya	нэкомия	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_猫好きＯＬ:talk_talker	Cat-loving Lady	Cat-loving Lady	любительница кошек	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_飯田:talk_talker	Ida	Ida	ида	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小湊:talk_talker	Kominato	Kominato	коминато	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_いい尻の女:talk_talker	Voluptuous Woman	Voluptuous Woman	пышнотелая женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_蒼太:talk_talker	Sota	Sota	сота	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_王将店員:talk_talker	King Employee	King Employee	сотрудник «кинга»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_謎の人物:talk_talker	Mysterious Man	Mysterious Man	загадочный мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_M SIDE CAFE店員:talk_talker	M Side Cafe Employee	M Side Cafe Employee	сотрудник кафе «эм сайд»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_M SIDE CAFE店員:change_talk_talker_1	Mami	Mami	мами	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_QUADRA店員:talk_talker	Quadra Garden Employee	Quadra Garden Employee	сотрудник «квадра гарден»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_QUADRA店員:change_talk_talker_1	Kaede	Kaede	каэдэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_玲:talk_talker	Rei	Rei	рей	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_清掃員の青年:talk_talker	Young Janitor	Young Janitor	молодой уборщик	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_伊勢谷:talk_talker	Iseya	Iseya	исэя	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_七海:talk_talker	Nanami	Nanami	нанами	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_竹田:talk_talker	Takeda	Takeda	такэда	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_竹田の声:talk_talker	Takeda's Voice	Takeda's Voice	голос такэды	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_案内役:talk_talker	Staff	Staff	сотрудник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_交換役:talk_talker	Exchanger	Exchanger	обменщик	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_カジノ店員:talk_talker	Casino Employee	Casino Employee	сотрудник казино	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_カラオケ店員:talk_talker	Karaoke Employee	Karaoke Employee	сотрудник караоке	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_将棋好きの男:talk_talker	Shogi Lover	Shogi Lover	любитель сёги	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ディーラー:talk_talker	Dealer	Dealer	крупье	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_謎の人物_sida45:talk_talker	Mysterious Man	Mysterious Man	загадочный мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_浅野:talk_talker	Asano	Asano	асано	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若い店員:talk_talker	Young Chef	Young Chef	молодой повар	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_釣り堀受付:talk_talker	Koi Bride Owner	Koi Bride Owner	хозяин «карпа-невесты»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小山田:talk_talker	Oyamada	Oyamada	оямада	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_妙恵子:talk_talker	Taeko	Taeko	таэко	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若原:talk_talker	Wakahara	Wakahara	вакахара	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_シン:talk_talker	Shin	Shin	шин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_謎の男:talk_talker	Unknown Man	Unknown Man	неизвестный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ユースケ:talk_talker	Yusuke	Yusuke	юсукэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_慎太郎:talk_talker	Shintaro	Shintaro	синтаро	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_石村:talk_talker	Ishimura	Ishimura	исимура	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_小柄なヤクザ:talk_talker	Thin Yakuza	Thin Yakuza	худой якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_大柄なヤクザ:talk_talker	Burly Yakuza	Burly Yakuza	крупный якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_足立:talk_talker	Adachi	Adachi	адачи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若い男:talk_talker	Young Man	Young Man	молодой мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_中年の男:talk_talker	Middle-aged Man	Middle-aged Man	мужчина средних лет	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_田中（偽）:talk_talker	Tanaka	Tanaka	танака	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_side17コンビニ店員:talk_talker	Convenience Store Clerk	Convenience Store Clerk	продавец магазина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_田中？:talk_talker	Tanaka?	Tanaka?	танака?	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_稲本:talk_talker	Inamoto	Inamoto	инамото	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_田中（本物）:talk_talker	Tanaka	Tanaka	танака	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_森宮:talk_talker	Morimiya	Morimiya	моримия	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_名も無き棋士:talk_talker	Nameless Shogi Player	Nameless Shogi Player	безымянный игрок в сёги	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ドローンレース受付:talk_talker	Drone Race Receptionist	Drone Race Receptionist	организатор гонок дронов	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_取り巻きA:talk_talker	Trifling Minion	Trifling Minion	мелкий подручный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_取り巻きB:talk_talker	Nugatory Minion	Nugatory Minion	никчёмный подручный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_通行人A:talk_talker	Random Passerby	Random Passerby	случайный прохожий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_通行人B:talk_talker	Extraneous Passerby	Extraneous Passerby	посторонний прохожий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ライアン:talk_talker	Ryan	Ryan	райан	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ロングヘアの女:talk_talker	Long-haired Woman	Long-haired Woman	длинноволосая женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ロンゲのホスト:talk_talker	Blond-haired Host	Blond-haired Host	светловолосый хост	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_臆病そうな青年:talk_talker	Cowardly Youth	Cowardly Youth	трусливый юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怪しい小男:talk_talker	Suspicious Tiny Man	Suspicious Tiny Man	подозрительный коротышка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_葛西:talk_talker	Kasai	Kasai	касай	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_飢える少年:talk_talker	Hungry Boy	Hungry Boy	голодный мальчик	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_京浜同盟のチンピラ:talk_talker	Keihin Gang Thug	Keihin Gang Thug	бандит кейхин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怯えた学生:talk_talker	Scared Student	Scared Student	испуганный студент	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金髪の女:talk_talker	Blonde Woman	Blonde Woman	блондинка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_軽薄そうな若者:talk_talker	Superficial Stripling	Superficial Stripling	самодовольный юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_虎牙:talk_talker	Koga	Koga	кога	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_慌てる男性:talk_talker	Panicking Man	Panicking Man	паникующий мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_阪木葉:talk_talker	Sakakiba	Sakakiba	сакакиба	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_真面目そうな若者:talk_talker	Determined Young Man	Determined Young Man	решительный юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_全員:talk_talker	Everyone	Everyone	все	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_太めのチンピラ:talk_talker	Thick-boned Thug	Thick-boned Thug	коренастый бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_大林:talk_talker	Obayashi	Obayashi	обаяси	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_短髪の男:talk_talker	Short-haired Man	Short-haired Man	короткостриженый мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_地味な大学生:talk_talker	Unassuming Undergrad	Unassuming Undergrad	неприметный студент	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_田名後:talk_talker	Tanago	Tanago	танаго	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怒れるＯＬ:talk_talker	Timid Secretary	Timid Secretary	робкий секретарь	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_派手な女:talk_talker	Ostentatious Woman	Ostentatious Woman	вычурная женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_博識ぶった学生:talk_talker	Snobby Student	Snobby Student	заносчивый студент	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_本田:talk_talker	Honda	Honda	хонда	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_亮:talk_talker	Ryo	Ryo	рё	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_建山:talk_talker	Tateyama	Tateyama	татэяма	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ダンディな中年男性:talk_talker	Suave Gentleman	Suave Gentleman	учтивый господин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_気さくな青年:talk_talker	Easygoing Youngster	Easygoing Youngster	беззаботный юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_陽気なマダム:talk_talker	Mirthful Madam	Mirthful Madam	весёлая дама	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_チンピラ:talk_talker	Thugs	Thugs	бандиты	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_あおい:talk_talker	Aoi	Aoi	аои	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_砂田:talk_talker	Sunada	Sunada	сунада	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_藤永:talk_talker	Fujinaga	Fujinaga	фудзинага	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_気さくな若者:talk_talker	Friendly Young Guy	Friendly Young Guy	дружелюбный юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_一同:talk_talker	All	All	все	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_辰夫:talk_talker	Tatsuo	Tatsuo	тацуо	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_真紀:talk_talker	Maki	Maki	маки	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ツバサ:talk_talker	Tsubasa	Tsubasa	цубаса	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金髪のホスト:talk_talker	Blonde Host	Blonde Host	светловолосый хост	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_見物客:talk_talker	Onlooker	Onlooker	зевака	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_挑戦者:talk_talker	Challenger	Challenger	соперник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ミジョーレ店員:talk_talker	Mijore Employee	Mijore Employee	сотрудник «мижоре»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ミジョーレ店員:change_talk_talker_1	Norimoto	Norimoto	норимото	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ららばい店員:talk_talker	Lullaby Employee	Lullaby Employee	сотрудник «колыбельной»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_近代麻雀店員:talk_talker	Modern Mahjong Employee	Modern Mahjong Employee	сотрудник «современного маджонга»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_麻雀客:talk_talker	Mahjong Customer	Mahjong Customer	посетитель маджонг-клуба	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_楓:talk_talker	Kaede	Kaede	каэдэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_クラブセガ店員:talk_talker	Club Sega Employee	Club Sega Employee	сотрудник «клуб сега»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ラ・マン店員:talk_talker	L'Amant Employee	L'Amant Employee	сотрудник «ламан»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_花梨:talk_talker	Karin	Karin	карин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_仁:talk_talker	Jin	Jin	дзин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_あずさ:talk_talker	Azusa	Azusa	азуса	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_及川:talk_talker	Oikawa	Oikawa	оикава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_受付の老人:talk_talker	Old Receptionist	Old Receptionist	старый администратор	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ちゃらい若者:talk_talker	Frivolous Young Man	Frivolous Young Man	легкомысленный юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_太めの主婦:talk_talker	Thick Housewife	Thick Housewife	полная домохозяйка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_新谷:talk_talker	Shintani	Shintani	синтани	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ダイキュー受付:talk_talker	Dice & Cube Receptionist	Dice & Cube Receptionist	администратор «dice & cube»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_加畑:talk_talker	Kabata	Kabata	кабата	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_平凡な高校生:talk_talker	Ordinary Highschooler	Ordinary Highschooler	обычный старшеклассник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_凡庸な高校生:talk_talker	Normal Highschooler	Normal Highschooler	заурядный старшеклассник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_すごろくチンピラ:talk_talker	Thugs	Thugs	бандиты	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_すごろくキャバ嬢:talk_talker	Hostess	Hostess	хостес	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_六角彩:talk_talker	Naisu Daisu	Naisu Daisu	найсу дайсу	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ころにゃん:talk_talker	Koro-nyan	Koro-nyan	коро-нян	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_シャルル受付:talk_talker	Charles Receptionist	Charles Receptionist	администратор «шарля»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_麻美:talk_talker	Asami	Asami	асами	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_紀子の旦那:talk_talker	Noriko's Husband	Noriko's Husband	муж норико	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_スナックのママ:talk_talker	Woman	Woman	женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_キャッチ:talk_talker	Barker	Barker	зазывала	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス:talk_talker	Homeless Man	Homeless Man	бездомный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_あまね:talk_talker	Amane	Amane	аманэ	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_地味な学生:talk_talker	Unremarkable Student	Unremarkable Student	неприметный студент	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怪しい学生:talk_talker	Suspicious Student	Suspicious Student	подозрительный студент	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若いチンピラ:talk_talker	Young Thug	Young Thug	молодой бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_牛又:talk_talker	Ushimata	Ushimata	усимата	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ゆっこ:talk_talker	Yukko	Yukko	юкко	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_アキラ:talk_talker	Akira	Akira	акира	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_竜禅寺:talk_talker	Ryuzenji	Ryuzenji	рюдзэндзи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_幸川:talk_talker	Yukikawa	Yukikawa	юкикава	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ヒヤマ:talk_talker	Hiyama	Hiyama	хияма	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_イヤマ:talk_talker	Iyama	Iyama	ияма	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_肥塚:talk_talker	Koizuka	Koizuka	коидзука	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_中年キャッチ:talk_talker	Middle-aged Barker	Middle-aged Barker	зазывала средних лет	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若いキャッチ:talk_talker	Young Barker	Young Barker	молодой зазывала	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_あっぷるぱい店員:talk_talker	Apple Pie Employee	Apple Pie Employee	сотрудник «эппл пай»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_あっこ:talk_talker	Lady in a Fancy Dress	Lady in a Fancy Dress	дама в нарядном платье	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_まどか:talk_talker	Madoka	Madoka	мадока	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_釜口:talk_talker	Kamaguchi	Kamaguchi	камагути	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_依頼人:talk_talker	Client	Client	клиент	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_目出し帽の男:talk_talker	Man in a Ski Mask	Man in a Ski Mask	человек в лыжной маске	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_老人:talk_talker	Old Man	Old Man	старик	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレスオジサン:talk_talker	Homeless Guy	Homeless Guy	бездомный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_若いヤクザ:talk_talker	Young Yakuza	Young Yakuza	молодой якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_リン子:talk_talker	Girl in a School Uniform	Girl in a School Uniform	девушка в школьной форме	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_京浜同名のチンピラ:talk_talker	Keihin Gang Thug	Keihin Gang Thug	бандит кейхин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_イライラする女性:talk_talker	Frustrated Woman	Frustrated Woman	раздражённая женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_困っている女性:talk_talker	Troubled Woman	Troubled Woman	обеспокоенная женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_迷子少年:talk_talker	Lost Boy	Lost Boy	потеряшка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_老け顔の女子高生:talk_talker	Older-looking Highschool Girl	Older-looking Highschool Girl	старшеклассница на вид	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金髪のチンピラ:talk_talker	Blonde Thug	Blonde Thug	блондин-бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_焦る女子大生:talk_talker	Panicking College Girl	Panicking College Girl	паникующая студентка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_スーツ姿の男:talk_talker	Man in a Suit	Man in a Suit	мужчина в костюме	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_店員:talk_talker	Staff	Staff	сотрудник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_いきなり！ステーキ社長:talk_talker	President of Ikinari Steak	President of Ikinari Steak	президент «икинари стейк»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_本村:talk_talker	Motomura	Motomura	мотомура	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_京浜同盟のチンピラ１:talk_talker	Keihin Gang Thug	Keihin Gang Thug	бандит кейхин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_京浜同盟のチンピラ２:talk_talker	Keihin Gang Thug	Keihin Gang Thug	бандит кейхин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_藤森:talk_talker	Fujimori	Fujimori	фудзимори	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_セーラー服の女:talk_talker	Girl in a School Uniform	Girl in a School Uniform	девушка в школьной форме	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_セクシードレスの女:talk_talker	Woman in a Sexy Dress	Woman in a Sexy Dress	женщина в откровенном платье	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス高崎:talk_talker	Homeless Takasaki	Homeless Takasaki	бездомный такасаки	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ホームレス鳥居:talk_talker	Homeless Tori	Homeless Tori	бездомный тори	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_近藤:talk_talker	Kondo	Kondo	кондо	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_浜中:talk_talker	Hamanaka	Hamanaka	хаманака	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_いい年の店員:talk_talker	Middle-aged Employee	Middle-aged Employee	сотрудник средних лет	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_阪木葉の部下:talk_talker	Sakakiba's Subordinate	Sakakiba's Subordinate	подчинённый сакакибы	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ロン毛のホスト:talk_talker	Long-haired Host	Long-haired Host	длинноволосый хост	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怒れるOL:talk_talker	Furious Secretary	Furious Secretary	разъярённый секретарь	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_橘ゆりか:talk_talker	Yurika Tachibana	Yurika Tachibana	юрика татибана	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_つむぎ:talk_talker	Tsumugi	Tsumugi	цумуги	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_いちゃつく男:talk_talker	Lovey-dovey Man	Lovey-dovey Man	влюблённый мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_いちゃつく女:talk_talker	Lovey-dovey Woman	Lovey-dovey Woman	влюблённая женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怪しいヤクザ:talk_talker	Suspicious Yakuza	Suspicious Yakuza	подозрительный якудза	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_板長:talk_talker	Chef	Chef	повар	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_張り切る後輩:talk_talker	Enthusiastic Kohai	Enthusiastic Kohai	рьяный младший	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_疲れた先輩:talk_talker	Tired Senpai	Tired Senpai	уставший старший	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_疲れた会社員:talk_talker	Exhausted Corporate Peon	Exhausted Corporate Peon	измотанный служащий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_歳をとったチンピラ:talk_talker	Aging Punk	Aging Punk	стареющий хулиган	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_黒髪のチンピラ:talk_talker	Black-haired Punk	Black-haired Punk	черноволосый хулиган	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_ふわふわした女:talk_talker	Ditzy Lady	Ditzy Lady	рассеянная дама	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_燃える少年:talk_talker	Energetic Youth	Energetic Youth	энергичный юноша	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_若手作業員:talk_talker	Young Worker	Young Worker	молодой рабочий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_真面目そうな店員:talk_talker	Diligent Worker	Diligent Worker	прилежный рабочий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_レン:talk_talker	Ren	Ren	рэн	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_猫:talk_talker	Cat	Cat	кот	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_ホームレス山並:talk_talker	Homeless Yamanami	Homeless Yamanami	бездомный яманами	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_喫煙_噂好きの作業員:talk_talker	Gossipy Worker	Gossipy Worker	болтливый рабочий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ドローンラボ受付:talk_talker	Drone Lab Receptionist	Drone Lab Receptionist	администратор лаборатории дронов	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_牛遊宴店員:talk_talker	Beef Zone Employee	Beef Zone Employee	сотрудник «биф зон»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怪しい男:talk_talker	Suspicious Man	Suspicious Man	подозрительный мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_臼井:talk_talker	Usui	Usui	усуи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_山田:talk_talker	Yamada	Yamada	ямада	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_田淵:talk_talker	Tabuchi	Tabuchi	табучи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_福原:talk_talker	Fukuhara	Fukuhara	фукухара	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ミキヤ:talk_talker	Mikiya	Mikiya	микия	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_気さくな店員:talk_talker	Easygoing Employee	Easygoing Employee	беззаботный сотрудник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_牛角店員:talk_talker	Gyu-Kaku Employee	Gyu-Kaku Employee	сотрудник «гю-каку»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_制服姿の男:talk_talker	Uniformed Man	Uniformed Man	мужчина в форме	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_酔っぱらい:talk_talker	Drunk Woman	Drunk Woman	пьяная женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ゆるキャラ:talk_talker	Mascot	Mascot	маскот	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ギターの少女:talk_talker	Guitarist Girl	Guitarist Girl	девушка с гитарой	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ジャケット姿のファン:talk_talker	Fan Wearing a Jacket	Fan Wearing a Jacket	поклонник в куртке	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_太ったファン:talk_talker	Portly Fan	Portly Fan	полный поклонник	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_チンピラ風のファン:talk_talker	Thuggish Fan	Thuggish Fan	поклонник-хулиган	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_業界関係者？:talk_talker	Industry Official?	Industry Official?	представитель индустрии?	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_占い師風の女:talk_talker	Fortune-teller Lady	Fortune-teller Lady	гадалка	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_仮面の男:talk_talker	Masked Man	Masked Man	человек в маске	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_元気な少年:talk_talker	Energetic Boy	Energetic Boy	энергичный мальчик	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ビクビクした男:talk_talker	Suspicious Man	Suspicious Man	подозрительный мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ニヤニヤ顔の男:talk_talker	Smiling Man	Smiling Man	улыбчивый	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_おばちゃん:talk_talker	Older Lady	Older Lady	пожилая женщина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_泣きぼくろの女:talk_talker	Woman with a Mole Under Her Eye	Woman with a Mole Under Her Eye	женщина с родинкой под глазом	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_死にたがりの男:talk_talker	Suicidal Man	Suicidal Man	отчаявшийся	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_綺麗な女性:talk_talker	Pretty Woman	Pretty Woman	красавица	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ミリタリー男:talk_talker	Military Man	Military Man	военный	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_忍者？:talk_talker	Ninja?	Ninja?	ниндзя?	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_スーツの男性:talk_talker	Man in Suit	Man in Suit	мужчина в костюме	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_関西弁の女性:talk_talker	Woman with a Kansai Dialect	Woman with a Kansai Dialect	женщина с кансайским говором	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ステッキ男？:talk_talker	Cane Man?	Cane Man?	с тростью?	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_金髪の白人男性:talk_talker	Blond Foreigner	Blond Foreigner	иностранный блондин	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_頼りなさげな板前:talk_talker	Unreliable Chef	Unreliable Chef	ненадёжный повар	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_威勢のいいチンピラ:talk_talker	Thug with Spunk	Thug with Spunk	дерзкий бандит	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ランニング男:talk_talker	Running Man	Running Man	бегущий мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_借金取り:talk_talker	Debt Collector	Debt Collector	сборщик долгов	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_怪しいファン:talk_talker	Suspicious Fan	Suspicious Fan	странный фанат	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_竜禅寺の執事:talk_talker	Ryuzenji's Butler	Ryuzenji's Butler	дворецкий рюдзэндзи	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_品野:talk_talker	Shinano	Shinano	синано	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_赤牛丸天下一通り店員:talk_talker	Akaushimaru Employee	Akaushimaru Employee	сотрудник «акаусимару»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_赤牛丸天下一通り店員:change_talk_talker_1	Xiu	Xiu	сю	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ昭和通り店店員:talk_talker	Poppo Employee	Poppo Employee	сотрудник «поппо»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ昭和通り店店員:change_talk_talker_1	Alice	Alice	алиса	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ七福通り 東店店員:talk_talker	Poppo Employee	Poppo Employee	сотрудник «поппо»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ七福通り 東店店員:change_talk_talker_1	Sota	Sota	сота	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ七福通り 西店店員:talk_talker	Poppo Employee	Poppo Employee	сотрудник «поппо»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ七福通り 西店店員:change_talk_talker_1	Kiyoshiro	Kiyoshiro	киёсиро	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ天下一通り店店員:talk_talker	Poppo Employee	Poppo Employee	сотрудник «поппо»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ＰＯＰＰＯ天下一通り店店員:change_talk_talker_1	Dwayne	Dwayne	дуэйн	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_スマイルバーガー劇場前店員:talk_talker	Smile Burger Employee	Smile Burger Employee	сотрудник «смайл бургера»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_スマイルバーガー劇場前店員:change_talk_talker_1	Ida	Ida	ида	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ミジョーレ店員2:talk_talker	Mijore Employee	Mijore Employee	сотрудник «мижоре»	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_ミジョーレ店員2:change_talk_talker_1	Miharu	Miharu	михару	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_徳永帽子脱げ:talk_talker	Bald Man	Bald Man	лысый мужчина	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_通行人:talk_talker	Passerby	Passerby	прохожий	подпись говорящего над репликой
+имя говорящего	en/talk_talker.bin	judge_M SIDE CAFE店員2:talk_talker	M Side Cafe Employee	M Side Cafe Employee	сотрудник кафе «эм сайд»	подпись говорящего над репликой

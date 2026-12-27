@@ -1,0 +1,353 @@
+## speech_list_judge_main_c08
+1 r542
+ E4: By the way, you wouldn't happen to know a place\naround here I could play cho-han, would you?
+ E6: By the way, you wouldn't happen to know\na place around here I could play cho-han, would you?
+ R: кстати, ты случайно не знаешь, где здесь\nможно сыграть в чо-хан?
+2 r543
+ E: Man, I don't know shit.\nJust leave me alone.
+ R: чувак, я ничего не знаю.\nпросто оставь меня в покое.
+3 r544#4
+ E: ...Seriously?
+ R: ...серьезно?
+4 r544#6
+ E: Can't believe it.
+ R: не может быть.
+5 r545
+ E: (Well, that was a waste of 100k.\nGuess I need to find someone else.)
+ R: (ну, вот и потрачены 100 тысяч.\nпоищу кого-нибудь еще.)
+6 r546#4
+ E: Yeah I'm not letting\nyou gamble my money.
+ R: да я не позволю тебе\nпроиграть мои деньги.
+7 r546#6
+ E: Yeah, I'm not letting you\ngamble my money.
+ R: да, я не позволю тебе\nпроиграть мои деньги.
+8 r547#4
+ E: Then I don't wanna talk to you.\nGet the hell away from me!
+ R: тогда я не хочу с тобой разговаривать.\nпроваливай отсюда!
+9 r547#6
+ E: Then I don't wanna talk to you.\nGet the hell away from me!
+ R: тогда я не хочу с тобой говорить.\nпроваливай отсюда!
+10 r548
+ E: (Guess there's no guarantee he'd know, even if\nI lent him the cash. Maybe I'll find someone else.)
+ R: (наверняка он всё равно не поймет, даже если\nя дам ему денег. может, найду кого-нибудь ещё.)
+11 r549#4
+ E: Ugh, this place sucks.
+ R: фу, какое мерзкое место.
+12 r549#6
+ E: Ugh, this casino is so boring.
+ R: фу, какое скучное казино.
+13 r550
+ E: (Sounds like she's a regular\nat these kinds of places.)
+ R: (похоже, она завсегдатай\nв таких местах.)
+14 r551
+ E: (Maybe I should see if\nshe knows anything.)
+ R: (может, стоит узнать,\nне знает ли она чего-нибудь.)
+15 r552
+ E: Hey, sorry to interrupt.
+ R: извините, что прерываю.
+16 r553#4
+ E: Honey, I ain't selling.
+ R: милый, я не продаюсь.
+17 r553#6
+ E: No, you can't have my number.
+ R: нет, мой номер тебе не получить.
+18 r554#4
+ E: ...That's not at all\nwhat I'm looking for.
+ R: ...это совсем не то,\nчто я ищу.
+19 r554#6
+ E: I'm not here for that.
+ R: я здесь не за этим.
+20 r555#4
+ E: I heard there's somewhere around here\nI can get in on some cho-han. You know the place?
+ R: я слышала, где-то здесь есть место,\nгде можно сыграть в чо-хан. знаете такое?
+21 r555#6
+ E: I heard there's somewhere around here I can\nget in on some cho-han. You know the place?
+ R: я слышала, где-то здесь можно\nсыграть в чо-хан. знаете такое место?
+22 r556
+ E: Cho-han? Never heard of it.\nIs it any fun?
+ R: чо-хан? никогда не слышала.\nэто весело?
+23 r557#4
+ E: Huh? Probably?
+ R: хм? наверное?
+24 r557#6
+ E: Uh... well, probably?
+ R: э... ну, наверное?
+25 r558#4
+ E: I'm in! Take me, take me!\nAnywhere's better than this shithole.
+ R: я в деле! возьмите меня, возьмите меня!\nгде угодно лучше, чем эта дыра.
+26 r558#6
+ E: I'm in! You gotta take me along for this!\nIt's gotta be better than this place. I need some fun!
+ R: я в деле! вы должны взять меня с собой!\nдолжно быть, там лучше, чем здесь. мне нужно развлечься!
+27 r559#4
+ E: Gonna have to take a raincheck on that.\nCan't bring you if I don't know where it is.
+ R: придется отложить. не могу тебя взять,\nесли сам не знаю, где это.
+28 r559#6
+ E: Uh, gonna have to take a raincheck.\nStill can't find the game myself.
+ R: э, придется отложить.\nсам ещё не нашёл эту игру.
+29 r560
+ E: Well figure it out, then!\nUgh, so bored...
+ R: тогда разберись!\nфу, как скучно...
+30 r561
+ E: Mind if I join you?
+ R: не возражаете, если я присоединюсь?
+31 r562#4
+ E: Please, take a seat.
+ R: пожалуйста, присаживайтесь.
+32 r562#6
+ E: Go right ahead.
+ R: конечно, садитесь.
+33 r563
+ E: You come here often?
+ R: вы часто сюда приходите?
+34 r564#4
+ E: You bet. There's three things I love in life:\nstiff drinks, risky bets...
+ R: ещё бы. в жизни я люблю три вещи:\nкрепкие напитки, рискованные ставки...
+35 r564#6
+ E: You bet. I come for the drinks,\nthe games, and...
+ R: ещё бы. я прихожу сюда ради выпивки,\nигр и...
+36 r565#4
+ E: ...And handsome men.
+ R: ...и красивых мужчин.
+37 r565#6
+ E: ...the handsome men.
+ R: ...красивых мужчин.
+38 r566#4
+ E: Oh yeah?
+ R: да что вы?
+39 r566#6
+ E: Handsome, huh?
+ R: красивых, да?
+40 r567
+ E4: Just once, I want someone to\nseduce me like they do in the movies.
+ E6: I've fantasized about being\nseduced like in the movies... Just once.
+ R: я мечтаю, чтобы меня хоть раз\nсоблазнили, как в кино.
+41 r568
+ E: (This isn't really my thing... but I guess\nthat's how the game is played.)
+ R: (это не совсем моё... но, наверное,\nтак играют в эту игру.)
+42 r569#4
+ E: O-Okay, um...\nCan I buy you a drink?
+ R: л-ладно, хм...\nможно угостить вас выпивкой?
+43 r569#6
+ E: Can I buy you a drink?
+ R: можно угостить вас выпивкой?
+44 r570
+ E4: Make it a martini.\nA gambling woman's drink.
+ E6: A martini.\nA gambling woman's drink.
+ R: мартини.\nнапиток азартной женщины.
+45 r571#4
+ E: Lemme guess. Vodka martini.\nShaken, not stirred.
+ R: дайте угадаю. водка-мартини.\nвзболтать, не смешивать.
+46 r571#6
+ E: Vodka martini, shaken, not stirred?
+ R: водка-мартини, взболтать, не смешивать?
+47 r572#4
+ E: Right you are. You're a bigger\nmovie buff than I expected.
+ R: именно. вы больший знаток кино,\nчем я ожидал.
+48 r572#6
+ E: Hehe... Very nice.\nYou know your movies, huh?
+ R: хе-хе... очень мило.\nзнаете толк в кино.
+49 r573
+ E4: Mind if I buy you one?\nMy friend'll probably wanna join us, too.
+ E6: Mind if I get you one?\nMy friend'll probably wanna join us, too.
+ R: можно угостить вас?\nмой друг, наверное, тоже захочет присоединиться.
+50 r574#4
+ E: Oh, you only want to drink?
+ R: что, только выпить хочешь?
+51 r574#6
+ E: You only want to drink?
+ R: только выпить хочешь?
+52 r575
+ E: Huh?
+ R: а?
+53 r576#4
+ E: I just told you I'm in the gambling mood,\nso what do you say we spice things up a bit?
+ R: я же сказала, что в азартном настроении,\nтак почему бы нам немного не поднять ставки?
+54 r576#6
+ E: I just told you. I'm in the gambling mood.\nSo let's make the stakes hotter, huh?
+ R: я же сказала. я в азартном настроении.\nтак давай сделаем ставки поинтереснее?
+55 r577#4
+ E: Here's the deal.\nI'll drink with you if you beat me at poker.
+ R: вот что я предлагаю.\nя выпью с тобой, если ты обыграешь меня в покер.
+56 r577#6
+ E: If you can beat me in poker,\nI'll drink with you.
+ R: если ты сможешь обыграть меня в покер,\nя выпью с тобой.
+57 r578#4
+ E: Okay, it's a deal.
+ R: хорошо, договорились.
+58 r578#6
+ E: Sure, deal.
+ R: договорились.
+59 r579#4
+ E: Ain't that just the finest piece\nof grade-A ass you've ever seen?
+ R: не самая ли это прекрасная задница,\nкоторую ты когда-либо видел?
+60 r579#6
+ E: Ain't that just the finest ass you've ever seen?\nGet me in there, man!
+ R: не самая ли это прекрасная задница,\nкоторую ты когда-либо видел? заведи меня туда!
+61 r580
+ E: Well? Are you ready?
+ R: ну что? готов?
+62 r581#4
+ E: Wait, you don't have enough chips.\nI can wait, but don't leave a girl hanging.
+ R: подожди, у тебя не хватает фишек.\nя могу подождать, но не заставляй девушку ждать.
+63 r581#6
+ E: Wait, you don't have enough chips.\nI don't mind waiting, though. Just make it quick.
+ R: подожди, у тебя не хватает фишек.\nя не против подождать. только побыстрее.
+64 r582
+ E: Ah, whoops.\nBe back soon.
+ R: ой, простите.\nскоро вернусь.
+65 r583
+ E: Yeah, let's do it.
+ R: да, давай.
+66 r584#4
+ E: Oh, this should be good.
+ R: о, это должно быть интересно.
+67 r584#6
+ E: Heh... I can barely contain\nmy excitement.
+ R: хех... едва сдерживаю\nсвое волнение.
+68 r585
+ E: Hold on a sec.
+ R: подожди секунду.
+69 r586#4
+ E: If I must.\nJust be quick about it, hm?
+ R: если надо.\nтолько побыстрее, хорошо?
+70 r586#6
+ E: If I must.\nJust be quick about it, okay?
+ R: если надо.\nтолько побыстрее, ладно?
+71 r587
+ E: Seems I lost.
+ R: кажется, я проиграл.
+72 r588
+ E: Eh, I got lucky.
+ R: мне просто повезло.
+73 r589#4
+ E: Yes, lady luck seems to prefer her men, \nand I suppose I can't blame her.
+ R: да, похоже, фортуна предпочитает мужчин,\nи я, пожалуй, не могу её в этом винить.
+74 r589#6
+ E: Yes, poker is a game of chance, after all.\nI guess luck wasn't on my side.
+ R: да, покер - игра случая, в конце концов.\nпохоже, удача была не на моей стороне.
+75 r590#4
+ E: And I'm a woman of my word.
+ R: а я женщина слова.
+76 r590#6
+ E: I'll gladly keep my word, though.
+ R: но я с радостью сдержу свое \n слово.
+77 r591#4
+ E: Then drinks are on me.
+ R: тогда выпивка за мой счёт.
+78 r591#6
+ E: Then let's get you that drink.
+ R: тогда позвольте угостить вас.
+79 r592#4
+ E: Wonderful.
+ R: чудесно.
+80 r592#6
+ E: Yes, let's.
+ R: да, давайте.
+81 r593
+ E: Seems I won.
+ R: кажется, я выиграл.
+82 r594#4
+ E: That's life.\nYou win some, you lose some.
+ R: такова жизнь.\nиногда выигрываешь, иногда проигрываешь.
+83 r594#6
+ E: Seems so.\nI guess it wasn't in the cards.
+ R: похоже на то.\nвидимо, не судьба.
+84 r595
+ E4: Well, what a good sport.
+ E6: Well, aren't you a good sport.
+ R: ну и молодец.
+85 r596
+ E: You know the game pretty well.\nBet you never lose too big, huh?
+ R: ты неплохо играешь.\nдержу пари, ты никогда много не проигрываешь, да?
+86 r597#4
+ E: There is something of an art to it, isn't there?\nWhat a team you and I would make.
+ R: в этом есть какое-то искусство, не так ли?\nмы бы с тобой составили отличную команду.
+87 r597#6
+ E: Heh, now that's the real trick to it.\nWe could make quite a duo, you and I.
+ R: хех, вот в чём настоящий секрет.\nмы бы с тобой стали отличным дуэтом.
+88 r598#4
+ E: All right. I'll join you for this drink.
+ R: хорошо. я выпью с тобой.
+89 r598#6
+ E: Lovely, though.\nI'll give you that drink.
+ R: прекрасно.\nя угощу тебя выпивкой.
+90 r599#4
+ E: Really? Great, lemme grab my friend.
+ R: правда? отлично, дай мне позвать друга.
+91 r599#6
+ E: Really? Great, lemme grab\nmy friend.
+ R: правда? отлично, дай мне позвать\nдруга.
+92 r600#4
+ E: Hey, why're you the one\nhaving all the fun!?
+ R: эй, почему ты один\nвеселишься!?
+93 r600#6
+ E: Hey, why're <font_kind=yakuza_italic>you</font_kind> having all the fun!?
+ R: эй, почему ты один веселишься!?
+94 r601#4
+ E: She agreed to drink with us after a game.\nNow go grab some seats.
+ R: она согласилась выпить с нами после игры.\nа теперь займите места.
+95 r601#6
+ E: She said if I played a game, she'd drink with us.\nSo go sit your ass down.
+ R: она сказала, что если я сыграю с ней, то она выпьет с нами.\nтак что сядь уже.
+96 r602#4
+ E: Wait, seriously!?\nI owe you for this, man!
+ R: подожди, серьёзно!?\nя твой должник!
+97 r602#6
+ E: Seriously!?\nI owe you!
+ R: серьёзно!?\nя твой должник!
+98 r603
+ E4: You're damn right you do. I need to know\nwhere I can play cho-han, remember?
+ E6: You sure do.\nI need to know where I can play cho-han, remember?
+ R: ещё как. мне нужно знать, где я могу\nсыграть в чо-хан, помнишь?
+99 r604#4
+ E: Oh yeah. It's in the Champion District.\nOnly shop without a sign. You can't miss it.
+ R: ах да. это в районе чемпионов.\nединственный магазин без вывески. не пропустишь.
+100 r604#6
+ E: Oh yeah... It's in the Champion District.\nOnly shop without a sign.
+ R: ах да... это в районе чемпионов.\nединственное заведение без вывески.
+101 r605#4
+ E: A bar with no sign.
+ R: бар без вывески.
+102 r605#6
+ E: A bar with no sign...
+ R: бар без вывески...
+103 r606#4
+ E: Knock on the shutter three times,\nand they'll ask you what you want.
+ R: постучи по ставне три раза,\nи тебя спросят, что тебе нужно.
+104 r606#6
+ E: So... knock on the shutter three times,\nand they'll ask you what you want.
+ R: так... постучи по ставне три раза,\nи тебя спросят, что тебе нужно.
+105 r607
+ E: You respond with the password:\n"Can I talk to Moon?"
+ R: ответь паролем:\n"можно поговорить с луной?"
+106 r608
+ E: Knock three times,\nthen the password.
+ R: три раза постучать,\nпотом пароль.
+107 r609#4
+ E: Next they'll say, "He says he wants the steak,"\nto which you respond, "Chateaubriand, blue."
+ R: дальше скажут: "он хочет стейк",\nна что ты ответишь: "шатобриан, с кровью".
+108 r609#6
+ E: Next they'll say, "What kinda steak you got,"\nto which you respond, "Chateaubriand, blue."
+ R: дальше скажут: "какой стейк вам?",\nна что ты ответишь: "шатобриан, с кровью".
+109 r610#4
+ E: And that's it. Joint's underground,\nbut clearly that ain't a problem for you.
+ R: и всё. заведение под землёй,\nно для тебя это явно не проблема.
+110 r610#6
+ E: That'll get you in.\nThe place is underground, like this one.
+ R: так ты войдешь.\nзаведение под землёй, как и это.
+111 r611
+ E: Thanks, that's a huge help.
+ R: спасибо, это очень поможет.
+112 r612
+ E4: Now let's get drinkin'!
+ E6: Now, let's get drinkin'!
+ R: а теперь выпьем!
+113 r613#4
+ E: Actually, I think I'm gonna have to pass.\nI need to go.
+ R: вообще-то, я, пожалуй, пас.\nмне нужно идти.
+114 r613#6
+ E: Actually, I'm gonna have to pass.\nI need to go.
+ R: вообще-то, я пас.\nмне нужно идти.
+115 r614#4
+ E: Your loss, pal! An ass like that\nis a once-in-a-lifetime deal!
+ R: твоя потеря, приятель! такая задница\n–  раз в жизни увидишь!

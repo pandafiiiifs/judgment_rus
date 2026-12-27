@@ -1,0 +1,370 @@
+## speech_list_judge_main_c04
+1 r95#6
+ E: How's my favorite little know-it-all?\nYou been doin' good?
+ R: как поживает мой любимый всезнайка?\nвсе хорошо?
+2 r96
+ E: Who is this?
+ R: кто это?
+3 r97#4
+ E: Kasai.\nY'know, from the Keihin Gang.
+ R: касаи.\nзнаешь, из банды кейхин.
+4 r97#6
+ E: Kasai, from the Keihin Gang.\nI've been thinking about what you did.
+ R: касаи из банды кейхин.\nя все думал о том, что ты сделал.
+5 r98#4
+ E: And you're calling me... why?
+ R: и ты звонишь мне... зачем?
+6 r98#6
+ E: And you're calling me because...?
+ R: и ты звонишь мне, потому что...?
+7 r99#4
+ E: Yagami-san, do not listen to him!
+ R: ягами-сан, не слушайте его!
+8 r99#6
+ E: Yagami-san, don't listen to him!
+ R: ягами-сан, не слушай его!
+9 r100#4
+ E: Kim-san? You okay?
+ R: ким-сан? ты в порядке?
+10 r100#6
+ E: Kim-san? Everything okay?
+ R: ким-сан? все в порядке?
+11 r101
+ E: Shut yer mouth!
+ R: заткнись!
+12 r103#4
+ E: If you wanna see your friend alive again,\nget your ass over here!
+ R: если хочешь увидеть своего друга живым,\nприезжай сюда!
+13 r103#6
+ E: You wanna see your friend alive again,\nget your ass over here. <font_kind=yakuza_italic>Now</font_kind>!
+ R: хочешь увидеть своего друга живым,\nприезжай сюда! быстро!
+14 r104
+ E: That bastard...
+ R: этот ублюдок...
+15 r105
+ E: (Shintani's gonna have to wait.\nI need to go save Kim-san!)
+ R: (синтани придется подождать.\nмне нужно спасти ким-сана!)
+16 r106#4
+ E: We're done with the 20 questions, yeah?\nI gotta head over to the office soon.
+ R: мы закончили с двадцатью вопросами, да?\nмне скоро нужно идти в офис.
+17 r106#6
+ E: We done here? Whole family's meeting at the office.\nI don't wanna be late.
+ R: мы закончили? вся семья собирается в офисе.\nя не хочу опаздывать.
+18 r107
+ E: Kim-san!
+ R: ким-сан!
+19 r108#4
+ E: Yagami-san... I'm so sorry.
+ R: ягами-сан... простите.
+20 r108#6
+ E: Yagami-san... I'm sorry.
+ R: ягами-сан... прости.
+21 r109#4
+ E: Heh. I forgot how much you\npiss me off, know-it-all.
+ R: хех. я забыл, как сильно ты\nменя бесишь, всезнайка.
+22 r109#6
+ E: I forgot how much you\npiss me off, know-it-all.
+ R: я забыл, как сильно ты\nменя бесишь, всезнайка.
+23 r110
+ E: And I forgot how dumb you look,\nso we might as well call it even.
+ R: а я забыл, как глупо ты выглядишь,\nтак что можем считать, что квиты.
+24 r111
+ E: What was that!?
+ R: что это было!?
+25 r112#4
+ E: So this is our guy, huh?
+ R: так это наш парень, да?
+26 r112#6
+ E: So this is Yagami-san, huh?
+ R: так это ягами-сан, да?
+27 r113#4
+ E: I've heard a lot about you, Yagami-san.\nRumor has it you're a skilled little skullbuster.
+ R: я много о вас слышал, ягами-сан.\nходят слухи, что вы искусный головорез.
+28 r113#6
+ E: Yagami-san! I've heard a lot about you.\nRumor has it you're a skilled little skullbuster.
+ R: ягами-сан! я много о вас слышал.\nходят слухи, что вы умелый громила.
+29 r114#4
+ E: Uh, thanks?
+ R: эм, спасибо?
+30 r114#6
+ E: Well, thank you.
+ R: ну, спасибо.
+31 r115#4
+ E: The name's Honda. Renji Honda,\nfrom the Keihin Gang. Pleased to meet ya.
+ R: меня зовут хонда. ренджи хонда,\nиз банды кейхин. приятно познакомиться.
+32 r115#6
+ E: The name's Honda. Renji Honda, from the\nKeihin Gang. Pleased to meet ya.
+ R: меня зовут хонда. ренджи хонда, из\nбанды кейхин. приятно познакомиться.
+33 r116#4
+ E: Honda! Shut up and help us\nkick his ass already!
+ R: хонда! заткнись и помоги нам\nуже надрать ему задницу!
+34 r116#6
+ E: Honda! Shut up so we can\nkick his ass already!
+ R: хонда! заткнись, чтобы мы могли\nнадрать ему задницу!
+35 r117
+ E: Help you?
+ R: помочь вам?
+36 r118
+ E: C'mon, boys!
+ R: вперед, ребята!
+37 r120#4
+ E: Dude, Honda... What the fuck?
+ R: чувак, хонда... какого черта?
+38 r120#6
+ E: H-Honda... Why...?
+ R: х-хонда... почему...?
+39 r121#4
+ E: What the hell're you doing!?
+ R: какого черта ты творишь!?
+40 r121#6
+ E: H-Hey, what the hell're you doing!?
+ R: эй, какого черта ты творишь!?
+41 r122#4
+ E: I was lookin' forward to this fight.\nNot gonna waste it by just dogpilin' the guy.
+ R: я ждал этого боя.\nне собираюсь портить его, просто навалившись толпой.
+42 r122#6
+ E: I was lookin' forward to this fight.\nIt'd be a waste to dogpile the guy.
+ R: я ждал этого боя.\nбыло бы жалко наваливаться толпой.
+43 r123#4
+ E: ...Be glad to give you a taste\ntoo if you disagree.
+ R: ...буду рад дать тебе попробовать\nтоже, если ты не согласен.
+44 r123#6
+ E: ...If you don't like it,\nI can give you a taste too.
+ R: ...если тебе не нравится,\nя могу дать тебе попробовать тоже.
+45 r125#4
+ E: Hey, what's your deal?
+ R: эй, в чем дело?
+46 r125#6
+ E: Hey. What's your deal, man?
+ R: эй. в чем дело, чувак?
+47 r126
+ E: Just wanna fight you, that's all.
+ R: просто хочу подраться с тобой, вот \n и все.
+48 r127#4
+ E: ...Huh?
+ R: ...а?
+49 r127#6
+ E: Huh?
+ R: а?
+50 r128#4
+ E: That's the whole reason I joined the Keihin.\nLockin' fists with tough bastards like you.
+ R: вот почему я вступил в кейхин.\nскрестить кулаки с такими крутыми ублюдками, как ты.
+51 r128#6
+ E: Whole reason I joined up was to\nlock fists with tough guys like you.
+ R: вступил, чтобы скрестить кулаки\nс такими крутыми парнями, как ты.
+52 r129
+ E: So c'mon, let's tango.
+ R: так что давай, станцуем танго.
+53 r130
+ E: Sorry, but I really don't\nhave time for this.
+ R: извини, но у меня правда нет\nна это времени.
+54 r131#4
+ E: Fighting's the only thing that keeps the world\nspinning, Yagami-san. I know you agree.
+ R: драки — это единственное, что держит мир\nна плаву, ягами-сан. я знаю, ты согласен.
+55 r131#6
+ E: Come on, Yagami-san. You and I know fighting's\nthe only thing that keeps the world spinnin'. Right?
+ R: да ладно, ягами-сан. мы оба знаем, что драки —\nэто единственное, что держит мир на плаву. верно?
+56 r132#6
+ E: Uh...
+ R: эм...
+57 r133#4
+ E: Now enough talk.\nI'm ready for some fun!
+ R: хватит разговоров.\nя готов к веселью!
+58 r133#6
+ E: Now, that's enough talking.\nI'm ready for some fun!
+ R: ну, хватит болтать.\nя готов к веселью!
+59 r134#4
+ E: Hahahaha, you're even beefier than\nI'd heard! This is freakin' great!
+ R: хахаха, ты еще крепче, чем\nя слышал! это чертовски здорово!
+60 r134#6
+ E: Haha! You're even beefier than I'd heard!\nThis is freakin' great!
+ R: ха! ты еще крепче, чем я слышал!\nэто чертовски здорово!
+61 r135
+ E: I'm not too big on fighting\nfor no reason, though.
+ R: я не очень люблю драться\nбез причины.
+62 r136#4
+ E: Oh yeah? Looked like you were havin' fun to me.\nYou're a natural-born fistflinger!
+ R: да ну? по-моему, тебе было весело.\nты прирожденный боец!
+63 r136#6
+ E: Oh yeah? Looked like you were havin' fun to me.\nYou're a natural-born warrior!
+ R: да ну? по-моему, тебе было весело.\nты прирожденный воин!
+64 r137
+ E: But...
+ R: но...
+65 r138
+ E: I think we're done here.
+ R: думаю, на этом все.
+66 r139
+ E: What?
+ R: что?
+67 r140#4
+ E: Random bystander phoned the coppers on us.\nThey'll be here any second.
+ R: случайный прохожий позвонил копам.\nони будут здесь с минуты на минуту.
+68 r140#6
+ E: Random bystander snitched on us.\nCops'll be here any second.
+ R: случайный прохожий настучал на нас.\nкопы будут здесь с минуты на минуту.
+69 r141
+ E: ...Go.
+ R: ...иди.
+70 r142#4
+ E: What about your fight? I thought that's\nwhat keeps the world spinning.
+ R: а как насчет твоего боя? я думал, это\nто, что держит мир на плаву.
+71 r142#6
+ E: I thought fighting was the only thing\nkeeping the world spinning.
+ R: я думал, драки — это единственное, что\nдержит мир на плаву.
+72 r143#4
+ E: Heh. Can't exactly fight you\nif you're rotting away behind bars.
+ R: хех. не могу драться с тобой,\nесли ты сгниешь за решеткой.
+73 r143#6
+ E: Heh. Can't exactly fight you\nif you're rotting away behind bars!
+ R: хех. не могу драться с тобой,\nесли ты сгниешь за решеткой!
+74 r144#4
+ E: Let's go, Yagami-san! Hurry!
+ R: пошли, ягами-сан! быстрее!
+75 r144#6
+ E: Yagami-san! We need to go, now!
+ R: ягами-сан! нам нужно идти, живо!
+76 r145#4
+ E: Uh, okay.
+ R: эм, ладно.
+77 r145#6
+ E: Uh, sure...
+ R: эм, конечно...
+78 r146
+ E: Hey, that was a real hoot!\nLet's do it again sometime, Yagami-san!
+ R: эй, это было очень весело!\nдавай как-нибудь повторим, ягами-сан!
+79 r147#4
+ E: Phew. We should be safe now.
+ R: фух. теперь мы в безопасности.
+80 r147#6
+ E: I think we should be all right now...
+ R: кажется, все в порядке...
+81 r148#4
+ E: Who was that guy, Kim-san?
+ R: кто это был, ким-сан?
+82 r148#6
+ E: ...Kim-san, what was all that?\nWho was he?
+ R: ...ким-сан, что это было?\nкто он?
+83 r149#4
+ E: You do not know?
+ R: ты не знаешь?
+84 r149#6
+ E: You mean you don't know?
+ R: ты хочешь сказать, что не знаешь?
+85 r150#4
+ E: That was Honda.\nOne of the Keihin Four.
+ R: это был хонда.\nодин из четверки кейхин.
+86 r150#6
+ E: That was Honda.\nI heard he's one of the Keihin Four.
+ R: это был хонда.\nя слышал, он один из четверки кейхин.
+87 r151#4
+ E: The... what?
+ R: четверка... чего?
+88 r151#6
+ E: Keihin Four?\nShould I know them?
+ R: четверка кейхин?\nдолжен ли я их знать?
+89 r152#4
+ E: It's what they call the four\nhighest ranking members of the Keihin Gang.
+ R: так называют четырех\nсамых высокопоставленных членов банды кейхин.
+90 r152#6
+ E: Yes! It's what they call the four highest\nranking members of the Keihin Gang.
+ R: да! так называют четырех самых высокопоставленных\nчленов банды кейхин.
+91 r153#4
+ E: Kasai, Honda, Sakakiba, and Koga.
+ R: касай, хонда, сакакиба и кога.
+92 r153#6
+ E: There's Kasai and Honda.\nThen Sakakiba and Koga.
+ R: есть касай и хонда.\nзатем сакакиба и кога.
+93 r154#4
+ E: Each of the Four has their own faction,\nand countless thugs doing their dirty work for them.
+ R: у каждого из четверки есть своя фракция,\nи бесчисленное количество головорезов, выполняющих за них грязную работу.
+94 r154#6
+ E: Each of the Four has their own faction,\nand countless underlings to command.
+ R: у каждого из четверки есть своя фракция,\nи бесчисленное количество подчиненных.
+95 r155#4
+ E: So there are two more...
+ R: значит, есть еще двое...
+96 r155#6
+ E: So there's two more of those\nwhackjobs besides those guys?
+ R: значит, есть еще два таких\nпсиха, кроме этих парней?
+97 r156#4
+ E: Yes, and I hear Koga's faction\nis the strongest of them all.
+ R: да, и я слышал, что фракция коги\nсамая сильная из всех.
+98 r156#6
+ E: And there's more... I hear Koga's faction\nis the strongest of them all.
+ R: и их больше... я слышал, что фракция коги\nсамая сильная из всех.
+99 r157#4
+ E: Word on the street is that they line their pockets\nselling weapons on the black market.
+ R: ходят слухи, что они набивают карманы,\nпродавая оружие на черном рынке.
+100 r157#6
+ E: People say they make millions, all from\nselling weapons on the black market.
+ R: говорят, они зарабатывают миллионы, продавая\nоружие на черном рынке.
+101 r158#4
+ E: Not even the yakuza are keeping up\nwith how powerful they've become.
+ R: даже якудза не поспевают\nза тем, насколько могущественными они стали.
+102 r158#6
+ E: With that power, not even the yakuza\ncan match their might.
+ R: с такой силой даже якудза\nне могут сравниться с ними.
+103 r159#4
+ E: Well then let's hope this \nKoga guy stays far away from us.
+ R: ну тогда будем надеяться, что этот\nкога будет держаться от нас подальше.
+104 r159#6
+ E: Koga, huh?\nLet's just hope he keeps his distance.
+ R: кога, да?\nбудем надеяться, что он будет держаться подальше.
+105 r160#4
+ E: So sorry...
+ R: очень жаль...
+106 r160#6
+ E: I'm sorry...
+ R: простите...
+107 r161#4
+ E: I am afraid it's my fault\nthat they are coming after you.
+ R: боюсь, это моя вина,\nчто они преследуют вас.
+108 r161#6
+ E: If it wasn't for me... Yagami-san, you would\nnever have gotten wrapped up in this!
+ R: если бы не я... ягами-сан, вы бы никогда\nне ввязались в это!
+109 r162#4
+ E: It's all good.
+ R: все хорошо.
+110 r162#6
+ E: Nah, it's fine.
+ R: да все нормально.
+111 r163#4
+ E: Please, just be careful, Yagami-san.
+ R: пожалуйста, будьте осторожны, ягами-сан.
+112 r163#6
+ E: Yagami-san... Please be careful.
+ R: ягами-сан... пожалуйста, будьте осторожны.
+113 r164#4
+ E: You too, Kim-san.
+ R: ты тоже, ким-сан.
+114 r164#6
+ E: I will. You too, Kim-san.
+ R: хорошо. ты тоже, ким-сан.
+115 r165
+ E: (Glad that's over.\nNow for Shintani.)
+ R: (рад, что это закончилось.\nтеперь к шинтани.)
+116 r166#4
+ E: You have a sec, Shintani-sensei?
+ R: у вас есть минутка, шинтани-сенсей?
+117 r166#6
+ E: Shintani-sensei, you have a sec?
+ R: шинтани-сенсей, у вас есть минутка?
+118 r167
+ E: Huh?
+ R: а?
+119 r168
+ E: There's something I need to\ntalk to you about.
+ R: мне нужно кое-что\nс вами обсудить.
+120 r169#4
+ E: Hmph, perfect timing.\nI've got a few words for you myself.
+ R: хм, как раз вовремя.\nу меня самого к вам есть пара слов.
+121 r169#6
+ E: Perfect timing. I've got a few\nwords for you myself.
+ R: как раз вовремя. у меня самого\nк вам есть пара слов.
+122 r170
+ E: Huh?
+ R: а?
+123 r171
+ E: Come on.
+ R: пойдемте.

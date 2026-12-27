@@ -1,0 +1,314 @@
+## speech_list_judge_main_c03
+1 r429
+ E: Probably.
+ R: возможно.
+2 r430
+ E: But who would've done something like that?\nStealin' their own family's money...
+ R: но кто бы сделал такое?\nкрасть деньги своей семьи...
+3 r431#4
+ E: It wasn't about the money.
+ R: дело было не в деньгах.
+4 r431#6
+ E: That's not it.\nIt was never about the money.
+ R: дело не в этом.\nречь никогда не шла о деньгах.
+5 r432
+ E: Huh?
+ R: а?
+6 r434#4
+ E: They wanted to rub you\nout of the picture, Kaito.
+ R: они хотели убрать тебя\nс дороги, кайто.
+7 r434#6
+ E: They just wanted you out of the picture, Kaito...\nThey set all this up so you'd take the fall.
+ R: они просто хотели убрать тебя с дороги, кайто...\nони всё это подстроили, чтобы ты взял вину на себя.
+8 r435#4
+ E: That's why it happened\nwhen you were on guard duty.
+ R: вот почему это случилось,\nкогда ты был на дежурстве.
+9 r435#6
+ E: That's why it went down\nwhen you were on guard duty.
+ R: вот почему это произошло,\nкогда ты был на дежурстве.
+10 r436#4
+ E: To rub me out? If that's it,\nthen the contact must've been...
+ R: чтобы убрать меня? если это так,\nтогда контакт, должно быть, был...
+11 r436#6
+ E: Wait, me...?\nSo then, the contact must've been...
+ R: подожди, я...?\nзначит, контакт, должно быть, был...
+12 r437#4
+ E: Yeah. Captain Hamura.
+ R: да. капитан хамура.
+13 r437#6
+ E: Captain Hamura.
+ R: капитан хамура.
+14 r438#4
+ E: You were the only thing between him\nand total control of the family.
+ R: ты был единственным, кто стоял между ним\nи полным контролем над семьёй.
+15 r438#6
+ E: In his eyes, you were the only one\nstanding in his way.
+ R: в его глазах ты был единственным,\nкто стоял у него на пути.
+16 r439#4
+ E: With you gone, he could consolidate his power.\nAt least that's how he saw it.
+ R: с твоим уходом он мог консолидировать свою власть.\nпо крайней мере, так он это видел.
+17 r439#6
+ E: With you gone, he could take control of the family.\nThat's how he saw it.
+ R: с твоим уходом он мог взять контроль над семьёй.\nтак он это видел.
+18 r440#4
+ E: And he wasn't wrong.\nJust look at it now.
+ R: и он не ошибся.\nпросто посмотри на это сейчас.
+19 r440#6
+ E: And he wasn't wrong.\nI mean, just look at it now.
+ R: и он не ошибся.\nв смысле, просто посмотри на это сейчас.
+20 r441#4
+ E: Yeah. Nobody can stand up\nto the captain anymore.
+ R: да. никто не может противостоять\nкапитану больше.
+21 r441#6
+ E: ...Nobody can stand up to the captain anymore.\nHe's running the show.
+ R: ...никто не может противостоять капитану больше.\nон всем заправляет.
+22 r442#4
+ E: With the power and money he's got?\nHe's the only thing keeping us afloat.
+ R: с той властью и деньгами, что у него есть?\nон единственный, кто держит нас на плаву.
+23 r442#6
+ E: And with all that power and money, why wouldn't he?\nHe's the only thing keeping us afloat.
+ R: и со всей этой властью и деньгами, почему бы и нет?\nон единственный, кто держит нас на плаву.
+24 r443
+ E: <color=ｍonologue>(So Hamura staged a robbery\nand pinned it on Kaito-san to get him expelled.)</color> 
+ R: <color=ｍonologue>(значит, хамура инсценировал ограбление\nи свалил всё на кайто-сана, чтобы выгнать его.)</color>
+25 r444
+ E: <color=ｍonologue>(But if Higashi knows all that,\nwhy's he at Hamura's beck and call?)</color> 
+ R: <color=ｍonologue>(но если хигаси знает всё это,\nпочему он у хамуры на побегушках?)</color>
+26 r445#4
+ E: How exactly did Red Nose die?
+ R: как именно умер рыжий нос?
+27 r445#6
+ E: And what happened to Red Nose?\nHow'd he die?
+ R: а что случилось с рыжим носом?\nкак он умер?
+28 r446#4
+ E: You know...\nDon't you, Higashi?
+ R: ты же знаешь...\nправда, хигаси?
+29 r446#6
+ E: You know, don't you, Higashi?
+ R: ты же знаешь, правда, хигаси?
+30 r447#4
+ E: It was the day after the 100 mil went missing.\nAfter Kaito-aniki got expelled.
+ R: это было на следующий день после того, как пропали 100 миллионов.\nпосле того, как кайто-аники исключили.
+31 r447#6
+ E: It was the day after the hundred mil went missing.\nAfter Kaito-aniki got expelled.
+ R: это было на следующий день после того, как пропали сто миллионов.\nпосле того, как кайто-аники исключили.
+32 r448#4
+ E: I bought some info from a dirty cop.\nLed me right to the name Red Nose.
+ R: я купил информацию у продажного копа.\nэто привело меня к рыжему носу.
+33 r448#6
+ E: I bought some info from a dirty cop, did some digging...\nLed me right to the name Red Nose.
+ R: я купил информацию у продажного копа, покопал немного...\nэто привело меня к рыжему носу.
+34 r449#4
+ E: I asked all around town,\n'til eventually I ended up down in the sewers.
+ R: я расспрашивал всех в городе,\nпока в конце концов не оказался в канализации.
+35 r449#6
+ E: I asked all around town,\n'til I ended up down in Kamurocho's sewers.
+ R: я расспрашивал всех в городе,\nпока не оказался в канализации камурочо.
+36 r451#4
+ E: But me and Red Nose...\nWe weren't the only two there.
+ R: но мы с рыжим носом...\nмы были там не одни.
+37 r451#6
+ E: But, turns out...\nRed Nose wasn't the only one there.
+ R: но, оказалось...\nрыжий нос был там не один.
+38 r452#4
+ E: You found Hamura, didn't you?
+ R: ты нашел хамуру, да?
+39 r452#6
+ E: ...Captain Hamura, too?
+ R: ...капитана хамуру тоже?
+40 r453#4
+ E: They were making a deal. Hamura was gonna get 90 mil,\nand Red Nose would've walked away alive.
+ R: они заключали сделку. хамура должен был получить 90 миллионов,\nа рыжий нос должен был уйти живым.
+41 r453#6
+ E: Yeah. Sounded like Hamura was gonna get 90 mil,\nand Red Nose would've walked away alive.
+ R: да. похоже, хамура должен был получить 90 миллионов,\nа рыжий нос должен был уйти живым.
+42 r454#4
+ E: And 10 million yen richer, at that.\nIt should've all been wrapped up, clean and easy...
+ R: и еще на 10 миллионов йен богаче.\nвсе должно было пройти чисто и гладко...
+43 r454#6
+ E: Not to mention 10 million yen richer.\nIt should've all been wrapped up, clean and easy...
+ R: не говоря уже о 10 миллионах йен.\nвсе должно было пройти чисто и гладко...
+44 r456#4
+ E: So you really didn't kill him, huh?
+ R: так ты действительно его не убивал?
+45 r456#6
+ E: So... you really didn't kill him, huh?
+ R: так... ты действительно его не убивал?
+46 r457#4
+ E: No. But... people know I was\nout looking for him.
+ R: нет. но... люди знают, что я\nего искал.
+47 r457#6
+ E: No. But that's not worth much.\nPeople know I was out searching the city for Red Nose.
+ R: нет. но это мало что значит.\nлюди знают, что я искал рыжего носа по всему городу.
+48 r458
+ E: My prints're all over the gun, too.
+ R: мои отпечатки на пистолете.
+49 r459
+ E: No matter how you look at it,\nI don't got an alibi.
+ R: как ни крути,\nу меня нет алиби.
+50 r460
+ E: <color=ｍonologue>(True. The cops probably <font_kind=yakuza_italic>would</font_kind> suspect him.)</color> 
+ R: <color=ｍonologue>(правда. копы, вероятно, будут его подозревать.)</color>
+51 r461#4
+ E: You said it yourself.\nI look like a real yakuza now.
+ R: ты сам сказал.\nя теперь выгляжу как настоящий якудза.
+52 r461#6
+ E: You said it yourself.\nI look like a real yakuza now, right?
+ R: ты сам сказал.\nя теперь выгляжу как настоящий якудза, правда?
+53 r462#4
+ E: I was thinking the same thing.
+ R: я думал о том же.
+54 r462#6
+ E: Funny. I was thinking the same thing.
+ R: забавно. я думал о том же.
+55 r463#4
+ E: Hey, what if we told Matsugane-san about this?\nThink he could put the squeeze on Hamura?
+ R: эй, а что, если мы расскажем об этом мацугане-сан?\nдумаешь, он сможет надавить на хамуру?
+56 r463#6
+ E: Hey, what if we told Matsugane-san about this?\nThink he could put the squeeze on the captain?
+ R: эй, а что, если мы расскажем об этом мацугане-сан?\nдумаешь, он сможет надавить на капитана?
+57 r464
+ E: Not a chance.\nThe boss can't stop him anymore.
+ R: ни единого шанса.\nбосс больше не может его остановить.
+58 r465
+ E: Telling him would just\nmake things worse.
+ R: если мы ему расскажем,\nбудет только хуже.
+59 r466#4
+ E: That's why Higashi kept it a secret.\nTough as it sounds, it was the right move.
+ R: поэтому хигаси держал это в секрете.\nкак бы тяжело это ни было, это был правильный шаг.
+60 r466#6
+ E: Even though Higashi knew, he didn't have a choice.\nHad to keep it secret.
+ R: хотя хигаси знал, у него не было выбора.\nпришлось держать это в секрете.
+61 r467#4
+ E: Right.\nHell of a thing.
+ R: верно.\nвот так дела.
+62 r467#6
+ E: ...Right.\nThat's too bad.
+ R: ...верно.\nочень жаль.
+63 r468#4
+ E: All right, I'm gonna go, Kaito-san.
+ R: ладно, я пойду, кайто-сан.
+64 r468#6
+ E: Well, I'm gonna go, Kaito-san.
+ R: ну, я пойду, кайто-сан.
+65 r469
+ E: Hm?
+ R: хм?
+66 r470#4
+ E: This is between the two of you now.\nI'm sure you've got a lot to catch up on.
+ R: теперь это между вами двумя.\nуверен, вам есть о чем поговорить.
+67 r470#6
+ E: You two have a lot to catch up on, right? It's fine.\nI don't wanna get in the way.
+ R: вам двоим есть о чем поговорить, правда? все нормально.\nя не хочу мешать.
+68 r472#4
+ E: Not sure what it is.\nI just... can't stand that guy.
+ R: не знаю, что это.\nпросто... терпеть не могу этого парня.
+69 r472#6
+ E: Not sure why...\nBut I can't stand that guy.
+ R: не знаю почему...\nно я терпеть не могу этого парня.
+70 r473#4
+ E: Yeah?
+ R: да?
+71 r473#6
+ E: Huh?
+ R: а?
+72 r474
+ E4: I mean, he's known you way longer than I have.\nAnd the boss has his back even though he never swore up.
+ E6: I mean, he's known you way longer than I have.\nAnd the boss has his back, even though he never swore up.
+ R: в смысле, он знает тебя гораздо дольше, чем я.\nи босс его поддерживает, хотя он никогда не клялся в верности.
+73 r475#4
+ E: I dunno.\nSomething's just off about him.
+ R: не знаю.\nчто-то в нем не так.
+74 r475#6
+ E: I dunno, guy just gets under my skin.
+ R: не знаю, он просто действует мне \n на нервы.
+75 r476#4
+ E: Hey. You ever hear what\nhappened to his dad?
+ R: эй. ты когда-нибудь слышал, что\nслучилось с его отцом?
+76 r476#6
+ E: ...Higashi. You never heard about\nTak's dad, right?
+ R: ...хигаси. ты никогда не слышал о\nпапе така, верно?
+77 r477#4
+ E: Nope. What happened?
+ R: нет. что случилось?
+78 r477#6
+ E: Nope.\nWhat happened?
+ R: нет.\nчто случилось?
+79 r478#4
+ E: Lemme start from the beginning.\nFrom what I've heard, he was a stand-up guy.
+ R: начну с начала.\nнасколько я слышал, он был порядочным человеком.
+80 r478#6
+ E: Lemme start from the beginning.\nHe's the one who taught Tak martial arts.
+ R: начну с начала.\nэто он научил така боевым искусствам.
+81 r479#4
+ E: Taught him kung-fu and everything.
+ R: научил его кунг-фу и всему остальному.
+82 r479#6
+ E: Sounded like a real standup guy.
+ R: казался порядочным человеком.
+83 r480#4
+ E: He was a lawyer, too.
+ R: он еще и адвокатом был.
+84 r480#6
+ E: And, well... he was a lawyer, too.
+ R: и, кстати... он еще и адвокатом \n был.
+85 r481#4
+ E: Oh yeah?
+ R: да ну?
+86 r481#6
+ E: Huh...
+ R: хм...
+87 r482#4
+ E: Things changed when Tak was fifteen.
+ R: все изменилось, когда таку было пятнадцать.
+88 r482#6
+ E: But things changed when Tak was fifteen.
+ R: но все изменилось, когда таку было \n пятнадцать.
+89 r483
+ E: His dad took on a dead-to-rights murder case,\nand actually managed to get an acquittal. 
+ R: его отец взял безнадежное дело об убийстве,\nи ему удалось добиться оправдательного приговора.
+90 r484#4
+ E: One of the victim's relatives\nwasn't too happy about that, though...
+ R: один из родственников жертвы\nбыл этим не очень доволен...
+91 r484#6
+ E: But, uh... one of the victim's relatives\nwasn't too happy about that.
+ R: но, э... один из родственников жертвы\nбыл этим не очень доволен.
+92 r485#4
+ E: Huh?
+ R: а?
+93 r485#6
+ E: Oh...
+ R: о...
+94 r486#4
+ E: When Tak was younger,\nboth his parents were stabbed to death.
+ R: когда так был младше,\nего родители были зарезаны.
+95 r486#6
+ E: Tak's parents... were stabbed to death\nwith a kitchen knife.
+ R: родителей така... зарезали\nкухонным ножом.
+96 r487#4
+ E: Tak was at a friend's house\nwhen it happened.
+ R: так был в гостях у друга,\nкогда это случилось.
+97 r487#6
+ E: Back then, Tak kinda resented his parents for\nthe long hours they were working...
+ R: тогда так немного обижался на родителей за то,\nчто они много работали...
+98 r488#4
+ E: He was there to avoid them,\npissed about the hours they were working.
+ R: он был там, чтобы избежать их,\nзлясь на то, сколько они работают.
+99 r488#6
+ E: He was crashing at a friend's house\nwhen it all went down.
+ R: он ночевал у друга,\nкогда все произошло.
+100 r489#4
+ E: But maybe if he'd been home...\nMaybe he could've done something. Anything.
+ R: но, может быть, если бы он был дома...\nможет быть, он мог бы что-то сделать. что угодно.
+101 r489#6
+ E: But if he had been home...\nMaybe he could've stopped the killer.
+ R: но если бы он был дома...\nможет быть, он мог бы остановить убийцу.
+102 r490#4
+ E: Maybe his parents would still be alive.
+ R: может быть, его родители были бы \n еще живы.
+103 r490#6
+ E: Maybe they'd still be alive.
+ R: может быть, они были бы еще \n живы.
+104 r491#4
+ E: So this guy who killed the family...\nThey ever catch him?
+ R: так этот парень, который убил семью...\nего поймали?

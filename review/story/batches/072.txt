@@ -1,0 +1,388 @@
+## speech_list_judge_main_c07
+1 r158#4
+ E: Which I guess means another visit\nto our old friend Ayabe, huh?
+ R: что, похоже, означает еще один визит\nк нашему старому другу аябе, да?
+2 r158#6
+ E: Which I guess means... another visit\nto our old friend Ayabe, huh?
+ R: что, похоже, означает... еще один визит\nк нашему старому другу аябе, да?
+3 r159#4
+ E: I'm way ahead of you.\nCalled him myself last night, but uh...
+ R: я тебя опередил.\nзвонил ему вчера вечером, но...
+4 r159#6
+ E: Yep. Way ahead of you.\nCalled him myself last night, but uh...
+ R: ага. я тебя опередил.\nзвонил ему вчера вечером, но...
+5 r160
+ E: But what?
+ R: но что?
+6 r161#4
+ E: His hands are tied 'cause of all\nthis Kuroiwa business.
+ R: у него связаны руки из-за всей\nэтой истории с куроивой.
+7 r161#6
+ E: His hands are tied 'cause of\nall this Kuroiwa business.
+ R: у него связаны руки из-за\nвсей этой истории с куроивой.
+8 r162
+ E: Should've known.
+ R: так и знал.
+9 r163#4
+ E: We got someone else coming in his place, though.\nMeeting at the same place as before. L'Amant.
+ R: но у нас есть кто-то другой на его место.\nвстреча в том же месте, что и раньше. л'амант.
+10 r163#6
+ E: We got someone else coming in his place, though.\nMeeting at L'Amant, like before.
+ R: но у нас есть кто-то другой на его место.\nвстреча в л'аманте, как и раньше.
+11 r164
+ E: You're gonna come, right?
+ R: ты пойдешь, правда?
+12 r165#4
+ E: Sure, let's do it.
+ R: конечно, пойдем.
+13 r165#6
+ E: Yeah, of course.
+ R: да, конечно.
+14 r167#4
+ E: Looks like we got some company.
+ R: похоже, у нас гости.
+15 r167#6
+ E: Look at that. Seems like\nwe got some company.
+ R: смотри-ка. похоже,\nу нас гости.
+16 r168#4
+ E: Mmhm.
+ R: угу.
+17 r168#6
+ E: Yeah.
+ R: ага.
+18 r169
+ E: Hold up.\nThese guys're Matsugane.
+ R: погоди.\nэти парни из мацуганэ.
+19 r170#4
+ E: Weird. I don't think\nthey're too happy with us.
+ R: странно. не думаю,\nчто они нам рады.
+20 r170#6
+ E: What's their deal?\nThey don't look very happy with us.
+ R: в чем дело?\nони выглядят не очень довольными нами.
+21 r171#4
+ E: Oh yeah? What gave it away?
+ R: да ну? а с чего ты \n взял?
+22 r171#6
+ E: Yeah?\nWonder why that might be?
+ R: да?\nинтересно, почему?
+23 r172#4
+ E: Maybe they think we're working\nwith the Kyorei Clan.
+ R: может, они думают, что мы работаем\nс кланом кёрей.
+24 r172#6
+ E: If I had to guess...\nThey think we're working with the Kyorei?
+ R: если бы мне пришлось гадать...\nони думают, что мы работаем с кёрей?
+25 r173 [кальк]
+ E4: Either way, doesn't look\nlike they wanna talk it over!
+ E6: Either way, doesn't look like\nthey wanna talk it over!
+ R: в любом случае, не похоже,\nчто они хотят это обсуждать!
+26 r174#4
+ E: C'mon, Tak.\nLet's get outta here.
+ R: пошли, так.\nдавай уйдем отсюда.
+27 r174#6
+ E: C'mon.\nLet's get outta here, Tak. 
+ R: пошли.\nдавай уйдем отсюда, так.
+28 r175#4
+ E: Right.
+ R: хорошо.
+29 r175#6
+ E: Yeah.
+ R: ага.
+30 r176#4
+ E: All we gotta do now\nis meet up with Ayabe's boy.
+ R: теперь нам нужно только\nвстретиться с парнем аябе.
+31 r176#6
+ E: Here we are.\nNow to meet up with Ayabe's boy.
+ R: вот мы и здесь.\nтеперь нужно встретиться с парнем аябе.
+32 r177
+ E: Any idea what he looks like?
+ R: есть идеи, как он выглядит?
+33 r178#4
+ E: Nope.\nBet he'll talk to us first, though.
+ R: нет.\nно, держу пари, он сам к нам подойдет.
+34 r178#6
+ E: Nope.\nHe'll probably ID us, though.
+ R: нет.\nно он, вероятно, сам нас найдет.
+35 r179#4
+ E: Let's hope so.\nWell, time to start looking.
+ R: будем надеяться.\nчто ж, пора начинать искать.
+36 r179#6
+ E: Let's hope so.\nTime to start looking.
+ R: будем надеяться.\nпора начинать искать.
+37 r180
+ E: Um... Excuse me, sir.
+ R: хм... извините, сэр.
+38 r181
+ E: Hm?
+ R: хм?
+39 r182#4
+ E: Are you talking to me?
+ R: вы со мной разговариваете?
+40 r182#6
+ E: Are you, uh... talking to me?
+ R: вы, э... со мной разговариваете?
+41 r183
+ E: Sit. Seat next to me.\nHurry.
+ R: садитесь. рядом со мной.\nбыстрее.
+42 r184
+ E: Hm?
+ R: хм?
+43 r185#4
+ E: Ahem! Hey!
+ R: кхм! эй!
+44 r185#6
+ E: Er— Ahem! Hey!
+ R: э... кхм! эй!
+45 r186
+ E: Hm?
+ R: хм?
+46 r187
+ E: Do I know you, or...?
+ R: мы знакомы, или...?
+47 r188
+ E: This is no time for jokes.
+ R: сейчас не время для шуток.
+48 r189#4
+ E: I'm... not?
+ R: я... нет?
+49 r189#6
+ E: Jokes?
+ R: шутки?
+50 r190#4
+ E: Can you please?
+ R: можно, пожалуйста?
+51 r190#6
+ E: Seriously.
+ R: серьезно.
+52 r191#4
+ E: Now, are you okay\ndoing this here?
+ R: так, ты в порядке с тем, чтобы\nделать это здесь?
+53 r191#6
+ E: Are you okay\ndoing this in public?
+ R: ты в порядке с тем, чтобы\nделать это на публике?
+54 r192#4
+ E: Or would you rather go somewhere\na little quieter?
+ R: или ты предпочла бы пойти куда-нибудь\nпотише?
+55 r192#6
+ E: Or would you rather go\nsomewhere a little quieter?
+ R: или ты предпочла бы пойти\nкуда-нибудь потише?
+56 r193
+ E4: Whoa, can we slow down for a second?
+ E6: Whoa, can we slow down\nfor a second?
+ R: подожди, можно помедленнее?
+57 r194#4
+ E: No, we can't.\nLet's get this over with.
+ R: нет, нельзя.\nдавай покончим с этим.
+58 r194#6
+ E: No, we can't.\nLet's just do it already.
+ R: нет, нельзя.\nдавай уже сделаем это.
+59 r195#4
+ E: Yeah, but, doing it right here?
+ R: да, но делать это прямо здесь?
+60 r195#6
+ E: Well, that <font_kind=yakuza_italic>is</font_kind> tempting, but...
+ R: ну, это заманчиво, но...
+61 r196#4
+ E: Sorry!?
+ R: извините!?
+62 r196#6
+ E: Huh!?
+ R: а!?
+63 r197#4
+ E: Listen, you're very pretty, and you clearly\nknow what you're about, but...
+ R: слушай, ты очень красивая, и ты явно\nзнаешь, чего хочешь, но...
+64 r197#6
+ E: You're clearly the impulsive, passionate type.\nAnd that's totally fine!
+ R: ты явно импульсивная и страстная натура.\nи это совершенно нормально!
+65 r198#4
+ E: I'm more of a "take it slow" kinda guy, you know?\nI don't like to rush into these things...
+ R: я больше из тех, кто "не торопится", понимаешь?\nя не люблю спешить в таких вещах...
+66 r198#6
+ E: But I'm more of a "take it slow" guy myself.\nI mean, I barely know you...
+ R: но я сам больше из тех, кто "не торопится".\nв смысле, я тебя едва знаю...
+67 r199
+ E: Yagami-kun!\nCan you seriously not tell it's me!?
+ R: ягами-кун!\nты серьезно не можешь понять, что это я!?
+68 r200#4
+ E: Wait. Who?
+ R: подожди. кто?
+69 r200#6
+ E: Huh? Who?
+ R: а? кто?
+70 r201#4
+ E: What the heck!? Mafuyu!?
+ R: какого черта!? мафую!?
+71 r201#6
+ E: What the... Mafuyu!?
+ R: что за... мафую!?
+72 r202#4
+ E: I hate to break it to you, but when a woman comes on\nthat strong, she's not after what you think she is.
+ R: не хочу тебя расстраивать, но когда женщина так напористо себя ведет,\nей нужно не то, что ты думаешь.
+73 r202#6
+ E: I'm not exactly impulsive <font_kind=yakuza_italic>or</font_kind> passionate.\nSorry to break it to you.
+ R: я не такая уж импульсивная или страстная.\nизвини, что разочаровываю.
+74 r203#4 [кальк]
+ E: Right, uh... Anyway.\nWhat are you doing here?
+ R: хорошо, э... в любом случае.\nчто ты здесь делаешь?
+75 r203#6 [кальк]
+ E: No, uh... Anyway,\nWhat are you doing here?
+ R: нет, э... в любом случае,\nчто ты здесь делаешь?
+76 r204
+ E: I'm here on behalf of Ayabe.
+ R: я здесь от имени аябе.
+77 r205#4
+ E: Wait, but... Really?\nWhy did Ayabe send you?
+ R: подожди, но... правда?\nзачем аябе тебя послал?
+78 r205#6
+ E: You're... uh... Ayabe sent you?
+ R: ты... э... аябе тебя послал?
+79 r206
+ E: He gave me a call this morning out of the blue.\nSaid he needed me to help you in his stead.
+ R: он позвонил мне сегодня утром как снег на голову.\nсказал, что ему нужно, чтобы я помогла тебе вместо него.
+80 r207#4
+ E: Here's the investigation report on Hashiki's murder.\nThis is what you want, right?
+ R: вот отчет о расследовании убийства хашики.\nэто то, что ты хотел, верно?
+81 r207#6
+ E: Here's the report. All the info on Hashiki's murder.\nThis is what you want, right?
+ R: вот отчет. вся информация об убийстве хашики.\nэто то, что ты хотел, верно?
+82 r208#4
+ E: You took it from the prosecutor's office?\nIsn't that, y'know... problematic?
+ R: ты взяла его из прокуратуры?\nразве это, знаешь... не проблема?
+83 r208#6
+ E: You took it from the prosecutor's office?\nIs that legal?
+ R: ты взяла его из прокуратуры?\nэто законно?
+84 r209#4
+ E: Hence the disguise.\nThink it's okay to hand it over here?
+ R: поэтому и маскировка.\nдумаешь, здесь нормально его передать?
+85 r209#6
+ E: Hence the disguise.\nIs a hand-off too noticeable here?
+ R: поэтому и маскировка.\nпередача здесь не слишком заметна?
+86 r210#4
+ E: This is really intense.
+ R: это очень напряженно.
+87 r210#6
+ E: ...I'm honestly pretty nervous.
+ R: ...честно говоря, я довольно нервничаю.
+88 r211#4
+ E: Try to stay calm.
+ R: постарайся сохранять спокойствие.
+89 r211#6
+ E: Don't overthink it.
+ R: не забивай голову.
+90 r212
+ E4: It's okay. Think of it as a thank you\nfor saving me yesterday.
+ E6: It's okay. Think of this as a thank you\nfor saving me yesterday.
+ R: все в порядке. считай это благодарностью\nза то, что спас меня вчера.
+91 r213#4
+ E: One more thing.\nRegarding Prosecutor Izumida.
+ R: и еще кое-что.\nнасчет прокурора изумиды.
+92 r213#6
+ E: One more thing.\nIt's about Izumida-san.
+ R: и еще кое-что.\nнасчет изумиды-сан.
+93 r214#4
+ E: Hm?
+ R: хм?
+94 r214#6
+ E: Huh?
+ R: а?
+95 r215#4
+ E: They're planning to arrest you under suspicion\nof murdering Shintani-sensei.
+ R: они планируют арестовать тебя по подозрению\nв убийстве синтани-сенсея.
+96 r215#6
+ E: They're planning to arrest you\nunder suspicion of murdering Shintani-sensei.
+ R: они планируют арестовать тебя\nпо подозрению в убийстве синтани-сенсея.
+97 r216
+ E: I suggest you figure something out quick.
+ R: советую тебе что-нибудь придумать побыстрее.
+98 r217
+ E: Will do. Thanks.
+ R: сделаю. спасибо.
+99 r218#4
+ E: Bye then.
+ R: тогда пока.
+100 r218#6
+ E: See you.
+ R: увидимся.
+101 r219#4
+ E: Who was that?\nShe was smoking.
+ R: кто это был?\nона курила.
+102 r219#6
+ E: Who was that?\nGirl was fine.
+ R: кто это был?\nдевушка была огонь.
+103 r220#4
+ E: That was Ayabe's replacement.
+ R: это была замена аябе.
+104 r220#6
+ E: Ayabe's replacement.
+ R: замена аябе.
+105 r221#4
+ E: Huh? What do we got here?
+ R: а? что у нас тут?
+106 r221#6
+ E: Huh?\nWhat do we got here?
+ R: а?\nчто у нас тут?
+107 r222#4
+ E: This is... the investigation report.\nFrom Hashiki's murder.
+ R: это... отчет о расследовании.\nоб убийстве хашики.
+108 r222#6
+ E: This is... the case file?\nFrom Hashiki's murder.
+ R: это... материалы дела?\nоб убийстве хашики.
+109 r223#4
+ E: Mafuyu stole it from the prosecutor's office.
+ R: мафую украла его из прокуратуры.
+110 r223#6
+ E: Mafuyu stole it from the\nprosecutor's office.
+ R: мафую украла его из\nпрокуратуры.
+111 r224#4
+ E: Mafuyu-chan? \nAre you saying that woman was... her?
+ R: мафую-тян? \nты хочешь сказать, что эта женщина была... ею?
+112 r224#6
+ E: Mafuyu-chan? Wait, you mean...\nThen that girl was...
+ R: мафую-тян? подожди, ты имеешь в виду...\nтогда эта девушка была...
+113 r225#4
+ E: Yeah, I just made the same mistake...
+ R: да, я только что совершил ту \n же ошибку...
+114 r225#6
+ E: I just made the same mistake...
+ R: я только что совершил ту же \n ошибку...
+115 r226#4
+ E: You should check this stuff out, Tak.
+ R: тебе стоит взглянуть на это, так.
+116 r226#6
+ E: Hey. Take a look at this.\nWe've got Hashiki's whole bio.
+ R: эй. взгляни на это.\nу нас есть полная биография хашики.
+117 r227
+ E: This is Hashiki's resume.\nLooks like he was pretty well-educated.
+ R: это резюме хашики.\nпохоже, он был довольно хорошо образован.
+118 r228#4
+ E: They brought him on as\nvice director four years ago.
+ R: они взяли его на должность\nзазамдиректора четыре года назад.
+119 r228#6
+ E: They made him the ADDC's vice director\nfour years ago.
+ R: они сделали его замом директора addc\nчетыре года назад.
+120 r229
+ E: Meaning he was already with the ADDC\nwhen you were busting your ass defending Okubo.
+ R: то есть он уже работал в addc,\nкогда ты рвал задницу, защищая окубо.
+121 r230#4
+ E: Seems like he and Kido were responsible\nfor deciding how much money to give each project.
+ R: похоже, он и кидо отвечали\nза распределение финансирования проектов.
+122 r230#6
+ E: So he and Kido handled funding allocation\nfor each project.
+ R: итак, он и кидо занимались распределением финансирования\nдля каждого проекта.
+123 r231#4
+ E: Hashiki had more influence than I realized.
+ R: влияние хашики было больше, чем я \n думал.
+124 r231#6
+ E: Looks like Hashiki had more influence\nat the ADDC than I realized.
+ R: похоже, влияние хашики в addc было больше,\nчем я думал.
+125 r232
+ E: <color=ｍonologue>(And that's why Kajihira lured him over\nto his side.)</color>
+ R: <color=ｍonologue>(именно поэтому каджихира переманил его\nна свою сторону.)</color>
+126 r233#4
+ E: This here is a map of the crime scene.
+ R: это карта места преступления.
+127 r233#6
+ E: This here is a map\nof the crime scene.
+ R: это карта\nместа преступления.
+128 r234
+ E: Hashiki was found lying here.
+ R: хашики нашли лежащим здесь.

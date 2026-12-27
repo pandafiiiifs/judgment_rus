@@ -1,0 +1,169 @@
+## speech_list_judge_main_c09
+1 r7#6 [формат; имя/термин]
+ -1 They were desperate.\nStill, we did manage to talk to Hamura. | они были в отчаянии.\nно с хамурой нам всё-таки удалось поговорить.
+ E: And... that's how you found out Shono is the one\ngiving him orders, yes? Not Director Kido.
+ O: и... именно так ты узнал, что \n шoно отдает ему приказы, да? не директор кидо.
+ N: и... так ты и узнал, что приказы ему\nотдаёт шоно, да? не директор кидо.
+ W: то же
+ +1 That's what I read from\nHamura's face, anyway. | по крайней мере, так мне показалось\nпо выражению лица хамуры.
+2 r8#4 [смысл; смысл]
+ -1 Which is how you found out Shono is the one\ngiving him orders, right? Not Director Kido. | так ты и узнал, что приказы ему отдаёт\nшоно, верно? не директор кидо.
+ E: Yup. At least, that's the\nlook he was giving us.
+ O: ага. по крайней мере, так\nон на нас смотрел.
+ N: ага. во всяком случае, это\nчиталось в его взгляде.
+ W: «that's the look he was giving us» — это читалось во взгляде, а не «так он на нас смотрел»
+ +1 You... can tell that just from a look? | ты... понял это просто по\nвзгляду?
+3 r9#4 [калька; калька]
+ -1 Yup. At least, that's the\nlook he was giving us. | ага. во всяком случае, это\nчиталось в его взгляде.
+ E: You... can tell that just from a look?
+ O: ты... можешь сказать это просто по \n взгляду?
+ N: ты... понял это просто по\nвзгляду?
+ W: «can tell» → не «можешь сказать»
+ +1 Gimme a break.\nI don't know how else to put it. | да брось.\nне знаю, как ещё это объяснить.
+4 r10#4 [калька; калька]
+ -1 You... can tell that just from a look? | ты... понял это просто по\nвзгляду?
+ E: Gimme a break.\nI don't know how else to put it.
+ O: дай мне передохнуть.\nя не знаю, как еще это сказать.
+ N: да брось.\nне знаю, как ещё это объяснить.
+ W: «gimme a break» → не «дай мне передохнуть»
+ +1 Well, I guess that look is all\nwe have to go off. | ну, видимо, этот взгляд — всё,\nна что мы можем опираться.
+5 r13#4 [калька; калька]
+ -1 Did you come to taunt me or help me? | ты пришел, чтобы насмехаться надо мной\nили помочь мне?
+ E: Don't be mean, Yagami-san.\nOf course I came to help.
+ O: не будь злым, ягами-сан.\nконечно, я пришел помочь.
+ N: не вредничай, ягами-сан.\nконечно, я пришёл помочь.
+ W: «don't be mean» → не «не будь злым»
+ +1 Help how? | как помочь?
+6 r16#4 [калька; калька]
+ -1 I found someone who's an expert on AD-9. | я нашел эксперта по ad-9.
+ E: Looking into that research paper might be our\nbest shot at finding more leads.
+ O: изучение этой исследовательской работы может быть нашим\nлучшим шансом найти больше зацепок.
+ N: лучше всего искать новые зацепки\nв той исследовательской работе.
+ W: «изучение... может быть нашим лучшим шансом» — дословно
+ +1 And I don't know about you,\nbut I can't understand a word of what it says. | не знаю, как ты,\nа я там ни слова не понимаю.
+7 r17#4 [калька; калька]
+ -1 Looking into that research paper might be our\nbest shot at finding more leads. | лучше всего искать новые зацепки\nв той исследовательской работе.
+ E: And I don't know about you,\nbut I can't understand a word of what it says.
+ O: и я не знаю, как ты,\nно я не понимаю ни слова из того, что там написано.
+ N: не знаю, как ты,\nа я там ни слова не понимаю.
+ W: «and I don't know about you» → не «и я не знаю, как ты»
+ +1 Yup, same. | ага, я тоже.
+8 r17#6 [калька; калька]
+ -1 If we want leads, it might be best\nif we focus on the research paper. | если нам нужны зацепки, лучше всего\nсосредоточиться на исследовательской работе.
+ E: And I don't know about you,\nbut I can't understand a word of what it says.
+ O: и я не знаю, как ты,\nно я не понимаю ни слова из того, что там написано.
+ N: не знаю, как ты,\nа я там ни слова не понимаю.
+ W: «and I don't know about you» → не «и я не знаю, как ты»
+ +1 Same. | то же самое.
+9 r22#4 [калька; калька]
+ -1 Just... don't get mad, okay? | только... не злись, ладно?
+ E: Mad? Why would I get mad?
+ O: злиться? почему я должен злиться?
+ N: злиться? с чего бы?
+ W: «why would I get mad» → не «почему я должен злиться»
+ +1 Well, that expert I found...\nIt's Hattori-san, that journalist you kinda hate. | ну, тот эксперт, которого я нашёл...\nэто хаттори-сан, журналист, которого ты недолюбливаешь.
+10 r22#6 [калька; калька]
+ -1 Just... don't get mad, okay? | только... не злись, ладно?
+ E: Why would I?
+ O: почему я должен?
+ N: с чего бы?
+ W: то же
+ +1 That expert I found...\nIt's Hattori-san, the journalist. | тот эксперт, которого я нашел...\nэто хаттори-сан, журналист.
+11 r25#4 [смысл; смысл]
+ -1 What? | что?
+ E: Please, he's written a lot of articles on AD-9\nand has interviewed all the top medical researchers.
+ O: пожалуйста, он написал много статей об ad-9\nи взял интервью у всех ведущих медицинских исследователей.
+ N: ну послушай, он написал много статей об ad-9\nи брал интервью у всех ведущих медиков-исследователей.
+ W: «Please» здесь — уговоры («ну послушай»), а не «пожалуйста»
+ +1 That guy? Seriously?\nThis has gotta be some kind of joke. | этот парень? серьёзно?\nэто, должно быть, шутка.
+12 r32#4 [калька; калька]
+ -1 That research could contain vital information\nfor this case we're building. | в этом исследовании может быть очень важная\nинформация для нашего дела.
+ E: This isn't an opportunity\nwe can afford to miss.
+ O: это возможность,\nкоторую мы не можем упустить.
+ N: такой шанс упускать нельзя.
+ W: «this isn't an opportunity we can afford to miss» → не «это возможность, которую мы не можем упустить»
+ +1 But if we ask him for help now,\nhe's gonna want something in return later... | но если мы попросим его о помощи сейчас,\nпотом он потребует что-то взамен...
+13 r32#6 [калька; калька]
+ -1 That research could contain vital information\nfor this case we're building. | в этом исследовании может быть очень важная\nинформация для нашего дела.
+ E: This isn't an opportunity\nwe can afford to miss.
+ O: это возможность,\nкоторую мы не можем упустить.
+ N: такой шанс упускать нельзя.
+ W: «this isn't an opportunity we can afford to miss» → не «это возможность, которую мы не можем упустить»
+ +1 Yeah, but when you\nask the devil for a favor... | да, но когда ты\nпросишь дьявола об услуге...
+14 r33#4 [калька; калька]
+ -1 This isn't an opportunity\nwe can afford to miss. | такой шанс упускать нельзя.
+ E: But if we ask him for help now,\nhe's gonna want something in return later...
+ O: но если мы попросим его о помощи сейчас,\nон захочет что-то взамен позже...
+ N: но если мы попросим его о помощи сейчас,\nпотом он потребует что-то взамен...
+ W: «он захочет что-то взамен позже» — порядок слов
+ +1 Hattori-san's waiting for you at Kyushu No. 1 Star.\nApparently he's doing a story on them. | хаттори-сан ждет тебя в "звезде кюсю н.1".\nпохоже, он делает о них репортаж.
+15 r38#4 [калька; калька]
+ -1 Hm? Oh, I didn't notice\nyou there, Yagami-san. | хм? о, я не заметил\nтебя здесь, ягами-сан.
+ E: Don't tell me you're using a phone camera\nto take pictures for your article.
+ O: не говори мне, что ты используешь камеру телефона,\nчтобы делать снимки для своей статьи.
+ N: только не говори, что снимаешь\nдля статьи на телефон.
+ W: «don't tell me you're using a phone camera» → не «не говори мне, что ты используешь камеру телефона»
+ +1 The resolution on these things is plenty high\nnowadays. You have a problem? | на этих штуках сейчас очень высокое разрешение.\nтебя что-то не устраивает?
+16 r38#6 [калька; калька]
+ -1 Hm? Oh, I didn't notice you\nthere, Yagami-san. | хм? о, я не заметил тебя\nздесь, ягами-сан.
+ E: Don't tell me you're using a phone camera\nto take pictures for your article.
+ O: не говори мне, что ты используешь камеру телефона,\nчтобы делать снимки для своей статьи.
+ N: только не говори, что снимаешь\nдля статьи на телефон.
+ W: «don't tell me you're using a phone camera» → не «не говори мне, что ты используешь камеру телефона»
+ +1 Yes. The resolution on these things is plenty high nowadays.\nThat a problem? | да. на этих штуках сейчас очень высокое разрешение.\nчто-то не так?
+17 r39#4 [калька; калька]
+ -1 Don't tell me you're using a phone camera\nto take pictures for your article. | только не говори, что снимаешь\nдля статьи на телефон.
+ E: The resolution on these things is plenty high\nnowadays. You have a problem?
+ O: разрешение на этих штуках сейчас достаточно высокое.\nу тебя есть проблема?
+ N: на этих штуках сейчас очень высокое разрешение.\nтебя что-то не устраивает?
+ W: «you have a problem?» → не «у тебя есть проблема?»
+ +1 Not really, no. | ну, не то чтобы.
+18 r39#6 [калька; калька]
+ -1 Don't tell me you're using a phone camera\nto take pictures for your article. | только не говори, что снимаешь\nдля статьи на телефон.
+ E: Yes. The resolution on these things is plenty high nowadays.\nThat a problem?
+ O: да. разрешение на этих штуках сейчас достаточно высокое.\nэто проблема?
+ N: да. на этих штуках сейчас очень высокое разрешение.\nчто-то не так?
+ W: «that a problem?» → не «это проблема?»
+ +1 Not really, no. | ну, не то чтобы.
+19 r40#4 [калька; калька]
+ -1 The resolution on these things is plenty high\nnowadays. You have a problem? | на этих штуках сейчас очень высокое разрешение.\nтебя что-то не устраивает?
+ E: Not really, no.
+ O: не совсем, нет.
+ N: ну, не то чтобы.
+ W: «not really, no» → не «не совсем, нет» (текст общий с r602 — одна запись в архиве)
+ +1 Just didn't know sensationalist\nfood columns were a thing. | просто не знал, что бывают\nжёлтые кулинарные колонки.
+20 r40#6 [калька; калька]
+ -1 Yes. The resolution on these things is plenty high nowadays.\nThat a problem? | да. на этих штуках сейчас очень высокое разрешение.\nчто-то не так?
+ E: Not really, no.
+ O: не совсем, нет.
+ N: ну, не то чтобы.
+ W: «not really, no» → не «не совсем, нет» (текст общий с r602 — одна запись в архиве)
+ +1 Turning into a gourmet reporter\nor something? | превращаешься в ресторанного критика\nили что-то в этом роде?
+21 r41#4 [калька; калька]
+ -1 Not really, no. | ну, не то чтобы.
+ E: Just didn't know sensationalist\nfood columns were a thing.
+ O: просто не знал, что сенсационные\nкулинарные колонки - это вещь.
+ N: просто не знал, что бывают\nжёлтые кулинарные колонки.
+ W: «were a thing» → не «это вещь»
+ +1 I only report on things that interest me.\nThat's my professional philosophy. | я пишу только о том, что мне интересно.\nэто моя профессиональная философия.
+22 r43#4 [калька; калька]
+ -1 I only report on things that interest me.\nThat's my professional philosophy. | я пишу только о том, что мне интересно.\nэто моя профессиональная философия.
+ E: Well is it gonna take a while?\nI'm here to talk.
+ O: ну, это займет много времени?\nя здесь, чтобы поговорить.
+ N: это надолго?\nя пришёл поговорить.
+ W: «I'm here to talk» → не «я здесь, чтобы поговорить»
+ +1 Don't worry,\nI'll be done soon. | не волнуйся,\nя скоро закончу.
+23 r43#6 [калька; калька]
+ -1 I only report on things that interest me.\nThat's my professional philosophy. | я пишу только о том, что мне интересно.\nэто моя профессиональная философия.
+ E: Well is it gonna take a while?\nI'm here to talk.
+ O: ну, это займет много времени?\nя здесь, чтобы поговорить.
+ N: это надолго?\nя пришёл поговорить.
+ W: «I'm here to talk» → не «я здесь, чтобы поговорить»
+ +1 I'll be done in a sec. | я закончу через секунду.
+24 r47#4 [калька; калька]
+ -1 Yes. Hattori-san is making\ntime especially for you. | да. хаттори-сан выделяет\nвремя специально для тебя.
+ E: There's no reason for me to come along.
+ O: нет причин, чтобы я шел с \n тобой.
+ N: мне незачем\nс тобой идти.
+ W: «нет причин, чтобы я шел» — как в варианте #6
+ +1 Just imagine you're going for a nice bowl of ramen.\nYou'll be done before you know it. | представь, что ты идешь за вкусной порцией рамэна.\nмигом обернешься.

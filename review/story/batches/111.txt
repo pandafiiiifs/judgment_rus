@@ -1,0 +1,355 @@
+## speech_list_judge_main_c10
+1 r49#6
+ E: Hey Tak... You sure we should be\nout in broad daylight?
+ R: эй, так... ты уверен, что нам можно\nвот так разгуливать средь бела дня?
+2 r50#4
+ E: Good point. Shono could be sending\nhis assassin after us as we speak.
+ R: хорошая мысль. шоно мог послать\nсвоего убийцу за нами прямо сейчас.
+3 r50#6
+ E: Good point. Shono could be sending\nthe Mole after us right now.
+ R: хорошая мысль. шоно мог послать\nкрота за нами прямо сейчас.
+4 r51
+ E: We could get attacked at any time.
+ R: на нас могут напасть в любой \n момент.
+5 r52#4
+ E: Heh, thought so.
+ R: хех, так и думал.
+6 r52#6
+ E: Figured as much.
+ R: так и думал.
+7 r53#4
+ E: Where the hell's Higashi going?
+ R: куда, черт возьми, идет хигаси?
+8 r53#6
+ E: Where the hell you going, Higashi...?
+ R: куда, черт возьми, ты идешь, хигаси...?
+9 r54#4
+ E: No clue... but he's alone now.\nWe could just walk up to him and ask.
+ R: без понятия... но он сейчас один.\nмы могли бы просто подойти к нему и спросить.
+10 r54#6
+ E: You know what? He's alone now.\nWe could just walk up to him and ask.
+ R: знаешь что? он сейчас один.\nмы могли бы просто подойти к нему и спросить.
+11 r55#4
+ E: You really think he's gonna listen to us?\nHaven't talked to him since our fight at that restaurant.
+ R: думаешь, он нас послушает?\nмы с ним не разговаривали с нашей драки в том ресторане.
+12 r55#6
+ E: You really think he's gonna listen to us?\nHaven't talked to him since our fight.
+ R: думаешь, он нас послушает?\nмы с ним не разговаривали с нашей драки.
+13 r56
+ E: Worst thing that happens is he says no.
+ R: в худшем случае он скажет "нет".
+14 r57
+ E: Huh, guess you got a point there.\nAll right, let's give it a shot.
+ R: хм, пожалуй, ты прав.\nладно, попробуем.
+15 r58#4
+ E: What the? He's bolting!
+ R: что за...? он удирает!
+16 r58#6 [кальк]
+ E: Huh...? What the hell? He's boltin'!
+ R: а...? что за черт? он смывается!
+17 r59
+ E: Why!?
+ R: почему!?
+18 r62
+ E: What, you done running?
+ R: что, уже набегался?
+19 r63#4
+ E: I wasn't running away.\nNot from you, anyway.
+ R: я не убегал.\nпо крайней мере, не от тебя.
+20 r63#6
+ E: ...Guess so. But it wasn't you\nI was runnin' from.
+ R: ...наверное. но не от тебя\nя убегал.
+21 r64
+ E: Huh?
+ R: а?
+22 r65#4
+ E: I just couldn't let the family\nsee us talking. You get it?
+ R: я просто не мог позволить семье\nувидеть, как мы разговариваем. понимаешь?
+23 r65#6
+ E: If the family saw us talkin',\nwe'd both be screwed.
+ R: если бы семья увидела, как мы говорим,\nнам обоим бы не поздоровилось.
+24 r66#4
+ E: So then you'll hear us out?
+ R: тогда ты нас выслушаешь?
+25 r66#6
+ E: So... you'll talk?
+ R: так... ты поговоришь?
+26 r67
+ E: Higashi... You fuckin'...
+ R: хигаси... ты, блин...
+27 r68#4
+ E: He's not gonna run anymore.\nJust, take it easy, Kaito-san.
+ R: он больше не убежит.\nпросто успокойся, кайто-сан.
+28 r68#6
+ E: He's done running.\nTake it easy, Kaito-san.
+ R: он больше не убежит.\nуспокойся, кайто-сан.
+29 r69#6
+ E: Huh?
+ R: а?
+30 r70#4
+ E: Okay, look... Captain Hamura's throwing everything\nhe's got into catching the two of you.
+ R: ладно, смотри... капитан хамура бросил все силы\nна то, чтобы поймать вас двоих.
+31 r70#6
+ E: Captain Hamura's throwing everything he's got\ninto catching you two.
+ R: капитан хамура бросил все силы\nна то, чтобы поймать вас двоих.
+32 r71#4
+ E: Whole family's got orders to let him\nknow if you ever cross our path.
+ R: всем в семье приказано докладывать ему,\nесли вы вдруг пересечёте наш путь.
+33 r71#6
+ E: Whole family's got orders.\nIf we see you, we contact him.
+ R: всем в семье приказано.\nесли мы вас увидим, мы сообщим ему.
+34 r72#4
+ E: Meaning if you called him now,\nhe'd come straight to us.
+ R: то есть, если ты позвонишь ему сейчас,\nон сразу же приедет к нам.
+35 r72#6
+ E: Huh. Meaning if you called him now,\nhe'd come straight to us.
+ R: хм. то есть, если ты позвонишь ему сейчас,\nон сразу же приедет к нам.
+36 r73#4
+ E: And then what, huh?\nHe wants you dead, you know that, right?
+ R: и что тогда, а?\nон хочет тебя убить, ты же знаешь, да?
+37 r73#6
+ E: And then what, huh?\nHe wants you dead, you know that?
+ R: и что тогда, а?\nон хочет тебя убить, ты же знаешь?
+38 r74#4
+ E: Just tell me where he is.
+ R: просто скажи мне, где он.
+39 r74#6
+ E: Just tell me where Hamura is.
+ R: просто скажи мне, где хамура.
+40 r75
+ E: Nobody's told me. Honest.
+ R: мне никто не говорил. честно.
+41 r77
+ E4: Listen. I'm not gonna rat\nabout seeing you here.
+ E6: Listen, I'm not gonna rat\nabout seeing you here.
+ R: слушай. я не собираюсь доносить\nо том, что видел тебя здесь.
+42 r78#4
+ E: But if I were you, I'd consider\ngetting outta town. Real fast.
+ R: но на твоём месте я бы подумал\nо том, чтобы уехать из города. очень быстро.
+43 r78#6
+ E: But if I were you, I'd get\noutta town. And fast.
+ R: но на твоём месте я бы уехал\nиз города. и быстро.
+44 r79#4
+ E: Bet Matsugane-san would\nagree with me, too.
+ R: готов поспорить, мацугане-сан\nтоже со мной согласился бы.
+45 r79#6
+ E: Bet the boss would\nagree with me, too.
+ R: готов поспорить, босс\nтоже со мной согласился бы.
+46 r81
+ E: Y'know, that wasn't as bad\nas I was expecting.
+ R: знаешь, это было не так плохо,\nкак я ожидал.
+47 r82#4
+ E: Should we take him up on that offer?\nSkip town, wait 'til it all blows over?
+ R: может, нам стоит воспользоваться его советом?\nсмыться из города, переждать, пока всё утихнет?
+48 r82#6
+ E: So, think we should listen to him\nand skip town?
+ R: так, думаешь, нам стоит послушать его\nи смыться из города?
+49 r83#4
+ E: Don't be ridiculous.
+ R: не смеши меня.
+50 r83#6
+ E: Don't be an idiot.
+ R: не будь идиотом.
+51 r84
+ E: Heh, just joking.
+ R: хех, просто шучу.
+52 r85#4 [кальк]
+ E: Anyway, sounds like Hamura's got men\nlooking for us. And they're out for blood.
+ R: в любом случае, похоже, хамура послал людей\nискать нас. и они жаждут крови.
+53 r85#6 [кальк]
+ E: Anyway, sounds like Hamura's got men looking for us.\nAnd they're out for blood.
+ R: в любом случае, похоже, хамура послал людей искать нас.\nи они жаждут крови.
+54 r86
+ E: So what?
+ R: и что?
+55 r87
+ E: What do you mean, "so what"?
+ R: что значит "и что"?
+56 r88#4
+ E: If they wanna find us so bad, let 'em find us.\nAnyone who comes our way's in for a world of hurt.
+ R: если они так хотят нас найти, пусть найдут.\nлюбой, кто встанет у нас на пути, пожалеет об этом.
+57 r88#6
+ E: Well, if Hamura wants us so bad, let 'em find us.\nAnyone who comes our way's in for a world of hurt.
+ R: ну, если хамура так хочет нас найти, пусть найдут.\nлюбой, кто встанет у нас на пути, пожалеет об этом.
+58 r89#4
+ E: And once we capture 'em,\nwe can force 'em to tell us where Hamura is.
+ R: а как только мы их схватим,\nмы сможем заставить их сказать нам, где хамура.
+59 r89#6
+ E: Then, we just get 'em to cough up\nHamura's location, and we're good.
+ R: тогда мы просто заставим их выдать\nместонахождение хамуры, и всё будет хорошо.
+60 r90#4
+ E: How're you so confident? They might kill us\nbefore we get a chance to fight.
+ R: откуда такая уверенность? они могут убить нас,\nпрежде чем мы успеем сразиться.
+61 r90#6
+ E: How're you so confident?\nThey might kill us before we get a chance to fight.
+ R: откуда такая уверенность?\nони могут убить нас, прежде чем мы успеем сразиться.
+62 r91
+ E: Maybe even gouge our eyes out.
+ R: может, даже глаза выколют.
+63 r92#4
+ E: Then what, you wanna just sit in the car\nwith Sugiura in the non-smoking section?
+ R: тогда что, ты хочешь просто сидеть в машине\nс сугиурой в зоне для некурящих?
+64 r92#6
+ E: So you'd rather sit in Sugiura's\nnon-smoking car?
+ R: так ты предпочитаешь сидеть в\nмашине сугиуры для некурящих?
+65 r93
+ E4: Yeah that doesn't sound\nso good either.
+ E6: Yeah, that doesn't sound\nso good either.
+ R: да, это тоже не очень хорошо \n звучит.
+66 r94#4
+ E: Damn right it doesn't.\nNow go walk around a bit.
+ R: черт возьми, да.\nа теперь иди, пройдись немного.
+67 r94#6
+ E: Right? Now... Let's go take a walk.\nGrab some attention.
+ R: точно. а теперь... пойдем прогуляемся.\nпривлечем внимание.
+68 r95
+ E: I'll be watching from behind.
+ R: я буду наблюдать сзади.
+69 r96
+ E: ...If you say so.
+ R: ...если ты так говоришь.
+70 r97#4
+ E: Oh, and try and make yourself\nlook like an easy target.
+ R: о, и постарайся выглядеть\nлёгкой мишенью.
+71 r97#6
+ E: We wanna bait them into jumping us.\nMake yourself look like an easy target.
+ R: мы хотим, чтобы они напали на нас.\nвыгляди как лёгкая мишень.
+72 r98#4
+ E: And how exactly am I gonna do that?
+ R: и как именно я должен это \n сделать?
+73 r98#6
+ E: I get what you're saying, but...\nhow do I do that?
+ R: я понимаю, что ты имеешь в виду, но...\nкак мне это сделать?
+74 r99#4
+ E: Beats me.\nI'm sure you can think of somethin'.
+ R: понятия не имею.\nуверен, ты что-нибудь придумаешь.
+75 r99#6
+ E: I'm sure you can think of somethin'.
+ R: уверен, ты что-нибудь придумаешь.
+76 r100#4
+ E: Yo, Tak. Can you hear me?
+ R: эй, так. ты меня слышишь?
+77 r100#6
+ E: Yo. Can you hear me, Tak?
+ R: эй. ты меня слышишь, так?
+78 r101
+ E: Yup.
+ R: ага.
+79 r102#4
+ E: I've got your back.
+ R: я тебя прикрою.
+80 r102#6
+ E: I've got your back\nfrom over here.
+ R: я тебя прикрою\nотсюда.
+81 r103#4
+ E: Just go wherever,\nand try to look vulnerable.
+ R: просто иди куда хочешь\nи старайся выглядеть уязвимым.
+82 r103#6
+ E: Just go wherever, and try to\nlook vulnerable.
+ R: просто иди куда хочешь и старайся\nвыглядеть уязвимым.
+83 r104
+ E4: Nice going, Tak.\nYou look weak as shit out there.
+ E6: Nice going, Tak.\nYou look weak as hell out there.
+ R: молодец, так.\nты выглядишь таким слабаком.
+84 r105#4
+ E: You're like a baby sheep or somethin'.\nHow are you even doing that?
+ R: ты как ягнёнок или что-то типа того.\nкак ты это делаешь?
+85 r105#6
+ E: This is incredible!\nYou're like a baby sheep or somethin'.
+ R: это невероятно!\nты как ягнёнок или что-то типа того.
+86 r106#4
+ E: ...Can you not?\nThis is how I always walk.
+ R: ...можешь не надо?\nя всегда так хожу.
+87 r106#6
+ E: Can you chill out?\nI'm just walking normally.
+ R: можешь успокоиться?\nя просто иду нормально.
+88 r107#4
+ E: Heh. Sorry, sorry. And don't worry,\nyou're in the clear for now.
+ R: хех. извини, извини. и не волнуйся,\nпока что всё чисто.
+89 r107#6
+ E: Don't mind me. And you're in the clear\nfor now, don't worry.
+ R: не обращай внимания. и пока что всё чисто,\nне волнуйся.
+90 r108#4
+ E: I hope you're watching...
+ R: надеюсь, ты смотришь...
+91 r108#6
+ E: Really? I hope you're watching...
+ R: серьезно? надеюсь, ты смотришь...
+92 r109#4
+ E: I am, I am.
+ R: смотрю, смотрю.
+93 r109#6
+ E: Hey, I got this.
+ R: эй, я справлюсь.
+94 r110
+ E: We don't know what's gonna happen next, though.\nYou might wanna grab a bite while you still can.
+ R: мы не знаем, что будет дальше, правда?\nты можешь перекусить, пока есть возможность.
+95 r111
+ E: Thanks for the heads up.
+ R: спасибо, что предупредил.
+96 r112#4
+ E: Look at those assholes. You could wipe\nthe floor with 'em no problem.
+ R: посмотри на этих придурков. ты мог бы вытереть ими\nпол без проблем.
+97 r112#6
+ E: You could wipe the floor with\nthese thugs, no problem.
+ R: ты мог бы вытереть пол\nэтими головорезами, без проблем.
+98 r113
+ E: ...You're sure?
+ R: ...ты уверен?
+99 r114
+ E: What, can't you tell?\nThis is all you, man.
+ R: что, не видишь?\nэто всё ты, чувак.
+100 r115
+ E: You <font_kind=yakuza_italic>can</font_kind> handle it, yeah?
+ R: ты справишься, да?
+101 r116#4
+ E: Yeah, yeah. I'll be fine.
+ R: да, да. всё будет хорошо.
+102 r116#6
+ E: All right already. I'll be fine.
+ R: ладно, ладно. я буду в порядке.
+103 r117#4
+ E: Those scrubs ain't Matsugane guys.
+ R: этих шестёрок не присылал мацуганэ.
+104 r117#6
+ E: Take a closer look at those scrubs.\nThey ain't Matsugane guys.
+ R: присмотрись к этим шестёркам.\nони не из мацуганэ.
+105 r118#4
+ E: Which means Tak's flyin' solo\non this one.
+ R: значит, так действует в одиночку\nна этот раз.
+106 r118#6
+ E: Which means you can take 'em.
+ R: значит, ты справишься с ними.
+107 r119#4
+ E: You make it sound so easy!
+ R: ты говоришь так, будто это легко!
+108 r119#6
+ E: Don't make it sound so easy!
+ R: не говори так, будто это легко!
+109 r120
+ E: These dicks got nothin' on you, Tak.
+ R: эти хмыри тебе не ровня, так.
+110 r121#4
+ E: Good luck. I'm gonna hang back.\nKeep watch, y'know?
+ R: удачи. я буду прикрывать.\nпонаблюдаю, понимаешь?
+111 r121#6
+ E: Now, I'm gonna hang back.\nKeep watch, y'know?
+ R: я буду прикрывать.\nпонаблюдаю, понимаешь?
+112 r122#4
+ E: Yeah, sure.
+ R: ага, конечно.
+113 r122#6
+ E: Okay, okay...
+ R: ладно, ладно...
+114 r123#4
+ E: Hey Tak.\nWhy do you get in so many fights?
+ R: эй, так.\nпочему ты так часто дерешься?
+115 r123#6
+ E: Dude, why do you get in\nso many fights?
+ R: чувак, почему ты так часто\nдерешься?
+116 r124#4
+ E: Beats me.\nPeople just wanna hit me, I guess.
+ R: без понятия.\nнаверное, люди просто хотят меня ударить.
+117 r124#6
+ E: People just wanna hit me, I guess.
+ R: наверное, люди просто хотят меня ударить.

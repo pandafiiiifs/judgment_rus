@@ -1,0 +1,197 @@
+## speech_list_judge_main_c07
+1 r878#6 [калька; калька]
+ -1 Wait, that's <font_kind=yakuza_italic>my</font_kind> line... | постой, это моя реплика...
+ E: (At least that killed some time.)
+ O: (по крайней мере, это убило немного \n времени.)
+ N: (ну, хоть время\nубил.)
+ W: «at least that killed some time» → не «по крайней мере, это убило немного времени»
+ +1 (Shouldn't be too long now 'til Saori-san gets in touch.\nI need a nap...) | (саори-сан скоро свяжется.\nмне нужно вздремнуть...)
+2 r882#4 [калька; калька]
+ -1 I've been waiting for you. | я ждал тебя.
+ E: Why don't we step inside for a little chat?
+ O: почему бы нам не зайти внутрь \n и немного поболтать?
+ N: давай зайдём внутрь\nи немного поболтаем.
+ W: «why don't we» → не «почему бы нам не»
+ +1 Another voluntary interrogation?\nThought I told you to bring a warrant next time. | ещё один добровольный допрос?\nкажется, я говорил тебе принести ордер в следующий раз.
+3 r882#6 [калька; калька]
+ -1 I've been waiting for you. | я ждал тебя.
+ E: Why don't we step inside for a little chat?
+ O: почему бы нам не зайти внутрь \n и немного поболтать?
+ N: давай зайдём внутрь\nи немного поболтаем.
+ W: «why don't we» → не «почему бы нам не»
+ +1 Another voluntary interrogation?\nThought I told you to bring a warrant next time. | ещё один добровольный допрос?\nкажется, я говорил тебе принести ордер в следующий раз.
+4 r884#4 [смысл; смысл]
+ -1 Another voluntary interrogation?\nThought I told you to bring a warrant next time. | ещё один добровольный допрос?\nкажется, я говорил тебе принести ордер в следующий раз.
+ E: The hell was that!?
+ O: что это было!?
+ N: что ты сказал!?
+ W: «the hell was that!?» — возмущённый переспрос
+ +1 Let's be civilized here, Yagami-san. | давайте вести себя цивилизованно, ягами-сан.
+5 r884#6 [калька; калька]
+ -1 Another voluntary interrogation?\nThought I told you to bring a warrant next time. | ещё один добровольный допрос?\nкажется, я говорил тебе принести ордер в следующий раз.
+ E: You wanna repeat that?
+ O: ты хочешь повторить это?
+ N: повтори-ка?
+ W: «you wanna repeat that?» → не «ты хочешь повторить это?»
+ +1 Let's be civilized here, Yagami-san. | давайте вести себя цивилизованно, ягами-сан.
+6 r885#4 [калька; калька]
+ -1 The hell was that!? | что ты сказал!?
+ E: Let's be civilized here, Yagami-san.
+ O: давай будем цивилизованными, ягами-сан.
+ N: давайте вести себя цивилизованно, ягами-сан.
+ W: «let's be civilized» → не «давай будем цивилизованными»
+ +1 ...Fine.\nOffice is pretty dirty, though. | ...ладно.\nтолько в офисе не прибрано.
+7 r885#6 [калька; калька]
+ -1 You wanna repeat that? | повтори-ка?
+ E: Let's be civilized here, Yagami-san.
+ O: давай будем цивилизованными, ягами-сан.
+ N: давайте вести себя цивилизованно, ягами-сан.
+ W: «let's be civilized» → не «давай будем цивилизованными»
+ +1 ...Fine. Office is pretty dirty, though. | ...ладно. только в офисе не прибрано.
+8 r886#4 [калька; калька]
+ -1 Let's be civilized here, Yagami-san. | давайте вести себя цивилизованно, ягами-сан.
+ E: ...Fine.\nOffice is pretty dirty, though.
+ O: ...ладно.\nв кабинете довольно грязно.
+ N: ...ладно.\nтолько в офисе не прибрано.
+ W: «office is pretty dirty, though» → не «в кабинете довольно грязно»
+ +1 So? To what do I owe the honor? | ну? чем обязан?
+9 r886#6 [калька; калька]
+ -1 Let's be civilized here, Yagami-san. | давайте вести себя цивилизованно, ягами-сан.
+ E: ...Fine. Office is pretty dirty, though.
+ O: ...ладно. в кабинете довольно грязно.
+ N: ...ладно. только в офисе не прибрано.
+ W: то же, вариант #6
+ +1 So? What's the occasion? | ну? по какому поводу?
+10 r887#4 [калька; калька]
+ -1 ...Fine.\nOffice is pretty dirty, though. | ...ладно.\nтолько в офисе не прибрано.
+ E: So? To what do I owe the honor?
+ O: итак? чем обязан чести?
+ N: ну? чем обязан?
+ W: «so? to what do I owe the honor?» → не «итак? чем обязан чести?»
+ +1 There's a leak in the prosecutor's office. | в прокуратуре утечка.
+11 r887#6 [калька; калька]
+ -1 ...Fine. Office is pretty dirty, though. | ...ладно. только в офисе не прибрано.
+ E: So? What's the occasion?
+ O: итак? по какому поводу?
+ N: ну? по какому поводу?
+ W: «so?» → не «итак?»
+ +1 There's a spy in the\nprosecutor's office. | в прокуратуре\nзавёлся шпион.
+12 r888#6 [смысл; смысл, имя/термин]
+ -1 So? What's the occasion? | ну? по какому поводу?
+ E: There's a spy in the\nprosecutor's office.
+ O: в прокуратуре есть\nкрот.
+ N: в прокуратуре\nзавёлся шпион.
+ W: «spy» — шпион; «крот» путается с прозвищем убийцы
+ +1 Pretty sure it's a woman.\nGot her hands on some pretty important case files. | уверен, что это женщина.\nзаполучила довольно важные материалы дела.
+13 r892#4 [калька; калька]
+ -1 The ones about the vice director of the ADDC\ngetting beaten to death in the street. | те, что о заместителе директора addc,\nзабитом до смерти на улице.
+ E: You have any ideas?
+ O: есть какие-нибудь идеи?
+ N: есть догадки?
+ W: «you have any ideas?» → не «есть какие-нибудь идеи?»
+ +1 Sorry, not a clue. | извини, ни малейшего понятия.
+14 r892#6 [калька; калька]
+ -1 Chief among them... a file about the vice director\nof the ADDC getting beaten to death in the street. | главный из них... файл о заместителе директора\naddc, забитом до смерти на улице.
+ E: So? Any idea who?
+ O: итак? есть идеи, кто это?
+ N: ну? есть догадки, кто это?
+ W: «so? any idea who?» → не «итак? есть идеи»
+ +1 Ehhh, not a one. | эээ, никаких.
+15 r894#6 [калька; калька]
+ -1 Ehhh, not a one. | эээ, никаких.
+ E: What kind of lowlife would sell police secrets? Honestly...\nPretty scummy. Wouldn't you say, Ayabe?
+ O: что за подонок продает полицейские секреты? честно...\nдовольно мерзко. не так ли, аябе?
+ N: что за подонок продает полицейские секреты? ну правда...\nмерзость. скажи, аябе?
+ W: «wouldn't you say» → не «не так ли»
+ +1 ...With you there. | ...согласен с тобой.
+16 r907#4 [калька; калька]
+ -1 Just drop by the public prosecutor's office.\nIf you're innocent, you'll have nothing to worry about. | просто зайди в прокуратуру.\nесли ты невиновен, тебе не о чем беспокоиться.
+ E: You don't wanna deal with getting arrested,\ntrust me.
+ O: поверь мне, ты не хочешь связываться \n с арестом.
+ N: поверь, арест тебе\nни к чему.
+ W: «you don't wanna deal with getting arrested» → не «ты не хочешь связываться с арестом»
+ +1 Better to handle this before it gets\nto that point. Think of it like that. | лучше уладить всё до того, как до этого\nдойдёт. вот так и рассуждай.
+17 r907#6 [калька; калька]
+ -1 Just drop by the public prosecutor's office.\nIf you're innocent, you'll be fine. | просто зайди в прокуратуру.\nесли ты невиновен, всё будет хорошо.
+ E: Trust me here, you don't wanna deal with\ngetting arrested.
+ O: поверь мне, ты не хочешь связываться\nс арестом.
+ N: поверь, арест тебе\nни к чему.
+ W: то же, вариант #6
+ +1 Better to handle this before it gets to that point.\nThink of it like that. | лучше уладить всё до того, как до этого дойдёт.\nвот так и рассуждай.
+18 r908#4 [калька; калька]
+ -1 You don't wanna deal with getting arrested,\ntrust me. | поверь, арест тебе\nни к чему.
+ E: Better to handle this before it gets\nto that point. Think of it like that.
+ O: лучше разобраться с этим до того, как дойдёт\nдо этого. думай об этом так.
+ N: лучше уладить всё до того, как до этого\nдойдёт. вот так и рассуждай.
+ W: «think of it like that» → не «думай об этом так»
+ +1 Thanks for the advice. | спасибо за совет.
+19 r908#6 [калька; калька]
+ -1 Trust me here, you don't wanna deal with\ngetting arrested. | поверь, арест тебе\nни к чему.
+ E: Better to handle this before it gets to that point.\nThink of it like that.
+ O: лучше разобраться с этим до того, как дойдет до этого.\nдумай об этом так.
+ N: лучше уладить всё до того, как до этого дойдёт.\nвот так и рассуждай.
+ W: то же, вариант #6
+ +1 Thanks for the advice. | спасибо за совет.
+20 r911#6 [калька; калька]
+ -1 Besides, you and Izumida go back, right? | кроме того, вы с изумидой давно\nзнакомы, верно?
+ E: But if I don't know why he suspects me,\nhow am I supposed to defend myself?
+ O: но если я не знаю, почему он меня подозревает,\nкак я должен защищаться?
+ N: но если я не знаю, почему он меня подозревает,\nкак мне защищаться?
+ W: «how am I supposed to» → не «как я должен»
+ +1 Guess I'll find out when I get there. | наверное, узнаю, когда приду туда.
+21 r914#4 [калька; калька]
+ -1 Lemme guess,\nI'll find out when I get there. | дай угадаю,\nя узнаю, когда приду туда.
+ E: More or less.\nWho knows what angle Izumida'll take.
+ O: более или менее.\nкто знает, какой точки зрения будет придерживаться изумида.
+ N: примерно так.\nкто знает, с какой стороны зайдёт изумида.
+ W: «more or less» → не «более или менее»; «what angle Izumida'll take» → не «какой точки зрения будет придерживаться»
+ +1 Have it your way. I'll come in and clear the air,\nand we'll be done with this. | как хочешь. я приду и проясню ситуацию,\nи на этом мы закончим.
+22 r914#6 [калька; калька]
+ -1 Guess I'll find out when I get there. | наверное, узнаю, когда приду туда.
+ E: Pretty much.\nWho knows what angle Izumida'll take.
+ O: вроде того.\nкто знает, какой точки зрения будет придерживаться изумида.
+ N: вроде того.\nкто знает, с какой стороны зайдёт изумида.
+ W: то же, вариант #6
+ +1 I get it. Fine. Sounds like I'll have to\ngo clear the air. | понял. хорошо. похоже, мне придется\nидти прояснять ситуацию.
+23 r916#6 [калька; калька]
+ -1 I get it. Fine. Sounds like I'll have to\ngo clear the air. | понял. хорошо. похоже, мне придется\nидти прояснять ситуацию.
+ E: Tomorrow, you'll hear from us.
+ O: завтра ты от нас услышишь.
+ N: завтра мы с тобой свяжемся.
+ W: «tomorrow, you'll hear from us» → не «завтра ты от нас услышишь»
+ +1 Ugh, that asshole. Been dragging me everywhere lately.\nI can't do a damn thing on my own. | уф, этот придурок. таскает меня повсюду в последнее время.\nя ничего не могу сделать самостоятельно.
+24 r918#4 [калька; калька]
+ -1 Ugh, asshole's been dragging me everywhere.\nI can't do a damn thing on my own. | уф, этот придурок таскает меня повсюду.\nя ничего не могу сделать самостоятельно.
+ E: I can tell. Looks rough.
+ O: я вижу. тяжело.
+ N: заметно. несладко тебе.
+ W: «I can tell. looks rough» → не «я вижу. тяжело»
+ +1 Hello, Yagami-san? | алло, ягами-сан?
+25 r928#4 [смысл; смысл]
+ -1 Hey, I'm Yagami.\nMind if I join you? | привет, я ягами.\nне возражаете, если я присоединюсь к вам?
+ E: Be my guest.
+ O: будь как дома.
+ N: конечно, садись.
+ W: «be my guest» — приглашение присесть, а не «будь как дома»
+ +1 This is the man you served\nsix months ago? You're certain? | это тот мужчина, которого вы обслуживали\nшесть месяцев назад? вы уверены?
+26 r928#6 [смысл; смысл]
+ -1 Hey, I'm Yagami.\nMind if I join you? | привет, я ягами.\nне возражаете, если я присоединюсь к вам?
+ E: Be my guest.
+ O: будь как дома.
+ N: конечно, садись.
+ W: «be my guest» — приглашение присесть, а не «будь как дома»
+ +1 ...This is the man you served six months ago?\nYou're certain? | ...это тот мужчина, которого вы обслуживали шесть месяцев назад?\nвы уверены?
+27 r948#4 [калька; калька]
+ -1 Secret deals, huh?\nIs Kido-san working with the yakuza? | тайные сделки, да?\nкидо-сан работает с якудза?
+ E: Hashiki-san didn't give specifics.\nBut he did say AD-9 could buy a lot of influence.
+ O: хашики-сан не вдавался в подробности.\nно он сказал, что ad-9 может купить много влияния.
+ N: хашики-сан не вдавался в подробности.\nно сказал, что благодаря ad-9 можно получить огромное влияние.
+ W: «AD-9 could buy a lot of influence» → не «ad-9 может купить много влияния»
+ +1 And about the cut he'd be getting later...\nHe seemed like a really shady guy, actually. | и о своей доле, которую он получит позже...\nон показался мне очень подозрительным типом.
+28 r948#6 [калька; калька]
+ -1 Secret deals, huh?\nIs Kido-san working with the yakuza...? | тайные сделки, да?\nкидо-сан работает с якудза...?
+ E: He didn't give specifics.\nBut he said it'd buy a lot of influence?
+ O: он не вдавался в подробности.\nно он сказал, что это купит много влияния?
+ N: он не вдавался в подробности.\nно сказал, что это даст большое влияние?
+ W: то же, вариант #6
+ +1 And he mentioned the "slice of the pie" he'd be getting later on.\nHe... actually seemed kinda shady. | и он упомянул о своей "доле пирога", которую он получит позже.\nон... показался мне довольно подозрительным.

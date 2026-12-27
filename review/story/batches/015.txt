@@ -1,0 +1,243 @@
+## speech_list_judge_main_c01
+1 r813#4
+ E: The cause of death was severe brain trauma, directly through\nthe eye sockets. Weapon must've been long and pointed, like an ice pick.
+ R: причиной смерти стала тяжелая травма головного мозга, нанесенная прямо\n через глазницы. оружие должно быть длинным и заостренным, как ледоруб.
+2 r813#6
+ E: The cause of death was severe brain trauma through the eye sockets.\nWeapon must've been long and pointed, like an ice pick.
+ R: причиной смерти стала тяжелая травма головного мозга, нанесенная через глазницы.\n оружие должно быть длинным и заостренным, как ледоруб.
+3 r814
+ E: Looks like the murder weapon went through Kume's eyes,\nthen tore 'em out when the killer took it back.
+ R: похоже, орудие убийства прошло через глаза кумэ,\n а затем вырвало их, когда убийца вытащил его обратно.
+4 r815#4
+ E: Only natural to think the Tojo was trying to make\nan example out of him. You know, threaten the Kyorei.
+ R: естественно предположить, что тодзё пытались\n сделать из него пример. знаешь, чтобы запугать кёрэй.
+5 r815#6 [смесь]
+ E: It'd be easy to think the Tojo wanted to scare off the Kyorei,\nand get them to back out of Kamurocho.
+ R: было бы легко подумать, что тодзё хотели отпугнуть кёрэй\n и заставить их уйти из камуроcho.
+6 r816#4
+ E: So, even if Hamura didn't do it,\nit's damn likely that someone from the Tojo Clan did.
+ R: так что, даже если хамура этого не делал,\n чертовски вероятно, что это сделал кто-то из клана тодзё.
+7 r816#6
+ E: So, even if Hamura isn't the actual murderer here,\nit's damn likely <font_kind=yakuza_italic>someone</font_kind> from the Tojo Clan is.
+ R: так что, даже если хамура не является настоящим убийцей,\n чертовски вероятно, что это сделал кто-то из клана тодзё.
+8 r817
+ E: And if we can figure out who it was,\nHamura'll be off the hook.
+ R: и если мы сможем выяснить, кто это был,\n хамура будет на свободе.
+9 r818#4
+ E: What, find the real killer?\nThat's a step too far.
+ R: что, найти настоящего убийцу?\n это уже слишком.
+10 r818#6
+ E: What, find the real killer?\nWe don't need to go that far.
+ R: что, найти настоящего убийцу?\n нам не нужно заходить так далеко.
+11 r819#4
+ E: Priority number one is proving his alibi.\nWe do that, we're in the clear.
+ R: приоритет номер один — доказать его алиби.\n сделаем это, и мы чисты.
+12 r819#6
+ E: Priority number one is proving his alibi.\nWe do that, and everybody's in the clear.
+ R: приоритет номер один — доказать его алиби.\n сделаем это, и все будут чисты.
+13 r820#4
+ E: Did they gouge his eyes out to make an example\nout of him? Or was it something else...?
+ R: ему выкололи глаза, чтобы сделать из него пример?\n или было что-то еще...?
+14 r820#6
+ E: Did they gouge his eyes out to make an example of him?\nOr something else...?
+ R: ему выкололи глаза, чтобы сделать из него пример?\n или что-то еще...?
+15 r821#4
+ E: Night of the crime, an employee from another bar\ntossed their trash out in this alley. 'Round 2 AM.
+ R: в ночь преступления сотрудник из другого бара\n выбросил свой мусор в этом переулке. около 2 часов ночи.
+16 r821#6
+ E: Night of the crime, an employee from another bar\ntossed their trash out 'round 2 AM.
+ R: в ночь преступления сотрудник из другого бара\n выбросил свой мусор около 2 часов ночи.
+17 r822#4
+ E: Didn't see anything out\nof the ordinary, though.
+ R: но он не видел ничего\n необычного.
+18 r822#6
+ E: Didn't see anything out\nof the ordinary, though.
+ R: впрочем, ничего необычного я не заметил.
+19 r823#4
+ E: In other words, Kume got dumped sometime\nbetween 2 and 6 AM, when the body was found.
+ R: другими словами, кумэ выбросили где-то\nмежду 2 и 6 часами утра, когда было найдено тело.
+20 r823#6
+ E: In other words, Kume got dumped sometime between...\n2 and 6 AM, when the body was found.
+ R: другими словами, кумэ выбросили где-то между...\n2 и 6 часами утра, когда было найдено тело.
+21 r824#4
+ E: The body wasn't here at 2 AM when someone\nfrom another bar took the trash out.
+ R: тела здесь не было в 2 часа ночи, когда кто-то\nиз другого бара выносил мусор.
+22 r824#6
+ E: The body wasn't here at 2 AM when\nsomeone from another bar took the trash out.
+ R: тела здесь не было в 2 часа ночи, когда\nкто-то из другого бара выносил мусор.
+23 r825
+ E: It must've been dumped after that,\nbut before 6 when it was found.
+ R: должно быть, его выбросили после этого,\nно до 6 часов, когда его нашли.
+24 r826#4
+ E: There was pretty much no\nblood anywhere near the body.
+ R: рядом с телом практически не было\nкрови.
+25 r826#6
+ E: As far as the investigators could find,\nthere was barely any blood around the body.
+ R: насколько смогли установить следователи,\nвокруг тела почти не было крови.
+26 r827#4
+ E: Meaning Kume wasn't murdered in that alley.
+ R: это значит, что кумэ был убит \n не в том переулке.
+27 r827#6
+ E: Which means... wherever the guy died,\nit probably wasn't in the alley.
+ R: это значит... где бы ни умер этот парень,\nвероятно, это было не в переулке.
+28 r828#4
+ E: If I had to guess,\nI'd say he died in Amour.
+ R: если предположить,\nя бы сказал, что он умер в "амуре".
+29 r828#6
+ E: I'd guess he died in Amour.
+ R: я бы предположил, что он умер \n в "амуре".
+30 r829
+ E: There's not even a drop of blood\nnear the body.
+ R: рядом с телом нет ни капли\nкрови.
+31 r830#4
+ E: It's highly likely Kume\nwas killed somewhere else.
+ R: весьма вероятно, что кумэ\nбыл убит в другом месте.
+32 r830#6
+ E: That tells us one thing: it's highly likely\nKume was killed somewhere else.
+ R: это говорит нам об одном: весьма вероятно,\nчто кумэ был убит в другом месте.
+33 r831
+ E: Nothing was found in Kume's pockets.\nNo wallet, no phone, nothing.
+ R: в карманах кумэ ничего не нашли.\nни бумажника, ни телефона, ничего.
+34 r832#4
+ E: Bet the murderer broke the phone. The cops tried one\nof those "find my phone" things, but came up empty-handed.
+ R: держу пари, убийца сломал телефон. копы пытались отследить\nего через "найти телефон", но безрезультатно.
+35 r832#6
+ E: Bet the murderer broke the phone.\nThe cops tried a GPS search on it, but no dice.
+ R: держу пари, убийца сломал телефон.\nкопы пытались отследить его через gps, но без толку.
+36 r833#4
+ E: Guess the killer at least tried to cover his tracks.
+ R: похоже, убийца хотя бы попытался замести \n следы.
+37 r833#6
+ E: I mean, not like the killer was subtle,\nbut he <font_kind=yakuza_italic>tried</font_kind> to cover his tracks.
+ R: то есть не то чтобы убийца был незаметным,\nно он попытался замести следы.
+38 r834#4
+ E: No clue where Kume's phone and wallet are now.\nThey're not on the body, that's for sure.
+ R: понятия не имею, где сейчас телефон и бумажник кумэ.\nих точно нет на теле.
+39 r834#6
+ E: Nothing was found in Kume's pockets.\nNo wallet, no phone, nothing.
+ R: в карманах кумэ ничего не нашли.\nни бумажника, ни телефона, ничего.
+40 r835
+ E: (I'll have to figure out the cause of death first.\nNo matter how you look at it, this here must be it...)
+ R: (сначала мне нужно выяснить причину смерти.\nкак ни крути, это должно быть оно...)
+41 r836
+ E: (The cause of death was severe brain trauma, directly through the eye sockets.\nWeapon must've been long and pointed, like an ice pick.)
+ R: (причиной смерти стала серьёзная травма мозга, прямо через глазницы.\nоружие должно быть длинным и заострённым, как нож для колки льда.)
+42 r837
+ E: (Did they gouge his eyes out to make an example\nout of him? Or was it something else...?)
+ R: (они выкололи ему глаза, чтобы сделать\nиз него пример? или дело в чём-то другом...?)
+43 r838
+ E: (Something's not right. If this is where the\nmurder happened, where's the blood?)
+ R: (что-то не так. если\nубийство произошло здесь, то где кровь?)
+44 r839
+ E: (There's not even a drop of blood\nnear the body.)
+ R: (рядом с телом нет ни капли\nкрови.)
+45 r840
+ E: (It's highly likely Kume\nwas killed somewhere else.)
+ R: (весьма вероятно, что кумэ\nбыл убит в другом месте.)
+46 r841
+ E: (Next I need to figure out how they disposed of\nthe corpse. Is there anything that would point to that?)
+ R: (дальше мне нужно выяснить, как они избавились от\nтела. есть ли что-нибудь, что указывало бы на это?)
+47 r842
+ E: (The body wasn't here at 2 AM when someone\nfrom another bar took the trash out.)
+ R: (в 2 часа ночи, когда кто-то\nиз другого бара выносил мусор, тела здесь не было.)
+48 r843
+ E: (In other words, Kume got dumped sometime between\n2 and 6 AM, when the body was found.)
+ R: (другими словами, кумэ подбросили между\n2 и 6 часами утра, когда тело было найдено.)
+49 r844
+ E: (Come to think of it, what happened to the victim's\npossessions, like a wallet or a cellphone...?)
+ R: (кстати говоря, что случилось с\nвещами жертвы, кошельком там или мобильником...?)
+50 r845
+ E: (Nothing was found in Kume's pockets.\nNo wallet, no phone, nothing.)
+ R: (в карманах кумэ ничего не нашли.\nни бумажника, ни телефона, ничего.)
+51 r846#4
+ E: You take a peek in the alley\nwhen you were over at Amour?
+ R: ты заглядывал в переулок,\nкогда был в "амуре"?
+52 r846#6
+ E: You dropped by Amour, right?\nDid you take a peek in the alley?
+ R: ты же заходил в "амур", верно?\nзаглядывал в переулок?
+53 r847
+ E4: Doubt there's any traces left at this point,\nbut it's apparently just out the back.
+ E6: Doubt there's even a trace left at this point,\nbut it's apparently just out the back.
+ R: сомневаюсь, что к этому моменту там остались хоть какие-то следы,\nно, по всей видимости, он прямо за зданием.
+54 r848#4
+ E: Anyway.
+ R: как бы то ни было.
+55 r848#6
+ E: Well, anyway.
+ R: ну, как бы то ни было.
+56 r849#4
+ E: This is Kume, just before he died.
+ R: это кумэ, незадолго до смерти.
+57 r849#6
+ E: This is Kume before his death.
+ R: это кумэ незадолго до смерти.
+58 r850
+ E: Before the killer took his eyes.
+ R: до того, как убийца забрал его \n глаза.
+59 r851
+ E: C'mon, don't say stuff like that.
+ R: да ладно тебе, не говори так.
+60 r852#4
+ E: So what's the prosecution's angle on this?
+ R: и какова версия обвинения по этому \n поводу?
+61 r852#6
+ E: And the prosecution has some angle on this?\nWhat's the story they're selling?
+ R: и у обвинения есть какая-то версия?\nчто они там пытаются доказать?
+62 r853#4
+ E: Well, try thinkin' about it in the\ncontext of the Tojo-Kyorei feud.
+ R: ну, попробуй подумать об этом в\nконтексте вражды тодзё и кёрэй.
+63 r853#6
+ E: Well, think about it from their perspective.\nThe Tojo-Kyorei feud is framing this whole thing.
+ R: ну, попробуй посмотреть на это с их точки зрения.\nвся эта история крутится вокруг вражды тодзё и кёрэй.
+64 r854
+ E4: Two other Kyorei yakuza turned up dead\nbefore this, each with their eyes gouged out.
+ E6: Two other Kyorei yakuza turned up dead before this,\neach with their eyes gouged out.
+ R: до этого нашли мёртвыми ещё двух якудза из кёрэй,\nу каждого были выколоты глаза.
+65 r855#4
+ E: Not a far leap to assume the Tojo's\nresponsible for all three murders.
+ R: не так уж сложно предположить, что за\nвсеми тремя убийствами стоит клан тодзё.
+66 r855#6
+ E: So between all these dead foreign yakuza, they're thinking\nthe Tojo's got motive enough to cover all three murders.
+ R: так что со всеми этими убитыми иностранными якудза они думают,\nчто у клана тодзё достаточно мотивов, чтобы покрыть все три убийства.
+67 r856
+ E: You follow?
+ R: понимаешь?
+68 r857
+ E: <color=ｍonologue>(There's a good chance the murders are the result\nof a Tojo Clan versus Kyorei Clan turf war.)</color>
+ R: <color=ｍonologue>(есть большая вероятность, что убийства — результат\nвойны за территорию между кланом тодзё и кланом кёрэй.)</color>
+69 r858
+ E: Yup, go on.
+ R: да, продолжай.
+70 r859#4
+ E: All right. This is how the prosecution\nthinks it all went down.
+ R: хорошо. вот как, по мнению\nобвинения, всё произошло.
+71 r859#6
+ E: All right. With that in mind, this is how\nthe prosecution thinks it all went down.
+ R: хорошо. имея это в виду, вот как, по мнению\nобвинения, всё произошло.
+72 r860#4
+ E: So they've got three things: the camera footage,\nthe bloodstains in the club, and Hamura's swiss cheese alibi.
+ R: итак, у них есть три вещи: запись с камеры,\nпятна крови в клубе и дырявое алиби хамуры.
+73 r860#6
+ E: They have Amour's camera footage, the bloodstains\nin the club, and Hamura's swiss cheese alibi.
+ R: у них есть запись с камеры "амура", пятна крови\nв клубе и дырявое алиби хамуры.
+74 r861
+ E: Any of those alone wouldn't be\nenough to get a conviction.
+ R: любого из них по отдельности\nне хватило бы для обвинительного приговора.
+75 r862
+ E: But with all three, the prosecution\nthinks they've got this case in the bag.
+ R: но со всеми тремя обвинение\nсчитает, что дело у них в кармане.
+76 r863#4
+ E: End of the day, to them,\nit's just yakuza offing yakuza.
+ R: в конце концов, для них\nэто просто якудза, убивающие якудза.
+77 r863#6
+ E: To them it's just yakuza offing yakuza.
+ R: для них это просто якудза, убивающие \n якудза.
+78 r864#4
+ E: <color=ｍonologue>(Guess there's a lot of reasons\nfor them to suspect Hamura.)</color>
+ R: <color=ｍonologue>(похоже, у них много причин\nподозревать хамуру.)</color>
+79 r864#6
+ E: <color=ｍonologue>(Guess there's a lot of reasons\nfor them to suspect Hamura.)</color>
+ R: <color=monologue>(понятно, почему у них столько причин\nподозревать хамуру.)</color>
+80 r865
+ E: Makes sense they'd see it that way.
+ R: вполне логично, что они так считают.

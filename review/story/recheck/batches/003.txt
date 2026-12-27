@@ -1,0 +1,148 @@
+## speech_list_judge_main_c01
+1 r177#4 [калька; калька]
+ -1 The rest is yours.\nI already took my cut. | остальное твоё.\nя уже взял свою долю.
+ E: Good. You're finally getting the hang\nof this whole debt-collecting thing.
+ O: хорошо. ты наконец-то осваиваешь \n всё это дело по сбору долгов.
+ N: хорошо. ты наконец-то наловчился\nвыбивать долги.
+ W: «getting the hang of this whole debt-collecting thing» → не «осваиваешь всё это дело по сбору долгов»
+ +1 Yeah, thanks to you. | да, благодаря тебе.
+2 r177#6 [калька; калька]
+ -1 I already took my cut out of it.\nThe rest's yours. | я уже взял свою долю.\nостальное твоё.
+ E: Good. Gettin' better at these collection jobs.\nYou're movin' up.
+ O: хорошо. становишься лучше в этих заданиях по сбору. \n ты продвигаешься.
+ N: хорошо. у тебя всё лучше выходит с выбиванием долгов.\nрастёшь.
+ W: «you're movin' up» → не «ты продвигаешься»
+ +1 Thanks to you. | благодаря тебе.
+3 r194#6 [калька; калька]
+ -1 No. | нет.
+ E: I can't ask you to do work for me, Yagami-san!\nThat would just feel too strange.
+ O: я не могу просить вас делать работу для меня, ягами-сан! \n это было бы слишком странно.
+ N: я не могу просить вас работать на меня, ягами-сан!\nэто было бы слишком странно.
+ W: «делать работу для меня» — калька «do work for me»
+ +1 So... got any work for me,\nGenda-sensei? | итак... есть для меня работа,\nгэнда-сэнсэй?
+4 r195#4 [калька; калька]
+ -1 I know you're looking for work, Yagami-san,\nbut asking you for favors feels strange. | я знаю, что вы ищете работу, ягами-сан,\nно просить вас об одолжениях как-то странно.
+ E: So... What are the chances you've\ngot some work for me, Genda-sensei?
+ O: итак... каковы шансы, что у вас \n есть для меня работа, гэнда-сэнсэй?
+ N: итак... не найдётся ли у вас\nдля меня работы, гэнда-сэнсэй?
+ W: «what are the chances» → не «каковы шансы»
+ +1 Work, huh? | работа, да?
+5 r210#4 [калька; калька]
+ -1 Hm? | хм?
+ E: These eyes aren't exactly the best judge of character.\nThink I made that clear three years ago.
+ O: эти глаза не самые лучшие судьи характера.\nдумаю, я ясно дал это понять три года назад.
+ N: эти глаза плохо разбираются в людях.\nдумаю, три года назад я это ясно доказал.
+ W: «best judge of character» → не «лучшие судьи характера»
+ +1 What use am I as a lawyer\nif I can't tell good from bad? | какая от меня польза как от адвоката,\nесли я не могу отличить добро от зла?
+6 r212#6 [калька; калька]
+ -1 What use am I as a lawyer\nif I can't tell good from bad? | какая от меня польза как от адвоката,\nесли я не могу отличить добро от зла?
+ E: It was three years ago.\nYou can't keep beating yourself up over this.
+ O: это было три года назад.\nты не можешь продолжать винить себя в этом.
+ N: это было три года назад.\nхватит себя винить.
+ W: «you can't keep beating yourself up» → не «ты не можешь продолжать»
+ +1 It was... a tragedy, but it didn't happen\nbecause of you. Your job was to defend him. | это была... трагедия, но она произошла\nне из-за тебя. твоя работа заключалась в том, чтобы защищать его.
+7 r217#4 [калька; калька]
+ -1 So... have any work for me? | итак... есть для меня работа?
+ E: A guy's gotta stay busy, you know?\nKeeps me distracted from Emi-chan and all that.
+ O: парень должен быть занят, понимаешь?\nэто отвлекает меня от эми-тян и всего такого.
+ N: мне нужно чем-то себя занять, понимаешь?\nтак я меньше думаю об эми-тян и всём остальном.
+ W: «a guy's gotta stay busy» → не «парень должен быть занят»
+ +1 It doesn't matter what you've got.\nJust... give me something. | мне неважно, что за дело.\nпросто... дай мне что-нибудь.
+8 r217#6 [калька; калька]
+ -1 ...So no jobs, Genda-sensei? | ...значит, нет работы, гэнда-сэнсэй?
+ E: I can't just sit idle and think about the past.\nMakes me start thinking of Emi-chan, and...
+ O: я не могу просто сидеть без дела и думать о прошлом.\nэто заставляет меня думать об эми-тян, и...
+ N: я не могу просто сидеть без дела и думать о прошлом.\nсразу начинаю думать об эми-тян, и...
+ W: «makes me start thinking» → не «это заставляет меня думать»
+ +1 Look, give me something.\nI don't care what it is. | слушай, дай мне что-нибудь.\nмне всё равно что.
+9 r218#4 [калька; калька]
+ -1 A guy's gotta stay busy, you know?\nKeeps me distracted from Emi-chan and all that. | мне нужно чем-то себя занять, понимаешь?\nтак я меньше думаю об эми-тян и всём остальном.
+ E: It doesn't matter what you've got.\nJust... give me something.
+ O: неважно, что у тебя есть.\nпросто... дай мне что-нибудь.
+ N: мне неважно, что за дело.\nпросто... дай мне что-нибудь.
+ W: «it doesn't matter what you've got» → не «неважно, что у тебя есть»
+ +1 How about a divorce case?\nI have some evidence that needs collecting. | как насчёт бракоразводного процесса?\nнужно собрать кое-какие доказательства.
+10 r219#4 [калька; калька]
+ -1 It doesn't matter what you've got.\nJust... give me something. | мне неважно, что за дело.\nпросто... дай мне что-нибудь.
+ E: How about a divorce case?\nI have some evidence that needs collecting.
+ O: как насчёт бракоразводного процесса?\nу меня есть некоторые доказательства, которые нужно собрать.
+ N: как насчёт бракоразводного процесса?\nнужно собрать кое-какие доказательства.
+ W: «I have some evidence that needs collecting» — канцелярская калька
+ +1 It'll be the usual deal. Stake out a love hotel,\nsnap some photos, tail the guy, dig through some trash. You in? | всё как обычно. устроить засаду у отеля любви,\nсделать несколько снимков, проследить за парнем, покопаться в мусоре. ты в деле?
+11 r237#6 [грамматика; ты/вы, род, склонение]
+ -1 The bar on Taihei...? Tender? | бар на тайхэй...? "тендер"?
+ E: That's the one. "Bar Tender."
+ O: это оно. "бар тендер".
+ N: он самый. бар «тендер».
+ W: «это оно» про бар — неверный род; «that's the one» → «он самый»
+ +1 Bar Tender. Twenty years ago, this is where\nI got my first job in Kamurocho. | бар "тендер". двадцать лет назад именно здесь\nя получил свою первую работу в камурочо.
+12 r240#4 [смысл; смысл]
+ -1 Masuda-san never changes.\nRunning a bar must keep you young. | масуда-сан совсем не меняется.\nуправление баром, должно быть, молодит.
+ E: Hey, Tak.\nShintani-sensei's in the back.
+ O: эй, так.\nсинтани-сенсей там, сзади.
+ N: эй, так.\nсинтани-сенсей ждёт в глубине зала.
+ W: «in the back» — в глубине зала, а не «сзади»
+ +1 Great. We've got some business to talk. | отлично. нам нужно кое-что обсудить.
+13 r240#6 [смысл; смысл]
+ -1 Masuda still looks the same as always.\nGuess running a bar keeps you young. | масуда выглядит так же, как и всегда.\nнаверное, управление баром молодит.
+ E: Hey, Tak. Shintani-sensei's in the back.
+ O: эй, так. синтани-сенсей там, сзади.
+ N: эй, так. синтани-сенсей ждёт в глубине зала.
+ W: то же, вариант #6
+ +1 Great. We've got some business to talk. | отлично. нам нужно кое-что обсудить.
+14 r246#6 [калька; калька]
+ -1 Not exactly. He's a client. | не совсем. это клиент.
+ E: If you're gonna be working for me,\nyou gotta be on time. You're late.
+ O: если ты собираешься работать на меня,\nто должен приходить вовремя. ты опоздал.
+ N: раз уж работаешь на меня,\nизволь приходить вовремя. ты опоздал.
+ W: «if you're gonna be working for me» → не «если ты собираешься работать»
+ +1 You called me here totally out of the blue.\nSenpai or not, you don't get to complain. | ты вызвал меня сюда совершенно внезапно.\nсэмпай ты или нет, тебе не положено жаловаться.
+15 r256#4 [смысл; смысл]
+ -1 Seriously. So, the Matsugane patriarch\ncame to us for his defense. | серьёзно. так что патриарх мацуганэ\nобратился к нам за его защитой.
+ E: Genda-sensei's the go-to guy\nfor all his legal problems, y'know.
+ O: гэнда-сэнсэй — это тот, к кому обращаются\nсо всеми его юридическими проблемами, знаешь ли.
+ N: патриарх всегда обращается к гэнде-сэнсэю\nсо всеми своими юридическими проблемами, знаешь ли.
+ W: «go-to guy for all his legal problems» — о патриархе; в переводе «его» повисает
+ +1 How'd you end up in\nthe driver's seat, then? | так почему тогда\nэто дело ведёшь ты?
+16 r256#6 [смысл; смысл]
+ -1 Seriously. So... the Matsugane patriarch\ncame to us for his defense. | серьёзно. так что... патриарх мацуганэ\nобратился к нам за его защитой.
+ E: Figures. Genda-sensei's the go-to guy\nfor all his legal problems, y'know.
+ O: всё сходится. гэнда-сэнсэй — это тот, к кому обращаются\nсо всеми его юридическими проблемами, знаешь ли.
+ N: всё сходится. патриарх всегда обращается к гэнде-сэнсэю\nсо всеми своими юридическими проблемами, знаешь ли.
+ W: то же, вариант #6
+ +1 How'd you end up\nin the driver's seat, then? | так почему тогда\nэто дело ведёшь ты?
+17 r257#4 [калька; калька]
+ -1 Genda-sensei's the go-to guy\nfor all his legal problems, y'know. | патриарх всегда обращается к гэнде-сэнсэю\nсо всеми своими юридическими проблемами, знаешь ли.
+ E: How'd you end up in\nthe driver's seat, then?
+ O: как же ты оказался\nу руля в таком случае?
+ N: так почему тогда\nэто дело ведёшь ты?
+ W: «end up in the driver's seat» → не «оказался у руля»
+ +1 ...Genda-sensei gave him my card. | ...гэнда-сэнсэй дал ему мою визитку.
+18 r257#6 [калька; калька]
+ -1 Figures. Genda-sensei's the go-to guy\nfor all his legal problems, y'know. | всё сходится. патриарх всегда обращается к гэнде-сэнсэю\nсо всеми своими юридическими проблемами, знаешь ли.
+ E: How'd you end up\nin the driver's seat, then?
+ O: как же ты оказался\nу руля в таком случае?
+ N: так почему тогда\nэто дело ведёшь ты?
+ W: «end up in the driver's seat» → не «оказался у руля»
+ +1 ...'Cause of Genda-sensei. Gave him my card,\nrecommended me... | ...из-за гэнды-сэнсэя. дал ему мою визитку,\nпорекомендовал меня...
+19 r272#4 [калька; калька]
+ -1 This is the third yakuza they've found like this. | это уже третий якудза, которого нашли\nв таком виде.
+ E: Fortunately we're not dealing with\na triple homicide here, so the media isn't swarming.
+ O: к счастью, это не тройное убийство, \n так что пресса не кишит.
+ N: к счастью, это не считают тройным убийством,\nтак что пресса не слетелась.
+ W: «the media isn't swarming» → не «пресса не кишит»
+ +1 Hm? | хм?
+20 r272#6 [смысл; смысл]
+ -1 This is the third yakuza\nthey've found like this, too. | это уже третий якудза, которого\nнашли в таком виде.
+ E: They're not treating it like a serial murder case, though.\nCouple complications.
+ O: они не рассматривают это как серийное убийство, хотя есть\nпара сложностей.
+ N: но это не считают серийным убийством.\nесть пара сложностей.
+ W: «though» относится к первой фразе; в переводе «хотя есть пара сложностей» меняет смысл
+ +1 Hm? | хм?
+21 r278#4 [смысл; смысл]
+ -1 Nope. Makes sense. Three bodies and not a single\nsuspect isn't exactly givin' the cops credibility. | не-а. логично. три трупа и ни одного\nподозреваемого — это не добавляет доверия копам.
+ E: Guess they just wanna get this case closed\nand move on, even if they have to force it through.
+ O: похоже, они просто хотят закрыть это дело\nи двигаться дальше, даже если придётся действовать силой.
+ N: похоже, они просто хотят закрыть это дело\nи двигаться дальше, даже если придётся подгонять факты.
+ W: «force it through» — протолкнуть любой ценой, а не «действовать силой»
+ +1 And hey, the victim was yakuza.\nNobody really cares who hangs for it. | и кстати, жертва была якудза.\nникого особо не волнует, кого за это повесят.

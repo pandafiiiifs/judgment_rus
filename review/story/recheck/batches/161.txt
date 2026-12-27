@@ -1,0 +1,148 @@
+## speech_list_judge_main_c13
+1 r926#6 [формат; имя/термин]
+ -1 What Shintani-sensei heard from Hamura... was that someone at the ADDC\nhad a connection to the serial murders in Kamurocho. | синтани-сэнсэй узнал от хамуры... что кто-то из addc\nпричастен к серийным убийствам в камуротё.
+ E: And so, Shintani-sensei placed a call to the ADDC,\nand asked for a man named Shono.
+ O: и поэтому синьсэй синтани позвонил в addc\nи попросил к телефону человека по имени сёно.
+ N: и поэтому синтани-сэнсэй позвонил в addc\nи попросил к телефону человека по имени сёно.
+ W: то же
+ +1 This Shono... is the one leading\nAD-9's human experiments. | этот сёно... и есть тот, кто руководит\nэкспериментами ad-9 над людьми.
+2 r934#6 [калька; калька]
+ -1 Come on, Yagami-san... | ну что вы, ягами-сан...
+ E: In that case...
+ O: в таком случае...
+ N: тогда...
+ W: «in that case» → не «в таком случае» (тот же текст и оригинал, что у speech_list_judge_main_c06:table/#191:#4)
+ +1 I think this is it. | думаю, это оно.
+3 r940#6 [формат; имя/термин]
+ -1 Counsel, please elaborate\non these implications. | защита, пожалуйста, поясните\nэти утверждения.
+ E: On the day of his death, the victim, Shintani-sensei,\nmade a phone call to someone at the ADDC.
+ O: в день своей смерти жертва, синьсэй синтани,\nпозвонил кому-то в addc.
+ N: в день своей смерти погибший, синтани-сэнсэй,\nзвонил кому-то в addc.
+ W: то же
+ +1 That someone was a man named Shono. | это был человек по имени\nсёно.
+4 r942#6 [формат; имя/термин]
+ -1 That someone was a man named Shono. | это был человек по имени\nсёно.
+ E: Shono-sensei is the lead researcher on AD-9, and is thought to be\nthe one responsible for the human experiments I mentioned earlier.
+ O: синсэй сёно — ведущий исследователь ad-9, и считается,\nчто именно он несёт ответственность за эксперименты над людьми, о которых я упоминал ранее.
+ N: сёно-сэнсэй — ведущий исследователь ad-9. считается,\nчто именно он стоит за экспериментами над людьми, о которых я говорил.
+ W: «синсэй сёно» — искажённое «сёно-сэнсэй»
+ +1 Enough of this nonsense! | довольно этой чепухи!
+5 r954#4 [калька; калька]
+ -1 Actually, it's more of a confirmation\nthan a question. | вообще-то, это скорее подтверждение,\nчем вопрос.
+ E: <color=ｍonologue>(Time to go for the kill.)</color>
+ O: <color=ｍonologue>(время прикончить его.)</color>
+ N: <color=ｍonologue>(пора добивать.)</color>
+ W: «time to go for the kill» → не «время прикончить его»
+ +1 Do you know who Shinpei Okubo is? | вам знакомо имя симпэй окубо?
+6 r954#6 [калька; калька]
+ -1 Well, it's more of a confirmation\nthan a question. | что ж, это скорее подтверждение,\nчем вопрос.
+ E: <color=ｍonologue>(Time to go for the kill.)</color>
+ O: <color=ｍonologue>(время прикончить его.)</color>
+ N: <color=ｍonologue>(пора добивать.)</color>
+ W: «time to go for the kill» → не «время прикончить его»
+ +1 Do you know who Shinpei Okubo is? | вам знакомо имя симпэй окубо?
+7 r958#4 [грамматика; ты/вы, род, склонение]
+ -1 I set him free, yes.\nBut he's not a murderer. | я отпустил его, да.\nно он не убийца.
+ E: The one who actually killed\nWaku-san and Emi Terasawa...
+ O: тот, кто на самом деле убил \n, ваку-сан и эми тэрасаву...
+ N: тот, кто на самом деле убил\nваку-сана и эми тэрасаву...
+ W: «ваку-сан» не склонено; запятая после переноса
+ +1 ...Was the same Shono\nI mentioned earlier. | ...был тот самый сёно,\nо котором я упоминал ранее.
+8 r963#4 [единообразие; единообразие, имя/термин]
+ -1 Even though Okubo-kun's sitting on death row,\nwaiting for the day they decide it's his turn. | хотя окубо-кун сидит в камере смертников,\nожидая того дня, когда они решат, что пришла его очередь.
+ E: Enough. I was only asked here to explain to the jury\nabout AD-9 and the ADDC.
+ O: хватит. меня попросили прийти сюда только для того, чтобы объяснить присяжным \n, про ад-9 и циан.
+ N: хватит. меня пригласили сюда лишь затем,\nчтобы объяснить присяжным, что такое ад-9 и addc.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю; строка была слишком длинной
+ +1 How dare you treat me like this!? | как вы смеете так со мной\nобращаться!?
+9 r963#6 [единообразие; единообразие, имя/термин]
+ -1 Okubo-kun's an innocent man on death row,\nwaiting to die. | окубо-кун, невиновный человек, сидит в камере смертников,\nожидая смерти.
+ E: Enough. I was only asked here to explain to the jury\nabout AD-9 and the ADDC.
+ O: хватит. меня попросили прийти сюда только для того, чтобы объяснить присяжным \n, про ад-9 и циан.
+ N: хватит. меня пригласили сюда лишь затем,\nчтобы объяснить присяжным, что такое ад-9 и addc.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю; строка была слишком длинной
+ +1 How dare you treat me like this!? | как вы смеете так со мной\nобращаться!?
+10 r979#4 [единообразие; единообразие, имя/термин]
+ -1 He knew all about the serial murders\ntaking place in Kamurocho... | он знал всё о серийных убийствах,\nпроисходящих в камурочо...
+ E: And that someone at the ADDC\nwas deeply involved.
+ O: и что кто-то из циан \n, был глубоко замешан.
+ N: и что кто-то из addc\nглубоко в этом замешан.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю; запятая после переноса
+ +1 And so, Shintani-sensei\nhad to be silenced. | и поэтому синтани-сэнсэя\nпришлось заставить замолчать.
+11 r979#6 [единообразие; единообразие, имя/термин]
+ -1 Shintani-sensei knew about the serial murders\ngoing on in Kamurocho... | синтани-сэнсэй знал о серийных убийствах,\nпроисходящих в камурочо...
+ E: ...And that someone at the ADDC\nwas involved.
+ O: ...и что кто-то из циан \n, был замешан.
+ N: ...и что кто-то из addc\nв этом замешан.
+ W: то же
+ +1 And when the ADDC found out about that,\nthey silenced Shintani-sensei. | и когда в addc узнали об этом,\nсинтани-сэнсэя заставили замолчать.
+12 r980#6 [единообразие; единообразие, имя/термин]
+ -1 ...And that someone at the ADDC\nwas involved. | ...и что кто-то из addc\nв этом замешан.
+ E: And when the ADDC found out about that,\nthey silenced Shintani-sensei.
+ O: и когда в циан узнали об этом, \n, они заставили синтани-сэнсэя замолчать.
+ N: и когда в addc узнали об этом,\nсинтани-сэнсэя заставили замолчать.
+ W: то же
+ +1 Wait, hold on. | погодите-ка.
+13 r983#6 [единообразие; единообразие, имя/термин]
+ -1 Hm? | хм?
+ E: If you believe the ADDC is culpable for Shintani-sensei's death,\nyou'll need some evidence to back that up.
+ O: если вы считаете, что циан виновен в смерти синтани-сэнсэя, \n, вам понадобятся доказательства, чтобы подкрепить это.
+ N: если вы считаете, что addc виновен в смерти синтани-сэнсэя,\nвам понадобятся доказательства.
+ W: то же
+ +1 From what you've been saying,\nI don't think you have that. | судя по тому, что вы говорите,\nя не думаю, что они у вас есть.
+14 r984#4 [калька; калька]
+ -1 You need some evidence if you're going to accuse\nthe ADDC of murdering Shintani-sensei. | вам нужны доказательства, если вы хотите обвинить\naddc в убийстве синтани-сэнсэя.
+ E: And from the way you're grasping at straws,\nit doesn't sound like you have it.
+ O: и судя по тому, как вы хватаетесь за соломинки, \n, не похоже, что они у вас есть.
+ N: и судя по тому, как вы цепляетесь за соломинку,\nих у вас нет.
+ W: «хватаетесь за соломинки» — дословно; запятая после переноса
+ +1 Oh... right. | ох... точно.
+15 r987#4 [калька; калька]
+ -1 This is a photo of Shintani-sensei's corpse. | это фотография трупа синтани-сэнсэя.
+ E: The Mole murdered him to keep the information\nhe knew from getting out.
+ O: крот убил его, чтобы информация, \n, которую он знал, не вышла наружу.
+ N: крот убил его, чтобы то, что он знал,\nне вышло наружу.
+ W: «чтобы информация, которую он знал» — дословно
+ +1 This is the bullet extracted\nfrom Shintani-sensei's chest. | это пуля, извлечённая\nиз груди синтани-сэнсэя.
+16 r989#6 [калька; калька]
+ -1 This is the bullet that was extracted\nfrom Shintani-sensei's body. | это пуля, которая была извлечена\nиз тела синтани-сэнсэя.
+ E: Based on the rifling marks, it was indeed fired\nfrom the gun of the defendant, Detective Ayabe.
+ O: основываясь на следах нарезов, она действительно была выпущена \n, из пистолета обвиняемого, детектива аябэ.
+ N: судя по следам нарезов, она действительно была выпущена\nиз пистолета подсудимого, детектива аябэ.
+ W: «основываясь на следах нарезов» — канцелярит
+ +1 You may well ask: how do the rifling marks connect to\nthe victim's knowledge of human experiments...? Uh... good question. | вы спросите: как следы нарезов связаны с тем,\nчто жертва знала об экспериментах над людьми...? э... хороший вопрос.
+17 r992#4 [единообразие; единообразие, имя/термин]
+ -1 Consider the research paper on AD-9,\nthe dream drug said to be a cure for dementia. | рассмотрим исследовательскую работу по ад-9,\nчудо-препарату, который считается лекарством от деменции.
+ E: Dr. Kido of the ADDC presented\nthese findings to the world.
+ O: доктор кидо из циан представил \n, эти результаты миру.
+ N: доктор кидо из addc представил\nэти результаты миру.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю
+ +1 As for how that connects to Shintani-sensei's knowledge\nof the experiments... Well... It uh... | что касается того, как это связано с тем, что синтани-сэнсэй\nзнал об экспериментах... ну... э-э...
+18 r992#6 [единообразие; единообразие, имя/термин]
+ -1 The announcement of a supposed cure for Alzheimer's...\nThe research paper on AD-9. | объявление о предполагаемом лекарстве от болезни альцгеймера...\nисследовательская работа по ад-9.
+ E: Dr. Kido of the ADDC presented\nthis paper to the world.
+ O: доктор кидо из циан представил \n, эту работу миру.
+ N: доктор кидо из addc представил\nэту работу миру.
+ W: то же
+ +1 Perhaps you're wondering, how does this paper connect to\nthe victim's knowledge of human experiments...? Uh... How <font_kind=yakuza_italic>do</font_kind> they? | возможно, вы спросите: как эта работа связана с тем,\nчто жертва знала об экспериментах над людьми...? э... и правда, как?
+19 r995#4 [калька; калька]
+ -1 Your Honor.\nI offer the data I received into evidence. | ваша честь.\nя представляю полученные мной данные в качестве доказательства.
+ E: <color=ｍonologue>(Wait, was this it?)</color>
+ O: <color=ｍonologue>(погодите, это было оно?)</color>
+ N: <color=ｍonologue>(стоп, неужели это?)</color>
+ W: «wait, was this it?» → не «погодите, это было оно?»
+ +1 Take a listen to this. | послушайте это.
+20 r995#6 [калька; калька]
+ -1 Your Honor. I offer the data\nI received into evidence. | ваша честь. я представляю полученные мной данные\nв качестве доказательства.
+ E: <color=ｍonologue>(Wait, was this it?)</color>
+ O: <color=ｍonologue>(погодите, это было оно?)</color>
+ N: <color=ｍonologue>(стоп, неужели это?)</color>
+ W: «wait, was this it?» → не «погодите, это было оно?»
+ +1 Take a listen to this. | послушайте это.
+21 r998#4 [единообразие; единообразие, имя/термин]
+ -1 Did you tell someone about Shono? | ты кому-нибудь рассказывал про сёно?
+ E: That lawyer, Shintani.\nWord has it he just called the ADDC.
+ O: этот адвокат, синтани. \n, по слухам, он только что звонил в циан.
+ N: этот адвокат, синтани.\nпо слухам, он только что звонил в addc.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю
+ +1 Well, uh... yeah I might've\nsaid something. But it's fine. | ну, э-э... да, возможно, я кое-что и\nсказал. но всё в порядке.

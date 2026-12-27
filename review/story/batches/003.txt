@@ -1,0 +1,347 @@
+## speech_list_judge_main_c01
+1 r50
+ E: We'll get what we need\nif we move now.
+ R: мы получим то, что нам нужно,\nесли пошевелимся.
+2 r51#4
+ E: You remember what we're\ndoing here, right?
+ R: ты же помнишь, что мы\nтут делаем, верно?
+3 r51#6
+ E: ...You remember the mission, right?
+ R: ...ты же помнишь задание, верно?
+4 r52
+ E: Collecting the debt that detective owes.
+ R: забираем долг того детектива.
+5 r53#4
+ E: Ohhh, I get it.\nThis is our chance!
+ R: ооо, я понял.\nэто наш шанс!
+6 r53#6
+ E: ...I get it.\nThis is our chance!
+ R: ...я понял.\nэто наш шанс!
+7 r54#4
+ E: Just relax and let me\ndo my thing, okay?
+ R: просто расслабься и дай мне\nсделать своё дело, ладно?
+8 r54#6
+ E: Sit back and watch.\nLet me do my thing, okay?
+ R: просто расслабься и смотри.\nдай мне сделать своё дело, ладно?
+9 r55#4
+ E: You got it, Tak.\nDon't fuck it up!
+ R: понял тебя, так.\nне облажайся!
+10 r55#6
+ E: Then go get 'em, Tak.\nDon't fuck this up!
+ R: тогда иди и возьми их, так.\nне облажайся!
+11 r56#4
+ E: Nice night, huh Detective?
+ R: хороший вечер, да, детектив?
+12 r56#6
+ E: Evening! How's it going, detective?
+ R: добрый вечер! как дела, детектив?
+13 r57#4
+ E: Huh?
+ R: а?
+14 r57#6
+ E: What the...
+ R: что за...
+15 r58#4
+ E: I hear the bookies in Kamurocho\nmake some pretty good deals.
+ R: я слышал, что букмекеры в камурочо\nпредлагают довольно выгодные сделки.
+16 r58#6
+ E: I hear Kamurocho bookies\nmake pretty good deals.
+ R: я слышал, что букмекеры камурочо\nпредлагают довольно выгодные сделки.
+17 r59
+ E: You win 10% more,\nyou lose 10% less...
+ R: выигрываешь на 10% больше,\nпроигрываешь на 10% меньше...
+18 r60#4
+ E: They make it sound so enticing.\nMaybe I should get in on it.
+ R: они преподносят это так заманчиво.\nможет, мне тоже стоит поучаствовать.
+19 r60#6
+ E: Must be a gambler's heaven.\nMaybe I should get in on it.
+ R: настоящий рай для азартных игроков.\nможет, мне тоже стоит поучаствовать.
+20 r61
+ E: Hey, where you going?\nDon't you need your money?
+ R: эй, куда ты собрался?\nразве тебе не нужны твои деньги?
+21 r62
+ E: What the hell is this?\nWho are you?
+ R: что за чертовщина?\nкто ты такой?
+22 r63#4
+ E: I'm here to get my\nclient's money back.
+ R: я здесь, чтобы вернуть\nденьги моего клиента.
+23 r63#6
+ E: See, you've got some of my client's money.\nAnd I'm here to take it back.
+ R: видишь ли, у тебя есть кое-какие деньги моего клиента.\nи я здесь, чтобы их забрать.
+24 r64
+ E: Before you lose it on another horse.
+ R: прежде чем ты проиграешь их на \n очередной лошади.
+25 r65#4
+ E: So they hired a thug to collect.\nShould I be impressed you found me?
+ R: значит, они наняли головореза, чтобы забрать долг.\nя должен быть впечатлён, что ты нашёл меня?
+26 r65#6
+ E: So they hired a thug to collect?\nShould I be impressed you found me?
+ R: значит, они наняли головореза, чтобы забрать долг?\nя должен быть впечатлён, что ты нашёл меня?
+27 r66#4
+ E: A thug? Well that's not very nice.\nYou and I are in the same business.
+ R: головореза? ну, это не очень-то вежливо.\nмы с тобой занимаемся одним и тем же делом.
+28 r66#6
+ E: I don't know if I'd call myself a thug.\nYou and I are in the same business.
+ R: не думаю, что я бы назвал себя головорезом.\nмы с тобой занимаемся одним и тем же делом.
+29 r67
+ E4: You're... a detective?
+ E6: <font_kind=yakuza_italic>You're</font_kind> a... detective?
+ R: ты... детектив?
+30 r68#4
+ E: Afraid so. I hear you're pretty hard to get a hold of.\nThat's why the people you owe came to me.
+ R: боюсь, что так. я слышал, что тебя довольно трудно поймать.\nвот почему люди, которым ты должен, обратились ко мне.
+31 r68#6
+ E: Yep. I hear you're pretty hard to get a hold of.\nThat's why the people you owe came to me.
+ R: ага. я слышал, тебя не так-то \n просто поймать. вот почему люди, которым ты должен, пришли ко мне.
+32 r70
+ E: Look, I know you have the money on you.
+ R: слушай, я знаю, что деньги у \n тебя с собой.
+33 r71#4
+ E: You can't get out of this. Just do us both\na favor and pay up. Don't put up a fight.
+ R: тебе не отвертеться. просто сделай нам обоим\nодолжение и заплати. не сопротивляйся.
+34 r71#6
+ E: You can't get out of this.\nJust do us both a favor and pay up.
+ R: тебе не отвертеться.\nпросто сделай нам обоим одолжение и заплати.
+35 r72
+ E: Heh... Well, you're right.\nI have the money.
+ R: хех... ну, ты прав.\nденьги у меня есть.
+36 r73#4
+ E: But look, I'll pay everything back after\nI win big on this next race! Just wait, okay?
+ R: но послушай, я всё верну после того, как\nсорву куш на следующей гонке! просто подожди, ладно?
+37 r73#6
+ E: But look... I'll pay everything back after I win big\non this next race! Just wait, okay?
+ R: но послушай... я всё верну после того, как сорву куш\nна следующей гонке! просто подожди, ладно?
+38 r74#4
+ E: Are you serious?\nI didn't track you down just so you could—
+ R: ты серьёзно?\nя выследил тебя не для того, чтобы ты—
+39 r74#6
+ E: Are you serious? I can't believe you're\nseriously suggesting I—
+ R: ты серьёзно? невероятно, что ты\nвсерьёз предлагаешь мне—
+40 r75
+ E: Maybe next time!
+ R: может, в следующий раз!
+41 r76
+ E: You've gotta be kidding me!
+ R: да ты издеваешься!
+42 r77#4
+ E: Kaito-san!\nHe's making a run for it!
+ R: кайто-сан!\nон удирает!
+43 r77#6
+ E: Kaito-san! He's running!
+ R: кайто-сан! он бежит!
+44 r78#4
+ E: I saw.\nWhere you goin', little guy?
+ R: я видел.\nкуда собрался, малец?
+45 r78#6
+ E: I saw. Where you goin', little guy?
+ R: я видел. куда собрался, малец?
+46 r79
+ E: Damn it, get back here!
+ R: чёрт, вернись сюда!
+47 r80
+ E: Fuck off!
+ R: пошёл нахер!
+48 r81
+ E: You need to learn when to quit.
+ R: тебе нужно научиться вовремя сдаваться.
+49 r82#4
+ E: Shut up. I have it all figured out.\nI'll get the money!
+ R: заткнись. у меня всё схвачено.\nя достану деньги!
+50 r82#6
+ E: Shut up. I have it all figured out.\nI'll get the damn money!
+ R: заткнись. у меня всё схвачено.\nя достану чёртовы деньги!
+51 r83#4
+ E: Here. I'll scrounge up\nthe rest for you later.
+ R: вот. остальное я наскребу\nдля тебя позже.
+52 r83#6
+ E: Here, take your pay.\nSorry I don't have it all yet.
+ R: вот, держи, что заработал.\nизвини, что пока не всё.
+53 r84#4
+ E: What about your cut?
+ R: а твоя доля?
+54 r84#6
+ E: Where's your cut?
+ R: где твоя доля?
+55 r85#4
+ E: I'll get it eventually.\nAll of this goes to the client.
+ R: я получу её в конце концов.\nвсё это пойдёт клиенту.
+56 r85#6
+ E: The rest of it is for the client.\nI'll get mine eventually.
+ R: остальное для клиента.\nсвою долю я получу в конце концов.
+57 r86
+ E: Gotcha.
+ R: понял.
+58 r87#4 [кальк]
+ E: Anyway. I'm gonna swing by Genda-sensei's\nplace, see if he's got any work.
+ R: в любом случае, я собираюсь заглянуть к генде-сенсею,\nпосмотреть, нет ли у него какой-нибудь работы.
+59 r87#6 [кальк]
+ E: Anyway, I'm gonna swing by Genda-sensei's\nplace. See if he's got any work.
+ R: в любом случае, я собираюсь заглянуть \n к генде-сенсею. посмотреть, нет ли у него какой-нибудь работы.
+60 r88#4
+ E: Don't hold your breath.
+ R: не питай надежд.
+61 r88#6
+ E: I mean, you're free to go...\nbut don't get your hopes up.
+ R: не хочу тебя расстраивать, но...\nне надейся на многое.
+62 r89#4
+ E: For a lawyer's office,\nthings are slow as shit over there.
+ R: для адвокатской конторы\nтам у них всё очень хреново.
+63 r89#6
+ E: For a lawyer's office,\nthey're slow as shit, y'know?
+ R: для адвокатской конторы\nу них всё очень хреново, знаешь ли.
+64 r90#4
+ E: You're aware they're one\nof our best clients, right?
+ R: ты в курсе, что они — одни\nиз наших лучших клиентов, да?
+65 r90#6
+ E: You're aware they're one of our\nbest clients, right?
+ R: ты в курсе, что они — одни из наших\nлучших клиентов, да?
+66 r91#4
+ E: Yeah, yeah. I know you used to work there and all,\nbut don't show up empty-handed.
+ R: да, да. я знаю, что ты там раньше работал, но всё же,\nне стоит приходить с пустыми руками.
+67 r91#6
+ E: Well... you can't drop by\nan old haunt empty-handed.
+ R: ну... нельзя заявляться\nв старые места с пустыми руками.
+68 r92
+ E: Here, buy 'em some sweets or something.\nAt least go through the motions.
+ R: вот, купи им сладостей или типа того.\nхотя бы сделай вид.
+69 r93#4
+ E: So generous.\nMy boy's all grown up...
+ R: как щедро.\nмой мальчик совсем вырос...
+70 r93#6
+ E: So generous...\nMy boy's all grown up...
+ R: как щедро...\nмой мальчик совсем вырос...
+71 r94#4
+ E: Don't mention it, "dad."\nNow get goin'.
+ R: не стоит благодарности, "пап".\nа теперь иди.
+72 r94#6
+ E: Don't mention it, "dad."
+ R: не стоит благодарности, "пап".
+73 r95#4
+ E: I hear they've got some extra fancy dorayaki at the Poppo\nover on Tenkaichi Street. Even come in a box.
+ R: я слышал, в "поппо" на улице тенкаичи завезли какие-то навороченные дораяки.\nдаже в коробке.
+74 r95#6
+ E: How 'bout you check the store on Tenkaichi Street?\nI hear they've got fancy dorayaki. Even comes in a box.
+ R: как насчёт того, чтобы зайти в магазин на улице тенкаичи?\nя слышал, у них есть навороченные дораяки. даже в коробке.
+75 r96#4
+ E: Huh?
+ R: а?
+76 r96#6
+ E: ...And?
+ R: и что?
+77 r97#4
+ E: Well Genda-sensei's got a pretty\nbig sweet tooth... if you get me.
+ R: ну, у генды-сенсея довольно\nбольшая страсть к сладкому... если ты понимаешь, о чём я.
+78 r97#6
+ E: 'Cause Genda-sensei... He's got\na pretty big sweet tooth, right?
+ R: просто у генды-сенсея... у него\nдовольно большая страсть к сладкому, верно?
+79 r98#4
+ E: Right. I'll go pick some up.
+ R: ладно. я пойду куплю.
+80 r98#6
+ E: I get it... I'll go pick some up.
+ R: я понял... я пойду куплю.
+81 r100
+ E: Kim-san?
+ R: ким-сан?
+82 r101#4
+ E: Oh, Yagami-san...
+ R: о, ягами-сан...
+83 r101#6
+ E: Yagami-san...
+ R: ягами-сан...
+84 r102#4
+ E: You look kinda rattled, man.
+ R: ты выглядишь взвинченным, чувак.
+85 r102#6
+ E: What's got you so rattled?
+ R: что тебя так взбудоражило?
+86 r103#4
+ E: Don't try to get away, bitch!
+ R: не смей убегать, сучка!
+87 r103#6
+ E: Don't run, bitch!
+ R: не беги, сучка!
+88 r104#4
+ E: Crap, they're here!\nSorry, gotta run!
+ R: чёрт, они здесь!\nизвини, мне нужно бежать!
+89 r104#6
+ E: Agh, they're here! Sorry, I need to go!
+ R: а, они здесь! извини, мне нужно \n бежать!
+90 r106
+ E: Not if we can help it.
+ R: не бывать этому.
+91 r107#4
+ E: Who the hell are you?
+ R: какого чёрта ты творишь?
+92 r107#6
+ E: Who're you guys...?
+ R: вы кто такие, чёрт возьми?
+93 r108#4
+ E: Finally caught him, huh?\nGood work.
+ R: наконец-то поймали его, да?\nхорошая работа.
+94 r108#6
+ E: Ah, finally caught him?
+ R: а, наконец-то поймали его?
+95 r109
+ E: Kasai-san!
+ R: касай-сан!
+96 r110#4
+ E: Just drop it already you guys!\nI'll never give her to you!
+ R: просто бросьте это, ребята!\nя ни за что не отдам её вам!
+97 r110#6
+ E: Y-You! Just drop it!\nYou can't have her! I won't let you!
+ R: в-вы! просто бросьте это!\nвам её не видать! я вам не позволю!
+98 r112
+ E4: C'mon, man. It's damn disgraceful makin'\na babe like her work at a yakiniku joint.
+ E6: C'mon, man. It's damn disgraceful makin'\na babe like that work at a yakiniku joint.
+ R: да ладно, чувак. это же позорище - заставлять\nтакую крошку работать в забегаловке якинику.
+99 r113#4
+ E: That has nothing to do with you!
+ R: это не имеет к вам никакого \n отношения!
+100 r113#6
+ E: That has... nothing to do with you!
+ R: это... не имеет к вам никакого \n отношения!
+101 r114
+ E: Listen, Kim-san.
+ R: послушай, ким-сан.
+102 r115
+ E4: You might not know this, being a foreigner n' all,\nbut we got a saying here...
+ E6: You might not know this since you're a foreigner n' all,\nbut we got a saying here...
+ R: может, ты не знаешь, ты же иностранец,\nно у нас есть поговорка...
+103 r116
+ E4: A hot girl is a terrible thing to waste.
+ E6: A hot girl's a terrible thing to waste.
+ R: глупо упускать горячую девушку.
+104 r117
+ E: Um... what?
+ R: эм... что?
+105 r118#4
+ E: Uh, yeah, that's not exactly how it goes.
+ R: э, да, это не совсем так \n звучит.
+106 r118#6
+ E: I'm pretty sure that's a "mind."
+ R: я почти уверен, что это "ум".
+107 r119#4
+ E: Yeah!?
+ R: да!?
+108 r119#6
+ E: Oh yeah!?
+ R: о, да!?
+109 r120#4
+ E: Heh. All this over a girl, huh?\nDoesn't reflect too well on you.
+ R: хех. и всё это из-за девушки, да?\nне очень-то хорошо о тебе говорит.
+110 r120#6
+ E: Heh. "A hot girl's a terrible thing to waste"...\nSeriously?
+ R: хех. "глупо упускать горячую девушку"...\nсерьёзно?
+111 r121#4
+ E: Though in this case it looks like that\nreflection's actually kinda accurate.
+ R: хотя в этом случае похоже, что\nэта мысль на самом деле довольно точна.
+112 r121#6
+ E: Well, as far as minds go,\nyours sure seems like it was a waste.
+ R: ну, что касается ума,\nто твой, похоже, точно потрачен впустую.
+113 r122#4
+ E: Mind your fuckin' business!\nWho do you think you are!?
+ R: не лезь не в своё дело!\nда ты кто вообще такой!?
+114 r122#6
+ E: <font_kind=yakuza_italic>Mind</font_kind> your own fuckin' business!\nWho do you think you are!?
+ R: не лезь не в своё чёртово дело!\nда ты кто вообще такой!?

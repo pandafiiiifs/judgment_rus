@@ -1,0 +1,332 @@
+## speech_list_judge_main_c13
+1 r430
+ E4: That's your "next step"?\nIt was, uh... Terasawa, yeah?
+ E6: <font_kind=yakuza_italic>That's</font_kind> your "next step"?\nIt was, uh... Terasawa, yeah?
+ R: это твой "следующий шаг"? это было... \n тэрасава, да?
+2 r431#4
+ E: I'm fine with Sugiura.\nWhy change it up now?
+ R: меня устраивает сугиура. зачем что-то менять?
+3 r431#6
+ E: I'm fine with Sugiura.\nDoesn't have to be an issue.
+ R: меня устраивает сугиура. не обязательно поднимать \n этот вопрос.
+4 r432
+ E: Fair enough.
+ R: справедливо.
+5 r433#4
+ E: Um... speaking of next steps.
+ R: кхм... говоря о следующих шагах.
+6 r433#6
+ E: Um... speaking of our next steps...
+ R: кхм... говоря о наших следующих шагах...
+7 r434
+ E4: I'd like to try putting\nsome pressure on Kido again.
+ E6: I'd like to try pressing Kido again.
+ R: я бы хотел снова попробовать надавить \n на кидо.
+8 r435#4
+ E: Maybe we could use the video Saori-san\nhelped us get to force him into testifying for us.
+ R: возможно, мы могли бы использовать видео, \n которое помогла нам достать саори-сан, чтобы заставить его дать показания в нашу пользу.
+9 r435#6
+ E: Since Saori-san got us that video,\nmaybe we could get him to testify.
+ R: раз уж саори-сан достала нам то \n видео, возможно, мы могли бы заставить его дать показания.
+10 r436
+ E: <color=ｍonologue>(True, if we could get Kido on our side\nhe'd be a powerful witness.)</color>
+ R: <color=ｍonologue>(и правда, если бы мы могли \n переманить кидо на нашу сторону, он был бы сильным свидетелем.)</color>
+11 r437#4
+ E: Good plan. Anyone else?
+ R: хороший план. ещё идеи?
+12 r437#6
+ E: Good idea. Anything else?
+ R: хорошая идея. что-нибудь ещё?
+13 r438
+ E: This doesn't have anything to do with the case,\nbut some shit's goin' down in the Matsugane Family.
+ R: это не имеет отношения к делу, \n но в семье мацуганэ творится какая-то хрень.
+14 r439#4
+ E: We can talk about it right\nafter this, Yagami.
+ R: мы можем поговорить об этом сразу \n после этого, ягами.
+15 r439#6
+ E: I'll tell you later, once you're done talkin'.
+ R: я расскажу тебе позже, когда закончишь \n говорить.
+16 r440
+ E4: Roger that.
+ E6: Roger.
+ R: понял.
+17 r441#4
+ E: What's up?
+ R: что случилось?
+18 r441#6
+ E: ...Yeah?
+ R: ...да?
+19 r442#4
+ E: Just so you know...\nI'm gonna go talk to Okubo soon.
+ R: просто чтобы ты знал... я скоро \n пойду к окубо.
+20 r442#6
+ E: Just something you should know...\nI'm going to see Okubo-kun.
+ R: просто чтобы ты знал... я собираюсь \n навестить окубо-куна.
+21 r443#4
+ E: He still thinks Emi-chan's family\nhates him for what happened.
+ R: он всё ещё думает, что семья \n эми-чан ненавидит его за то, что случилось.
+22 r443#6
+ E: In his mind, Emi-chan's family still\nhates him for what happened.
+ R: в его голове семья эми-чан всё \n ещё ненавидит его за то, что случилось.
+23 r444#4
+ E: I need him to know that's not true.\nIf that's okay with you.
+ R: я должен донести до него, что \n это не так. если ты не против.
+24 r444#6
+ E: But that's not true, and\nI need him to know that.
+ R: но это не так, и я \n должен донести до него это.
+25 r445#4
+ E: Sure. I'm fine with it.
+ R: конечно. я не против.
+26 r445#6
+ E: ...Yeah. Just lemme know.
+ R: ...да. просто дай мне знать.
+27 r446#4
+ E: You said something's going down\nwith the Matsugane Family?
+ R: ты сказал, что что-то происходит с \n семьёй мацуганэ?
+28 r446#6
+ E: So what was it? Something's going down\nwith the Matsugane?
+ R: так что там? что-то происходит с \n семьёй мацуганэ?
+29 r447#4
+ E: Yup. It's all pretty much gone to shit.
+ R: ага. там всё пошло по пизде.
+30 r447#6
+ E: Right. The family's pretty much\ngone to shit.
+ R: да. семья, можно сказать, пошла по \n пизде.
+31 r448
+ E4: After the patriarch died, everyone just kinda\nwent their separate ways. Especially the younger guys.
+ E6: After the patriarch died, everyone just kinda went their\nseparate ways. Especially the younger guys.
+ R: после смерти патриарха все просто разошлись \n кто куда. особенно молодые.
+32 r449#4
+ E: Is anyone trying to hold the family together?
+ R: кто-нибудь пытается удержать семью вместе?
+33 r449#6
+ E: Anyone trying to keep the peace?
+ R: кто-нибудь пытается сохранить мир?
+34 r450#4
+ E: Guy named Kengo, yeah. You beat the stuffing\noutta him once or twice, remember?
+ R: парень по имени кенго, да. ты \n ему разок-другой морду бил, помнишь?
+35 r450#6
+ E: Guy named Kengo, yeah. He's doin' his best.\nYou kicked his ass once or twice.
+ R: парень по имени кенго, да. он \n делает всё, что может. ты ему разок-другой морду бил.
+36 r451
+ E4: He was one of Captain Hamura's golden boys.
+ E6: He was one of Captain Hamura's\ngolden boys.
+ R: он был одним из золотых мальчиков \n капитана хамуры.
+37 r452#4
+ E: There's kinda somethin' up with him, though.
+ R: но с ним что-то не так.
+38 r452#6
+ E: But... he's changed.\nSomething's up with him.
+ R: но... он изменился. с ним что-то \n не так.
+39 r453#4
+ E: What?
+ R: что?
+40 r453#6
+ E: What do you mean?
+ R: что ты имеешь в виду?
+41 r454
+ E: You'll see when we get there.\nWanna tag along?
+ R: сам увидишь, когда мы туда доберёмся. \n хочешь пойти со мной?
+42 r455#4
+ E: Well? You wanna check\non the family with me?
+ R: ну что? хочешь проведать семью со \n мной?
+43 r455#6
+ E: Well? Wanna come check on\nthe Matsugane?
+ R: ну что? хочешь проведать семью мацуганэ \n со мной?
+44 r456
+ E: (I told Hoshino-kun I'd go to the ADDC with him.\nBut maybe I should do this first?)
+ R: (я сказал хошино-куну, что пойду с \n ним в addc. но, может быть, мне стоит сначала заняться этим?)
+45 r457
+ E: (I told Sugiura I'd go visit Okubo.\nBut maybe I should do this first?)
+ R: (я сказал сугиуре, что навещу окубо. \n но, может быть, мне стоит сначала заняться этим?)
+46 r458
+ E4: Sure, let's do it.
+ E6: Sure. Let's do it.
+ R: конечно, давай.
+47 r459#4
+ E: Not just yet, sorry.
+ R: не сейчас, извини.
+48 r459#6
+ E: Nah, not just yet.
+ R: не-а, не сейчас.
+49 r460#4
+ E: I'd like to talk to Kido if possible.\nHe'd make a valuable witness in Ayabe's trial.
+ R: я бы хотел поговорить с кидо, \n если это возможно. он был бы ценным свидетелем на суде аябэ.
+50 r460#6
+ E: As for me, I'd like to talk to Kido.\nHe'd make a valuable witness in Ayabe's trial.
+ R: что до меня, я бы хотел \n поговорить с кидо. он был бы ценным свидетелем на суде аябэ.
+51 r461
+ E: We've got some dirt on him, too.
+ R: у нас тоже есть на него \n компромат.
+52 r462#4
+ E: Yeah, thanks to Saori-san's\nlittle adventure.
+ R: да, благодаря маленькому приключению саори-сан.
+53 r462#6
+ E: Yeah, thanks to Saori-san's hard work.
+ R: да, благодаря усердию саори-сан.
+54 r463#4
+ E: He won't be able to turn us away\nonce we remind him of that.
+ R: он не сможет нам отказать, как \n только мы ему об этом напомним.
+55 r463#6
+ E: Once we remind him about that,\nKido can't just turn us away.
+ R: как только мы ему об этом \n напомним, кидо не сможет просто так нам отказать.
+56 r464#4
+ E: Yagami-san.\nAre you ready to go to the ADDC?
+ R: ягами-сан.\nты готов пойти в цисс?
+57 r464#6
+ E: Yagami-san? Are you ready to\ngo to the ADDC?
+ R: ягами-сан? ты готов пойти в\nцисс?
+58 r465
+ E: (I told Higashi I'd go check out the Matsugane with him.\nBut maybe I should do this first?)
+ R: (я сказал хигаси, что пойду проведать мацугане вместе с ним.\nно, может, мне стоит сделать это сначала?)
+59 r466
+ E: (I told Sugiura I'd go visit Okubo.\nBut maybe I should do this first?)
+ R: (я сказал сугиуре, что навещу окубо.\nно, может, мне стоит сделать это сначала?)
+60 r467#4
+ E: Sure, let's do it.
+ R: конечно, давай.
+61 r467#6
+ E: Sure. Let's do it.
+ R: конечно. давай.
+62 r468#4
+ E: You wanna go see Okubo, Yagami-san?
+ R: хочешь навестить окубо, ягами-сан?
+63 r468#6
+ E: You gonna go see Okubo,\nYagami-san?
+ R: собираешься навестить окубо,\nягами-сан?
+64 r469#4
+ E: Yeah. I wish you could come too,\nbut civilians can't get that kind of clearance.
+ R: да. жаль, что ты не можешь пойти со мной,\nно гражданским туда не попасть.
+65 r469#6
+ E: Yeah. I wish you could come too,\nbut clearance is restricted...
+ R: да. жаль, что ты не можешь пойти со мной,\nно туда так просто не попасть...
+66 r470
+ E: It's okay. It is how it is.
+ R: всё в порядке. ничего не поделаешь.
+67 r471
+ E: You ready to see Okubo...?
+ R: ты готов навестить окубо...?
+68 r472
+ E: (I told Higashi I'd go check out the Matsugane with him.\nBut maybe I should do this first?)
+ R: (я сказал хигаси, что пойду проведать мацугане вместе с ним.\nно, может, мне стоит сделать это сначала?)
+69 r473
+ E: (I told Hoshino-kun I'd go to the ADDC with him.\nBut maybe I should do this first?)
+ R: (я сказал хосино-куну, что пойду в цисс вместе с ним.\nно, может, мне стоит сделать это сначала?)
+70 r474#4
+ E: Yeah, it's time to clear the air.
+ R: да, пора прояснить ситуацию.
+71 r474#6
+ E: Yeah. I'm heading out.
+ R: да. я выдвигаюсь.
+72 r475#4
+ E: I hear you're returning to the courtroom, Yagami-san.\nLet me know if I can help in any way.
+ R: я слышал, ты возвращаешься в зал суда, ягами-сан.\nдай мне знать, если я могу чем-то помочь.
+73 r475#6
+ E: Yagami-san... I hear you're returning to the courtroom.\nIf there's any way I can help, just say so.
+ R: ягами-сан... я слышал, ты возвращаешься в зал суда.\nесли я могу чем-то помочь, только скажи.
+74 r476
+ E4: Well look who it is.
+ E6: Well, look who it is.
+ R: ну, смотрите, кто это.
+75 r477#4
+ E: Hey, Genda-sensei?\nAbout Ayabe's trial...
+ R: эй, генда-сенсей?\nнасчет суда над аябэ...
+76 r477#6
+ E: Yeah. Uh... About Ayabe's trial\ncoming up...
+ R: да. э-э... о предстоящем суде\nнад аябэ...
+77 r478#4
+ E: Hoshino-kun told me everything. You're finally\ncoming back after these three long years.
+ R: хосино-кун мне всё рассказал. ты наконец-то\nвозвращаешься после этих трёх долгих лет.
+78 r478#6
+ E: Hoshino-kun told me everything. You're finally coming back\nafter these three long years... Do us proud.
+ R: хосино-кун мне всё рассказал. ты наконец-то возвращаешься\nпосле этих трёх долгих лет... не подведи нас.
+79 r479#4
+ E: I know it's kinda late\nto say this now, but... sorry.
+ R: знаю, наверное, уже поздно\nговорить это, но... извини.
+80 r479#6
+ E: Well... I know it's kinda late\nto say this now, but... sorry.
+ R: ну... знаю, наверное, уже поздно\nговорить это, но... извини.
+81 r480#4
+ E: Eh, don't worry about it. I've honestly\nbeen waiting for this day to come.
+ R: э, не бери в голову. я, честно говоря,\nждал этого дня.
+82 r480#6
+ E: Eh... look, don't worry about it.\nI've honestly been waiting for the day to come.
+ R: э... слушай, не бери в голову.\nя, честно говоря, ждал этого дня.
+83 r481#4
+ E: It's about time you made peace with your past.
+ R: самое время тебе примириться со своим \n прошлым.
+84 r481#6
+ E: It's about time you made peace\nwith your past.
+ R: самое время тебе примириться\nсо своим прошлым.
+85 r482#4
+ E: Go avenge Shintani for us.
+ R: отомсти за синтани.
+86 r482#6
+ E: Well, it's up to you.\nGo avenge Shintani for us.
+ R: ну, теперь всё зависит от тебя.\nотомсти за синтани.
+87 r483#4
+ E: I will. Matsugane-san, too.
+ R: отомщу. и за мацугане-сана тоже.
+88 r483#6
+ E: For Matsugane-san, too.
+ R: и за мацугане-сана тоже.
+89 r484#4
+ E: Glad to hear it.
+ R: рад это слышать.
+90 r484#6
+ E: Yeah... Damn right.
+ R: да... чёрт возьми, это точно.
+91 r485#4
+ E: This damn drug has taken\nfar too many lives...
+ R: этот чёртов препарат унёс\nслишком много жизней...
+92 r485#6
+ E: This damn drug's taken too many lives.\nThis AD-9...
+ R: этот чёртов препарат унёс слишком много жизней.\nэтот ад-9...
+93 r486#4
+ E: Let's put an end to it once and for all.
+ R: давай покончим с ним раз и \n навсегда.
+94 r486#6
+ E: C'mon. Let's put an end to it.
+ R: давай. покончим с ним.
+95 r487
+ E: Yeah.
+ R: да.
+96 r488#4
+ E: Sorry for askin' you to do this,\nYagami. The family's a real mess right now.
+ R: извини, что прошу тебя об этом,\nягами. сейчас в семье полный бардак.
+97 r488#6
+ E: Sorry for askin' you to do this.\nThe family's... a real mess right now.
+ R: извини, что прошу тебя об этом.\nв семье... сейчас полный бардак.
+98 r489#4
+ E: Sure you don't wanna\nbring Kaito-san along?
+ R: ты уверен, что не хочешь\nвзять с собой кайто-сана?
+99 r489#6
+ E: Sure you don't wanna bring\nKaito-san along?
+ R: ты уверен, что не хочешь взять\nс собой кайто-сана?
+100 r490
+ E: He got expelled, remember?\nThey wouldn't even let him through the door.
+ R: его исключили, помнишь?\nего бы даже на порог не пустили.
+101 r491
+ E: Right...
+ R: точно...
+102 r492#4 [кальк]
+ E: Anyway, let's go.\nDoubt I can stop 'em all on my own.
+ R: в любом случае, пошли.\nсомневаюсь, что смогу остановить их всех в одиночку.
+103 r492#6 [кальк]
+ E: Anyway, let's go. Don't think I can\nstop 'em on my own.
+ R: в любом случае, пошли. не думаю, что смогу\nостановить их в одиночку.
+104 r493#4
+ E: Stop them?\nWhat do you mean?
+ R: остановить их?\nчто ты имеешь в виду?
+105 r493#6
+ E: ...Stop them?\nWhat do you mean?
+ R: ...остановить их?\nчто ты имеешь в виду?
+106 r494
+ E: Just c'mon.
+ R: просто пошли.
+107 r495
+ E: Yo, Kengo.
+ R: йо, кенго.
+108 r496#4
+ E: Higashi-aniki. Finally went n' brought\nme Yagami-san, hm?
+ R: хигаси-аники. наконец-то привел\nко мне ягами-сана, хм?

@@ -1,0 +1,314 @@
+## speech_list_judge_main_c07
+1 r429#6
+ E: We keep a few separate from our regular sales batch.\nYou know, stock for TV interviews and the like.
+ R: мы храним несколько штук отдельно от основной партии.\nну, знаете, запас для телевизионных интервью и тому подобного.
+2 r430#4
+ E: There still should be some of those left.
+ R: там еще должно что-то остаться.
+3 r430#6
+ E: There should still be\nsome of those left.
+ R: там еще должно\nчто-то остаться.
+4 r431#4
+ E: Wow, you guys are the real deal.\nThink I could buy one?
+ R: вот это да, вы настоящие профи.\nдумаю, я мог бы купить один?
+5 r431#6
+ E: Wow, you guys are the real deal.\nSo... think I could buy one?
+ R: вот это да, вы настоящие профи.\nтак... думаю, я мог бы купить один?
+6 r432#4
+ E: You can have one for free after what you did today.\nI insist.
+ R: можете взять один бесплатно после того, что вы сегодня сделали.\nя настаиваю.
+7 r432#6
+ E: You can have one for free after what you did today!\nI insist.
+ R: можете взять один бесплатно после того, что вы сегодня сделали!\nя настаиваю.
+8 r433#4
+ E: Really? I guess if you don't mind...
+ R: правда? ну, если вы не против...
+9 r433#6
+ E: Whoa, really?\nI guess if you don't mind...
+ R: ничего себе, правда?\nну, если вы не против...
+10 r434
+ E: Well, I should be going.\nThank you again, sir.
+ R: ну, мне пора.\nеще раз спасибо, сэр.
+11 r435
+ E: (Finally found the perfect gift for Saori-san.\nJust gotta head to Genda's now.)
+ R: (наконец-то нашел идеальный подарок для саори-сан.\nосталось только заскочить к генде.)
+12 r436
+ E: Hm?
+ R: хм?
+13 r437#4
+ E: Genda-sensei. How do you feel?
+ R: генда-сенсей. как вы себя чувствуете?
+14 r437#6
+ E: Genda-sensei.\nHow do you feel?
+ R: генда-сенсей.\nкак вы себя чувствуете?
+15 r438#4
+ E: Fine, I guess.\nJust got back in the office.
+ R: нормально, вроде.\nтолько что вернулся в офис.
+16 r438#6
+ E: Fine.\nJust got back in the office.
+ R: нормально.\nтолько что вернулся в офис.
+17 r439#4
+ E: Oh, Saori-san.\nI got you this.
+ R: о, саори-сан.\nя вам вот это принес.
+18 r439#6
+ E: Oh, Saori-san. Here.
+ R: о, саори-сан. вот.
+19 r440
+ E: Yagami.
+ R: ягами.
+20 r441#4
+ E: Sorry, do you mind if I talk\nto Saori-san real quick?
+ R: извините, можно мне поговорить\nс саори-сан?
+21 r441#6
+ E: Ah, sorry. You mind if I\ntalk to Saori-san real quick?
+ R: ах, извините. можно мне\nпоговорить с саори-сан?
+22 r442#4
+ E: This comes first.\nWe've got business.
+ R: это важнее.\nу нас есть дело.
+23 r442#6
+ E: This comes first.\nWe've got business.
+ R: это важнее.\nу нас дело.
+24 r443
+ E: Huh?
+ R: а?
+25 r444
+ E: Take a seat.
+ R: садитесь.
+26 r445#4
+ E: You're not talking your way outta this one, Yagami.\nHoshino-kun told me everything.
+ R: из этой ситуации тебе не выкрутиться, ягами.\nхошино-кун мне все рассказал.
+27 r445#6
+ E: Hoshino-kun told me everything.\nYou're not talking your way outta this one, Yagami.
+ R: хошино-кун мне все рассказал.\nиз этой ситуации тебе не выкрутиться, ягами.
+28 r446#4
+ E: Everything about...?
+ R: обо всем...?
+29 r446#6
+ E: He told you about...?
+ R: он рассказал вам о...?
+30 r447#4
+ E: All this shit with Shintani. I told you to back off,\nbut you went and dug even deeper.
+ R: обо всей этой истории с синтани. я же сказал тебе отступиться,\nно ты полез еще глубже.
+31 r447#6
+ E: All this shit with Shintani. I said to back off,\nbut you went and dug even deeper.
+ R: обо всей этой истории с синтани. я же сказал тебе отступиться,\nно ты копнул еще глубже.
+32 r448#4
+ E: Now you've got Hoshino-kun\nwrapped up in this.
+ R: теперь и хошино-кун\nв это втянут.
+33 r448#6
+ E: You're even getting Hoshino-kun\nwrapped up in it.
+ R: ты даже хошино-куна\nв это втянул.
+34 r450#4
+ E: Shintani was practically a son to me.\nSure I've told you that before.
+ R: синтани был мне как сын.\nкажется, я уже говорил тебе об этом.
+35 r450#6
+ E: I've told you before. All these years,\nShintani was practically a son to me.
+ R: я уже говорил тебе. все эти годы\nсинтани был мне как сын.
+36 r451#4
+ E: Knowing he's gone...\nI can barely get up in the morning.
+ R: зная, что его больше нет...\nя едва могу встать по утрам.
+37 r451#6
+ E: Knowing he's gone...\nI've barely been able to function.
+ R: зная, что его больше нет...\nя едва могу функционировать.
+38 r452#4
+ E: My appetite's gone too,\nand I'm just forcing down food.
+ R: аппетит тоже пропал,\nем через силу.
+39 r452#6
+ E: I couldn't even eat until yesterday.
+ R: я до вчерашнего дня вообще ничего \n не ел.
+40 r453#4
+ E: What am I gonna do if I lose you\nand Hoshino-kun, too?
+ R: что я буду делать, если потеряю еще и тебя\nс хошино-куном?
+41 r453#6
+ E: What am I gonna do if I lose\nyou and Hoshino-kun, too?
+ R: что я буду делать, если потеряю\nтебя и хошино-куна?
+42 r455
+ E4: Something came to me when I was\nin bed thinking about this.
+ E6: Something came to me when I was\nlying in bed thinking about this.
+ R: когда я лежал в постели и думал об этом,\nмне кое-что пришло в голову.
+43 r456#4
+ E: If things keep going down this path, is it even\nwise to keep this office up and running?
+ R: если все так и будет продолжаться, есть ли смысл\nдержать этот офис открытым?
+44 r456#6
+ E: Maybe keeping this office open in\nKamurocho is just a magnet for trouble.
+ R: возможно, держать этот офис открытым в\nкамурочо — просто притягивать неприятности.
+45 r458#4
+ E: That's not how I wanna\nthink about it, though.
+ R: но я не хочу так думать.
+46 r458#6
+ E: But still... I'm not giving up.
+ R: но все же... я не сдаюсь.
+47 r459#4
+ E: One of my own gets murdered, and I respond by\nlying in bed whimpering about it? Not happening.
+ R: один из моих убит, а я в ответ\nваляться в кровати и хныкать? этого не будет.
+48 r459#6
+ E: One of my own gets murdered, and all I do is\nlie in bed crying all day? I know that's not right.
+ R: один из моих убит, а я все, что делаю, это\nлежу в кровати и плачу весь день? я знаю, что это неправильно.
+49 r460
+ E: Huh?
+ R: а?
+50 r461#4
+ E: If you don't have the will to fight,\nyou're never gonna last in this town.
+ R: если у тебя нет воли к борьбе,\nтебе не выжить в этом городе.
+51 r461#6
+ E: In this town, you'll never last\nunless you've got the will to fight.
+ R: в этом городе ты не протянешь,\nесли у тебя нет воли к борьбе.
+52 r462#4
+ E: Every single person in Kamurocho's pursuing a dream.\nTrying to claw their way forward, bit by bit.
+ R: каждый человек в камурочо преследует мечту.\nпытаясь проложить себе путь вперед, шаг за шагом.
+53 r462#6
+ E: We stick it out in Kamurocho. Every single one of us.\nTrying to claw our way forward bit by bit.
+ R: мы держимся в камурочо. каждый из нас.\nпытаясь пробиться вперед шаг за шагом.
+54 r463#4
+ E: If you don't wanna get your ass chewed\nup and spat out...
+ R: если ты не хочешь, чтобы тебя разжевали\nи выплюнули...
+55 r463#6
+ E: And we know, if you don't wanna get\nchewed up and spat out...
+ R: и мы знаем, если ты не хочешь, чтобы тебя\nразжевали и выплюнули...
+56 r464#4
+ E: You've gotta keep fighting.\nEven if you have to fake it.
+ R: ты должен продолжать бороться.\nдаже если приходится притворяться.
+57 r464#6
+ E: You've still gotta fight back,\neven if you're faking it. I know this, and now...
+ R: ты должен дать отпор,\nдаже если притворяешься. я это знаю, и теперь...
+58 r465#4
+ E: If I can't fight after what happened to Shintani,\nI might as well just close up shop.
+ R: если я не могу драться после того, что случилось с синтани,\nя могу просто закрыть лавочку.
+59 r465#6
+ E: If I can't fight after what happened to Shintani,\nI may as well close up shop. Am I wrong?
+ R: если я не могу драться после того, что случилось с синтани,\nя могу просто закрыть лавочку. разве я не прав?
+60 r467#4
+ E: Yagami. You're serious about this, aren't you?\nYou really wanna avenge Shintani?
+ R: ягами. ты серьезно к этому относишься, не так ли?\nты действительно хочешь отомстить за синтани?
+61 r467#6
+ E: Yagami. You're serious about this, aren't you?\nYou're really out for vengeance? 
+ R: ягами. ты серьезно к этому относишься, не так ли?\nты действительно жаждешь мести?
+62 r468
+ E: Yes.
+ R: да.
+63 r469
+ E: Good!
+ R: хорошо!
+64 r470#4
+ E: In that case,\nHoshino-kun is at your disposal.
+ R: в таком случае,\nхошино-кун в твоем распоряжении.
+65 r470#6
+ E: Then... I'll leave Hoshino-kun\nat your disposal if you need him.
+ R: тогда... я оставлю хошино-куна\nв твоем распоряжении, если он тебе понадобится.
+66 r471
+ E: I'll eat the costs 'til this murder is solved.\nWe're gonna find Shintani's killer, no matter what.
+ R: я возьму на себя расходы, пока это убийство не будет раскрыто.\nмы найдем убийцу синтани, чего бы это ни стоило.
+67 r472#4
+ E: And until we do, I'll pitch in however I can.\nYou just say the word.
+ R: и пока мы этого не сделаем, я буду помогать, чем смогу.\nпросто скажи слово.
+68 r472#6
+ E: Of course, I'll pitch in however I can.\nAll you've gotta do is say the word.
+ R: конечно, я помогу, чем смогу.\nвсе, что тебе нужно сделать, это сказать слово.
+69 r473
+ E: Thank you, Genda-sensei.
+ R: спасибо, генда-сенсей.
+70 r474#4
+ E: One condition, though.\nNo more victims.
+ R: одно условие, однако.\nбольше никаких жертв.
+71 r474#6
+ E: My condition is no more victims.
+ R: мое условие - больше никаких жертв.
+72 r475
+ E: After everything that's already happened,\nI can't afford to lose anyone else.
+ R: после всего, что уже произошло,\nя не могу позволить себе потерять кого-то еще.
+73 r476
+ E: We'll be careful.
+ R: мы будем осторожны.
+74 r477#4
+ E: As for the next step in our investigation...
+ R: что касается следующего шага в нашем \n расследовании...
+75 r477#6
+ E: But, as for the next step\nin our investigation...
+ R: что же касается следующего шага\nв нашем расследовании...
+76 r478
+ E: I'm gonna need a little help.\nFrom Saori-san.
+ R: мне понадобится небольшая помощь.\nот саори-сан.
+77 r479
+ E: Saori-kun?
+ R: саори-кун?
+78 r480
+ E: Hm?
+ R: хм?
+79 r481
+ E: Good, aren't they? By the way...\nThere's something I need to ask you.
+ R: хороши, не правда ли? кстати...\nмне нужно кое-что у тебя спросить.
+80 r482
+ E: Absolutely not.
+ R: абсолютно нет.
+81 r483#4
+ E: Come on, Saori-san.\nYou ate all that mochi, didn't you?
+ R: ну же, саори-сан.\nты же съела все эти моти, не так ли?
+82 r483#6
+ E: But it's guaranteed!\nLook, you ate all that mochi, didn't you?
+ R: но это гарантировано!\nсмотри, ты же съела все эти моти, не так ли?
+83 r484#4
+ E: Those were a trap?\nI don't approve of such trickery.
+ R: это была ловушка?\nя не одобряю такие уловки.
+84 r484#6
+ E: That was a trap, then...?\nYou're playing dirty.
+ R: это была ловушка...?\nты играешь нечестно.
+85 r485#4
+ E: C'mon, could be fun being\na hostess for a day.
+ R: да ладно, может быть, будет весело побыть\nхозяйкой в течение дня.
+86 r485#6
+ E: C'mon, it could be fun\nbeing a hostess for a day.
+ R: да ладно, может быть весело\nпобыть хозяйкой в течение дня.
+87 r486#4
+ E: Though what that club owner sees in you\nis beyond me, that's for sure...
+ R: хотя что владелец клуба в тебе видит,\nя не понимаю, это уж точно...
+88 r486#6
+ E: Though I have to wonder,\nwhat did the club manager see in you...?
+ R: хотя мне интересно,\nчто владелец клуба в тебе увидел...?
+89 r487#4
+ E: It'll be fine, Saori-san. We're not asking you\nto be their number one girl.
+ R: все будет хорошо, саори-сан. мы не просим тебя\nбыть их девушкой номер один.
+90 r487#6
+ E: It'll be fine, really. We're not asking you to\nbecome their number one girl.
+ R: все будет хорошо, правда. мы не просим тебя\nстать их девушкой номер один.
+91 r488
+ E: No.
+ R: нет.
+92 r489#4
+ E: If we got you a new dress, you'd look the part.\nIt'll be one of those extreme makeovers.
+ R: если бы мы достали тебе новое платье, ты бы выглядела соответствующе.\nэто будет одна из тех экстремальных преображений.
+93 r489#6
+ E: You'll look the part if you just get the right clothes.\nWe can even make you look younger, too.
+ R: ты будешь выглядеть соответствующе, если просто подберешь правильную одежду.\nмы даже можем сделать тебя моложе.
+94 r490
+ E: No.
+ R: нет.
+95 r491
+ E: <color=ｍonologue>(Maybe this is a lost cause...)</color>
+ R: <color=ｍonologue>(возможно, это безнадежно...)</color>
+96 r492#4
+ E: What about that mochi?\nI'll get you some more if you do it...
+ R: как насчет тех моти?\nя принесу тебе еще, если ты согласишься...
+97 r492#6
+ E: What about that mochi?\nI could get you some more...
+ R: как насчет тех моти?\nя могу принести тебе еще...
+98 r493
+ E: No.
+ R: нет.
+99 r494#4
+ E: I don't think she's\ngonna budge, Yagami.
+ R: я не думаю, что она\nсдвинется с места, ягами.
+100 r494#6
+ E: ...She's not gonna budge.
+ R: ...она не сдвинется с места.
+101 r495#4 *
+ E: Guess not. I don't even know if\nthe manager was that serious anyway...
+ R: наверное, нет. я даже не знаю, был ли\nменеджер вообще настроен серьёзно...
+102 r495#6 *
+ E: Guess not. Though I dunno if the manager\nwas that serious anyway...
+ R: наверное, нет. хотя не знаю, был ли менеджер\nвообще настроен серьёзно...
+103 r496#4
+ E: What do you mean,\n"not that serious"!?
+ R: что ты имеешь в виду,\n"не так серьезен"!?
+104 r496#6
+ E: What do you mean, "not that serious"!?
+ R: что ты имеешь в виду, "не \n так серьезен"!?

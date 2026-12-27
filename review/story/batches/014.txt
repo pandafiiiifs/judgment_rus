@@ -1,0 +1,320 @@
+## speech_list_judge_main_c01
+1 r751#4
+ E: ...You're really never becoming\na lawyer again, are you?
+ R: ...ты действительно больше никогда не\nстанешь адвокатом, да?
+2 r751#6
+ E: So it's true?\nYou'll never be a lawyer again?
+ R: так это правда?\nты больше никогда не станешь адвокатом?
+3 r752#4
+ E: I don't wanna talk about it anymore.\nGenda-sensei asked me the same question.
+ R: я больше не хочу об этом говорить.\nгенда-сенсей задавал мне тот же вопрос.
+4 r752#6
+ E: Genda-sensei asked me the same question.\nI'm done talking about it.
+ R: генда-сенсей задавал мне тот же вопрос.\nя больше не хочу об этом говорить.
+5 r753
+ E: I see.
+ R: ясно.
+6 r754#4
+ E: Does the prosecution have any work for me?\nI'd be glad to cut you a discount.
+ R: у прокуратуры есть для меня какая-нибудь работа?\nя был бы рад сделать вам скидку.
+7 r754#6
+ E: Does the prosecution have any work for me?\nI'll cut you a discount, Mafuyu.
+ R: у прокуратуры есть для меня какая-нибудь работа?\nя сделаю тебе скидку, мафую.
+8 r755#4
+ E: You know what, Yagami-kun?
+ R: знаешь что, ягами-кун?
+9 r755#6
+ E: If you want my opinion...
+ R: если тебе интересно мое мнение...
+10 r756
+ E: Hm?
+ R: хм?
+11 r757#4
+ E: This detective business\nreally doesn't suit you.
+ R: этот детективный бизнес\nтебе действительно не подходит.
+12 r757#6
+ E: Yagami-kun... This detective business\nreally doesn't suit you.
+ R: ягами-кун... этот детективный бизнес\nтебе действительно не подходит.
+13 r758
+ E: Couldn't she have just called?
+ R: разве она не могла просто позвонить?
+14 r759#4
+ E: Think she went through the\ntrouble for a reason? Maybe you?
+ R: думаешь, она прошла через все эти\nтрудности не просто так? может, ради тебя?
+15 r759#6
+ E: She came all this way to drop in.\nWonder why.
+ R: она проделала весь этот путь, чтобы зайти.\nинтересно, почему.
+16 r760#4
+ E: It's getting dark out.\nI should walk her back.
+ R: на улице темнеет.\nмне следует проводить ее.
+17 r760#6
+ E: ...You know, it's getting dark out.\nI should walk her back.
+ R: ...знаешь, на улице темнеет.\nмне следует проводить ее.
+18 r761#4
+ E: Heh.
+ R: хех.
+19 r762
+ E: (Where'd she go?)
+ R: (куда она делась?)
+20 r763
+ E: (I have to find Mafuyu.)
+ R: (я должен найти мафую.)
+21 r764
+ E: So you're defending Hamura, huh?
+ R: так ты защищаешь хамуру, да?
+22 r765
+ E: Nope, Shintani's handling it.\nI'm just collecting evidence.
+ R: не-а, шинтани занимается этим.\nя просто собираю доказательства.
+23 r766#4
+ E: Looks like you don't need\nthat walk home, Mafuyu. Later.
+ R: похоже, тебе не нужно\nпровожать меня домой, мафую. пока.
+24 r766#6
+ E: ...Looks like you don't need\nthat walk home. Later.
+ R: ...похоже, тебе не нужно\nпровожать меня домой. пока.
+25 r767#4
+ E: Oh yeah, I almost forgot.\nYou're not a lawyer anymore.
+ R: ах да, я чуть не забыл.\nты больше не адвокат.
+26 r767#6
+ E: Ah, of course. You're not\na lawyer anymore.
+ R: ах, конечно. ты больше не\nадвокат.
+27 r768#4
+ E: Even after your landmark acquittal.\nToo bad.
+ R: даже после твоего знаменательного оправдания. \n как жаль.
+28 r768#6
+ E: Even after your landmark acquittal.\nWhat a shame.
+ R: даже после твоего знаменательного оправдания. \n какая досада.
+29 r769#4
+ E: I only won because I was up against you.
+ R: я победил только потому, что моим \n противником был ты.
+30 r769#6
+ E: It wasn't that big. I only won because\nI was up against you.
+ R: это не так важно. я победил только потому, \n что моим противником был ты.
+31 r770
+ E: You shut your damn mouth.
+ R: закрой свой чёртов рот.
+32 r771#4
+ E: If it wasn't for your bullshit logic, that murderer would've\nbeen behind bars. An innocent girl died because of you!
+ R: если бы не твоя бредовая логика, этот убийца был бы \n за решёткой. из-за тебя погибла невинная девушка!
+33 r771#6
+ E: Your bullshit logic put a murderer on the streets.\nAn innocent girl died because of you!
+ R: твоя бредовая логика выпустила убийцу на улицы. \n из-за тебя погибла невинная девушка!
+34 r772#4
+ E: Tell me what was so "bullshit" about my defense,\nthen. Come on, say it.
+ R: тогда скажи мне, что было такого "бредового" в моей защите, \n. давай, скажи.
+35 r772#6
+ E: Hm? What was "bullshit" about it?\nGive me an opening statement here, Prosecutor.
+ R: хм? и что же в ней было "бредового"? \n давай, начни свою вступительную речь, прокурор.
+36 r773
+ E: Everything!
+ R: всё!
+37 r774
+ E: That's enough, Izumida.
+ R: хватит, изумида.
+38 r775#4
+ E: It's okay, Izumida-san.
+ R: всё хорошо, изумида-сан.
+39 r775#6
+ E: Stop it, Izumida-san.
+ R: прекрати, изумида-сан.
+40 r776#4
+ E: Thanks for thinking of me, Yagami-kun.
+ R: спасибо, что думаешь обо мне, ягами-кун.
+41 r776#6
+ E: Thanks for thinking of me.
+ R: спасибо, что думаешь обо мне.
+42 r777#4
+ E: Farewell.
+ R: прощай.
+43 r777#6
+ E: Excuse us.
+ R: извините.
+44 r778#4
+ E: Man, has that guy got an aura or what?\nIf I was a chick I'd be way into that.
+ R: ух, и аура же у этого парня! \n будь я девушкой, я бы запала на него.
+45 r778#6
+ E: Who was that old fox? He had style.\nIf I was a chick, I'd be all over that.
+ R: что это был за старый лис? стильный такой. \n будь я девушкой, я бы за ним поухлёстывала.
+46 r779#4
+ E: Not now, Kaito-san.
+ R: не сейчас, кайто-сан.
+47 r779#6
+ E: Can you not?
+ R: можешь помолчать?
+48 r780#4
+ E: My bad, my bad.
+ R: виноват, виноват.
+49 r780#6
+ E: ...Ah, right. Never mind.
+ R: ...а, точно. забудь.
+50 r781
+ E: So? What do we do?\nAbout the case.
+ R: итак? что будем делать? \n с этим делом.
+51 r782
+ E: Mafuyu said they're already\npressing charges.
+ R: мафую сказала, что они уже \n выдвигают обвинения.
+52 r783#4
+ E: We should go to Genda's. Let Shintani know\nwhat's going on. I want you there, too.
+ R: нам следует пойти к генде. пусть шинтани знает, \n что происходит. ты тоже должен быть там.
+53 r783#6
+ E: I should go to Genda's. Let Shintani know\nwhat's going on. Kaito-san, you come too.
+ R: мне следует пойти к генде. пусть шинтани знает, \n что происходит. кайто-сан, ты тоже пойдёшь.
+54 r784#4
+ E: Got it.\nSee you over there, then.
+ R: понял. \n тогда увидимся там.
+55 r784#6
+ E: Got it. I'll go on ahead, then.
+ R: понял. тогда я пойду вперёд.
+56 r785#4
+ E: What is it now?
+ R: что на этот раз?
+57 r785#6
+ E: Huh? Why?
+ R: а? почему?
+58 r786#4
+ E: Look, just, uh, take a breather, huh?\nCount to ten or something.
+ R: слушай, просто, э-э, отдышись, а? \n посчитай до десяти или что-то в этом роде.
+59 r786#6
+ E: Look, just... Take a breather, okay?\nTry to calm down.
+ R: слушай, просто... сделай передышку, ладно? \n попробуй успокоиться.
+60 r787#4
+ E: I'll give you a breather...
+ R: я тебе устрою передышку...
+61 r787#6
+ E: I didn't ask for advice.
+ R: я не просил совета.
+62 r788#4
+ E: Here you go.
+ R: вот, держи.
+63 r788#6
+ E: Here.
+ R: держи.
+64 r789#4
+ E: Hey, Yagami. The hell were you thinking sending Kaito\nhere by himself? Guy acts like he owns the goddamn place.
+ R: эй, ягами. какого чёрта ты послал кайто \n сюда одного? этот парень ведёт себя так, будто он здесь хозяин.
+65 r789#6
+ E: Hey, Yagami! The hell were you thinking sending Kaito here\nby himself? Guy's acting like he owns the goddamn place.
+ R: эй, ягами! какого чёрта ты послал кайто сюда \n одного? этот парень ведёт себя так, будто он здесь хозяин.
+66 r790#4
+ E: Ha, all hail King Kaito.
+ R: ха, да здравствует король кайто.
+67 r790#6
+ E: Huh, I never noticed.
+ R: хм, я и не замечал.
+68 r791#4
+ E: Just sit your ass down, would you?
+ R: сядь уже, будь добр.
+69 r791#6
+ E: Oh, come on... Just sit down.
+ R: да ладно тебе... просто сядь.
+70 r792#4
+ E: So, we finally have some details from the cops.
+ R: итак, у нас наконец-то есть кое-какие \n подробности от копов.
+71 r792#6
+ E: So, we finally have some details\nfrom the cops.
+ R: итак, у нас наконец-то есть кое-какие подробности \n от копов.
+72 r793#4
+ E: Murder specifics, forensic results... \nEven their "proof" that Hamura's the one who did it.
+ R: детали убийства, результаты экспертизы... \n даже их "доказательства" того, что это сделал хамура.
+73 r793#6
+ E: Murder specifics, forensic results...\nBest of all, their "proof" that Hamura's the one who did it.
+ R: детали убийства, результаты экспертизы... \n и, что самое лучшее, их "доказательства" того, что это сделал хамура.
+74 r794#4
+ E: That's a lot.
+ R: немало.
+75 r794#6
+ E: Good stuff.
+ R: отлично.
+76 r795
+ E4: Let's see it.
+ E6: Let's see.
+ R: давай посмотрим.
+77 r796#4
+ E: But first...
+ R: но сначала...
+78 r796#6
+ E: Hold on.
+ R: погоди.
+79 r797
+ E: Hm?
+ R: хм?
+80 r798#4
+ E: Just, don't forget your role in all of this.\nEspecially you, Yagami.
+ R: просто, не забывай о своей роли во всём этом. \n особенно ты, ягами.
+81 r798#6
+ E: Just, don't forget your role in all this.\nEspecially Yagami.
+ R: просто, не забывай о своей роли во всём этом. \n особенно ягами.
+82 r799#4
+ E: At the end of the day, you're just a mercenary. The one who\ndecides how this investigation goes... is me. Understand?
+ R: в конце концов, ты всего лишь наёмник. тот, кто \n решает, как пойдёт это расследование... это я. понятно?
+83 r799#6
+ E: At the end of the day, you're just a freelancer.\nI'm the one actually running this investigation. Understand?
+ R: в конце концов, ты всего лишь внештатный сотрудник. \n я тот, кто на самом деле ведёт это расследование. понятно?
+84 r800#4
+ E: You got it.\nIt's your show.
+ R: понял. \n ты за главного.
+85 r800#6
+ E: Yup, got it. You're the boss.
+ R: да, понял. ты главный.
+86 r801#4
+ E: Now why don't we look at\nthose documents, Shintani-sensei?
+ R: а теперь, почему бы нам не взглянуть на \n эти документы, шинтани-сенсей?
+87 r801#6
+ E: Now why don't we look at those documents...\n Shintani-<font_kind=yakuza_italic>sensei</font_kind>?
+ R: а теперь, почему бы нам не взглянуть на эти документы... \n шинтани-сенсей?
+88 r802#4
+ E: That's more like it.\nFirst up is the crime scene.
+ R: вот это уже другой разговор. \n первым делом место преступления.
+89 r802#6
+ E: That's more like it.\nNow, first up is the crime scene.
+ R: вот это уже другой разговор. \n итак, первым делом место преступления.
+90 r804#4
+ E: Just got the call from Mafuyu-kun.
+ R: только что позвонил мафую-кун.
+91 r804#6
+ E: Mafuyu-kun just gave me a call.
+ R: мне только что позвонил мафую-кун.
+92 r805#4
+ E: Sounds like they're seriously gearing up\nfor this trial. You and Shintani better be ready.
+ R: похоже, они всерьез готовятся\n к этому суду. вы с синтани тоже будьте готовы.
+93 r805#6
+ E: Sounds like they're seriously gearing up for this trial.\nYou and Shintani better be ready.
+ R: похоже, они всерьез готовятся к этому суду.\n вы с синтани тоже будьте готовы.
+94 r806#4
+ E: Around 6 AM, morning of December 4th. Police get\na call about a body in the alleyway behind Amour.
+ R: около 6 утра, 4 декабря. в полицию поступил\n звонок о теле в переулке за клубом amour.
+95 r806#6
+ E: Around 6 AM, morning of December 4th.\nSomeone calls in a body in the alleyway behind Amour.
+ R: около 6 утра, 4 декабря.\n кто-то сообщил о теле в переулке за клубом amour.
+96 r807#4
+ E: The officer who rushed to the scene\nconfirmed the corpse on arrival.
+ R: офицер, прибывший на место происшествия, а подтвердил \n наличие трупа.
+97 r807#6
+ E: The officer who rushed to the scene at Amour\nconfirmed the corpse on arrival.
+ R: офицер, прибывший на место происшествия у \n клуба amour, а подтвердил наличие трупа.
+98 r808#4
+ E: Victim was a Kansai thug, bottom feeder\nwith the Kyorei Clan. Toshiro Kume.
+ R: жертвой оказался бандит из кансая, мелкая сошка\n из клана кёрэй. тосиро кумэ.
+99 r808#6
+ E: Victim was a Kansai thug with the Kyorei Clan.\nToshiro Kume. Just a bottom feeder in the family.
+ R: жертвой оказался бандит из кансая из клана кёрэй.\n тосиро кумэ. всего лишь мелкая сошка в семье.
+100 r809#4
+ E: Body had a few bruises, but the cause of death is pretty\nobvious. Two puncture wounds, straight through the eyes.
+ R: на теле было несколько синяков, но причина смерти\n очевидна. два колотых ранения прямо в глаза.
+101 r809#6
+ E: The body had a few noticeable bruises, but the actual\ncause of death... Two puncture wounds straight through the eyes.
+ R: на теле было несколько заметных синяков, но фактическая\n причина смерти... два колотых ранения прямо в глаза.
+102 r810#4
+ E: The cops think the murderer used something\nlike an ice pick, pierced right into his brain.
+ R: копы думают, что убийца использовал что-то\n вроде ледоруба, пронзив прямо в мозг.
+103 r810#6
+ E: The impact and depth of the wounds suggest\nit was done with something like an ice pick.
+ R: судя по удару и глубине ран, это было\n сделано чем-то вроде ледоруба.
+104 r811#4
+ E: My eyes hurt just thinking about it.
+ R: у меня болят глаза, когда я \n думаю об этом.
+105 r811#6
+ E: ...My eyes hurt just thinking about it.
+ R: ...у меня болят глаза, когда я \n думаю об этом.
+106 r812
+ E: You're telling me.
+ R: это ты мне говоришь.

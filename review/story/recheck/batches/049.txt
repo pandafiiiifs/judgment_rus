@@ -1,0 +1,190 @@
+## speech_list_judge_main_c04
+1 r300#6 [калька; калька]
+ -1 I don't need that guy\nbreathin' down our necks. | не хватало ещё, чтобы этот тип\nдышал нам в затылок.
+ E: Anyway, you figure it's time\nto head home?
+ O: в любом случае, думаешь, пора\nдомой?
+ N: ладно, думаешь, пора\nдомой?
+ W: то же, вариант #6
+ +1 Not yet. Something's bugging me\nabout the Kyorei Clan. | ещё нет. меня что-то беспокоит\nнасчёт клана кёрей.
+2 r302#4 [калька; калька]
+ -1 Not yet. Something's bugging me\nabout the Kyorei Clan. | ещё нет. меня что-то беспокоит\nнасчёт клана кёрей.
+ E: Whaddya mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «whaddya mean?» → не «что ты имеешь в виду?»
+ +1 'Til today, I just thought they were here\nscouting out some new turf in Kamurocho. | до сегодняшнего дня я думал, что они здесь\nпросто разведывают новую территорию в камурочо.
+3 r302#6 [калька; калька]
+ -1 Not yet. Something's bugging me\nabout the Kyorei Clan. | ещё нет. меня что-то беспокоит\nнасчёт клана кёрей.
+ E: Huh? Whaddya mean?
+ O: а? что ты имеешь в виду?
+ N: а? в смысле?
+ W: то же, вариант #6
+ +1 'Til today, I just thought they were here\nscouting out some new turf in Kamurocho. | до сегодняшнего дня я думал, что они здесь\nпросто разведывают новую территорию в камурочо.
+4 r305#4 [калька; калька]
+ -1 But it turns out they've got a construction conglomerate\nbehind them, and they're involved in redevelopment, too. | но оказывается, за ними стоит строительный конгломерат,\nи они тоже участвуют в реконструкции.
+ E: So you wanna figure out who\nthe "real" Kyorei is.
+ O: значит, ты хочешь выяснить, кто\nтакой "настоящий" кёрей.
+ N: значит, ты хочешь выяснить, что\nна самом деле стоит за кёрей.
+ W: «who the "real" Kyorei is» → не «кто такой "настоящий" кёрей»
+ +1 Not a bad idea...\nBut how're we gonna investigate 'em? | неплохая идея...\nно как мы будем их расследовать?
+5 r307#4 [калька; калька]
+ -1 Not a bad idea...\nBut how're we gonna investigate 'em? | неплохая идея...\nно как мы будем их расследовать?
+ E: You don't remember?\nWe have a friend on the inside.
+ O: ты не помнишь?\nу нас есть друг внутри.
+ N: ты не помнишь?\nу нас там есть свой человек.
+ W: «a friend on the inside» → не «друг внутри»
+ +1 You mean Murase? | мурасе, что ли?
+6 r307#6 [калька; калька]
+ -1 Not a bad idea...\nBut how're we gonna investigate 'em? | неплохая идея...\nно как мы будем их расследовать?
+ E: Remember? We have a friend\non the inside.
+ O: помнишь? у нас есть друг\nвнутри.
+ N: помнишь? у нас там есть\nсвой человек.
+ W: то же, вариант #6
+ +1 ...Murase, you mean? | ...мурасе, что ли?
+7 r308#4 [калька; калька]
+ -1 You don't remember?\nWe have a friend on the inside. | ты не помнишь?\nу нас там есть свой человек.
+ E: You mean Murase?
+ O: ты имеешь в виду мурасе?
+ N: мурасе, что ли?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 Oh yeah.\nC'mon, let's head to KJ Art. | точно.\nпойдем в kj art.
+8 r308#6 [калька; калька]
+ -1 Remember? We have a friend\non the inside. | помнишь? у нас там есть\nсвой человек.
+ E: ...Murase, you mean?
+ O: ...мурасе, ты имеешь в виду?
+ N: ...мурасе, что ли?
+ W: то же, вариант #6
+ +1 Murase's our guy. To KJ Art? | мурасе нам поможет. в kj art?
+9 r309#4 [калька; калька]
+ -1 You mean Murase? | мурасе, что ли?
+ E: Oh yeah.\nC'mon, let's head to KJ Art.
+ O: о да.\nпойдем в kj art.
+ N: точно.\nпойдем в kj art.
+ W: «oh yeah» → не «о да»
+ +1 Hey Tak, we're getting close to KJ Art. | эй, так, мы приближаемся к kj\nart.
+10 r311#6 [калька; калька]
+ -1 Tak. KJ Art's just over there. | так. kj art прямо вон там.
+ E: So, then. Wanna bust out the drone?\nSee what our old friend Murase's up to?
+ O: итак. хочешь запустить дрон?\nпосмотреть, чем занимается наш старый друг мурасе?
+ N: ну что. хочешь запустить дрон?\nпосмотреть, чем занимается наш старый друг мурасе?
+ W: «so, then» → не «итак»
+ +1 Yeah. And we know the best view\nof the KJ Art building. | да. и мы знаем лучшее место\nдля обзора здания kj art.
+11 r314#4 [калька; калька]
+ -1 Heh. Right this way. | хех. сюда.
+ E: All right, it's spy time.
+ O: хорошо, время шпионить.
+ N: так, пора пошпионить.
+ W: «it's spy time» → не «время шпионить»
+ +1 Okay, I'll handle the flying.\nYou keep watch on anyone coming in or out. | хорошо, я займусь полетом.\nты следи за теми, кто входит и выходит.
+12 r314#6 [калька; калька]
+ -1 Heh.\nRight this way. | хех.\nсюда.
+ E: All right, it's spy time.
+ O: хорошо, время шпионить.
+ N: так, пора пошпионить.
+ W: «it's spy time» → не «время шпионить»
+ +1 Okay, I'll handle the pigeon.\nKaito-san, watch the doors. | хорошо, я займусь голубем.\nкайто-сан, следи за дверьми.
+13 r317#4 [калька; калька]
+ -1 Guys... What the hell were you\nthinking coming here? | ребята... о чём вы, чёрт возьми,\nдумали, когда шли сюда?
+ E: What, you don't want us around?
+ O: что, ты не хочешь, чтобы мы \n были здесь?
+ N: что, не рад нас видеть?
+ W: «you don't want us around?» → не «ты не хочешь, чтобы мы были здесь»
+ +1 No it's just...\nIf Captain Hamura saw you here, he'd... | нет, просто...\nесли бы капитан хамура увидел вас здесь, он бы...
+14 r317#6 [калька; калька]
+ -1 Ugh, come on...\nWhat the hell are you all thinking? | блин, ну...\nкакого черта вы все тут делаете?
+ E: What, you don't want us here?
+ O: что, ты не хочешь, чтобы мы \n были здесь?
+ N: что, не рад нас видеть?
+ W: «you don't want us around?» → не «ты не хочешь, чтобы мы были здесь»
+ +1 You know this shit's dangerous.\nIf the captain saw you here... | вы же знаете, что это опасно.\nесли капитан увидит вас здесь...
+15 r319#4 [калька; калька]
+ -1 No it's just...\nIf Captain Hamura saw you here, he'd... | нет, просто...\nесли бы капитан хамура увидел вас здесь, он бы...
+ E: How's he gonna find us if he's off the grid?\nWhat are you worried about?
+ O: как он нас найдет, если он вне сети?\nо чем ты беспокоишься?
+ N: как он нас найдет, если сам залёг на дно?\nо чем ты беспокоишься?
+ W: «off the grid» → не «вне сети»
+ +1 Yeah, but... Forget it.\nWho's your friend? | да, но... забудь.\nкто твой друг?
+16 r323#4 [калька; калька]
+ -1 I'm Sugiura.\nFumiya Sugiura. | я сугиура.\nфумия сугиура.
+ E: This isn't the first time\nSugiura here's saved my neck.
+ O: это не первый раз, когда\nсугиура спасает мне шею.
+ N: сугиура уже не первый раз\nменя выручает.
+ W: «saved my neck» → не «спасает мне шею»
+ +1 That mask... | эта маска...
+17 r332#4 [калька; калька]
+ -1 Hm? | хм?
+ E: Okay, well. I used to work for the Kajihira Group.\nDown at their headquarters in Kansai.
+ O: хорошо, ладно. я раньше работал в kajihira group.\nв их штаб-квартире в кансае.
+ N: ну, в общем. я раньше работал в kajihira group.\nв их штаб-квартире в кансае.
+ W: «okay, well» → не «хорошо, ладно»
+ +1 You mean the guys backing the Kyorei Clan? | это те, кто поддерживает\nклан кёрей?
+18 r333#4 [калька; калька]
+ -1 Okay, well. I used to work for the Kajihira Group.\nDown at their headquarters in Kansai. | ну, в общем. я раньше работал в kajihira group.\nв их штаб-квартире в кансае.
+ E: You mean the guys backing the Kyorei Clan?
+ O: ты имеешь в виду тех парней, \n которые поддерживают клан кёрей?
+ N: это те, кто поддерживает\nклан кёрей?
+ W: «you mean the guys» → не «ты имеешь в виду тех парней»
+ +1 Yeah. I had a job doing IT work\nfor them for a bit. | да. я какое-то время работал у них айтишником.
+19 r333#6 [калька; калька]
+ -1 Well... I used to work for the Kajihira Group.\nDown at their headquarters in Kansai. | ладно... я раньше работал в kajihira group.\nв их штаб-квартире в кансае.
+ E: Kajihira? You mean the guys\nbacking the Kyorei Clan?
+ O: каджихира? ты имеешь в виду тех парней,\nкоторые поддерживают клан кёрей?
+ N: каджихира? это те, кто\nподдерживает клан кёрей?
+ W: то же, вариант #6
+ +1 Yeah.\nI did some IT work for them. | да.\nя делал для них кое-какую айтишную работу.
+20 r334#6 [калька; калька]
+ -1 Kajihira? You mean the guys\nbacking the Kyorei Clan? | каджихира? это те, кто\nподдерживает клан кёрей?
+ E: Yeah.\nI did some IT work for them.
+ O: да.\nя выполнял для них кое-какую работу по it.
+ N: да.\nя делал для них кое-какую айтишную работу.
+ W: «IT work» → не «работу по it»
+ +1 Keeping their servers safe, that kinda stuff.\nI was practically their systems engineer. | обеспечивал безопасность их серверов, что-то вроде того.\nпо сути, я был у них системным инженером.
+21 r335#6 [калька; калька]
+ -1 Yeah.\nI did some IT work for them. | да.\nя делал для них кое-какую айтишную работу.
+ E: Keeping their servers safe, that kinda stuff.\nI was practically their systems engineer.
+ O: обеспечивал безопасность их серверов, что-то вроде того.\nя был практически их системным инженером.
+ N: обеспечивал безопасность их серверов, что-то вроде того.\nпо сути, я был у них системным инженером.
+ W: «practically their systems engineer» → не «я был практически их»
+ +1 <color=ｍonologue>(An ex-Kajihira guy turned criminal, huh?)</color> | <color=ｍonologue>(бывший сотрудник каджихира, ставший преступником, да?)</color>
+22 r342#6 [калька; калька]
+ -1 They stashed millions, citing it as some\nvague business expense. | они спрятали миллионы, назвав это какими-то\nрасплывчатыми бизнес-расходами.
+ E: Man, digging into it was such a thrill...\nuntil I got caught, at least.
+ O: раскапывать это было так захватывающе...\nпока меня не поймали, по крайней мере.
+ N: раскапывать это было так захватывающе...\nпо крайней мере, пока меня не поймали.
+ W: порядок «пока меня не поймали, по крайней мере» — калька
+ +1 Everything happened so fast\nafter that. | после этого всё завертелось\nочень быстро.
+23 r344#4 [калька; калька]
+ -1 Digging it all up was kind of a thrill...\nUntil I got caught. | раскопать все это было довольно захватывающе...\nпока меня не поймали.
+ E: Everything happened\nso fast after that.
+ O: все произошло\nтак быстро после этого.
+ N: после этого всё завертелось\nочень быстро.
+ W: «everything happened so fast after that» → не «все произошло так быстро после этого»
+ +1 They accused me of embezzling company funds\nand threw me out on the street. | они обвинили меня в хищении средств компании\nи выбросили на улицу.
+24 r344#6 [калька; калька]
+ -1 Man, digging into it was such a thrill...\nuntil I got caught, at least. | раскапывать это было так захватывающе...\nпо крайней мере, пока меня не поймали.
+ E: Everything happened so fast\nafter that.
+ O: все произошло так быстро\nпосле этого.
+ N: после этого всё завертелось\nочень быстро.
+ W: то же, вариант #6
+ +1 They accused me of embezzling company funds\nand threw me out. | они обвинили меня в хищении средств компании\nи вышвырнули.
+25 r345#6 [калька; калька]
+ -1 Everything happened so fast\nafter that. | после этого всё завертелось\nочень быстро.
+ E: They accused me of embezzling company funds\nand threw me out.
+ O: они обвинили меня в хищении средств компании\nи выбросили меня.
+ N: они обвинили меня в хищении средств компании\nи вышвырнули.
+ W: «threw me out» → не «выбросили меня»
+ +1 Nobody would believe a word I said. | никто не поверил ни единому моему\nслову.
+26 r356#4 [калька; калька]
+ -1 I even saw you break in\nand beat the crap outta Murase. | я даже видел, как ты ворвался\nи избил мурасе.
+ E: Assuming all that's true,\nwhy did you rescue us?
+ O: предполагая, что все это правда,\nзачем ты спас нас?
+ N: допустим, всё это правда.\nно зачем ты нас спас?
+ W: «assuming all that's true» → не «предполагая, что»
+ +1 Remember when you asked\nto team up, Yagami-san? | помнишь, ты предлагал\nобъединиться, ягами-сан?
+27 r356#6 [калька; калька]
+ -1 I even saw you when you broke in\nand beat the crap outta Murase. | я даже видел, как ты ворвался\nи избил мурасе.
+ E: Still, that doesn't explain\nwhy you rescued us.
+ O: тем не менее, это не объясняет,\nпочему ты спас нас.
+ N: и всё же это не объясняет,\nпочему ты нас спас.
+ W: «still» → не «тем не менее»
+ +1 Yagami-san... Weren't you the one who\nsaid we should work together? | ягами-сан... разве не ты\nпредложил нам работать вместе?

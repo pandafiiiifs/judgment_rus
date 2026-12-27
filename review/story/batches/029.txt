@@ -1,0 +1,292 @@
+## speech_list_judge_main_c02
+1 r21#4
+ E: Not sure. Cops don't really\npublish those kindsa details.
+ R: не уверен. копы не особо публикуют \n такие детали.
+2 r21#6
+ E: Nope. They don't really\npublish those details.
+ R: нет. они не особо публикуют такие \n детали.
+3 r22#4
+ E: Well, guess we'll have\nto do one better, then.
+ R: ну, значит, нам придется постараться лучше.
+4 r22#6
+ E: Shame.\nNot a lot we can do here.
+ R: жаль. мало что мы можем здесь \n сделать.
+5 r23#4
+ E: Hold up a sec. The cops already did their whole\nsong and dance searchin' for the Mole.
+ R: погоди-ка. копы уже провели свое расследование \n в поисках крота.
+6 r23#6
+ E: Look. The cops did their own investigation\nfor the Mole.
+ R: слушай. копы провели свое собственное расследование \n по делу крота.
+7 r24
+ E: But they couldn't turn up a damn thing.
+ R: но ни черта не смогли найти.
+8 r25
+ E4: Why do you think we can do any better?
+ E6: Why do you think we'd do any better?
+ R: почему ты думаешь, что у нас \n получится лучше?
+9 r26#4
+ E: Don't worry, we got this.
+ R: не волнуйся, мы справимся.
+10 r26#6
+ E: Don't worry.\nWe've got this.
+ R: не волнуйся. мы с этим разберемся.
+11 r27#4
+ E: Oh, it's that easy huh?
+ R: о, так просто, да?
+12 r27#6
+ E: How the heck are you\nso confident, man?
+ R: какого черта ты так уверен, чувак?
+13 r28
+ E4: If anyone's gonna know\nabout the Mole, it's Hamura.
+ E6: If anyone's gonna know about the Mole,\nit's Hamura.
+ R: если кто и знает о кроте, \n так это хамура.
+14 r29#4
+ E: And who has better access to him\nthan anyone else? We do. Right?
+ R: а у кого есть к нему \n доступ лучше, чем у кого-либо еще? у нас. верно?
+15 r29#6
+ E: We've got an inside track.\nOne that the police could never have used.
+ R: у нас есть свой человек. такой, \n которого у полиции никогда не было.
+16 r30#4
+ E: ...Guess you got a point.
+ R: ...пожалуй, ты прав.
+17 r30#6
+ E: ...Yeah, guess so.
+ R: ...да, пожалуй.
+18 r31#4
+ E: We'll need to get our hands on\nsome more info first, though.
+ R: но сначала нам нужно раздобыть побольше \n информации.
+19 r31#6
+ E: Still, we'll have to dig up some more\ninformation first.
+ R: тем не менее, нам придется сначала \n накопать побольше информации.
+20 r32#4
+ E: The quickest way to find the truth\nis through good old fashioned legwork.
+ R: самый быстрый способ докопаться до правды \n - это старая добрая беготня.
+21 r32#6
+ E: That's what detectives do. The fastest way\nto the truth is through good old-fashioned legwork.
+ R: вот чем занимаются детективы. самый быстрый \n путь к правде - это старая добрая беготня.
+22 r33#4
+ E: Heh, I can do old fashioned.
+ R: хех, я могу и по старинке.
+23 r33#6
+ E: Heh, yeah. I get it.
+ R: хех, да. я понял.
+24 r34#4
+ E: Doesn't matter whether or not we "can"\ndo better. We have to.
+ R: неважно, сможем ли мы сделать лучше. \n мы должны.
+25 r34#6
+ E: It's not about whether we "can" do better.\nWe <font_kind=yakuza_italic>have</font_kind> to.
+ R: дело не в том, "сможем" ли \n мы сделать лучше. мы должны.
+26 r35#4
+ E: Hamura made us look like fools,\nand I'm not about to stand for that.
+ R: хамура выставил нас дураками, и я \n не собираюсь это терпеть.
+27 r35#6
+ E: I've got a reputation to think of.
+ R: мне нужно думать о своей репутации.
+28 r36#4
+ E: Look, I'm doing this whether you like it or not.\nIf you're gonna complain, do it somewhere else.
+ R: слушай, я сделаю это, нравится тебе \n это или нет. если собираешься жаловаться, делай это в другом месте.
+29 r36#6
+ E: Look, I'm doing this whether you like it or not.\nYou gonna complain, or you gonna help?
+ R: слушай, я сделаю это, нравится тебе \n это или нет. ты будешь жаловаться или поможешь?
+30 r37#4
+ E: Well, aren't you just a\nconfident sonuvabitch.
+ R: ну, разве ты не самоуверенный сукин \n сын.
+31 r37#6
+ E: Whoa. Tone it down, badass.
+ R: ого. сбавь обороты, крутой.
+32 r38
+ E: You really think we can do this, huh?
+ R: ты действительно думаешь, что у нас \n получится, да?
+33 r39#4
+ E: Maybe. If we stay positive.
+ R: может быть. если будем мыслить позитивно.
+34 r39#6
+ E: Maybe, if we stay positive.
+ R: может быть, если будем мыслить позитивно.
+35 r40#4 [кальк]
+ E: Anyways, the next victim was in,\nuh... October.
+ R: в любом случае, следующая жертва была \n в... э-э... октябре.
+36 r40#6 [кальк]
+ E: Anyways, the second victim after that\nwas in, uh... October.
+ R: в любом случае, вторая жертва после этого\nбыла в, э-э... октябре.
+37 r41#4
+ E: Found in an alley off Tenkaichi Street.
+ R: найдена в переулке на улице тенкаичи.
+38 r41#6
+ E: Looks like... he was found in\nan alley off Tenkaichi.
+ R: похоже... его нашли в\nпереулке на тенкаичи.
+39 r42#4
+ E: Shall we head over?
+ R: может, сходим туда?
+40 r42#6
+ E: Wanna check it out?
+ R: хочешь проверить?
+41 r43#4
+ E: I'm actually gonna head over\nalone if you don't mind.
+ R: вообще-то, я собираюсь пойти\nодин, если ты не против.
+42 r43#6
+ E: Actually, I think I'm gonna\nhead over alone.
+ R: вообще-то, я, пожалуй, схожу\nодин.
+43 r44#4
+ E: Think you can get in touch with\nthat informant in the meantime?
+ R: думаешь, пока что можешь связаться с\nтем информатором?
+44 r44#6
+ E: In the meantime, you want to try\ngetting in touch with that informant?
+ R: пока что, может, попробуешь\nсвязаться с тем информатором?
+45 r45#4
+ E: Huh? Why Ayabe?
+ R: а? почему аябэ?
+46 r45#6
+ E: What, you mean Ayabe?
+ R: что, ты про аябэ?
+47 r46 [кальк]
+ E: <color=ｍonologue>(If we're going to use Kaito's connections to a dirty cop,\nnow's the time.)</color>
+ R: <color=ｍonologue>(если мы собираемся использовать связи кайто с грязным копом,\nто сейчас самое время.)</color>
+48 r47
+ E4: Didn't you say something about\nhim selling police info?
+ E6: Didn't you say something about him\nselling police info?
+ R: разве ты не говорил, что он\nпродаёт полицейскую информацию?
+49 r48#4
+ E: If he's got info on the Mole,\nwe need it.
+ R: если у него есть информация о кроте,\nона нам нужна.
+50 r48#6
+ E: We need to know about\ntheir hunt for the Mole.
+ R: нам нужно знать об\nих охоте на крота.
+51 r49#4
+ E: Yup, I can ask.
+ R: да, я могу спросить.
+52 r49#6
+ E: Got it. I can try asking.
+ R: понял. я могу попробовать спросить.
+53 r50
+ E: Thanks.
+ R: спасибо.
+54 r51
+ E: <color=ｍonologue>(Tenkaichi Alley...)</color>
+ R: <color=ｍonologue>(переулок тенкаичи...)</color>
+55 r52
+ E: <color=ｍonologue>(This is where the Mole's\nsecond victim was found.)</color>
+ R: <color=ｍonologue>(именно здесь была найдена\nвторая жертва крота.)</color>
+56 r53
+ E: <color=ｍonologue>(If I recall, the body was found\nin the garbage dump. So, around here?)</color>
+ R: <color=ｍonologue>(если я правильно помню, тело было найдено\nна свалке. значит, где-то здесь?)</color>
+57 r54
+ E: <color=ｍonologue>(This investigation is my top priority right now.\nTenkaichi Alley should be a good place to start.)</color>
+ R: <color=ｍonologue>(это расследование сейчас для меня в приоритете.\nпереулок тенкаичи должен стать хорошей отправной точкой.)</color>
+58 r55
+ E: <color=ｍonologue>(That alleyway is pretty narrow.\nNo chance a car could fit through.)</color>
+ R: <color=ｍonologue>(этот переулок довольно узкий.\nмашина здесь точно не проедет.)</color>
+59 r56
+ E: <color=ｍonologue>(The victim must have walked here on his own.\nOr did the Mole bring him here after killing him?)</color>
+ R: <color=ｍonologue>(жертва, должно быть, пришла сюда сама.\nили крот принёс его сюда после того, как убил?)</color>
+60 r57
+ E: <color=ｍonologue>(There isn't enough evidence here\nto say either way.)</color>
+ R: <color=ｍonologue>(здесь недостаточно улик,\nчтобы сказать наверняка.)</color>
+61 r58
+ E: <color=ｍonologue>(I think this goes out to\nTaihei Boulevard.)</color>
+ R: <color=ｍonologue>(кажется, отсюда есть выход на\nбульвар тайхэй.)</color>
+62 r59
+ E: <color=ｍonologue>(If they know their way through all these back alleys,\nthe Mole must be pretty familiar with Kamurocho.)</color>
+ R: <color=ｍonologue>(если он знает путь через все эти переулки,\nкрот, должно быть, хорошо знаком с камурочо.)</color>
+63 r60
+ E: <color=ｍonologue>(It's a dumpster.)</color>
+ R: <color=ｍonologue>(это мусорный бак.)</color>
+64 r61
+ E: <color=ｍonologue>(I'd think that if the body had been found in here,\nI would have heard about it by now.)</color>
+ R: <color=ｍonologue>(думаю, если бы тело нашли здесь,\nя бы уже об этом услышал.)</color>
+65 r62
+ E: <color=ｍonologue>(Probably safe to say\nit wasn't in the trash.)</color>
+ R: <color=ｍonologue>(пожалуй, можно с уверенностью сказать, что\nв мусоре этого не было.)</color>
+66 r63
+ E: <color=ｍonologue>(This is where they take out the garbage, right?\nThe corpse must have been lying around here.)</color>
+ R: <color=ｍonologue>(сюда же выносят мусор, верно?\nзначит, тело должно было лежать где-то здесь.)</color>
+67 r64
+ E: <color=ｍonologue>(This case happened months ago, though.\nDon't suppose there are any traces of the body left...)</color>
+ R: <color=ｍonologue>(хотя это дело произошло несколько месяцев назад.\nвряд ли остались какие-то следы тела...)</color>
+68 r65
+ E: <color=ｍonologue>(I should take a little closer look.)</color>
+ R: <color=ｍonologue>(нужно осмотреться повнимательнее.)</color>
+69 r66
+ E: <color=ｍonologue>(Hm? Whoa, this is...!)</color>
+ R: <color=ｍonologue>(хм? ого, это...!)</color>
+70 r67
+ E: <color=ｍonologue>(Gah, this is totally unrelated\nto the case...)</color>
+ R: <color=ｍonologue>(чёрт, это вообще не относится\nк делу...)</color>
+71 r68
+ E: <color=ｍonologue>(Guess there are no more signs of the murder.\nDoesn't seem like there's anything left to find.)</color>
+ R: <color=ｍonologue>(похоже, больше никаких следов убийства нет.\nкажется, здесь больше нечего искать.)</color>
+72 r69
+ E: <color=ｍonologue>(Too much time has passed since all these cases.\nIt's gonna be pretty tough to search for the Mole now.)</color>
+ R: <color=ｍonologue>(с момента всех этих дел прошло слишком много времени.\nтеперь будет довольно сложно искать крота.)</color>
+73 r70
+ E: <color=ｍonologue>(I bet the Mole is a Kamurocho expert.\nSomeone who can just blend into the crowd...)</color>
+ R: <color=ｍonologue>(готов поспорить, крот - эксперт по камурочо.\nкто-то, кто может просто слиться с толпой...)</color>
+74 r71 *
+ E: (There's really not much I can do without the police reports.\nI guess coming here was a waste of time...)
+ R: (без полицейских отчётов мне особо нечего делать.\nпохоже, я зря сюда пришёл...)
+75 r72
+ E: (Phew, I'm exhausted.)
+ R: (фух, я вымотался.)
+76 r73
+ E: (Maybe I should go check in on Genda-sensei.\nIt's been a while since I've heard from him.)
+ R: (может, стоит проведать генду-сенсея?\nя давно от него ничего не слышал.)
+77 r74
+ E: (Helping that homeless guy is more important right now.\nI have to go look for Moroboshi-sensei in the sewers.)
+ R: (сейчас важнее помочь тому бездомному.\nмне нужно найти моробоши-сенсея в канализации.)
+78 r75#4
+ E: Well, look what the cat dragged in.
+ R: смотри-ка, кого принесло.
+79 r75#6
+ E: Well, look who finally\ndecided to show up.
+ R: смотри-ка, кто наконец-то\nрешил объявиться.
+80 r76#4
+ E: Afternoon. Did I keep you\nwaiting or something?
+ R: добрый день. я заставил вас\nждать, что ли?
+81 r76#6
+ E: Hey. I didn't realize\nit had been that long.
+ R: привет. я и не заметил, что\nпрошло столько времени.
+82 r77#4
+ E: Nah, we were just talking\nabout you, actually.
+ R: не, мы как раз говорили\nо тебе, вообще-то.
+83 r77#6
+ E: I'm sure. As it happens,\nwe were just talking about you.
+ R: конечно. так уж вышло, что\nмы как раз говорили о тебе.
+84 r78
+ E: Do you have a minute, Yagami-san?
+ R: у тебя есть минутка, ягами-сан?
+85 r79#4
+ E: 'Course. Especially if you've\ngot a job for me.
+ R: 'конечно. особенно если у вас\nесть для меня работа.
+86 r79#6
+ E: Of course. Especially if you have\na job for me.
+ R: конечно. особенно если у вас\nесть для меня работа.
+87 r80#4
+ E: You're always so eager to work.\nA great fighter, too.
+ R: ты всегда так рвёшься работать.\nи дерёшься отлично.
+88 r80#6
+ E: You're so devoted to your work.\nA great fighter, too.
+ R: ты так предан своему делу.\nи дерёшься отлично.
+89 r81#4
+ E: You ever take lessons?
+ R: ты где-то учился?
+90 r81#6
+ E: Did you study martial arts?
+ R: ты занимался боевыми искусствами?
+91 r82#4
+ E: I did back when I was a kid, yeah.\nThe rest has been more of a learn-by-doing thing.
+ R: да, когда я был ребёнком.\nвсё остальное я освоил на практике.
+92 r82#6
+ E: Yeah, I took some lessons when I was a kid.\nBeyond that, it's mostly self-taught.
+ R: да, я брал уроки, когда был ребёнком.\nа так, я в основном самоучка.
+93 r83#4
+ E: I like to think of it as...\nKamurocho style.
+ R: мне нравится думать об этом как...\nо стиле камурочо.
+94 r83#6
+ E: If I had to give it a name, I guess it'd be...\nKamurocho style?
+ R: если бы мне пришлось дать ему название, я бы назвал его...\nстиль камурочо?
+95 r84#4
+ E: Because you trained yourself\non the streets?
+ R: потому что ты учился сам\nна улицах?
+96 r84#6
+ E: Because the streets of Kamurocho\ntaught you everything, right?
+ R: потому что улицы камурочо\nнаучили тебя всему, верно?

@@ -1,0 +1,364 @@
+## speech_list_judge_main_c02
+1 r85#4
+ E: Man, what a life!\nI bet you've got some crazy stories.
+ R: ну и жизнь!\nдержу пари, у тебя полно безумных историй.
+2 r85#6
+ E: Man, that's so cool!\nYour life is like a movie!
+ R: как же это круто!\nтвоя жизнь как кино!
+3 r86#4
+ E: Hey, Yagami-san.
+ R: эй, ягами-сан.
+4 r86#6
+ E: Hi there, Yagami-san.
+ R: здравствуйте, ягами-сан.
+5 r87#4
+ E: Hey, is Shintani-sensei in?
+ R: эй, синтани-сенсей на месте?
+6 r87#6
+ E: Hey. Shintani-sensei still not in?
+ R: эй. синтани-сенсей ещё не пришёл?
+7 r88#4
+ E: Not yet, sorry.
+ R: ещё нет, извини.
+8 r88#6
+ E: Not yet. Sorry.
+ R: ещё нет. извини.
+9 r89#4
+ E: Um... Yagami-san.
+ R: эм... ягами-сан.
+10 r89#6
+ E: Um... Yagami-san?
+ R: эм... ягами-сан?
+11 r90#4
+ E: What's up?
+ R: что такое?
+12 r90#6
+ E: Hm?
+ R: хм?
+13 r91#4
+ E: Actually, I do have some work for you.
+ R: вообще-то, у меня есть для тебя \n работа.
+14 r91#6
+ E: Just so you know,\nI found some work for you.
+ R: просто, чтобы ты знал,\nя нашла для тебя работу.
+15 r92#4
+ E: Yeah? What kind?
+ R: да? какая?
+16 r92#6
+ E: Great. What's the job?
+ R: отлично. что за работа?
+17 r93#4
+ E: Here, take a look at what I've got.
+ R: вот, взгляни.
+18 r93#6
+ E: Well... This is what I have\nright now.
+ R: ну... это всё, что у меня есть\nна данный момент.
+19 r94#4
+ E: I'll send the details to your office.\nPut them up on your board or something.
+ R: я пришлю подробности в твой офис.\nповесь их на свою доску или типа того.
+20 r94#6
+ E: I'll arrange for the client\nto meet you at your office.
+ R: я договорюсь, чтобы клиент\nвстретился с тобой в твоём офисе.
+21 r95#4
+ E: Sounds good.\nThanks, Saori-san.
+ R: звучит неплохо.\nспасибо, саори-сан.
+22 r95#6
+ E: Sounds good.\nI appreciate it, Saori-san.
+ R: звучит неплохо.\nя ценю это, саори-сан.
+23 r96#4
+ E: Yagami. You still sniffing\naround that Kume case?
+ R: ягами. ты всё ещё копаешься\nв том деле кумэ?
+24 r96#6
+ E: So. You still sniffing around that case?\nEven after the acquittal?
+ R: итак. ты всё ещё копаешься в том деле?\nдаже после оправдательного приговора?
+25 r97
+ E: <color=ｍonologue>(Oh yeah. Never told Genda-sensei\nI'm still looking for the Mole.)</color>
+ R: <color=ｍonologue>(о, да. я так и не сказал гэнде-сенсею,\nчто всё ещё ищу крота.)</color>
+26 r98
+ E4: Yeah. That's not a problem, is it?
+ E6: Yeah. Is that a problem?
+ R: да. а что, нельзя?
+27 r99
+ E: Not a "problem" per se, but the case is closed.\nI can't keep paying you to investigate.
+ R: не то чтобы "нельзя", но дело закрыто.\nя не могу продолжать платить тебе за расследование.
+28 r100
+ E: Fine by me.\nIt's a personal matter now.
+ R: меня устраивает.\nтеперь это личное дело.
+29 r101#4
+ E: Even so. You're convinced Hamura's\ncovering for the killer, right?
+ R: тем не менее. ты ведь уверен, что хамура\nприкрывает убийцу, верно?
+30 r101#6
+ E: Even so. You're convinced Hamura's covering\nfor the killer, right?
+ R: тем не менее. ты ведь уверен, что хамура прикрывает\nубийцу, верно?
+31 r102#4
+ E: You know he'll be none too happy\nif he finds out you're still on the case.
+ R: ты же понимаешь, что он будет не слишком рад,\nесли узнает, что ты всё ещё занимаешься этим делом.
+32 r102#6
+ E: If he finds out you're still on the trail...\nHamura's not going to be happy.
+ R: если он узнает, что ты всё ещё идёшь по следу...\nхамура не обрадуется.
+33 r103#4
+ E: He brought this on himself\nif you ask me.
+ R: он сам навлёк это на себя,\nкак по мне.
+34 r103#6
+ E: It's only fair after the way\nhe treated me.
+ R: это справедливо, учитывая то,\nкак он со мной обошёлся.
+35 r104
+ E: Speaking of, have you seen him\nsince the trial?
+ R: кстати, ты видел его\nпосле суда?
+36 r105#4
+ E: No, but he and Shintani keep in touch.\nThey're practically drinking buddies these days.
+ R: нет, но они с синтани поддерживают связь.\nв последнее время они стали практически собутыльниками.
+37 r105#6
+ E: No, but he and Shintani keep in touch.\nSounds like they're pretty good drinking buddies.
+ R: нет, но они с синтани поддерживают связь.\nпохоже, они стали довольно хорошими собутыльниками.
+38 r106#4
+ E: Really?
+ R: серьёзно?
+39 r106#6
+ E: ...Huh.
+ R: ...хм.
+40 r107
+ E: Come on in, Hattori-san.\nIt's small, but it's home.
+ R: заходите, хаттори-сан.\nтут тесно, но уютно.
+41 r108#4
+ E: Oh, I know all about this place.
+ R: о, я всё знаю об этом \n месте.
+42 r108#6
+ E: Oh, I know all about this place\nalready.
+ R: о, я всё знаю об этом месте\nуже.
+43 r109
+ E: Right, Yagami-san?
+ R: верно, ягами-сан?
+44 r110#4
+ E: Oh, sorry. I forgot.\nShintani had an interview today.
+ R: ой, извини. я забыла.\nу синтани сегодня было собеседование.
+45 r110#6
+ E: Oh, sorry.\nI forgot Shintani had an interview today.
+ R: ой, извини.\nя забыла, что у синтани сегодня было собеседование.
+46 r111
+ E: <color=ｍonologue>(Shintani and Hattori.\nTwo of my favorite people in the world.)</color>
+ R: <color=ｍonologue>(синтани и хаттори.\nдва моих самых любимых человека в мире.)</color>
+47 r112#4
+ E: Just pretend Yagami isn't here, yeah?
+ R: просто притворись, что ягами здесь нет, \n ладно?
+48 r112#6
+ E: How about... we just pretend\nYagami isn't here?
+ R: как насчёт... просто притвориться,\nчто ягами здесь нет?
+49 r113#4
+ E: Wouldn't want your readers thinking he had\na hand in getting Hamura's acquittal.
+ R: не хочется, чтобы твои читатели подумали, \n будто он приложил руку к оправданию хамуры.
+50 r113#6
+ E: I wouldn't want your readers thinking\nhe was the one behind our acquittal.
+ R: не хочется, чтобы твои читатели подумали, \n будто он стоял за нашим оправданием.
+51 r114
+ E: Oh don't worry about that, Shintani-sensei.\nThat courtroom was yours, and yours alone.
+ R: о, не беспокойтесь об этом, синтани-сэнсэй.\nэтот зал суда был вашим, и только вашим.
+52 r115#4
+ E: I should go.\nLooks like I'm the third wheel here.
+ R: мне пора.\nпохоже, я здесь третий лишний.
+53 r115#6
+ E: ...I should go.\nLooks like I'd just be in the way.
+ R: ...мне пора.\nпохоже, я буду только мешать.
+54 r116#4
+ E: Without a photo, Yagami-san?\nFor as much as you did on the case?
+ R: без фото, ягами-сан?\nпосле всего, что вы сделали для этого дела?
+55 r116#6
+ E: After all you did for the case, Yagami-san,\nyou can at least stick around for a photo.
+ R: после всего, что вы сделали для этого дела, ягами-сан,\nвы хотя бы можете остаться для фото.
+56 r117#4
+ E: Lemme just get one of you\nand Shintani-sensei!
+ R: давайте я просто сфотографирую вас\nи синтани-сэнсэя!
+57 r117#6
+ E: How about a shot of you\nand Shintani-sensei?
+ R: как насчёт фото вас\nи синтани-сэнсэя?
+58 r118#4
+ E: Tea, sir?
+ R: чаю, сэр?
+59 r118#6
+ E: Have some tea.
+ R: выпейте чаю.
+60 r119#4 [кальк]
+ E: What a treat. That would be great,\nShirosaki-sensei.
+ R: какое удовольствие. это было бы здорово,\nсиросаки-сэнсэй.
+61 r119#6
+ E: What a treat...\nMuch appreciated, Shirosaki-sensei.
+ R: какое удовольствие...\nбуду очень признателен, сиросаки-сэнсэй.
+62 r120
+ E: (What was <font_kind=yakuza_italic>he</font_kind> doing there...?)
+ R: (что он там делал...?)
+63 r121 [кальк]
+ E: (Anyway, I need to meet with that client.\nBack to the ol' office...)
+ R: (в любом случае, мне нужно встретиться с клиентом.\nназад в старый офис...)
+64 r122
+ E: (Still haven't heard back from Kaito-san.\nGuess I'll see if there's anything going on outside.)
+ R: (всё ещё нет ответа от кайто-сана.\nпойду посмотрю, что происходит снаружи.)
+65 r123
+ E: Whoa!
+ R: ух ты!
+66 r124
+ E: (Still nothing from Kaito-san...\nWhat now?)
+ R: (всё ещё ничего от кайто-сана...\nчто теперь?)
+67 r125
+ E: (What was that!?)
+ R: (что это было!?)
+68 r126
+ E: (It was heading toward the Millennium Tower.\nI better see what that's all about.)
+ R: (оно направлялось к башне тысячелетия.\nлучше пойду посмотрю, что там такое.)
+69 r127
+ E: Hello?
+ R: алло?
+70 r128
+ E: Yo, it's Kaito. Ayabe's ready for us.\nSays he might have some info on the Mole.
+ R: йо, это кайто. аябэ готов нас принять.\nговорит, у него может быть информация о кроте.
+71 r129
+ E: Nice work, Kaito-san.
+ R: отличная работа, кайто-сан.
+72 r130#6
+ E: <color=ｍonologue>(Hopefully the police report will give us a lead...)</color>
+ R: <color=ｍonologue>(надеюсь, полицейский отчёт даст нам зацепку...)</color>
+73 r131
+ E4: Heh. We're meeting at that indoor fishing pond.\nKoi Bride or some shit. You heard of it? 
+ E6: Heh. We're meeting at the indoor fishing pond.\nKoi Bride or some shit. You heard of it? 
+ R: хех. мы встречаемся у того крытого пруда для рыбалки.\n"невеста кои" или какая-то хрень. слышал о таком?
+74 r132#4
+ E: Indoor fishing pond?\nCan't say I have.
+ R: крытый пруд для рыбалки?\nне могу сказать, что слышал.
+75 r132#6
+ E: It's an indoor pond?\nCan't say I have.
+ R: это крытый пруд?\nне могу сказать, что слышал.
+76 r133
+ E4: Neither had I.\n'til about 10 minutes ago.
+ E6: Neither had I,\n'til about ten minutes ago.
+ R: я тоже не слышал\nдо десяти минут назад.
+77 r134
+ E: Anyway, it's over on Shichifuku Street.\nI'll meet you there.
+ R: короче, он на улице ситифуку.\nвстретимся там.
+78 r135
+ E: (...Koi Bride.\nGuess this is the place.)
+ R: (..."невеста кои".\nпохоже, это здесь.)
+79 r136#4
+ E: Yooo. Welcome.
+ R: йооо. добро пожаловать.
+80 r136#6
+ E: Welcome... or whatever.
+ R: добро пожаловать... или типа того.
+81 r137#4
+ E: Yo, pull up a chair, Tak.
+ R: йо, присаживайся, так.
+82 r137#6
+ E: Yo. Over here, Tak.
+ R: йо. сюда, так.
+83 r138#4
+ E: Ayabe said he'd meet us here, but...
+ R: аябэ сказал, что встретит нас здесь, \n но...
+84 r138#6
+ E: I talked to Ayabe.\nHe said he'd meet us here.
+ R: я говорил с аябэ.\nон сказал, что встретит нас здесь.
+85 r139#4
+ E: Dunno what his deal is.\nThis is pretty outta the way.
+ R: не знаю, что у него за дела.\nэто довольно далеко.
+86 r139#6
+ E: Still, somethin' feels weird.\nThis ain't how it usually goes down.
+ R: всё равно, что-то не так.\nобычно всё происходит не так.
+87 r140#4
+ E: Maybe he's just trying to play it safe\nsince we're new clients.
+ R: может, он просто осторожничает,\nпоскольку мы новые клиенты.
+88 r140#6
+ E: Could be keeping a low profile\nuntil he can trust us.
+ R: может, он не хочет светиться,\nпока не начнёт нам доверять.
+89 r141#4
+ E: Yeah, maybe you're right.
+ R: да, может, ты и прав.
+90 r141#6
+ E: Yeah, maybe.
+ R: да, может быть.
+91 r142
+ E: Ayabe's sure taking his time\ngetting here.
+ R: аябэ что-то задерживается.
+92 r143#4
+ E: Should we ask that guy?
+ R: может, спросим того парня?
+93 r143#6
+ E: Should we talk to the clerk?
+ R: может, поговорим с клерком?
+94 r144#4
+ E: I wouldn't.\nWho knows if he's one of Ayabe's boys.
+ R: я бы не стал.\nкто знает, может, он один из людей аябэ.
+95 r144#6
+ E: I wouldn't.\nWho knows if he's one of Ayabe's.
+ R: я бы не стал.\nкто знает, не из аябэ ли он.
+96 r145#4
+ E: True, but...
+ R: верно, но...
+97 r145#6
+ E: Yeah, but...
+ R: да, но...
+98 r146#4
+ E: Look, Ayabe's a dirty cop.\nThe last thing he wants is his cover blown.
+ R: слушай, аябэ - грязный коп.\nменьше всего он хочет, чтобы его раскрыли.
+99 r146#6
+ E: Look, Ayabe's a dirty cop.\nThe last thing he wants is his cover blown.
+ R: слушай, аябэ — грязный коп.\nменьше всего он хочет, чтобы его раскрыли.
+100 r147#4
+ E: We won't get a peep from him\nif that happens, got it?
+ R: он и пикнуть не посмеет,\nесли это случится, понял?
+101 r147#6
+ E: We won't get a peep from him\nif that happens. Got it?
+ R: он и пикнуть не посмеет,\nесли это случится. понял?
+102 r148
+ E: Sure, sure.
+ R: конечно, конечно.
+103 r149
+ E: For now, we wait.
+ R: пока что ждём.
+104 r150#4
+ E: Hm? Hey, someone's coming.
+ R: хм? эй, кто-то идёт.
+105 r150#6
+ E: Hm?\nHey, someone's coming.
+ R: хм?\nэй, кто-то идёт.
+106 r151
+ E: Welcome.\nPick a rod, I guess.
+ R: добро пожаловать.\nвыбирай удочку, что ли.
+107 r153#4
+ E: Yo, gotten any bites today?
+ R: эй, клюёт сегодня?
+108 r153#6
+ E: Yo.\nBeen gettin' any bites?
+ R: эй.\nклюёт сегодня?
+109 r154
+ E: Not even a nibble.
+ R: даже не дёргает.
+110 r155#4
+ E: And you're scarin' em off.\nGet lost.
+ R: а ты их распугиваешь.\nсваливай.
+111 r155#6
+ E: And you're not helpin'.\nGet the hell out.
+ R: а ты их только распугиваешь.\nвали отсюда.
+112 r156#4
+ E: C'mon, don't be like that.\nYou're here for Ayabe, right?
+ R: да ладно, не будь таким.\nвы ведь тут ради аябэ, верно?
+113 r156#6
+ E: C'mon, don't be like that.\nYou two are here for Ayabe, right?
+ R: да ладно, не будь таким.\nвы двое здесь ради аябэ, верно?
+114 r157#4
+ E: Tch, who's that?
+ R: тц, кто это?
+115 r157#6
+ E: Sorry, who?
+ R: извините, кто?
+116 r158#4
+ E: Don't play dumb with me.\nIt's not gonna end well for you.
+ R: не строй из себя дурака.\nдля тебя это добром не кончится.
+117 r158#6
+ E: Don't play dumb with me.\nIt won't end well for you.
+ R: не строй из себя дурака.\nдобром это для тебя не кончится.
+118 r159#4
+ E: You've got it all wrong.\nWe're just fishin'.
+ R: ты всё не так понял.\nмы просто рыбачим.
+119 r159#6
+ E: You've got the wrong guys.\nWe're just here to fish.
+ R: ты обознался.\nмы просто пришли порыбачить.
+120 r160#4
+ E: Right. We ain't your boys.
+ R: верно. мы не твои мальчики.

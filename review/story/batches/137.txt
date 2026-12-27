@@ -1,0 +1,362 @@
+## speech_list_judge_main_c13
+1 r288#4
+ E: Is it just me,\nor is Saori-san enjoying this?
+ R: мне кажется, или саори-сан\nэто всё забавляет?
+2 r288#6
+ E: Is it just me, or is Saori-san\nenjoying this...?
+ R: мне кажется, или саори-сан\nэто всё забавляет...?
+3 r289
+ E: Oh yeah.
+ R: о да.
+4 r290#4
+ E: I've heard. It's horrible what happened\nto Morita's mother.
+ R: я слышала. ужасно то, что случилось\nс матерью мориты.
+5 r290#6
+ E: I remember hearing about that.\nIt's horrible what happened to Morita's mother.
+ R: я помню, как слышала об этом.\nужасно то, что случилось с матерью мориты.
+6 r291#4
+ E: So the prosecution is all\nworking to protect AD-9...?
+ R: так что вся прокуратура\nработает, чтобы защитить ад-9...?
+7 r291#6
+ E: So it's all connected? The prosecutors\nare working to protect AD-9...?
+ R: так всё взаимосвязано? прокуратура\nработает, чтобы защитить ад-9...?
+8 r292
+ E4: The chief prosecutor is, at the very least.
+ E6: The chief prosecutor is, at least.
+ R: главный прокурор, по крайней мере.
+9 r293#6
+ E: (He's the one who stepped in and\nkicked us out of Shono's lab.)
+ R: (это он вмешался и\nвыгнал нас из лаборатории сёно.)
+10 r294
+ E: <color=ｍonologue>(He and Ichinose stepped in and kicked us out\nof Shono's lab, after all.)</color>
+ R: <color=monologue>(он и итиносэ вмешались и выгнали нас\nиз лаборатории сёно, в конце концов.)</color>
+11 r295#4
+ E: This is all my fault. I'm the one who told\nMorita that Yagami-kun would be there.
+ R: это всё моя вина. это я сказал\n морите, что ягами-кун будет там.
+12 r295#6
+ E: When Yagami called me from the lab,\nI thought telling Morita would help...
+ R: когда ягами позвонил мне из лаборатории, \nя подумал, что если я скажу морите, это поможет...
+13 r296#4
+ E: If I had only gone to Izumida instead...
+ R: если бы я только пошёл к \n изумиде...
+14 r296#6
+ E: It's my fault. If I had only\ngone to Izumida...
+ R: это моя вина. если бы я только\n пошёл к изумиде...
+15 r297#4
+ E: Don't think like that.\nThere's no knowing who's on what side.
+ R: не думай так. \nникто не знает, кто на чьей стороне.
+16 r297#6
+ E: No... we don't know if Izumida's\non their side either.
+ R: нет... мы не знаем, на их ли стороне\n изумида.
+17 r298
+ E: We can't trust anyone\nexcept ourselves.
+ R: мы не можем доверять никому, \nкроме самих себя.
+18 r299
+ E: But...
+ R: но...
+19 r300
+ E4: Um, can I say something real quick?
+ E6: Um, do you mind if I say something?
+ R: эм, можно я кое-что скажу?
+20 r301#4
+ E: I'm not sure I'm the best person to be\ndefending Ayabe. Not against an enemy this powerful.
+ R: не уверен, что я лучший человек, чтобы\n защищать аябэ. не против такого сильного врага.
+21 r301#6 [кальк]
+ E: With all we're up against, am I really the right lawyer for this?\nDefending Ayabe, I mean?
+ R: учитывая всё, с чем мы столкнулись, действительно ли я подходящий адвокат для этого? \nя имею в виду, для защиты аябэ.
+22 r302#4
+ E: What do you mean?
+ R: что ты имеешь в виду?
+23 r302#6
+ E: Huh? What's up?
+ R: а? что случилось?
+24 r303#4
+ E: Agreed, Hoshino-kun can't handle the pressure.\nIt has to be you, Yagami-san.
+ R: согласен, хошино-кун не справится с давлением. \nэто должны быть вы, ягами-сан.
+25 r303#6
+ E: Hoshino-kun can't handle the pressure.\nIt has to be you, Yagami-san.
+ R: хошино-кун не справится с давлением. \nэто должны быть вы, ягами-сан.
+26 r304#4
+ E: Haha, real funny.
+ R: ха-ха, очень смешно.
+27 r304#6
+ E: Look, this is no time for jokes.
+ R: слушай, сейчас не время для шуток.
+28 r305#4
+ E: This isn't a joke.\nWe're dead serious.
+ R: это не шутка. \nмы абсолютно серьёзны.
+29 r305#6
+ E: Don't just dismiss them.\nIt's not a joke.
+ R: не отмахивайся от них просто так. \nэто не шутка.
+30 r307#4
+ E: Please, Yagami-san. We're going up against\nthe people who murdered Emi-san.
+ R: пожалуйста, ягами-сан. мы идём против\n тех, кто убил эми-сан.
+31 r307#6
+ E: Yagami-san... We're facing AD-9's masterminds.\nThe ones who murdered Emi-san.
+ R: ягами-сан... мы противостоим вдохновителям ад-9. \nтем, кто убил эми-сан.
+32 r308#4
+ E: Do it for her.\nFor Okubo-san.
+ R: сделайте это ради неё. \nради окубо-сан.
+33 r308#6
+ E: This would be for\nEmi-san and Okubo-san.
+ R: это будет ради\n эми-сан и окубо-сан.
+34 r309
+ E: And for Shintani-sensei.
+ R: и ради шинтани-сенсея.
+35 r310#4
+ E: It's time for you to show the world\nwhat you think is right.
+ R: пришло время показать миру, \nчто вы считаете правильным.
+36 r310#6
+ E: Like you said. If you want to show the world\nyour ideals, now's the time.
+ R: как вы и сказали. если вы хотите показать миру\n свои идеалы, сейчас самое время.
+37 r311
+ E: No more running.
+ R: больше не нужно бежать.
+38 r312#4
+ E: Yeah... I guess so.
+ R: да... наверное, так.
+39 r312#6
+ E: ...I guess not.
+ R: ...наверное, нет.
+40 r313
+ E4: I'll let Genda-sensei and Ayabe-san\nknow right away.
+ E6: I'll let Genda-sensei and Ayabe-san know\nright away.
+ R: я немедленно сообщу генде-сенсею и аябэ-сан.
+41 r314#4
+ E: This is bound to make headlines.\nI can see it now...
+ R: это точно попадёт в заголовки. \nя уже вижу...
+42 r314#6
+ E: Just imagine! This might even\nmake headlines, right?
+ R: только представь! это может даже\n попасть в заголовки, верно?
+43 r315#4
+ E: Disgraced lawyer Yagami-sensei\nmakes his triumphant courtroom return...
+ R: опальный адвокат ягами-сенсей\n триумфально возвращается в зал суда...
+44 r315#6
+ E: "Disgraced lawyer Yagami-san makes his\ntriumphant courtroom return"...
+ R: "опальный адвокат ягами-сан триумфально\n возвращается в зал суда"...
+45 r316#4
+ E: All right, do we really need the "disgraced" part?
+ R: ладно, нам точно нужна эта часть \n про "опального"?
+46 r316#6
+ E: ...Maybe just lead with Yagami-san.
+ R: ...может, просто начнём с ягами-сан.
+47 r317#4
+ E: But... all right.\nIf they both agree, I'll defend Ayabe.
+ R: но... хорошо. \nесли они оба согласны, я буду защищать аябэ.
+48 r317#6
+ E: But all right. If they both agree,\nI'll defend Ayabe. As a lawyer.
+ R: но хорошо. если они оба согласны, \nя буду защищать аябэ. как адвокат.
+49 r319
+ E4: Guess I'll need to start digging\nup some more evidence...
+ E6: Guess I'll need to start digging up\nsome more evidence...
+ R: похоже, мне нужно начать искать\n ещё больше улик...
+50 r320#4
+ E: Leaving, Yagami-kun?\nI'll join you.
+ R: уходишь, ягами-кун? \nя пойду с тобой.
+51 r320#6
+ E: Leaving already? I'll join you.
+ R: уже уходишь? я пойду с тобой.
+52 r321#4
+ E: Shall we? Can you stay with me\nuntil I find my taxi?
+ R: пойдём? ты можешь побыть со мной, \nпока я не найду такси?
+53 r321#6
+ E: Let's go. Can you stay with me\nuntil I find my taxi?
+ R: пойдём. ты можешь побыть со мной, \nпока я не найду такси?
+54 r322#4
+ E: You walk Mafuyu to her taxi, okay?
+ R: проводишь мафую до такси, ладно?
+55 r322#6
+ E: Mafuyu's waiting. Go walk her\nto her taxi, okay?
+ R: мафую ждёт. иди проводи её\n до такси, ладно?
+56 r323
+ E: Um, about what you saw just now...
+ R: эм, насчёт того, что ты только \n что видел...
+57 r324#4
+ E: You mean the hand-holding thing?
+ R: ты про то, как вы держались \n за руки?
+58 r324#6
+ E: Mm? You two holding hands?
+ R: мм? вы двое держались за руки?
+59 r325#4
+ E: Please don't tell Genda-sensei.\nI don't want things to be awkward.
+ R: пожалуйста, не говори генде-сенсею. \nя не хочу, чтобы всё было неловко.
+60 r325#6
+ E: W-Well... please don't tell Genda-sensei.\nI don't want things to be awkward.
+ R: н-ну... пожалуйста, не говори генде-сенсею. \nя не хочу, чтобы всё было неловко.
+61 r326
+ E: Where are you going?
+ R: куда ты идёшь?
+62 r327#4
+ E: The taxi stop is closer\nif we go the other way.
+ R: до остановки такси ближе, \nесли мы пойдём другим путём.
+63 r327#6
+ E: There's a closer taxi over this way.
+ R: тут есть такси поближе, вот здесь.
+64 r328#4
+ E: Thank you for helping me tonight, Yagami-kun.
+ R: спасибо, что помог мне сегодня, ягами-кун.
+65 r328#6
+ E: Thank you for helping me tonight,\nYagami-kun.
+ R: спасибо, что помог мне сегодня, \nягами-кун.
+66 r329
+ E: Huh? One second.
+ R: а? секунду.
+67 r330
+ E: It's Izumida. Now that I think about it,\nhe left a message earlier, too.
+ R: это изумида. теперь, когда я вспоминаю, \nон и раньше оставлял сообщение.
+68 r331
+ E: Did you listen to it?
+ R: ты его слушал?
+69 r332
+ E: Yes, he said he wanted to talk.\nIt sounds like he's at Mijore.
+ R: да, он сказал, что хочет поговорить. \nпохоже, он в "мидзёре".
+70 r333#4
+ E: Mijore, huh?\nGuess he wanted coffee instead of booze.
+ R: "мидзёре", да? \nнаверное, ему захотелось кофе вместо выпивки.
+71 r333#6
+ E: Mijore, huh...? Must be serious if it's\nover coffee instead of drinks.
+ R: "мидзёре", да...? должно быть, всё серьёзно, раз\n за кофе, а не за выпивкой.
+72 r334
+ E: What should we do?
+ R: что нам делать?
+73 r335
+ E4: You don't have to do anything.\nGo home, where you're safe.
+ E6: <font_kind=yakuza_italic>You</font_kind> don't have to do anything.\nGo home, where you're safe.
+ R: тебе ничего не нужно делать. \nиди домой, там ты в безопасности.
+74 r336
+ E: Izumida might be on their side, too.
+ R: изумида тоже может быть на их \n стороне.
+75 r337
+ E: But...
+ R: но...
+76 r338
+ E4: I'll go instead.
+ E6: I'll take your place.
+ R: я пойду вместо тебя.
+77 r339#4
+ E: You... really?
+ R: ты... правда?
+78 r339#6
+ E: Really?
+ R: правда?
+79 r340
+ E: I'll be fine.
+ R: со мной всё будет в порядке.
+80 r341#4
+ E: All right.\nStay safe out there.
+ R: хорошо. \nбудь осторожен.
+81 r341#6
+ E: All right. Don't do anything reckless.
+ R: хорошо. не делай ничего безрассудного.
+82 r342#4
+ E: Yagami?\nWhat are you doing here!?
+ R: ягами? \nчто ты здесь делаешь!?
+83 r342#6
+ E: What the... Yagami?\nWhat are you doing here!?
+ R: какого... ягами? \nчто ты здесь делаешь!?
+84 r343#4
+ E: Did you come alone?
+ R: ты пришёл один?
+85 r343#6
+ E: You here alone?
+ R: ты здесь один?
+86 r344#4
+ E: Yeah.
+ R: да.
+87 r344#6
+ E: ...Yeah.
+ R: ...да.
+88 r345#4
+ E: Good. I sent Mafuyu home.\nI could go for a chat and a coffee, though.
+ R: хорошо. я отправил мафую домой. \nно я не против поболтать за чашечкой кофе.
+89 r345#6
+ E: I sent Mafuyu home.\nI'm up for a chat over coffee, though.
+ R: я отправил мафую домой. \nя не против поболтать за чашечкой кофе.
+90 r346
+ E: Sorry, not interested.
+ R: извини, не интересует.
+91 r347
+ E: What did you have to tell Mafuyu?
+ R: что ты хотел сказать мафую?
+92 r348
+ E: It has nothing to do with you.
+ R: тебя это не касается.
+93 r349#4
+ E: Then how about I guess?
+ R: тогда как насчёт того, чтобы я \n угадал?
+94 r349#6
+ E: How 'bout I guess?
+ R: как насчёт того, чтобы я угадал?
+95 r350
+ E: Huh?
+ R: а?
+96 r351#4
+ E: The reason you wanted\nto talk to her was...
+ R: причина, по которой ты хотел\n поговорить с ней, была...
+97 r351#6
+ E: The reason you wanted to\ntalk to Mafuyu was...
+ R: причина, по которой ты хотел\n поговорить с мафую, была...
+98 r352#4
+ E: You were gonna confess your love, right?
+ R: ты собирался признаться ей в любви, \n верно?
+99 r352#6
+ E: You were gonna confess, right?
+ R: ты собирался признаться, верно?
+100 r353
+ E: C'mon, man.\nBe professional.
+ R: да ладно тебе, чувак. \nбудь профессионалом.
+101 r354#4
+ E: You idiot.\nNow's no time for your jokes.
+ R: идиот. \nсейчас не время для твоих шуток.
+102 r354#6
+ E: You idiot. This is no time for jokes.
+ R: идиот. сейчас не время для твоих \n шуток.
+103 r355#4
+ E: No? In that case...
+ R: нет? в таком случае...
+104 r355#6
+ E: No? Then...
+ R: нет? тогда...
+105 r356
+ E4: You were gonna tell her\nto join forces with Morita.
+ E6: You were gonna tell her to\njoin forces with Morita.
+ R: ты собирался сказать ей, \nчтобы она объединилась с моритой.
+106 r357
+ E: What?
+ R: что?
+107 r358
+ E: Am I wrong?
+ R: я не прав?
+108 r359
+ E: You were gonna complain about work.
+ R: ты собирался пожаловаться на работу.
+109 r360
+ E: Hmph. That's not too far off.
+ R: хм. не так уж и далеко \n от истины.
+110 r361#4
+ E: The boss got you down?
+ R: начальник достал?
+111 r361#6
+ E: What, badmouthing your boss?
+ R: что, наговариваешь на своего босса?
+112 r362#4
+ E: Maybe a few choice words\nabout what Morita did today?
+ R: может, пару слов\nо том, что сегодня сделал морита?
+113 r362#6
+ E: You wouldn't have some comments\non Morita's behavior... right?
+ R: у тебя не найдётся комментариев\nо поведении мориты?.. верно?
+114 r363#4
+ E: I see what you're getting at.
+ R: я понимаю, к чему ты ведёшь.
+115 r363#6
+ E: ...I see what you're getting at.
+ R: ...я понимаю, к чему ты ведёшь.
+116 r364#4
+ E: What happened with the chief prosecutor and that\nMinistry of Health bureaucrat... It wasn't normal.
+ R: то, что случилось с главным прокурором и тем\nчиновником из министерства здравоохранения... это было ненормально.
+117 r364#6
+ E: Before... What happened with the chief prosecutor\nand that Ministry bureaucrat... It wasn't normal.
+ R: раньше... то, что случилось с главным прокурором\nи тем бюрократом из министерства... это было ненормально.
+118 r365#4
+ E: Not normal?\nThat's a bit of an understatement. 
+ R: ненормально?\nэто ещё мягко сказано.

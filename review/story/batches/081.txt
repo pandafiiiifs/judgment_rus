@@ -1,0 +1,380 @@
+## speech_list_judge_main_c07
+1 r768
+ E: I know I should do more to boost my numbers,\nbut I always think back to Hashiki-san...
+ R: я знаю, что должна делать больше, чтобы повысить свои показатели,\nно я всё время вспоминаю о хашики-сане...
+2 r769#4
+ E: About that, Mika-san.
+ R: насчёт этого, мика-сан.
+3 r769#6
+ E: Actually, Mika-san...\nAbout that whole thing...
+ R: вообще-то, мика-сан...\nнасчёт всего этого...
+4 r770
+ E: Mika-san! Saori-san!\nYou've got a customer!
+ R: мика-сан! саори-сан!\nу вас клиент!
+5 r771#4
+ E: Be right there!
+ R: сейчас подойду!
+6 r771#6
+ E: Ah, right!
+ R: а, точно!
+7 r772#4
+ E: Sorry, that got kinda dark, huh.
+ R: извини, как-то мрачно получилось, да.
+8 r772#6
+ E: Sorry, didn't mean to get weird.
+ R: извини, не хотела тебя нагружать.
+9 r774
+ E: <color=ｍonologue>(I need to hear more of what Mika-san has to say.)</color>
+ R: <color=ｍonologue>(мне нужно услышать больше о том, \n что хочет сказать мика-сан.)</color>
+10 r775
+ E: <color=ｍonologue>(It didn't sound like a very good experience for her, though.\nI could upset her more if I pry too much.)</color>
+ R: <color=ｍonologue>(похоже, это был не очень приятный опыт для неё.\nя могу её ещё больше расстроить, если буду слишком любопытной.)</color>
+11 r776
+ E: <color=ｍonologue>(What should I do...?)</color>
+ R: <color=ｍonologue>(что же мне делать...?)</color>
+12 r777
+ E: Saori-san? You good?
+ R: саори-сан? ты в порядке?
+13 r778#4
+ E: Oh, sorry!\nI'm heading over now!
+ R: ой, извини!\nя сейчас иду!
+14 r778#6
+ E: Oh, sorry! I'll be right out!
+ R: ой, извини! сейчас выйду!
+15 r779
+ E: <color=ｍonologue>(I need to make her trust me somehow!)</color>
+ R: <color=ｍonologue>(мне нужно как-то завоевать её доверие!)</color>
+16 r780
+ E: <color=ｍonologue>(Hm, his glass is empty!)</color>
+ R: <color=ｍonologue>(хм, его стакан пуст!)</color>
+17 r781
+ E: Um, would you like another drink?
+ R: хм, хотите ещё выпить?
+18 r782#4
+ E: Huh? Well that's not a bad idea.\nLemme see here...
+ R: а? ну, это неплохая идея.\nдайте-ка подумать...
+19 r782#6
+ E: Huh? Oh, good idea.\nLemme see here...
+ R: а? о, хорошая идея.\nдайте-ка подумать...
+20 r783
+ E: <color=ｍonologue>(Wait, I should let Mika handle this!)</color>
+ R: <color=ｍonologue>(подожди, я должна позволить мике заняться \n этим!)</color>
+21 r785
+ E: <color=ｍonologue>(Eyes up, Mika!)</color>
+ R: <color=ｍonologue>(взбодрись, мика!)</color>
+22 r787#4
+ E: Um, you're running low.\nHow 'bout another drink?
+ R: хм, у вас почти пусто.\nкак насчёт ещё одного напитка?
+23 r787#6
+ E: O-Oh! You're nearly empty here.\nHow 'bout another drink?
+ R: о-о! у вас здесь почти пусто.\nкак насчёт ещё одного напитка?
+24 r788
+ E: <color=ｍonologue>(Phew, it worked.)</color>
+ R: <color=ｍonologue>(фух, сработало.)</color>
+25 r790
+ E: Huh? Drained it already?
+ R: а? уже всё выпили?
+26 r791#4
+ E: Hm? Oh! Do you want another drink!?
+ R: хм? о! хотите ещё выпить!?
+27 r791#6
+ E: Hm? Oh!\nDo you want another drink!?
+ R: хм? о!\nхотите ещё выпить!?
+28 r792
+ E: <color=ｍonologue>(Phew...)</color>
+ R: <color=ｍonologue>(фух...)</color>
+29 r793#4
+ E: Why don't you splurge\non something fancy?
+ R: почему бы вам не раскошелиться\nна что-нибудь особенное?
+30 r793#6
+ E: How about something\nfancy this time?
+ R: как насчёт чего-нибудь\nособенного на этот раз?
+31 r794
+ E: Wish I could, but the wallet's\nkinda light this month...
+ R: хотел бы, но кошелёк\nв этом месяце немного пустоват...
+32 r795
+ E: Awww, really?
+ R: ох, правда?
+33 r796
+ E: <color=ｍonologue>(This is my chance.\nTime to step in!)</color>
+ R: <color=ｍonologue>(это мой шанс.\nпора вмешаться!)</color>
+34 r797
+ E4: I'm kinda thirsty... ❤
+ E6: I'm kinda thirsty myself... ❤
+ R: я сама немного хочу пить... ❤
+35 r798
+ E: Huh?
+ R: а?
+36 r799#4
+ E: Yeah, me too!
+ R: да, я тоже!
+37 r799#6
+ E: Me too, me too!
+ R: я тоже, я тоже!
+38 r800#4
+ E: C'mon! Do it for us?
+ R: ну же! сделай это для нас?
+39 r800#6
+ E: C'mooon. Do it for us?
+ R: ну же-е. сделай это для нас?
+40 r801
+ E: Hmmm...
+ R: хммм...
+41 r802#4
+ E: All right!\nGimme your finest booze!
+ R: хорошо!\nдайте мне ваш лучший алкоголь!
+42 r802#6
+ E: All right!\nGimme a bottle of your finest!
+ R: хорошо!\nдайте мне бутылку вашего лучшего!
+43 r803#4
+ E: Yayyy! You're the best!
+ R: ура! ты лучший!
+44 r803#6
+ E: Yayyy!\nYou're the best!
+ R: ура!\nты лучший!
+45 r804#4
+ E: Fresh bottle, coming right up!
+ R: свежая бутылочка, сейчас принесу!
+46 r804#6
+ E: One fresh bottle, please! ❤
+ R: одну свежую бутылочку, пожалуйста! ❤
+47 r805
+ E: <color=ｍonologue>(I'm just acting... I'm just acting...)</color>
+ R: <color=ｍonologue>(я просто играю... я просто играю...)</color>
+48 r806
+ E: Hey, don't be like that.\nYou're here to have fun, aren't you?
+ R: эй, не будь таким.\nты здесь, чтобы повеселиться, не так ли?
+49 r807
+ E: Whoa!
+ R: ого!
+50 r808#4
+ E: She's right. Though I can think of something\neven more fun than this...
+ R: она права. хотя я могу придумать кое-что\nещё веселее, чем это...
+51 r808#6
+ E: She's right! Though I can think of something\neven more fun than this...
+ R: она права! хотя я могу придумать кое-что\nещё веселее, чем это...
+52 r809#4
+ E: Um...
+ R: хм...
+53 r809#6
+ E: Huh!?
+ R: а!?
+54 r810
+ E: Yayyy!\nYou're the best!
+ R: ура!\nты лучший!
+55 r811#4
+ E: Fresh bottle, coming right up!
+ R: свежая бутылочка, сейчас принесу!
+56 r811#6
+ E: One fresh bottle, please! ❤
+ R: одну свежую бутылочку, пожалуйста! ❤
+57 r812
+ E: <color=ｍonologue>(It's all for the case, it's all for the case...)</color>
+ R: <color=ｍonologue>(всё ради дела, всё ради дела...)</color>
+58 r813#4
+ E: You're incredible, Saori-san!\nI've never seen numbers that high before!
+ R: ты невероятна, саори-сан!\nя никогда не видела таких высоких цифр!
+59 r813#6
+ E: Saori-san, thank you so much!\nI've never seen numbers that high before!
+ R: саори-сан, огромное спасибо!\nя никогда не видела таких высоких цифр!
+60 r814#4
+ E: Don't thank me.\nThat was all you, Mika-san.
+ R: не благодари меня.\nэто всё ты, мика-сан.
+61 r814#6
+ E: Oh no?\nBut that was all you, Mika-san.
+ R: о нет?\nно это всё ты, мика-сан.
+62 r815#4
+ E: Hey, let's go grab some drinks, my treat!\nI wanna pay you back for tonight!
+ R: эй, пойдём выпьем, я угощаю!\nхочу отплатить тебе за сегодняшний вечер!
+63 r815#6
+ E: Hey, let's grab some drinks after work, my treat!\nI owe you big time for this!
+ R: эй, пойдём выпьем после работы, я угощаю!\nя твой должник за это!
+64 r816#4
+ E: Oh, I couldn't...
+ R: о, я не могу...
+65 r816#6
+ E: Huh? I mean...
+ R: а? в смысле...
+66 r817#4
+ E: Actually, I know just the spot. Wanna go there?\nI can't wait to learn more about you, Mika-san!
+ R: вообще-то, я знаю отличное местечко. хочешь туда?\nмне не терпится узнать о тебе больше, мика-сан!
+67 r817#6
+ E: Actually, I know just the spot. Shall we?\nI'd love to hear more about you, Mika-san!
+ R: вообще-то, я знаю отличное местечко. пойдём?\nя бы хотела узнать о тебе больше, мика-сан!
+68 r818#4
+ E: Totally down!\nWe just gotta hang in 'til our shift's over!
+ R: полностью за!\nнам просто нужно дождаться конца смены!
+69 r818#6
+ E: Okay! We just gotta hang in there\n'til our shift's over!
+ R: хорошо! нам просто нужно дождаться\nконца смены!
+70 r819
+ E: Hello, Yagami-san?
+ R: алло, ягами-сан?
+71 r820#4
+ E: Hey, any luck?
+ R: привет, есть успехи?
+72 r820#6
+ E: Hey. Any luck over there?
+ R: привет. как успехи?
+73 r821#4
+ E: Yes. I made friends with the girl\nwho served Hashiki six months ago.
+ R: да. я подружилась с девушкой,\nкоторая обслуживала хашики шесть месяцев назад.
+74 r821#6
+ E: Yes. I made friends with the girl who\nserved Hashiki's table six months ago.
+ R: да. я подружилась с девушкой, которая\nобслуживала столик хашики шесть месяцев назад.
+75 r822#4
+ E: We're gonna bounce and go\nto Tender in a few.
+ R: мы собираемся смыться и пойти\nв "тендер" через пару минут.
+76 r822#6 [кальк]
+ E: We're gonna bounce over to\nTender in a few.
+ R: мы собираемся рвануть в\n"тендер" через пару минут.
+77 r823#4
+ E: Perfect.\nWait, did you just say "bounce"?
+ R: отлично.\nподожди, ты только что сказала "смыться"?
+78 r823#6
+ E: Perfect! Nice job.\nWait, did you just say "bounce"?
+ R: отлично! хорошая работа.\nподожди, ты только что сказала "рвануть"?
+79 r824#4
+ E: Forget that.\nWhere are you?
+ R: забудь.\nгде ты?
+80 r824#6
+ E: Where are you now, Yagami-san?
+ R: где ты сейчас, ягами-сан?
+81 r825
+ E: At my office.
+ R: в своём офисе.
+82 r826#4
+ E: A lot happened after I dropped\nyou off at the club.
+ R: многое случилось после того, как я высадил\nтебя у клуба.
+83 r826#6
+ E: After I dropped you off there...\nA lot happened.
+ R: после того, как я высадил тебя там...\nмногое случилось.
+84 r827#4
+ E: Care to elaborate?
+ R: расскажешь подробнее?
+85 r827#6
+ E: A lot?
+ R: многое?
+86 r828#4
+ E: Well... maybe later.
+ R: ну... может быть, позже.
+87 r828#6
+ E: Yeah, uh... a lot.
+ R: да, э-э... многое.
+88 r829
+ E: Hello? Hoshino-kun?
+ R: алло? хошино-кун?
+89 r830
+ E: Saori-san made it in,\nthanks to you.
+ R: саори-сан устроилась,\nблагодаря тебе.
+90 r831
+ E4: Got a job at the Queen Rouge and everything.
+ E6: Got a job at the Queen Rouge.
+ R: устроилась на работу в "queen rouge".
+91 r832#4
+ E: Great. I knew her beauty\nwas nothing to sneeze at!
+ R: отлично. я знал, что её красоту\nнельзя недооценивать!
+92 r832#6
+ E: Great. I knew her beauty\nwould shine through!
+ R: отлично. я знал, что её красота\nне останется незамеченной!
+93 r833
+ E4: Thanks for taking her around, Yagami-san.
+ E6: Thanks for taking her, Yagami-san.
+ R: спасибо, что проводил её, ягами-сан.
+94 r834#4
+ E: By the way,\nwhat's the plan for tonight?
+ R: кстати,\nкакие планы на вечер?
+95 r834#6
+ E: So what's the plan for tonight?
+ R: итак, какие планы на вечер?
+96 r835
+ E4: We wait for Saori-san to call us.
+ E6: We wait for Saori-san to call.
+ R: мы ждем звонка от саори-сан.
+97 r836#4
+ E: Not much to do but wait 'til then.\nI'm gonna go kill time around town.
+ R: ничего не остается, кроме как ждать.\nпойду убью время в городе.
+98 r836#6
+ E: Not much we can do until then.\nI'm gonna go kill time around town.
+ R: больше ничего не поделаешь.\nпойду убью время в городе.
+99 r837#4
+ E: Be careful out there.
+ R: будь осторожен.
+100 r837#6
+ E: I understand.\nBe careful out there.
+ R: понял.\nбудь осторожен.
+101 r838#4
+ E: Yeah, will do.
+ R: да, буду.
+102 r838#6
+ E: Yeah.
+ R: ага.
+103 r839
+ E: (Guess I'll wander a bit.)
+ R: (пойду прогуляюсь.)
+104 r840
+ E: (Still nothing from Saori-san. What next?)
+ R: (саори-сан всё ещё не звонит. что \n дальше?)
+105 r841
+ E: (...Stomach's grumbling.\nThe food stalls at Theater Square sound good.)
+ R: (...в животе урчит.\nзакусочные на театральной площади звучат заманчиво.)
+106 r842
+ E: There you are, know-it-all asshole!
+ R: а вот ты где, всезнающая задница!
+107 r843#4
+ E: You again? I thought you'd\nhave given up by now.
+ R: ты опять? я думал, ты уже\nсдался.
+108 r843#6
+ E: You again?\nI thought you'd have given up by now.
+ R: ты опять?\nя думал, ты уже сдался.
+109 r844
+ E: After what you did to me and the Keihin?\nNot once, but twice!?
+ R: после того, что ты сделал со мной и кэйхин?\nне один, а два раза!?
+110 r845
+ E: I'm never backin' down!
+ R: я никогда не отступлю!
+111 r846#4
+ E: Sorry, but you reap what you sow.
+ R: извини, но что посеешь, то и \n пожнешь.
+112 r846#6
+ E: You reap what you sow.
+ R: что посеешь, то и пожнешь.
+113 r847#4
+ E: Huh? The hell're you talkin' about?\nQuit showing off with your fancy words n' shit!
+ R: а? что за хрень ты несёшь?\nхватит выпендриваться своими умными словечками!
+114 r847#6
+ E: Sow? The hell're you talkin' about?\nYou know-it-alls and your fuckin' metaphors!
+ R: посеешь? что за хрень ты несёшь?\nвсезнайки и ваши чертовы метафоры!
+115 r848#4
+ E: ...Seriously?
+ R: ...серьёзно?
+116 r848#6
+ E: ...Seriously?
+ R: ...серьезно?
+117 r849
+ E: Sakakiba!
+ R: сакакиба!
+118 r850
+ E: Kasaiii.\nI'm hungry!
+ R: касаиии.\nя голоден!
+119 r851#4
+ E: This man is Kaito Sakakiba,\none of the Keihin Four!
+ R: это кайто сакакиба,\nодин из четверки кэйхин!
+120 r851#6
+ E: This man is Kaito Sakakiba, one of the Keihin Four!\nAnd he's gonna beat you down!
+ R: это кайто сакакиба, один из четверки кэйхин!\nи он собирается тебя размазать!
+121 r852#4
+ E: Him? You let him in?
+ R: его? ты его впустил?
+122 r852#6
+ E: ...Really? <font_kind=yakuza_italic>Him</font_kind>?
+ R: ...серьезно? его?
+123 r853#4
+ E: Hey, Kasai. You're buyin' me food\nif I take this guy down, yeah?
+ R: эй, касаи. ты купишь мне еды,\nесли я разберусь с этим парнем, да?
+124 r853#6
+ E: Hey, hey, Kasai. If I take this guy out,\nthat means you're buyin' dinner, right?
+ R: эй, эй, касаи. если я разберусь с этим парнем,\nзначит ты угощаешь ужином, верно?
+125 r854#4
+ E: You better believe it! Steak, ramen, pizza...\nWhatever you want, big guy!
+ R: ещё бы! стейк, рамэн, пицца...\nвсё, что захочешь, здоровяк!

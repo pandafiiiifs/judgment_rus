@@ -1,0 +1,308 @@
+## speech_list_judge_main_c01
+1 r491#4
+ E: Another impromptu meeting?
+ R: еще одна импровизированная встреча?
+2 r491#6
+ E: Man, another surprise meeting,\nShintani-sensei?
+ R: блин, еще одна внезапная встреча,\nсинтани-сенсей?
+3 r492#4
+ E: Don't whine.\nI thought you liked keeping busy.
+ R: не ной.\nя думал, тебе нравится быть занятым.
+4 r492#6
+ E: Hey, don't complain.\nI thought you liked keeping busy.
+ R: эй, не жалуйся.\nя думал, тебе нравится быть занятым.
+5 r493
+ E4: Hey, over here.\nTake a seat.
+ E6: Hey, over here.\nPull up a chair.
+ R: эй, иди сюда.\nприсаживайся.
+6 r494#4 [кальк]
+ E: ...Right. Anyway,\nI asked around near Sauna Goten.
+ R: ...ладно. в любом случае,\nя поспрашивал возле сауны "готэн".
+7 r494#6
+ E: ...Anyway, I asked around\nnear Sauna Goten.
+ R: ...в общем, я поспрашивал\nвозле бани "готэн".
+8 r495#4
+ E: Couldn't get anyone to\nback up Hamura's alibi, though.
+ R: правда, никто не захотел\nподтверждать алиби хамуры.
+9 r495#6
+ E: Couldn't get anyone to back up\nHamura's alibi, though.
+ R: правда, никто не захотел подтверждать\nалиби хамуры.
+10 r496
+ E: All right. Good work.
+ R: ладно. хорошая работа.
+11 r497#4
+ E: So? What'd you call me out here for?
+ R: так? и зачем ты вызвал меня \n сюда?
+12 r497#6
+ E: ...So? What'd you call me out here for?
+ R: ...так? и зачем ты вызвал меня \n сюда?
+13 r498#4
+ E: Something came up.\nTake a look at this.
+ R: кое-что произошло.\nвзгляни на это.
+14 r498#6
+ E: I got some new info.\nHere, look at this.
+ R: у меня есть новая информация.\nвот, взгляни на это.
+15 r499
+ E: Cops released it to the media.\nIt's the camera footage from Amour.
+ R: копы слили это в сми.\nэто запись с камер в "амуре".
+16 r500
+ E: Hamura and Kume're both in here,\nclear as day.
+ R: хамура и кумэ здесь, как на ладони.\nвсё прекрасно видно.
+17 r501#4
+ E: Damn. Didn't realize the cops had their\nhands on this. This could be pretty bad.
+ R: чёрт. не знал, что у копов есть\nэта запись. всё может быть очень плохо.
+18 r501#6
+ E: Rock-solid evidence of Hamura and Kume's fight...\nDidn't realize the cops had their hands on this.
+ R: железобетонное доказательство драки хамуры и кумэ...\nне знал, что у копов есть эта запись.
+19 r502#4
+ E: Ready? I'm gonna play it.
+ R: готов? я включаю.
+20 r502#6
+ E: You ready? I'm gonna play it.
+ R: ты готов? я включаю.
+21 r503#4
+ E: Explains why Kume's buddy there\nis running for his life.
+ R: объясняет, почему приятель кумэ\nулепётывает оттуда.
+22 r503#6
+ E: So, the guy running away from the fight...\nThat's Kume's buddy, huh?
+ R: так, парень, убегающий от драки...\nэто приятель кумэ, да?
+23 r504#4
+ E: Yup. Got a name, too.\nAkira Murase. Another Kyorei thug.
+ R: ага. и у него есть имя.\nакира мурасэ. ещё один головорез из "кёрэй".
+24 r504#6
+ E: Yup. Got a name, too. Akira Murase.\nAnother Kyorei thug like Kume.
+ R: ага. и у него есть имя. акира мурасэ.\nещё один головорез из "кёрэй", как и кумэ.
+25 r505#4
+ E: Word is, he hasn't left Kamurocho\nafter getting interrogated by the cops.
+ R: говорят, он не покидал камуро,\nпосле того как его допросили копы.
+26 r505#6
+ E: The cops already got through questioning him,\nbut he's apparently still in Kamurocho.
+ R: копы уже допросили его,\nно, судя по всему, он всё ещё в камуро.
+27 r506#4
+ E: By the look of things,\nthere must be a Kyorei hideout nearby.
+ R: судя по всему,\nгде-то неподалёку должно быть логово "кёрэй".
+28 r506#6
+ E: Meaning, there's a Kyorei\nhideout somewhere in town.
+ R: значит, где-то в городе есть\nлогово "кёрэй".
+29 r507#4
+ E: Kume's the poor bastard\ngetting dragged into the club.
+ R: кумэ — это тот бедолага,\nкоторого затаскивают в клуб.
+30 r507#6
+ E: The unlucky bastard getting dragged into the club?\nThat's Kume.
+ R: несчастный, которого затаскивают в клуб?\nэто кумэ.
+31 r508
+ E: Crazy how clear it all is.\nHamura can't just talk his way out of this.
+ R: поразительно, как всё чётко.\nхамура не сможет просто так отговориться.
+32 r509#4
+ E: Yup, and there's more.\nTake a look at this.
+ R: ага, и это ещё не всё.\nвзгляни на это.
+33 r509#6
+ E: Yup, and there's more. One hour later,\nthings get really interesting.
+ R: ага, и это ещё не всё. часом позже\nстановится по-настоящему интересно.
+34 r510
+ E: <color=ｍonologue>(Did something else happen?\nWhat else could the camera have caught?)</color>
+ R: <color=ｍonologue>(неужели что-то ещё произошло?\nчто ещё могла поймать камера?)</color>
+35 r511#4
+ E: One hour later. Everyone leaves. Except...\nfor Hamura and Kume. Even the owner hightails it. 
+ R: часом позже. все уходят. кроме...\nхамуры и кумэ. даже владелец сваливает.
+36 r511#6
+ E: One hour later. Hamura and Kume stay.\nEveryone else in Amour leaves. Even the owner.
+ R: часом позже. хамура и кумэ остаются.\nвсе остальные в "амуре" уходят. даже владелец.
+37 r512#4
+ E: Wait, why would they stick around?
+ R: погоди, зачем им оставаться?
+38 r512#6
+ E: Hamura and Kume were the only ones in there?\nWhy would they stick around...?
+ R: хамура и кумэ были там вдвоём?\nзачем им оставаться...?
+39 r513
+ E: Who knows? Our pal Hamura\nnever mentioned this part.
+ R: кто знает? наш приятель хамура\nникогда не упоминал об этом.
+40 r514
+ E: Now, this happened around 10 PM.
+ R: это случилось около 10 вечера.
+41 r515#4
+ E: Meaning there was another four hours\nbefore Kume's suspected time of death.
+ R: значит, оставалось ещё четыре часа\nдо предполагаемого времени смерти кумэ.
+42 r515#6
+ E: Meaning there was another four hours before\nKume's suspected time of death.
+ R: значит, оставалось ещё четыре часа до\nпредполагаемого времени смерти кумэ.
+43 r516#4
+ E: The question is, what were the two\nof them doing all that time?
+ R: вопрос в том, чем они\nзанимались всё это время?
+44 r516#6
+ E: The question is, what were Hamura and Kume\ndoing all that time?
+ R: вопрос в том, чем хамура и кумэ\nзанимались всё это время?
+45 r517
+ E: <color=ｍonologue>(So, there's no doubt that Hamura was\nalone with Kume right before he died.)</color>
+ R: <color=ｍonologue>(итак, нет сомнений, что хамура был\nнаедине с кумэ прямо перед его смертью.)</color>
+46 r518#4
+ E: <color=ｍonologue>(What did Hamura say he did\nwith Kume, again?)</color>
+ R: <color=ｍonologue>(что хамура говорил о том, что он делал\nс кумэ, ещё раз?)</color>
+47 r518#6
+ E: <color=ｍonologue>(What did Hamura say he did\nwith Kume, again?)</color>
+ R: <color=ｍonologue>(что там хамура говорил, что он делал\nс кумэ?)</color>
+48 r519#4
+ E: Hamura said he threw Kume\nout of the club around midnight.
+ R: хамура сказал, что вышвырнул кумэ\nиз клуба около полуночи.
+49 r519#6
+ E: Hamura said he threw Kume out of the club\nsometime around midnight.
+ R: хамура сказал, что вышвырнул кумэ из клуба\nгде-то около полуночи.
+50 r520
+ E4: After that, he left the club\nhimself and went to the sauna.
+ E6: After that, he left the club himself\nand went to the sauna.
+ R: после этого он сам покинул клуб\nи пошёл в сауну.
+51 r521#4
+ E: Right. But I wanna hear how it all\nwent down from a different angle.
+ R: верно. но я хочу услышать, как всё\nпроисходило, с другой стороны.
+52 r521#6
+ E: Right. But I think we need to hear the story\nfrom someone other than Hamura.
+ R: верно. но я думаю, нам нужно услышать эту историю\nот кого-то, кроме хамуры.
+53 r522#4
+ E: That's where you come in, Yagami.\nYou gotta talk to the guy in charge of Amour.
+ R: тут-то ты и вступаешь в дело, ягами.\nтебе нужно поговорить с главным в "амуре".
+54 r522#6
+ E: Which brings me to you. Yagami, you go talk to\nthe guy who runs Amour.
+ R: вот тут ты и пригодишься. ягами, сходи и поговори\nс управляющим "амура".
+55 r523
+ E: Back up a second.
+ R: погоди-ка.
+56 r524
+ E: ...Huh?
+ R: ...а?
+57 r525#4
+ E: You're the lawyer here, I get that. You decide\nwhat kinda investigation we need for the trial.
+ R: ты тут адвокат, я понимаю. ты решаешь,\nкакое расследование нам нужно для суда.
+58 r525#6
+ E: You're the lawyer here. You decide what kind of\ninvestigation we need for the trial.
+ R: ты тут адвокат. ты решаешь, какое расследование\nнам нужно для суда.
+59 r526
+ E: But don't tell me how to do my job.
+ R: но не указывай мне, как делать \n мою работу.
+60 r527#4 [кальк]
+ E: Yeah, but...\nAren't you gonna talk to him either way?
+ R: да, но...\nразве ты не собираешься поговорить с ним в любом случае?
+61 r527#6
+ E: Sure, but... you'll talk to him\neither way, right?
+ R: ну да, но... ты ведь всё равно\nпоговоришь с ним, так?
+62 r528
+ E: All the same. I'd appreciate it\nif you'd stop barking orders at me.
+ R: всё равно. я был бы признателен,\nесли бы ты перестал на меня гавкать.
+63 r529
+ E: <color=ｍonologue>(Club Amour. This is where everything went down\nbetween Hamura and Kume...)</color>
+ R: <color=ｍonologue>(клуб "амур". здесь всё и произошло\nмежду хамурой и кумэ...)</color>
+64 r530
+ E: <color=ｍonologue>(The angle of the footage should help me find\nwhere the camera is.)</color>
+ R: <color=ｍonologue>(угол съёмки должен помочь мне определить,\nгде находится камера.)</color>
+65 r531#4
+ E: We've gotta find out what happened when Hamura\nand Kume were alone in Amour.
+ R: нам нужно выяснить, что произошло, когда хамура\nи кумэ были одни в "амуре".
+66 r531#6
+ E: We've gotta find out what happened when Hamura and\nKume were alone. Go talk to the owner of Amour.
+ R: нам нужно выяснить, что произошло, когда хамура и\nкумэ были одни. сходи и поговори с владельцем "амура".
+67 r532
+ E: I'm counting on you.
+ R: я рассчитываю на тебя.
+68 r533
+ E: <color=ｍonologue>(Found it.)</color>
+ R: <color=ｍonologue>(нашёл.)</color>
+69 r534
+ E: <color=ｍonologue>(This is the security camera\nthat gave us our footage.)</color>
+ R: <color=ｍonologue>(это камера наблюдения,\nкоторая дала нам ту запись.)</color>
+70 r535
+ E: <color=ｍonologue>(...Better go talk to the owner of Amour.)</color>
+ R: <color=ｍonologue>(...лучше пойти поговорить с владельцем "амура".)</color>
+71 r536
+ E: <color=ｍonologue>(There's supposed to be a camera\nout front... but where?)</color>
+ R: <color=ｍonologue>(тут должна быть камера\nснаружи... но где?)</color>
+72 r537#4
+ E: Hm? Who are you?\nYou need something?
+ R: хм? ты кто такой?\nтебе чего-то нужно?
+73 r537#6
+ E: Hm? Hey, who are you?\nWhat do you want?
+ R: хм? эй, ты кто такой?\nчего тебе надо?
+74 r538#4
+ E: Actually, I was wondering\nif you have a minute to talk.
+ R: вообще-то, я хотел узнать,\nесть ли у вас минутка поговорить.
+75 r538#6
+ E: Actually, I was just hoping to talk.\nGot a second?
+ R: вообще-то, я просто хотел поговорить.\nесть секунда?
+76 r539#4
+ E: About?
+ R: о чём?
+77 r539#6
+ E: Yeah?
+ R: да?
+78 r540#4
+ E: About December 3rd.
+ R: о 3 декабря.
+79 r540#6
+ E: What happened here\non December 3rd?
+ R: что здесь произошло\n3 декабря?
+80 r541
+ E4: <color=ｍonologue>(The security camera wouldn't have been able to\ntake that footage from this position. I need to look closer.)</color>
+ E6: (The security camera wouldn't have been able to\ntake that footage from this position. I need to look closer.)
+ R: <color=ｍonologue>(камера наблюдения не смогла бы\nснять ту запись с этой позиции. мне нужно посмотреть поближе.)</color>
+81 r542#4
+ E: Oh, I had that day off, man. If anyone's gonna know,\nit's our manager. He doesn't come in 'til nighttime, though.
+ R: о, у меня в тот день был выходной. если кто и знает,\nтак это наш менеджер. но он приходит только вечером.
+82 r542#6
+ E: Oh, I had that day off so I don't have a clue.\nOur manager would know... but he's only here at night.
+ R: о, у меня в тот день был выходной, так что я понятия не имею.\n наш менеджер должен знать... но он здесь бывает только по ночам.
+83 r543
+ E: The manager, huh?
+ R: менеджер, да?
+84 r544
+ E4: This him?
+ E6: Is this him?
+ R: это он?
+85 r545#4
+ E: Oh, it is!
+ R: о, точно!
+86 r545#6
+ E: Oh, yup!
+ R: о, да!
+87 r546
+ E: What's his name?
+ R: как его зовут?
+88 r547
+ E: Aragaki.
+ R: арагаки.
+89 r548#4
+ E: Think you could get in touch with him\nfor me? We need to have a chat.
+ R: думаю, ты мог бы связаться с ним\n ради меня? нам нужно поговорить.
+90 r548#6
+ E: Think you could call him? We need to have a chat.\nIt won't be long.
+ R: сможешь ему позвонить? нам нужно поговорить.\n это ненадолго.
+91 r549#4
+ E: I could try. Hold on.
+ R: я могу попробовать. подожди.
+92 r549#6
+ E: I could try? Hold on.
+ R: я могу попробовать? подожди.
+93 r550
+ E: I knew this was gonna happen.\nHe never has his phone on during the day.
+ R: я так и знал, что это произойдёт.\n он никогда не включает телефон днём.
+94 r551#4
+ E: He usually hangs out near here, though.
+ R: хотя обычно он тусуется где-то рядом.
+95 r551#6
+ E: He usually hangs out\nnear here, though.
+ R: хотя обычно он тусуется\n где-то рядом.
+96 r552
+ E: You mean in Kamurocho?
+ R: ты имеешь в виду в камурочо?
+97 r553#4
+ E: Yup. Usually.
+ R: ага. обычно.
+98 r553#6
+ E: Usually.
+ R: обычно.
+99 r554
+ E: All right, I'll go take a look around.
+ R: ладно, я пойду осмотрюсь.
+100 r555#4
+ E: If you don't mind me asking... how?\nYou're just gonna walk the whole city?
+ R: если ты не против, что я спрошу... как?\n ты просто собираешься обойти весь город?
+101 r555#6
+ E: If you don't mind me asking... how?\nYou're gonna walk the whole city?
+ R: если ты не против, что я спрошу... как?\n ты собираешься обойти весь город?

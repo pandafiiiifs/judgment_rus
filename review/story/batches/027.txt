@@ -1,0 +1,340 @@
+## speech_list_judge_main_c01
+1 r1628#4
+ E: Now. Tell me what I want to know...\nOr else.
+ R: а теперь говори, что мне нужно...\nили пожалеешь.
+2 r1628#6
+ E: Oh, you're up again.\nTell me what I want to know.
+ R: о, ты снова встал.\nговори, что мне нужно.
+3 r1629
+ E: Where's the girl?
+ R: где девушка?
+4 r1630
+ E: She's... up in the reception room.
+ R: она... наверху, в приёмной.
+5 r1631#4
+ E: Got it. Appreciate the honesty.
+ R: понял. спасибо за честность.
+6 r1631#6
+ E: The reception room.\nAppreciate the honesty.
+ R: в приёмной, значит.\nспасибо за честность.
+7 r1632
+ E: Where's Murase?
+ R: где мурасэ?
+8 r1633#4
+ E: Hell if I know. Probably with the girl.
+ R: да хрен его знает. наверное, с \n девушкой.
+9 r1633#6
+ E: Hell if I know.\nI mean, he's probably with the girl.
+ R: да хрен его знает.\nну, в смысле, он, наверное, с девушкой.
+10 r1634
+ E: Yeah, probably...
+ R: да, наверное...
+11 r1635
+ E: How many of you Kyorei guys are there?
+ R: сколько вас тут, парней из кёрэй?
+12 r1636#4
+ E: Heh, who knows? 50? 100?
+ R: хех, кто знает? 50? 100?
+13 r1636#6
+ E: Heh, dunno.\nFifty, a hundred...
+ R: хех, кто знает?\nпятьдесят, сто...
+14 r1637
+ E: Any way you slice it, you're trapped.\nNo chance you leave here alive.
+ R: как ни крути, ты в ловушке.\nтебе отсюда живым не выбраться.
+15 r1638
+ E: Shut it.
+ R: заткнись.
+16 r1639
+ E: What's the code for the reception room?
+ R: какой код от приёмной?
+17 r1640
+ E: Like I'd tell you.
+ R: как будто я тебе скажу.
+18 r1641#4
+ E: I don't have time for your games.\nUnderstand?
+ R: у меня нет времени на твои игры.\nпонял?
+19 r1641#6
+ E: I'm done playing around here.\nWe understand each other?
+ R: я закончил с играми.\nмы друг друга понимаем?
+20 r1642#4
+ E: Now, I'm gonna ask you again.\nWhat's the code to the reception room?
+ R: сейчас я спрошу тебя ещё раз.\nкакой код от приёмной?
+21 r1642#6
+ E: Now, I'm gonna ask you again. This is your last chance.\nWhat's the code to the reception room?
+ R: сейчас я спрошу тебя ещё раз. это твой последний шанс.\nкакой код от приёмной?
+22 r1644#4
+ E: Well that wasn't so hard.\nThanks.
+ R: это было не так уж и сложно.\nспасибо.
+23 r1644#6
+ E: ...1370, then. Thanks.
+ R: ...1370, значит. спасибо.
+24 r1645
+ E: (It's the reception room...)
+ R: (это приёмная...)
+25 r1646
+ E: (Dammit, I need a code to get in.)
+ R: (чёрт, мне нужен код, чтобы войти.)
+26 r1647
+ E: (Not gonna be able to pick my way in, either.\nThe lock's too high-tech for that.)
+ R: (взломать тоже не получится.\nзамок слишком высокотехнологичный.)
+27 r1648
+ E: (I'll need to figure out the code somehow...!)
+ R: (нужно как-то узнать код...!)
+28 r1649#4
+ E: (1370. Time to give it a try.)
+ R: (1370. пора попробовать.)
+29 r1649#6
+ E: (1370. Time to give it a try.)
+ R: (1370. время попробовать.)
+30 r1650
+ E: Heh, I knew you'd be back!
+ R: хех, я знал, что ты вернёшься!
+31 r1651
+ E: Why didn't you tell me there was a code?\nCough it up.
+ R: почему ты не сказал мне, что там был код?\nвыкладывай.
+32 r1652#4
+ E: Not happening, dumbass.\nYou're dead meat!
+ R: не дождёшься, придурок.\nты труп!
+33 r1652#6
+ E: Dumbass! I don't have to tell you shit!\nYou're dead meat!
+ R: придурок! я не обязан тебе ничего говорить!\nты труп!
+34 r1653
+ E: You're Seiya's sister, right?\nDon't worry, you're safe now.
+ R: ты ведь сестра сэйи?\nне волнуйся, теперь ты в безопасности.
+35 r1654#4
+ E: Yagami?\nWhen the hell did you get here?
+ R: ягами?\nкогда ты, чёрт возьми, сюда явился?
+36 r1654#6
+ E: Yagami? When the hell did you—
+ R: ягами? какого чёрта ты—
+37 r1655#4
+ E: Let the girl go.\nRight now.
+ R: отпусти девушку.\nпрямо сейчас.
+38 r1655#6
+ E: Let the girl go. Now.
+ R: отпусти девушку. сейчас же.
+39 r1656#4
+ E: Whaddya mean, let her go?
+ R: в смысле, отпустить?
+40 r1656#6
+ E: Let her go? What do you mean?
+ R: отпустить? в смысле?
+41 r1657
+ E: The girl can leave whenever she wants.\nWe don't have her tied up or nothing.
+ R: девушка может уйти, когда захочет.\nмы её не держим или типа того.
+42 r1658
+ E: I get it. It's all fine if you aren't\nkeeping her "captive," right?
+ R: я понял. всё в порядке, если вы не\nдержите её "взаперти", верно?
+43 r1659#4
+ E: You just have to make her stay here until the trial's\nover. You really thought this one through.
+ R: вам просто нужно, чтобы она оставалась здесь, пока не закончится суд.\nвы действительно всё продумали.
+44 r1659#6
+ E: Just have to make her stay here until the trial's over.\nThat your plan?
+ R: просто нужно, чтобы она оставалась здесь, пока не закончится суд.\nэто твой план?
+45 r1661
+ E: But that's not gonna work.
+ R: но это не сработает.
+46 r1662#4
+ E: Huh?
+ R: а?
+47 r1662#6
+ E: ...Huh?
+ R: ...а?
+48 r1663#4
+ E: Confinement is a crime whether or not your\ncaptive is tied up, idiots.
+ R: незаконное удержание — это преступление, независимо от того, связан\nваш пленник или нет, идиоты.
+49 r1663#6
+ E: Confinement constitutes more than just tying\nsomeone up. Read up.
+ R: незаконное удержание — это не только когда кого-то связывают.\nпочитай законы.
+50 r1664
+ E: Shut your trap!
+ R: заткнись!
+51 r1665#4
+ E: You know, false imprisonment'll get you between three months\nand seven years. Maybe even longer if you hurt the victim.
+ R: знаете, за незаконное лишение свободы дают от трёх месяцев\nдо семи лет. может быть, даже больше, если вы причините вред жертве.
+52 r1665#6
+ E: By the way, false imprisonment is three months\nto seven years, longer if you hurt the victim.
+ R: кстати, за незаконное лишение свободы дают от трёх месяцев\nдо семи лет, дольше, если вы причините вред жертве.
+53 r1666
+ E4: Guess she'll have to take a little dip in\nan acid bath, then. No body, no crime.
+ E6: Guess she'll have to take a little dip\nin an acid bath, then. No body, no crime.
+ R: похоже, ей придётся немного поплавать\nв кислотной ванне. нет тела — нет преступления.
+54 r1667#4
+ E: Intimidation too?\nTack on another year.
+ R: ещё и запугивание?\nдобавьте ещё год.
+55 r1667#6
+ E: Intimidation, too?\nAnother one for the pile, huh?
+ R: ещё и запугивание?\nещё одно в копилку, а?
+56 r1668
+ E: You piece of...
+ R: ах ты кусок...
+57 r1669
+ E: C'mon, let's make sure this asshole\nnever talks again!
+ R: давай, позаботимся о том, чтобы этот ублюдок\nбольше никогда не заговорил!
+58 r1670
+ E: Come on.
+ R: давай.
+59 r1671
+ E: Not so fast, Yagami.
+ R: не так быстро, ягами.
+60 r1672
+ E: Murase-san.\nHasn't this gone on long enough?
+ R: мурасэ-сан.\nне слишком ли всё это затянулось?
+61 r1673
+ E: You're only gonna make things\nworse for yourself.
+ R: вы только сделаете\nсебе хуже.
+62 r1675
+ E: Hamura has an alibi.\nSomeone else clearly killed Kume.
+ R: у хамуры есть алиби.\nкто-то другой явно убил кумэ.
+63 r1676#4
+ E: There's no reason for you\nto keep Seiya from testifying.
+ R: у вас нет причин\nмешать сэйе давать показания.
+64 r1676#6
+ E: Even if you silence Seiya's testimony,\nthat doesn't help you at all.
+ R: даже если вы заставите сэйю молчать,\nэто вам совсем не поможет.
+65 r1677#4
+ E: But if Hamura didn't murder Kume,\nwho did?
+ R: но если не хамура убил кумэ,\nто кто?
+66 r1677#6
+ E: But... then who did kill Kume?
+ R: но... тогда кто убил кумэ?
+67 r1678#4
+ E: I'm not sure.\nBut...
+ R: я не уверен.\nно...
+68 r1678#6
+ E: I'm not sure, but...
+ R: я не уверен, но...
+69 r1679#4
+ E: But what?
+ R: но что?
+70 r1680#4
+ E: Hamura might have an idea. He must have\nbeen working with the real murderer.
+ R: у хамуры может быть идея. должно быть,\nон работал с настоящим убийцей.
+71 r1680#6
+ E: Hamura might have an idea. I think...\nhe was working with the real murderer.
+ R: у хамуры может быть идея. думаю,\nон работал с настоящим убийцей.
+72 r1681
+ E: What!?
+ R: что!?
+73 r1682
+ E: <color=ｍonologue>(That's right. Several facts point to\nHamura's involvement.)</color>
+ R: <color=ｍonologue>(верно. некоторые факты указывают на\nпричастность хамуры.)</color>
+74 r1683#4
+ E: The night of the crime, Kume went into Amour\nand just... disappeared, right?
+ R: в ночь преступления кумэ вошёл в "амур"\nи просто... исчез, верно?
+75 r1683#6
+ E: The night of the crime, Kume went into Amour\nand just disappeared, right?
+ R: в ночь преступления кумэ зашёл в "амур"\nи просто исчез, верно?
+76 r1684
+ E: He didn't contact you. Nobody saw him.\nHe didn't even show up on any security footage.
+ R: он не связывался с тобой. никто его не видел.\nон даже не попал ни на одну камеру наблюдения.
+77 r1685
+ E: The way I see it, Kume never left Amour.
+ R: как я это вижу, кумэ не \n покидал "амур".
+78 r1686#4
+ E: In other words, Hamura must have handed\nhim over to the real murderer.
+ R: другими словами, хамура, должно быть, передал\nего настоящему убийце.
+79 r1686#6
+ E: Hamura must have handed him over\nto the real murderer.
+ R: хамура, должно быть, передал его\nнастоящему убийце.
+80 r1687
+ E: While Hamura was at the sauna making an alibi\nfor himself, someone else was murdering Kume.
+ R: пока хамура был в сауне, создавая себе алиби,\nкто-то другой убивал кумэ.
+81 r1688
+ E: And gouging his eyes out.
+ R: и выкалывал ему глаза.
+82 r1689#4
+ E: It almost makes sense.
+ R: это почти имеет смысл.
+83 r1689#6
+ E: ...Makes sense.
+ R: ...имеет смысл.
+84 r1690
+ E: If Hamura ends up behind bars,\nI'll never be able to prove that theory.
+ R: если хамура окажется за решёткой,\nя никогда не смогу доказать эту теорию.
+85 r1691#4
+ E: So what, you wanna let Hamura walk?
+ R: и что, ты хочешь отпустить хамуру?
+86 r1691#6
+ E: So Hamura gets to walk?\nAll 'cause of your big theories?
+ R: так что, хамура разгуливает на свободе?\nи всё из-за твоих великих теорий?
+87 r1692
+ E4: Better that than threaten a girl\nto stop someone from testifying.
+ E6: Better that than threatening a girl\nto stop someone from testifying.
+ R: это лучше, чем угрожать девушке,\nчтобы кто-то не давал показания.
+88 r1693
+ E: Besides, I thought you were\nabove shit like this.
+ R: кроме того, я думал, ты\nвыше подобного дерьма.
+89 r1694#4
+ E: Hmph. All right, just get outta here.\nYou got guts for a detective.
+ R: хм. ладно, просто убирайся отсюда.\nу тебя есть яйца для детектива.
+90 r1694#6
+ E: Hmph. Fine. Get outta here.\nYou got guts for a detective.
+ R: хм. ладно. убирайся отсюда.\nу тебя есть яйца для детектива.
+91 r1695
+ E: Thanks.
+ R: спасибо.
+92 r1696
+ E: <color=ｍonologue>(The rest is up to Shintani.)</color>
+ R: <color=monologue>(остальное зависит от синтани.)</color>
+93 r1697#4
+ E: Hamura-san is the one punching me in this video.\nThe same man standing here today.
+ R: на этом видео меня бьёт хамура-сан.\nтот самый человек, который стоит здесь сегодня.
+94 r1697#6
+ E: He's the one punching me in this video.\nThe same man standing there. Hamura of the Matsugane Family.
+ R: на этом видео меня бьёт он.\nтот самый человек, который стоит там. хамура из семьи мацуганэ.
+95 r1698
+ E: I remember now.\nThere's no doubt in my mind.
+ R: я вспомнил.\nу меня нет никаких сомнений.
+96 r1699
+ E: So you retract your earlier statement?
+ R: так вы отказываетесь от своего предыдущего \n заявления?
+97 r1700
+ E: Yes. My apologies.
+ R: да. мои извинения.
+98 r1701
+ E: Your Honor!\nClearly this witness has no credibility!
+ R: ваша честь!\nочевидно, что этот свидетель не заслуживает доверия!
+99 r1702
+ E: How does the defense respond?
+ R: что скажет защита?
+100 r1703
+ E: I admit, the witness was\nshaken up before.
+ R: я признаю, что свидетель был\nпотрясён раньше.
+101 r1704#4
+ E: But I believe that's a perfectly understandable response.\nThis is his first time in court, after all.
+ R: но я считаю, что это вполне объяснимая реакция.\nв конце концов, он впервые в суде.
+102 r1704#6
+ E: However, that's a perfectly understandable response.\nThis is his first time in court, after all.
+ R: однако это вполне объяснимая реакция.\nв конце концов, он впервые в суде.
+103 r1705
+ E: I have no doubts regarding\nhis credibility.
+ R: у меня нет сомнений относительно\nего надёжности.
+104 r1706#4
+ E: This Stardust establishment.\nIt's a host club, yes?
+ R: это заведение, "звёздная пыль".\nэто хост-клуб, верно?
+105 r1706#6
+ E: So this Stardust establishment in Kamurocho.\nIt's a host club, yes?
+ R: итак, это заведение "звёздная пыль" в камуротё.\nэто хост-клуб, верно?
+106 r1707
+ E: How long have you been\nemployed there?
+ R: как долго вы там\nработаете?
+107 r1708
+ E: About two years.
+ R: около двух лет.
+108 r1709
+ E4: For that short a timeframe, you seem to\nhave an awful lot of trouble with your customers.
+ E6: For that short a timeframe, you seem to have\nan awful lot of trouble with your customers.
+ R: за такой короткий промежуток времени у вас, похоже,\nвозникает ужасно много проблем с вашими клиентами.
+109 r1710#4
+ E: Huh? I'm not sure what you mean.
+ R: а? я не совсем понимаю, что \n вы имеете в виду.
+110 r1710#6
+ E: Huh? What do you mean?
+ R: а? что вы имеете в виду?
+111 r1711#4
+ E: Several of them have approached you\nin hopes of marriage, have they not?
+ R: некоторые из них обращались к вам\nв надежде на брак, не так ли?
+112 r1711#6
+ E: Several of them have approached you\nin hopes of marriage, have they not?
+ R: некоторые из них предлагали вам\nвыйти замуж, не так ли?

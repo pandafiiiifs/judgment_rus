@@ -1,0 +1,323 @@
+## speech_list_judge_main_c01
+1 r123#4
+ E: A friend of Kim's. Someone who's not gonna\njust stand by and let you beat him to a pulp.
+ R: друг кима. тот, кто не собирается\nпросто стоять и смотреть, как вы избиваете его до полусмерти.
+2 r123#6
+ E: I consider myself this guy's friend. One who's not\ngonna stand by and let you beat him to a pulp.
+ R: я считаю себя другом этого парня. тем, кто не\nсобирается стоять и смотреть, как вы избиваете его до полусмерти.
+3 r124
+ E: Yagami-san...
+ R: ягами-сан...
+4 r125#4
+ E: All right, buddy.\nI didn't wanna do this...
+ R: ладно, приятель.\nя не хотел этого делать...
+5 r125#6
+ E: All right, buddy. I didn't wanna do this...
+ R: ладно, приятель. я не хотел этого \n делать...
+6 r126#4
+ E: But you were askin' for it, picking a fight\nwith <font_kind=yakuza_italic>the</font_kind> Kenta Kasai of the Keihin Gang.
+ R: но ты сам напросился, начав драку\nс кентой касаем из банды кейхин.
+7 r126#6
+ E: ...But you just picked a fight with Kenta Kasai of the Keihin Gang.\nNow you only got yourself to blame.
+ R: ...но ты сам полез в драку с кентой касаем из банды кейхин.\nтеперь тебе некого винить, кроме себя.
+8 r127#4 [кальк]
+ E: Let's see how smart you really are,\nMr. Know It All!
+ R: посмотрим, насколько ты умён на самом деле,\nмистер всезнайка!
+9 r127#6 [кальк]
+ E: You think you can disrespect me?\nLet's see how smart you really are, Mr. Know It All!
+ R: думаешь, можешь так со мной разговаривать?\nпосмотрим, насколько ты умён на самом деле, мистер всезнайка!
+10 r128#4
+ E: He's tougher than he looks...
+ R: он крепче, чем кажется...
+11 r128#6
+ E: He's tough...
+ R: он крепкий...
+12 r129#4
+ E: Know it all sonuvabitch...
+ R: всезнайка, мать твою...
+13 r129#6
+ E: Dammit... You goddamn egghead...
+ R: чёрт... ты, чёртов умник...
+14 r130#4
+ E: Now get lost. And I better not\ncatch you near Kim-san again.
+ R: а теперь проваливай. и лучше\nне попадайся мне на глаза рядом с ким-саном.
+15 r130#6
+ E: Now get lost. And remember,\nleave Kim-san alone.
+ R: а теперь проваливай. и запомни,\nоставь ким-сана в покое.
+16 r131#4
+ E: I'm not goin' down that quiet.
+ R: я так просто не сдамся.
+17 r131#6
+ E: ...I'm not goin' down that quiet.
+ R: ...я так просто не сдамся.
+18 r132#4
+ E: You're gonna regret making\nan enemy outta the Keihin!
+ R: ты пожалеешь, что сделал\nврага из банды кейхин!
+19 r132#6
+ E: But now, you made an enemy of the Keihin!\nYou're gonna regret this!
+ R: но теперь ты нажил врага в лице банды кейхин!\nты пожалеешь об этом!
+20 r133
+ E: And don't come back!
+ R: и не возвращайся!
+21 r134#4
+ E: That's what you say\nwhen you win, dumbass.
+ R: так говорят,\nкогда побеждают, тупица.
+22 r134#6
+ E: Idiot. You say that when you <font_kind=yakuza_italic>win</font_kind>.
+ R: идиот. так говорят, когда побеждают.
+23 r135
+ E: Nobody asked you!
+ R: тебя никто не спрашивал!
+24 r136#4
+ E: You okay, Kim-san?
+ R: ты в порядке, ким-сан?
+25 r136#6
+ E: Kim-san? You okay?
+ R: ким-сан? ты в порядке?
+26 r137#4
+ E: Yeah...\nThanks for the help, Yagami-san.
+ R: да...\nспасибо за помощь, ягами-сан.
+27 r137#6
+ E: Yeah... Yagami-san, thank you so much.
+ R: да... ягами-сан, спасибо вам большое.
+28 r138#4
+ E: We should probably get out of\nhere before they come back.
+ R: нам, наверное, стоит уйти\nотсюда, пока они не вернулись.
+29 r138#6
+ E: But... we should get out of here soon.\nThey might come back!
+ R: но... нам лучше уйти отсюда.\nони могут вернуться!
+30 r139
+ E: Yeah. Good call.
+ R: да. хорошая мысль.
+31 r140#4
+ E: I'm so sorry about this, Yagami-san.\nI never meant to drag you into my mess.
+ R: мне очень жаль, ягами-сан.\nя не хотела втягивать вас в свои проблемы.
+32 r140#6
+ E: Yagami-san, I'm sorry about this. Honestly,\nI never meant to drag you into my mess.
+ R: ягами-сан, мне очень жаль. честно,\nя не хотела втягивать вас в свои проблемы.
+33 r141#4
+ E: That guy mentioned the Keihin Gang.\nWhat's their deal?
+ R: этот парень упомянул банду кейхин.\nчто с ними не так?
+34 r141#6
+ E: That guy mentioned the Keihin Gang.\nWhat's their deal?
+ R: тот парень упомянул банду кейхин.\nчто с ними не так?
+35 r142#4
+ E: It's a group of thugs that have been running wild\nrecently. They have the whole town in a tizzy.
+ R: это группа головорезов, которые в последнее время совсем распоясались.\nони держат в страхе весь город.
+36 r142#6
+ E: They're thugs. They've been running all over\nKamurocho lately.
+ R: это головорезы. в последнее время они бесчинствуют по всему\nкамуротё.
+37 r143#4
+ E: Not even the yakuza know\nhow to deal with them.
+ R: даже якудза не знают,\nкак с ними справиться.
+38 r143#6
+ E: These days, not even the yakuza\ncan deal with them.
+ R: в наши дни даже якудза\nне могут с ними справиться.
+39 r144#4
+ E: Huh. Must really be something, then.
+ R: ха. должно быть, это и правда \n нечто.
+40 r144#6
+ E: That bad, huh.\nMust really be something, then.
+ R: настолько плохо, да?\nдолжно быть, это и правда нечто.
+41 r145#4
+ E: You've got that right.\nThey're a thorn in this city's side.
+ R: ты прав.\nони как заноза для этого города.
+42 r145#6
+ E: Yes! They're a thorn in this city's side!
+ R: да! они как заноза для этого \n города!
+43 r146#4
+ E: One of their leaders, that punk Kasai, won't stop coming for one\nof my employees. I don't want to think about what he wants with her...
+ R: один из их главарей, этот панк касай, не оставляет в покое одну\nиз моих сотрудниц. боюсь представить, что ему от неё нужно...
+44 r146#6
+ E: And one of their leaders is after my waitress!\nThat awful Kasai... I don't want to think of what they'd do!
+ R: а один из их главарей охотится за моей официанткой!\nэтот ужасный касай... боюсь представить, что они могут сделать!
+45 r147#4
+ E: So you were just looking out\nfor your worker.
+ R: так ты просто присматривал\nза своей работницей.
+46 r147#6
+ E: So that's it. You were just looking out\nfor your worker.
+ R: так вот оно что. ты просто присматривал\nза своей работницей.
+47 r148#4
+ E: But of course!\nI am her boss!
+ R: ну конечно!\nя же её босс!
+48 r148#6
+ E: Well, of course. I'm her boss!
+ R: ну, конечно. я же её босс!
+49 r149#4
+ E: But Yagami-san... You really should not have gotten involved.\nNow they will be out for your head too.
+ R: но ягами-сан... тебе правда не стоило вмешиваться.\nтеперь они и за тобой будут охотиться.
+50 r149#6
+ E: Yagami-san... You really shouldn't have gotten involved!\nThey'll be out for <font_kind=yakuza_italic>your</font_kind> skin too now.
+ R: ягами-сан... тебе правда не стоило вмешиваться!\nтеперь они и за твоей шкурой будут охотиться.
+51 r150#4
+ E: Don't worry.\nI'll be just fine.
+ R: не беспокойся.\nсо мной всё будет в порядке.
+52 r150#6
+ E: Nah, don't worry about me.
+ R: не, не беспокойся обо мне.
+53 r151#4
+ E: Well, okay. Well now, I will be\nhere if you need anything.
+ R: ну, ладно. что ж, я буду\nздесь, если что-то понадобится.
+54 r151#6
+ E: ...Well, I'm here for you. If you ever get in trouble,\nI'll do what I can!
+ R: ...ну, я рядом. если попадёшь в беду,\nя сделаю всё, что смогу!
+55 r152
+ E: (Phew. Time to go get that gift.)
+ R: (фух. пора идти за подарком.)
+56 r153
+ E: (This'll do. Now to bring it\nto Genda-sensei.)
+ R: (это подойдёт. теперь нужно отнести это\nгенде-сенсею.)
+57 r154#4
+ E: Hold on there, pal.
+ R: погоди-ка, приятель.
+58 r154#6
+ E: Hey... Hold on there, pal.
+ R: эй... погоди-ка, приятель.
+59 r155#4
+ E: You just bought some of them dorayaki,\nyeah? Sorry, but they're mine now.
+ R: ты только что купил дораяки,\nда? извини, но теперь они мои.
+60 r155#6
+ E: What, you think you can just buy that dorayaki?\nSorry, but they're mine now.
+ R: что, думаешь, можешь просто купить эти дораяки?\nизвини, но теперь они мои.
+61 r156
+ E: Uh... Are they?
+ R: э-э... правда?
+62 r157
+ E: Look, I've been after one of those things for days now...\nand you just bought the last fucking box.
+ R: слушай, я охотился за ними несколько дней...\nа ты только что купил последнюю чёртову коробку.
+63 r158
+ E: Can't stand for that, right, boys?
+ R: нельзя такое терпеть, верно, парни?
+64 r159
+ E: Wow. Can't argue with that logic.
+ R: ух ты. с такой логикой не \n поспоришь.
+65 r160
+ E: What was that, smart ass!?
+ R: что ты сказал, умник!?
+66 r161
+ E: Kengo. You haven't met our\nbuddy Tak here, have you?
+ R: кенго. ты ведь ещё не знаком с нашим\nприятелем таком, верно?
+67 r162#4
+ E: He's a guy you wanna know.\nHotshot detective type.
+ R: это парень, которого стоит знать.\nтипа крутой детектив.
+68 r162#6
+ E: Hotshot detective type.\nYagami-san's a guy to watch.
+ R: типа крутой детектив.\nна ягами-сана стоит обратить внимание.
+69 r163
+ E: Right. It's good to meet you!
+ R: точно. рад встрече!
+70 r164#4
+ E: The boss paid his way through law school back\nin the day. Made him into a damn good attorney.
+ R: босс оплатил ему юрфак в своё\nвремя. сделал из него чертовски хорошего адвоката.
+71 r164#6
+ E: Back in the day, the boss paid for law school to\nmake him into a damn good attorney.
+ R: в своё время босс оплатил ему юрфак,\nчтобы сделать из него чертовски хорошего адвоката.
+72 r165
+ E: Guy even managed to get a bonafide\nserial killer off the hook.
+ R: этот парень даже умудрился вытащить из тюрьмы\nнастоящего серийного убийцу.
+73 r166
+ E4: Seriously!? Wow, that's incredible!
+ E6: Seriously!? That's incredible!
+ R: серьёзно!? ух ты, невероятно!
+74 r167
+ E: Right? Damn shame seeing talent\nlike that go to waste.
+ R: верно? чертовски обидно видеть, как пропадает\nтакой талант.
+75 r168
+ E: Totally!
+ R: абсолютно!
+76 r169#4
+ E: Get this, though. The first thing\nthat killer did when he got loose?
+ R: прикинь, однако. первое, что сделал\nтот убийца, когда вышел на свободу?
+77 r169#6
+ E: Get this, though. Once he was free,\nknow what that killer did?
+ R: прикинь, однако. знаешь, что сделал\nтот убийца, как только освободился?
+78 r170#4
+ E: Stabbed his girlfriend to death!\nCan you believe that?
+ R: зарезал свою девушку! \n можешь в это поверить?
+79 r170#6
+ E: Stabbed his girlfriend to death\nlike the killer he is!
+ R: зарезал свою девушку \n как убийца, которым он и является!
+80 r171#4
+ E: Oh... Damn.
+ R: ох... чёрт.
+81 r171#6
+ E: That's heavy shit...
+ R: это жесть...
+82 r172#4
+ E: Yup. Guy got the death penalty and everything.\nThey get around to hanging his ass, Tak?
+ R: ага. парню дали смертную казнь и всё такое. \n они уже повесили его задницу, так?
+83 r172#6
+ E: And now, he's on death row.\nJust curious—they get around to hangin' his ass?
+ R: и теперь он в камере смертников. \n просто любопытно — они уже повесили его задницу?
+84 r173#4
+ E: Not yet, no.
+ R: ещё нет.
+85 r173#6
+ E: ...Not yet, no.
+ R: ...ещё нет.
+86 r174#4
+ E: Well what the hell is taking 'em so long?
+ R: ну и какого чёрта они так \n долго?
+87 r174#6 [кальк]
+ E: Would've been done years ago\nif I were in charge. Right?
+ R: если бы я был главным, это было бы сделано много лет назад. \n верно?
+88 r175#4
+ E: Here. This is the money\nfrom that detective.
+ R: вот. это деньги \n от того детектива.
+89 r175#6
+ E: Oh, here. This is the money\nfrom that detective.
+ R: о, вот. это деньги \n от того детектива.
+90 r176#4
+ E: The rest is yours.\nI already took my cut.
+ R: остальное твоё. \n я уже взял свою долю.
+91 r176#6
+ E: I already took my cut out of it.\nThe rest's yours.
+ R: я уже взял свою долю. \n остальное твоё.
+92 r177#4
+ E: Good. You're finally getting the hang\nof this whole debt-collecting thing.
+ R: хорошо. ты наконец-то осваиваешь \n всё это дело по сбору долгов.
+93 r177#6
+ E: Good. Gettin' better at these collection jobs.\nYou're movin' up.
+ R: хорошо. становишься лучше в этих заданиях по сбору. \n ты продвигаешься.
+94 r178#4
+ E: Yeah, thanks to you.
+ R: да, благодаря тебе.
+95 r178#6
+ E: Thanks to you.
+ R: благодаря тебе.
+96 r179#4
+ E: Anyway, how's Kaito?
+ R: кстати, как кайто?
+97 r179#6
+ E: Hmph. Anyway, how's Kaito?
+ R: хм. кстати, как кайто?
+98 r180
+ E: Fine.
+ R: отлично.
+99 r181
+ E: You mind asking him something?
+ R: не мог бы ты спросить у \n него кое-что?
+100 r182#4
+ E: How long's he gonna stick around? Not wise to stay\nin town after you get kicked outta the family.
+ R: как долго он собирается здесь оставаться? неразумно оставаться \n в городе после того, как тебя выгнали из семьи.
+101 r182#6
+ E: Is he really still squatting in this town,\neven after we kicked his ass outta the family?
+ R: он действительно всё ещё ошивается в этом городе, \n даже после того, как мы вышвырнули его задницу из семьи?
+102 r184#4
+ E: But, I can look the other way,\nsince the boss likes you so much.
+ R: но я могу закрыть на это глаза, \n так как босс очень тебя любит.
+103 r184#6
+ E: But I can keep lookin' the other way,\nsince the boss likes you so much.
+ R: но я могу продолжать закрывать на это глаза, \n так как босс очень тебя любит.
+104 r185#4
+ E: Speaking of.\nHow's Matsugane-san doing?
+ R: кстати. \n как поживает мацуганэ-сан?
+105 r185#6
+ E: Speaking of Matsugane-san.\nHow's he doing?
+ R: кстати о мацуганэ-сане. \n как он?
+106 r186#4
+ E: None of your damn business, I'd say.
+ R: я бы сказал, не твоё чёртово \n дело.
+107 r186#6
+ E: ...I'd say that counts as\nfamily business, civvie.
+ R: ...я бы сказал, что это считается \n семейным делом, штатский.

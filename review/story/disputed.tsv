@@ -1,0 +1,267 @@
+﻿term	variant	scene	cells
+-sensei	-сенсе	speech_list_judge_main_c01	17
+-sensei	-сенсе	speech_list_judge_main_c02	8
+-sensei	-сенсе	speech_list_judge_main_c04	9
+-sensei	-сенсе	speech_list_judge_main_c05	51
+-sensei	-сенсе	speech_list_judge_main_c06	18
+-sensei	-сенсе	speech_list_judge_main_c07	21
+-sensei	-сенсе	speech_list_judge_main_c08	6
+-sensei	-сенсе	speech_list_judge_main_c09	12
+-sensei	-сенсе	speech_list_judge_main_c10	2
+-sensei	-сенсе	speech_list_judge_main_c12	2
+-sensei	-сенсе	speech_list_judge_main_c13	24
+-sensei	-сэнсэ	speech_list_judge_main_c01	32
+-sensei	-сэнсэ	speech_list_judge_main_c02	8
+-sensei	-сэнсэ	speech_list_judge_main_c09	3
+-sensei	-сэнсэ	speech_list_judge_main_c13	26
+AD-9	ad-9	speech_list_judge_main_c05	22
+AD-9	ad-9	speech_list_judge_main_c06	56
+AD-9	ad-9	speech_list_judge_main_c07	122
+AD-9	ad-9	speech_list_judge_main_c09	116
+AD-9	ad-9	speech_list_judge_main_c10	4
+AD-9	ad-9	speech_list_judge_main_c11	28
+AD-9	ad-9	speech_list_judge_main_c12	62
+AD-9	ad-9	speech_list_judge_main_c13	30
+AD-9	ад-9	speech_list_judge_main_c11	12
+AD-9	ад-9	speech_list_judge_main_c12	44
+AD-9	ад-9	speech_list_judge_main_c13	116
+ADDC	addc	speech_list_judge_main_c05	33
+ADDC	addc	speech_list_judge_main_c06	24
+ADDC	addc	speech_list_judge_main_c07	67
+ADDC	addc	speech_list_judge_main_c09	24
+ADDC	addc	speech_list_judge_main_c11	20
+ADDC	addc	speech_list_judge_main_c12	20
+ADDC	addc	speech_list_judge_main_c13	44
+ADDC	центр разработки лекарств	speech_list_judge_main_c11	1
+ADDC	циал	speech_list_judge_main_c01	3
+ADDC	циал	speech_list_judge_main_c03	2
+ADDC	циал	speech_list_judge_main_c04	1
+ADDC	циал	speech_list_judge_main_c05	11
+ADDC	циал	speech_list_judge_main_c06	3
+ADDC	циал	speech_list_judge_main_c07	6
+ADDC	циал	speech_list_judge_main_c08	1
+ADDC	циал	speech_list_judge_main_c09	6
+ADDC	циал	speech_list_judge_main_c11	2
+ADDC	циал	speech_list_judge_main_c12	1
+ADDC	циал	speech_list_judge_main_c13	3
+ADDC	циан	speech_list_judge_main_c01	1
+ADDC	цпрл	speech_list_judge_main_c05	9
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c01	5
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c02	2
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c03	20
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c04	11
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c05	2
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c06	2
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c07	14
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c08	16
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c09	7
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c10	6
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c11	2
+Ayabe	аябе(?![а-яё])	speech_list_judge_main_c13	12
+Ayabe	аябэ	speech_list_judge_main_c01	4
+Ayabe	аябэ	speech_list_judge_main_c02	34
+Ayabe	аябэ	speech_list_judge_main_c11	2
+Ayabe	аябэ	speech_list_judge_main_c12	6
+Ayabe	аябэ	speech_list_judge_main_c13	36
+Champion District	квартале чемпионов	speech_list_judge_main_c08	2
+Champion District	район чемпион	speech_list_judge_main_c08	2
+Champion District	район чемпиона	speech_list_judge_main_c08	2
+Champion District	районе чемпиона	speech_list_judge_main_c08	3
+Champion District	районе чемпионов	speech_list_judge_main_c08	2
+Champion District	районе чемпионов	speech_list_judge_main_c10	2
+Higashi	хигаси	speech_list_judge_main_c03	64
+Higashi	хигаси	speech_list_judge_main_c04	7
+Higashi	хигаси	speech_list_judge_main_c05	2
+Higashi	хигаси	speech_list_judge_main_c10	14
+Higashi	хигаси	speech_list_judge_main_c12	6
+Higashi	хигаси	speech_list_judge_main_c13	11
+Higashi	хигаси	speech_list_judge_tailing	2
+Higashi	хигаши	speech_list_judge_main_c03	9
+Higashi	хигаши	speech_list_judge_main_c04	5
+Higashi	хигаши	speech_list_judge_main_c05	3
+Higashi	хигаши	speech_list_judge_main_c08	9
+Higashi	хигаши	speech_list_judge_main_c10	2
+Higashi	хигаши	speech_list_judge_main_c12	2
+Higashi	хигаши	speech_list_judge_main_c13	1
+Ichinose	итиносе(?![а-яё])	speech_list_judge_main_c13	5
+Ichinose	итиносэ	speech_list_judge_main_c11	6
+Ichinose	итиносэ	speech_list_judge_main_c13	14
+Ichinose	ичиносе(?![а-яё])	speech_list_judge_main_c06	4
+Ichinose	ичиносе(?![а-яё])	speech_list_judge_main_c09	4
+Ichinose	ичиносе(?![а-яё])	speech_list_judge_main_c12	9
+Ichinose	ичиносе(?![а-яё])	speech_list_judge_main_c13	7
+Ichinose	ичиносэ	speech_list_judge_main_c09	2
+Ichinose	ичиносэ	speech_list_judge_main_c11	7
+Ichinose	ичиносэ	speech_list_judge_main_c12	14
+Ichinose	ичиносэ	speech_list_judge_main_c13	23
+Kajihira	каджихир	speech_list_judge_main_c04	3
+Kajihira	каджихир	speech_list_judge_main_c06	10
+Kajihira	каджихир	speech_list_judge_main_c07	38
+Kajihira	каджихир	speech_list_judge_main_c09	6
+Kajihira	каджихир	speech_list_judge_main_c12	2
+Kajihira	кадзихир	speech_list_judge_main_c04	11
+Kajihira	кадзихир	speech_list_judge_main_c06	29
+Kajihira	кадзихир	speech_list_judge_main_c09	4
+Kajihira	кадзихир	speech_list_judge_main_c10	2
+Kajihira	кадзихир	speech_list_judge_main_c11	6
+Kajihira	кадзихир	speech_list_judge_main_c12	16
+Keihin	кейхин	speech_list_judge_main_c01	6
+Keihin	кейхин	speech_list_judge_main_c04	10
+Keihin	кейхин	speech_list_judge_main_c11	2
+Keihin	кэйхин	speech_list_judge_main_c07	4
+Kume	куме(?![а-яё])	speech_list_judge_main_c01	4
+Kume	куме(?![а-яё])	speech_list_judge_main_c02	4
+Kume	куме(?![а-яё])	speech_list_judge_main_c11	14
+Kume	кумэ	speech_list_judge_main_c01	148
+Kume	кумэ	speech_list_judge_main_c02	7
+Kume	кумэ	speech_list_judge_main_c11	5
+Kyorei	кёре	speech_list_judge_main_c02	2
+Kyorei	кёре	speech_list_judge_main_c04	41
+Kyorei	кёре	speech_list_judge_main_c05	2
+Kyorei	кёре	speech_list_judge_main_c06	17
+Kyorei	кёре	speech_list_judge_main_c07	10
+Kyorei	кёре	speech_list_judge_main_c08	2
+Kyorei	кёре	speech_list_judge_main_c09	13
+Kyorei	кёре	speech_list_judge_main_c10	2
+Kyorei	кёрэ	speech_list_judge_main_c01	57
+Kyorei	кёрэ	speech_list_judge_main_c02	4
+Kyorei	кёрэ	speech_list_judge_main_c11	24
+Kyorei	кёрэ	speech_list_judge_main_c12	10
+Matsugane	мацугане	speech_list_judge_main_c01	6
+Matsugane	мацугане	speech_list_judge_main_c03	29
+Matsugane	мацугане	speech_list_judge_main_c04	13
+Matsugane	мацугане	speech_list_judge_main_c08	27
+Matsugane	мацугане	speech_list_judge_main_c10	23
+Matsugane	мацугане	speech_list_judge_main_c11	2
+Matsugane	мацугане	speech_list_judge_main_c12	2
+Matsugane	мацугане	speech_list_judge_main_c13	7
+Matsugane	мацуганэ	speech_list_btl_hact	4
+Matsugane	мацуганэ	speech_list_judge_main_c01	30
+Matsugane	мацуганэ	speech_list_judge_main_c02	2
+Matsugane	мацуганэ	speech_list_judge_main_c04	2
+Matsugane	мацуганэ	speech_list_judge_main_c05	2
+Matsugane	мацуганэ	speech_list_judge_main_c07	2
+Matsugane	мацуганэ	speech_list_judge_main_c08	12
+Matsugane	мацуганэ	speech_list_judge_main_c10	11
+Matsugane	мацуганэ	speech_list_judge_main_c11	5
+Matsugane	мацуганэ	speech_list_judge_main_c12	5
+Matsugane	мацуганэ	speech_list_judge_main_c13	20
+Millennium Tower	башн	speech_list_judge_main_c02	2
+Millennium Tower	башн	speech_list_judge_main_c12	4
+Millennium Tower	миллениум тауэр	speech_list_judge_main_c12	5
+Murase	мурасе(?![а-яё])	speech_list_judge_add	4
+Murase	мурасе(?![а-яё])	speech_list_judge_main_c01	8
+Murase	мурасе(?![а-яё])	speech_list_judge_main_c04	7
+Murase	мурасе(?![а-яё])	speech_list_judge_main_c09	4
+Murase	мурасэ	speech_list_btl_hact	2
+Murase	мурасэ	speech_list_judge_main_c01	74
+Murase	мурасэ	speech_list_judge_main_c06	2
+Murase	мурасэ	speech_list_judge_main_c11	3
+Nakamichi	накамит	speech_list_judge_main_c01	2
+Nakamichi	накамич	speech_list_judge_main_c03	4
+Nakamichi	накамич	speech_list_judge_main_c06	4
+Shichifuku	ситифук	speech_list_judge_main_c02	2
+Shichifuku	ситифук	speech_list_judge_main_c07	2
+Shichifuku	шичифук	speech_list_judge_main_c08	2
+Shichifuku	шичифук	speech_list_judge_main_c09	2
+Shichifuku	шичифук	speech_list_judge_main_c10	2
+Shinpei	симпэ	speech_list_judge_main_c01	2
+Shinpei	симпэ	speech_list_judge_main_c12	2
+Shinpei	симпэ	speech_list_judge_main_c13	2
+Shinpei	синпе	speech_list_judge_main_c05	3
+Shinpei	синпе	speech_list_judge_main_c06	2
+Shinpei	синпе	speech_list_judge_main_c09	6
+Shinpei	синпе	speech_list_judge_main_c10	2
+Shinpei	синпе	speech_list_judge_main_c13	2
+Shinpei	синпэ	speech_list_judge_main_c11	2
+Shinpei	синпэ	speech_list_judge_main_c12	2
+Shinpei	шинпе	speech_list_judge_main_c05	10
+Shinpei	шинпе	speech_list_judge_main_c09	3
+Shinpei	шинпе	speech_list_judge_main_c12	2
+Shinpei	шинпэ	speech_list_judge_main_c12	4
+Shono	сёно	speech_list_btl_hact	2
+Shono	сёно	speech_list_judge_main_c11	33
+Shono	сёно	speech_list_judge_main_c12	19
+Shono	сёно	speech_list_judge_main_c13	42
+Shono	шоно	speech_list_btl_hact	2
+Shono	шоно	speech_list_judge_add	2
+Shono	шоно	speech_list_judge_main_c05	58
+Shono	шоно	speech_list_judge_main_c06	39
+Shono	шоно	speech_list_judge_main_c07	36
+Shono	шоно	speech_list_judge_main_c09	103
+Shono	шоно	speech_list_judge_main_c10	2
+Shono	шоно	speech_list_judge_main_c11	5
+Shono	шоно	speech_list_judge_main_c12	20
+Shono	шёно	speech_list_judge_main_c07	12
+Shono	шёно	speech_list_judge_main_c09	36
+Tak (обращение)	, так	speech_list_btl_hact	2
+Tak (обращение)	, так	speech_list_judge_main_c01	28
+Tak (обращение)	, так	speech_list_judge_main_c02	6
+Tak (обращение)	, так	speech_list_judge_main_c03	5
+Tak (обращение)	, так	speech_list_judge_main_c04	3
+Tak (обращение)	, так	speech_list_judge_main_c06	7
+Tak (обращение)	, так	speech_list_judge_main_c07	8
+Tak (обращение)	, так	speech_list_judge_main_c08	19
+Tak (обращение)	, так	speech_list_judge_main_c09	2
+Tak (обращение)	, так	speech_list_judge_main_c10	26
+Tak (обращение)	, так	speech_list_judge_main_c11	2
+Tak (обращение)	, так	speech_list_judge_main_c12	3
+Tak (обращение)	, так	speech_list_judge_main_c13	7
+Tak (обращение)	так!	speech_list_btl_hact	4
+Tak (обращение)	так!	speech_list_judge_main_c01	6
+Tak (обращение)	так!	speech_list_judge_main_c06	2
+Tak (обращение)	так!	speech_list_judge_main_c08	3
+Tak (обращение)	так!	speech_list_judge_main_c10	4
+Tak (обращение)	так!	speech_list_judge_main_c11	2
+Tak (обращение)	так,	speech_list_judge_main_c01	2
+Tak (обращение)	так,	speech_list_judge_main_c02	1
+Tak (обращение)	так,	speech_list_judge_main_c03	2
+Tak (обращение)	так,	speech_list_judge_main_c04	1
+Tak (обращение)	так,	speech_list_judge_main_c06	2
+Tak (обращение)	так,	speech_list_judge_main_c07	1
+Tak (обращение)	так,	speech_list_judge_main_c08	2
+Tak (обращение)	так,	speech_list_judge_main_c10	2
+Tak (обращение)	так,	speech_list_judge_main_c11	1
+Tak (обращение)	так.	speech_list_judge_main_c01	13
+Tak (обращение)	так.	speech_list_judge_main_c02	4
+Tak (обращение)	так.	speech_list_judge_main_c03	5
+Tak (обращение)	так.	speech_list_judge_main_c04	1
+Tak (обращение)	так.	speech_list_judge_main_c06	5
+Tak (обращение)	так.	speech_list_judge_main_c07	7
+Tak (обращение)	так.	speech_list_judge_main_c08	16
+Tak (обращение)	так.	speech_list_judge_main_c09	1
+Tak (обращение)	так.	speech_list_judge_main_c10	18
+Tak (обращение)	так.	speech_list_judge_main_c11	3
+Tak (обращение)	так.	speech_list_judge_main_c13	4
+Tak (обращение)	так?	speech_list_judge_main_c01	11
+Tak (обращение)	так?	speech_list_judge_main_c02	1
+Tak (обращение)	так?	speech_list_judge_main_c03	1
+Tak (обращение)	так?	speech_list_judge_main_c04	2
+Tak (обращение)	так?	speech_list_judge_main_c06	3
+Tak (обращение)	так?	speech_list_judge_main_c07	3
+Tak (обращение)	так?	speech_list_judge_main_c08	3
+Tak (обращение)	так?	speech_list_judge_main_c09	1
+Tak (обращение)	так?	speech_list_judge_main_c10	3
+Tak (обращение)	так?	speech_list_judge_main_c11	1
+Tak (обращение)	так?	speech_list_judge_main_c12	3
+Tak (обращение)	так?	speech_list_judge_main_c13	6
+Tashiro	тасир	speech_list_judge_main_c08	15
+Tashiro	ташир	speech_list_judge_main_c08	14
+Tenkaichi	тенкаичи	speech_list_judge_main_c01	4
+Tenkaichi	тенкаичи	speech_list_judge_main_c02	6
+Tenkaichi	тенкайчи	speech_list_judge_main_c08	2
+Tenkaichi	тэнкаити	speech_list_judge_main_c10	2
+Terasawa	терасав	speech_list_judge_main_c01	2
+Terasawa	терасав	speech_list_judge_main_c05	30
+Terasawa	терасав	speech_list_judge_main_c07	2
+Terasawa	терасав	speech_list_judge_main_c09	8
+Terasawa	терасав	speech_list_judge_main_c12	5
+Terasawa	терасав	speech_list_judge_main_c13	5
+Terasawa	тэрасав	speech_list_judge_main_c07	2
+Terasawa	тэрасав	speech_list_judge_main_c09	5
+Terasawa	тэрасав	speech_list_judge_main_c11	2
+Terasawa	тэрасав	speech_list_judge_main_c12	3
+Terasawa	тэрасав	speech_list_judge_main_c13	4
+Yusuke	юсуке	speech_list_judge_main_c05	1
+Yusuke	юсуке	speech_list_judge_main_c07	2
+Yusuke	юсуке	speech_list_judge_main_c09	2

@@ -1,0 +1,351 @@
+## speech_list_judge_main_c12
+1 r394#4
+ E: No, no, no, no, it's all right. It's only...\nEveryone who interviews me always asks the same thing.
+ R: нет, нет, нет, нет, всё в порядке. просто...\nвсе, кто берут у меня интервью, спрашивают одно и то же.
+2 r394#6
+ E: No, it's fine. Everyone who interviews me\nalways asks the same questions, is all.
+ R: нет, всё хорошо. просто все, кто берут у меня интервью,\nвсегда задают одни и те же вопросы.
+3 r395
+ E4: I'm just going to tell you\nthe same thing I tell everyone else.
+ E6: I'd just tell you the same thing\nI tell everyone else.
+ R: я просто скажу тебе то же самое,\nчто говорю всем остальным.
+4 r396
+ E: Oh... But...
+ R: о... но...
+5 r397#4
+ E: It comes with the job, yes... But I'm sick\nof parroting the same thing over and over again.
+ R: это издержки профессии, да... но меня тошнит\nот того, что я повторяю одно и то же снова и снова.
+6 r397#6
+ E: It comes with the job, yes... but I'm sick of\nparroting the same thing over and over again.
+ R: это издержки профессии, да... но меня тошнит от\nтого, что я повторяю одно и то же снова и снова.
+7 r398#4 [кальк]
+ E: Kido's losing interest.\nWhat are you gonna do?
+ R: кидо теряет интерес.\nчто ты собираешься делать?
+8 r398#6
+ E: Kido's losing interest...\nSaori-san, what next?
+ R: кидо теряет интерес...\nсаори-сан, что дальше?
+9 r399#4 [кальк]
+ E: What do you mean, "what are you gonna do"?\nMy heart's racing over here...
+ R: что значит "что ты собираешься делать"?\nу меня тут сердце колотится...
+10 r399#6
+ E: ...!? My heart's racing over here...
+ R: ...!? у меня тут сердце колотится...
+11 r400#4
+ E: Your heart, you say?\nLet me see...
+ R: твоё сердце, говоришь?\nдай-ка посмотрю...
+12 r400#6
+ E: Hm? Your heart?\nWell then...
+ R: хм? твоё сердце?\nну тогда...
+13 r401
+ E: Ah!
+ R: а!
+14 r402#4
+ E: Heh, your heartbeat\nseems normal to me.
+ R: хех, твой пульс\nмне кажется нормальным.
+15 r402#6
+ E: You're fine. Perfectly normal heartbeat.\nHeh heh heh...
+ R: ты в порядке. совершенно нормальный пульс.\nхе-хе-хе...
+16 r403#4
+ E: Ugh, he's even more disgusting\nthan I thought. You okay, Saori-san?
+ R: фу, он ещё более отвратительный,\nчем я думал. ты в порядке, саори-сан?
+17 r403#6
+ E: Ugh, Kido's even more disgusting than I thought.\nHang in there, Saori-san.
+ R: фу, кидо ещё более отвратительный, чем я думал.\nдержись там, саори-сан.
+18 r404#4
+ E: A little surprised, but yes,\nI'm okay. Thank you.
+ R: немного удивлена, но да,\nя в порядке. спасибо.
+19 r404#6
+ E: I suppose I was just a little flustered.\nThank you for your concern.
+ R: полагаю, я просто немного растерялась.\nспасибо за беспокойство.
+20 r405#4
+ E: Oh, there's no need\nto thank me. Hahaha...
+ R: о, не стоит\nменя благодарить. ха-ха-ха...
+21 r405#6
+ E: No need to thank me.\nMy pleasure. Hahaha...
+ R: не стоит меня благодарить.\nвсегда пожалуйста. ха-ха-ха...
+22 r406#4
+ E: Oh god, sorry about all this, Saori-san.\nYou're doing great, though. Keep going.
+ R: о боже, прости за всё это, саори-сан.\nно ты отлично справляешься. продолжай.
+23 r406#6
+ E: Sorry about all this... but you're doing great,\nSaori-san. Don't let up.
+ R: прости за всё это... но ты отлично справляешься,\nсаори-сан. не сдавайся.
+24 r407#4
+ E: You knowww... why don't you interview <font_kind=yakuza_italic>me</font_kind> instead?
+ R: знаешь... почему бы тебе не взять \n интервью у меня?
+25 r407#6
+ E: You knowww... why don't you\ninterview <font_kind=yakuza_italic>me</font_kind> instead?
+ R: знаешь... почему бы тебе не\nвзять интервью у меня?
+26 r408#4
+ E: Hold on. Something feels...\noff about all this.
+ R: погоди. что-то во всём этом...\nне так.
+27 r408#6
+ E: Hold on. Something about this\nfeels... strange.
+ R: погоди. что-то во всём этом\nкажется... странным.
+28 r409
+ E: Huh?
+ R: а?
+29 r410
+ E: Shoot, did you come on too strong?
+ R: чёрт, ты не перегнула палку?
+30 r411#4
+ E: Are you sure you're a journalist?
+ R: ты уверена, что ты журналист?
+31 r411#6
+ E: Are you really a journalist?
+ R: ты правда журналист?
+32 r412
+ E: Of course!
+ R: конечно!
+33 r413#4
+ E: In that case, wouldn't it be strange\nfor me to be interviewing you?
+ R: в таком случае, разве не было бы странно,\nесли бы я брал у тебя интервью?
+34 r413#6
+ E: But then why would I interview you...?\nI'm not sure I'm following.
+ R: но тогда зачем мне брать у тебя интервью...?\nя не совсем понимаю.
+35 r414#4
+ E: Oh, um... I don't hold my liquor\nvery well. I guess I'm drunk...
+ R: о, эм... я не очень хорошо переношу алкоголь.\nнаверное, я пьяна...
+36 r414#6
+ E: Oh, um... I don't hold my liquor very well.\nI guess I'm a little tipsy...
+ R: о, эм... я не очень хорошо переношу алкоголь.\nнаверное, я немного пьяна...
+37 r415
+ E4: Already?\nWell that just won't do.
+ E6: Already?\nWell, that just won't do.
+ R: уже?\nну, так не пойдёт.
+38 r416
+ E: Ah!
+ R: а!
+39 r417
+ E: Aren't you hot in this? Why don't you\nlet those beauties breathe a little?
+ R: тебе не жарко в этом? почему бы тебе не\nдать этим красоткам немного подышать?
+40 r418
+ E: I can do it myself!
+ R: я сама могу это сделать!
+41 r419#4
+ E: Yes, of course.\nGood point. Hehehe...
+ R: да, конечно.\nхорошая мысль. хе-хе-хе...
+42 r419#6
+ E: Ah, yes.\nGood point. Hehehe...
+ R: ах, да.\nхорошая мысль. хе-хе-хе...
+43 r420#4
+ E: Now then... where were we?
+ R: итак... на чём мы остановились?
+44 r420#6
+ E: Now then... shall we continue?\nWhere were we?
+ R: итак... продолжим?\nна чём мы остановились?
+45 r421#4
+ E: You should get this over\nwith as quick as possible.
+ R: тебе стоит покончить с этим\nкак можно быстрее.
+46 r421#6
+ E: We better wrap this up quick.\nGet what we came for.
+ R: нам лучше поскорее всё закончить.\nполучить то, за чем пришли.
+47 r422#4
+ E: Make your move, Saori-san.
+ R: действуй, саори-сан.
+48 r422#6
+ E: Saori-san, time to make your move.
+ R: саори-сан, пора действовать.
+49 r423
+ E: Hmmm. In that case...
+ R: хммм. в таком случае...
+50 r424
+ E: Oh... Ohhh!
+ R: о... оххх!
+51 r425#4
+ E: Uh... I think you're taking\nthis a little too far, Saori-san.
+ R: эм... думаю, ты заходишь\nслишком далеко, саори-сан.
+52 r425#6
+ E: That was... a lot. Saori-san,\nare you sure about this?
+ R: это было... слишком. саори-сан,\nты уверена, что хочешь этого?
+53 r426#4
+ E: I thought men liked this kind of thing.
+ R: я думала, мужчинам такое нравится.
+54 r426#6
+ E: I thought men liked\nthis kind of thing.
+ R: я думала, мужчинам\nтакое нравится.
+55 r427#4
+ E: Oh, yes! I love it! I love it!
+ R: о да! мне нравится! мне нравится!
+56 r427#6
+ E: Oh, yes! I love it!\nI love it!
+ R: о да! мне нравится!\nмне нравится!
+57 r428#4
+ E: Why don't you come over\nhere and find out?
+ R: почему бы тебе не подойти\nсюда и не узнать?
+58 r428#6
+ E: Come a little closer...\nand find out?
+ R: подойди немного ближе...\nи узнаешь?
+59 r429
+ E: Hmmmm?
+ R: хмммм?
+60 r430#4
+ E: You're so adorable, Kido-san.
+ R: ты такой очаровательный, кидо-сан.
+61 r430#6
+ E: Kido-san, you're just the cutest...
+ R: кидо-сан, ты просто прелесть...
+62 r431#4
+ E: I could just eat you up. ♪
+ R: я бы тебя съела. ♪
+63 r431#6
+ E: You're adorable. ♪
+ R: ты очаровательный. ♪
+64 r432#6
+ E: Ah, ahhh!
+ R: ах, аххх!
+65 r433
+ E: You can be as loud as you want.
+ R: можешь кричать так громко, как хочешь.
+66 r434
+ E: Awooo!
+ R: аууу!
+67 r435#4
+ E: Uhhh... Well, whatever floats\nhis boat, I guess...
+ R: эээ... ну, что бы его\nни заводило, наверное...
+68 r435#6
+ E: The hell was that...?\nWell, if it works for him...
+ R: что это за хрень была...?\nну, если ему так нравится...
+69 r436#4
+ E: Huh? Wait, Saori-san...\nAre you... really gonna keep going?
+ R: а? погоди, саори-сан...\nты... правда собираешься продолжать?
+70 r436#6
+ E: Huh? Uh, hello?\nSaori-san, are you still going?
+ R: а? эм, алло?\nсаори-сан, ты всё ещё там?
+71 r437#4
+ E: Oh, it's getting so steamy in here.\nDon't you think?
+ R: о, здесь становится так жарко.\nтебе не кажется?
+72 r437#6
+ E: It's so hot in here. Don't you think\nit's getting steamy?
+ R: здесь так жарко. тебе не кажется,\nчто становится жарко?
+73 r438
+ E: Yes, yes, I'm burning up!\nI totally agree with you!
+ R: да, да, я весь горю!\nполностью с тобой согласен!
+74 r439
+ E: Ahhh... That's better. ♪
+ R: аххх... так-то лучше. ♪
+75 r440#4
+ E: Saori-san, it, uh...\nkinda seems like you're enjoying this.
+ R: саори-сан, эээ...\nкажется, тебе это нравится.
+76 r440#6
+ E: Uh... I'm not sure, Saori-san,\nbut are you enjoying this...?
+ R: эм... я не уверен, саори-сан,\nно тебе точно это нравится...?
+77 r442
+ E: Ugh, he's the worst.
+ R: фу, он худший.
+78 r443#4
+ E: How's this?
+ R: как тебе такое?
+79 r443#6
+ E: Will that work?
+ R: так пойдёт?
+80 r444#4
+ E: Just wonderful. I think that's\nenough photos for now.
+ R: просто замечательно. думаю,\nфотографий пока достаточно.
+81 r444#6
+ E: Yes, just wonderful!\nNow, I think I've got my shots.
+ R: да, просто замечательно!\nтак, думаю, я сделал достаточно снимков.
+82 r445#4
+ E: All right, Saori-san.\nYou're good. Wrap it up.
+ R: ладно, саори-сан.\nты молодец. заканчивай.
+83 r445#6
+ E: All right, you're good.\nSaori-san, you can wrap this up.
+ R: ладно, ты молодец.\nсаори-сан, можешь заканчивать.
+84 r446
+ E: How did they turn out?
+ R: как они получились?
+85 r447#4
+ E: Oh, do you want to—
+ R: о, ты хочешь...
+86 r447#6
+ E: Oh, do you want to— Ah!
+ R: о, ты хочешь... а!
+87 r448#4
+ E: You're right in the frame... This is\na perfect backup. Stay strong, Saori-san!
+ R: ты прямо в кадре... это\nидеальная подстраховка. держись, саори-сан!
+88 r448#6
+ E: You're right in the frame... This is all we need.\nStay strong, Saori-san!
+ R: ты прямо в кадре... это всё, что нам нужно.\nдержись, саори-сан!
+89 r449
+ E: <color=ｍonologue>(Easy for him to say!\nThis is so gross! Ugh!)</color>
+ R: <color=ｍonologue>(ему легко говорить!\nэто так мерзко! фу!)</color>
+90 r450#4
+ E: You've made me a\nvery happy man today.
+ R: ты сделал меня\nочень счастливым сегодня.
+91 r450#6
+ E: You've made me a very\nhappy man today.
+ R: ты сделал меня очень\nсчастливым сегодня.
+92 r451#4
+ E: Why don't we have some real fun now that\nthe interview's out of the way, my little minx?
+ R: почему бы нам не повеселиться по-настоящему теперь, когда\nинтервью закончено, моя маленькая лисичка?
+93 r451#6
+ E: With the interview over, why don't we\nhave some real fun, my little minx?
+ R: теперь, когда интервью закончено, почему бы нам не\nповеселиться по-настоящему, моя маленькая лисичка?
+94 r452#4
+ E: Well, um...
+ R: ну, эм...
+95 r452#6
+ E: W-Well, maybe, but...
+ R: н-ну, может быть, но...
+96 r453#4
+ E: How about dinner tonight?
+ R: как насчёт ужина сегодня вечером?
+97 r453#6
+ E: In that case...\nHow about dinner tonight?
+ R: в таком случае...\nкак насчёт ужина сегодня вечером?
+98 r454#4
+ E: That's perfect.\nDraw him out.
+ R: отлично.\nвытащи его.
+99 r454#6
+ E: Get him to come to Kamurocho.
+ R: пусть он приедет в камурочо.
+100 r455
+ E: Okay.\nLet's do it in Kamurocho.
+ R: хорошо.\nдавай сделаем это в камурочо.
+101 r456#4
+ E: Kamurocho? Uhm, how about somewhere else?\nI'd rather stay close by.
+ R: камурочо? эм, как насчёт другого места?\nя бы предпочла остаться поблизости.
+102 r456#6
+ E: Kamurocho? Er, I'd rather stay close...\nHow about somewhere else?
+ R: камурочо? эээ, я бы предпочёл остаться поблизости...\nкак насчёт другого места?
+103 r457#4
+ E: Oh... I think I can convince you.
+ R: о... думаю, я смогу тебя убедить.
+104 r457#6
+ E: Oh... I think I can convince you, Kido-san.
+ R: о... думаю, я смогу тебя убедить, \n кидо-сан.
+105 r458
+ E: Hm? How so?
+ R: хм? как?
+106 r459#4
+ E: You'll see.
+ R: увидишь.
+107 r459#6
+ E: You'll see tonight.
+ R: увидишь сегодня вечером.
+108 r460
+ E: You've made me a very\nhappy man today.
+ R: ты сделал меня очень\nсчастливым сегодня.
+109 r461#4
+ E: Why don't we have some real fun now that\nthe interview's out of the way, my little minx?
+ R: почему бы нам не повеселиться по-настоящему теперь, когда\nинтервью закончено, моя маленькая лисичка?
+110 r461#6
+ E: With the interview over, why don't we\nhave some real fun, my little minx?
+ R: теперь, когда интервью закончено, почему бы нам не\nповеселиться по-настоящему, моя маленькая лисичка?
+111 r462#4
+ E: Is it just me or did Saori-san start getting\nweirdly into that whole thing at some point?
+ R: мне одному кажется, или саори-сан в какой-то момент начало\nстранно это всё нравиться?
+112 r462#6
+ E: ...Wow, Saori-san. Is it just me,\nor was she gettin' weirdly into it?
+ R: ...ого, саори-сан. мне одному кажется,\nили ей начало странно это всё нравиться?
+113 r463#4
+ E: Yeah, she was, uh...\nkinda scaring me towards the end.
+ R: да, она...\nнемного пугала меня под конец.
+114 r463#6
+ E: Yeah... She had me scared\nthere toward the end.
+ R: да... она меня напугала\nтам под конец.
+115 r464#4 [кальк]
+ E: Anyway. You think Kido's\nactually gonna show?
+ R: в любом случае. как думаешь, кидо\nдействительно придёт?
+116 r464#6 [кальк]
+ E: Anyway. You think Kido's actually\ngonna come?
+ R: в любом случае. как думаешь, кидо действительно\nпридёт?

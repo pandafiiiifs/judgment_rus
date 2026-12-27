@@ -1,0 +1,162 @@
+## speech_list_judge_main_c02
+1 r91#6 [калька; калька]
+ -1 Hm? | хм?
+ E: Just so you know,\nI found some work for you.
+ O: просто, чтобы ты знал,\nя нашла для тебя работу.
+ N: кстати,\nя нашла для тебя работу.
+ W: «just so you know» → не «просто, чтобы ты знал»
+ +1 Great. What's the job? | отлично. что за работа?
+2 r93#6 [калька; калька]
+ -1 Great. What's the job? | отлично. что за работа?
+ E: Well... This is what I have\nright now.
+ O: ну... это всё, что у меня есть\nна данный момент.
+ N: ну... вот что у меня есть\nпока что.
+ W: «right now» → не «на данный момент»
+ +1 I'll arrange for the client\nto meet you at your office. | я договорюсь, чтобы клиент\nвстретился с тобой в твоём офисе.
+3 r95#4 [калька; калька]
+ -1 I'll send the details to your office.\nPut them up on your board or something. | я пришлю подробности в твой офис.\nповесь их на свою доску или типа того.
+ E: Sounds good.\nThanks, Saori-san.
+ O: звучит неплохо.\nспасибо, саори-сан.
+ N: отлично.\nспасибо, саори-сан.
+ W: «sounds good» → не «звучит неплохо»
+ +1 Yagami. You still sniffing\naround that Kume case? | ягами. ты всё ещё копаешься\nв том деле кумэ?
+4 r95#6 [калька; калька]
+ -1 I'll arrange for the client\nto meet you at your office. | я договорюсь, чтобы клиент\nвстретился с тобой в твоём офисе.
+ E: Sounds good.\nI appreciate it, Saori-san.
+ O: звучит неплохо.\nя ценю это, саори-сан.
+ N: отлично.\nбольшое спасибо, саори-сан.
+ W: «I appreciate it» → не «я ценю это»
+ +1 So. You still sniffing around that case?\nEven after the acquittal? | ну что. ты всё ещё копаешься в том деле?\nдаже после оправдательного приговора?
+5 r96#6 [калька; калька]
+ -1 Sounds good.\nI appreciate it, Saori-san. | отлично.\nбольшое спасибо, саори-сан.
+ E: So. You still sniffing around that case?\nEven after the acquittal?
+ O: итак. ты всё ещё копаешься в том деле?\nдаже после оправдательного приговора?
+ N: ну что. ты всё ещё копаешься в том деле?\nдаже после оправдательного приговора?
+ W: «so.» → не «итак.»
+ +1 <color=ｍonologue>(Oh yeah. Never told Genda-sensei\nI'm still looking for the Mole.)</color> | <color=ｍonologue>(о, да. я так и не сказал гэнде-сенсею,\nчто всё ещё ищу крота.)</color>
+6 r100#4 [калька; калька]
+ -1 Not a "problem" per se, but the case is closed.\nI can't keep paying you to investigate. | не то чтобы "нельзя", но дело закрыто.\nя не могу продолжать платить тебе за расследование.
+ E: Fine by me.\nIt's a personal matter now.
+ O: меня устраивает.\nтеперь это личное дело.
+ N: меня устраивает.\nтеперь это моё личное дело.
+ W: «a personal matter» — «личное дело» без «моё» читается как документ
+ +1 Even so. You're convinced Hamura's\ncovering for the killer, right? | и всё же. ты ведь уверен, что хамура\nприкрывает убийцу, верно?
+7 r100#6 [калька; калька]
+ -1 Not a "problem" per se, but the case is closed.\nI can't keep paying you to investigate. | не то чтобы "нельзя", но дело закрыто.\nя не могу продолжать платить тебе за расследование.
+ E: Fine by me.\nIt's a personal matter now.
+ O: меня устраивает.\nтеперь это личное дело.
+ N: меня устраивает.\nтеперь это моё личное дело.
+ W: «a personal matter» — «личное дело» без «моё» читается как документ
+ +1 Even so. You're convinced Hamura's covering\nfor the killer, right? | и всё же. ты ведь уверен, что хамура прикрывает\nубийцу, верно?
+8 r101#4 [калька; калька]
+ -1 Fine by me.\nIt's a personal matter now. | меня устраивает.\nтеперь это моё личное дело.
+ E: Even so. You're convinced Hamura's\ncovering for the killer, right?
+ O: тем не менее. ты ведь уверен, что хамура\nприкрывает убийцу, верно?
+ N: и всё же. ты ведь уверен, что хамура\nприкрывает убийцу, верно?
+ W: «even so» → не «тем не менее.» отдельной фразой
+ +1 You know he'll be none too happy\nif he finds out you're still on the case. | ты же понимаешь, что он будет не слишком рад,\nесли узнает, что ты всё ещё занимаешься этим делом.
+9 r101#6 [калька; калька]
+ -1 Fine by me.\nIt's a personal matter now. | меня устраивает.\nтеперь это моё личное дело.
+ E: Even so. You're convinced Hamura's covering\nfor the killer, right?
+ O: тем не менее. ты ведь уверен, что хамура прикрывает\nубийцу, верно?
+ N: и всё же. ты ведь уверен, что хамура прикрывает\nубийцу, верно?
+ W: то же, вариант #6
+ +1 If he finds out you're still on the trail...\nHamura's not going to be happy. | если он узнает, что ты всё ещё идёшь по следу...\nхамура не обрадуется.
+10 r105#6 [калька; калька]
+ -1 Speaking of, have you seen him\nsince the trial? | кстати, ты видел его\nпосле суда?
+ E: No, but he and Shintani keep in touch.\nSounds like they're pretty good drinking buddies.
+ O: нет, но они с синтани поддерживают связь.\nпохоже, они стали довольно хорошими собутыльниками.
+ N: нет, но они с синтани поддерживают связь.\nпохоже, они теперь частенько выпивают вместе.
+ W: «pretty good drinking buddies» → не «довольно хорошими собутыльниками»
+ +1 ...Huh. | ...хм.
+11 r108#4 [калька; калька]
+ -1 Come on in, Hattori-san.\nIt's small, but it's home. | заходите, хаттори-сан.\nтут тесно, но уютно.
+ E: Oh, I know all about this place.
+ O: о, я всё знаю об этом \n месте.
+ N: о, я прекрасно знаю\nэто место.
+ W: «I know all about this place» → не «я всё знаю об этом месте»
+ +1 Right, Yagami-san? | верно, ягами-сан?
+12 r110#4 [смысл; смысл]
+ -1 Right, Yagami-san? | верно, ягами-сан?
+ E: Oh, sorry. I forgot.\nShintani had an interview today.
+ O: ой, извини. я забыла.\nу синтани сегодня было собеседование.
+ N: ой, извини. я забыла.\nу синтани сегодня интервью.
+ W: «interview» — интервью журналисту, а не «собеседование»
+ +1 <color=ｍonologue>(Shintani and Hattori.\nTwo of my favorite people in the world.)</color> | <color=ｍonologue>(синтани и хаттори.\nдва моих самых любимых человека в мире.)</color>
+13 r110#6 [смысл; смысл]
+ -1 Right, Yagami-san? | верно, ягами-сан?
+ E: Oh, sorry.\nI forgot Shintani had an interview today.
+ O: ой, извини.\nя забыла, что у синтани сегодня было собеседование.
+ N: ой, извини.\nя забыла, что у синтани сегодня интервью.
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(Shintani and Hattori.\nTwo of my favorite people in the world.)</color> | <color=ｍonologue>(синтани и хаттори.\nдва моих самых любимых человека в мире.)</color>
+14 r112#6 [калька; калька]
+ -1 <color=ｍonologue>(Shintani and Hattori.\nTwo of my favorite people in the world.)</color> | <color=ｍonologue>(синтани и хаттори.\nдва моих самых любимых человека в мире.)</color>
+ E: How about... we just pretend\nYagami isn't here?
+ O: как насчёт... просто притвориться,\nчто ягами здесь нет?
+ N: давай... просто сделаем вид,\nчто ягами здесь нет?
+ W: «how about we just pretend» → не «как насчёт... просто притвориться»
+ +1 I wouldn't want your readers thinking\nhe was the one behind our acquittal. | не хочется, чтобы твои читатели подумали,\nбудто он стоял за нашим оправданием.
+15 r114#4 [калька; калька]
+ -1 Wouldn't want your readers thinking he had\na hand in getting Hamura's acquittal. | не хочется, чтобы твои читатели подумали,\nбудто он приложил руку к оправданию хамуры.
+ E: Oh don't worry about that, Shintani-sensei.\nThat courtroom was yours, and yours alone.
+ O: о, не беспокойтесь об этом, синтани-сэнсэй.\nэтот зал суда был вашим, и только вашим.
+ N: о, не беспокойтесь об этом, синтани-сэнсэй.\nв том зале суда блистали вы, и только вы.
+ W: «that courtroom was yours» → не «этот зал суда был вашим»
+ +1 I should go.\nLooks like I'm the third wheel here. | мне пора.\nпохоже, я здесь третий лишний.
+16 r114#6 [калька; калька]
+ -1 I wouldn't want your readers thinking\nhe was the one behind our acquittal. | не хочется, чтобы твои читатели подумали,\nбудто он стоял за нашим оправданием.
+ E: Oh don't worry about that, Shintani-sensei.\nThat courtroom was yours, and yours alone.
+ O: о, не беспокойтесь об этом, синтани-сэнсэй.\nэтот зал суда был вашим, и только вашим.
+ N: о, не беспокойтесь об этом, синтани-сэнсэй.\nв том зале суда блистали вы, и только вы.
+ W: «that courtroom was yours» → не «этот зал суда был вашим»
+ +1 ...I should go.\nLooks like I'd just be in the way. | ...мне пора.\nпохоже, я буду только мешать.
+17 r116#6 [калька; калька]
+ -1 ...I should go.\nLooks like I'd just be in the way. | ...мне пора.\nпохоже, я буду только мешать.
+ E: After all you did for the case, Yagami-san,\nyou can at least stick around for a photo.
+ O: после всего, что вы сделали для этого дела, ягами-сан,\nвы хотя бы можете остаться для фото.
+ N: после всего, что вы сделали для этого дела, ягами-сан,\nостаньтесь хотя бы для фото.
+ W: «you can at least stick around» → не «вы хотя бы можете остаться»
+ +1 How about a shot of you\nand Shintani-sensei? | как насчёт фото вас\nи синтани-сэнсэя?
+18 r119#4 [калька; калька]
+ -1 Tea, sir? | чаю, сэр?
+ E: What a treat. That would be great,\nShirosaki-sensei.
+ O: какое удовольствие. это было бы здорово,\nсиросаки-сэнсэй.
+ N: как приятно. с удовольствием,\nсиросаки-сэнсэй.
+ W: «what a treat» → не «какое удовольствие... это было бы здорово»
+ +1 (What was <font_kind=yakuza_italic>he</font_kind> doing there...?) | (что он там делал...?)
+19 r119#6 [калька; калька]
+ -1 Have some tea. | выпейте чаю.
+ E: What a treat...\nMuch appreciated, Shirosaki-sensei.
+ O: какое удовольствие...\nбуду очень признателен, сиросаки-сэнсэй.
+ N: как приятно...\nбольшое спасибо, сиросаки-сэнсэй.
+ W: то же, вариант #6
+ +1 (What was <font_kind=yakuza_italic>he</font_kind> doing there...?) | (что он там делал...?)
+20 r121#4 [калька; калька]
+ -1 (What was <font_kind=yakuza_italic>he</font_kind> doing there...?) | (что он там делал...?)
+ E: (Anyway, I need to meet with that client.\nBack to the ol' office...)
+ O: (в любом случае, мне нужно встретиться с клиентом.\nназад в старый офис...)
+ N: (так или иначе, мне нужно встретиться с клиентом.\nпора возвращаться в офис...)
+ W: «anyway» → не «в любом случае»; «the ol' office» → не «старый офис»
+ +1 (Still haven't heard back from Kaito-san.\nGuess I'll see if there's anything going on outside.) | (всё ещё нет ответа от кайто-сана.\nпойду посмотрю, что происходит снаружи.)
+21 r121#6 [калька; калька]
+ -1 (What was <font_kind=yakuza_italic>he</font_kind> doing there...?) | (что он там делал...?)
+ E: (Anyway, I need to meet with that client.\nBack to the ol' office...)
+ O: (в любом случае, мне нужно встретиться с клиентом.\nназад в старый офис...)
+ N: (так или иначе, мне нужно встретиться с клиентом.\nпора возвращаться в офис...)
+ W: «anyway» → не «в любом случае»; «the ol' office» → не «старый офис»
+ +1 (Still haven't heard back from Kaito-san.\nGuess I'll see if there's anything going on outside.) | (всё ещё нет ответа от кайто-сана.\nпойду посмотрю, что происходит снаружи.)
+22 r132#4 [калька; калька]
+ -1 Heh. We're meeting at that indoor fishing pond.\nKoi Bride or some shit. You heard of it?  | хех. мы встречаемся у того крытого пруда для рыбалки.\n"невеста кои" или какая-то хрень. слышал о таком?
+ E: Indoor fishing pond?\nCan't say I have.
+ O: крытый пруд для рыбалки?\nне могу сказать, что слышал.
+ N: крытый пруд для рыбалки?\nвпервые слышу.
+ W: «can't say I have» → не «не могу сказать, что слышал»
+ +1 Neither had I.\n'til about 10 minutes ago. | я тоже не слышал,\nещё минут десять назад.
+23 r132#6 [калька; калька]
+ -1 Heh. We're meeting at the indoor fishing pond.\nKoi Bride or some shit. You heard of it?  | хех. мы встречаемся у того крытого пруда для рыбалки.\n"невеста кои" или какая-то хрень. слышал о таком?
+ E: It's an indoor pond?\nCan't say I have.
+ O: это крытый пруд?\nне могу сказать, что слышал.
+ N: это крытый пруд?\nвпервые слышу.
+ W: то же, вариант #6
+ +1 Neither had I,\n'til about ten minutes ago. | я тоже не слышал,\nещё минут десять назад.

@@ -1,0 +1,348 @@
+## speech_list_judge_main_c03
+1 r80#6
+ E: <color=ｍonologue>(Wouldn't have much to report if I went back to the office now.)</color>
+ R: <color=ｍonologue>(с пустыми руками в офис возвращаться \n не хочется.)</color>
+2 r81#4
+ E: I said stay out, asshole!
+ R: я сказал, убирайся, придурок!
+3 r81#6
+ E: I said, stay out!
+ R: я сказал, убирайся!
+4 r82#4
+ E: Higashi-san!\nThis guy's crazy!
+ R: хигаси-сан!\nэтот парень сумасшедший!
+5 r82#6
+ E: H-Higashi-san!\nThis guy's outta his fucking mind!
+ R: х-хигаси-сан!\nэтот парень совсем спятил!
+6 r83#4
+ E: Yagami!\nYou followed me, asshole!?
+ R: ягами!\nты следил за мной, гад!?
+7 r83#6
+ E: Yagami!?\nYou followed me here, asshole!?
+ R: ягами!?\nты следил за мной, придурок!?
+8 r84#4
+ E: Wait.\nWhat the hell're you wearing?
+ R: постой.\nчто за хрень на тебе надета?
+9 r84#6
+ E: Wait.\nWhat the hell are you wearing?
+ R: постой.\nчто за чертовщину ты на себя напялил?
+10 r85#4
+ E: Let's not worry about that now.
+ R: давай не будем об этом сейчас.
+11 r85#6
+ E: Uh, just ignore that for now.
+ R: эм, давай не будем сейчас об \n этом.
+12 r86#4
+ E: So? What do you want?
+ R: так? чего ты хочешь?
+13 r86#6
+ E: What's this about?\nWhat do you want?
+ R: в чем дело?\nчего ты хочешь?
+14 r87#4
+ E: Kaito-san's worried\nabout you, you know.
+ R: кайто-сан волнуется\nза тебя, знаешь ли.
+15 r87#6
+ E: Kaito-san's worried about you.
+ R: кайто-сан волнуется за тебя.
+16 r88
+ E: Oh yeah?
+ R: ах да?
+17 r89#4
+ E: Far as he can tell, you're nothing\nlike you were in the old days.
+ R: насколько он может судить, ты совсем\nне такой, как раньше.
+18 r89#6
+ E: You were like a brother to him.\nBut you're not the guy he used to know.
+ R: ты был ему как брат.\nно ты уже не тот парень, которого он знал.
+19 r90#4
+ E: Why the fuck would I be?
+ R: с чего бы мне быть таким \n же?
+20 r90#6
+ E: So now I'm the bad guy, huh?
+ R: так теперь я плохой парень, да?
+21 r91#4
+ E: And who the fuck cares?\nThis is how the yakuza roll.
+ R: и кого это волнует?\nтак живут якудза.
+22 r91#6
+ E: But who the fuck cares?\nI'm living the yakuza life now.
+ R: и кого это, блин, волнует?\nя теперь живу жизнью якудзы.
+23 r92#4
+ E: Right.\nExcept it's all a big act, isn't it?
+ R: верно.\nтолько это всё игра, не так ли?
+24 r92#6
+ E: Come on.\nWhy not drop the act?
+ R: да ладно тебе.\nзачем притворяться?
+25 r93
+ E: Huh?
+ R: а?
+26 r94#4
+ E: I saw you give that kid some cash.\nYou big softie.
+ R: я видел, как ты дал тому мальчишке денег.\nты большая добряк.
+27 r94#6
+ E: You weren't so tough in front of that kid.\nI saw the whole thing.
+ R: ты не был таким крутым перед тем мальчишкой.\nя всё видел.
+28 r96#4
+ E: Deep down you're the same old Higashi.\nThe one who used to look up to Kaito-san.
+ R: в глубине души ты тот же старый хигаси.\nтот, кто равнялся на кайто-сана.
+29 r96#6
+ E: I know there's a good guy in there somewhere.\nThe one who was proud to call Kaito-san his aniki.
+ R: я знаю, где-то там внутри хороший парень.\nтот, кто гордился называть кайто-сана своим аники.
+30 r97#4
+ E: You sure about that, asshole!?
+ R: ты уверен в этом, придурок!?
+31 r97#6
+ E: You sure about that!?
+ R: ты уверен в этом!?
+32 r98
+ E: Look, I don't wanna fight you.
+ R: слушай, я не хочу с тобой \n драться.
+33 r99#4
+ E: I can turn and walk away if you want.
+ R: я могу развернуться и уйти, если \n хочешь.
+34 r99#6
+ E: You want me to leave, I'll leave.
+ R: хочешь, чтобы я ушел, я уйду.
+35 r100
+ E: Tch. Coward.
+ R: тц. трус.
+36 r101#4
+ E: Same old story.
+ R: всё та же история.
+37 r101#6
+ E: Same as always.
+ R: как всегда.
+38 r102#4
+ E: How long has it been since\nwe've seen each other? A year now?
+ R: сколько времени прошло с тех пор,\nкак мы виделись? год уже?
+39 r102#6
+ E: How long has it been since we've\nseen each other? A year now?
+ R: сколько времени прошло с тех пор,\nкак мы виделись? уже год?
+40 r103#4
+ E: It was the day Kaito-san got expelled.
+ R: это было в тот день, когда \n кайто-сана выгнали.
+41 r103#6
+ E: It was the day Kaito-san got expelled.
+ R: это было в тот день, когда \n кайто-сана исключили.
+42 r105#4
+ E: You were... pretty upset by it.
+ R: ты был... очень расстроен этим.
+43 r105#6
+ E: You remember?\nI saw the pain on your face.
+ R: помнишь?\nя видел боль на твоем лице.
+44 r106#4
+ E: It was fucked up.\nThe boss brought you in to save Kaito-aniki.
+ R: это было хреново.\nбосс привёл тебя, чтобы спасти кайто-аники.
+45 r106#6
+ E: I remember now.\nThe boss brought you in to save Kaito-aniki.
+ R: теперь я помню.\nбосс привел тебя, чтобы спасти кайто-аники.
+46 r107#4
+ E: But it was too late.\nHe was gonna get expelled no matter what.
+ R: но было уже слишком поздно.\nего всё равно собирались выгнать.
+47 r107#6
+ E: But it was too late.\nHe was gonna get expelled no matter what.
+ R: но было уже слишком поздно.\nего все равно собирались исключить.
+48 r108#4
+ E: Even so, you gave him the best\ndefense a man could ask for.
+ R: тем не менее, ты дал ему лучшую\nзащиту, о которой только можно просить.
+49 r108#6
+ E: Still, you gave it your best shot.\nGave him a real lawyer's defense.
+ R: тем не менее, ты сделал все, что мог.\nустроил ему настоящую адвокатскую защиту.
+50 r109
+ E4: Yeah, and Hamura's had his eye\non me ever since.
+ E6: Yeah, and Hamura's had his eye on me\never since.
+ R: да, и с тех пор хамура\nположил на меня глаз.
+51 r110#4
+ E: You know, you're doing pretty well\nfor yourself, Higashi.
+ R: знаешь, у тебя неплохо получается,\nхигаси.
+52 r110#6
+ E: ...You know, you're doing pretty well\nfor yourself, Higashi.
+ R: ...знаешь, у тебя неплохо получается,\nхигаси.
+53 r112
+ E: Looks like you're moving up the ranks.\nI heard this used to be Kaito-san's arcade.
+ R: похоже, ты поднимаешься по служебной лестнице.\nя слышал, раньше эта аркада принадлежала кайто-сану.
+54 r113#4
+ E: The hell do you know!?
+ R: какого чёрта ты знаешь!?
+55 r113#6
+ E: The hell do you know!?
+ R: какого черта ты знаешь!?
+56 r114#4
+ E: <color=ｍonologue>(Guess I touched a nerve.)</color>
+ R: <color=ｍonologue>(похоже, я задел за живое.)</color>
+57 r114#6
+ E: <color=ｍonologue>(Guess I touched a nerve.)</color>
+ R: <color=ｍonologue>(кажется, я задел за живое.)</color>
+58 r115#4
+ E: Hamura practically controls\nthe Matsugane Family now.
+ R: хамура практически контролирует\nсемью мацугане сейчас.
+59 r115#6
+ E: The Matsugane Family changed.\nThe captain controls everything now.
+ R: семья мацугане изменилась.\nкапитан теперь контролирует всё.
+60 r116#4
+ E: With Kaito-aniki gone, Matsugane-san's\ncommand has slowly slipped away.
+ R: с уходом кайто-аники, власть мацугане-сана\nпостепенно ослабла.
+61 r116#6
+ E: With Kaito-aniki gone,\nthe boss's command has slowly slipped away.
+ R: с уходом кайто-аники, власть босса\nпостепенно ослабла.
+62 r117#4
+ E: This would've never happened if he'd stayed...
+ R: этого бы никогда не случилось, если \n бы он остался...
+63 r117#6
+ E: This never would've happened\nif he'd stayed...
+ R: этого бы никогда не случилось,\nесли бы он остался...
+64 r118#4
+ E: Couldn't you have done something?\nYou just sat and watched while he took control.
+ R: разве ты не мог что-нибудь сделать?\nты просто сидел и смотрел, как он захватывает контроль.
+65 r118#6
+ E: Couldn't you have done something?\nYou just sat and watched while the captain took control.
+ R: разве ты не мог что-нибудь сделать?\nты просто сидел и смотрел, как капитан захватывает контроль.
+66 r119#4
+ E: Easy for you to say.\nI couldn't have done shit.
+ R: легко тебе говорить.\nя ничего не мог поделать.
+67 r119#6
+ E: All on my own? Easy for you to say.\nI couldn't have done shit.
+ R: в одиночку? легко тебе говорить.\nя ничего не мог поделать.
+68 r120
+ E: ...Maybe not.
+ R: ...может быть.
+69 r121#4
+ E: By the way, what ever happened\nto the family's 100 mil?
+ R: кстати, что случилось\nсо 100 миллионами семьи?
+70 r121#6
+ E: By the way, what <font_kind=yakuza_italic>did</font_kind> happen to the\nMatsugane's hundred mil? I was always curious.
+ R: кстати, что случилось со ста\nмиллионами мацугане? мне всегда было интересно.
+71 r122
+ E: Huh?
+ R: а?
+72 r123
+ E: Did they ever get the money back?\nOr find the thief?
+ R: им когда-нибудь вернули деньги?\nили нашли вора?
+73 r124#4
+ E: Fuck off.\nThat's none of your business.
+ R: отвали.\nэто не твоё дело.
+74 r124#6
+ E: Fuck off.\nThat's none of your business.
+ R: отвали.\nэто не твое дело.
+75 r125#4
+ E: True.
+ R: верно.
+76 r125#6
+ E: Guess not.
+ R: наверное, нет.
+77 r126
+ E: (Kaito-san's probably waiting for me\nback at the office...) 
+ R: (кайто-сан, наверное, ждет меня\nобратно в офисе...)
+78 r127#4
+ E: Yo. How'd it go?
+ R: ну как всё прошло?
+79 r127#6
+ E: Yo. You're back.
+ R: ну как, вернулся.
+80 r128#4
+ E: Fine. I ended up going in that arcade.\nTalked to Higashi.
+ R: нормально. в итоге зашел в ту аркаду.\nпоговорил с хигаси.
+81 r128#6
+ E: Yeah. I found my way into Charles eventually.\nTalked to Higashi, too.
+ R: ага. в итоге добрался до "чарльза".\nтоже поговорил с хигаси.
+82 r129
+ E: He caught you, huh?
+ R: он тебя поймал, да?
+83 r130#4
+ E: Nah, I just wanted to have a chat.
+ R: не, я просто хотел поболтать.
+84 r130#6
+ E: No, not exactly.
+ R: нет, не совсем.
+85 r131#4
+ E: Anything come of it?
+ R: что-нибудь вышло из этого?
+86 r131#6
+ E: So how'd it go?
+ R: и как все прошло?
+87 r132#4
+ E: First off, Matsugane-san's completely\nlost control of Hamura.
+ R: во-первых, мацугане-сан полностью\nпотерял контроль над хамурой.
+88 r132#6
+ E: First off, the Matsugane family...\nThe boss's completely lost control of Hamura.
+ R: во-первых, семья мацугане...\nбосс полностью потерял контроль над хамурой.
+89 r133
+ E4: Apparently Higashi has no choice now\nbut to follow his captain's orders.
+ E6: Apparently, Higashi has no choice now\nbut to follow his captain's orders.
+ R: похоже, у хигаси теперь нет выбора,\nкроме как подчиняться приказам своего капитана.
+90 r134#4
+ E: Fucked up...
+ R: хреново...
+91 r134#6
+ E: Too bad.
+ R: вот черт.
+92 r135#4
+ E: When we talked, though... It felt like\nI was talking to the same old Higashi.
+ R: но когда мы разговаривали... мне казалось,\nчто я разговариваю с тем же старым хигаси.
+93 r135#6
+ E: Still... When we talked...\nit felt like I was talking to the same old Higashi.
+ R: тем не менее... когда мы разговаривали...\nмне казалось, что я разговариваю с тем же старым хигаси.
+94 r136#4
+ E: Didn't look "same old" to me.
+ R: на "того же старого" он не \n был похож.
+95 r136#6
+ E: Could've fooled me.
+ R: меня не проведешь.
+96 r138
+ E: <color=ｍonologue>(If Higashi's really changed, I bet it all started\nafter the break-in that got Kaito-san kicked out.)</color> 
+ R: <color=ｍonologue>(если хигаси действительно изменился, держу пари, все началось\nпосле ограбления, из-за которого кайто-сана выгнали.)</color>
+97 r139
+ E: <color=ｍonologue>(I wonder what came of all that...)</color> 
+ R: <color=ｍonologue>(интересно, чем все это закончилось...)</color>
+98 r140
+ E: You know a year ago,\nwhen you got expelled from the family?
+ R: знаешь, год назад,\nкогда тебя выгнали из семьи?
+99 r141
+ E: Uh-huh?
+ R: ага?
+100 r142#4
+ E: It was 'cause someone stole\n100 mil from the safe, right?
+ R: это из-за того, что кто-то украл\n100 миллионов из сейфа, верно?
+101 r142#6
+ E: A hundred mil got taken from the family safe...\nand you had to take responsibility for it, right?
+ R: сто миллионов пропало из семейного сейфа...\nи тебе пришлось взять на себя ответственность, верно?
+102 r143#4
+ E: Yeah, what about it?
+ R: да, и что с того?
+103 r143#6
+ E: What about it?
+ R: и что с того?
+104 r144
+ E: What ended up happening with that?\nDid you ever hear anything?
+ R: что в итоге случилось с этим?\nты что-нибудь слышал?
+105 r145
+ E: Apparently Higashi got it all back.\nAt least, according to Ayabe.
+ R: похоже, хигаши все вернул.\nпо крайней мере, по словам аябе.
+106 r146#4
+ E: Higashi did? But how?
+ R: хигаши? но как?
+107 r146#6
+ E: Higashi did? But how...?
+ R: хигаши? но как...?
+108 r147
+ E: Not a clue. I would've had to fork up\nanother 200 grand for more info.
+ R: без понятия. мне пришлось бы раскошелиться\nеще на 200 тысяч за информацию.
+109 r148
+ E: I didn't have the cash, so I dropped it.\nHaven't brought it up since.
+ R: у меня не было денег, так что я забил.\nс тех пор не поднимал эту тему.
+110 r149#4
+ E: Sounds like Ayabe has a lot to tell us.
+ R: похоже, аябе может нам многое рассказать.
+111 r149#6
+ E: Sounds like Ayabe's got a lot\nmore information for us.
+ R: похоже, у аябе есть еще много\nинформации для нас.
+112 r150
+ E: It'll cost you.\nBet you can find him at Tender 'round now.
+ R: это будет стоить денег.\nдержу пари, ты найдешь его сейчас в "тендере".
+113 r151#4
+ E: Kaito-san... How long's it been\nsince you saw Higashi?
+ R: кайто-сан... как давно ты\nвидел хигаши?
+114 r151#6
+ E: Kaito-san... Was this your first time\nseeing Higashi again?
+ R: кайто-сан... ты сегодня впервые\nвидел хигаши после всего этого?
+115 r152#4
+ E: Today was the first time\nsince getting the boot.
+ R: сегодня впервые\nпосле увольнения.

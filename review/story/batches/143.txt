@@ -1,0 +1,317 @@
+## speech_list_judge_main_c13
+1 r694#4
+ E: You have a point. It would be foolish to take up\nDr. Shono's time with such an insignificant matter.
+ R: вы правы. было бы глупо отнимать время\nу доктора сёно по такому незначительному вопросу.
+2 r694#6
+ E: True... it would be foolish to waste Dr. Shono's time\non such an insignificant matter.
+ R: верно... было бы глупо тратить время доктора сёно\nна такой незначительный вопрос.
+3 r695
+ E: Very well, I'll do it. Contact the Ministry of Health\nwhen the trial date is decided.
+ R: отлично, я сделаю это. свяжитесь с министерством здравоохранения, когда\nбудет назначена дата суда.
+4 r696#4
+ E: Thank you very much, sir.
+ R: большое вам спасибо, сэр.
+5 r696#6
+ E: Thank you very much.
+ R: большое спасибо.
+6 r697#4
+ E: If you'll excuse me.\nI have another meeting to get to.
+ R: прошу прощения,\nмне нужно идти на другую встречу.
+7 r697#6
+ E: Excuse me. I have another meeting\nto get to.
+ R: прошу прощения. мне нужно идти\nна другую встречу.
+8 r698#4
+ E: Nice going. You made it sound like if Ichinose\ndidn't testify, Shono would.
+ R: неплохо. ты сделал так, будто если итиносэ\nне даст показания, то сёно даст.
+9 r698#6
+ E: Nice play. Dangling testimony from\nShono in front of him was smart.
+ R: хороший ход. размахивать перед ним\nпоказаниями сёно было умно.
+10 r699#4
+ E: It worked.
+ R: сработало.
+11 r699#6
+ E: Exactly.
+ R: именно.
+12 r700#4
+ E: Ichinose didn't wanna risk Shono\ngetting in there and slipping up.
+ R: итиносэ не хотел рисковать, что сёно\nвыйдет и проговорится.
+13 r700#6
+ E: Ichinose wouldn't risk Shono\ngetting in there and slipping up.
+ R: итиносэ не мог рисковать, что сёно\nвыйдет и проговорится.
+14 r701#4
+ E: Can't trust anyone to do it but himself.
+ R: не может никому доверить это, кроме \n себя.
+15 r701#6
+ E: Can't trust anyone to do it\nbut himself.
+ R: не может доверить это никому,\nкроме себя.
+16 r702
+ E: <color=ｍonologue>(Good. The boss is on the hook.\nNow the fight begins.)</color>
+ R: <color=ｍonologue>(хорошо. босс на крючке.\nтеперь начинается борьба.)</color>
+17 r703#4
+ E: Good work, Izumida. Turns out you can be\npretty devious when you wanna be.
+ R: отличная работа, идзумида. оказывается, ты можешь\nбыть довольно коварным, когда захочешь.
+18 r703#6
+ E: You really came through, Izumida.\nYou're pretty devious when you wanna be.
+ R: ты действительно нас выручил, идзумида.\nты довольно коварен, когда захочешь.
+19 r704#4
+ E: Devious? Really?
+ R: коварным? серьёзно?
+20 r704#6
+ E: What? Devious?
+ R: что? коварен?
+21 r705#4
+ E: Kidding. Really, I can't thank you enough.\nWe'll have Ichinose out in the open thanks to you.
+ R: шучу. правда, я не знаю, как тебя благодарить.\nблагодаря тебе мы выведем итиносэ на чистую воду.
+22 r705#6
+ E: Kidding. Really, I can't thank you enough. Thanks to you,\nwe'll have Ichinose out in the open.
+ R: шучу. правда, я не знаю, как тебя благодарить. благодаря тебе\nмы выведем итиносэ на чистую воду.
+23 r706
+ E: All we have to do now\nis find a way to corner him.
+ R: всё, что нам теперь нужно, — это найти\nспособ загнать его в угол.
+24 r707
+ E: What about Hamura, from the Matsugane Family?\nCan we ask him to testify?
+ R: как насчёт хамуры из клана мацуганэ?\nможем ли мы попросить его дать показания?
+25 r708#4
+ E: He's still on the run. Guy couldn't even be bothered\nto come to his patriarch's funeral.
+ R: он всё ещё в бегах. парень даже не удосужился\nприйти на похороны своего патриарха.
+26 r708#6
+ E: He's still missing in action.\nDidn't even come to his patriarch's funeral.
+ R: он всё ещё в бегах.\nдаже не пришёл на похороны своего патриарха.
+27 r709#4
+ E: Of course not.\nHow could he after what he did?
+ R: конечно, нет.\nкак он мог после того, что сделал?
+28 r709#6
+ E: Of course not. How could he\nafter what he did?
+ R: конечно, нет. как он мог\nпосле того, что сделал?
+29 r710#4
+ E: Hey, I got an idea. Why don't we just grab Kuroiwa\nand get him to confess to being the Mole!?
+ R: эй, у меня есть идея. почему бы нам просто не схватить куроиву\nи не заставить его признаться, что он крот?!
+30 r710#6
+ E: Hey, why don't we just grab Kuroiwa?\nGet him to confess he's the Mole?
+ R: эй, почему бы нам просто не схватить куроиву?\nзаставить его признаться, что он крот?
+31 r711#4
+ E: You do remember the beating\nhe gave you last time, right?
+ R: ты помнишь, как он избил\nтебя в прошлый раз, да?
+32 r711#6
+ E: After the beating he gave you?
+ R: после того, как он тебя отделал?
+33 r712#4
+ E: I let my guard down, that's all!
+ R: я просто потерял бдительность, вот и \n всё!
+34 r712#6
+ E: He just caught me by surprise, okay!?
+ R: он просто застал меня врасплох, ясно?!
+35 r713
+ E: Cut it out, you two.
+ R: хватит вам обоим.
+36 r714#4
+ E: Come on, guys.\nWe've got Ichinose right where we want him.
+ R: да ладно вам, ребята.\nитиносэ у нас в руках.
+37 r714#6
+ E: Come on, guys. We've got Ichinose\nright where we want him.
+ R: да ладно вам, ребята. итиносэ\nу нас в руках.
+38 r715
+ E: We just need to figure out what to do next.\nYou're not gonna win empty-handed, you know.
+ R: нам просто нужно понять, что делать дальше.\nс пустыми руками не выиграть, знаете ли.
+39 r717
+ E: It's Mafuyu.
+ R: это мафую.
+40 r718
+ E: What's up?
+ R: что случилось?
+41 r719#4
+ E: Ayabe's casino is getting\nraided by the police.
+ R: в казино аябэ нагрянула\nполиция.
+42 r719#6
+ E: They're at Ayabe's casino.\nThe police are raiding it.
+ R: они в казино аябэ.\nполиция устроила облаву.
+43 r720#4
+ E: L'Amant? Now?
+ R: в "l'amant"? сейчас?
+44 r720#6
+ E: L'Amant? Right now?
+ R: в "l'amant"? прямо сейчас?
+45 r721#4
+ E: Yeah, they just started.\nMorita is setting the wheels in motion.
+ R: да, они только начали.\nморита приводит всё в движение.
+46 r721#6
+ E: Yeah, they just started.\nMorita's setting up his argument.
+ R: да, они только начали.\nморита готовит свою аргументацию.
+47 r722
+ E: They've already arrested\nmost of the employees.
+ R: они уже арестовали\nбольшую часть сотрудников.
+48 r723#4
+ E: I get it.\nIt's a character assassination.
+ R: ясно.\nэто покушение на репутацию.
+49 r723#6
+ E: I get it.\nThey're out to smear Ayabe's reputation.
+ R: ясно.\nони хотят очернить репутацию аябэ.
+50 r724#4
+ E: A crooked cop running an illegal casino...\nNo surprise if he commits a murder, too.
+ R: продажный коп, управляющий нелегальным казино...\nнеудивительно, если он ещё и убийства совершает.
+51 r724#6
+ E: A crooked cop running an illegal casino...\nMurder's the next logical step, right?
+ R: продажный коп, управляющий нелегальным казино...\nубийство — следующий логичный шаг, верно?
+52 r725
+ E4: The chief prosecutor\nis hitting us where it hurts.
+ E6: The chief prosecutor is hitting us\nwhere it hurts.
+ R: главный прокурор бьёт\nпо больному месту.
+53 r726#4
+ E: Right.
+ R: ясно.
+54 r726#6
+ E: Yeah.
+ R: да.
+55 r727
+ E: <color=ｍonologue>(Guess they're not gonna\ngo down without a fight.)</color>
+ R: <color=ｍonologue>(похоже, они не собираются\nсдаваться без боя.)</color>
+56 r728#4
+ E: Just wanted to give you a heads up.
+ R: просто хотел держать тебя в курсе.
+57 r728#6
+ E: Just wanted to let you know.
+ R: просто хотел, чтобы ты был в \n курсе.
+58 r729#4
+ E: So... how's it looking, Yagami-kun?\nDo you think you can win?
+ R: так... как всё выглядит, ягами-кун?\nдумаешь, ты сможешь победить?
+59 r729#6
+ E: So, Yagami-kun?\nDo you think you can win?
+ R: так, ягами-кун?\nдумаешь, ты сможешь победить?
+60 r730
+ E4: I'll do the best I can. The good news is,\nI have a lot of help. Thanks for the call, Mafuyu.
+ E6: I'll do the best I can. The good news is, I have a lot of help.\nThanks for the call, Mafuyu.
+ R: я сделаю всё, что в моих силах. хорошая новость в том, что у меня много помощников.\nспасибо за звонок, мафую.
+61 r731#4
+ E: Of course.\nSee you.
+ R: конечно.\nувидимся.
+62 r731#6
+ E: Of course. See you.
+ R: конечно. увидимся.
+63 r732#4
+ E: Morita's here in Kamurocho.\nBlowing the lid off Ayabe's casino.
+ R: морита здесь, в камуротё.\nразоблачает казино аябэ.
+64 r732#6
+ E: Morita's here in Kamurocho.\nBlowing the lid off Ayabe's casino.
+ R: морита сейчас в камурочо. \n раскрывает казино аябэ.
+65 r733#4
+ E: In that case, I better get going.
+ R: в таком случае, мне лучше поторопиться.
+66 r733#6
+ E: In that case, I should be going.
+ R: в таком случае, мне нужно идти.
+67 r734#4
+ E: He's not gonna come here.
+ R: он не придёт сюда.
+68 r734#6
+ E: Not like he'd come here.
+ R: вряд ли он придёт сюда.
+69 r735#4
+ E: Well, better safe than sorry.
+ R: что ж, лучше перестраховаться, чем потом \n жалеть.
+70 r735#6
+ E: Still, caution never hurt.
+ R: тем не менее, осторожность никогда не \n помешает.
+71 r736#4
+ E: Hm. If they're raiding the casino,\nKuroiwa's probably there, too.
+ R: хм. если они устраивают облаву на казино, \n куроива, вероятно, тоже там.
+72 r736#6
+ E: If they're raiding the casino,\nKuroiwa's probably there, too.
+ R: если они устраивают облаву на казино, \n куроива, вероятно, тоже там.
+73 r737#4
+ E: Whaddya wanna do, Tak?
+ R: что будем делать, так?
+74 r737#6
+ E: What's the plan then, Tak?
+ R: какой у нас план, так?
+75 r738
+ E: The chief prosecutor's made his move.
+ R: главный прокурор сделал свой ход.
+76 r739#4
+ E: Probably wouldn't hurt to stop by\nand say hello. We know all about him now.
+ R: наверное, не помешало бы зайти \n и поздороваться. теперь мы всё о нём знаем.
+77 r739#6
+ E: Probably wouldn't hurt to stop by and say hello.\nWe know all about him now.
+ R: наверное, не помешало бы зайти и поздороваться. \n теперь мы всё о нём знаем.
+78 r740#4
+ E: You sure this is a good idea?\nHe's not the kinda guy you mess around with.
+ R: ты уверен, что это хорошая идея? \n он не из тех, с кем можно шутить.
+79 r740#6
+ E: You sure about this?\nHe's not a guy you mess around with.
+ R: ты уверен? \n он не из тех, с кем можно шутить.
+80 r741#4
+ E: Don't worry, we just wanna check in.
+ R: не волнуйся, мы просто хотим проведать.
+81 r741#6
+ E: We'll keep it nice and friendly.
+ R: мы будем вести себя мило и \n дружелюбно.
+82 r742#4
+ E: I'm Ayabe's lawyer. Let me through.
+ R: я адвокат аябэ. пропустите меня.
+83 r742#6
+ E: I'm representing Ayabe.
+ R: я представляю интересы аябэ.
+84 r743#4
+ E: Sorry, no lawyers allowed yet!
+ R: извините, адвокатов пока не пускаем!
+85 r743#6
+ E: Huh? Sorry, I still can't let you through.
+ R: а? извините, но я всё равно \n не могу вас пропустить.
+86 r744#4
+ E: Well done, but let him pass.\nI'll vouch for him personally.
+ R: молодец, но пропусти его. \n я ручаюсь за него лично.
+87 r744#6
+ E: Good work. But you can let him in.\nI'll take responsibility.
+ R: хорошая работа. но ты можешь впустить его. \n я беру ответственность на себя.
+88 r745#4
+ E: Chief Prosecutor?
+ R: главный прокурор?
+89 r745#6
+ E: Chief Prosecutor...?
+ R: главный прокурор?..
+90 r746
+ E: Thanks.
+ R: спасибо.
+91 r747#4
+ E: Were you aware there was an underground casino\nhidden down here, Yagami-san?
+ R: вы знали, что здесь внизу \n спрятано подпольное казино, ягами-сан?
+92 r747#6
+ E: Perhaps you weren't aware, Yagami-san, but there's an\nunderground casino here. Hidden in the basement, it seems.
+ R: возможно, вы не знали, ягами-сан, но здесь есть \n подпольное казино. похоже, оно спрятано в подвале.
+93 r748#4
+ E: Wow, I had no idea.
+ R: вот это да, я и понятия \n не имел.
+94 r748#6
+ E: Wow, the things you learn...
+ R: ого, чего только не узнаешь...
+95 r749#4
+ E: Heh. Our friend Ayabe was really\nsomething, wasn't he?
+ R: хех. наш друг аябэ действительно \n был тем ещё фруктом, не так ли?
+96 r749#6
+ E: Our friend Ayabe was really something.
+ R: наш друг аябэ был тем ещё \n фруктом.
+97 r750
+ E4: Who would have thought he'd take bribes\nfrom an illicit underground casino?
+ E6: Who would have thought he'd take his bribes\nfrom an illicit underground casino?
+ R: кто бы мог подумать, что он брал взятки \n от незаконного подпольного казино?
+98 r751
+ E4: Not to mention selling confidential police intel\nto the criminal underbelly of this town.
+ E6: Not to mention, selling confidential police intel to\nthe criminal underbelly of this town.
+ R: не говоря уже о продаже конфиденциальной полицейской информации \n преступному миру этого города.
+99 r753#4
+ E: Shintani-sensei surely\nstumbled upon Ayabe's secret.
+ R: синтани-сэнсэй наверняка \n наткнулся на секрет аябэ.
+100 r753#6
+ E: It's fair to assume Shintani-sensei stumbled upon\nAyabe's secret.
+ R: можно с уверенностью предположить, что синтани-сэнсэй наткнулся \n на секрет аябэ.
+101 r754#4
+ E: And so, Ayabe killed him to make sure the truth\nstayed hidden. Quickly, with a police-issued handgun.
+ R: и поэтому аябэ убил его, чтобы правда \n осталась в тайне. быстро, из табельного оружия.
+102 r754#6
+ E: And so, Ayabe killed him to make sure the truth stayed hidden.\nQuickly, with a police-issued handgun.
+ R: и поэтому аябэ убил его, чтобы правда осталась в тайне. \n быстро, из табельного оружия.
+103 r755#4
+ E: I see. That's the story\nthe prosecution is telling, huh?
+ R: ясно. этой версии \n придерживается обвинение, да?
+104 r755#6
+ E: I see. So that's the story\nyou're going with.
+ R: ясно. значит, вот какой версии \n вы придерживаетесь.

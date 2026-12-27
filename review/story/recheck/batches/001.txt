@@ -1,0 +1,213 @@
+## speech_list_auth_gaya
+1 r2#4 [смысл; смысл]
+ -1 They say your body actually gets weaker if you\ntrain everyday. Is that true? Weird, right? | говорят, что тело слабеет, если\nтренироваться каждый день. это правда? странно, да?
+ E: Where'd all that brand-name shit come from?\nYou come it some money? How'd you get it?
+ O: откуда у тебя все эти брендовые шмотки?\nнакопил деньжат? как ты их достал?
+ N: откуда у тебя все эти брендовые шмотки?\nразжился деньжатами? как ты их достал?
+ W: «come into money» — неожиданно получить деньги, а не накопить
+ +1 I heard you got a new car?\nHow'd you afford it? What happened? | я слышал, ты купил новую тачку?\nкак ты смог себе её позволить? что случилось?
+## speech_list_btl_hact
+2 r14#6 [калька; калька]
+ -1 Yagami! | ягами!
+ E: That was close!
+ O: это было близко!
+ N: еле пронесло!
+ W: «that was close» → не «это было близко»
+ +1 Whoa!\nD-Don't shoot! | ого!\nн-не стреляй!
+3 r37#4 [калька; калька]
+ -1 Dammit! Gonna have to try something else... | черт! придется попробовать что-нибудь другое...
+ E: Let's do this, Yagami!
+ O: давай сделаем это, ягами!
+ N: погнали, ягами!
+ W: «let's do this» → не «давай сделаем это»
+ +1 Dammit, stupid gun... | черт, дурацкий пистолет...
+4 r37#6 [калька; калька]
+ -1 Dammit! Gonna have to try something else... | черт! придется попробовать что-нибудь другое...
+ E: Let's do this, Yagami!
+ O: давай сделаем это, ягами!
+ N: погнали, ягами!
+ W: «let's do this» → не «давай сделаем это»
+ +1 Dammit, that's not working... | черт, это не работает...
+5 r80#4 [калька; калька]
+ -1 Keep going! | продолжай!
+ E: Hell yeah!
+ O: черт возьми, да!
+ N: ещё бы!
+ W: «hell yeah» → не «черт возьми, да»
+ +1 What, no love for me, Mafuyu-chan? | что, а мне спасибо не положено, мафую-тян?
+6 r81#4 [калька; калька]
+ -1 Hell yeah! | ещё бы!
+ E: What, no love for me, Mafuyu-chan?
+ O: что, никакой любви для меня, мафую-тян?
+ N: что, а мне спасибо не положено, мафую-тян?
+ W: «no love for me» → не «никакой любви для меня»
+ +1 Hang in there too, Kaito-san! | ты тоже держись, кайто-сан!
+7 r81#6 [калька; калька]
+ -1 Will do! | будет сделано!
+ E: What, no love for me, Mafuyu-chan?
+ O: что, никакой любви для меня, мафую-тян?
+ N: что, а мне спасибо не положено, мафую-тян?
+ W: «no love for me» → не «никакой любви для меня»
+ +1 You hang in there too, Kaito-san! | ты тоже держись, кайто-сан!
+8 r114#4 [калька; калька]
+ -1 Then we've gotta try.\nWe can't let Kuroiwa get away with this! | тогда мы должны попробовать.\nмы не можем позволить куроиве уйти безнаказанным!
+ E: Damn right.
+ O: черт возьми, верно.
+ N: вот именно.
+ W: «damn right» → не «черт возьми, верно»
+ +1 Crap... | черт...
+9 r114#6 [калька; калька]
+ -1 Then we've gotta try.\nWe can't let Kuroiwa get away with this! | тогда мы должны попробовать.\nмы не можем позволить куроиве уйти безнаказанным!
+ E: Damn right.
+ O: черт возьми, верно.
+ N: вот именно.
+ W: «damn right» → не «черт возьми, верно»
+ +1 Crap... | черт...
+10 r120#4 [калька; калька]
+ -1 Who're you!? | кто ты такой!?
+ E: You bastard!
+ O: ты ублюдок!
+ N: ублюдок!
+ W: «you bastard!» → без «ты»
+ +1 Help me! Someone help me! | помогите мне! кто-нибудь, помогите!
+11 r120#6 [калька; калька]
+ -1 Who're you!? | кто ты такой!?
+ E: You bastard!
+ O: ты ублюдок!
+ N: ублюдок!
+ W: «you bastard!» → без «ты»
+ +1 Help me! Someone help me! | помогите мне! кто-нибудь, помогите!
+12 r209#4 [калька; калька]
+ -1 Hmmmm? | хмммм?
+ E: Hell yeah!
+ O: чёрт, да!
+ N: ещё бы!
+ W: «hell yeah» → не «чёрт, да»
+ +1 The fuck's your problem? | какого хрена тебе надо?
+13 r209#6 [калька; калька]
+ -1 Hmmmm? | хмммм?
+ E: Hell yeah!
+ O: чёрт, да!
+ N: ещё бы!
+ W: «hell yeah» → не «чёрт, да»
+ +1 Hey, you bastard! | эй, ублюдок!
+14 r213#4 [калька; калька]
+ -1 Please, I said I'm sorry! | пожалуйста, я же извинился!
+ E: You worthless piece of shit.
+ O: ты бесполезный кусок дерьма.
+ N: бесполезный кусок дерьма.
+ W: лишнее «ты» в оскорблении
+ +1 Stop! | стой!
+15 r227#4 [смысл; смысл]
+ -1 W-We need backup! | н-нам нужна поддержка!
+ E: No more... running...
+ O: больше... не убегать...
+ N: хватит... бегать...
+ W: «no more running» — приказ остановиться, а не «больше не убегать»
+ +1 Heh, you didn't think this through. | хех, а ты не подумал.
+## speech_list_judge_girlfriend
+16 r1#4 [грамматика; ты/вы, род, склонение]
+ E: You know... I've been meaning to tell you\nthis for a little while, and...
+ O: знаешь... я давно хотел тебе сказать\nкое-что, и...
+ N: знаешь... я давно хотела тебе сказать\nкое-что, и...
+ W: говорит девушка — «хотела»
+ +1 I realized just how important you've been...\nthis whole time to me. | я поняла, как много ты для меня значил...\nвсё это время.
+17 r2#4 [калька; калька]
+ -1 You know... I've been meaning to tell you\nthis for a little while, and... | знаешь... я давно хотела тебе сказать\nкое-что, и...
+ E: I realized just how important you've been...\nthis whole time to me.
+ O: я поняла, насколько ты важен...\nвсё это время для меня.
+ N: я поняла, как много ты для меня значил...\nвсё это время.
+ W: «насколько ты важен... всё это время для меня» — порядок слов английского
+ +1 We've been through so much. It feels like...\nWe've known each other for such a long time now. | мы через многое прошли. такое чувство...\nчто мы знакомы уже целую вечность.
+18 r12#6 [калька; калька]
+ -1 Yagami-san.\nI have another favor to ask. | ягами-сан,\nу меня есть ещё одна просьба.
+ E: Would it be okay\nif we kept seeing each other?
+ O: будет ли нормально,\nесли мы продолжим видеться?
+ N: ничего, если мы\nбудем и дальше видеться?
+ W: «будет ли нормально, если» — дословно
+ +1 I'm not talking anything work-related, either.\nI just want to spend some time with you. | я не говорю о работе.\nя просто хочу проводить с тобой время.
+19 r15#4 [калька; калька]
+ -1 And... I feel like there's something else\nI need to tell you. | и... я чувствую, что есть ещё кое-что,\nчто я должна тебе сказать.
+ E: Okay, so... the reason I'm applying...\nI mean, what I'm trying to say...
+ O: итак... причина, по которой я обращаюсь...\nя имею в виду, что я пытаюсь сказать...
+ N: итак... я решилась, потому что...\nв смысле... я хочу сказать...
+ W: «the reason I'm applying» → не «причина, по которой я обращаюсь»; «я имею в виду» — калька
+ +1 I realized that, out of every single guy I know,\nyou're the only one I've ever been in love with! | я поняла, что из всех парней, которых я знаю,\nты единственный, в кого я когда-либо была влюблена!
+20 r15#6 [калька; калька]
+ -1 Maybe I should make myself more clear. | может быть, мне стоит выразиться яснее.
+ E: The reason I'm applying—\nI mean, the reason I'm saying all this...
+ O: причина, по которой я обращаюсь, —\nя имею в виду, причина, по которой я всё это говорю...
+ N: я решилась на это, потому что —\nв смысле, я говорю всё это потому, что...
+ W: то же
+ +1 It's because I want to make more memories together!\nAnd share new experiences! | потому что хочу больше общих воспоминаний!\nи новых впечатлений!
+21 r20#4 [калька; калька]
+ -1 I've discovered an even greater power\nthan predicting people's fortunes. | я обнаружила ещё большую силу,\nчем предсказание судеб людей.
+ E: What I'm referring to is...\nthe power of our relationship.
+ O: я имею в виду...\nсилу наших отношений.
+ N: речь о...\nсиле наших отношений.
+ W: «what I'm referring to is» → не «я имею в виду»
+ +1 And if I may be honest... | и если честно...
+22 r22#4 [калька; калька]
+ -1 And if I may be honest... | и если честно...
+ E: I've become...\nquite enamored with you.
+ O: я стала...\nвесьма увлечена вами.
+ N: я...\nвами очарована.
+ W: «я стала весьма увлечена вами» — дословно
+ +1 That's why... | вот почему...
+23 r22#6 [калька; калька]
+ -1 And if I may be so forward... | и если позволите, я буду откровенна...
+ E: I've become quite enamored with you.
+ O: я стала весьма увлечена вами.
+ N: я вами очарована.
+ W: то же
+ +1 So, if you'll have me... | так что, если ты примешь меня...
+24 r26#6 [калька; калька]
+ -1 Do you <font_kind=yakuza_italic>really</font_kind> understand just how much you hurt me!? | ты действительно понимаешь, как сильно ты\nменя ранил!?
+ E: All you did was prove my point\nabout how selfish guys are!
+ O: ты только подтвердил мою точку зрения\nо том, какие эгоисты все парни!
+ N: ты только доказал,\nчто все парни эгоисты!
+ W: «подтвердил мою точку зрения о том» — дословно
+ +1 ...How they never even stop\nto consider our side of things. | ...как они даже не пытаются\nвзглянуть на ситуацию с нашей стороны.
+## speech_list_judge_main_c01
+25 r8#4 [калька; калька]
+ -1 Just get your ass over here.\nIf we lose him, it's on you. | просто тащи сюда свою задницу.\nесли мы его упустим, это будет на твоей совести.
+ E: Well, that's just rude.
+ O: ну, это просто грубо.
+ N: ну и грубиян.
+ W: «that's just rude» → не «это просто грубо»
+ +1 (What did the detective look like again?\nShould probably take another look at our sketch.) | (как там выглядел детектив?\nнадо бы ещё раз взглянуть на наш набросок.)
+26 r8#6 [калька; калька]
+ -1 Do what? Just get your ass over here.\nIf we lose him, it's on you. | что сделать? просто тащи сюда свою задницу.\nесли мы его упустим, это будет на твоей совести.
+ E: Well, that's just rude.
+ O: ну, это просто грубо.
+ N: ну и грубиян.
+ W: «that's just rude» → не «это просто грубо»
+ +1 (What did the detective look like again?\nShould probably take another look at our sketch.) | (как там выглядел детектив?\nнадо бы ещё раз взглянуть на наш набросок.)
+27 r10#4 [калька; калька]
+ -1 (What did the detective look like again?\nShould probably take another look at our sketch.) | (как там выглядел детектив?\nнадо бы ещё раз взглянуть на наш набросок.)
+ E: (His hat's pretty unique.\nInteresting jacket, too.)
+ O: (у него довольно уникальная шляпа.\nи куртка интересная.)
+ N: (у него довольно необычная шляпа.\nи куртка интересная.)
+ W: «unique» здесь — «необычная», а не «уникальная»
+ +1 (He has a distinctive mole on his face,\nfive-o-clock shadow, and almond-shaped eyes.) | (у него характерная родинка на лице,\nлёгкая небритость и миндалевидные глаза.)
+28 r10#6 [калька; калька]
+ -1 (What did the detective look like again?\nShould probably take another look at our sketch.) | (как там выглядел детектив?\nнадо бы ещё раз взглянуть на наш набросок.)
+ E: (His hat's pretty unique.\nInteresting jacket, too.)
+ O: (у него довольно уникальная шляпа.\nи куртка интересная.)
+ N: (у него довольно необычная шляпа.\nи куртка интересная.)
+ W: «unique» здесь — «необычная», а не «уникальная»
+ +1 (He has a distinctive mole on his face,\nfive-o-clock shadow, and almond-shaped eyes.) | (у него характерная родинка на лице,\nлёгкая небритость и миндалевидные глаза.)
+29 r46#4 [калька; калька]
+ -1 Hey, I know that guy.\nHe's a bookie for horse races. | эй, я знаю этого парня.\nон букмекер на лошадиных скачках.
+ E: Tryin' to gamble his way to paying off\ndebts, huh? Because that always works.
+ O: пытается отыграться, чтобы погасить\nдолги, да? потому что это всегда работает.
+ N: пытается отыграться, чтобы погасить\nдолги, да? ну да, это же всегда помогает.
+ W: ирония «because that always works» → не «потому что это всегда работает»
+ +1 Yeah, well, if they came all\nthe way out here just to meet... | ну, раз уж они забрались в такую\nдаль, чтобы встретиться...
+30 r47#4 [калька; калька]
+ -1 Tryin' to gamble his way to paying off\ndebts, huh? Because that always works. | пытается отыграться, чтобы погасить\nдолги, да? ну да, это же всегда помогает.
+ E: Yeah, well, if they came all\nthe way out here just to meet...
+ O: да, ну, если они проделали весь\nэтот путь сюда, чтобы встретиться...
+ N: ну, раз уж они забрались в такую\nдаль, чтобы встретиться...
+ W: «came all the way out here» → не «проделали весь этот путь»
+ +1 He must have the cash on him. | у него должны быть при себе\nналичные.

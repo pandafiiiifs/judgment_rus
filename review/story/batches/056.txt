@@ -1,0 +1,338 @@
+## speech_list_judge_main_c05
+1 r599#6
+ E: Well, Okubo-kun?\nDid you take Waku-san's wallet, or...
+ R: ну, окубо-кун?\nты взял кошелек ваку-сана, или...?
+2 r600#4
+ E: Not quite!
+ R: не совсем!
+3 r600#6
+ E: He didn't.
+ R: он не брал.
+4 r601#4
+ E: They call it delusion of theft.
+ R: это называется бред кражи.
+5 r601#6
+ E: They call it delusion of theft, right?
+ R: это называется бред кражи, верно?
+6 r602
+ E: It's a symptom of dementia. You think something's been\nstolen from you, then blame the first person you see.
+ R: это симптом деменции. вам кажется, что у вас что-то\nукрали, и вы обвиняете первого встречного.
+7 r604
+ E: Not the easiest thing to deal with, right?
+ R: непросто с этим справиться, правда?
+8 r605#4
+ E: Someone accuses you of theft for no reason?\nMust have been a shock!
+ R: кто-то обвиняет тебя в краже без причины?\nдолжно быть, это был шок!
+9 r605#6
+ E: Outta the blue, someone starts calling you a thief.\nProbably a pretty big shock.
+ R: ни с того ни с сего кто-то начинает называть тебя вором.\nнаверное, это был большой шок.
+10 r606#4
+ E: So when Waku-san tried to hit you,\nyou just about hit him back.
+ R: поэтому, когда ваку-сан попытался ударить тебя,\nты чуть не ударил его в ответ.
+11 r606#6
+ E: So when the old man tried to hit you,\nyou just about hit him back.
+ R: поэтому, когда старик попытался ударить тебя,\nты чуть не ударил его в ответ.
+12 r607
+ E: But I didn't hit him.
+ R: но я его не бил.
+13 r608#4
+ E: No. You murdered him.
+ R: нет. ты его убил.
+14 r608#6
+ E: Right... You jumped to murder.
+ R: верно... ты перешел к убийству.
+15 r609#4
+ E: I wouldn't kill a man over\nsomething like that.
+ R: я бы не стал убивать человека из-за\nтакой ерунды.
+16 r609#6
+ E: I couldn't... I'd never kill a man\nover something like that.
+ R: я не мог... я бы никогда не убил человека\nиз-за такой ерунды.
+17 r610#4
+ E: I wish I could believe you, pal.
+ R: хотел бы я тебе поверить, приятель.
+18 r610#6
+ E: I sure wish I could believe you, kiddo.
+ R: хотел бы я тебе поверить, парень.
+19 r611#4
+ E: C'mon Okubo-kun.\nYou've got a record of violence.
+ R: ну же, окубо-кун.\nу тебя есть судимость за насилие.
+20 r611#6
+ E: Okubo-kun... You've gotten violent\nwith women before, too.
+ R: окубо-кун... ты и раньше применял насилие\nк женщинам.
+21 r612
+ E: It wasn't me, I swear.\nSomebody set me up.
+ R: клянусь, это был не я. \nменя подставили.
+22 r613#4
+ E: Please, you have to believe me! Whoever did this\nis laughing at all of us right now!
+ R: пожалуйста, вы должны мне поверить! кто бы это ни сделал,\nон сейчас смеётся над всеми нами!
+23 r613#6
+ E: Please, you have to believe me!\nWhoever did this is laughing at all of us right now!
+ R: пожалуйста, вы должны мне поверить!\nкто бы это ни сделал, он сейчас смеётся над всеми нами!
+24 r614
+ E: Calm down!
+ R: успокойся!
+25 r615#4
+ E: Yagami-sensei...\nDo you believe me?
+ R: учитель ягами...\nвы мне верите?
+26 r615#6
+ E: Yagami-sensei...\nDo you really believe me?
+ R: учитель ягами...\nвы мне правда верите?
+27 r616
+ E: I do.
+ R: верю.
+28 r617#4
+ E: Okay...\nThen next time, come alone.
+ R: хорошо...\nтогда в следующий раз приходи один.
+29 r617#6
+ E: Then... next time, please come alone.
+ R: тогда... в следующий раз, пожалуйста, приходи \n один.
+30 r618#4
+ E: Fine, I can take a hint. You and Yagami-sensei\ncan cuddle up all you want.
+ R: ладно, я поняла намёк. вы с учителем ягами\nможете обниматься сколько угодно.
+31 r618#6
+ E: Don't worry, I can take a hint.\nI'll be out of your hair from now on.
+ R: не волнуйся, я поняла намёк. \nя больше не буду вам мешать.
+32 r620#4
+ E: Hey, you know that nurse,\nTerasawa-san? Cute girl.
+ R: эй, знаешь ту медсестру,\nтерасаву-сан? милая девушка.
+33 r620#6
+ E: Hey. That nurse, Terasawa-san...\nYou know her? Cute girl.
+ R: эй. та медсестра, терасава-сан...\nты её знаешь? милая девушка.
+34 r622#4
+ E: It sounded like she was worried about you.\nBet you'd have a chance with her once you get out of here.
+ R: показалось, она волновалась за тебя.\nдержу пари, у тебя будет шанс с ней, когда ты выйдешь отсюда.
+35 r622#6
+ E: It sounded like she was worried about you.\nOnce you're free, you should ask her out.
+ R: показалось, она волновалась за тебя.\nкак освободишься, пригласи её на свидание.
+36 r623#4
+ E: I dunno.\nIf you'll excuse me.
+ R: не знаю.\nизвините.
+37 r623#6
+ E: ...Yeah.\nIf you'll excuse me.
+ R: ...да.\nизвините.
+38 r624#4
+ E: So Shintani just left you hanging, huh?
+ R: значит, синтани просто бросил тебя, да?
+39 r624#6
+ E: And that was it?\nShintani just left you there?
+ R: и это всё?\nсинтани просто тебя бросил?
+40 r625#4
+ E: He's gotta learn some damn patience.
+ R: ему нужно научиться чёртовому терпению.
+41 r625#6
+ E: He's gotta learn some patience.
+ R: ему нужно научиться терпению.
+42 r626#4
+ E: Maybe so... but this is my case now.\nI can handle it myself.
+ R: может быть... но теперь это моё дело.\nя сам справлюсь.
+43 r626#6
+ E: Maybe... but this is my case now.\nI can handle it on my own.
+ R: может быть... но теперь это моё дело.\nя сам с этим разберусь.
+44 r627#4
+ E: Heh. Okay.
+ R: хех. хорошо.
+45 r627#6
+ E: Heh. Right.
+ R: хех. ладно.
+46 r628
+ E: Yagami-san.
+ R: ягами-сан.
+47 r629
+ E: Hm?
+ R: хм?
+48 r630#4
+ E: Have you seen Mafuyu lately?
+ R: ты видел мафую в последнее время?
+49 r630#6
+ E: Have you met up with Mafuyu recently?
+ R: ты виделся с мафую в последнее \n время?
+50 r631#4
+ E: Where's this coming from?
+ R: к чему это?
+51 r631#6
+ E: Huh? Where's this coming from?
+ R: а? к чему это?
+52 r632#4
+ E: She's just not that great with men.
+ R: она просто не очень ладит с \n мужчинами.
+53 r632#6
+ E: Look, she's not really used to\ndealing with men.
+ R: слушай, она не очень-то привыкла\nиметь дело с мужчинами.
+54 r633#4
+ E: I suggest you be more assertive.
+ R: советую быть понастойчивее.
+55 r633#6
+ E: You should be more assertive.
+ R: тебе следует быть понастойчивее.
+56 r634#4
+ E: Right, okay.
+ R: хорошо, ладно.
+57 r634#6
+ E: Wait, what?
+ R: погоди, что?
+58 r635
+ E: You mean that friend of yours, Saori-kun?
+ R: ты имеешь в виду ту свою \n подругу, саори-кун?
+59 r636#4
+ E: She's got Shintani all riled up.
+ R: она разозлила синтани.
+60 r636#6
+ E: Shintani's all bitter about her.
+ R: синтани из-за неё весь извёлся.
+61 r637#4
+ E: Said he'd've been nicer to you if he knew\nyou had friends who looked like her. Jackass.
+ R: сказал, что был бы к тебе добрее, если бы знал,\nчто у тебя есть такие подруги, как она. придурок.
+62 r637#6
+ E: Said he'd have been nicer to you\nif he knew you had pretty friends like her.
+ R: сказал, что был бы к тебе добрее,\nесли бы знал, что у тебя есть такие красивые подруги, как она.
+63 r638#4
+ E: Hey, nothing's official yet, guys.
+ R: эй, ребята, пока ничего официального.
+64 r638#6 [кальк]
+ E: Nothing's official yet anyway, guys.
+ R: в любом случае, ребята, пока ничего \n официального.
+65 r639#4
+ E: Yet? That word says more than you think.
+ R: пока? это слово говорит больше, чем \n ты думаешь.
+66 r639#6
+ E: "Yet," you say?\nThe word speaks volumes.
+ R: "пока", говоришь?\nэто слово говорит о многом.
+67 r640#4 [кальк]
+ E: Regardless, keep it on the downlow, okay?
+ R: в любом случае, держите это в \n секрете, ладно?
+68 r640#6 [кальк]
+ E: Regardless, no gossiping, okay?
+ R: в любом случае, никаких сплетен, ладно?
+69 r642#4
+ E: I'll keep my lips sealed.
+ R: мои губы запечатаны.
+70 r642#6
+ E: I'll give you space, don't worry.
+ R: не волнуйтесь, я не буду вмешиваться.
+71 r643#4
+ E: Mafuyu-kun's a prosecutor, right? Isn't it kinda\ntaboo for her to date a defense attorney?
+ R: мафую-кун прокурор, верно? разве это не табу —\nвстречаться с адвокатом защиты?
+72 r643#6
+ E: Mafuyu-kun's a prosecutor, right?\nIsn't it kinda taboo to date the defense?
+ R: мафую-кун прокурор, верно?\nразве не табу — встречаться с защитой?
+73 r644#4
+ E: Can we not do this?
+ R: можем мы не говорить об этом?
+74 r644#6
+ E: Can we please stop talking about this?
+ R: можем мы, пожалуйста, перестать говорить об \n этом?
+75 r645#4 [кальк]
+ E: Either way, guess the Okubo case comes first.\nWe're pleading innocent, yeah?
+ R: в любом случае, дело окубо на первом месте.\nмы будем настаивать на невиновности, да?
+76 r645#6 [кальк]
+ E: Either way, guess Shinpei Okubo comes first.\nYou're pleading innocent, yeah?
+ R: в любом случае, синпей окубо на первом месте.\nмы будем настаивать на невиновности, да?
+77 r646
+ E: That's the plan.
+ R: таков план.
+78 r647#4
+ E: What is your plan here?\nThis isn't gonna be an easy win.
+ R: каков твой план?\nэто будет нелёгкая победа.
+79 r647#6
+ E: But how are you going to clinch it?\nDo you have a strategy?
+ R: но как ты собираешься этого добиться?\nу тебя есть стратегия?
+80 r648#4
+ E: Well, I'm working on that. There's one piece\nof evidence that still bothers me.
+ R: ну, я работаю над этим. есть одна улика,\nкоторая меня всё ещё беспокоит.
+81 r648#6
+ E: Well, sorta. There's one piece of evidence\nthat's been bothering me.
+ R: ну, вроде того. есть одна улика,\nкоторая меня всё ещё беспокоит.
+82 r649#4
+ E: Yeah? And what's that?
+ R: да? и что это?
+83 r649#6
+ E: Oh?\nAnd what's that?
+ R: о?\nи что это?
+84 r650
+ E: <color=ｍonologue>(What should I focus on if I want to\nprove Okubo innocent?)</color>
+ R: <color=ｍonologue>(на чём мне сосредоточиться, если я хочу\nдоказать невиновность окубо?)</color>
+85 r651
+ E: Take a look at this.
+ R: взгляни на это.
+86 r652#4
+ E: It's the hospital room\nthe victim was staying in.
+ R: это больничная палата,\nв которой находился пострадавший.
+87 r652#6
+ E: It's the hospital room that the victim\nwas staying in.
+ R: это больничная палата, в которой\nнаходился пострадавший.
+88 r653#4
+ E: This is the last place Waku-san\nwas seen before he disappeared.
+ R: это последнее место, где видели ваку-сана\nперед его исчезновением.
+89 r653#6
+ E: Their witness claims he saw\nWaku-san lying in his bed here.
+ R: их свидетель утверждает, что видел\nваку-сана лежащим в своей постели здесь.
+90 r654#4
+ E: At the time...
+ R: в то время...
+91 r654#6
+ E: But at the time...
+ R: но в то время...
+92 r655#4
+ E: The witness would have seen Waku-san from\nthis angle through the window in the door.
+ R: свидетель видел бы ваку-сана под\nэтим углом через окно в двери.
+93 r655#6
+ E: The witness would have seen Waku-san\nfrom this angle through the window in the door.
+ R: свидетель видел бы ваку-сана\nпод этим углом через окно в двери.
+94 r656
+ E4: But the cabinet here would have\nbeen blocking his face.
+ E6: But the cabinet here would\nhave been blocking his face.
+ R: но этот шкаф\nзакрывал бы его лицо.
+95 r657#4
+ E: Uh-huh.
+ R: ага.
+96 r657#6
+ E: Right.
+ R: верно.
+97 r658
+ E: In other words, there's room to argue that the witness\nnever actually saw Waku-san to begin with.
+ R: другими словами, есть основания утверждать, что свидетель\nвообще не видел ваку-сана.
+98 r659
+ E: It might've just looked like there was somebody in there.\nOr maybe the killer set it up to look that way.
+ R: могло просто показаться, что там кто-то есть.\nили, может быть, убийца подстроил это так, чтобы так казалось.
+99 r660
+ E: And how would that impact the trial?
+ R: и как это повлияет на судебное \n разбирательство?
+100 r661#4
+ E: Well, the premise that the victim was still alive\nat 8 o'clock would no longer be on the table.
+ R: ну, предпосылка о том, что жертва была ещё жива\nв 8 часов, больше не будет рассматриваться.
+101 r661#6
+ E: Well, the premise that the victim was still alive at 8 o'clock\nwould no longer be on the table.
+ R: ну, предпосылка о том, что жертва была ещё жива в 8 часов,\nбольше не будет рассматриваться.
+102 r662#4
+ E: Meaning the crime could have occurred\nduring a much wider time range.
+ R: значит, преступление могло произойти\nв гораздо более широком временном диапазоне.
+103 r662#6
+ E: Meaning the timeframe could be much wider\nthan we initially thought.
+ R: значит, временные рамки могут быть гораздо шире,\nчем мы думали изначально.
+104 r663
+ E: With that in mind, we could claim there's no proof\nthat Okubo took Waku-san out of the room.
+ R: учитывая это, мы могли бы утверждать, что нет никаких доказательств\nтого, что окубо вывел ваку-сана из палаты.
+105 r664#4
+ E: Right. Not bad.
+ R: верно. неплохо.
+106 r664#6
+ E: Right.\nNot bad.
+ R: верно.\nнеплохо.
+107 r665
+ E: This is Waku-san, the victim.
+ R: это ваку-сан, жертва.
+108 r666
+ E: Suffocation is the apparent cause of death,\nbut they still haven't nailed it down conclusively.
+ R: удушье — очевидная причина смерти,\nно они до сих пор не установили её окончательно.
+109 r667#4
+ E: As for his body,\nit was found buried in the mountains of Okutama.
+ R: что касается его тела,\nоно было найдено захороненным в горах окутамы.
+110 r667#6
+ E: As for his body, it was found in\nthe mountains of Okutama.
+ R: что касается его тела, оно было найдено в\nгорах окутамы.
+111 r668
+ E: And Okubo's the one who told them\nwhere it was, right?
+ R: и окубо тот, кто сказал им,\nгде оно находится, верно?
+112 r669#4
+ E: As I've seen,\nhe's admitted to that much at least.
+ R: насколько я видел,\nон, по крайней мере, в этом признался.

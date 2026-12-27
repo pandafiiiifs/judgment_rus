@@ -1,0 +1,354 @@
+## speech_list_judge_main_c13
+1 r496#6
+ E: Higashi-aniki. Finally got me the man himself, huh?\nYagami-san.
+ R: хигаси-аники. наконец-то привел ко мне самого человека, а?\nягами-сан.
+2 r497
+ E: Huh?
+ R: а?
+3 r498
+ E: Easy. It's okay.
+ R: спокойно. всё в порядке.
+4 r499#4
+ E: Need something from me?
+ R: что-то нужно от меня?
+5 r499#6
+ E: What do you want with me?
+ R: что тебе от меня нужно?
+6 r500#4
+ E: Our patriarch is dead. And I hear you've\ngot the scoop on who did it.
+ R: наш патриарх мёртв. и я слышал, что ты\nзнаешь, кто это сделал.
+7 r500#6 [кальк]
+ E: Our patriarch's dead. And I hear\nyou know who did it.
+ R: наш патриарх мёртв. и я слышал,\nчто ты знаешь, кто это сделал.
+8 r501#4 [кальк]
+ E: You know who the Mole is.\nAnd I want you to tell us.
+ R: ты знаешь, кто такой крот.\nи я хочу, чтобы ты нам рассказал.
+9 r501#6 [кальк]
+ E: How 'bout it? You know who the Mole is.\nSo I want you to tell us.
+ R: как насчёт этого? ты знаешь, кто такой крот.\nтак что я хочу, чтобы ты нам рассказал.
+10 r502#4
+ E: So you want revenge.
+ R: так вы хотите отомстить.
+11 r502#6
+ E: You want your revenge?
+ R: вы хотите отомстить?
+12 r503#4
+ E: We don't just want it. We need to get it.\nAll part of bein' a yakuza.
+ R: мы не просто хотим этого. нам нужно это сделать.\nэто часть жизни якудза.
+13 r503#6
+ E: Nah, we don't want it. We <font_kind=yakuza_italic>need</font_kind> it.\nJust part of bein' a yakuza.
+ R: не, мы не хотим. нам нужно это сделать.\nэто просто часть жизни якудза.
+14 r504#4
+ E: We're gonna massacre\nthe son of a bitch!
+ R: мы прикончим\nэтого сукина сына!
+15 r504#6
+ E: We'll massacre the son of a bitch!
+ R: мы прикончим этого сукина сына!
+16 r505
+ E: You can't handle it.
+ R: вам с этим не справиться.
+17 r506
+ E: The fuck you say to me!?
+ R: что ты сказал!?
+18 r507#4
+ E: I've told 'em that already,\nbut they won't listen.
+ R: я уже говорил им это,\nно они не слушают.
+19 r507#6
+ E: It's in one ear, out the next here.
+ R: у них в одно ухо влетает, \n а из другого вылетает.
+20 r508#4
+ E: So... what do you want me to do?
+ R: и... что ты хочешь, чтобы я \n сделал?
+21 r508#6
+ E: And you want me\nto do what, exactly?
+ R: и что ты хочешь,\nчтобы я сделал, конкретно?
+22 r509#4
+ E: I mean, you're a lawyer, yeah?\nIsn't persuasion your job?
+ R: в смысле, ты же адвокат, да?\nразве убеждать - не твоя работа?
+23 r509#6
+ E: A lawyer persuades, right?\nSo persuade 'em.
+ R: адвокат убеждает, верно?\nтак убеди их.
+24 r510#4
+ E: You can't worm your way outta this.\nTell us who the Mole is.
+ R: тебе не отвертеться.\nскажи нам, кто крот.
+25 r510#6
+ E: You can't worm your way outta this.\nWe want the Mole, so start talking.
+ R: тебе не отвертеться.\nнам нужен крот, так что начинай говорить.
+26 r511
+ E: Or do you need a little encouragement?
+ R: или тебе нужно небольшое поощрение?
+27 r512
+ E: Kengo!
+ R: кенго!
+28 r513#4
+ E: I'm rebuildin' this family one way or another.\nNow stand the fuck down, Aniki!
+ R: я восстановлю эту семью, так или иначе.\nа теперь отойди на хрен, аники!
+29 r513#6
+ E: Matsugane's gone... but I'm saving this family.\nNow stand the fuck down, Aniki!
+ R: мацугане ушёл... но я спасу эту семью.\nа теперь отойди на хрен, аники!
+30 r514
+ E: You... goddamn...
+ R: ты... чёрт...
+31 r515#4
+ E: All right. If you wanna know\nthat bad... I'll tell you.
+ R: ладно. если вам так\nнужно знать... я скажу.
+32 r515#6
+ E: If you wanna know the Mole's identity\nthat bad... I'll tell you.
+ R: если вам так нужно знать личность крота,\n... я скажу.
+33 r516
+ E: Huh? But...
+ R: а? но...
+34 r517
+ E: Who is he?
+ R: кто он?
+35 r518#4
+ E: Kuroiwa. From the Tokyo PD.\nOrganized crime.
+ R: куроива. из токийского департамента полиции.\nотдел по борьбе с организованной преступностью.
+36 r518#6
+ E: A Kamurocho cop. Organized Crime Division.\nName's Kuroiwa.
+ R: коп из камурочо. отдел по борьбе с организованной преступностью.\nзовут куроива.
+37 r519
+ E: Bastard's a cop...?
+ R: этот ублюдок - коп...?
+38 r520#4
+ E: It doesn't end with him, though. Kuroiwa's just a tool\nfor the people really behind all this.
+ R: но это ещё не всё. куроива - всего лишь инструмент\nв руках тех, кто на самом деле стоит за всем этим.
+39 r520#6
+ E: But you should know... It doesn't end with him.\nKuroiwa's just a tool for the people really behind all this.
+ R: но ты должен знать... на нём всё не заканчивается.\nкуроива — лишь инструмент в руках тех, кто действительно стоит за всем этим.
+40 r521#4
+ E: They're not afraid of some small-time\nyakuza thugs.
+ R: их не испугаешь мелкими\nбандитами-якудза.
+41 r521#6
+ E: Guys like him? They're not afraid of some\nthird-string yakuza thugs.
+ R: такие, как он? их не испугаешь какими-то\nтретьесортными якудза.
+42 r522#4
+ E: Oh shut up.
+ R: да заткнись ты.
+43 r522#6
+ E: The fuck!?
+ R: какого хрена!?
+44 r523#4
+ E: That's why I'm gonna\nbeat them myself, in court.
+ R: поэтому я сам разберусь с ними \n в суде.
+45 r523#6
+ E: That's why I'm gonna beat them\nmyself, in court.
+ R: поэтому я сам побью их\nв суде.
+46 r524#4
+ E: You? You seriously think you can do that?
+ R: ты? ты серьёзно думаешь, что сможешь?
+47 r524#6
+ E: You? You think... you're gonna take...\nthis Kuroiwa guy...?
+ R: ты? ты думаешь... ты собираешься...\nосилить этого куроиву?..
+48 r525
+ E: ...Yeah.
+ R: ...да.
+49 r526#4
+ E: Matsugane-san was like a father to me, for the last\n20 years. I knew him longer than you guys.
+ R: мацуганэ-сан был мне как отец на протяжении\nпоследних 20 лет. я знал его дольше, чем вы.
+50 r526#6
+ E: Matsugane-san was like a father to me,\nfor twenty good years. I knew him longer than you guys.
+ R: мацуганэ-сан был мне как отец\nна протяжении двадцати лет. я знал его дольше, чем вы.
+51 r527#4
+ E: I want revenge as bad as you. Maybe more.\nCan you let me handle this one?
+ R: я жажду мести не меньше вашего. может быть, даже больше.\nможете оставить это дело мне?
+52 r527#6
+ E: So... I want revenge for the old man, too.\nCan you let me handle this one?
+ R: так что... я тоже хочу отомстить за старика.\nможете оставить это дело мне?
+53 r529#4
+ E: I owe you one, Yagami.
+ R: я твой должник, ягами.
+54 r529#6
+ E: Yagami... I owe you one.
+ R: ягами... я твой должник.
+55 r530
+ E: Don't mention it. Later.
+ R: не стоит. ещё увидимся.
+56 r531#4
+ E: Killin' Kuroiwa wouldn't accomplish shit.\nHe's just the tip of this whole fucked up iceberg.
+ R: убийство куроивы ничего бы не дало.\nон лишь верхушка этого грёбаного айсберга.
+57 r531#6
+ E: Killin' Kuroiwa wouldn't accomplish shit.\nWe need the guys pulling the strings.
+ R: убийство куроивы ничего бы не дало.\nнам нужны те, кто дёргает за ниточки.
+58 r532#4
+ E: Let Yagami do this.
+ R: пусть ягами этим займётся.
+59 r532#6
+ E: Let Yagami handle this.
+ R: пусть ягами займётся этим.
+60 r533#4
+ E: You might even wanna\nconsider helpin' him.
+ R: можешь даже\nподумать о том, чтобы помочь ему.
+61 r533#6
+ E: If you wanna help,\nI'm sure he could use it.
+ R: если хочешь помочь,\nуверен, он не откажется.
+62 r536
+ E: Yo.
+ R: йо.
+63 r537
+ E4: Sorry Higashi pulled you into that.
+ E6: Sorry Higashi dragged you into that. 
+ R: извини, что хигаси втянул тебя в \n это.
+64 r538#4
+ E: Were you spying on me?
+ R: ты что, шпионил за мной?
+65 r538#6
+ E: ...Were you spying on me?
+ R: ...ты что, шпионил за мной?
+66 r539#4
+ E: Not too hard when you've got a drone.
+ R: это несложно, когда у тебя есть \n дрон.
+67 r539#6
+ E: I mean... I've got a drone.
+ R: ну... у меня есть дрон.
+68 r540#4
+ E: I guess not, no.
+ R: полагаю, что нет.
+69 r540#6
+ E: Ha, you got me there.
+ R: ха, тут ты меня подловил.
+70 r541#4 * [кальк]
+ E: Anyways, with Matsugane-san gone, the family's\nbeen driftin' in the wind like a kite without a string.
+ R: в любом случае, после ухода мацуганэ-сана семья\nболтается на ветру, как воздушный змей без верёвки.
+71 r541#6
+ E: Now that Matsugane-san's gone, the family's driftin'.\nLike a kite with its string cut.
+ R: теперь, когда мацуганэ-сана нет, клан болтается.\nкак воздушный змей с обрезанной нитью.
+72 r542#4
+ E: Looks like you brought 'em\nback down to Earth, though.
+ R: похоже, ты всё же\nвернул их на землю.
+73 r542#6
+ E: From the looks of that mess upstairs, though,\nyou brought 'em back down.
+ R: судя по тому бардаку наверху,\nты вернул их на землю.
+74 r543
+ E: Thanks, man.
+ R: спасибо, приятель.
+75 r544#4
+ E: You hit your head or something?
+ R: ты головой ударился, что ли?
+76 r544#6
+ E: Hey, how hard did they hit you?
+ R: слушай, как сильно они тебя приложили?
+77 r545#4
+ E: Yeah, yeah, make your jokes.\nJust don't say I never said it.
+ R: да-да, шути себе.\nтолько не говори, что я тебя не предупреждал.
+78 r545#6
+ E: Sure, make your jokes.\nJust don't say I never said it.
+ R: конечно, шути себе.\nтолько не говори, что я тебя не предупреждал.
+79 r546
+ E: Right.
+ R: так.
+80 r547#4
+ E: We'll need to take a taxi\nto the ADDC, right?
+ R: нам нужно взять такси\nдо центра, верно?
+81 r547#6
+ E: We'll need a taxi to take us\nto the ADDC.
+ R: нам нужно взять такси, чтобы добраться\nдо центра.
+82 r548
+ E: I knew it would all work out.
+ R: я знал, что всё получится.
+83 r549#4
+ E: What do you mean?
+ R: что ты имеешь в виду?
+84 r549#6
+ E: Hm? What would?
+ R: хм? что получится?
+85 r550
+ E: Seeing Kido without an appointment.\nThat video has some serious power.
+ R: увидеть кидо без записи.\nэто видео имеет серьёзную силу.
+86 r551#4
+ E: You can thank Saori-san for that.
+ R: за это можешь поблагодарить саори-сан.
+87 r551#6
+ E: Thank Saori-san for that.
+ R: поблагодари саори-сан за это.
+88 r552#4
+ E: Afternoon.
+ R: добрый день.
+89 r552#6
+ E: ...Hi.
+ R: ...здравствуйте.
+90 r553#4
+ E: Sorry to barge in.
+ R: извините, что врываюсь.
+91 r553#6
+ E: Sorry for the imposition.
+ R: извините за вторжение.
+92 r554#4
+ E: We know you're busy.
+ R: мы знаем, что вы заняты.
+93 r554#6
+ E: We know you're a busy man.
+ R: мы знаем, что вы занятой человек.
+94 r555#4
+ E: Take a seat.
+ R: присаживайтесь.
+95 r555#6
+ E: Please, sit.
+ R: пожалуйста, присаживайтесь.
+96 r557
+ E: Well...\nLet's get straight to the point.
+ R: что ж...\nдавайте сразу к делу.
+97 r558#4
+ E: We'd like to call you to the stand\nas a witness in Ayabe's trial.
+ R: мы бы хотели вызвать вас в суд\nв качестве свидетеля на процессе аябэ.
+98 r558#6
+ E: Kido-san, we want you to be a witness for us\nat Ayabe's trial.
+ R: кидо-сан, мы хотим, чтобы вы выступили свидетелем\nна процессе аябэ.
+99 r559
+ E: That's not possible.
+ R: это невозможно.
+100 r560#4
+ E: Would this change your mind?
+ R: а это изменит ваше мнение?
+101 r560#6
+ E: Does this change things?
+ R: это меняет дело?
+102 r561
+ E: Do what you will.
+ R: делайте, что хотите.
+103 r562
+ E: Wait... really?
+ R: подождите... правда?
+104 r563#4
+ E: Ichinose is unstoppable,\nand my testimony won't change that.
+ R: итиносе не остановить,\nи мои показания ничего не изменят.
+105 r563#6
+ E: Ichinose is unstoppable, and my testimony\nwon't change that.
+ R: итиносе не остановить, и мои показания\nничего не изменят.
+106 r564
+ E4: You're up against everyone who stands to gain from AD-9.\nIncluding patients who it would save and their families.
+ E6: You're up against everyone who stands to gain from AD-9.\nThat includes the patients it would save and their families.
+ R: вы идёте против всех, кто заинтересован в ад-9.\nвключая пациентов, которых он может спасти, и их семьи.
+107 r565
+ E: You can't win.
+ R: вам не победить.
+108 r566#4
+ E: Not how things stand, no.\nBut that's exactly why we need your testimony.
+ R: при текущем положении дел — нет.\nно именно поэтому нам и нужны ваши показания.
+109 r566#6
+ E: Not how things stand, no. But that's exactly why\nwe need your testimony.
+ R: при текущем положении дел — нет. но именно поэтому\nнам и нужны ваши показания.
+110 r567#4
+ E: I have no obligation to help you.\nIf you truly want to release the video, release it.
+ R: я не обязан вам помогать.\nесли вы действительно хотите опубликовать видео — публикуйте.
+111 r567#6
+ E: I have no obligation to help you.\nAnd the video...? Release it if you want.
+ R: я не обязан вам помогать.\nа видео...? публикуйте, если хотите.
+112 r568#4
+ E: You are aware of the consequences\nthat would have, right?
+ R: вы осознаёте последствия,\nкоторые это повлечёт, верно?
+113 r568#6
+ E: If we upload that, do you realize\nwhat'll happen?
+ R: если мы опубликуем это, вы понимаете,\nчто произойдёт?
+114 r569#4
+ E: I'll become the laughing stock of\nthe scientific world. My career will be over.
+ R: я стану посмешищем для\nвсего научного мира. моя карьера будет окончена.
+115 r569#6
+ E: I'll be a laughingstock. My industry will denounce me.\nMy career will be over.
+ R: я стану посмешищем. индустрия отвернётся от меня.\nмоя карьера будет окончена.
+116 r570#4
+ E: But I'd rather that than make an enemy\nof Ichinose. I'm not ready to die just yet.
+ R: но я предпочту это, чем наживать врага\nв лице итиносе. я ещё не готов умереть.
+117 r570#6
+ E: But... I'd rather that than make an enemy of Ichinose.\nI'm not ready to die just yet.
+ R: но... я предпочту это, чем наживать врага в лице итиносе.\nя ещё не готов умереть.

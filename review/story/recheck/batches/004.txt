@@ -1,0 +1,148 @@
+## speech_list_judge_main_c01
+1 r278#6 [смысл; смысл]
+ -1 Nope. Three bodies and not a single suspect\nisn't exactly a boost to the ol' credibility. | не-а. три трупа и ни одного подозреваемого —\nэто не особо повышает доверие.
+ E: They just want to close the case,\neven if they have to force it through.
+ O: они просто хотят закрыть это дело,\nдаже если придётся действовать силой.
+ N: они просто хотят закрыть это дело,\nдаже если придётся подгонять факты.
+ W: то же, вариант #6
+ +1 The victim was a yakuza, anyway.\nNot like anyone cares who killed him. | жертва всё равно была якудза.\nне то чтобы кого-то волновало, кто его убил.
+2 r283#4 [калька; калька]
+ -1 First, the victim was a Kansai yakuza from a group that's been making\ninroads in Kamurocho. And picking fights with the Tojo Clan along the way. | во-первых, жертва была якудза из кансая, из группировки, которая\nпродвигалась в камуро-тё. и по пути ввязывалась в драки с кланом тодзё.
+ E: Odds are this was a Tojo guy wanting to send a message.\nAnd as you know, Hamura fits the bill.
+ O: скорее всего, это был парень из тодзё, который хотел отправить послание.\nи, как ты знаешь, хамура подходит на эту роль.
+ N: скорее всего, это был парень из тодзё, который хотел преподать урок.\nи, как ты знаешь, хамура подходит на эту роль.
+ W: «send a message» → не «отправить послание»
+ +1 And the other reason? | а вторая причина?
+3 r283#6 [калька; калька]
+ -1 First, the victim was a Kansai yakuza from a group that's been making\ninroads in Kamurocho. And picking fights with the Tojo Clan along the way. | во-первых, жертва была якудза из кансая, из группировки, которая\nпродвигалась в камуро-тё. и по пути ввязывалась в драки с кланом тодзё.
+ E: Odds are, this was a Tojo yakuza wanting to send a message.\nAnd, well, Hamura fits the bill.
+ O: скорее всего, это был якудза из тодзё, который хотел отправить послание.\nи, ну, хамура подходит на эту роль.
+ N: скорее всего, это был якудза из тодзё, который хотел преподать урок.\nи, ну, хамура подходит на эту роль.
+ W: то же, вариант #6
+ +1 And the other reason? | а вторая причина?
+4 r289#6 [калька; калька]
+ -1 Personally I don't know, don't care.  | лично я не знаю, мне всё\nравно.
+ E: If he says he's innocent, I gotta prove he's innocent.\nThat's what a defense lawyer does.
+ O: если он говорит, что невиновен, я должен доказать его невиновность.\nэто работа адвоката защиты.
+ N: если он говорит, что невиновен, я должен доказать его невиновность.\nв этом и есть работа адвоката.
+ W: «defense lawyer» → не «адвокат защиты»
+ +1 And Hamura? What's he said to you? | а хамура? что он тебе сказал?
+5 r294#4 [калька; калька]
+ -1 I think I know enough.\nWe should get to the station. | думаю, я знаю достаточно.\nнам пора в участок.
+ E: You go on ahead. I've got some calls\nto make first. Just take a cab there.
+ O: ты иди вперёд. мне нужно сделать\nнесколько звонков. просто возьми такси.
+ N: иди без меня. мне нужно сделать\nнесколько звонков. просто возьми такси.
+ W: «go on ahead» → не «иди вперёд»
+ +1 Will do. | так и сделаю.
+6 r294#6 [калька; калька]
+ -1 I think I know enough.\nWe should get to the station. | думаю, я знаю достаточно.\nнам пора в участок.
+ E: You go on ahead. I've got some calls to make first.\nA Kamurocho taxi's probably your best bet.
+ O: иди вперёд. мне нужно сначала сделать пару звонков.\nдумаю, лучше всего тебе подойдёт такси камурочо.
+ N: иди без меня. мне нужно сначала сделать пару звонков.\nдумаю, лучше всего тебе подойдёт такси камурочо.
+ W: то же, вариант #6
+ +1 Okay. | ладно.
+7 r296#4 [смысл; смысл]
+ -1 Will do. | так и сделаю.
+ E: Actually, I'm good.\nSee you at the station.
+ O: вообще-то, не надо.\nувидимся на станции.
+ N: вообще-то, не надо.\nувидимся в участке.
+ W: «station» — полицейский участок, а не «станция»
+ +1 Shintani asked for you specifically, huh?\nWonder what the case is. | синтани попросил именно тебя, да?\nинтересно, что за дело.
+8 r296#6 [смысл; смысл]
+ -1 Okay. | ладно.
+ E: Nothing. See you at the station.
+ O: ничего. увидимся на станции.
+ N: ничего. увидимся в участке.
+ W: то же, вариант #6
+ +1 Shintani asked for you specifically, huh...?\nMust be some case. | синтани попросил именно тебя, да...?\nдолжно быть, какое-то важное дело.
+9 r300#4 [калька; калька]
+ -1 Leaving already, Tak?\nAnd only one drink in? | уже уходишь, так?\nи это после одного стаканчика?
+ E: What can I say, I'm a busy man.
+ O: что я могу сказать, я занятой \n человек.
+ N: что поделать, я занятой человек.
+ W: «what can I say» → не «что я могу сказать»
+ +1 Funny you should say that.\nAnother customer of mine has a job for you. | кстати, о делах.\nу ещё одного моего клиента есть для тебя работа.
+10 r301#4 [калька; калька]
+ -1 What can I say, I'm a busy man. | что поделать, я занятой человек.
+ E: Funny you should say that.\nAnother customer of mine has a job for you.
+ O: забавно, что ты это сказал.\nу ещё одного моего клиента есть для тебя работа.
+ N: кстати, о делах.\nу ещё одного моего клиента есть для тебя работа.
+ W: «funny you should say that» → не «забавно, что ты это сказал»
+ +1 Tell you about it when\nyou're not so swamped, okay? | расскажу тебе о ней, когда\nты будешь не так занят, ладно?
+11 r307#4 [калька; калька]
+ -1 Another customer of mine has a job for you, Tak.\nCome back when you and Shintani-sensei are done. | у ещё одного моего клиента есть для тебя работа, так.\nвозвращайся, когда вы с синтани-сэнсэем закончите.
+ E: We just keep running into each other\ntonight, eh Tak? Why the long face?
+ O: мы просто продолжаем сталкиваться друг с другом\nсегодня вечером, а, так? чего такой хмурый?
+ N: что-то мы сегодня всё время сталкиваемся,\nа, так? чего такой хмурый?
+ W: «we just keep running into each other» → не «просто продолжаем сталкиваться»
+ +1 Hamura-san. | хамура-сан.
+12 r323#4 [смысл; смысл]
+ -1 You'll drop me? | вы бросите меня?
+ E: Better. I'll make sure the prosecution\nputs you away for life.
+ O: лучше. я позабочусь о том, чтобы обвинение\nупекло вас за решётку пожизненно.
+ N: кое-что похуже. я позабочусь о том, чтобы обвинение\nупекло вас за решётку пожизненно.
+ W: «better» здесь — «даже больше того», а не «лучше»
+ +1 This is bullshit!\nJust like you did that serial killer, huh!? | что за бред!\nтак же, как с тем серийным убийцей, да!?
+13 r331#4 [калька; калька]
+ -1 Well, he proved us all wrong.\nMurdered his girlfriend in cold blood.  | ну, он доказал, что мы все ошибались.\nхладнокровно убил свою девушку.
+ E: C'mon, Tak. Let's be honest about what you\nwere really focused on at the time.
+ O: да ладно, так. давай начистоту, на чём ты \n, на самом деле был сосредоточен в то время.
+ N: да ладно, так. давай начистоту:\nчто тебя тогда на самом деле волновало?
+ W: «what you were really focused on» — калька; плюс повреждённый перенос «\n,»
+ +1 You wanted that precious acquittal so bad, you didn't even\nstop to think you were setting a murderer loose. Right? | ты так сильно хотел этого драгоценного оправдания, что даже\nне удосужился подумать, что выпускаешь на свободу убийцу. верно?
+14 r332#6 [калька; калька]
+ -1 Tak... All you wanted back then was a "not guilty"\nverdict. Didn't matter how you got it. | так... всё, чего ты тогда хотел, это вердикт "невиновен".\nневажно, как ты его получишь.
+ E: You didn't even consider that he might actually\nbe a bad guy. A killer. Right? Let's be honest here.
+ O: ты даже не рассматривал, что он на самом деле \n, может быть плохим парнем. убийцей. верно? давай будем честны.
+ N: тебе даже в голову не пришло, что он может\nоказаться плохим парнем. убийцей. верно? давай начистоту.
+ W: «you didn't even consider» → не «ты даже не рассматривал»; повреждённый перенос
+ +1 What happened to\n"innocent until proven guilty"? | а как же\nпрезумпция невиновности?
+15 r333#4 [калька; калька]
+ -1 You wanted that precious acquittal so bad, you didn't even\nstop to think you were setting a murderer loose. Right? | ты так сильно хотел этого драгоценного оправдания, что даже\nне удосужился подумать, что выпускаешь на свободу убийцу. верно?
+ E: What happened to\n"innocent until proven guilty"?
+ O: как насчёт \n, "невиновен, пока не доказано обратное"?
+ N: а как же\nпрезумпция невиновности?
+ W: «innocent until proven guilty» — презумпция невиновности; повреждённый перенос «\n,»
+ +1 Try saying that to\nEmi Terasawa's parents. | попробуй сказать это\nродителям эми терасавы.
+16 r333#6 [калька; калька]
+ -1 You didn't even consider that he might actually\nbe a bad guy. A killer. Right? Let's be honest here. | тебе даже в голову не пришло, что он может\nоказаться плохим парнем. убийцей. верно? давай начистоту.
+ E: What happened to\n"innocent until proven guilty"?
+ O: как насчёт \n, "невиновен, пока не доказано обратное"?
+ N: а как же\nпрезумпция невиновности?
+ W: «innocent until proven guilty» — презумпция невиновности; повреждённый перенос «\n,»
+ +1 Try saying that to\nEmi Terasawa's parents. | попробуй сказать это\nродителям эми терасавы.
+17 r337#4 [калька; калька]
+ -1 That's why you quit, right?\nYou couldn't face them. | вот почему ты ушёл, верно?\nты не смог посмотреть им в глаза.
+ E: Think we could maybe\nget back to the case?
+ O: думаю, может, мы могли бы \n, вернуться к делу?
+ N: может,\nвернёмся к делу?
+ W: «think we could maybe» — громоздкая калька; повреждённый перенос
+ +1 Sure, why not. | конечно, почему нет.
+18 r337#6 [калька; калька]
+ -1 Then again, if you had the balls to face them...\nMaybe you'd still be a lawyer. | опять же, если бы у тебя хватило духу посмотреть им в глаза...\nможет, ты бы всё ещё был адвокатом.
+ E: Uh... I'd really rather get back to this case.\nIs that okay?
+ O: э-э... я бы очень хотел вернуться к этому делу. \n. это нормально?
+ N: э-э... давайте лучше вернёмся к делу.\nхорошо?
+ W: «is that okay?» → не «это нормально?»
+ +1 ...Yeah, sure. | ...да, конечно.
+19 r342#4 [калька; калька]
+ -1 I'm fine. Keep going. | я в порядке. продолжай.
+ E: My apologies.
+ O: мои извинения.
+ N: прошу прощения.
+ W: «my apologies» → не «мои извинения»
+ +1 Now, let's start with the victim. Toshiro Kume,\n34 at his time of death. A member of the Kansai-based Kyorei Clan. | итак, начнём с жертвы. тосиро кумэ,\n34 года на момент смерти. член клана кёрэй из кансая.
+20 r342#6 [калька; калька]
+ -1 I'm fine. Keep going. | я в порядке. продолжай.
+ E: My humble apologies...
+ O: мои смиренные извинения...
+ N: покорнейше прошу прощения...
+ W: «my humble apologies» → не «мои смиренные извинения»
+ +1 Anyway... The victim was a Kyorei Clan yakuza.\nToshiro Kume, age 34. | в общем... жертва была якудза из клана кёрэй.\nтосиро кумэ, 34 года.
+21 r348#4 [калька; калька]
+ -1 Yup. | ага.
+ E: Did the police say what evidence points to you\nbeing the killer? Do they have anything substantial?
+ O: сказала ли полиция, какие улики указывают на то, что \n, ты убийца? у них есть что-нибудь существенное?
+ N: полиция сказала, какие улики указывают на то,\nчто ты убийца? у них есть что-нибудь существенное?
+ W: «сказала ли полиция» — калька вопроса; повреждённый перенос
+ +1 Nope, bastards are keeping their lips sealed.\nAin't that right, Shintani-sensei? | не-а, ублюдки держат рот на замке.\nверно, синтани-сэнсэй?

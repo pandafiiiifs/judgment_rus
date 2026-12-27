@@ -1,0 +1,190 @@
+## speech_list_judge_main_c12
+1 r382#4 [калька; калька]
+ -1 You're not here to discuss AD-9? | вы здесь не для того, чтобы\nобсуждать ad-9?
+ E: You're more interesting\nthan some stuffy old drug.
+ O: вы интереснее, \nчем какое-то душное старое лекарство.
+ N: вы интереснее,\nчем какое-то скучное лекарство.
+ W: «stuffy» → не «душное»
+ +1 I see.\nThis is better than I was expecting. | ясно.\nэто лучше, чем я ожидала.
+2 r382#6 [калька; калька]
+ -1 You're not here to discuss AD-9? | вы здесь не для того, чтобы\nобсуждать ad-9?
+ E: Right. After all... The man is more\ninteresting than his creation.
+ O: верно. в конце концов... человек интереснее, \nчем его творение.
+ N: верно. ведь... человек интереснее,\nчем его творение.
+ W: «after all» → не «в конце концов»
+ +1 I see. This is better than\nI was expecting. | ясно. это лучше, чем\nя ожидала.
+3 r384#4 [калька; калька]
+ -1 I see.\nThis is better than I was expecting. | ясно.\nэто лучше, чем я ожидала.
+ E: So will you tell me, big boy?
+ O: так ты расскажешь мне, большой мальчик?
+ N: так ты мне расскажешь, красавчик?
+ W: «big boy» → не «большой мальчик»
+ +1 Well, there's a lot I could say, heh.\nI'm just not sure I should say it here. | ну, я мог бы многое рассказать, хех.\nтолько не уверен, что стоит говорить это здесь.
+4 r387#4 [калька; калька]
+ -1 Huh? But it's just the two of us...\nYou can do whatever you want. | а? но здесь только мы вдвоём...\nты можешь делать всё, что хочешь.
+ E: You're even more aggressive\nthan I expected.
+ O: ты ещё агрессивнее, \nчем я ожидал.
+ N: ты ещё напористее,\nчем я ожидал.
+ W: «aggressive» здесь — напористая, а не «агрессивная»
+ +1 Not yet.\nWork comes first. | пока нет.\nсначала работа.
+5 r387#6 [калька; калька]
+ -1 Hmm? But it's just the two of us...\nWhy ever not? | хммм? но здесь только мы вдвоём...\nпочему бы и нет?
+ E: Well, it <font_kind=yakuza_italic>is</font_kind> just us...\nYou <font_kind=yakuza_italic>are</font_kind> aggressive!
+ O: ну, здесь только мы... \nвы агрессивны!
+ N: ну, здесь только мы...\nа вы напористая!
+ W: то же
+ +1 Work before play, good sir.\nPatience is a virtue. | сначала работа, любезный.\nтерпение — это добродетель.
+6 r390#4 [калька; калька]
+ -1 Heh. Yes, I suppose the real\nfun can wait until later. | хех. да, полагаю, настоящее \nвеселье может подождать до поры до времени.
+ E: Well played, Saori-san.
+ O: отличная игра, саори-сан.
+ N: отлично сыграно, саори-сан.
+ W: «well played» → не «отличная игра»
+ +1 I'd like to hear how AD-9 is progressing. | я хотела бы узнать, как идут\nдела с ad-9.
+7 r390#6 [калька; калька]
+ -1 Heh. Yes, I suppose the real fun\ncan wait until later. | хех. да, полагаю, настоящее веселье \nможет подождать до поры до времени.
+ E: Nice going. Well played, Saori-san.
+ O: молодец. отличная игра, саори-сан.
+ N: молодец. отлично сыграно, саори-сан.
+ W: то же
+ +1 I'd like to hear how AD-9 is progressing. | я хотела бы узнать, как идут\nдела с ad-9.
+8 r391#4 [калька; калька]
+ -1 Well played, Saori-san. | отлично сыграно, саори-сан.
+ E: I'd like to hear how AD-9 is progressing.
+ O: я хотела бы услышать, как продвигается \n ad-9.
+ N: я хотела бы узнать, как идут\nдела с ad-9.
+ W: «как продвигается ad-9» — дословно
+ +1 Oh, that.\nI should have known... | а, это.\nтак и знал...
+9 r391#6 [калька; калька]
+ -1 Nice going. Well played, Saori-san. | молодец. отлично сыграно, саори-сан.
+ E: I'd like to hear how AD-9 is progressing.
+ O: я хотела бы услышать, как продвигается \n ad-9.
+ N: я хотела бы узнать, как идут\nдела с ad-9.
+ W: «как продвигается ad-9» — дословно
+ +1 Oh... I should have known. | а... так и знал.
+10 r392#4 [калька; калька]
+ -1 I'd like to hear how AD-9 is progressing. | я хотела бы узнать, как идут\nдела с ad-9.
+ E: Oh, that.\nI should have known...
+ O: а, это. \nя должен был знать...
+ N: а, это.\nтак и знал...
+ W: «I should have known» → не «я должен был знать»
+ +1 Is something wrong? | что-то не так?
+11 r392#6 [калька; калька]
+ -1 I'd like to hear how AD-9 is progressing. | я хотела бы узнать, как идут\nдела с ad-9.
+ E: Oh... I should have known.
+ O: а... я должен был знать.
+ N: а... так и знал.
+ W: то же
+ +1 Is something wrong? | что-то не так?
+12 r398#4 [калька; калька]
+ -1 It comes with the job, yes... But I'm sick\nof parroting the same thing over and over again. | это издержки профессии, да... но меня тошнит\nот того, что я повторяю одно и то же снова и снова.
+ E: Kido's losing interest.\nWhat are you gonna do?
+ O: кидо теряет интерес.\nчто ты собираешься делать?
+ N: кидо теряет интерес.\nчто будешь делать?
+ W: «what are you gonna do?» → не «что ты собираешься делать?»
+ +1 What do you mean, "what are you gonna do"?\nMy heart's racing over here... | что значит "что будешь делать"?\nу меня тут сердце колотится...
+13 r399#4 [калька; калька]
+ -1 Kido's losing interest.\nWhat are you gonna do? | кидо теряет интерес.\nчто будешь делать?
+ E: What do you mean, "what are you gonna do"?\nMy heart's racing over here...
+ O: что значит "что ты собираешься делать"?\nу меня тут сердце колотится...
+ N: что значит "что будешь делать"?\nу меня тут сердце колотится...
+ W: то же
+ +1 Your heart, you say?\nLet me see... | твоё сердце, говоришь?\nдай-ка посмотрю...
+14 r403#4 [калька; калька]
+ -1 Heh, your heartbeat\nseems normal to me. | хех, твой пульс\nмне кажется нормальным.
+ E: Ugh, he's even more disgusting\nthan I thought. You okay, Saori-san?
+ O: фу, он ещё более отвратительный,\nчем я думал. ты в порядке, саори-сан?
+ N: фу, он ещё отвратительнее,\nчем я думал. ты в порядке, саори-сан?
+ W: «ещё более отвратительный» — громоздко
+ +1 A little surprised, but yes,\nI'm okay. Thank you. | немного удивлена, но да,\nя в порядке. спасибо.
+15 r403#6 [калька; калька]
+ -1 You're fine. Perfectly normal heartbeat.\nHeh heh heh... | ты в порядке. совершенно нормальный пульс.\nхе-хе-хе...
+ E: Ugh, Kido's even more disgusting than I thought.\nHang in there, Saori-san.
+ O: фу, кидо ещё более отвратительный, чем я думал.\nдержись там, саори-сан.
+ N: фу, кидо ещё отвратительнее, чем я думал.\nдержись, саори-сан.
+ W: то же; «держись там» — калька
+ +1 I suppose I was just a little flustered.\nThank you for your concern. | полагаю, я просто немного растерялась.\nспасибо за беспокойство.
+16 r435#4 [калька; калька]
+ -1 Awooo! | аууу!
+ E: Uhhh... Well, whatever floats\nhis boat, I guess...
+ O: эээ... ну, что бы его\nни заводило, наверное...
+ N: эээ... ну, у каждого\nсвои причуды...
+ W: «whatever floats his boat» → не «что бы его ни заводило»
+ +1 Huh? Wait, Saori-san...\nAre you... really gonna keep going? | а? погоди, саори-сан...\nты... правда собираешься продолжать?
+17 r436#6 [смысл; смысл]
+ -1 The hell was that...?\nWell, if it works for him... | что это за хрень была...?\nну, если ему так нравится...
+ E: Huh? Uh, hello?\nSaori-san, are you still going?
+ O: а? эм, алло?\nсаори-сан, ты всё ещё там?
+ N: а? эм, алло?\nсаори-сан, ты что, продолжаешь?
+ W: «are you still going?» — продолжаешь ли, а не «ты всё ещё там?»
+ +1 It's so hot in here. Don't you think\nit's getting steamy? | здесь так жарко. тебе не кажется,\nчто становится душно?
+18 r442#4 [калька; калька]
+ -1 Saori-san, it, uh...\nkinda seems like you're enjoying this. | саори-сан, эээ...\nкажется, тебе это нравится.
+ E: Ugh, he's the worst.
+ O: фу, он худший.
+ N: фу, какой же он мерзкий.
+ W: «he's the worst» → не «он худший»
+ +1 How's this? | как тебе такое?
+19 r442#6 [калька; калька]
+ -1 Uh... I'm not sure, Saori-san,\nbut are you enjoying this...? | эм... я не уверен, саори-сан,\nно тебе точно это нравится...?
+ E: Ugh, he's the worst.
+ O: фу, он худший.
+ N: фу, какой же он мерзкий.
+ W: «he's the worst» → не «он худший»
+ +1 Will that work? | так пойдёт?
+20 r450#4 [грамматика; ты/вы, род, склонение]
+ -1 <color=ｍonologue>(Easy for him to say!\nThis is so gross! Ugh!)</color> | <color=ｍonologue>(ему легко говорить!\nэто так мерзко! фу!)</color>
+ E: You've made me a\nvery happy man today.
+ O: ты сделал меня\nочень счастливым сегодня.
+ N: сегодня ты сделала меня\nочень счастливым.
+ W: кидо говорит саори — «сделала», а не «сделал»
+ +1 Why don't we have some real fun now that\nthe interview's out of the way, my little minx? | почему бы нам теперь, когда с интервью покончено,\nне повеселиться по-настоящему, лисичка моя?
+21 r454#4 [калька; калька]
+ -1 How about dinner tonight? | как насчёт ужина сегодня вечером?
+ E: That's perfect.\nDraw him out.
+ O: отлично.\nвытащи его.
+ N: отлично.\nвыманивай его.
+ W: «draw him out» → не «вытащи его»
+ +1 Okay.\nLet's do it in Kamurocho. | хорошо.\nдавай поужинаем в камурочо.
+22 r455#4 [смысл; смысл]
+ -1 That's perfect.\nDraw him out. | отлично.\nвыманивай его.
+ E: Okay.\nLet's do it in Kamurocho.
+ O: хорошо.\nдавай сделаем это в камурочо.
+ N: хорошо.\nдавай поужинаем в камурочо.
+ W: «let's do it in Kamurocho» — ужин в камурочо, а не «сделаем это»
+ +1 Kamurocho? Uhm, how about somewhere else?\nI'd rather stay close by. | камурочо? эм, как насчёт другого места?\nя бы предпочёл остаться поблизости.
+23 r455#6 [смысл; смысл]
+ -1 Get him to come to Kamurocho. | пусть он приедет в камурочо.
+ E: Okay.\nLet's do it in Kamurocho.
+ O: хорошо.\nдавай сделаем это в камурочо.
+ N: хорошо.\nдавай поужинаем в камурочо.
+ W: «let's do it in Kamurocho» — ужин в камурочо, а не «сделаем это»
+ +1 Kamurocho? Er, I'd rather stay close...\nHow about somewhere else? | камурочо? эээ, я бы предпочёл остаться поблизости...\nкак насчёт другого места?
+24 r456#4 [грамматика; ты/вы, род, склонение]
+ -1 Okay.\nLet's do it in Kamurocho. | хорошо.\nдавай поужинаем в камурочо.
+ E: Kamurocho? Uhm, how about somewhere else?\nI'd rather stay close by.
+ O: камурочо? эм, как насчёт другого места?\nя бы предпочла остаться поблизости.
+ N: камурочо? эм, как насчёт другого места?\nя бы предпочёл остаться поблизости.
+ W: говорит кидо — «предпочёл», а не «предпочла»
+ +1 Oh... I think I can convince you. | о... думаю, я смогу тебя убедить.
+25 r463#6 [калька; калька]
+ -1 ...Wow, Saori-san. Is it just me,\nor was she gettin' weirdly into it? | ...ого, саори-сан. мне одному кажется,\nили она как-то странно вошла во вкус?
+ E: Yeah... She had me scared\nthere toward the end.
+ O: да... она меня напугала\nтам под конец.
+ N: да... под конец\nона меня даже напугала.
+ W: «she had me scared there» → не «она меня напугала там»
+ +1 Anyway. You think Kido's actually\ngonna come? | короче. как думаешь, кидо правда\nпридёт?
+26 r464#4 [калька; калька]
+ -1 Yeah, she was, uh...\nkinda scaring me towards the end. | да, она...\nнемного пугала меня под конец.
+ E: Anyway. You think Kido's\nactually gonna show?
+ O: в любом случае. как думаешь, кидо\nдействительно придёт?
+ N: короче. как думаешь, кидо\nправда придёт?
+ W: «anyway» → не «в любом случае»
+ +1 He'd be a fool not to. I just sent him\nthe footage under Saori-san's name. | ещё бы он не пришёл. я только что отправил ему\nвидео от имени саори-сан.
+27 r464#6 [калька; калька]
+ -1 Yeah... She had me scared\nthere toward the end. | да... под конец\nона меня даже напугала.
+ E: Anyway. You think Kido's actually\ngonna come?
+ O: в любом случае. как думаешь, кидо действительно\nпридёт?
+ N: короче. как думаешь, кидо правда\nпридёт?
+ W: то же
+ +1 He'll have to, since I just sent him\nthe footage under Saori-san's name. | придёт, куда денется: я только что отправил ему\nвидео от имени саори-сан.

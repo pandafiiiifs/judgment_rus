@@ -1,0 +1,324 @@
+## speech_list_judge_main_c01
+1 r1146
+ E: (I need to find a way up to Murase!)
+ R: (мне нужно найти способ добраться до \n мурасэ!)
+2 r1147
+ E: (Sturdy door for a reception room.)
+ R: (прочная дверь для приёмной.)
+3 r1148
+ E: (No way I'm getting in there\nwithout the code.)
+ R: (я никак не попаду туда\nбез кода.)
+4 r1149
+ E: (Not that I need to get in anyway.\nMurase's my target here.)
+ R: (хотя мне и не нужно туда попадать.\nмоя цель здесь - мурасэ.)
+5 r1150
+ E: (I'll need a code to get in here.)
+ R: (мне понадобится код, чтобы попасть сюда.)
+6 r1151
+ E: (I think this was a warehouse.\nMight be something useful in there.)
+ R: (кажется, это был склад.\nтам может быть что-нибудь полезное.)
+7 r1152
+ E: (Guess I'll try putting in a code.)
+ R: (попробую ввести код.)
+8 r1153
+ E: (Hey, it opened.)
+ R: (эй, открылась.)
+9 r1154
+ E: (Well, that didn't work.)
+ R: (ну, это не сработало.)
+10 r1155
+ E: (Sounds like someone's\npretty pissed up there.)
+ R: (похоже, кто-то\nтам наверху очень зол.)
+11 r1156#4
+ E: (I'll need to find a way around\nif I don't want to get caught.)
+ R: (мне нужно найти обходной путь,\nесли я не хочу, чтобы меня поймали.)
+12 r1156#6
+ E: (I'll need to find a way around\nif I don't want to get caught.)
+ R: (мне нужно найти обходной путь, \nчтобы не попасться.)
+13 r1157
+ E: (I can get out on the roof from here.)
+ R: (здесь я могу выйти на крышу.)
+14 r1158
+ E: (...And there's my way up.)
+ R: (...и вот мой путь наверх.)
+15 r1159
+ E: (The fire escape's just over there.\nMy way down to the fifth floor.)
+ R: (пожарная лестница прямо там.\nмой путь вниз на пятый этаж.)
+16 r1160
+ E: (Not sure what's going on, but those guys look busy.\nI should try and sneak around them if I can.)
+ R: (не уверен, что происходит, но эти парни выглядят занятыми.\nя должен попытаться прокрасться мимо них, если смогу.)
+17 r1161#4
+ E: The fuck were you thinkin', dumbass!?
+ R: какого хрена ты вытворяешь, придурок!?
+18 r1161#6
+ E: You dumbass!\nThe fuck were you thinkin'!?
+ R: ты придурок!\nкакого хрена ты вытворяешь!?
+19 r1162
+ E: We warned you this was\ngonna happen!
+ R: мы предупреждали тебя, что так\nи будет!
+20 r1163
+ E: Please, I'm sorry!\nI'm so sorry...!
+ R: пожалуйста, простите!\nя так виноват...!
+21 r1164
+ E: (Okay, now to climb this fence.)
+ R: (так, теперь надо перелезть через этот \n забор.)
+22 r1165
+ E: Just get the hell outta here!
+ R: просто убирайся отсюда!
+23 r1166
+ E: Huh? But...
+ R: а? но...
+24 r1167#4
+ E: Huh? Kaito-san?
+ R: а? кайто-сан?
+25 r1167#6
+ E: Is that... Kaito-san?
+ R: это... кайто-сан?
+26 r1168#4
+ E: But I got a call\nabout a broken heater...
+ R: но мне позвонили\nнасчет сломанного обогревателя...
+27 r1168#6
+ E: But I got a call about a broken heater...
+ R: но мне позвонили насчет сломанного обогревателя...
+28 r1169#4
+ E: I told you, we figured it out!\nAll fixed, nothing to see here!
+ R: я же сказал, мы разобрались!\nвсе исправлено, не на что тут смотреть!
+29 r1169#6
+ E: I told you, we figured it out!\nNo thanks to you!
+ R: я же сказал, мы разобрались!\nи без твоей помощи!
+30 r1170
+ E: Can I at least check to make sure everything's okay?\nOh, and I'll need you to sign this, too.
+ R: могу я хотя бы проверить, чтобы убедиться, что все в порядке?\nо, и еще мне нужно, чтобы вы подписали вот это.
+31 r1171#4
+ E: I'm not signing shit. You didn't even fix anything!\nNow get the hell outta here!
+ R: я ни хрена не буду подписывать. ты даже ничего не починил!\nа теперь проваливай отсюда!
+32 r1171#6
+ E: I'm not signing shit, so get outta here!\nYou didn't even fix anything!
+ R: я ни хрена не буду подписывать, так что проваливай!\nты даже ничего не починил!
+33 r1172
+ E: Actually, could I borrow your restroom?\nI'm not feeling so good...
+ R: вообще-то, можно воспользоваться вашим туалетом?\nя не очень хорошо себя чувствую...
+34 r1173#4
+ E: Shit yourself for all I care!
+ R: да хоть обосрись, мне плевать!
+35 r1173#6
+ E: Then shit yourself!
+ R: тогда хоть обосрись!
+36 r1174#4
+ E: What!?
+ R: что!?
+37 r1174#6
+ E: Whaaat!?
+ R: чтооо!?
+38 r1175
+ E: (Almost there. Hold out a little\nlonger, Kaito-san!)
+ R: (почти пришли. продержись еще немного,\nкайто-сан!)
+39 r1176
+ E: What the hell're you after, huh?
+ R: какого хрена тебе нужно, а?
+40 r1177#4
+ E: I already said, I just want to talk.\nLook at this.
+ R: я же уже сказал, я просто хочу поговорить.\nсмотри сюда.
+41 r1177#6
+ E: Weren't you listening? I just want to talk to you.\nLook at this.
+ R: ты что, не слушал? я просто хочу поговорить с тобой.\nсмотри сюда.
+42 r1178
+ E: This is you running away\nafter abandoning Kume.
+ R: это ты убегаешь,\nбросив кумэ.
+43 r1179#4
+ E: Who do you think you are?
+ R: да кем ты себя возомнил?
+44 r1179#6
+ E: The hell are you tryin' to say?
+ R: какого хрена ты несешь?
+45 r1180#4
+ E: I'm a local detective. Hamura's lawyer\nis having me look into Kume's murder.
+ R: я местный детектив. адвокат хамуры\nпопросил меня расследовать убийство кумэ.
+46 r1180#6
+ E: I'm a Kamurocho detective. I'm looking into Kume's murder,\non behalf of Hamura's lawyer.
+ R: я детектив из камурочо. я расследую убийство кумэ,\nпо поручению адвоката хамуры.
+47 r1181#4
+ E: So what, you're defending Hamura?
+ R: так ты, значит, защищаешь хамуру?
+48 r1181#6
+ E: Lemme get this straight...\nYou're defending that asshole, Hamura?
+ R: дай-ка я проясню...\nты защищаешь этого ублюдка, хамуру?
+49 r1182#4
+ E: You think I'm gonna tell\nyou shit, asshole!?
+ R: думаешь, я тебе хоть слово скажу,\nублюдок!?
+50 r1182#6
+ E: Go to hell!\nWhy should I tell you shit!?
+ R: пошел к черту!\nс какой стати я должен тебе что-то говорить!?
+51 r1183
+ E4: I thought we already negotiated.\nYou want to go again?
+ E6: I thought we already <font_kind=yakuza_italic>negotiated</font_kind>.\nYou want to go again?
+ R: я думал, мы уже договорились.\nхочешь повторить?
+52 r1184
+ E4: You're not gettin' out of this unscathed,\ny'know. I know your face now.
+ E6: You're not walking out of this unscathed,\ny'know. I know your face now.
+ R: тебе это так просто с рук не сойдет,\nпонял? я запомнил твое лицо.
+53 r1185
+ E: Do you really think Hamura killed Kume?
+ R: ты правда думаешь, что хамура убил \n кумэ?
+54 r1186
+ E: 'Course I do.\nWho else could've done it?
+ R: конечно, думаю.\nкто же еще мог это сделать?
+55 r1187#4
+ E: That's what I'm trying to find out.\nI need to know what happened that night.
+ R: вот это я и пытаюсь выяснить.\nмне нужно знать, что произошло той ночью.
+56 r1187#6
+ E: That's what I'm trying to find out. If I can find\nthe right clues, I'll know for sure.
+ R: вот что я пытаюсь выяснить. если я найду\nправильные улики, я буду знать наверняка.
+57 r1188
+ E: Hmph, it's as clear as day.\nHamura gouged Kume's eyes out, end of story!
+ R: хм, и так все ясно.\nхамура выколол кумэ глаза, вот и вся история!
+58 r1189
+ E: Yeah? Where? How?
+ R: да? где? как?
+59 r1190
+ E: In the dump behind Amour.\nBastard tortured Kume to death!
+ R: на свалке за "амуром".\nэтот ублюдок замучил кумэ до смерти!
+60 r1191
+ E: Actually, the murder happened somewhere else.\nAnd I have the evidence to prove it.
+ R: вообще-то, убийство произошло в другом месте.\nи у меня есть доказательства.
+61 r1192
+ E: <color=ｍonologue>(What do I have that can\nprove that...?)</color>
+ R: <color=ｍonologue>(что у меня есть, что может\nэто доказать...?)</color>
+62 r1193
+ E: Take a look at this.
+ R: взгляни на это.
+63 r1194#4
+ E: The hell're you playin' at?
+ R: какого чёрта ты несёшь?
+64 r1194#6
+ E: The hell does that mean?
+ R: ты о чём вообще?
+65 r1195#4
+ E: You sayin' he was killed\ninside Amour? I don't get it.
+ R: хочешь сказать, его убили\nвнутри "амура"? не понимаю.
+66 r1195#6
+ E: You tryin' to say Kume died in Amour?\nI don't get it.
+ R: хочешь сказать, что кумэ умер в "амуре"?\nне понимаю.
+67 r1196#4
+ E: Actually, uh... It's kinda hard\nto tell from this. Just a sec.
+ R: вообще-то... сложно сказать по этому фото.\nсекунду.
+68 r1196#6
+ E: Actually... good point. It's kinda hard to tell from this.\nJust a sec.
+ R: вообще-то... ты прав. сложно сказать по этому фото.\nсекунду.
+69 r1197
+ E: <color=ｍonologue>(Kume's body was found behind Amour,\nbut the murder happened somewhere else.)</color>
+ R: <color=ｍonologue>(тело кумэ было найдено за "амуром",\nно убийство произошло в другом месте.)</color>
+70 r1198
+ E: <color=ｍonologue>(What do I have that can prove that...?)</color>
+ R: <color=ｍonologue>(что у меня есть, что может \n это доказать...?)</color>
+71 r1199#4
+ E: As you can see here,\nthe security camera behind Amour is broken.
+ R: как ты можешь видеть,\nкамера наблюдения за "амуром" сломана.
+72 r1199#6
+ E: There's a security camera behind Amour.\nBut take a close look: it's broken.
+ R: камера наблюдения за "амуром"...\nно приглядись: она сломана.
+73 r1200#4
+ E: And your point is?\nI'm not gettin' it.
+ R: и что с того?\nя не понимаю.
+74 r1200#6
+ E: Okay? Who gives a shit?\nI'm not gettin' it.
+ R: и? кому какое дело?\nя не понимаю.
+75 r1201#4
+ E: The hell're you playin' at?
+ R: какого чёрта ты несёшь?
+76 r1201#6
+ E: So what? I don't get it.
+ R: и что? не понимаю.
+77 r1202
+ E: <color=ｍonologue>(Hamura drove the owner of Amour outside.\nBut, I guess Murase himself isn't shown.)</color>
+ R: <color=ｍonologue>(хамура выгнал владельца "амура" на улицу.\nно, думаю, самого мурасэ не видно.)</color>
+78 r1203
+ E: (That's right. There's a hint\nin this picture.)
+ R: (верно. на этой фотографии есть подсказка.)
+79 r1204
+ E: (Kume's body was moved here after he died.\nThere was something in this picture that showed that.)
+ R: (тело кумэ перенесли сюда после его смерти.\nна этой фотографии было что-то, что указывало на это.)
+80 r1205
+ E: (The corpse had its eyes gouged out,\nbut let's not touch on that now.)
+ R: (у трупа были выколоты глаза,\nно сейчас не будем об этом.)
+81 r1206
+ E: (The corpse of Toshiro Kume, a Kyorei Clan yakuza.\nNo point in telling Murase that, though.)
+ R: (труп тосиро кумэ, якудза из клана кёрэй.\nвпрочем, нет смысла говорить об этом мурасэ.)
+82 r1207
+ E: (The garbage isn't important.)
+ R: (мусор не важен.)
+83 r1208
+ E: (What I need to show is that Kume was killed\nsomewhere else than this picture shows.)
+ R: (мне нужно показать, что кумэ был убит\nне там, где показывает эта фотография.)
+84 r1209
+ E: (If I recall correctly, they didn't find a wallet\nor phone in his pockets.)
+ R: (если я правильно помню, в его карманах не нашли\nни бумажника, ни телефона.)
+85 r1210
+ E: (No signs of blood on the ground.\nThat's it!)
+ R: (нет следов крови на земле.\nвот оно!)
+86 r1211 [кальк]
+ E: What the hell?\nThat's... Kume!
+ R: что за чёрт?\nэто же... кумэ!
+87 r1212#4
+ E: Sorry, I'm sure this\nis tough to look at.
+ R: прости, я уверен, что\nна это тяжело смотреть.
+88 r1212#6
+ E: Sorry if this is tough to look at.
+ R: извини, если на это тяжело смотреть.
+89 r1213#4
+ E: But as you can see, there's almost\nno blood around his body.
+ R: но, как видишь, вокруг его тела почти\nнет крови.
+90 r1213#6
+ E: But... it's pretty clear from the picture\nthat there's barely any blood around the body.
+ R: но... по фото хорошо видно,\nчто вокруг тела почти нет крови.
+91 r1214
+ E: That means he was killed somewhere else,\nthen transported to the alleyway.
+ R: это значит, что его убили в другом месте,\nа затем перенесли на аллею.
+92 r1215#4
+ E: Oh... I guess so, huh?\nIt doesn't add up, does it?
+ R: ох... наверное, так и есть, а?\nчто-то не сходится, да?
+93 r1215#6
+ E: Huh, guess so...\nWell, I see what you mean...
+ R: а, ну да...\nпонятно, что ты имеешь в виду...
+94 r1216#4
+ E: So. You ready to talk now?
+ R: итак. теперь ты готов говорить?
+95 r1216#6
+ E: So, you ready to talk now?
+ R: итак, ты готов говорить?
+96 r1217
+ E: Hmph.
+ R: хм.
+97 r1218
+ E: <color=ｍonologue>(I think I can finally get to\nthe main topic now.)</color>
+ R: <color=ｍonologue>(думаю, теперь я наконец-то могу перейти\nк главной теме.)</color>
+98 r1219
+ E: Okay, let's take it from the top.
+ R: ладно, давай начнём сначала.
+99 r1220
+ E: Now. After you ran away from Amour,\nwhere exactly did you go?
+ R: итак. после того, как ты сбежал из амура,\nкуда именно ты направился?
+100 r1221#4
+ E: You couldn't just let them\ntake Kume, could you?
+ R: ты ведь не мог просто позволить им\nзабрать кумэ, не так ли?
+101 r1221#6
+ E: They took your buddy Kume.\nYou wouldn't take that lying down.
+ R: они забрали твоего приятеля кумэ.\nты не мог спустить им это с рук.
+102 r1222#4
+ E: Yeah. I had to do something.
+ R: да. я должен был что-то сделать.
+103 r1222#6
+ E: ...I had to do somethin'.
+ R: ...я должен был что-то сделать.
+104 r1223#4
+ E: So I went to round up the rest of the clan.\nWe had to take Kume back.
+ R: поэтому я пошёл собирать остальных членов клана.\nмы должны были вернуть кумэ.
+105 r1223#6
+ E: So I went to round up the boys.\nRally the Kyorei and take Kume back, see?
+ R: поэтому я пошёл собирать пацанов.\nсобрать кёрэй и вернуть кумэ, понял?
+106 r1224
+ E: But nobody would help, would they?
+ R: но никто не стал помогать, верно?
+107 r1225#4
+ E: You kiddin'? Of course they helped.\nWe burst in there ready to bust heads.
+ R: ты шутишь? конечно, они помогли.\nмы ворвались туда, готовые проламывать головы.

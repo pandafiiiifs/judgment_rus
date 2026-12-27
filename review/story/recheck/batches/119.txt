@@ -1,0 +1,148 @@
+## speech_list_judge_main_c09
+1 r410#6 [калька; калька]
+ -1 No ash in her lungs, so she didn't inhale any smoke.\nSo... Emi died before the fire started. | в лёгких нет пепла, значит, она не вдыхала дым.\nзначит... эми умерла до начала пожара.
+ E: Shinpei Okubo, the victim's boyfriend and roommate,\nwas found at the scene and arrested.
+ O: синпей окубо, парень и сосед жертвы,\nбыл найден на месте преступления и арестован.
+ N: синпей окубо, парень жертвы, живший с ней,\nбыл задержан на месте преступления.
+ W: «парень и сосед жертвы был найден... и арестован» — дословно
+ +1 Murder weapon is thought to be a kitchen knife.\nThing was covered in Okubo's prints. | орудием убийства считается кухонный нож.\nон был весь в отпечатках окубо.
+2 r411#4 [калька; калька]
+ -1 Shinpei Okubo, the victim's boyfriend and roommate,\nwas found at the scene and arrested. | синпей окубо, парень жертвы, живший с ней,\nбыл задержан на месте преступления.
+ E: Murder weapon is thought to be a kitchen knife.\nIt was covered in Okubo's prints.
+ O: орудием убийства считается кухонный нож.\nон был покрыт отпечатками окубо.
+ N: орудием убийства считается кухонный нож.\nна нём полно отпечатков окубо.
+ W: «он был покрыт отпечатками» — дословно
+ +1 Okubo was wasted out of his mind\nwhen firefighters arrived at the apartment. | окубо был пьян в стельку,\nкогда пожарные прибыли в квартиру.
+3 r415#4 [калька; калька]
+ -1 And he hasn't even had a drink in over six years.\nNot a single drop since the incident! | и он не пил уже больше шести лет.\nни капли с момента инцидента!
+ E: But Okubo claims he doesn't remember ever\ndrinking. That he woke up surrounded by flames.
+ O: но окубо утверждает, что не помнит, как\nпил. что он проснулся в окружении пламени.
+ N: но окубо утверждает, что не помнит, как\nпил. говорит, что очнулся среди огня.
+ W: «проснулся в окружении пламени» — дословно
+ +1 He's pleaded innocence from day one. | он с самого начала заявлял о\nсвоей невиновности.
+4 r415#6 [калька; калька]
+ -1 He hasn't touched a drop of alcohol\nsince his outburst six years ago. | он не притрагивался к алкоголю\nс момента своего срыва шесть лет назад.
+ E: But according to Okubo, he doesn't remember ever\ndrinking. He woke up surrounded by flames.
+ O: но, по словам окубо, он не помнит, как\nпил. он проснулся в окружении пламени.
+ N: но, по словам окубо, он не помнит, как\nпил. он очнулся среди огня.
+ W: то же
+ +1 Ever since the beginning,\nhe's pleaded innocent. | с самого начала\nон заявлял о своей невиновности.
+5 r418#4 [калька; калька]
+ -1 Yagami. | ягами.
+ E: Do you really have to do this?\nGo see Okubo, I mean.
+ O: ты действительно должен это делать?\nимею в виду, идти к окубо.
+ N: тебе правда нужно это делать?\nв смысле, идти к окубо.
+ W: «I mean» → не «имею в виду»
+ +1 Yeah, looks like I do. | да, похоже, что должен.
+6 r418#6 [калька; калька]
+ -1 Yagami. | ягами.
+ E: Do you really have to do this?\nGo see Okubo, I mean.
+ O: ты действительно должен это делать?\nимею в виду, идти к окубо.
+ N: тебе правда нужно это делать?\nв смысле, идти к окубо.
+ W: «I mean» → не «имею в виду»
+ +1 ...Yep. Looks like it. | ...да. похоже на то.
+7 r422#4 [калька; калька]
+ -1 I need to know if he was really innocent.\nIf he killed Waku-san three years ago. | мне нужно знать, действительно ли он был невиновен.\nубил ли он ваку-сана три года назад.
+ E: I'm going to find the truth, Genda-sensei.
+ O: я собираюсь найти правду, генда-сенсей.
+ N: я хочу докопаться до правды, генда-сенсей.
+ W: «I'm going to find the truth» → не «я собираюсь найти правду»
+ +1 What, in just one little prison chat? | что, всего за одну короткую тюремную\nбеседу?
+8 r422#6 [калька; калька]
+ -1 I need to know if he was really innocent.\nIf he killed Waku-san three years ago. | мне нужно знать, был ли он действительно невиновен.\nубил ли он ваку-сана три года назад.
+ E: I'm going there so I can\nfind the truth.
+ O: я иду туда, чтобы\nнайти правду.
+ N: я иду туда, чтобы\nдокопаться до правды.
+ W: то же
+ +1 What, in just one little\nvisitor's chat? | что, всего за одну короткую беседу\nс посетителем?
+9 r425#4 [калька; калька]
+ -1 Well... | ну...
+ E: Either way, I never felt like I closed\nthe book on this. I should have done this years ago.
+ O: в любом случае, я никогда не чувствовал, что закрыл\nэту главу. мне следовало сделать это много лет назад.
+ N: так или иначе, для меня эта история так и не закончилась.\nмне следовало сделать это много лет назад.
+ W: «closed the book on this» → не «закрыл эту главу»; «в любом случае»
+ +1 I mean... Yeah, I defended him in court. | в смысле... да, я\nзащищал его в суде.
+10 r425#6 [калька; калька]
+ -1 Well... | ну...
+ E: Either way, it's always felt like\nI needed to see him again.
+ O: в любом случае, у меня всегда было ощущение,\nчто мне нужно снова увидеть его.
+ N: так или иначе, мне всегда казалось,\nчто я должен снова с ним увидеться.
+ W: «either way» → не «в любом случае»
+ +1 Shinpei Okubo... Yeah, I defended\nhim in court. | шинпей окубо... да, я защищал\nего в суде.
+11 r427#4 [калька; калька]
+ -1 Either way, I never felt like I closed\nthe book on this. I should have done this years ago. | так или иначе, для меня эта история так и не закончилась.\nмне следовало сделать это много лет назад.
+ E: I mean... Yeah, I defended him in court.
+ O: я имею в виду... да, я \n защищал его в суде.
+ N: в смысле... да, я\nзащищал его в суде.
+ W: «I mean» → не «я имею в виду»
+ +1 But we didn't have anything\ndefinitive to prove his innocence. | но у нас не было ничего\nопределенного, чтобы доказать его невиновность.
+12 r429#4 [смысл; смысл]
+ -1 But we didn't have anything\ndefinitive to prove his innocence. | но у нас не было ничего\nопределенного, чтобы доказать его невиновность.
+ E: The only thing the ruling said was that\nthey couldn't conclusively prove his guilt.
+ O: единственное, что говорилось в постановлении, это то,\nчто они не смогли окончательно доказать его вину.
+ N: в приговоре говорилось лишь о том,\nчто его вину не удалось окончательно доказать.
+ W: «ruling» — приговор, а не «постановление»
+ +1 Meaning for the public at large,\nhe as good as did it. | то есть для широкой публики\nон всё равно что виновен.
+13 r429#6 [смысл; смысл]
+ -1 But we didn't have anything definitive\nto prove his innocence. | но у нас не было ничего определенного,\nчтобы доказать его невиновность.
+ E: We got a ruling, but all it proved was that\nthey couldn't conclusively prove Okubo's guilt.
+ O: мы получили постановление, но все, что оно доказало, это то,\nчто они не смогли окончательно доказать вину окубо.
+ N: приговор мы получили, но он лишь показал,\nчто вину окубо не удалось окончательно доказать.
+ W: то же; первая строка была слишком длинной
+ +1 Meaning for the public at large...\nhe's not innocent. May as well be guilty. | то есть для широкой публики...\nон не оправдан. он всё равно что виновен.
+14 r430#4 [калька; калька]
+ -1 The only thing the ruling said was that\nthey couldn't conclusively prove his guilt. | в приговоре говорилось лишь о том,\nчто его вину не удалось окончательно доказать.
+ E: Meaning for the public at large,\nhe as good as did it.
+ O: то есть для широкой публики\nон как бы сделал это.
+ N: то есть для широкой публики\nон всё равно что виновен.
+ W: «he as good as did it» → не «он как бы сделал это»
+ +1 Okubo got laid off from his job, and had his\npersonal details smeared all over the internet. | окубо уволили с работы, а его\nличные данные размазали по всему интернету.
+15 r430#6 [калька; калька]
+ -1 We got a ruling, but all it proved was that\nthey couldn't conclusively prove Okubo's guilt. | приговор мы получили, но он лишь показал,\nчто вину окубо не удалось окончательно доказать.
+ E: Meaning for the public at large...\nhe's not innocent. May as well be guilty.
+ O: то есть для широкой публики...\nон не невиновен. с таким же успехом может быть виновен.
+ N: то есть для широкой публики...\nон не оправдан. он всё равно что виновен.
+ W: «он не невиновен. с таким же успехом может быть виновен» — дословно
+ +1 Okubo got laid off from his job. Naturally,\nhis personal details got put all over the internet. | окубо уволили с работы. естественно,\nего личные данные попали в интернет.
+16 r434#4 [калька; калька]
+ -1 The guy barely even went outside.\nCouldn't sleep at night without his pills. | парень почти не выходил на улицу.\nне мог спать по ночам без таблеток.
+ E: But I didn't ask him about any of that.\nDidn't really care, either.
+ O: но я не спрашивал его ни о чем из этого.\nмне тоже было все равно.
+ N: но я не спрашивал его ни о чём из этого.\nда мне и дела не было.
+ W: «мне тоже было все равно» — «either» здесь усиление, не «тоже»
+ +1 Until one day, Okubo gave up his years of sobriety,\nstarted drinking... and stabbed his girlfriend to death. | пока однажды окубо после многих лет трезвости\nне начал пить... и не зарезал свою девушку.
+17 r434#6 [калька; калька]
+ -1 The guy barely even went outside.\nCouldn't sleep at night without his pills. | парень почти не выходил на улицу.\nне мог спать по ночам без таблеток.
+ E: But I didn't ask him about any of that.\nDidn't really care, either.
+ O: но я не спрашивал его ни о чем из этого.\nмне тоже было все равно.
+ N: но я не спрашивал его ни о чём из этого.\nда мне и дела не было.
+ W: «мне тоже было все равно» — «either» здесь усиление, не «тоже»
+ +1 Until one day... it happened. After years of\nsobriety, he relapsed and stabbed his girlfriend. | пока однажды... это случилось. после многих лет\nтрезвости он сорвался и зарезал свою девушку.
+18 r435#4 [калька; калька]
+ -1 But I didn't ask him about any of that.\nDidn't really care, either. | но я не спрашивал его ни о чём из этого.\nда мне и дела не было.
+ E: Until one day, Okubo gave up his years of sobriety,\nstarted drinking... and stabbed his girlfriend to death.
+ O: пока однажды окубо не отказался от своих лет трезвости,\nначал пить... и зарезал свою девушку.
+ N: пока однажды окубо после многих лет трезвости\nне начал пить... и не зарезал свою девушку.
+ W: «отказался от своих лет трезвости» — дословно; строка была слишком длинной
+ +1 And what, you think that's your fault? | и что, ты думаешь, что это\nтвоя вина?
+19 r438#4 [калька; калька]
+ -1 <color=ｍonologue>(Why did Shinpei Okubo kill Emi Terasawa?\nIf it's anyone's fault...)</color> | <color=ｍonologue>(почему шинпей окубо убил эми терасаву?\nесли это чья-то вина...)</color>
+ E: Even so, I don't think your old man\ndid anything wrong.
+ O: тем не менее, я не думаю, что твой старик\nсделал что-то не так.
+ N: и всё же я не думаю, что твой старик\nсделал что-то не так.
+ W: «even so» → не «тем не менее»
+ +1 Our job's showing that the prosecution doesn't\nhave enough evidence. Not finding the truth. | наша работа — показать, что у обвинения\nне хватает доказательств. а не искать правду.
+20 r438#6 [калька; калька]
+ -1 <color=ｍonologue>(Why did Shinpei Okubo kill Emi Terasawa?\nIf it's anyone's fault...)</color> | <color=ｍonologue>(почему шинпей окубо убил эми терасаву?\nесли это чья-то вина...)</color>
+ E: Your old man did nothing wrong. He did what\na defense lawyer's supposed to do.
+ O: твой старик ничего не сделал неправильно. он сделал то,\nчто должен делать адвокат защиты.
+ N: твой старик ни в чём не виноват. он сделал то,\nчто и должен делать адвокат.
+ W: «ничего не сделал неправильно» — дословно
+ +1 We question the prosecution, find holes in their story,\nand doubt their evidence. We don't go hunt down the truth! | мы оспариваем обвинение, ищем дыры в их версии\nи ставим под сомнение улики. а правду мы не ищем!
+21 r443#4 [калька; калька]
+ -1 Listen to me, Yagami.\nYou didn't do anything wrong. | послушай меня, ягами.\nты не сделал ничего плохого.
+ E: Sure, I get what you're saying.
+ O: конечно, я понимаю, что ты говоришь.
+ N: конечно, я понимаю, о чём ты.
+ W: «I get what you're saying» → не «я понимаю, что ты говоришь»
+ +1 But a girl burned to death because I was good\nat my job. Ever think about how that feels? | но девушка сгорела заживо, потому что я хорошо\nделал свою работу. ты хоть думал, каково это?

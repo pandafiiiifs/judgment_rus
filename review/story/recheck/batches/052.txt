@@ -1,0 +1,197 @@
+## speech_list_judge_main_c05
+1 r102#4 [калька; калька]
+ -1 Guess I took it for granted.\nThought he'd always be part of the team. | наверное, я принимал это как должное.\nдумал, он всегда будет частью команды.
+ E: When I first joined, Shintani-sensei was the one\nwho showed me the ropes. He was a reliable man.
+ O: когда я только пришёл, синтани-сенсей был тем,\nкто ввёл меня в курс дела. он был надёжным человеком.
+ N: когда я только пришёл, именно синтани-сенсей\nвсему меня научил. он был надёжным человеком.
+ W: «was the one who showed me the ropes» → не «был тем, кто ввёл меня в курс дела»
+ +1 Or so you thought, right? | или ты так думала, верно?
+2 r104#4 [калька; калька]
+ -1 Or so you thought, right? | или ты так думала, верно?
+ E: Thanks for this, Yagami.
+ O: спасибо за это, ягами.
+ N: спасибо тебе, ягами.
+ W: «thanks for this» → не «спасибо за это»
+ +1 Come on, Saori-kun.\nI'll walk you to the station. | пойдем, саори-кун.\nя провожу тебя до станции.
+3 r104#6 [калька; калька]
+ -1 Or so you thought, right? | или ты так думала, верно?
+ E: Thanks for this, Yagami.
+ O: спасибо за это, ягами.
+ N: спасибо тебе, ягами.
+ W: «thanks for this» → не «спасибо за это»
+ +1 Saori-kun... come on.\nI'll walk you to the station. | саори-кун... пойдем.\nя провожу тебя до станции.
+4 r107#4 [калька; калька]
+ -1 Sure. | конечно.
+ E: Feel free to stay here tonight, Yagami.
+ O: не стесняйся остаться здесь на ночь, \n ягами.
+ N: можешь переночевать здесь,\nягами.
+ W: «feel free to stay» → не «не стесняйся остаться»
+ +1 I appreciate it. | благодарю.
+5 r107#6 [калька; калька]
+ -1 Okay. | хорошо.
+ E: Feel free to stay here tonight.
+ O: не стесняйся остаться здесь на ночь.
+ N: можешь переночевать здесь.
+ W: то же, вариант #6
+ +1 Thanks. | спасибо.
+6 r108#4 [калька; калька]
+ -1 Feel free to stay here tonight, Yagami. | можешь переночевать здесь,\nягами.
+ E: I appreciate it.
+ O: я ценю это.
+ N: благодарю.
+ W: «I appreciate it» → не «я ценю это»
+ +1 What about you, Hoshino-kun? | а ты как, хошино-кун?
+7 r128#4 [калька; калька]
+ -1 I know you just told Genda-sensei\nyou're gonna lay low... | я знаю, ты только что сказал генде-сенсею,\nчто заляжешь на дно...
+ E: But that's not true, is it?\nYou want to keep hunting down this killer.
+ O: но это неправда, ведь так? \nты хочешь продолжить охоту на этого убийцу.
+ N: но ведь это неправда?\nты хочешь продолжить охоту на этого убийцу.
+ W: «that's not true, is it?» → не «это неправда, ведь так?»
+ +1 And if I said yes? | а если я скажу "да"?
+8 r134#6 [калька; калька]
+ -1 I won't slow you down,\nI promise! So... | я не буду тебя тормозить,\nобещаю! так что...
+ E: Don't tell me... you're looking to\navenge Shintani?
+ O: не говори мне... ты хочешь \nотомстить за синтани?
+ N: неужели... ты хочешь\nотомстить за синтани?
+ W: «don't tell me...» → не «не говори мне...»
+ +1 You know... He only acted tough or arrogant to cover up his\ninsecurities. He was less confident than he let on. | знаешь... он только притворялся крутым и высокомерным, чтобы скрыть свою\nнеуверенность. он был менее уверен в себе, чем хотел казаться.
+9 r146#6 [калька; калька]
+ -1 But if there's one thing I do know...  I'm not a lawyer\nwho sits on his hands after his friend gets murdered. | но одно я знаю точно... я не из тех адвокатов,\nкто сидит сложа руки, когда убили его друга.
+ E: So...
+ O: итак...
+ N: так что...
+ W: «so...» → не «итак...»
+ +1 You sure about this?\nGenda-sensei already slapped my wrist. | ты уверен в этом?\nгенда-сенсей уже меня отчитал.
+10 r152#4 [калька; калька]
+ -1 I'll defend myself in court if I need to. | я буду защищаться в суде, если\nпонадобится.
+ E: Now, Yagami-san.
+ O: итак, ягами-сан.
+ N: так вот, ягами-сан.
+ W: «now» → не «итак»
+ +1 Do you... mind if I tag along? | ты... не против, если я присоединюсь?
+11 r152#6 [калька; калька]
+ -1 I'll defend myself in court if I need to. | я буду защищаться в суде, если\nпонадобится.
+ E: Now, Yagami-san.
+ O: итак, ягами-сан.
+ N: так вот, ягами-сан.
+ W: «now» → не «итак»
+ +1 Is it okay? Can I tag along? | можно? можно мне с тобой?
+12 r153#6 [калька; калька]
+ -1 Now, Yagami-san. | так вот, ягами-сан.
+ E: Is it okay? Can I tag along?
+ O: можно? могу я присоединиться?
+ N: можно? можно мне с тобой?
+ W: «can I tag along?» → не «могу я присоединиться?»
+ +1 You'll just tell Genda-sensei if I refuse, huh? | ты просто расскажешь генде-сенсею, если я\nоткажусь, да?
+13 r155#6 [калька; калька]
+ -1 You'll just tell Genda-sensei if I refuse, huh? | ты просто расскажешь генде-сенсею, если я\nоткажусь, да?
+ E: ...Yeah! Sorry, though.
+ O: ...да! извини, конечно.
+ N: ...ага! уж извини.
+ W: «sorry, though» → не «извини, конечно»
+ +1 Well, not much choice.\nSure, welcome aboard. | что ж, выбора нет.\nладно, добро пожаловать в команду.
+14 r156#4 [калька; калька]
+ -1 Yeah, you got that right. | да, ты прав.
+ E: Not much choice, then.\nWelcome aboard.
+ O: тогда выбора нет. \nдобро пожаловать на борт.
+ N: тогда выбора нет.\nдобро пожаловать в команду.
+ W: «welcome aboard» → не «добро пожаловать на борт»
+ +1 Glad to be working with you. | рад работать с тобой.
+15 r156#6 [калька; калька]
+ -1 ...Yeah! Sorry, though. | ...ага! уж извини.
+ E: Well, not much choice.\nSure, welcome aboard.
+ O: что ж, выбора нет. \nконечно, добро пожаловать на борт.
+ N: что ж, выбора нет.\nладно, добро пожаловать в команду.
+ W: то же, вариант #6
+ +1 The pleasure's mine. | взаимно.
+16 r158#4 [грамматика; ты/вы, род, склонение]
+ -1 Glad to be working with you. | рад работать с тобой.
+ E: Well, let's get down to business.  First off,\nI wanna know what Shintani was doing before he died.
+ O: ладно, давайте перейдем к делу. во-первых, \nя хочу знать, чем занимался синтани перед смертью.
+ N: ладно, перейдём к делу. во-первых,\nя хочу знать, чем занимался синтани перед смертью.
+ W: ягами говорит с одним хошино: «давайте» → «перейдём»
+ +1 And I have some evidence\nthat may tell us just that. | и у меня есть улика,\nкоторая может нам это подсказать.
+17 r159#4 [калька; калька]
+ -1 Well, let's get down to business.  First off,\nI wanna know what Shintani was doing before he died. | ладно, перейдём к делу. во-первых,\nя хочу знать, чем занимался синтани перед смертью.
+ E: And I have some evidence\nthat may tell us just that.
+ O: и у меня есть улики, \nкоторые могут нам это рассказать.
+ N: и у меня есть улика,\nкоторая может нам это подсказать.
+ W: «evidence that may tell us» → не «улики, которые могут нам это рассказать»
+ +1 Take a look at this. | взгляни на это.
+18 r159#6 [калька; калька]
+ -1 Now, first we need to investigate what\nShintani was doing before he died. | итак, сначала нам нужно выяснить,\nчем занимался синтани перед смертью.
+ E: And I have some evidence that\nmay tell us just that.
+ O: и у меня есть улики, \nкоторые могут нам это рассказать.
+ N: и у меня есть улика,\nкоторая может нам это подсказать.
+ W: «evidence that may tell us» → не «улики, которые могут нам это рассказать»
+ +1 Take a look at this. | взгляни на это.
+19 r163#6 [калька; калька]
+ -1 I took this before the cops showed up. | я взял это до того, как\nприехали копы.
+ E: That's... Shintani-sensei, isn't it.
+ O: это... синтани-сенсей, не так ли?
+ N: это... синтани-сенсей.
+ W: «isn't it.» без вопроса → не «не так ли?»
+ +1 Yeah. | да.
+20 r165#4 [калька; калька]
+ -1 Yup. | ага.
+ E: I'm not sure what this tells us about\nwhat he was doing before the murder.
+ O: я не уверен, что это говорит нам о том, \nчем он занимался перед убийством.
+ N: не понимаю, что это говорит о том,\nчем он занимался перед убийством.
+ W: «I'm not sure what this tells us» → не «я не уверен, что это говорит нам»
+ +1 Hm? Oh, right. My bad. | хм? ой, точно. виноват.
+21 r165#6 [калька; калька]
+ -1 Yeah. | да.
+ E: But... I'm not sure what this tells us about\nhis actions before the murder.
+ O: но... я не уверен, что это говорит нам о его \nдействиях перед убийством.
+ N: но... не понимаю, что это говорит\nо том, что он делал перед убийством.
+ W: то же, вариант #6; «его действиях» — канцелярит
+ +1 Hm? Really? Uh...\nWell, never mind. | хм? правда? э-э...\nну ладно.
+22 r169#4 [калька; калька]
+ -1 This might be just what we need. | это может быть как раз то,\nчто нам нужно.
+ E: Shintani dialed this number earlier today.
+ O: синтани набрал этот номер ранее сегодня.
+ N: синтани набрал этот номер сегодня днём.
+ W: «earlier today» → не «ранее сегодня»
+ +1 I wanna know where it goes. | я хочу знать, чей это номер.
+23 r169#6 [калька; калька]
+ -1 This might be just what we need. | это может быть как раз то,\nчто нам нужно.
+ E: Look. Shintani dialed this number\nearlier today.
+ O: смотри. синтани набрал этот номер \nранее сегодня.
+ N: смотри. синтани набрал этот номер\nсегодня днём.
+ W: то же, вариант #6
+ +1 And I'm wondering,\nwho's on the other end? | и мне интересно,\nкто на другом конце провода?
+24 r170#4 [калька; калька]
+ -1 Shintani dialed this number earlier today. | синтани набрал этот номер сегодня днём.
+ E: I wanna know where it goes.
+ O: я хочу знать, куда он ведет.
+ N: я хочу знать, чей это номер.
+ W: «where it goes» → не «куда он ведет»
+ +1 Right, that makes sense. | да, логично.
+25 r171#4 [калька; калька]
+ -1 I wanna know where it goes. | я хочу знать, чей это номер.
+ E: Right, that makes sense.
+ O: верно, это имеет смысл.
+ N: да, логично.
+ W: «that makes sense» → не «это имеет смысл»
+ +1 It's a good thing the killer forgot\nto take Shintani's phone, huh? | хорошо, что убийца забыл\nзабрать телефон синтани, да?
+26 r171#6 [калька; калька]
+ -1 And I'm wondering,\nwho's on the other end? | и мне интересно,\nкто на другом конце провода?
+ E: Right, that makes sense.
+ O: верно, это имеет смысл.
+ N: да, логично.
+ W: «that makes sense» → не «это имеет смысл»
+ +1 I guess we got lucky, huh?\nThe killer must've forgotten to take his phone. | похоже, нам повезло, да?\nубийца, должно быть, забыл забрать его телефон.
+27 r172#6 [калька; калька]
+ -1 Right, that makes sense. | да, логично.
+ E: I guess we got lucky, huh?\nThe killer must've forgotten to take his phone.
+ O: повезло, наверное, да? \nубийца, должно быть, забыл забрать его телефон.
+ N: похоже, нам повезло, да?\nубийца, должно быть, забыл забрать его телефон.
+ W: «I guess we got lucky» → не «повезло, наверное»
+ +1 Now we've got a trail we can follow. | теперь у нас есть зацепка.
+28 r173#6 [калька; калька]
+ -1 I guess we got lucky, huh?\nThe killer must've forgotten to take his phone. | похоже, нам повезло, да?\nубийца, должно быть, забыл забрать его телефон.
+ E: Now we've got a trail we can follow.
+ O: теперь у нас есть след, по \n которому мы можем идти.
+ N: теперь у нас есть зацепка.
+ W: «a trail we can follow» → не «след, по которому мы можем идти»
+ +1 No, they didn't forget. Even if the phone was gone,\nwe could get Shintani's data from his provider. | нет, он не забыл. даже если бы телефона не было,\nмы могли бы получить данные синтани от его провайдера.

@@ -1,0 +1,148 @@
+## speech_list_judge_main_c01
+1 r1396#6 [калька; калька]
+ -1 (First the owner of Amour, now this guy.\nWhy can't people just stay at their clubs?) | (сначала владелец "амура", теперь этот парень.\nпочему люди просто не сидят в своих клубах?)
+ E: (Wait, maybe I can find him the same way as before.\nIt's worth a shot.)
+ O: (подождите, может быть, я смогу найти \n его так же, как и раньше. стоит попробовать.)
+ N: (стоп, может, найду его\nтем же способом, что и раньше. стоит попробовать.)
+ W: «wait» в мыслях → не «подождите»
+ +1 Seiya works as a host\nover at Club Stardust. | сэйя работает хостом\nв клубе "стардаст".
+2 r1397#6 [смысл; смысл]
+ -1 (Wait, maybe I can find him the same way as before.\nIt's worth a shot.) | (стоп, может, найду его\nтем же способом, что и раньше. стоит попробовать.)
+ E: Seiya works as a host\nover at Club Stardust.
+ O: сэйя работает хостес\nв клубе "стардаст".
+ N: сэйя работает хостом\nв клубе "стардаст".
+ W: «host» — мужчина; «хостес» — женщина
+ +1 Talk to him if you wanna know more. | поговори с ним, если хочешь узнать\nбольше.
+3 r1401#4 [калька; калька]
+ -1 Oh, hey Yagami-shi. What's up? | о, привет, ягами-сан. что случилось?
+ E: I, uh, I need something. Think you can\ndo another message search for me?
+ O: мне, э-э, кое-что нужно. думаю, ты можешь\nсделать еще один поиск сообщений для меня?
+ N: мне, э-э, кое-что нужно.\nсможешь снова поискать сообщения?
+ W: «think you can ... for me?» → не «думаю, ты можешь... для меня?»
+ +1 Sure. Just hit me with\nthe keywords you need! | конечно. просто скажи мне\nключевые слова, которые тебе нужны!
+4 r1401#6 [калька; калька]
+ -1 Yagami-shi! What's up? | ягами-сан! что случилось?
+ E: Well, I'm out of options again. I think I'll\nneed another search. Can you help me out?
+ O: ну, у меня снова нет вариантов. думаю, мне\nпонадобится еще один поиск. ты можешь мне помочь?
+ N: ну, я опять в тупике. мне\nснова нужен поиск. поможешь?
+ W: «I'm out of options again» → не «у меня снова нет вариантов»
+ +1 Sure. Just give me a word! | конечно. просто скажи слово!
+5 r1402#6 [смысл; смысл]
+ -1 Well, I'm out of options again. I think I'll\nneed another search. Can you help me out? | ну, я опять в тупике. мне\nснова нужен поиск. поможешь?
+ E: Sure. Just give me a word!
+ O: конечно. просто дай мне слово!
+ N: конечно. просто скажи слово!
+ W: «give me a word» — ключевое слово; «дай мне слово» звучит как «пообещай»
+ +1 Let's see... We'll start with\n"Stardust" and "Seiya." | посмотрим... начнем с\n"стардаст" и "сэйя".
+6 r1404#6 [калька; калька]
+ -1 Let's see... We'll start with\n"Stardust" and "Seiya." | посмотрим... начнем с\n"стардаст" и "сэйя".
+ E: And it's gotta be from today.\nAnything else isn't gonna help me.
+ O: и это должно быть от сегодняшнего дня.\nвсё остальное мне не поможет.
+ N: и только за сегодня.\nвсё остальное мне не поможет.
+ W: «it's gotta be from today» → не «это должно быть от сегодняшнего дня»
+ +1 You got it.\nJust a second here... | понял.\nсекундочку...
+7 r1407#4 [калька; калька]
+ -1 It's working, it's working!\nI'll just push this to your screen. | работает, работает!\nя просто отправлю это на твой экран.
+ E: It mighta worked too well. Any other keywords\nyou want to narrow this down by?
+ O: возможно, это сработало слишком хорошо. есть ли другие ключевые слова,\nпо которым ты хочешь сузить поиск?
+ N: возможно, это сработало слишком хорошо.\nесть ещё слова, чтобы сузить поиск?
+ W: «any other keywords you want to narrow this down by?» — громоздкая калька
+ +1 Hmmm. | хммм.
+8 r1407#6 [калька; калька]
+ -1 Hehe! There we go, there we go...\nYagami-shi, I'll toss these beauties to your screen. | хе-хе! вот так, вот так...\nягами-сан, я отправлю эти прелести на твой экран.
+ E: Mmm, that's still a whole ton of hits...\nMaybe you've got another keyword for me to narrow it down?
+ O: ммм, это всё ещё целая тонна совпадений...\nможет быть, у тебя есть другое ключевое слово, чтобы я мог сузить поиск?
+ N: ммм, совпадений всё ещё куча...\nможет, есть другое ключевое слово, чтобы сузить поиск?
+ W: «a whole ton of hits» → не «целая тонна совпадений»
+ +1 What a shame. | какая жалость.
+9 r1412#4 [калька; калька]
+ -1 Oho! That did the trick! | охо! вот это сработало!
+ E: Great. Should be easy to check\nthese out myself. Thanks, Tsukumo.
+ O: отлично. должно быть легко проверить\nих самому. спасибо, цукумо.
+ N: отлично. их я проверю сам,\nэто несложно. спасибо, цукумо.
+ W: «should be easy to check these out myself» → не «должно быть легко проверить»
+ +1 I'm sure you'll find your\npretty boy in no time! | я уверен, ты найдешь своего\nкрасавчика в мгновение ока!
+10 r1412#6 [калька; калька]
+ -1 Oho! That did the trick! | охо! вот это сработало!
+ E: Great. Should be easy to check these out myself.\nI'll get working on these. Thanks!
+ O: отлично. должно быть легко проверить их самому.\nя займусь этим. спасибо!
+ N: отлично. их я проверю сам, это несложно.\nзаймусь этим. спасибо!
+ W: то же, вариант #6
+ +1 Yeah, three leads should be a cake-walk!\nHehe! | да, три зацепки — это раз плюнуть!\nхе-хе!
+11 r1416#4 [калька; калька]
+ -1 Oh, Yagami-shi. Did you manage to\ntrack down that host of yours? | о, ягами-сан. тебе удалось\nвыследить того хоста?
+ E: Nope. Struck out on all three leads.
+ O: нет. не повезло со всеми тремя \n зацепками.
+ N: нет. все три зацепки —\nпустышки.
+ W: «struck out on all three leads» → не «не повезло со всеми тремя»
+ +1 Hmmmm.\nHow about giving it another try? | хмммм.\nможет, попробуем ещё раз?
+12 r1416#6 [калька; калька]
+ -1 Yagami-shi. Did you find your host,\nthat Seiya guy...? | ягами-сан. ты нашёл своего хоста,\nэтого парня, сэйю...?
+ E: Nope. Struck out on all three leads.
+ O: нет. не повезло со всеми тремя \n зацепками.
+ N: нет. все три зацепки —\nпустышки.
+ W: «struck out on all three leads» → не «не повезло со всеми тремя»
+ +1 Hmmm, really... How about\ngiving it another try? | хммм, правда... может,\nпопробуем ещё раз?
+13 r1417#4 [калька; калька]
+ -1 Nope. Struck out on all three leads. | нет. все три зацепки —\nпустышки.
+ E: Hmmmm.\nHow about giving it another try?
+ O: хмммм.\nкак насчёт того, чтобы попробовать ещё раз?
+ N: хмммм.\nможет, попробуем ещё раз?
+ W: «how about giving it another try?» → не «как насчёт того, чтобы попробовать»
+ +1 Nah, I'm good.\nI'll figure out some other way. | не, я пас.\nя найду другой способ.
+14 r1417#6 [калька; калька]
+ -1 Nope. Struck out on all three leads. | нет. все три зацепки —\nпустышки.
+ E: Hmmm, really... How about\ngiving it another try?
+ O: хммм, правда... как насчёт\nтого, чтобы попробовать ещё раз?
+ N: хммм, правда... может,\nпопробуем ещё раз?
+ W: то же, вариант #6
+ +1 Huh? Nah, I'm good.\nI'll figure out some other way. | а? не, я пас.\nя найду другой способ.
+15 r1419#4 [калька; калька]
+ -1 Nah, I'm good.\nI'll figure out some other way. | не, я пас.\nя найду другой способ.
+ E: Don't be such a sourpuss, Yagami-shi!\nI bet there have been more posts since earlier!
+ O: не будь таким занудой, ягами-сан!\nдержу пари, с тех пор было больше постов!
+ N: не будь таким занудой, ягами-сан!\nнаверняка с тех пор появились новые посты!
+ W: «there have been more posts» → не «было больше постов»
+ +1 Doubt that's gonna change much... But sure,\nwhy not? Let's see what you've got. | сомневаюсь, что это что-то изменит... но ладно,\nпочему бы и нет? показывай.
+16 r1420#4 [калька; калька]
+ -1 Don't be such a sourpuss, Yagami-shi!\nI bet there have been more posts since earlier! | не будь таким занудой, ягами-сан!\nнаверняка с тех пор появились новые посты!
+ E: Doubt that's gonna change much... But sure,\nwhy not? Let's see what you've got.
+ O: сомневаюсь, что это сильно что-то изменит... но ладно,\nпочему бы и нет? давай посмотрим, что у тебя есть.
+ N: сомневаюсь, что это что-то изменит... но ладно,\nпочему бы и нет? показывай.
+ W: «let's see what you've got» → не «давай посмотрим, что у тебя есть»
+ +1 Hehe. Let's start with the\nsame keywords from before. | хе-хе. начнем с тех же\nключевых слов, что и раньше.
+17 r1422#4 [калька; калька]
+ -1 Hehe. Let's start with the\nsame keywords from before. | хе-хе. начнем с тех же\nключевых слов, что и раньше.
+ E: See that? A new hit! The landscape\nof social media changes every second.
+ O: видишь? новое совпадение! ландшафт\nсоциальных сетей меняется каждую секунду.
+ N: видишь? новое совпадение!\nсоцсети меняются каждую секунду.
+ W: «the landscape of social media» → не «ландшафт социальных сетей»
+ +1 Apparently they posted it only a minute ago.\nIf that's not a hot lead, I don't know what is! | похоже, это опубликовали всего минуту назад.\nвот это горячий след!
+18 r1423#4 [калька; калька]
+ -1 See that? A new hit! The landscape\nof social media changes every second. | видишь? новое совпадение!\nсоцсети меняются каждую секунду.
+ E: Apparently they posted it only a minute ago.\nIf that's not a hot lead, I don't know what is!
+ O: похоже, они опубликовали это всего минуту назад.\nесли это не горячий след, то я не знаю, что это такое!
+ N: похоже, это опубликовали всего минуту назад.\nвот это горячий след!
+ W: «if that's not a hot lead, I don't know what is» → не «то я не знаю, что это такое»
+ +1 All right, I'll check it out.\nThanks for everything, Tsukumo. | ладно, я проверю.\nспасибо за всё, цукумо.
+19 r1434#4 [калька; калька]
+ -1 It is not fine!\nWhat the hell is going on!? | ничего не в порядке!\nкакого чёрта здесь происходит!?
+ E: Oh, look at the time.\nGotta run!
+ O: ой, посмотри на время.\nмне пора бежать!
+ N: ой, сколько времени!\nмне пора бежать!
+ W: «look at the time» → не «посмотри на время»
+ +1 (Doesn't look like Seiya's here.\nI should try somewhere else.) | (не похоже, что сейя здесь.\nнадо попробовать в другом месте.)
+20 r1434#6 [калька; калька]
+ -1 It is <font_kind=yakuza_italic>not</font_kind> "fine"!\nWhat the hell is going on!? | ничего не "в порядке"!\nкакого чёрта здесь происходит!?
+ E: Wow, look at the time...!
+ O: ого, посмотри на время...!
+ N: ого, сколько уже времени...!
+ W: то же, вариант #6
+ +1 (Doesn't look like Seiya's here.\nI should try somewhere else.) | (не похоже, что сейя здесь.\nнадо попробовать в другом месте.)
+21 r1439#4 [калька; калька]
+ -1 We were gonna go on a date tonight,\nbut he never showed. I'm kinda worried... | мы должны были пойти на свидание сегодня вечером,\nно он так и не появился. я немного волнуюсь...
+ E: Huh? I'd heard he was on a date around here too,\nbut I guess that means it wasn't with you...
+ O: а? я тоже слышал, что он был на свидании где-то здесь,\nно, полагаю, это значит, что не с тобой...
+ N: а? я тоже слышал, что он на свидании где-то здесь,\nно, видимо, не с тобой...
+ W: «I guess that means» → не «полагаю, это значит, что»
+ +1 Uh... Better luck next time? | э-э... в следующий раз повезёт больше?

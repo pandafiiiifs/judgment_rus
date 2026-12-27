@@ -1,0 +1,329 @@
+## speech_list_judge_main_c04
+1 r354
+ E4: I even saw you break in\nand beat the crap outta Murase.
+ E6: I even saw you when you broke in\nand beat the crap outta Murase.
+ R: я даже видел, как ты ворвался\nи избил мурасе.
+2 r356#4
+ E: Assuming all that's true,\nwhy did you rescue us?
+ R: предполагая, что все это правда,\nзачем ты спас нас?
+3 r356#6
+ E: Still, that doesn't explain\nwhy you rescued us.
+ R: тем не менее, это не объясняет,\nпочему ты спас нас.
+4 r357#4
+ E: Remember when you asked\nto team up, Yagami-san?
+ R: помнишь, когда ты просил\nобъединиться, ягами-сан?
+5 r357#6
+ E: Yagami-san... Weren't you the one who\nsaid we should work together?
+ R: ягами-сан... разве не ты\nпредложил нам работать вместе?
+6 r359#4
+ E: I thought about it...\nand it seems like a pretty good deal.
+ R: я подумал об этом...\nи это кажется неплохой сделкой.
+7 r359#6
+ E: Well, I've decided that\nsounds like a good deal.
+ R: ну, я решил, что это\nзвучит как неплохая сделка.
+8 r360#4
+ E: Might be worth putting our heads together\nfor a while. Me and the Yagami Detective Agency.
+ R: возможно, стоит нам объединить усилия\nна некоторое время. мне и детективному агентству ягами.
+9 r360#6
+ E: Might be worth putting our heads together.\nYagami Detective Agency is the real deal.
+ R: возможно, стоит нам объединить усилия.\nдетективное агентство ягами — это серьезно.
+10 r362
+ E: Especially you, Kaito-san.
+ R: особенно ты, кайто-сан.
+11 r363#4
+ E: Huh?
+ R: а?
+12 r363#6
+ E: ...Huh?
+ R: ...а?
+13 r364#4
+ E: No matter how many yakuza come to take you down,\nyou always have it handled. It's incredible.
+ R: неважно, сколько якудза приходит, чтобы тебя убрать,\nты всегда справляешься. это невероятно.
+14 r364#6
+ E: No matter how many yakuza come at you,\nyou always have it handled. It's incredible.
+ R: неважно, сколько якудза нападает на тебя,\nты всегда справляешься. это невероятно.
+15 r365#4
+ E: What can I say.\nYou got a good eye, kid.
+ R: что я могу сказать.\nу тебя наметанный глаз, парень.
+16 r365#6
+ E: Hey, you've got a good eye\nfor a kid your age, huh?
+ R: эй, у тебя наметанный глаз\nдля парня твоего возраста.
+17 r366
+ E4: Don't let it go to your head.
+ E6: Don't let it get to your head.
+ R: не зазнавайся.
+18 r367#4
+ E: Hey, can you guys please take this shit elsewhere?
+ R: эй, ребята, не могли бы вы \n обсуждать это где-нибудь в другом месте?
+19 r367#6
+ E: Hey. If you're gonna discuss this,\n<font_kind=yakuza_italic>please</font_kind> take it somewhere else.
+ R: эй. если вы собираетесь это обсуждать,\nсделайте это где-нибудь в другом месте.
+20 r368
+ E: So, whaddya say?
+ R: ну, что скажешь?
+21 r369#4
+ E: I'm not saying we've gotta become best buddies,\nbut we can at least give each other a hand.
+ R: я не говорю, что мы должны стать лучшими друзьями,\nно мы можем хотя бы помочь друг другу.
+22 r369#6
+ E: I dunno if we'll ever be friends or anything,\nbut we can at least give each other a hand.
+ R: не знаю, будем ли мы когда-нибудь друзьями или что-то в этом роде,\nно мы можем хотя бы помочь друг другу.
+23 r370#4
+ E: How?
+ R: как?
+24 r370#6
+ E: Hm?
+ R: хм?
+25 r371
+ E: You want your Mole.\nI want the Kyorei Clan.
+ R: ты хочешь своего крота.\nя хочу клан кёрей.
+26 r372
+ E: We might not be after the same thing,\nbut there's a lot of overlap.
+ R: мы, может быть, и преследуем разные цели,\nно у нас много общего.
+27 r373
+ E: How can I get in touch with you?
+ R: как я могу с тобой связаться?
+28 r374#4
+ E: Will that work?
+ R: это сработает?
+29 r374#6
+ E: That'll work, right?
+ R: это сработает, верно?
+30 r375#4
+ E: How the hell'd you do that?
+ R: какого черта ты это сделал?
+31 r375#6
+ E: Where'd you get my number?
+ R: где ты взял мой номер?
+32 r376#4
+ E: I took your phone, remember?\nNot like I had to hack it or anything.
+ R: я взял твой телефон, помнишь?\nне то чтобы мне пришлось его взламывать или что-то в этом роде.
+33 r376#6
+ E: I took your phone, remember?\nWasn't that hard to check it on the run.
+ R: я взял твой телефон, помнишь?\nне так уж сложно было проверить его на ходу.
+34 r377#4
+ E: Kids these days...
+ R: молодежь нынче...
+35 r377#6
+ E: What's his deal...?
+ R: что с ним такое...?
+36 r378#4
+ E: Y'know, I kinda like this Sugiura kid.
+ R: знаешь, мне вроде как нравится этот \n сугиура.
+37 r378#6
+ E: Sugiura-kun seems like\na pretty good kid.
+ R: сугиура-кун кажется\nдовольно хорошим парнем.
+38 r379#4
+ E: That little compliment\nreally won you over huh?
+ R: этот небольшой комплимент\nдействительно тебя подкупил, да?
+39 r379#6
+ E: All it takes is one compliment, huh?
+ R: всего один комплимент, и все, да?
+40 r380#4
+ E: It's not like I fully trust him yet, man.
+ R: не то чтобы я ему полностью \n доверял.
+41 r380#6
+ E: Not saying I trust him yet.
+ R: не говорю, что я ему уже \n доверяю.
+42 r381#4
+ E: We scratch his back, he scratches ours.\nAs long as that's all he wants, I'm good.
+ R: услуга за услугу.\nпока это все, чего он хочет, я согласен.
+43 r381#6
+ E: We scratch his back, he scratches ours.\nThat seems fair enough.
+ R: услуга за услугу.\nвполне справедливо.
+44 r382#4 [кальк]
+ E: Agreed. Anyway,\nI'm gonna head back to the office.
+ R: согласен. в любом случае,\nя возвращаюсь в офис.
+45 r382#6 [кальк]
+ E: Agreed. Anyway, that's enough for one night.\nI'm gonna head back to the office.
+ R: согласен. в любом случае, на сегодня хватит.\nя возвращаюсь в офис.
+46 r383#4
+ E: Cool. Later man.
+ R: круто. увидимся, чувак.
+47 r383#6
+ E: Sure.\nLater, man.
+ R: конечно.\nувидимся, чувак.
+48 r384#4
+ E: Look, I need to close up shop,  so you mind getting\noutta here? Not that you should've come to begin with.
+ R: слушай, мне нужно закрываться, так что не мог бы ты\nуйти отсюда? не то чтобы тебе вообще следовало сюда приходить.
+49 r384#6
+ E: Come on, get out already. We're closing up.\nYou shouldn't have come to begin with.
+ R: давай, уходи уже. мы закрываемся.\nтебе не следовало сюда приходить.
+50 r385
+ E: Hello?
+ R: алло?
+51 r386#4
+ E: Yagami-san.\nUm, this is Saori.
+ R: ягами-сан.\nэм, это саори.
+52 r386#6
+ E: Yagami-san.\nUm... it's Shirosaki.
+ R: ягами-сан.\nэм... это широсаки.
+53 r387
+ E: What's up, Saori-san?\nYou don't usually call me...
+ R: что случилось, саори-сан?\nты обычно мне не звонишь...
+## speech_list_judge_main_c05
+54 r0#4
+ E: What do you mean, he's dead?
+ R: что значит, он мертв?
+55 r0#6
+ E: Wh... What do you mean, dead?
+ R: ч... что значит, мертв?
+56 r1#4
+ E: Didn't you just say everything\nwould be okay?
+ R: разве ты только не сказала, что все\nбудет хорошо?
+57 r1#6
+ E: Shintani-sensei's...? Yagami-san,\nyou said everything was fine—
+ R: синтани-сенсей...? ягами-сан,\nты же сказал, что все в порядке—
+58 r2#4
+ E: Stay calm, Saori-san.\nI'm just as shocked as you.
+ R: успокойся, саори-сан.\nя так же шокирован, как и ты.
+59 r2#6
+ E: Listen, Saori-san.\nI'm still trying to process this myself.
+ R: послушай, саори-сан.\nя сам еще пытаюсь это осознать.
+60 r3
+ E: But... I think the Mole is responsible.
+ R: но... я думаю, что виноват крот.
+61 r4
+ E: Have you contacted the police?
+ R: вы связались с полицией?
+62 r5
+ E: No, not yet.
+ R: нет еще.
+63 r7#4
+ E: You should do that right away, then...
+ R: тогда тебе следует сделать это немедленно...
+64 r7#6
+ E: Okay... You should do that\nright away, then...
+ R: хорошо... тебе следует сделать это\nнемедленно...
+65 r8
+ E4: Wait.
+ E6: Hold on.
+ R: подожди.
+66 r9#4
+ E: Do you think you could\nmake the call, Saori-san?
+ R: ты не могла бы\nпозвонить, саори-сан?
+67 r9#6
+ E: Can you... make the call\nfor me, Saori-san?
+ R: не могла бы ты... позвонить\nза меня, саори-сан?
+68 r10#4
+ E: What!?
+ R: что!?
+69 r10#6
+ E: Huh?
+ R: а?
+70 r11#4
+ E: I need time to check things out\nbefore the cops show up and take over.
+ R: мне нужно время, чтобы все проверить,\nпрежде чем появится полиция и все возьмет под свой контроль.
+71 r11#6
+ E: I just... wanna investigate as much as I can\nbefore the cops show up.
+ R: я просто... хочу разузнать как можно больше,\nпрежде чем появится полиция.
+72 r13
+ E: Please.
+ R: пожалуйста.
+73 r14#4
+ E: ...Yeah, okay.
+ R: ...да, хорошо.
+74 r14#6
+ E: ...I understand.
+ R: ...я понимаю.
+75 r15#4
+ E: Thanks.
+ R: спасибо.
+76 r15#6
+ E: I appreciate it.
+ R: я ценю это.
+77 r16#4
+ E: ...I understand.
+ R: ...я понимаю.
+78 r17
+ E: <color=ｍonologue>(His eyes are gouged out.\nSame as all the Mole's other victims.)</color>
+ R: <color=ｍonologue>(его глаза выколоты.\nтак же, как и у всех остальных жертв крота.)</color>
+79 r18
+ E: <color=ｍonologue>(No blood on the floor.\nThe murder must have happened somewhere else.)</color>
+ R: <color=ｍonologue>(на полу нет крови.\nубийство, должно быть, произошло где-то в другом месте.)</color>
+80 r19
+ E: <color=ｍonologue>(A bullet hole?)</color>
+ R: <color=ｍonologue>(пулевое отверстие?)</color>
+81 r20
+ E: <color=ｍonologue>(That must be the cause of death.\nBut that's not the Mole's usual MO...)</color>
+ R: <color=ｍonologue>(должно быть, это причина смерти.\nно это не обычный почерк крота...)</color>
+82 r21
+ E: <color=ｍonologue>(No blood on the floor.\nThe murder must have happened somewhere else.)</color>
+ R: <color=ｍonologue>(на полу нет крови.\nубийство, должно быть, произошло где-то в другом месте.)</color>
+83 r22
+ E: <color=ｍonologue>(Hm, what about Shintani's phone?\nMight be a good place to look.)</color>
+ R: <color=ｍonologue>(хм, а как насчет телефона синтани?\nвозможно, стоит поискать там.)</color>
+84 r23
+ E: <color=ｍonologue>(It was going off when I called him earlier,\nso it's definitely on his body.)</color>
+ R: <color=ｍonologue>(он звонил, когда я звонил ему раньше,\nтак что он точно на его теле.)</color>
+85 r24
+ E: <color=ｍonologue>(Quickest way to find it would be calling it again.)</color>
+ R: <color=ｍonologue>(самый быстрый способ найти его - \n это позвонить ему еще раз.)</color>
+86 r25
+ E: <color=ｍonologue>(The ringtone'll lead me straight to it.)</color>
+ R: <color=ｍonologue>(мелодия звонка приведет меня прямо к \n нему.)</color>
+87 r26
+ E: <color=ｍonologue>(All right... Here we go.)</color>
+ R: <color=ｍonologue>(хорошо... начнем.)</color>
+88 r27
+ E: <color=ｍonologue>(Hm. Just have to listen close,\nsee where it's coming from.)</color>
+ R: <color=ｍonologue>(хм. нужно просто прислушаться,\nоткуда он идет.)</color>
+89 r28
+ E: <color=ｍonologue>(There it is!)</color>
+ R: <color=ｍonologue>(вот он!)</color>
+90 r29
+ E: <color=ｍonologue>(Shintani's phone.\nI should take a closer look.)</color>
+ R: <color=ｍonologue>(телефон синтани.\nмне стоит посмотреть поближе.)</color>
+91 r30
+ E: <color=ｍonologue>(A black cat...\nI'm not superstitious, but...)</color>
+ R: <color=ｍonologue>(черная кошка...\nя не суеверен, но...)</color>
+92 r31
+ E: <color=ｍonologue>(Shintani was in here. Maybe his phone's here too?)</color>
+ R: <color=ｍonologue>(синтани был здесь. может, его телефон \n тоже здесь?)</color>
+93 r32
+ E: <color=ｍonologue>(...Nope, no phone.)</color>
+ R: <color=ｍonologue>(...нет, телефона нет.)</color>
+94 r33
+ E: <color=ｍonologue>(Sounds like the vibration is coming from... the body?)</color>
+ R: <color=ｍonologue>(похоже, вибрация исходит из... тела?)</color>
+95 r34
+ E: <color=ｍonologue>(I should check it a little more closely.)</color>
+ R: <color=ｍonologue>(мне стоит осмотреть его немного внимательнее.)</color>
+96 r35
+ E: <color=ｍonologue>(Maybe it's under the chair?)</color>
+ R: <color=ｍonologue>(может быть, он под стулом?)</color>
+97 r36
+ E: <color=ｍonologue>(Nope.)</color>
+ R: <color=ｍonologue>(нет.)</color>
+98 r37
+ E: <color=ｍonologue>(What about under the table?)</color>
+ R: <color=ｍonologue>(а как насчет под столом?)</color>
+99 r38
+ E: <color=ｍonologue>(Shoot. Not here.)</color>
+ R: <color=ｍonologue>(черт. не здесь.)</color>
+100 r39
+ E: <color=ｍonologue>(Is it under the sofa?)</color>
+ R: <color=ｍonologue>(он под диваном?)</color>
+101 r40
+ E: <color=ｍonologue>(Nope, don't see it.)</color>
+ R: <color=ｍonologue>(нет, не вижу его.)</color>
+102 r41
+ E: <color=ｍonologue>(His call history should tell\nme everything I need to know.)</color>
+ R: <color=ｍonologue>(история его звонков должна рассказать\nмне всё, что нужно знать.)</color>
+103 r42
+ E: <color=ｍonologue>(Most of these are to Genda's office.)</color>
+ R: <color=ｍonologue>(большинство из них в офис генды.)</color>
+104 r43
+ E: <color=ｍonologue>(All of them except... the last number he called.)</color>
+ R: <color=ｍonologue>(все, кроме... последнего номера, которому он \n звонил.)</color>
+105 r44
+ E: <color=ｍonologue>(Shintani called it just a few hours before his death.\nWho was he talking to?)</color>
+ R: <color=ｍonologue>(синтани звонил по нему всего за несколько часов до смерти.\nс кем он разговаривал?)</color>
+106 r46#4
+ E: We received a call\nfrom the Genda Law Office.
+ R: мы получили звонок\nиз юридической конторы генды.
+107 r46#6
+ E: I'm here about a report\nfrom the Genda Law Office.
+ R: я здесь по поводу сообщения\nиз юридической конторы генды.
+108 r47#4
+ E: You got here fast, Detective Kuroiwa.
+ R: вы быстро добрались, детектив куроива.

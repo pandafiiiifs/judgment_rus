@@ -1,0 +1,154 @@
+## speech_list_judge_main_c07
+1 r1210#4 [грамматика; ты/вы, род, склонение]
+ -1 Uh-huh. | ага.
+ E: Turns out he was working for the Kajihira Group,\na massive construction company based out of Kansai.
+ O: оказывается, он работал на группу каджихира,\nкрупную строительную компанию из кансай.
+ N: оказывается, он работал на группу каджихира,\nкрупную строительную компанию из кансая.
+ W: «кансай» склоняется
+ +1 Kajihira was planning to redevelop\nthe land the ADDC sits on. | каджихира планировала реконструировать\nземлю, на которой находится addc.
+2 r1212#4 [смысл; смысл]
+ -1 Kajihira was planning to redevelop\nthe land the ADDC sits on. | каджихира планировала реконструировать\nземлю, на которой находится addc.
+ E: He'd already settled it with the Minister of Health.\nHad the Kyorei Clan muscle in on the turf, too.
+ O: он уже договорился с министром здравоохранения.\nклан кёрей тоже вмешался в дело.
+ N: он уже договорился с министром здравоохранения.\nи натравил на эту территорию клан кёрей.
+ W: «had the Kyorei Clan muscle in on the turf» — натравил кёрей, а не «кёрей вмешался в дело»
+ +1 But the plan fell apart when AD-9 was announced.\nKajihira ended up taking a pretty big hit. | но план провалился, когда был объявлен ad-9.\nкаджихира понёс довольно большие потери.
+3 r1212#6 [смысл; смысл]
+ -1 And Kajihira? He was planning to redevelop\nthe land the ADDC sits on. | а каджихира? он планировал реконструировать\nземлю, на которой находится addc.
+ E: He had the Kyorei muscle in on their turf,\nand even made arrangements with the Minister of Health.
+ O: он подмял под себя клан кёрей,\nи даже договорился с министром здравоохранения.
+ N: он натравил кёрей на эту территорию\nи даже договорился с министром здравоохранения.
+ W: то же; «подмял под себя клан кёрей» — ошибка
+ +1 But the plan fell apart when AD-9 was announced.\nKajihira ended up taking a pretty big hit. | но план провалился, когда был объявлен ad-9.\nкаджихира понёс довольно большие потери.
+4 r1214#4 [калька; калька]
+ -1 But the plan fell apart when AD-9 was announced.\nKajihira ended up taking a pretty big hit. | но план провалился, когда был объявлен ad-9.\nкаджихира понёс довольно большие потери.
+ E: To the tune of a hundred billion yen.
+ O: в размере ста миллиардов иен.
+ N: на сумму в сто миллиардов иен.
+ W: «to the tune of» → не «в размере»
+ +1 What...? | что...?
+5 r1214#6 [калька; калька]
+ -1 But the plan fell apart when AD-9 was announced.\nKajihira ended up taking a pretty big hit. | но план провалился, когда был объявлен ad-9.\nкаджихира понёс довольно большие потери.
+ E: To the tune of a hundred billion yen.
+ O: в размере ста миллиардов иен.
+ N: на сумму в сто миллиардов иен.
+ W: «to the tune of» → не «в размере»
+ +1 What...? | что...?
+6 r1227#4 [калька; калька]
+ -1 He claimed he had seen the victim,\na patient by the name of Waku, still alive. | он утверждал, что видел жертву,\nпациента по имени ваку, ещё живым.
+ E: I remember him.\nYou're referring to Dr. Shono.
+ O: я помню его.\nвы имеете в виду доктора шоно.
+ N: я помню его.\nэто доктор шоно.
+ W: «you're referring to» → не «вы имеете в виду»
+ +1 Mmhm. He's also the head\nof the AD-9 research team. | мгм. он также глава\nисследовательской группы ad-9.
+7 r1232#4 [калька; калька]
+ -1 He thought they had fabricated data.\nAnd falsified the effects of the drug. | он думал, что они сфабриковали данные.\nи фальсифицировали действие препарата.
+ E: After all, it wasn't until rumors of closing the ADDC\nstarted swirling that Director Kido suddenly announced AD-9.
+ O: в конце концов, только после того, как пошли слухи о закрытии addc,\nдиректор кидо внезапно объявил об ad-9.
+ N: ведь директор кидо внезапно объявил об ad-9\nтолько после того, как пошли слухи о закрытии addc.
+ W: «after all» → не «в конце концов»
+ +1 Hashiki was convinced it was all too\nconvenient to be coincidence. | хашики был убеждён, что всё это слишком\nудобно, чтобы быть совпадением.
+8 r1232#6 [калька; калька]
+ -1 He believed they had fabricated data.\nAnd falsified the effects of the drug. | он считал, что они сфабриковали данные.\nи фальсифицировали действие препарата.
+ E: After all, Director Kido announced AD-9 so suddenly.\nRight when talks of closing the ADDC began.
+ O: в конце концов, директор кидо так внезапно объявил об ad-9.\nкак раз когда начались разговоры о закрытии addc.
+ N: ведь директор кидо объявил об ad-9 так внезапно.\nкак раз когда заговорили о закрытии addc.
+ W: то же, вариант #6
+ +1 By Hashiki's estimation, looking at the facts,\nit was all too convenient to be coincidence. | по оценке хашики, судя по фактам,\nвсё это было слишком удобно, чтобы быть совпадением.
+9 r1237#4 [калька; калька]
+ -1 Sounds like we're finally\non the same page, Izumida-san. | похоже, мы наконец\nна одной волне, изумида-сан.
+ E: I had the exact same thought.
+ O: у меня была точно такая же \n мысль.
+ N: я подумал о том же самом.
+ W: «I had the exact same thought» → не «у меня была точно такая же мысль»
+ +1 Taking all this into account, doesn't it seem like\nthere really is something fishy about AD-9? | учитывая всё это, не кажется ли вам, что\nс ad-9 действительно что-то не так?
+10 r1237#6 [калька; калька]
+ -1 Nice. Looks like I'm not the\nonly one with any sense around here. | отлично. похоже, я не\nодин здесь здравомыслящий.
+ E: I had the exact same thought,\nProsecutor Izumida.
+ O: у меня была точно такая же мысль,\nпрокурор изумида.
+ N: я подумал о том же самом,\nпрокурор изумида.
+ W: то же, вариант #6
+ +1 Taking all this into account, doesn't it seem like\nthere really <font_kind=yakuza_italic>is</font_kind> something fishy about AD-9? | учитывая всё это, не кажется ли вам, что\nс ad-9 действительно что-то не так?
+11 r1242#6 [калька; калька]
+ -1 <color=ｍonologue>(That should do it for the explanation of AD-9.\nNow to bring this full circle.)</color> | <color=ｍonologue>(на этом с объяснением ad-9 покончено.\nтеперь нужно замкнуть круг.)</color>
+ E: That all said,\nlet's get back to Shintani.
+ O: тем не менее,\nвернёмся к синтани.
+ N: а теперь\nвернёмся к синтани.
+ W: «that all said» → не «тем не менее»
+ +1 Just before he was murdered, he called the ADDC\nand tried to get in touch with a very specific someone. | незадолго до убийства он звонил в addc\nи пытался связаться с вполне определённым человеком.
+12 r1243#6 [смысл; смысл]
+ -1 That all said,\nlet's get back to Shintani. | а теперь\nвернёмся к синтани.
+ E: Just before he was murdered, he called the ADDC\nand tried to get in touch with a very specific someone.
+ O: незадолго до убийства он звонил в addc\nи пытался связаться с очень важным человеком.
+ N: незадолго до убийства он звонил в addc\nи пытался связаться с вполне определённым человеком.
+ W: «a very specific someone» — определённый человек, а не «очень важный»
+ +1 Maybe... that phone call provoked whoever is\ntrying to hide the truth about AD-9. | возможно... этот звонок разозлил того, кто\nпытается скрыть правду об ad-9.
+13 r1247#4 [калька; калька]
+ -1 Shintani was an obstacle, just like Hashiki.\nAnd he had to be removed. | синтани был помехой, как и хашики.\nи его нужно было убрать.
+ E: What I'm saying is...
+ O: я имею в виду...
+ N: я хочу сказать...
+ W: «what I'm saying is» → не «я имею в виду»
+ +1 There's a chance anyone who gets too close to learning\nthe true nature of AD-9 is being murdered. | есть вероятность, что любого, кто слишком близко подойдет к разгадке\nистинной природы ad-9, убьют.
+14 r1249#4 [калька; калька]
+ -1 There's a chance anyone who gets too close to learning\nthe true nature of AD-9 is being murdered. | есть вероятность, что любого, кто слишком близко подойдет к разгадке\nистинной природы ad-9, убьют.
+ E: And if you haven't investigated down that path,\nthen one thing's pretty clear.
+ O: и если вы не исследовали этот путь,\nто одна вещь совершенно ясна.
+ N: и если вы эту версию не проверяли,\nто ясно одно.
+ W: «if you haven't investigated down that path» → не «если вы не исследовали этот путь»
+ +1 You have a lot more work to do before you\ncan arrest me. Wouldn't you say? | вам предстоит ещё много работы, прежде чем вы\nсможете меня арестовать. не находите?
+15 r1249#6 [калька; калька]
+ -1 There's a chance someone is silencing anyone who\ngets too close to learning the true nature of AD-9. | есть вероятность, что кто-то убирает всех, кто\nслишком близко подходит к разгадке истинной природы ad-9.
+ E: One thing's for sure.\nIf you haven't even started investigating that...
+ O: могу сказать одно точно.\nесли вы даже не начали это расследовать...
+ N: ясно одно.\nесли вы даже не начали это расследовать...
+ W: «one thing's for sure» → не «могу сказать одно точно»
+ +1 You've got a hell of a lot of work to do\nbefore you try arresting me, don't you!? | вам ещё пахать и пахать,\nпрежде чем пытаться меня арестовать, разве нет!?
+16 r1250#4 [калька; калька]
+ -1 And if you haven't investigated down that path,\nthen one thing's pretty clear. | и если вы эту версию не проверяли,\nто ясно одно.
+ E: You have a lot more work to do before you\ncan arrest me. Wouldn't you say?
+ O: вам предстоит еще много работы, прежде чем вы\nсможете меня арестовать. не так ли?
+ N: вам предстоит ещё много работы, прежде чем вы\nсможете меня арестовать. не находите?
+ W: «wouldn't you say?» → не «не так ли?»
+ +1 Answer me, Izumida! | ответь мне, изумида!
+17 r1258#4 [калька; калька]
+ -1 I'd be glad to hand over\nmy findings if it'll help. | я буду рад передать\nсвои выводы, если это поможет.
+ E: After all, AD-9's practically\na household name at this point.
+ O: в конце концов, ad-9 сейчас практически\nу всех на слуху.
+ N: ведь ad-9 сейчас практически\nу всех на слуху.
+ W: «after all» → не «в конце концов»
+ +1 Lifting the lid on it might be too much\nfor me to handle all on my own. | раскрыть всю правду может быть слишком\nсложно для меня одного.
+18 r1258#6 [калька; калька]
+ -1 I'd be glad to hand over\nmy findings if it'll help. | я с радостью поделюсь\nсвоими находками, если это поможет.
+ E: AD-9's practically a household name\nat this point.
+ O: в конце концов, ad-9 сейчас у всех\nна слуху.
+ N: ad-9 сейчас у всех\nна слуху.
+ W: то же, вариант #6
+ +1 Lifting the lid might be too much for\nme to handle all on my own. | раскрыть всю правду в одиночку может быть мне\nне по силам.
+19 r1260#4 [калька; калька]
+ -1 Lifting the lid on it might be too much\nfor me to handle all on my own. | раскрыть всю правду может быть слишком\nсложно для меня одного.
+ E: And besides, I think I'd rather work\nwith you than Izumida here.
+ O: и кроме того, я думаю, что лучше буду работать\nс вами, чем с изумидой.
+ N: к тому же, мне кажется, с вами работать\nбудет лучше, чем с изумидой.
+ W: «and besides, I think I'd rather» → не «и кроме того, я думаю, что лучше буду»
+ +1 Director Kido was meeting\nHashiki in Kamurocho? | директор кидо встречался\nс хашики в камурочо?
+20 r1263#4 [калька; калька]
+ -1 Hm? Wait, I'm not sure\nI have that right. | хм? подождите, я не уверен,\nчто правильно понял.
+ E: Hmph. Get your facts straight.
+ O: хмф. разберитесь в фактах.
+ N: хмф. сначала проверьте факты.
+ W: «get your facts straight» → не «разберитесь в фактах»
+21 r1263#6 [смысл; смысл]
+ -1 Hm? Wait... That's not right. | хм? подождите... что-то не так.
+ E: Honestly... Get your facts straight.
+ O: честно говоря... разберитесь в фактах.
+ N: ну знаете... сначала проверьте факты.
+ W: «Honestly...» здесь — возмущение, а не «честно говоря»
+## speech_list_judge_main_c08
+22 r2#4 [калька; калька]
+ -1 I've been waiting for you, Yagami-san. | я ждал вас, ягами-сан.
+ E: We can go see Ayabe whenever you want.\nWe'll just need to grab a taxi to get there.
+ O: мы можем навестить аябе, когда захотите.\nнам просто нужно взять такси, чтобы добраться туда.
+ N: мы можем навестить аябе, когда захотите.\nтуда придётся ехать на такси.
+ W: «we'll just need to grab a taxi to get there» → не «нам просто нужно взять такси, чтобы добраться туда»
+ +1 Hey, good luck down at the station. | эй, удачи тебе в участке.

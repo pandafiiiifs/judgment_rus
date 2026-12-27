@@ -1,0 +1,155 @@
+## speech_list_judge_main_c05
+1 r237#6 [калька; калька]
+ -1 Yes. Here it is. | да. вот оно.
+ E: Yes, the ADDC would like to welcome reporters from Japan\nand abroad to discuss our research into AD-9...
+ O: да, цпрл хотел бы приветствовать репортеров из японии\nи из-за рубежа, чтобы обсудить наши исследования ad-9...
+ N: да, цпрл рад приветствовать репортёров из японии\nи из-за рубежа, чтобы обсудить наши исследования ad-9...
+ W: «would like to welcome» → не «хотел бы приветствовать»
+ +1 You may already have read of it in some of the papers\npublished in scientific journals across the world... | возможно, вы уже читали об этом в некоторых статьях,\nопубликованных в научных журналах по всему миру...
+2 r238#4 [калька; калька]
+ -1 The ADDC's research into AD-9 has now been published\nin one of the world's leading scientific magazines... | исследование цпрл препарата ad-9 теперь опубликовано\nв одном из ведущих мировых научных журналов...
+ E: Leading to the gathering of reporters from both\nJapan and abroad that we have here today.
+ O: что привело к собранию здесь сегодня репортеров как из\nяпонии, так и из-за рубежа.
+ N: поэтому сегодня здесь собрались репортёры\nкак из японии, так и из-за рубежа.
+ W: «leading to the gathering» → не «что привело к собранию»
+ +1 It's a brand new dementia drug.\nThey call it AD-9. | это совершенно новый препарат от деменции.\nназывается ad-9.
+3 r239#4 [калька; калька]
+ -1 Leading to the gathering of reporters from both\nJapan and abroad that we have here today. | поэтому сегодня здесь собрались репортёры\nкак из японии, так и из-за рубежа.
+ E: It's a brand new dementia drug.\nThey call it AD-9.
+ O: это совершенно новый препарат от деменции.\nони называют его ad-9.
+ N: это совершенно новый препарат от деменции.\nназывается ad-9.
+ W: «they call it» → не «они называют его»
+ +1 This was right after Director Kido\nfrom the ADDC published his paper on it. | это было сразу после того, как директор кидо\nиз addc опубликовал свою статью об этом.
+4 r241#6 [калька; калька]
+ -1 This was after the ADDC's Director Kido\npublished his paper on it. | это было после того, как директор кидо из addc\nопубликовал свою статью об этом.
+ E: They're still undergoing clinical trials on larger animals,\nbut apparently it's been reliably curing affected mice.
+ O: они всё ещё проводят клинические испытания на более крупных животных,\nно, видимо, это надежно излечивает пораженных мышей.
+ N: они всё ещё проводят клинические испытания на более крупных животных,\nно, видимо, препарат стабильно излечивает больных мышей.
+ W: «reliably curing affected mice» → не «это надежно излечивает пораженных мышей»
+ +1 There... The man smiling for the cameras\nis Dr. Kido. | вот... тот, кто улыбается в камеры, —\nдоктор кидо.
+5 r256#4 [калька; калька]
+ -1 They're still undergoing clinical trials on larger animals, but apparently\nevery single mouse they've given it to has made a full recovery. | они всё ещё проводят клинические испытания на более крупных животных, но, видимо,\nкаждая мышь, которой они её давали, полностью выздоровела.
+ E: The man giving the presentation\nhere is Dr. Ryusuke Kido.
+ O: человек, проводящий презентацию\nздесь, это доктор рюсуке кидо.
+ N: презентацию проводит\nдоктор рюсуке кидо.
+ W: «the man giving the presentation here is» → не «человек, проводящий презентацию здесь, это»
+ +1 A world leader in neurophysiology\nand the primary researcher on AD-9. | ведущий мировой специалист в нейрофизиологии\nи главный исследователь ad-9.
+6 r256#6 [калька; калька]
+ -1 They're still undergoing clinical trials on larger animals,\nbut apparently it's been reliably curing affected mice. | они всё ещё проводят клинические испытания на более крупных животных,\nно, видимо, препарат стабильно излечивает больных мышей.
+ E: There... The man smiling for the cameras\nis Dr. Kido.
+ O: вот... человек, улыбающийся в камеры,\nэто доктор кидо.
+ N: вот... тот, кто улыбается в камеры, —\nдоктор кидо.
+ W: то же, вариант #6
+ +1 A world leader in neurophysiology,\nand the primary researcher into AD-9. | ведущий мировой специалист в нейрофизиологии\nи главный исследователь ad-9.
+7 r258#4 [калька; калька]
+ -1 A world leader in neurophysiology\nand the primary researcher on AD-9. | ведущий мировой специалист в нейрофизиологии\nи главный исследователь ad-9.
+ E: He's the one who showed me around the Center\nwhen I was looking into Okubo's case.
+ O: он тот, кто показал мне центр,\nкогда я расследовал дело окубо.
+ N: именно он показывал мне центр,\nкогда я занимался делом окубо.
+ W: «he's the one who» → не «он тот, кто»
+ +1 Guess he's been the director for a while now. | видимо, он уже давно директор.
+8 r259#4 [калька; калька]
+ -1 He's the one who showed me around the Center\nwhen I was looking into Okubo's case. | именно он показывал мне центр,\nкогда я занимался делом окубо.
+ E: Guess he's been the director for a while now.
+ O: полагаю, он уже некоторое время директор.
+ N: видимо, он уже давно директор.
+ W: «guess» → не «полагаю»
+ +1 From what I can tell, the Ministry of Health is increasing\nthe ADDC's budget to hasten the development of AD-9.  | насколько я понимаю, министерство здравоохранения увеличивает\nбюджет addc, чтобы ускорить разработку ad-9.
+9 r259#6 [калька; калька]
+ -1 Three years ago, during the Okubo case,\nhe showed me around the building. | три года назад, во время дела окубо,\nон показал мне здание.
+ E: Guess he's been the director for a while now.
+ O: полагаю, он уже некоторое время директор.
+ N: видимо, он уже давно директор.
+ W: «guess» → не «полагаю»
+ +1 To get AD-9 ready for the public faster, the\nMinistry of Health is increasing the ADDC's budget. | чтобы быстрее подготовить ad-9 для публики,\nминистерство здравоохранения увеличивает бюджет addc.
+10 r261#4 [калька; калька]
+ -1 From what I can tell, the Ministry of Health is increasing\nthe ADDC's budget to hasten the development of AD-9.  | насколько я понимаю, министерство здравоохранения увеличивает\nбюджет addc, чтобы ускорить разработку ad-9.
+ E: They're even adding another building to the Center.\nIt's a huge project.
+ O: они даже добавляют еще одно здание к центру.\nэто огромный проект.
+ N: к центру даже пристраивают ещё одно здание.\nэто огромный проект.
+ W: «adding another building to the Center» → не «добавляют еще одно здание к центру»
+ +1 Damn good deal they've got. | неплохо устроились.
+11 r261#6 [калька; калька]
+ -1 To get AD-9 ready for the public faster, the\nMinistry of Health is increasing the ADDC's budget. | чтобы быстрее подготовить ad-9 для публики,\nминистерство здравоохранения увеличивает бюджет addc.
+ E: They're definitely committed to expanding it.\nThe ADDC is even getting another building.
+ O: они определенно настроены на его расширение.\naddc даже получает еще одно здание.
+ N: они определенно настроены на его расширение.\nу addc даже будет ещё одно здание.
+ W: «is even getting another building» → не «даже получает»
+ +1 Yeah, and the ADDC's run by\nthe Medical Device Development Institute. | да, а addc подчиняется\nинституту разработки медицинского оборудования.
+12 r262#6 [единообразие; единообразие]
+ -1 They're definitely committed to expanding it.\nThe ADDC is even getting another building. | они определенно настроены на его расширение.\nу addc даже будет ещё одно здание.
+ E: Yeah, and the ADDC's run by\nthe Medical Device Development Institute.
+ O: да, и addc управляется\nинститутом разработки медицинских устройств.
+ N: да, а addc подчиняется\nинституту разработки медицинского оборудования.
+ W: в сцене центр — «addc», как в словаре, здесь латиницей; «управляется институтом» — пассив
+ +1 They have all the land in the world to expand on. | у них полно земли для расширения.
+13 r264#4 [калька; калька]
+ -1 They're even adding another building to the Center.\nIt's a huge project. | к центру даже пристраивают ещё одно здание.\nэто огромный проект.
+ E: Damn good deal they've got.
+ O: чертовски выгодная сделка у них.
+ N: неплохо устроились.
+ W: «damn good deal they've got» → не «чертовски выгодная сделка у них»
+ +1 I'm still not gettin' it, though.\nWhy'd Shintani go and call them? | я всё ещё не понимаю.\nзачем шинтани звонил им?
+14 r265#6 [калька; калька]
+ -1 Sounds like they're rolling in it. | похоже, они купаются в деньгах.
+ E: Hold up. There's one thing I don't get.\nWhy'd Shintani call them, anyway?
+ O: подожди. есть одна вещь, которую я не понимаю.\nзачем вообще шинтани звонил им?
+ N: погоди. одного я не понимаю.\nзачем вообще шинтани звонил им?
+ W: «there's one thing I don't get» → не «есть одна вещь, которую я не понимаю»
+ +1 That's what we're about to find out, right?\nAnd calling the center is how we'll do it. | это мы и собираемся выяснить, верно?\nпозвоним в центр — и узнаем.
+15 r266#4 [калька; калька]
+ -1 I'm still not gettin' it, though.\nWhy'd Shintani go and call them? | я всё ещё не понимаю.\nзачем шинтани звонил им?
+ E: That's what we're about to find out.\nAnd there's only one way to do that.
+ O: это то, что мы собираемся выяснить.\nи есть только один способ сделать это.
+ N: это мы и собираемся выяснить.\nи способ только один.
+ W: «that's what we're about to find out» → не «это то, что мы собираемся выяснить»
+ +1 C'mon, you can't just take a man's phone! | эй, ты не можешь просто взять\nчужой телефон!
+16 r266#6 [калька; калька]
+ -1 Hold up. There's one thing I don't get.\nWhy'd Shintani call them, anyway? | погоди. одного я не понимаю.\nзачем вообще шинтани звонил им?
+ E: That's what we're about to find out, right?\nAnd calling the center is how we'll do it.
+ O: это то, что мы собираемся выяснить, верно?\nи позвонить в центр - это то, как мы это сделаем.
+ N: это мы и собираемся выяснить, верно?\nпозвоним в центр — и узнаем.
+ W: «calling the center is how we'll do it» → не «позвонить в центр - это то, как мы это сделаем»
+ +1 Hey, what the!?\nThat's not your phone! | эй, что за!?\nэто не твой телефон!
+17 r270#4 [калька; калька]
+ -1 Yeah. But how are we gonna do that\nover the phone? | да. но как мы это сделаем\nпо телефону?
+ E: I suppose that all depends on your acting skills,\nDetective Yagami.
+ O: полагаю, всё зависит от ваших актерских навыков,\nдетектив ягами.
+ N: думаю, всё зависит от вашего актёрского таланта,\nдетектив ягами.
+ W: «I suppose» → не «полагаю»; «актерских навыков» — калька
+ +1 <color=ｍonologue>(I just have to figure out who he called, and why.)</color> | <color=ｍonologue>(мне просто нужно выяснить, кому он\nзвонил и почему.)</color>
+18 r273#4 [единообразие; единообразие]
+ -1 <color=ｍonologue>(I just have to figure out who he called, and why.)</color> | <color=ｍonologue>(мне просто нужно выяснить, кому он\nзвонил и почему.)</color>
+ E: ADDC, front desk speaking.
+ O: addc, у телефона регистратура.
+ N: addc, регистратура, слушаю.
+ W: «у телефона регистратура» — калька
+ +1 Hi there, ma'am. This is... | здравствуйте. это...
+19 r273#6 [калька; калька]
+ -1 <color=ｍonologue>(I just have to figure out who he called, and why.)</color> | <color=ｍonologue>(мне просто нужно выяснить, кому он\nзвонил и почему.)</color>
+ E: Advanced Drug Development Center,\nfront desk speaking.
+ O: центр разработки передовых лекарств,\nу телефона регистратура.
+ N: центр разработки передовых лекарств,\nрегистратура, слушаю.
+ W: «front desk speaking» → не «у телефона регистратура»
+ +1 Hi there, ma'am. This is... | здравствуйте. это...
+20 r274#4 [калька; калька]
+ -1 ADDC, front desk speaking. | addc, регистратура, слушаю.
+ E: Hi there, ma'am. This is...
+ O: здравствуйте, мэм. это...
+ N: здравствуйте. это...
+ W: «ma'am» → не «мэм»
+ +1 This is Masamichi Shintani.\nI'm a lawyer from the Genda Law Office. | это масамичи шинтани.\nя адвокат из юридической фирмы "генда".
+21 r274#6 [калька; калька]
+ -1 Advanced Drug Development Center,\nfront desk speaking. | центр разработки передовых лекарств,\nрегистратура, слушаю.
+ E: Hi there, ma'am. This is...
+ O: здравствуйте, мэм. это...
+ N: здравствуйте. это...
+ W: «ma'am» → не «мэм»
+ +1 This is Masamichi Shintani,\na lawyer from the Genda Law Office. | это масамичи шинтани,\nадвокат из юридической фирмы "генда".
+22 r277#6 [калька; калька]
+ -1 Oh, it's good to hear from you,\nShintani-sama. | о, рад вас слышать,\nшинтани-сама.
+ E: I actually called to speak to someone yesterday.\nCould you put me through to the same person?
+ O: я звонил, чтобы поговорить с кем-то вчера.\nне могли бы вы соединить меня с тем же человеком?
+ N: вчера я звонил, чтобы кое с кем поговорить.\nне могли бы вы снова соединить меня с этим человеком?
+ W: «I actually called to speak to someone yesterday» — порядок слов калькирован
+ +1 I can help you reach a staff member,\nbut do you have a name or extension? | я могу помочь вам связаться с сотрудником,\nно у вас есть имя или добавочный номер?

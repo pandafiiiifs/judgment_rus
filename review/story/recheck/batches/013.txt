@@ -1,0 +1,148 @@
+## speech_list_judge_main_c01
+1 r989#6 [калька; калька]
+ -1 I'll force my way in.\nJust kick down the door and go. | я прорвусь силой.\nпросто вышибу дверь и зайду.
+ E: Dude, that should be our last resort, not our Plan A.\nWe've got time, so let's use it, huh?
+ O: чувак, это должно быть нашим последним средством, а не планом а.\nу нас есть время, так давай используем его, а?
+ N: чувак, это крайний случай, а не план а.\nвремя у нас есть, так давай им воспользуемся.
+ W: «should be our last resort» → не «должно быть нашим последним средством»
+ +1 Kaito-san, I thought you liked things\nquick and dirty. | кайто-сан, я думал, тебе нравится всё делать\nбыстро и грязно.
+2 r991#4 [калька; калька]
+ -1 I thought you liked things quick and dirty. | я думал, тебе нравится всё делать\nбыстро и грязно.
+ E: Pretty sure that's you, Tak.\nAnyway, you have any other ideas?
+ O: я почти уверен, что это ты, так.\nв любом случае, у тебя есть другие идеи?
+ N: по-моему, это как раз про тебя, так.\nладно, есть другие идеи?
+ W: «pretty sure that's you» → не «я почти уверен, что это ты»; «anyway» → не «в любом случае»
+ +1 (Damn, it's locked.\nGuess I'll just have to pick it.) | (чёрт, заперто.\nпохоже, придётся взломать.)
+3 r991#6 [калька; калька]
+ -1 Kaito-san, I thought you liked things\nquick and dirty. | кайто-сан, я думал, тебе нравится всё делать\nбыстро и грязно.
+ E: Pretty sure that's just you.\nAnyway, got any other ideas?
+ O: я почти уверен, что это ты.\nв любом случае, есть другие идеи?
+ N: по-моему, это как раз про тебя.\nладно, есть другие идеи?
+ W: то же, вариант #6
+ +1 (Damn, it's locked.\nGuess I'll just have to pick it.) | (чёрт, заперто.\nпохоже, придётся взломать.)
+4 r1007#4 [калька; калька]
+ -1 I'm ready. | я готов.
+ E: Get changed then, would ya?
+ O: тогда переодевайся, не так ли?
+ N: ну так переодевайся, а?
+ W: «would ya?» → не «не так ли?»
+ +1 Okay, okay! | ладно, ладно!
+5 r1008#6 [калька; калька]
+ -1 Well then, better get changed. | что ж, тогда лучше переодеться.
+ E: Right.
+ O: так.
+ N: ладно.
+ W: «Right.» → «ладно»; «так.» путается с обращением «так» (тот же текст и оригинал, что у speech_list_judge_main_c13:table/#546:#4)
+ +1 (Now to get into that jumpsuit.) | (теперь нужно влезть в этот комбинезон.)
+6 r1014#4 [калька; калька]
+ -1 (Not now. I need to head to KJ Art.) | (не сейчас. мне нужно в "кей\nджей арт".)
+ E: (I'm heading into a yakuza hotbed.\nNeed to make sure I don't break character.)
+ O: (я иду в логово якудза.\nнужно убедиться, что я не выдам себя.)
+ N: (я иду в логово якудза.\nглавное — не выйти из образа.)
+ W: «break character» → не «выдам себя» с «нужно убедиться»
+ +1 (First things first.\nGotta get past reception.) | (первым делом\nнужно пройти через ресепшен.)
+7 r1014#6 [калька; калька]
+ -1 (Not now. I need to head to KJ Art.) | (не сейчас. мне нужно в "кей\nджей арт".)
+ E: (I'm heading into a yakuza hotbed.\nNeed to make sure I don't break character.)
+ O: (я иду в логово якудза.\nнужно убедиться, что я не выдам себя.)
+ N: (я иду в логово якудза.\nглавное — не выйти из образа.)
+ W: «break character» → не «выдам себя» с «нужно убедиться»
+ +1 (First things first.\nGotta get past reception.) | (первым делом\nнужно пройти через ресепшен.)
+8 r1023#4 [калька; калька]
+ -1 <color=ｍonologue>(Hm?)</color> | <color=monologue>(хм?)</color>
+ E: <color=ｍonologue>(Looks like you need a key to get to the stairs\non the third floor.)</color>
+ O: <color=monologue>(похоже, тебе нужен ключ, чтобы попасть на лестницу\nна третьем этаже.)</color>
+ N: <color=monologue>(похоже, чтобы попасть на лестницу\nна третьем этаже, нужен ключ.)</color>
+ W: обобщённое «you» → не «тебе нужен ключ»; тег монолога как в оригинале
+ +1 <color=ｍonologue>(I won't be able to get to the room Murase's in.)</color> | <color=monologue>(я не смогу попасть в комнату,\nгде находится мурасе.)</color>
+9 r1023#6 [калька; калька]
+ -1 <color=ｍonologue>(Hm?)</color> | <color=monologue>(хм?)</color>
+ E: <color=ｍonologue>(Looks like you need a key to get to the stairs\non the third floor.)</color>
+ O: <color=monologue>(похоже, тебе нужен ключ, чтобы попасть на лестницу\nна третьем этаже.)</color>
+ N: <color=monologue>(похоже, чтобы попасть на лестницу\nна третьем этаже, нужен ключ.)</color>
+ W: обобщённое «you» → не «тебе нужен ключ»; тег монолога как в оригинале
+ +1 <color=ｍonologue>(I won't be able to get to the room Murase's in.)</color> | <color=monologue>(я не смогу попасть в комнату,\nгде находится мурасе.)</color>
+10 r1026#4 [калька; калька]
+ -1 <color=ｍonologue>(Gotta find a key somehow.)</color> | <color=monologue>(нужно как-то найти ключ.)</color>
+ E: <color=ｍonologue>(This is the security room, so the key might be around here.\nI should take a look around.)</color>
+ O: <color=monologue>(это комната охраны, так что ключ может быть где-то здесь.\nмне следует осмотреться.)</color>
+ N: <color=monologue>(это комната охраны, так что ключ может быть где-то здесь.\nнадо осмотреться.)</color>
+ W: «I should» → не «мне следует»; тег монолога как в оригинале
+ +1 <color=ｍonologue>(What's this?)</color> | <color=monologue>(что это?)</color>
+11 r1026#6 [калька; калька]
+ -1 <color=ｍonologue>(Gotta find a key somehow.)</color> | <color=monologue>(нужно как-то найти ключ.)</color>
+ E: <color=ｍonologue>(This is the security room, so the key might be around here.\nI should take a look around.)</color>
+ O: <color=monologue>(это комната охраны, так что ключ может быть где-то здесь.\nмне следует осмотреться.)</color>
+ N: <color=monologue>(это комната охраны, так что ключ может быть где-то здесь.\nнадо осмотреться.)</color>
+ W: «I should» → не «мне следует»; тег монолога как в оригинале
+ +1 <color=ｍonologue>(What's this?)</color> | <color=monologue>(что это?)</color>
+12 r1036#4 [калька; калька]
+ -1 <color=ｍonologue>(Hmm... hopefully there's a clue to the password\nsomewhere around here...)</color> | <color=monologue>(хм... надеюсь, подсказка к паролю\nгде-то здесь...)</color>
+ E: <color=ｍonologue>(Wait, is this...)</color>
+ O: <color=monologue>(погодите, это...)</color>
+ N: <color=monologue>(стоп, это...)</color>
+ W: «wait» в мысленной реплике → не «погодите»
+ +1 <color=ｍonologue>(Is this the code to the safe?)</color> | <color=monologue>(это код от сейфа?)</color>
+13 r1036#6 [калька; калька]
+ -1 <color=ｍonologue>(Hmm... hopefully there's a clue to the password\nsomewhere around here...)</color> | <color=monologue>(хм... надеюсь, подсказка к паролю\nгде-то здесь...)</color>
+ E: <color=ｍonologue>(Wait, is this...)</color>
+ O: <color=monologue>(погодите, это...)</color>
+ N: <color=monologue>(стоп, это...)</color>
+ W: «wait» в мысленной реплике → не «погодите»
+ +1 <color=ｍonologue>(Is this the code to the safe?)</color> | <color=monologue>(это код от сейфа?)</color>
+14 r1052#6 [калька; калька]
+ -1 Thank you for coming on such short notice.\nWe need our central air fixed. | спасибо, что пришли так быстро.\nнам нужно починить центральный кондиционер.
+ E: The main unit is just outside.\nYou can find the door on the left.
+ O: основной блок находится прямо снаружи.\nвы можете найти дверь слева.
+ N: основной блок находится прямо снаружи.\nдверь слева.
+ W: «you can find the door on the left» → не «вы можете найти дверь»
+ +1 Well, mind if I take a look at an indoor unit as well?\nI want to make sure I know the whole situation. | что ж, не возражаете, если я взгляну и на внутренний блок?\nхочу понять всю картину.
+15 r1053#6 [калька; калька]
+ -1 The main unit is just outside.\nYou can find the door on the left. | основной блок находится прямо снаружи.\nдверь слева.
+ E: Well, mind if I take a look at an indoor unit as well?\nI want to make sure I know the whole situation.
+ O: что ж, не возражаете, если я взгляну и на внутренний блок? \n хочу убедиться, что я полностью понимаю ситуацию.
+ N: что ж, не возражаете, если я взгляну и на внутренний блок?\nхочу понять всю картину.
+ W: «make sure I know the whole situation» → не «убедиться, что я полностью понимаю ситуацию»
+ +1 You need to see... an indoor unit? | вам нужно увидеть... внутренний блок?
+16 r1056#4 [калька; калька]
+ -1 It'll help me get a better idea of the whole system.\nI'd... rather not bore you with the specifics. | это поможет мне лучше понять всю систему в целом.\nя бы... не хотел утомлять вас подробностями.
+ E: Very well then. Sure.\nThere's one in the security office to your left.
+ O: отлично. конечно. \n один есть в комнате охраны слева от вас.
+ N: что ж, хорошо.\nодин есть в комнате охраны слева от вас.
+ W: «very well then. sure.» → не «отлично. конечно.»
+ +1 Thank you very much.\nI'll have you guys heated up in no time. | большое спасибо.\nя мигом вас согрею.
+17 r1056#6 [калька; калька]
+ -1 Yeah, 'cause... it'll help me get a better idea of the whole system.\nI'd... rather not bore you with the specifics. | да, потому что... это поможет мне лучше понять всю систему в целом.\nя бы... не хотел утомлять вас подробностями.
+ E: Is that so...? Well, there's a security office\nto your left.
+ O: неужели...? что ж, слева от вас \n есть комната охраны.
+ N: вот как...? что ж, слева от вас\nесть комната охраны.
+ W: «is that so...?» → не «неужели...?»
+ +1 I appreciate it. Anyway, I'll let you\nget back to your work... | спасибо. ладно, не буду отвлекать вас\nот работы...
+18 r1057#6 [калька; калька]
+ -1 Is that so...? Well, there's a security office\nto your left. | вот как...? что ж, слева от вас\nесть комната охраны.
+ E: I appreciate it. Anyway, I'll let you\nget back to your work...
+ O: я ценю это. в любом случае, я позволю вам \n вернуться к своей работе...
+ N: спасибо. ладно, не буду отвлекать вас\nот работы...
+ W: «I'll let you get back to your work» → не «я позволю вам вернуться к своей работе»
+ +1 (Bingo.) | (бинго.)
+19 r1080#4 [калька; калька]
+ -1 <color=ｍonologue>(Hmm... hopefully there's a clue to the password\nsomewhere around here...)</color> | <color=ｍonologue>(хм... надеюсь, где-то здесь есть подсказка\nк паролю...)</color>
+ E: <color=ｍonologue>(Wait, is this...)</color>
+ O: <color=ｍonologue>(погодите, это что...)</color>
+ N: <color=ｍonologue>(стоп, это что...)</color>
+ W: «wait» в мысленной реплике → не «погодите»
+ +1 <color=ｍonologue>(Is this the code to the safe?) | <color=ｍonologue>(это код от сейфа?)</color>
+20 r1080#6 [калька; калька]
+ -1 <color=ｍonologue>(Hmm... hopefully there's a clue to the password\nsomewhere around here...)</color> | <color=ｍonologue>(хм... надеюсь, где-то здесь есть подсказка\nк паролю...)</color>
+ E: <color=ｍonologue>(Wait, is this...)</color>
+ O: <color=ｍonologue>(погодите, это что...)</color>
+ N: <color=ｍonologue>(стоп, это что...)</color>
+ W: «wait» в мысленной реплике → не «погодите»
+ +1 <color=ｍonologue>(Is this the code to the safe?) | <color=ｍonologue>(это код от сейфа?)</color>
+21 r1089#4 [калька; калька]
+ -1 Just the guy I was lookin' for! | как раз тот, кого я искал!
+ E: You're here to fix the heat, yeah?\nGot somethin' I need you to check out.
+ O: ты здесь, чтобы починить отопление, да?\n у меня есть кое-что, что тебе нужно проверить.
+ N: ты ведь отопление чинить пришёл, да?\nнадо тут кое-что глянуть.
+ W: «got somethin' I need you to check out» → не «у меня есть кое-что, что тебе нужно проверить»
+ +1 Oh, sure. No problem! | о, конечно. без проблем!

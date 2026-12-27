@@ -1,0 +1,349 @@
+## speech_list_judge_main_c08
+1 r614#6
+ E: Your loss, pal!\nThat's a once-in-a-lifetime ass!
+ R: твоя потеря, приятель!\nтакую задницу раз в жизни увидишь!
+2 r615
+ E: Oh yeah. She likes vodka martinis.\nOrder it shaken, not stirred!
+ R: ах да. она любит водку мартини.\nзакажи взболтанную, но не смешанную!
+3 r616#4
+ E: The hell's that supposed to mean...?
+ R: какого чёрта это значит...?
+4 r616#6
+ E: What? The hell's that mean...?
+ R: что? какого чёрта это значит...?
+5 r617#4
+ E: Yo.
+ R: эй.
+6 r617#6
+ E: Yo, Tak.
+ R: эй, так.
+7 r618#4
+ E: Kaito-san!
+ R: кайто-сан!
+8 r618#6
+ E: Kaito-san.
+ R: кайто-сан.
+9 r619
+ E: Sugiura told me you'd be here.
+ R: сугиура сказал, что ты будешь здесь.
+10 r620#4
+ E: So? You find out where Hamura is?
+ R: ну? выяснил, где хамура?
+11 r620#6
+ E: How'd it go? You find out\nwhere Hamura is?
+ R: ну как? выяснил,\nгде хамура?
+12 r621
+ E: Yup. A gambling hall\nin the Champion District.
+ R: ага. игорный зал\nв районе чемпиона.
+13 r622#4
+ E: Really? Where at?
+ R: правда? где именно?
+14 r622#6
+ E: Really? Where in the Champion District?
+ R: правда? где в районе чемпиона?
+15 r623
+ E: Apparently the only store without a sign.\nThey've got the club set up underground.
+ R: похоже, единственный магазин без вывески.\nу них клуб в подвале.
+16 r624
+ E: Huh, fancy.
+ R: хм, интересно.
+17 r625
+ E4: By the way, Tak...\nWhat happens when you find Hamura?
+ E6: By the way, Tak...\nwhen you find Hamura, what happens next?
+ R: кстати, так...\nчто будет, когда найдешь хамуру?
+18 r626#4
+ E: The first thing I'm gonna do is vent.
+ R: первым делом я выплесну свой гнев.
+19 r626#6
+ E: The first thing I'm gonna do\nis vent on him a bit.
+ R: первым делом я немного\nна него выплеснусь.
+20 r627#4
+ E: After everything he's done,\nhe deserves it.
+ R: после всего, что он сделал,\nон это заслужил.
+21 r627#6
+ E: After all this, he deserves it.
+ R: после всего этого он это заслужил.
+22 r628#4
+ E: If I'm honest, I'd take more joy in seeing him\nsquirm than finding the Mole right about now.
+ R: если честно, я бы получил больше удовольствия, видя, как он\nизвивается, чем найдя сейчас крота.
+23 r628#6
+ E: I don't even care if we find\nthe Mole there if I get to kick his ass.
+ R: мне даже плевать, найдем ли мы\nтам крота, если я смогу надрать ему задницу.
+24 r629#4
+ E: Glad we're on the same page.
+ R: рад, что мы на одной волне.
+25 r629#6
+ E: Now you're talkin'.\nGlad we're on the same page.
+ R: вот это я понимаю.\nрад, что мы на одной волне.
+26 r630
+ E: Let's go.
+ R: пойдем.
+27 r631#4
+ E: Yo, hold up.
+ R: эй, погоди.
+28 r631#6
+ E: Yo, Tak.
+ R: эй, так.
+29 r632#4
+ E: Hm?
+ R: хм?
+30 r632#6
+ E: Huh?
+ R: а?
+31 r633#4
+ E: I don't see a sign anywhere.\nThis where we get in the gambling hall?
+ R: нигде не вижу вывески.\nэто здесь вход в игорный зал?
+32 r633#6 [кальк]
+ E: I don't see a sign anywhere.\nIs this it? The way to the gambling hall, I mean?
+ R: нигде не вижу вывески.\nэто оно? вход в игорный зал, я имею в виду?
+33 r634
+ E: What're we stickin' around here for?\nLet's get to the Champion District, man.
+ R: чего мы тут стоим?\nпошли в район чемпиона, чувак.
+34 r635
+ E: (Gotta knock on the door first.\nHow many times should I do it?)
+ R: (надо сначала постучать в дверь.\nсколько раз мне это сделать?)
+35 r637#4
+ E: Huh? I don't hear anything.\nYou sure we got the right place?
+ R: а? я ничего не слышу.\nты уверен, что мы в нужном месте?
+36 r637#6
+ E: What's up? I don't hear anything.\nYou sure we got the right place?
+ R: что такое? я ничего не слышу.\nты уверен, что мы в нужном месте?
+37 r638#4
+ E: Weird. Maybe that was the wrong\nnumber of knocks...
+ R: странно. может быть, это было неверное\nколичество стуков...
+38 r638#6
+ E: Huh? That's weird. Maybe it was\nthe wrong number of knocks...
+ R: а? странно. может быть, это было\nневерное количество стуков...
+39 r639#4
+ E: Dude, you sure that guy wasn't pulling\nyour leg? You just look like a moron.
+ R: чувак, ты уверен, что тот парень не разыгрывал\nтебя? ты просто выглядишь как идиот.
+40 r639#6
+ E: Hey, uh, you sure that guy wasn't pulling your leg?\nLooks like you're just doing shit at random.
+ R: слушай, ты уверен, что тот парень не разыгрывал тебя?\nпохоже, ты просто делаешь что попало.
+41 r640
+ E4: Don't worry, I've got this.
+ E6: Don't worry. I've got this.
+ R: не волнуйся, я разберусь.
+42 r641
+ E: ...What do you want?
+ R: ...что вам нужно?
+43 r642
+ E: (All right, now for the password.\nI think it started with...)
+ R: (хорошо, теперь пароль.\nкажется, он начинался с...)
+44 r643
+ E: Moon sure is bright tonight.
+ R: луна сегодня такая яркая.
+45 r644#4
+ E: He's not saying anything...\nWhy isn't he saying anything?
+ R: он ничего не говорит...\nпочему он ничего не говорит?
+46 r644#6
+ E: Hey... Why isn't he saying anything?
+ R: эй... почему он ничего не говорит?
+47 r645#4
+ E: Guess I said it wrong.\nShoulda wrote that down.
+ R: наверное, я неправильно сказал.\nнадо было записать.
+48 r645#6
+ E: Guess I gave him the wrong password.\nWhat was it again?
+ R: наверное, я дал ему неверный пароль.\nкакой он был?
+49 r646
+ E: Don't tell me you forgot\nthe password.
+ R: не говори мне, что ты забыл\nпароль.
+50 r647#4
+ E: What? No, of course not.\nI'll get it, I'll get it.
+ R: что? нет, конечно, нет.\nя вспомню, вспомню.
+51 r647#6
+ E: It's fine! We'll be fine.
+ R: все нормально! все будет хорошо.
+52 r648
+ E: You ever been mooned?
+ R: тебя когда-нибудь лунали?
+53 r649
+ E: I'm looking for a guy named Moon.
+ R: я ищу парня по имени луна.
+54 r650
+ E: Can I talk to Moon?
+ R: можно поговорить с луной?
+55 r651#4
+ E: ...He says he wants steak.\nPick one for him.
+ R: ...он говорит, что хочет стейк.\nвыберите ему один.
+56 r651#6
+ E: He says he wants steak.
+ R: он говорит, что хочет стейк.
+57 r652
+ E: (Onto step two.\nThe second password is...)
+ R: (переходим ко второму шагу.\nвторой пароль...)
+58 r653
+ E: Tenderloin, medium.
+ R: вырезка, средняя прожарка.
+59 r654#4
+ E: Sounds like he's got some beef.
+ R: похоже, у него есть какие-то претензии.
+60 r654#6
+ E: Sounds like he's got beef.
+ R: похоже, у него есть претензии.
+61 r655#4
+ E: Ugh, why'd they have to make this so complicated?\nI'm gonna get it this time!
+ R: уф, зачем они все так усложнили?\nв этот раз у меня получится!
+62 r655#6
+ E: Dammit, why'd they have to make this so complicated?\nI'm gonna get it this time!
+ R: черт, зачем они все так усложнили?\nв этот раз у меня получится!
+63 r656#4
+ E: You hungry, man? I can go grab\nyou something if you want.
+ R: проголодался, чувак? я могу сходить захватить\nтебе что-нибудь, если хочешь.
+64 r656#6
+ E: You're not placing an order\nfor dinner here, right?
+ R: ты же не будешь заказывать\nужин здесь, правда?
+65 r657#4
+ E: No, it's part of this damn password.\nThough now that you mention it...
+ R: нет, это часть этого чертового пароля.\nхотя, раз уж ты упомянул...
+66 r657#6
+ E: I'm <font_kind=yakuza_italic>trying</font_kind> to get this damn password.\nThough now that you mention it...
+ R: я пытаюсь вспомнить этот чертов пароль.\nхотя, раз уж ты упомянул...
+67 r658
+ E: Ribeye, well done.
+ R: рибай, хорошо прожаренный.
+68 r659
+ E: Sirloin, medium rare.
+ R: сэрлойн, средней прожарки.
+69 r660
+ E: Chateaubriand, blue.
+ R: шатобриан, с кровью.
+70 r661
+ E: Thank you for your order.\nEnjoy your meal.
+ R: спасибо за ваш заказ.\nприятного аппетита.
+71 r662#4
+ E: Nice goin', Tak!
+ R: отлично сработано, так!
+72 r662#6
+ E: Yeah! Nice goin', Tak!
+ R: да! отлично сработано, так!
+73 r663
+ E: Phew. I could go for a steak now...
+ R: фух. я бы сейчас не отказался \n от стейка...
+## speech_list_judge_main_c09
+74 r0#4
+ E: Smoke continues to billow out of\nthe Champion District fire as we speak.
+ R: дым продолжает валить из\nрайона чемпиона, где пожар, пока мы говорим.
+75 r0#6
+ E: Smoke continues to billow out of\nthe Champion District fire as we speak.
+ R: дым продолжает валить из\nрайона чемпион, пока мы говорим.
+76 r1#4
+ E: The apparent cause is a small explosion which\ntook place in a covert gambling hall not long ago.
+ R: очевидная причина - небольшой взрыв, который\nпроизошел в тайном игорном зале не так давно.
+77 r1#6
+ E: The apparent cause is a small explosion\nwhich took place in a covert gambling hall not long ago.
+ R: очевидная причина - небольшой взрыв,\nкоторый произошел в тайном игорном зале не так давно.
+78 r2#4
+ E: Eyewitnesses claim they heard the sound of explosives\nbeing detonated in the establishment.
+ R: очевидцы утверждают, что слышали звук взрывчатки,\nкоторая была взорвана в заведении.
+79 r2#6
+ E: According to our sources, a grenade may have\nbeen detonated inside the building.
+ R: согласно нашим источникам, граната могла быть\nвзорвана внутри здания.
+80 r3#4
+ E: However, the building was deserted by the time firefighters\nand police arrived on the scene.
+ R: однако здание было пусто к тому времени, как пожарные\nи полиция прибыли на место происшествия.
+81 r3#6
+ E: However, the structure was deserted by the time\nfirefighters and police arrived on the scene.
+ R: однако здание было пусто к тому времени, как\nпожарные и полиция прибыли на место происшествия.
+82 r4#4
+ E: With the horror of gang violence still fresh in our minds,\nthe incident only raises tension across the city.
+ R: учитывая, что ужас бандитского насилия все еще свеж в нашей памяти,\nэтот инцидент лишь усиливает напряженность по всему городу.
+83 r4#6
+ E: With Kamurocho's gang violence still fresh in our minds,\ntension is high throughout the city.
+ R: учитывая, что бандитское насилие в камурочо все еще свежо в нашей памяти,\nнапряженность высока по всему городу.
+84 r5#4
+ E: Sounds like the plan didn't go so well.
+ R: похоже, план не удался.
+85 r5#6
+ E: Yikes... Sounds like the plan\ndidn't go so well.
+ R: упс... похоже, план\nне удался.
+86 r6
+ E: They were desperate.\nStill, we did manage to talk to Hamura.
+ R: они были в отчаянии.\nтем не менее, нам удалось поговорить с хамурой.
+87 r7#4 [смесь]
+ E: Which is how you found out Shono is the one\ngiving him orders, right? Not Director Kido.
+ R: именно так ты узнал, что шoно \n отдает ему приказы, верно? не директор кидо.
+88 r7#6 [смесь]
+ E: And... that's how you found out Shono is the one\ngiving him orders, yes? Not Director Kido.
+ R: и... именно так ты узнал, что \n шoно отдает ему приказы, да? не директор кидо.
+89 r8#4
+ E: Yup. At least, that's the\nlook he was giving us.
+ R: ага. по крайней мере, так\nон на нас смотрел.
+90 r8#6
+ E: That's what I read from\nHamura's face, anyway.
+ R: по крайней мере, так мне показалось\nпо выражению лица хамуры.
+91 r9#4
+ E: You... can tell that just from a look?
+ R: ты... можешь сказать это просто по \n взгляду?
+92 r9#6
+ E: You... got that from a look?
+ R: ты... понял это по взгляду?
+93 r10#4
+ E: Gimme a break.\nI don't know how else to put it.
+ R: дай мне передохнуть.\nя не знаю, как еще это сказать.
+94 r10#6
+ E: Don't rub it in.\nI don't know how else to put it.
+ R: не сыпь мне соль на рану.\nя не знаю, как еще это сказать.
+95 r11#4
+ E: Well, I guess that look is all\nwe have to go off.
+ R: ну, думаю, этот взгляд - это все,\nна что мы можем опираться.
+96 r11#6
+ E: Well, I guess that look\nis the best clue we have.
+ R: ну, думаю, этот взгляд -\nлучшая зацепка, которая у нас есть.
+97 r12#4
+ E: Did you come to taunt me or help me?
+ R: ты пришел, чтобы насмехаться надо мной \n или помочь мне?
+98 r12#6
+ E: Oh yeah? Is that sarcasm?
+ R: что, правда? это сарказм?
+99 r13#4
+ E: Don't be mean, Yagami-san.\nOf course I came to help.
+ R: не будь злым, ягами-сан.\nконечно, я пришел помочь.
+100 r13#6
+ E: Of course not. I came to help you,\nnot make fun of you.
+ R: конечно, нет. я пришел помочь тебе,\nа не смеяться над тобой.
+101 r14
+ E: Help how?
+ R: как помочь?
+102 r15#4
+ E: I found someone who's an expert on AD-9.
+ R: я нашел эксперта по ad-9.
+103 r15#6
+ E: I found someone who's an expert\non AD-9.
+ R: я нашел эксперта\nпо ad-9.
+104 r16#4
+ E: Looking into that research paper might be our\nbest shot at finding more leads.
+ R: изучение этой исследовательской работы может быть нашим\nлучшим шансом найти больше зацепок.
+105 r16#6
+ E: If we want leads, it might be best\nif we focus on the research paper.
+ R: если мы хотим зацепок, возможно, лучше\nсосредоточиться на исследовательской работе.
+106 r17
+ E: And I don't know about you,\nbut I can't understand a word of what it says.
+ R: и я не знаю, как ты,\nно я не понимаю ни слова из того, что там написано.
+107 r18#4
+ E: Yup, same.
+ R: ага, я тоже.
+108 r18#6
+ E: Same.
+ R: тоже самое.
+109 r19#4
+ E: But I found somebody who can.
+ R: но я нашел кого-то, кто может.
+110 r19#6
+ E: But I think I've found someone\nwho can.
+ R: но я думаю, что нашел кого-то,\nкто может.
+111 r20#4
+ E: I'm impressed.\nGood work, Hoshino-kun.
+ R: я впечатлен.\nхорошая работа, хошино-кун.
+112 r20#6
+ E: Whoa. Good work, Hoshino-kun.
+ R: вау. хорошая работа, хошино-кун.
+113 r21
+ E: Just... don't get mad, okay?
+ R: только... не злись, ладно?
+114 r22#4
+ E: Mad? Why would I get mad?
+ R: злиться? почему я должен злиться?
+115 r22#6
+ E: Why would I?
+ R: почему я должен?

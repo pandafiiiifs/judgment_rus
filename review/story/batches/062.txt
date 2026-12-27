@@ -1,0 +1,339 @@
+## speech_list_judge_main_c06
+1 r23#4
+ E: We need to know why\nShintani called him.
+ R: нам нужно знать, почему\nсинтани ему звонил.
+2 r23#6
+ E: We need to know why Shintani called him.\nThat's all.
+ R: нам нужно знать, почему синтани звонил ему.\nвот и все.
+3 r24#4
+ E: Listen, I already told you, he doesn't know.\nGet it through your skull.
+ R: слушай, я же тебе сказал, он не знает.\nвдолби себе это в голову.
+4 r24#6
+ E: I already told you, Shono doesn't know!\nDo you understand?
+ R: я уже говорил тебе, шоно не знает!\nты понимаешь?
+5 r25#4
+ E: Now. Please leave.
+ R: а теперь. пожалуйста, уходите.
+6 r25#6
+ E: Now please leave.
+ R: а теперь, пожалуйста, уходите.
+7 r26#4
+ E: No problem.\nWe'll let you get back to work.
+ R: без проблем.\nмы дадим вам вернуться к работе.
+8 r26#6
+ E: I get it.\nWe'll let you get back to your work.
+ R: понял.\nмы не будем вам мешать.
+9 r27#4
+ E: This is really getting out\nof hand, don't you think?
+ R: это действительно выходит из-под\nконтроля, как думаешь?
+10 r27#6
+ E: All this is... starting to\nget out of hand.
+ R: все это... начинает\nвыходить из-под контроля.
+11 r28#4 [кальк]
+ E: I can't believe that detective\nthinks you're a material witness.
+ R: не могу поверить, что детектив\nсчитает тебя важным свидетелем.
+12 r28#6 [кальк]
+ E: You hear that detective? I can't believe he said\nyou're a material witness, Yagami-san.
+ R: слышал этого детектива? не могу поверить, что он сказал,\nчто ты важный свидетель, ягами-сан.
+13 r29#4
+ E: Yeah, I dunno what\nhe's talking about.
+ R: да, я не знаю, о чем\nон говорит.
+14 r29#6
+ E: Yeah. I dunno what he's\ntalking about.
+ R: да. без понятия, о чем он\nговорит.
+15 r30#4
+ E: But what I'm more interested in\nis how he even knew where to find me.
+ R: но меня больше интересует,\nоткуда он вообще знает, где меня найти.
+16 r30#6
+ E: That aside, what I'm more interested in is\nhow he even knew where to find me.
+ R: кроме того, мне интересно,\nоткуда он вообще узнал, где меня найти.
+17 r31#4
+ E: That's a good point.\nHow would the police know we were here?
+ R: хорошая мысль.\nоткуда полиции знать, что мы здесь?
+18 r31#6
+ E: Good point. How would the police\nknow we were here?
+ R: верно. откуда полиции\nзнать, что мы здесь?
+19 r32#4
+ E: Beats me.
+ R: понятия не имею.
+20 r32#6
+ E: No clue.
+ R: без понятия.
+21 r33#4
+ E: For now let's focus on Shono, though. It would be\na waste coming here and not talking to him.
+ R: а пока давайте сосредоточимся на шоно. было бы\nпустой тратой времени приехать сюда и не поговорить с ним.
+22 r33#6
+ E: For now, let's focus on Shono.\nIt'd be a waste, coming here and not talking to him.
+ R: пока что давайте сосредоточимся на шоно.\nбыло бы пустой тратой времени приехать сюда и не поговорить с ним.
+23 r34#4
+ E: Agreed. Let's see if the\nreceptionist can help us.
+ R: согласен. посмотрим, сможет ли\nнам помочь администратор.
+24 r34#6
+ E: Agreed.\nLet's see if the receptionist can help us.
+ R: согласен.\nпосмотрим, сможет ли нам помочь администратор.
+25 r35#4
+ E: Can I help you?
+ R: могу я вам помочь?
+26 r35#6
+ E: Welcome, sir.
+ R: добро пожаловать.
+27 r36#4
+ E: Actually, I've already been here.\nI was just with Director Kido, remember?
+ R: вообще-то, я уже был здесь.\nя только что был у директора кидо, помните?
+28 r36#6
+ E: Actually, I was just here asking\nabout the Director...
+ R: на самом деле, я только что был здесь и спрашивал\nо директоре...
+29 r37#4
+ E: Um...
+ R: хм...
+30 r37#6
+ E: ...Huh?
+ R: ...а?
+31 r38
+ E: Oh, of course!\nDid you forget something, sir?
+ R: ах, конечно!\nвы что-то забыли?
+32 r39#4
+ E: Not exactly. I'd actually like to speak\nto Shono-san, the AD-9 researcher.
+ R: не совсем. я бы хотел поговорить\nс шоно-саном, исследователем ad-9.
+33 r39#6
+ E: Well, I've got another question. I'd like to speak to\nShono-san, the AD-9 researcher.
+ R: ну, у меня есть еще один вопрос. я хотел бы поговорить с\nшоно-саном, исследователем ad-9.
+34 r40
+ E: Where would I be able to find him?
+ R: где я могу его найти?
+35 r41#4
+ E: Let me see, that should be the research wing.\nI believe he's in the protein abnormalities lab.
+ R: позвольте посмотреть, это должно быть исследовательское крыло.\nкажется, он в лаборатории аномалий белка.
+36 r41#6
+ E: Let me see... That should be the research wing.\nI believe he's in the protein abnormalities lab.
+ R: позвольте посмотреть... это должно быть исследовательское крыло.\nкажется, он в лаборатории аномалий белка.
+37 r42
+ E: Probably need a gold keycard\nto get in there, huh?
+ R: наверное, нужна золотая ключ-карта,\nчтобы попасть туда, да?
+38 r43#4
+ E: That's correct, sir. I should be able to lend\nyou one with the director's approval, though.
+ R: верно. но я могу одолжить\nвам одну с разрешения директора.
+39 r43#6
+ E: Yes. But I should be able to lend you one\nwith the director's approval.
+ R: да. но я могу одолжить вам одну\nс одобрения директора.
+40 r44
+ E: Just give me a moment to ask.\nCould you tell me your name, sir?
+ R: одну минуту, я спрошу.\nмогли бы вы назвать свое имя?
+41 r45#4
+ E: Actually, uh... never mind.\nKido-san seemed pretty busy earlier.
+ R: вообще-то, э... неважно.\nкидо-сан, похоже, был очень занят.
+42 r45#6
+ E: Uh, actually... never mind.\nKido-san seemed pretty busy earlier.
+ R: эм, на самом деле... неважно.\nкидо-сан, похоже, был очень занят.
+43 r46#4
+ E: I'll try back later.
+ R: я зайду позже.
+44 r46#6
+ E: I'll come back later.
+ R: я вернусь позже.
+45 r47
+ E4: Are you sure, sir...?
+ E6: Are you sure...?
+ R: вы уверены...?
+46 r48#4
+ E: Good call. There's no chance\nKido-san would let us in.
+ R: правильное решение. кидо-сан ни за что\nне пустил бы нас.
+47 r48#6
+ E: There's no way he's\ngonna let us through.
+ R: он ни за что нас\nне пропустит.
+48 r49#4
+ E: At least now we know where Shono is.
+ R: по крайней мере, теперь мы знаем, \n где шоно.
+49 r49#6
+ E: Still, at least we know where Shono is.
+ R: тем не менее, по крайней мере, \n мы знаем, где шоно.
+50 r50
+ E: <color=ｍonologue>(The research wing.)</color>
+ R: <color=ｍonologue>(исследовательское крыло.)</color>
+51 r51#4
+ E: Yeah. I wonder if there's a map\naround here somewhere...
+ R: да. интересно, есть ли где-нибудь\nздесь карта...
+52 r51#6
+ E: Yeah.\nIs there a map around here...?
+ R: да.\nесть ли здесь карта...?
+53 r52#4
+ E: This is where we are now.\nThe ADDC lobby.
+ R: вот где мы сейчас.\nвестибюль addc.
+54 r52#6
+ E: Here's where we are right now.\nThe Center's main lobby.
+ R: вот где мы сейчас.\nглавный вестибюль центра.
+55 r53
+ E: This goes over to the hospital.\nI think Waku-san was up on the 4th floor.
+ R: это ведет в больницу.\nкажется, ваку-сан был на 4-м этаже.
+56 r54#4
+ E: The service entrance parking lot. All the delivery\npeople come in and out through here.
+ R: служебная парковка. все курьеры\nвъезжают и выезжают через нее.
+57 r54#6
+ E: A service parking lot... or the entrance to it, anyway.\nAll delivery people come in and out through here.
+ R: служебная парковка... или вход на нее, во всяком случае.\nвсе курьеры въезжают и выезжают через нее.
+58 r55
+ E: This is where Okubo's truck\nwas parked three years ago.
+ R: здесь три года назад\nбыл припаркован грузовик окубо.
+59 r56#4
+ E: Director Kido's office.\nWe were just in there.
+ R: кабинет директора кидо.\nмы только что были там.
+60 r56#6
+ E: The Director's office.\nWe were just in there to see Kido.
+ R: кабинет директора.\nмы только что были там у кидо.
+61 r57#4
+ E: This leads to the research wing.
+ R: это ведет в исследовательское крыло.
+62 r57#6
+ E: The research wing... There.
+ R: исследовательское крыло... вот оно.
+63 r58#4
+ E: The receptionist said he would be\nin the protein abnormalities lab, right?
+ R: администратор сказала, что он будет\nв лаборатории аномалий белка, верно?
+64 r58#6
+ E: According to the receptionist, he'll be in\nthe protein abnormalities lab, right?
+ R: по словам администратора, он будет в\nлаборатории аномалий белка, верно?
+65 r59#4
+ E: Huh. Well, I guess that's not on this map.
+ R: хм. ну, похоже, этого нет на \n карте.
+66 r59#6
+ E: From the looks of it,\nthat's not marked on this map.
+ R: судя по всему,\nэтого нет на карте.
+67 r60#4
+ E: The research wing.\nShould be able to find Shono here.
+ R: исследовательское крыло.\nздесь мы должны найти шоно.
+68 r60#6
+ E: The research wing.\nSounds like Shono works in that building.
+ R: исследовательское крыло.\nпохоже, шоно работает в этом здании.
+69 r61#4
+ E: Some kinda security gate, huh?\nThe research wing must be just past there.
+ R: какие-то ворота безопасности, да?\nисследовательское крыло должно быть сразу за ними.
+70 r61#6
+ E: A security gate...?\nThe research wing must be just past there.
+ R: ворота безопасности...?\nисследовательское крыло должно быть сразу за ними.
+71 r62
+ E: (I need to figure out where the research wing is\nand how to get there.)
+ R: (мне нужно выяснить, где находится исследовательское крыло\nи как туда добраться.)
+72 r63#4
+ E: Um, excuse me.
+ R: эм, извините.
+73 r63#6
+ E: Ah... Excuse me.
+ R: ах... извините.
+74 r64#4 [кальк]
+ E: Yes, ma'am?
+ R: да, мэм?
+75 r64#6
+ E: Yes?
+ R: да?
+76 r65#4
+ E: This is one of Shono-san's researchers.\nShe was just about to return to the lab.
+ R: это одна из исследователей шоно-сана.\nона как раз собиралась вернуться в лабораторию.
+77 r65#6
+ E: This is one of Shono-san's researchers.\nShe was just about to return to the lab.
+ R: это одна из исследовательниц шоно-сана.\nона как раз собиралась вернуться в лабораторию.
+78 r66#4
+ E: Oh?
+ R: о?
+79 r66#6
+ E: Huh?
+ R: а?
+80 r67#4
+ E: My name's Hashimoto. I can show you\ninto Dr. Shono's lab if you'd like.
+ R: меня зовут хашимото. я могу проводить вас\nв лабораторию доктора шоно, если хотите.
+81 r67#6
+ E: My name's Hashimoto.\nI can show you to Dr. Shono's lab if you'd like.
+ R: меня зовут хашимото.\nя могу проводить вас в лабораторию доктора шоно, если хотите.
+82 r68
+ E: Are you sure?
+ R: вы уверены?
+83 r69#4
+ E: Of course.
+ R: конечно.
+84 r69#6
+ E: Yes.
+ R: да.
+85 r70#4
+ E: Great, we'll take you up on that.
+ R: отлично, мы воспользуемся вашим предложением.
+86 r70#6
+ E: We'll take you up on that.
+ R: мы воспользуемся вашим предложением.
+87 r71#4
+ E: Wonderful. Hashimoto-san just happened\nto be passing through.
+ R: замечательно. хашимото-сан как раз\nпроходила мимо.
+88 r71#6
+ E: Wonderful. Lucky for you Hashimoto-san\nwas passing through.
+ R: замечательно. к счастью для вас, хашимото-сан\nпроходила мимо.
+89 r72
+ E4: Thank you.
+ E6: Thanks.
+ R: спасибо.
+90 r73
+ E: Right this way.
+ R: сюда, пожалуйста.
+91 r74#4
+ E: I really appreciate this,\nHashimoto-san. I'm Yagami.
+ R: я очень ценю это,\nхашимото-сан. я ягами.
+92 r74#6
+ E: I really appreciate this.\nThe name's Yagami.
+ R: я очень ценю это.\nменя зовут ягами.
+93 r75#4
+ E: And I'm Hoshino, from the Genda Law Office.
+ R: а я хошино, из юридической фирмы \n "генда".
+94 r75#6
+ E: And I'm Hoshino from the\nGenda Law Office.
+ R: а я хошино из\nюридической фирмы "генда".
+95 r76
+ E: Thank you for doing this.
+ R: спасибо вам за это.
+96 r77#4
+ E: Oh, don't mention it. I'm glad to help\na guest of Director Kido's.
+ R: о, не стоит благодарности. я рада помочь\nгостю директора кидо.
+97 r77#6
+ E: Of course. I'm glad to help\na guest of the Director's.
+ R: конечно. я рада помочь\nгостю директора.
+98 r78#4
+ E: This place is so massive, you practically\nneed a tour guide to get around.
+ R: это место такое огромное, что здесь практически\nнужен экскурсовод, чтобы не заблудиться.
+99 r78#6
+ E: This place is so massive,\nyou practically need a tour guide.
+ R: это место такое огромное,\nчто здесь практически нужен экскурсовод.
+100 r79#4
+ E: I hope you're okay with walking!
+ R: надеюсь, вы не против прогуляться!
+101 r79#6
+ E: I hope it hasn't been\nan inconvenience.
+ R: надеюсь, это не доставило вам\nнеудобств.
+102 r80#4
+ E: Oh, that's totally okay.
+ R: о, да ничего страшного.
+103 r80#6
+ E: Oh, not at all.
+ R: да не за что.
+104 r81#4
+ E: Oh and, by the way,\nwe'll be meeting Shono-san in the...
+ R: ах да, кстати,\nмы встретимся с шоно-саном в...
+105 r81#6
+ E: By the way, we'll be meeting Shono-san\nin the... ah...?
+ R: кстати, мы встретимся с шоно-саном\nв... а...?
+106 r82#4
+ E: The research wing. He's working\nin the protein abnormalities lab.
+ R: в исследовательском крыле. он работает\nв лаборатории аномалий белка.
+107 r82#6
+ E: The research wing.\nHe's working in the protein abnormalities lab.
+ R: в исследовательском крыле.\nон работает в лаборатории аномалий белка.
+108 r83#4
+ E: I take it you guys research\npharmaceuticals and cures?
+ R: я так понимаю, вы, ребята, исследуете\nлекарства и способы лечения?
+109 r83#6
+ E: Hashimoto-san, do you work there\nas well?
+ R: хашимото-сан, вы тоже там работаете?
+110 r84
+ E: Yes.
+ R: да.
+111 r85#4
+ E: You work on developing new drugs?\nWow, that's really something.
+ R: вы работаете над разработкой новых лекарств?\nвот это да, это действительно нечто.
+112 r85#6
+ E: You develop new drugs?\nWow, that's incredible...
+ R: вы разрабатываете новые лекарства?\nвот это да, невероятно...

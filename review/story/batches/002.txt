@@ -1,0 +1,446 @@
+## speech_list_btl_hact
+1 r148
+ E: What are you doing!?
+ R: что ты делаешь!?
+2 r149
+ E: Tch, support was just about to...
+ R: тц, поддержка как раз собиралась...
+3 r152
+ E: S-Stop!
+ R: о-остановитесь!
+4 r153
+ E: It must be them!
+ R: должно быть, это они!
+5 r154
+ E: Yagami, you bastard!
+ R: ягами, ублюдок!
+6 r155
+ E: You fools again!
+ R: снова вы, идиоты!
+7 r156
+ E: They just keep on coming...
+ R: они всё прибывают...
+8 r157
+ E: Shono, wait!
+ R: шоно, подожди!
+9 r159
+ E: What's with this guy!?\nShould probably keep my distance for now...
+ R: что с этим парнем!?\nнаверное, стоит пока держаться от него подальше...
+10 r160
+ E: Sugiura!
+ R: сугиура!
+11 r161
+ E: Where the hell are ya!?
+ R: где тебя черти носят!?
+12 r162
+ E: I'm gonna tear ya apart!
+ R: я тебя порву!
+13 r163
+ E: I don't see him at all!!
+ R: я вообще его не вижу!
+14 r164
+ E: Where the hell did he go!?
+ R: куда он, чёрт возьми, делся!?
+15 r165
+ E: The more I drink, the stronger I get!
+ R: чем больше я пью, тем сильнее \n становлюсь!
+16 r166
+ E: Yo!
+ R: йо!
+17 r167
+ E: Hey!
+ R: эй!
+18 r168
+ E: Whoops...
+ R: упс...
+19 r169
+ E: Here we go!
+ R: поехали!
+20 r170
+ E: Whoa...
+ R: уоу...
+21 r173
+ E: Whoa... Urp.
+ R: уоу... у-у-у.
+22 r174
+ E: Huff... Huff...
+ R: фух... фух...
+23 r175
+ E: Huff... Huff...
+ R: фух... фух...
+24 r176
+ E: Huff... Huff...
+ R: фух... фух...
+25 r177
+ E: Huff... Huff...
+ R: фух... фух...
+26 r178
+ E: Huff... Huff...
+ R: фух... фух...
+27 r181
+ E: Warm this up for me.
+ R: разогрей-ка это для меня.
+28 r182
+ E: Oh damn.
+ R: о чёрт.
+29 r183
+ E: What are you guys doing!?
+ R: что вы, ребята, делаете!?
+30 r184#4
+ E: They finally give up?
+ R: они наконец сдались?
+31 r184#6
+ E: Did they give up?
+ R: они сдались?
+32 r185#4
+ E: Not yet.
+ R: ещё нет.
+33 r185#6
+ E: Give me a break...
+ R: дайте передохнуть...
+34 r186#4
+ E: Can I borrow this real quick?
+ R: можно одолжить на секунду?
+35 r186#6
+ E: Sorry, can I borrow this real quick!?
+ R: извини, можно одолжить на секунду!?
+36 r187
+ E: Oh shit!
+ R: о чёрт!
+37 r188
+ E: Dammit!
+ R: чёрт!
+38 r197
+ E: Uhh... Sure...
+ R: э-э... конечно...
+39 r198
+ E: Tch... 
+ R: тц...
+40 r201
+ E: ...Tch!
+ R: ...тц!
+41 r202
+ E: Hm!? Is that...!?
+ R: хм!? это...!?
+42 r206
+ E: Alright...!
+ R: так...!
+43 r207
+ E: Huh?
+ R: а?
+44 r208
+ E: Hmmmm?
+ R: хмммм?
+45 r209
+ E: Hell yeah!
+ R: чёрт, да!
+46 r210#4
+ E: The fuck's your problem?
+ R: какого хрена тебе надо?
+47 r210#6
+ E: Hey, you bastard!
+ R: эй, ублюдок!
+48 r211#4
+ E: You wanna die, huh!?
+ R: сдохнуть хочешь, да!?
+49 r211#6
+ E: Dieeee!
+ R: сдохниии!
+50 r212#4
+ E: Please, I said I'm sorry!
+ R: пожалуйста, я же извинился!
+51 r212#6
+ E: I'm real sorry...
+ R: мне очень жаль...
+52 r213#4
+ E: You worthless piece of shit.
+ R: ты бесполезный кусок дерьма.
+53 r213#6
+ E: You're wasting my time...!
+ R: ты тратишь моё время...!
+54 r214
+ E: Stop!
+ R: стой!
+55 r215
+ E: Don't resist!
+ R: не сопротивляйся!
+56 r218
+ E: I've captured him!
+ R: я поймал его!
+57 r219#4
+ E: Stop right there!
+ R: стой на месте!
+58 r219#6
+ E: Stop!
+ R: стой!
+59 r220#4
+ E: You're not getting away!
+ R: тебе не уйти!
+60 r220#6
+ E: I'm not letting you get away!
+ R: я не дам тебе сбежать!
+61 r222
+ E: H-Hey... Wait!
+ R: э-эй... погоди!
+62 r223#4
+ E: Hell no!
+ R: чёрта с два!
+63 r223#6
+ E: You little!
+ R: ах ты мелкий!
+64 r224
+ E: G-Got him!
+ R: п-поймал!
+65 r225
+ E: We got him!
+ R: мы поймали его!
+66 r226
+ E: W-We need backup!
+ R: н-нам нужна поддержка!
+67 r227#4
+ E: No more... running...
+ R: больше... не убегать...
+68 r227#6
+ E: I won't... let you get away...
+ R: я не дам... тебе сбежать...
+69 r228
+ E: Heh, you didn't think this through.
+ R: хех, а ты не подумал.
+70 r229
+ E: Got you!
+ R: попался!
+## speech_list_judge_main_c01
+71 r0
+ E: (He went toward Pink Street.\nI should check the map, get my bearings.)
+ R: (он пошёл в сторону пинк-стрит.\nнадо посмотреть на карту, сориентироваться.)
+72 r1
+ E: (Well, time to get over there.)
+ R: (что ж, пора туда.)
+73 r2#4
+ E: You close yet, Tak?
+ R: ты уже близко, так?
+74 r2#6
+ E: Hey. You close yet, Tak?
+ R: эй. ты уже близко, так?
+75 r3
+ E: Getting there.
+ R: подбираюсь.
+76 r4#4
+ E: I think he's gettin' suspicious of me.\nMust be pretty perceptive.
+ R: думаю, он начинает меня подозревать.\nдолжно быть, он довольно проницательный.
+77 r4#6
+ E: I think he's gettin' suspicious of me.\nMust be pretty perceptive.
+ R: кажется, он меня заподозрил.\nдолжно быть, он очень проницателен.
+78 r5#4
+ E: Damn, he's onto me.\nGood luck, Tak. It's all you now.
+ R: чёрт, он меня раскусил.\nудачи, так. теперь всё зависит от тебя.
+79 r5#6
+ E: Damn, he's onto me...\nIt's all up to you now. Good luck.
+ R: чёрт, он меня раскусил...\nтеперь всё зависит от тебя. удачи.
+80 r6#4
+ E: Really? I need more time!
+ R: серьёзно? мне нужно больше времени!
+81 r6#6
+ E: Do something. I need more time!
+ R: сделай что-нибудь. мне нужно больше времени!
+82 r7#4
+ E: Just get your ass over here.\nIf we lose him, it's on you.
+ R: просто тащи сюда свою задницу.\nесли мы его упустим, это будет на твоей совести.
+83 r7#6
+ E: Do what? Just get your ass over here.\nIf we lose him, it's on you.
+ R: что сделать? просто тащи сюда свою задницу.\nесли мы его упустим, это будет на твоей совести.
+84 r8
+ E: Well, that's just rude.
+ R: ну, это просто грубо.
+85 r9
+ E: (What did the detective look like again?\nShould probably take another look at our sketch.)
+ R: (как там выглядел детектив?\nнадо бы ещё раз взглянуть на наш набросок.)
+86 r10
+ E: (His hat's pretty unique.\nInteresting jacket, too.)
+ R: (у него довольно уникальная шляпа.\nи куртка интересная.)
+87 r11
+ E: (He has a distinctive mole on his face,\nfive-o-clock shadow, and almond-shaped eyes.)
+ R: (у него характерная родинка на лице,\nлёгкая небритость и миндалевидные глаза.)
+88 r12
+ E: (It's the kind of face that someone not used to this city\nmight feel intimidated by.)
+ R: (такое лицо может испугать того,\nкто не привык к этому городу.)
+89 r13
+ E: (Okay, time to see if anyone fits the bill.)
+ R: (ладно, пора проверить, подходит ли кто-нибудь \n под описание.)
+90 r14
+ E: (All right, I'm at Pink Street...)
+ R: (так, я на пинк-стрит...)
+91 r15#4
+ E: Found him.
+ R: нашёл его.
+92 r15#6
+ E: Ah... There we go. Found him.
+ R: а... вот и он. нашёл его.
+93 r16#4
+ E: Finally. Thought you were\nnever gonna catch up, man.
+ R: наконец-то. я уж думал,\nты его никогда не догонишь.
+94 r16#6
+ E: Thought you'd never catch up, man.
+ R: я уж думал, ты его никогда \n не догонишь.
+95 r17
+ E: Sorry.
+ R: прости.
+96 r18
+ E: (Is this our guy?)
+ R: (это наш парень?)
+97 r19
+ E: (Nope. Let's see who else is around.)
+ R: (не-а. посмотрим, кто ещё есть поблизости.)
+98 r20
+ E4: Kaito-san. He's heading for\nthe Champion District.
+ E6: Kaito-san. He's heading for\nthe Champion District. 
+ R: кайто-сан. он направляется\nв чемпионский район.
+99 r21#4
+ E: Oh, great. We're never gonna\nfind him in that maze.
+ R: о, отлично. мы никогда не\nнайдём его в этом лабиринте.
+100 r21#6
+ E: The Champion District?\nWe can't track him in that maze...
+ R: чемпионский район?\nнам не выследить его в этом лабиринте...
+101 r22#4
+ E: Probably why he's going there.
+ R: наверное, поэтому он туда и идёт.
+102 r22#6
+ E: Yeah. That's probably why\nhe's going there.
+ R: ага. наверное, поэтому\nон туда и идёт.
+103 r23#4
+ E: Thankfully, we can always\nfollow him from above.
+ R: к счастью, мы всегда можем\nследить за ним сверху.
+104 r23#6
+ E: Well... That's fine by me.\nSounds like a job for the Pigeon.
+ R: ну... меня это устраивает.\nпохоже, это работа для голубя.
+105 r24
+ E4: Yeah? Wanna break out the Pigeon?
+ E6: Yeah? Wanna break out the drone?
+ R: ага. хочешь выпустить дрон?
+106 r25#4
+ E: Just try to head him off, Kaito-san.\nAnd be ready.
+ R: просто постарайся перехватить его, кайто-сан.\nи будь готов.
+107 r25#6
+ E: Kaito-san, you try heading him off,\nthen wait for my signal.
+ R: кайто-сан, постарайся перехватить его\nи жди моего сигнала.
+108 r26#4
+ E: On it!
+ R: уже делаю!
+109 r26#6
+ E: Got it! I'm on the way!
+ R: понял! я уже в пути!
+110 r27#4
+ E: Oh, and try not to get carried away.\nCan't afford to get that thing fixed again.
+ R: да, и постарайся не увлекаться.\nмы не можем позволить себе снова его чинить.
+111 r27#6
+ E: Oh, and try not to get carried away.\nCan't afford to fix it again.
+ R: да, и постарайся не увлекаться.\nмы не можем позволить себе снова чинить его.
+112 r28#4
+ E: Yeah, yeah.\nJust don't lose him.
+ R: да-да.\nтолько не упусти его.
+113 r28#6
+ E: Yeah, yeah. Just don't lose him.
+ R: да-да. только не упусти его.
+114 r29#4
+ E: He just ducked into an empty lot, Kaito-san.
+ R: он только что нырнул на пустырь, \n кайто-сан.
+115 r29#6
+ E: Kaito-san. He just ducked into an empty lot\nin the Champion District.
+ R: кайто-сан. он только что нырнул на пустырь\nв чемпионском районе.
+116 r30#4
+ E: Dead end.\nWe follow him, we blow our cover.
+ R: тупик.\nесли мы пойдём за ним, то выдадим себя.
+117 r30#6
+ E: I can't follow him into a dead end.\nI'd blow our cover.
+ R: я не могу идти за ним в тупик.\nя выдам себя.
+118 r31#4
+ E: Whaddya think he's doing in there?
+ R: как думаешь, что он там делает?
+119 r31#6
+ E: Figures... What's he doing\nin there?
+ R: ещё бы... и что он\nтам делает?
+120 r32#4
+ E: Probably meeting someone\nhe doesn't wanna be seen with.
+ R: наверное, с кем-то встречается,\nс кем не хочет, чтобы его видели.
+121 r32#6
+ E: Probably meeting someone. Maybe someone\nhe doesn't want to be seen meeting.
+ R: наверное, с кем-то встречается. может, с кем-то,\nс кем не хочет, чтобы его видели.
+122 r33#4
+ E: Makes sense. Pigeon's up.\nCan you see it?
+ R: логично. дрон в воздухе.\nвидишь его?
+123 r33#6
+ E: Makes sense. By the way, the Pigeon's up and flying.\nCan you see it?
+ R: логично. кстати, дрон поднят и летит.\nвидишь его?
+124 r34#4
+ E: Hold on.
+ R: подожди.
+125 r34#6
+ E: Give me a second to look...
+ R: дай мне секунду...
+126 r35#4
+ E: There it is.
+ R: вот он.
+127 r35#6
+ E: Ah, okay. There it is.
+ R: а, ладно. вот он.
+128 r36#4
+ E: Hold on.\nI'll send the feed to your phone.
+ R: подожди.\nя отправлю видео на твой телефон.
+129 r36#6
+ E: Check your phone.\nI'm sending you the bird's-eye view.
+ R: проверь свой телефон.\nя отправляю тебе вид с высоты птичьего полёта.
+130 r37
+ E: <color=ｍonologue>(What's that light?)</color>
+ R: <color=ｍonologue>(что это за свет?)</color>
+131 r38
+ E: <color=ｍonologue>(Oh, just a sign. That's not it.)</color>
+ R: <color=ｍonologue>(а, просто вывеска. это не то.)</color>
+132 r39
+ E: <color=ｍonologue>(That's no Pigeon. That's a cat.)</color>
+ R: <color=ｍonologue>(это не дрон. это кот.)</color>
+133 r40
+ E: <color=ｍonologue>(What's he doing in a place\nlike this?)</color>
+ R: <color=ｍonologue>(что он делает в таком\nместе?)</color>
+134 r41
+ E: Nice flying, Kaito-san. Keep it steady.\nYou been practicing?
+ R: отлично летишь, кайто-сан. держи ровно.\nтренировался?
+135 r42
+ E: Now's not a good time, Tak!\nGotta concentrate...
+ R: сейчас не лучшее время, так!\nнадо сосредоточиться...
+136 r43#4
+ E: Hm? There's another guy\nin there with him.
+ R: хм? там с ним ещё\nодин парень.
+137 r43#6
+ E: Hm? Take a look at that.\nSomeone's in there with him.
+ R: хм? ты только посмотри.\nтам с ним кто-то есть.
+138 r44
+ E4: So he is meeting someone.
+ E6: So he <font_kind=yakuza_italic>is</font_kind> meeting someone.
+ R: значит, он с кем-то встречается.
+139 r45#4
+ E: Hey, I know that guy.\nHe's a bookie for horse races.
+ R: эй, я знаю этого парня.\nон букмекер на лошадиных скачках.
+140 r45#6
+ E: ...I know that guy. He's a bookie\nfor horse races in Kamurocho.
+ R: ...я знаю этого парня. он букмекер\nна лошадиных скачках в камурочо.
+141 r46#4
+ E: Tryin' to gamble his way to paying off\ndebts, huh? Because that always works.
+ R: пытается отыграться, чтобы погасить\nдолги, да? потому что это всегда работает.
+142 r46#6
+ E: A bookie? So instead of payin' his debts off,\nhe's doin' <font_kind=yakuza_italic>more</font_kind> gambling? Real model citizen.
+ R: букмекер? то есть вместо того, чтобы расплачиваться\nпо долгам, он делает ещё больше ставок? образцовый гражданин.
+143 r47#4
+ E: Yeah, well, if they came all\nthe way out here just to meet...
+ R: да, ну, если они проделали весь\nэтот путь сюда, чтобы встретиться...
+144 r47#6
+ E: But if they came all the way\nout here just to meet...
+ R: но если они проделали весь\nэтот путь сюда, чтобы встретиться...
+145 r48#4
+ E: He must have the cash on him.
+ R: у него должны быть при себе \n наличные.
+146 r48#6
+ E: ...He must have the cash on him.
+ R: ...у него должны быть при себе \n наличные.
+147 r49
+ E: Hm?
+ R: хм?

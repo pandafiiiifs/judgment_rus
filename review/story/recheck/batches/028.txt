@@ -1,0 +1,190 @@
+## speech_list_judge_main_c02
+1 r139#4 [смысл; смысл]
+ -1 Ayabe said he'd meet us here, but... | аябэ сказал, что встретит нас здесь,\nно...
+ E: Dunno what his deal is.\nThis is pretty outta the way.
+ O: не знаю, что у него за дела.\nэто довольно далеко.
+ N: не знаю, что он задумал.\nместо довольно глухое.
+ W: «this is pretty outta the way» — глухое место, а не «довольно далеко»
+ +1 Maybe he's just trying to play it safe\nsince we're new clients. | может, он просто осторожничает,\nпоскольку мы новые клиенты.
+2 r139#6 [калька; калька]
+ -1 I talked to Ayabe.\nHe said he'd meet us here. | я говорил с аябэ.\nон сказал, что встретит нас здесь.
+ E: Still, somethin' feels weird.\nThis ain't how it usually goes down.
+ O: всё равно, что-то не так.\nобычно всё происходит не так.
+ N: и всё-таки что-то тут странно.\nобычно всё происходит иначе.
+ W: «обычно всё происходит не так» после «что-то не так» — повтор и калька
+ +1 Could be keeping a low profile\nuntil he can trust us. | может, он не хочет светиться,\nпока не начнёт нам доверять.
+3 r143#6 [калька; калька]
+ -1 Ayabe's sure taking his time\ngetting here. | аябэ что-то задерживается.
+ E: Should we talk to the clerk?
+ O: может, поговорим с клерком?
+ N: может, поговорим с работником?
+ W: «clerk» → не «клерк» (служащий заведения)
+ +1 I wouldn't.\nWho knows if he's one of Ayabe's. | я бы не стал.\nкто знает, не человек ли он аябэ.
+4 r146#4 [калька; калька]
+ -1 True, but... | верно, но...
+ E: Look, Ayabe's a dirty cop.\nThe last thing he wants is his cover blown.
+ O: слушай, аябэ - грязный коп.\nменьше всего он хочет, чтобы его раскрыли.
+ N: слушай, аябэ — продажный коп.\nменьше всего он хочет, чтобы его раскрыли.
+ W: «dirty cop» → «продажный коп»; тире вместо дефиса
+ +1 We won't get a peep from him\nif that happens, got it? | тогда мы от него ни слова\nне добьёмся, понял?
+5 r146#6 [калька; калька]
+ -1 Yeah, but... | да, но...
+ E: Look, Ayabe's a dirty cop.\nThe last thing he wants is his cover blown.
+ O: слушай, аябэ — грязный коп.\nменьше всего он хочет, чтобы его раскрыли.
+ N: слушай, аябэ — продажный коп.\nменьше всего он хочет, чтобы его раскрыли.
+ W: то же, вариант #6
+ +1 We won't get a peep from him\nif that happens. Got it? | тогда мы от него ни слова\nне добьёмся. понял?
+6 r147#4 [смысл; смысл]
+ -1 Look, Ayabe's a dirty cop.\nThe last thing he wants is his cover blown. | слушай, аябэ — продажный коп.\nменьше всего он хочет, чтобы его раскрыли.
+ E: We won't get a peep from him\nif that happens, got it?
+ O: он и пикнуть не посмеет,\nесли это случится, понял?
+ N: тогда мы от него ни слова\nне добьёмся, понял?
+ W: «we won't get a peep from him» — он нам ничего не скажет, а не «пикнуть не посмеет»
+ +1 Sure, sure. | конечно, конечно.
+7 r147#6 [смысл; смысл]
+ -1 Look, Ayabe's a dirty cop.\nThe last thing he wants is his cover blown. | слушай, аябэ — продажный коп.\nменьше всего он хочет, чтобы его раскрыли.
+ E: We won't get a peep from him\nif that happens. Got it?
+ O: он и пикнуть не посмеет,\nесли это случится. понял?
+ N: тогда мы от него ни слова\nне добьёмся. понял?
+ W: то же, вариант #6
+ +1 Sure, sure. | конечно, конечно.
+8 r154#4 [калька; калька]
+ -1 Yo, gotten any bites today? | эй, клюёт сегодня?
+ E: Not even a nibble.
+ O: даже не дёргает.
+ N: ни одной поклёвки.
+ W: «not even a nibble» → не «даже не дёргает»
+ +1 And you're scarin' em off.\nGet lost. | а ты их распугиваешь.\nсваливай.
+9 r154#6 [калька; калька]
+ -1 Yo.\nBeen gettin' any bites? | эй.\nклюёт сегодня?
+ E: Not even a nibble.
+ O: даже не дёргает.
+ N: ни одной поклёвки.
+ W: «not even a nibble» → не «даже не дёргает»
+ +1 And you're not helpin'.\nGet the hell out. | а ты их только распугиваешь.\nвали отсюда.
+10 r156#4 [калька; калька]
+ -1 And you're scarin' em off.\nGet lost. | а ты их распугиваешь.\nсваливай.
+ E: C'mon, don't be like that.\nYou're here for Ayabe, right?
+ O: да ладно, не будь таким.\nвы ведь тут ради аябэ, верно?
+ N: да ладно тебе.\nвы ведь тут ради аябэ, верно?
+ W: «don't be like that» → не «не будь таким»
+ +1 Tch, who's that? | тц, кто это?
+11 r156#6 [калька; калька]
+ -1 And you're not helpin'.\nGet the hell out. | а ты их только распугиваешь.\nвали отсюда.
+ E: C'mon, don't be like that.\nYou two are here for Ayabe, right?
+ O: да ладно, не будь таким.\nвы двое здесь ради аябэ, верно?
+ N: да ладно тебе.\nвы двое здесь ради аябэ, верно?
+ W: то же, вариант #6
+ +1 Sorry, who? | извините, кто?
+12 r160#4 [смысл; смысл]
+ -1 You've got it all wrong.\nWe're just fishin'. | ты всё не так понял.\nмы просто рыбачим.
+ E: Right. We ain't your boys.
+ O: верно. мы не твои мальчики.
+ N: верно. мы не те, кто тебе нужен.
+ W: «we ain't your boys» — «ты нас с кем-то путаешь», а не «мы не твои мальчики»
+ +1 We look like the type\nto hang out with cops? | мы похожи на тех,\nкто тусуется с копами?
+13 r160#6 [смысл; смысл]
+ -1 You've got the wrong guys.\nWe're just here to fish. | ты обознался.\nмы просто пришли порыбачить.
+ E: Damn right.\nWe ain't your marks.
+ O: ещё чего.\nмы не твои мальчики.
+ N: ещё чего.\nмы тебе не лохи.
+ W: «we ain't your marks» — «нас не разведёшь», а не «мы не твои мальчики»
+ +1 Do we really look like we\nhang around cops? | мы правда похожи на тех, кто\nтусуется с копами?
+14 r162#4 [калька; калька]
+ -1 We look like the type\nto hang out with cops? | мы похожи на тех,\nкто тусуется с копами?
+ E: Who said anything about\nhim being a cop?
+ O: кто сказал что-нибудь о том,\nчто он коп?
+ N: а кто говорил,\nчто он коп?
+ W: «who said anything about» → не «кто сказал что-нибудь о том»
+ +1 Oh well... Aw fuck. | ну... твою мать.
+15 r164#4 [калька; калька]
+ -1 Oh well... Aw fuck. | ну... твою мать.
+ E: So you do know him!\nI fuckin' called it!
+ O: так ты знаешь его!\nя, блин, так и знал!
+ N: так ты всё-таки его знаешь!\nя, блин, так и знал!
+ W: эмфатическое «you do know him» передано без усиления
+ +1 These assholes baited me! | эти ублюдки меня подловили!
+16 r164#6 [калька; калька]
+ -1 Huh? Uh... Well, I just... you know— | а? э-э... ну, я просто... знаешь...
+ E: So you <font_kind=yakuza_italic>do</font_kind> know him!\nI fuckin' called it!
+ O: так ты знаешь его!\nя, блин, так и знал!
+ N: так ты всё-таки его знаешь!\nя, блин, так и знал!
+ W: эмфатическое «you do know him» передано без усиления
+ +1 Dammit, the bastards tricked me! | чёрт, эти ублюдки меня провели!
+17 r166#4 [смысл; смысл]
+ -1 These assholes baited me! | эти ублюдки меня подловили!
+ E: That one was all you...
+ O: это всё ты...
+ N: сам виноват...
+ W: «that one was all you» — «сам проговорился», а не «это всё ты»
+ +1 So, whaddya want with Ayabe? | так чего тебе нужно от аябэ?
+18 r166#6 [смысл; смысл]
+ -1 Dammit, the bastards tricked me! | чёрт, эти ублюдки меня провели!
+ E: That one was all you...
+ O: это всё ты...
+ N: сам виноват...
+ W: «that one was all you» — «сам проговорился», а не «это всё ты»
+ +1 So, whaddya want with Ayabe? | так чего тебе нужно от аябэ?
+19 r169#4 [калька; калька]
+ -1 Tell me, or else. | говори, или пожалеешь.
+ E: Yeah, I'm real scared.
+ O: да, я очень боюсь.
+ N: ой, как страшно.
+ W: ироничное «yeah, I'm real scared» → не «да, я очень боюсь»
+ +1 Look, we don't want trouble.\nJust step off and we won't hurt you. | слушай, мы не хотим проблем.\nпросто отвали, и мы тебя не тронем.
+20 r171#4 [калька; калька]
+ -1 Look, we don't want trouble.\nJust step off and we won't hurt you. | слушай, мы не хотим проблем.\nпросто отвали, и мы тебя не тронем.
+ E: You got balls, don't ya?\nI'm gonna serve 'em to ya!
+ O: у тебя есть яйца, не так ли?\nя тебе их оторву!
+ N: яйца у тебя есть, да?\nсейчас я тебе их оторву!
+ W: «you got balls, don't ya?» → не «не так ли?»
+ +1 You all done?\nOr do ya want some more!? | всё?\nили хочешь ещё!?
+21 r176#4 [смысл; смысл]
+ -1 Doesn't sound like they do. | не похоже, что хотят.
+ E: All right, you boys are in.
+ O: ладно, вы приняты.
+ N: ладно, проверку вы прошли.
+ W: «you boys are in» — прошли проверку, а не «вы приняты»
+ +1 We what? | мы что?
+22 r176#6 [смысл; смысл]
+ -1 Doesn't sound like it. | не похоже, что хотят.
+ E: All right.\nYou guys pass.
+ O: ладно.\nвы, парни, приняты.
+ N: ладно.\nвы, парни, прошли проверку.
+ W: то же, вариант #6
+ +1 ...? | ...?
+23 r182#4 [калька; калька]
+ -1 Working for Ayabe-san. | работают на аябэ-сана.
+ E: Ayabe knows me though, doesn't he?
+ O: но аябэ меня знает, не так \n ли?
+ N: но аябэ же меня\nзнает?
+ W: «doesn't he?» → не «не так ли?»
+ +1 You're Kaito-san, yeah?\nThe boss told me about you. | ты кайто-сан, да?\nбосс рассказывал мне о тебе.
+24 r186#6 [калька; калька]
+ -1 Dumb!?\nLook here, asshole... | тупой!?\nслышь ты, ублюдок...
+ E: Okay, okay, relax. So...\nWhere do we find Ayabe?
+ O: ладно, ладно, расслабься. итак...\nгде нам найти аябэ?
+ N: ладно, ладно, расслабься. так...\nгде нам найти аябэ?
+ W: «so...» → не «итак...»
+ +1 Behind the counter.\nCome take a look. | за прилавком.\nидите посмотрите.
+25 r189#4 [калька; калька]
+ -1 What the...? | что за...?
+ E: You're looking at the entrance to L'Amant,\nthe best-kept casino in all of Kamurocho.
+ O: ты смотришь на вход в l'amant,\nсамое тайное казино во всём камуро-тё.
+ N: перед тобой вход в l'amant,\nсамое тайное казино во всём камуро-тё.
+ W: «you're looking at» → не «ты смотришь на»
+ +1 L'Amant? | l'amant?
+26 r189#6 [калька; калька]
+ -1 What is that...? | что это...?
+ E: You're looking at the entrance to one of\nKamurocho's finest casinos... L'Amant.
+ O: ты смотришь на вход в одно из\nсамых изысканных казино камуро-тё... l'amant.
+ N: перед тобой вход в одно из\nсамых изысканных казино камуро-тё... l'amant.
+ W: то же, вариант #6
+ +1 L'Amant? | l'amant?
+27 r193#4 [смысл; смысл]
+ -1 You know what they say. There's an amazing\nlover behind every coy bride. | знаешь, что говорят? за каждой скромной невестой скрывается страстный\nлюбовник.
+ E: Heh, well aren't you guys international.
+ O: хех, ну и насмотренные же вы \n ребята.
+ N: хех, да вы прямо\nполиглоты.
+ W: «aren't you guys international» — о знании французского, а не «насмотренные»
+ +1 Go down and have fun.\nAyabe-san will be here soon. | спускайтесь и развлекайтесь.\nаябэ-сан скоро будет здесь.

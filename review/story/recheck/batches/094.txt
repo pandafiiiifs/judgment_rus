@@ -1,0 +1,169 @@
+## speech_list_judge_main_c07
+1 r955#4 [единообразие; единообразие]
+ -1 You don't say... | надо же...
+ E: Maintain eye contact, Yagami-san.
+ O: смотрите в глаза, ягами-сан.
+ N: смотри в глаза, ягами-сан.
+ W: саори обращается к ягами на «ты»
+ +1 Shono-san seemed more interested in being\na creep than indulging him, though... | шёно-сана, похоже, больше занимало\nразглядывать меня, чем слушать его...
+2 r956#4 [калька; калька]
+ -1 Maintain eye contact, Yagami-san. | смотри в глаза, ягами-сан.
+ E: Shono-san seemed more interested in being\na creep than indulging him, though...
+ O: шёно-сан, похоже, был больше заинтересован в том, чтобы\nбыть извращенцем, чем слушать его...
+ N: шёно-сана, похоже, больше занимало\nразглядывать меня, чем слушать его...
+ W: «more interested in being a creep than indulging him» → не «заинтересован в том, чтобы быть извращенцем»
+ +1 You don't think he was listening\nto Hashiki-san, then? | вы думаете, он не слушал\nхашики-сана?
+3 r961#4 [калька; калька]
+ -1 But then, out of the blue... Hashiki-san said this: | но потом, совершенно неожиданно... хашики-сан сказал\nвот что:
+ E: There's something fishy going on\nwith AD-9, I just know it!
+ O: с ad-9 что-то нечисто, я просто \n знаю это!
+ N: с ad-9 что-то нечисто, я точно\nзнаю!
+ W: «I just know it!» → не «я просто знаю это!»
+ +1 Did he have any idea what it was? | он знал, что именно?
+4 r961#6 [калька; калька]
+ -1 But then, out of the blue,\nHashiki-san said this: | но потом, совершенно неожиданно,\nхашики-сан сказал вот что:
+ E: "There's something fishy going on with AD-9,\nI just know it!"
+ O: "с ad-9 что-то нечисто,\nя просто знаю это!"
+ N: с ad-9 что-то нечисто,\nя точно знаю!
+ W: то же, вариант #6
+ +1 Did he know for sure? | он знал наверняка?
+5 r963#4 [калька; калька]
+ -1 Did he have any idea what it was? | он знал, что именно?
+ E: Umm, what did he say again?\nSomething about fabrication? Or falsification?
+ O: хмм, что он сказал?\nчто-то о фальсификации? или подделке?
+ N: хмм, как он там сказал?\nчто-то о фальсификации? или подделке?
+ W: «what did he say again?» → не «что он сказал?»
+ +1 Data fabrication?\nFalsifying the effects of the drug? | фальсификация данных?\nподделка результатов действия препарата?
+6 r963#6 [калька; калька]
+ -1 Did he know for sure? | он знал наверняка?
+ E: Umm, what did he say again?\nSomething about fabrication? Or falsification?
+ O: хмм, что он сказал?\nчто-то о фальсификации? или подделке?
+ N: хмм, как он там сказал?\nчто-то о фальсификации? или подделке?
+ W: «what did he say again?» → не «что он сказал?»
+ +1 Data fabrication?\nFalsifying the effects of the drug? | фальсификация данных?\nподделка результатов действия препарата?
+7 r968#4 [смысл; смысл]
+ -1 And how weird it is that it\njust came out of nowhere. | и как странно, что он\nпросто появился из ниоткуда.
+ E: So he brought Shono to the club\nto try and figure out if AD-9 was real.
+ O: так он привел шёно в клуб,\nчтобы выяснить, реален ли ad-9.
+ N: так он привел шёно в клуб,\nчтобы выяснить, не обман ли этот ad-9.
+ W: «figure out if AD-9 was real» — подлинный ли препарат, а не «реален ли ad-9»
+ +1 Right. | верно.
+8 r974#4 [калька; калька]
+ -1 It was kinda awkward seeing\nhow desperate he was. | было немного неловко видеть,\nв каком он отчаянии.
+ E: Makes sense he'd be desperate, though...
+ O: вполне понятно, почему он отчаивался...
+ N: неудивительно, что он был в отчаянии...
+ W: «makes sense he'd be desperate» → не «вполне понятно, почему он отчаивался»
+ +1 Why? | почему?
+9 r974#6 [калька; калька]
+ -1 It was kinda awkward,\nseeing how desperate he was. | было немного неловко видеть,\nв каком он отчаянии.
+ E: Makes sense Hashiki would be\ndesperate, though...
+ O: вполне понятно, почему хашики\nотчаивался...
+ N: неудивительно, что хашики\nбыл в отчаянии...
+ W: то же, вариант #6
+ +1 Eh? | а?
+10 r978#4 [калька; калька]
+ -1 Hm... | хм...
+ E: I gotta say, you remember a lot for\na conversation that happened six months ago.
+ O: должен сказать, ты много помнишь для\nразговора, который состоялся шесть месяцев назад.
+ N: а ты хорошо помнишь разговор\nполугодовой давности.
+ W: «you remember a lot for a conversation that happened six months ago» → не «ты много помнишь для разговора»
+ +1 Can you blame me?\nThe poor man got beaten to death right afterward. | а как тут забудешь?\nбеднягу забили до смерти сразу после этого.
+11 r978#6 [калька; калька]
+ -1 Hm... | хм...
+ E: I gotta say, you remember a lot\nfor a conversation six months ago.
+ O: должен сказать, ты много помнишь\nдля разговора шесть месяцев назад.
+ N: а ты хорошо помнишь\nразговор полугодовой давности.
+ W: то же, вариант #6
+ +1 When I heard Hashiki-san got beaten to death\nafter he left, I <font_kind=yakuza_italic>couldn't</font_kind> forget. | когда я узнала, что хашики-сана забили до смерти\nпосле того, как он ушел, я не смогла забыть.
+12 r979#4 [калька; калька]
+ -1 I gotta say, you remember a lot for\na conversation that happened six months ago. | а ты хорошо помнишь разговор\nполугодовой давности.
+ E: Can you blame me?\nThe poor man got beaten to death right afterward.
+ O: а ты можешь меня винить?\nбеднягу забили до смерти сразу после этого.
+ N: а как тут забудешь?\nбеднягу забили до смерти сразу после этого.
+ W: «can you blame me?» → не «а ты можешь меня винить?»
+ +1 I replay this a lot... | я часто это вспоминаю...
+13 r985#4 [калька; калька]
+ -1 So... I was hoping they'd\nrelease it to the public soon. | так что... я надеялась, что они\nскоро выпустят его для широкой публики.
+ E: I'm sure that made\nthe conversation stick out to you.
+ O: уверен, это заставило\nвас запомнить этот разговор.
+ N: понятно, почему этот разговор\nвам так запомнился.
+ W: «I'm sure that made the conversation stick out to you» → не «это заставило вас запомнить»
+ +1 Yeah. | да.
+14 r987#4 [калька; калька]
+ -1 Yeah. | да.
+ E: When I heard Kido-san\nwas just another slimeball, I dunno...
+ O: когда я услышала, что кидо-сан\nпросто очередной мерзавец, я не знаю...
+ N: когда я услышала, что кидо-сан\nпросто очередной мерзавец, я даже не знаю...
+ W: «I dunno» → не «я не знаю»
+ +1 Kinda broke my heart. | это разбило мне сердце.
+15 r989#4 [калька; калька]
+ -1 Kinda broke my heart. | это разбило мне сердце.
+ E: Tragic.
+ O: трагично.
+ N: печально.
+ W: «tragic» → не «трагично»
+ +1 Did you ever hear Hashiki\nmention a "Kajihira"? | ты когда-нибудь слышала, чтобы хашики\nупоминал "каджихиру"?
+16 r995#4 [калька; калька]
+ -1 Wait, I thought Hashiki-san was super important.\nLike, vice director or something. | подождите, я думала, хашики-сан очень важная персона.\nзаместитель директора или что-то вроде того.
+ E: He was. Kajihira's money was too much\nfor him to refuse, though.
+ O: так и было. но деньги каджихиры были слишком большими,\nчтобы он мог отказаться.
+ N: так и было. но от денег каджихиры\nон отказаться не смог.
+ W: «Kajihira's money was too much for him to refuse» → не «деньги были слишком большими, чтобы он мог отказаться»
+ +1 Hm... Either way, I don't remember\nhearing them talk about a Kajihira. | хм... так или иначе, не помню,\nчтобы они говорили о каджихире.
+17 r995#6 [калька; калька]
+ -1 Shut them down? But I thought Hashiki-san was\nthe ADDC's vice director or something. | закрыть? но я думала, хашики-сан\nзаместитель директора addc или что-то вроде того.
+ E: He was. Kajihira's money was too much\nfor him to refuse, though.
+ O: так и было. но деньги каджихиры были слишком большими,\nчтобы он мог отказаться.
+ N: так и было. но от денег каджихиры\nон отказаться не смог.
+ W: «Kajihira's money was too much for him to refuse» → не «деньги были слишком большими, чтобы он мог отказаться»
+ +1 Hm... but... I don't remember\nhearing them talk about Kajihira. | хм... но... я не помню,\nчтобы они говорили о каджихире.
+18 r996#4 [калька; калька]
+ -1 He was. Kajihira's money was too much\nfor him to refuse, though. | так и было. но от денег каджихиры\nон отказаться не смог.
+ E: Hm... Either way, I don't remember\nhearing them talk about a Kajihira.
+ O: хм... в любом случае, я не помню,\nчтобы они говорили о каджихире.
+ N: хм... так или иначе, не помню,\nчтобы они говорили о каджихире.
+ W: «either way» → не «в любом случае»
+ +1 Thanks for this, Mika-chan.\nYou must be exhausted. | спасибо тебе, мика-тян.\nты, должно быть, устала.
+19 r1002#4 [калька; калька]
+ -1 What time's your shift\nstart tomorrow, Saori-san? | во сколько у тебя начинается смена\nзавтра, саори-сан?
+ E: Sorry.\nI'm not coming back tomorrow.
+ O: извини.\nя завтра не вернусь.
+ N: извини.\nзавтра я не приду.
+ W: «I'm not coming back tomorrow» → не «я завтра не вернусь»
+ +1 Huh!? | а!?
+20 r1002#6 [калька; калька]
+ -1 Saori-san, what time's your shift\nstart tomorrow? | саори-сан, во сколько у тебя начинается смена\nзавтра?
+ E: I'm sorry... I'm not coming back.
+ O: извини... я не вернусь.
+ N: извини... я больше не приду.
+ W: то же, вариант #6
+ +1 Huh!? | а!?
+21 r1004#4 [калька; калька]
+ -1 Huh!? | а!?
+ E: It was a one-night thing. I got to see\na side of myself I didn't know I had, though.
+ O: это было на одну ночь. но я увидела\nсебя с такой стороны, о которой не знала.
+ N: это было только на один вечер. но я увидела\nсебя с такой стороны, о которой не знала.
+ W: «a one-night thing» → не «это было на одну ночь»
+ +1 Man, this stinks. | блин, обидно.
+22 r1004#6 [калька; калька]
+ -1 Huh!? | а!?
+ E: It was just a one-night thing.\nI... had fun seeing that side of myself, though.
+ O: это было всего лишь на одну ночь.\nмне... понравилось увидеть эту сторону себя.
+ N: это было только на один вечер.\nмне... понравилось увидеть себя с этой стороны.
+ W: то же, вариант #6
+ +1 Man, this stinks. | блин, обидно.
+23 r1005#4 [калька; калька]
+ -1 It was a one-night thing. I got to see\na side of myself I didn't know I had, though. | это было только на один вечер. но я увидела\nсебя с такой стороны, о которой не знала.
+ E: Man, this stinks.
+ O: блин, это отстой.
+ N: блин, обидно.
+ W: «man, this stinks» → не «блин, это отстой»
+ +1 You're so pretty, Saori-san.\nAnd I was pumped to learn more from you. | ты такая красивая, саори-сан.\nа я так хотела у тебя поучиться.
+24 r1005#6 [калька; калька]
+ -1 It was just a one-night thing.\nI... had fun seeing that side of myself, though. | это было только на один вечер.\nмне... понравилось увидеть себя с этой стороны.
+ E: Man, this stinks.
+ O: блин, это отстой.
+ N: блин, обидно.
+ W: «man, this stinks» → не «блин, это отстой»
+ +1 You're so pretty, Saori-san.\nAnd I was so pumped to learn more from you. | ты такая красивая, саори-сан.\nа я так хотела у тебя поучиться.

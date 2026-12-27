@@ -1,0 +1,372 @@
+## speech_list_judge_main_c07
+1 r563#6
+ E: Sorry. I'm not normally this talkative.
+ R: извини. я обычно не такая болтливая.
+2 r564#4
+ E: Everyone has a story to tell.
+ R: у каждого есть своя история.
+3 r564#6
+ E: We've all got stories.
+ R: у всех нас есть истории.
+4 r565#4
+ E: Speaking of which...\nMafuyu looked up to someone, too.
+ R: кстати говоря...\nмафую тоже на кого-то равнялась.
+5 r565#6
+ E: Speaking of which...\nThere was someone Mafuyu looked up to, too.
+ R: кстати говоря...\nмафую тоже кем-то восхищалась.
+6 r566
+ E: Hm?
+ R: хм?
+7 r567#4
+ E: When she was just a young girl, she and her mother\nwere victims of a hit and run.
+ R: когда она была маленькой девочкой, она и ее мать\nстали жертвами наезда и оставления места происшествия.
+8 r567#6
+ E: When she was just a young girl,\nshe and her mother were victims of a hit-and-run.
+ R: когда она была маленькой девочкой,\nони с матерью стали жертвами наезда и оставления места происшествия.
+9 r568
+ E: Yeah, she told me about that.
+ R: да, она рассказывала мне об этом.
+10 r569#4
+ E: Her mother threw herself in front of Mafuyu...\nBut ended up unstable and unconscious for a while afterward.
+ R: ее мать бросилась перед мафую...\nно в итоге ее состояние стало нестабильным, и она какое-то время была без сознания.
+11 r569#6
+ E: Her mother shielded Mafuyu from the worst...\nbut ended up in critical condition for a while afterward.
+ R: ее мать закрыла мафую собой...\nно в итоге оказалась в критическом состоянии на какое-то время.
+12 r570#4
+ E: Yes. They ultimately caught the culprit, but Mafuyu's\nmother was still comatose at the time of the trial.
+ R: да. в конце концов они поймали виновника, но мать мафую\nвсе еще была в коме на момент суда.
+13 r570#6
+ E: Yes. They ultimately caught the culprit,\nbut Mafuyu's mother was still comatose at the time of the trial.
+ R: да. в конце концов они поймали виновника,\nно мать мафую все еще была в коме на момент суда.
+14 r572#4
+ E: With how young Mafuyu was at the time, it was difficult\nfor her to explain to the police what happened.
+ R: учитывая, насколько мафую была мала в то время, ей было трудно\nобъяснить полиции, что произошло.
+15 r572#6
+ E: With how young Mafuyu was at the time,\nit was difficult for her to explain to the police what happened.
+ R: учитывая, насколько мафую была мала в то время,\nей было трудно объяснить полиции, что произошло.
+16 r573#4
+ E: But the prosecutor was very patient, investigating\nevery last detail of how the accident happened.
+ R: но прокурор был очень терпелив, расследуя\nкаждую деталь того, как произошла авария.
+17 r573#6
+ E: But the prosecutor never stopped investigating\nevery last detail of how it all went down.
+ R: но прокурор не прекращал расследовать\nкаждую деталь произошедшего.
+18 r574
+ E: Wow.
+ R: вау.
+19 r575#4
+ E: He fought for justice in place of a victim\nwho couldn't fight for herself.
+ R: он боролся за справедливость вместо жертвы,\nкоторая не могла бороться за себя.
+20 r575#6
+ E: He fought for his client to have justice,\nbecause she couldn't fight for herself.
+ R: он боролся за справедливость для своей клиентки,\nпотому что она не могла бороться за себя.
+21 r576#4
+ E: In fact, that may have been\nMafuyu's first love.
+ R: на самом деле, это, возможно, была\nпервая любовь мафую.
+22 r576#6
+ E: That... may have been\nMafuyu's first love.
+ R: возможно, это была\nпервая любовь мафую.
+23 r577#4
+ E: Huh? The prosecutor?
+ R: а? прокурор?
+24 r577#6
+ E: She loved... the prosecutor?
+ R: она любила... прокурора?
+25 r578#4
+ E: He's Mafuyu's boss now.\nMorita-san.
+ R: он сейчас начальник мафую.\nморита-сан.
+26 r578#6
+ E: And now, he's Mafuyu's boss.\nChief Prosecutor Morita.
+ R: а теперь он начальник мафую.\nглавный прокурор морита.
+27 r579
+ E: Huh?
+ R: а?
+28 r580#4
+ E: That's pretty crazy.\nNever expected she'd be into older men.
+ R: это довольно безумно.\nникогда не ожидал, что ей нравятся мужчины постарше.
+29 r580#6
+ E: Chief Prosecutor Morita... Well, never expected\nshe'd be into older men.
+ R: главный прокурор морита... ну, никогда не ожидал,\nчто ей нравятся мужчины постарше.
+30 r581#4
+ E: Do you remember when I first introduced you two,\nYagami-san? We were all drinking together at Tender.
+ R: помнишь, когда я впервые познакомил вас двоих,\nягами-сан? мы все вместе выпивали в тендере.
+31 r581#6
+ E: Yagami-san... Do you remember when I first\nintroduced you? We were drinking together at Tender.
+ R: ягами-сан... помнишь, когда я впервые\nвас познакомил? мы вместе выпивали в тендере.
+32 r582
+ E: Hm?
+ R: хм?
+33 r583
+ E4: That was the day Morita-san\nhad married another woman.
+ E6: That was the day Morita-san\ngot married to another woman.
+ R: это был день, когда морита-сан\nженился на другой женщине.
+34 r584#4
+ E: So, I wanted Mafuyu to meet someone better.\nThat's why I invited you.
+ R: поэтому я хотел, чтобы мафую встретила кого-то получше.\nвот почему я пригласил тебя.
+35 r584#6
+ E: So I figured... maybe Mafuyu could meet someone better.\nThat's why I invited you.
+ R: знаешь, я подумал... может, мафую встретит кого-то получше.\nпоэтому я тебя и пригласил.
+36 r585#4
+ E: Now that you mention it,\nshe did seem kinda down that night.
+ R: кстати, да...\nона и правда выглядела подавленной в тот вечер.
+37 r585#6
+ E: You know, she <font_kind=yakuza_italic>did</font_kind> seem kinda down\nthat first night.
+ R: знаешь, она и правда казалась немного грустной\nв тот первый вечер.
+38 r586#4
+ E: Does it surprise you?
+ R: тебя это удивляет?
+39 r586#6
+ E: Ha... Shocked?
+ R: ха... в шоке?
+40 r587#4
+ E: Nah, it's fine.
+ R: да нет, всё нормально.
+41 r587#6
+ E: Nah, it's fine.
+ R: да нет, всё в порядке.
+42 r588#4
+ E: Mafuyu's basically a little sister to me.\nI don't think of her like that.
+ R: мафую для меня как младшая сестра.\nя не думаю о ней так.
+43 r588#6
+ E: Mafuyu's basically a little sister to me.\nI don't think of her like that.
+ R: мафую для меня как младшая сестра.\nя не думаю о ней в таком ключе.
+44 r589
+ E: I mean, we were raised\nin a totally different—
+ R: мы росли в совершенно разных...\n
+45 r590#4
+ E: Sorry, I get it.\nYou don't have to keep going.
+ R: извини, я понял.\nне надо продолжать.
+46 r590#6
+ E: Sorry, I get it.\nYou don't have to keep going.
+ R: извини, я поняла.\nне нужно продолжать.
+47 r591#4
+ E: ...If you say so.
+ R: ...ладно.
+48 r591#6
+ E: ...If you say so.
+ R: ...хорошо.
+49 r592#4
+ E: By the way, um...\nI'm done changing.
+ R: кстати, я, это...\nпереоделась.
+50 r592#6
+ E: Um... By the way,\nI'm done changing.
+ R: кстати, я...\nпереоделась.
+51 r593
+ E: Hm?
+ R: хм?
+52 r594#4
+ E: Not sure I'm gonna be\nable to sleep tonight.
+ R: не уверена, что смогу\nсегодня уснуть.
+53 r594#6
+ E: Yeah. Not sure I'm gonna be\nable to sleep tonight.
+ R: ага. не уверена, что смогу\nсегодня уснуть.
+54 r595#4
+ E: Hehe. I'm glad I told you, then.
+ R: хе-хе. рада, что рассказала тебе.
+55 r595#6
+ E: Hehe. Well, I'm glad\nI told you, then.
+ R: хе-хе. ну, я рада,\nчто рассказала тебе.
+56 r596#4
+ E: I'm kidding.
+ R: шучу.
+57 r596#6
+ E: I was kidding.
+ R: я пошутила.
+58 r597
+ E: Seriously, though... Meeting you helped Mafuyu\nrealize the difference between love and admiration.
+ R: но если серьёзно... встреча с тобой помогла мафую\nпонять разницу между любовью и восхищением.
+59 r598#4
+ E: She thought your bad boy\nact was cute, by the way.
+ R: ей, кстати, понравился твой образ\nплохого парня.
+60 r598#6
+ E: And she thought your\nbad boy act was cute.
+ R: и, кстати, ей понравился твой образ\nплохого парня.
+61 r599
+ E: Bad boy...?
+ R: плохого парня...?
+62 r600#4
+ E: Hehe, sorry.
+ R: хе-хе, извини.
+63 r600#6
+ E: Hehe, sorry.
+ R: хе-хе, прости.
+64 r601
+ E: Anyway, I'm done changing.
+ R: в общем, я переоделась.
+65 r602#4
+ E: Actually, I think I'm falling\nfor you now, Saori-san.
+ R: вообще-то, кажется, я влюбляюсь\nв тебя, саори-сан.
+66 r602#6
+ E: Nah. I'm not chasing Mafuyu...\nI think I'm falling for you now, Saori-san.
+ R: нет. я не бегаю за мафую...\nкажется, я влюбляюсь в тебя, саори-сан.
+67 r603#4
+ E: Wait, what!?
+ R: погоди, что!?
+68 r603#6
+ E: Wait, what!?
+ R: подожди, что!?
+69 r604
+ E: Where is this coming from?
+ R: что это значит?
+70 r605#4
+ E: If this is a joke, Yagami-san,\nyou have terrible comedic timing.
+ R: если это шутка, ягами-сан,\nто у тебя ужасное чувство юмора.
+71 r605#6
+ E: If this is a joke, Yagami-san...\nIt's not funny. Not funny at all.
+ R: если это шутка, ягами-сан...\nто она совсем не смешная. вообще.
+72 r606#4
+ E: Come on, I'm just messing with you.
+ R: да ладно, я просто прикалываюсь.
+73 r606#6
+ E: Just messing with you.
+ R: просто шучу.
+74 r607#4
+ E: What an ass.
+ R: вот придурок.
+75 r607#6
+ E: Honestly...
+ R: честно...
+76 r608
+ E: Anyway, I'm done changing.
+ R: в общем, я переоделась.
+77 r609#4
+ E: Huh, not bad.
+ R: хм, неплохо.
+78 r609#6
+ E: Heyyy, not bad.
+ R: эй, неплохо.
+79 r610
+ E: You think?
+ R: думаешь?
+80 r611#4
+ E: Hold on, lemme get a picture.
+ R: погоди, дай сфоткаю.
+81 r611#6
+ E: Hold on, lemme grab a picture.
+ R: погоди, дай сфоткать.
+82 r612
+ E: Huh?
+ R: а?
+83 r613
+ E: Uploading photos without an\nindividual's permission is—
+ R: выкладывать фото без\nразрешения человека —
+84 r614#4
+ E: Sorry, Hoshino-kun asked me to do it.
+ R: извини, хошино-кун попросил меня.
+85 r614#6
+ E: No, Hoshino-kun asked me to do it.
+ R: нет, хошино-кун попросил меня сделать это.
+86 r615
+ E: Said he wants to figure out\nthe best makeup for your dress.
+ R: сказал, что хочет подобрать\nлучший макияж к твоему платью.
+87 r616#4
+ E: Huh?
+ R: а?
+88 r616#6
+ E: Ah.
+ R: а.
+89 r617#4
+ E: Annnd, speak of the devil.
+ R: о, чёрт, как раз о нём.
+90 r617#6
+ E: Whoops, speak of the devil.
+ R: опа, как раз о нём.
+91 r618#4
+ E: It's me, Hoshino!\nYou're a natural at this, Yagami-san!
+ R: это я, хошино!\nу тебя талант к этому, ягами-сан!
+92 r618#6
+ E: Hoshino here!\nYou're a genius, Yagami-san!
+ R: это хошино!\nты гений, ягами-сан!
+93 r619
+ E: Saori-san is as beautiful as ever!
+ R: саори-сан прекрасна как всегда!
+94 r620#4
+ E: Man, this is incredible!\nI should've tagged along after all!
+ R: блин, это невероятно!\nнадо было идти с вами!
+95 r620#6
+ E: Man, this is incredible!\nI should've tagged along after all!
+ R: блин, это невероятно!\nнадо было пойти с вами!
+96 r621
+ E: So? Which salon should we go to?
+ R: итак? в какой салон пойдём?
+97 r622
+ E: Oh, right. There's a place called Cherry,\nalso on Showa Street.
+ R: ах, точно. есть место под названием "черри",\nтоже на улице сёва.
+98 r623
+ E4: They do top-notch work.\nIt's not far, either.
+ E6: They do some top-notch work.\nIt's not far, either.
+ R: они делают первоклассную работу.\nи недалеко отсюда.
+99 r624#4
+ E: Got it, thanks.
+ R: понял, спасибо.
+100 r624#6
+ E: Got it. Thanks.
+ R: поняла, спасибо.
+101 r625
+ E: (Hair Salon Cherry.\nThis is the place Hoshino-kun mentioned.)
+ R: (парикмахерская "черри".\nэто то место, о котором говорил хошино-кун.)
+102 r626#4
+ E: Welcome, sir.\nWhat can we do for you today?
+ R: добро пожаловать, сэр.\nчто вам угодно?
+103 r626#6
+ E: Welcome, sir.\nWhat can we do for you today?
+ R: добро пожаловать.\nчто вам угодно?
+104 r627#4
+ E: Whoa.\nYou look better than I expected.
+ R: ого.\nвыглядишь лучше, чем я ожидал.
+105 r627#6
+ E: Whoaaa.\nYou look better than I expected.
+ R: вау.\nвыглядишь лучше, чем я ожидала.
+106 r628#4
+ E: I'd rather you didn't stare like that.
+ R: лучше бы ты так не пялился.
+107 r628#6
+ E: I'd rather you didn't stare like that.
+ R: не пялься так, пожалуйста.
+108 r629
+ E: Sorry, sorry.
+ R: извини, извини.
+109 r630#4
+ E: Anyway, let's head to the Queen Rouge.
+ R: в общем, пойдём в "королеву руж".
+110 r630#6
+ E: ...Anyway, let's head\nto the Queen Rouge.
+ R: ...в общем, пойдём\nв "королеву руж".
+111 r631#4
+ E: Yes. Come right in, sir.\nThank you for choosing us yet again.
+ R: да. проходите, сэр.\nспасибо, что снова выбрали нас.
+112 r631#6
+ E: Yes. Come right in, sir.\nThank you for choosing us yet again.
+ R: да. проходите.\nспасибо, что снова выбрали нас.
+113 r632#4
+ E: Hm? Oh, it's you.
+ R: хм? о, это ты.
+114 r632#6
+ E: Hm?\nOh, it's you.
+ R: хм?\nо, это ты.
+115 r633
+ E: Where's the girl?\nYou're gonna bring her, yeah?
+ R: где девушка?\nты же её приведёшь?
+116 r634
+ E: How soon can she start work?
+ R: как скоро она сможет начать работать?
+117 r635#4
+ E: Tonight, long as there\naren't any problems.
+ R: сегодня вечером, если не будет\nникаких проблем.
+118 r635#6
+ E: Tonight, if there are no problems.
+ R: сегодня вечером, если проблем не будет.
+119 r636#4
+ E: Girl's got potential, but we'll see whether\nor not she's got what it takes to shine.
+ R: у девушки есть потенциал, но посмотрим,\nхватит ли у неё того, что нужно, чтобы блистать.
+120 r636#6
+ E: Girl's got potential, but we'll see if she's\nreally got what it takes...
+ R: у девушки есть потенциал, но посмотрим, есть ли у неё\nто, что нужно...
+121 r637#4
+ E: Holy shit.
+ R: вот чёрт.
+122 r637#6
+ E: Whoa— Holy shit.
+ R: вау... вот чёрт.
+123 r638
+ E: This is Saori Shirosaki-san.
+ R: это саори широсаки-сан.

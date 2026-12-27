@@ -1,0 +1,169 @@
+## speech_list_judge_main_c01
+1 r1680#4 [калька; калька]
+ -1 But what? | но что?
+ E: Hamura might have an idea. He must have\nbeen working with the real murderer.
+ O: у хамуры может быть идея. должно быть,\nон работал с настоящим убийцей.
+ N: хамура может кое-что знать. должно быть,\nон работал с настоящим убийцей.
+ W: «might have an idea» → не «у хамуры может быть идея»
+ +1 What!? | что!?
+2 r1680#6 [калька; калька]
+ -1 I'm not sure, but... | я не уверен, но...
+ E: Hamura might have an idea. I think...\nhe was working with the real murderer.
+ O: у хамуры может быть идея. думаю,\nон работал с настоящим убийцей.
+ N: хамура может кое-что знать. думаю,\nон работал с настоящим убийцей.
+ W: то же, вариант #6
+ +1 What!? | что!?
+3 r1685#4 [калька; калька]
+ -1 He didn't contact you. Nobody saw him.\nHe didn't even show up on any security footage. | он не связывался с тобой. никто его не видел.\nон даже не попал ни на одну камеру наблюдения.
+ E: The way I see it, Kume never left Amour.
+ O: как я это вижу, кумэ не \n покидал "амур".
+ N: по-моему, кумэ так и не\nпокидал "амур".
+ W: «the way I see it» → не «как я это вижу»
+ +1 In other words, Hamura must have handed\nhim over to the real murderer. | другими словами, хамура, должно быть, передал\nего настоящему убийце.
+4 r1685#6 [калька; калька]
+ -1 He didn't contact you. Nobody saw him.\nHe didn't even show up on any security footage. | он не связывался с тобой. никто его не видел.\nон даже не попал ни на одну камеру наблюдения.
+ E: The way I see it, Kume never left Amour.
+ O: как я это вижу, кумэ не \n покидал "амур".
+ N: по-моему, кумэ так и не\nпокидал "амур".
+ W: «the way I see it» → не «как я это вижу»
+ +1 Hamura must have handed him over\nto the real murderer. | хамура, должно быть, передал его\nнастоящему убийце.
+5 r1687#4 [калька; калька]
+ -1 In other words, Hamura must have handed\nhim over to the real murderer. | другими словами, хамура, должно быть, передал\nего настоящему убийце.
+ E: While Hamura was at the sauna making an alibi\nfor himself, someone else was murdering Kume.
+ O: пока хамура был в сауне, создавая себе алиби,\nкто-то другой убивал кумэ.
+ N: пока хамура был в сауне, обеспечивая себе алиби,\nкто-то другой убивал кумэ.
+ W: «making an alibi» → не «создавая себе алиби»
+ +1 And gouging his eyes out. | и выкалывал ему глаза.
+6 r1687#6 [калька; калька]
+ -1 Hamura must have handed him over\nto the real murderer. | хамура, должно быть, передал его\nнастоящему убийце.
+ E: While Hamura was at the sauna making an alibi\nfor himself, someone else was murdering Kume.
+ O: пока хамура был в сауне, создавая себе алиби,\nкто-то другой убивал кумэ.
+ N: пока хамура был в сауне, обеспечивая себе алиби,\nкто-то другой убивал кумэ.
+ W: «making an alibi» → не «создавая себе алиби»
+ +1 And gouging his eyes out. | и выкалывал ему глаза.
+7 r1689#4 [калька; калька]
+ -1 And gouging his eyes out. | и выкалывал ему глаза.
+ E: It almost makes sense.
+ O: это почти имеет смысл.
+ N: звучит почти логично.
+ W: «it almost makes sense» → не «это почти имеет смысл»
+ +1 If Hamura ends up behind bars,\nI'll never be able to prove that theory. | если хамура окажется за решёткой,\nя никогда не смогу доказать эту теорию.
+8 r1689#6 [калька; калька]
+ -1 And gouging his eyes out. | и выкалывал ему глаза.
+ E: ...Makes sense.
+ O: ...имеет смысл.
+ N: ...логично.
+ W: «makes sense» → не «имеет смысл»
+ +1 If Hamura ends up behind bars,\nI'll never be able to prove that theory. | если хамура окажется за решёткой,\nя никогда не смогу доказать эту теорию.
+9 r1691#6 [смысл; смысл]
+ -1 If Hamura ends up behind bars,\nI'll never be able to prove that theory. | если хамура окажется за решёткой,\nя никогда не смогу доказать эту теорию.
+ E: So Hamura gets to walk?\nAll 'cause of your big theories?
+ O: так что, хамура разгуливает на свободе?\nи всё из-за твоих великих теорий?
+ N: значит, хамура выйдет сухим из воды?\nи всё из-за твоих великих теорий?
+ W: «gets to walk» — уйдёт от наказания (будущее), а не «разгуливает на свободе»
+ +1 Better that than threatening a girl\nto stop someone from testifying. | это лучше, чем угрожать девушке,\nчтобы помешать свидетелю дать показания.
+10 r1692#4 [калька; калька]
+ -1 So what, you wanna let Hamura walk? | и что, ты хочешь отпустить хамуру?
+ E: Better that than threaten a girl\nto stop someone from testifying.
+ O: это лучше, чем угрожать девушке,\nчтобы кто-то не давал показания.
+ N: это лучше, чем угрожать девушке,\nчтобы помешать свидетелю дать показания.
+ W: «to stop someone from testifying» → не «чтобы кто-то не давал показания»
+ +1 Besides, I thought you were\nabove shit like this. | кроме того, я думал, ты до такого\nдерьма не опускаешься.
+11 r1692#6 [калька; калька]
+ -1 So Hamura gets to walk?\nAll 'cause of your big theories? | значит, хамура выйдет сухим из воды?\nи всё из-за твоих великих теорий?
+ E: Better that than threatening a girl\nto stop someone from testifying.
+ O: это лучше, чем угрожать девушке,\nчтобы кто-то не давал показания.
+ N: это лучше, чем угрожать девушке,\nчтобы помешать свидетелю дать показания.
+ W: «to stop someone from testifying» → не «чтобы кто-то не давал показания»
+ +1 Besides, I thought you were\nabove shit like this. | кроме того, я думал, ты до такого\nдерьма не опускаешься.
+12 r1693#4 [калька; калька]
+ -1 Better that than threaten a girl\nto stop someone from testifying. | это лучше, чем угрожать девушке,\nчтобы помешать свидетелю дать показания.
+ E: Besides, I thought you were\nabove shit like this.
+ O: кроме того, я думал, ты\nвыше подобного дерьма.
+ N: кроме того, я думал, ты до такого\nдерьма не опускаешься.
+ W: «above shit like this» → не «выше подобного дерьма»
+ +1 Hmph. All right, just get outta here.\nYou got guts for a detective. | хм. ладно, просто убирайся отсюда.\nа ты смелый, для детектива-то.
+13 r1693#6 [калька; калька]
+ -1 Better that than threatening a girl\nto stop someone from testifying. | это лучше, чем угрожать девушке,\nчтобы помешать свидетелю дать показания.
+ E: Besides, I thought you were\nabove shit like this.
+ O: кроме того, я думал, ты\nвыше подобного дерьма.
+ N: кроме того, я думал, ты до такого\nдерьма не опускаешься.
+ W: «above shit like this» → не «выше подобного дерьма»
+ +1 Hmph. Fine. Get outta here.\nYou got guts for a detective. | хм. ладно. убирайся отсюда.\nа ты смелый, для детектива-то.
+14 r1694#4 [калька; калька]
+ -1 Besides, I thought you were\nabove shit like this. | кроме того, я думал, ты до такого\nдерьма не опускаешься.
+ E: Hmph. All right, just get outta here.\nYou got guts for a detective.
+ O: хм. ладно, просто убирайся отсюда.\nу тебя есть яйца для детектива.
+ N: хм. ладно, просто убирайся отсюда.\nа ты смелый, для детектива-то.
+ W: «you got guts for a detective» → не «у тебя есть яйца для детектива»
+ +1 Thanks. | спасибо.
+15 r1694#6 [калька; калька]
+ -1 Besides, I thought you were\nabove shit like this. | кроме того, я думал, ты до такого\nдерьма не опускаешься.
+ E: Hmph. Fine. Get outta here.\nYou got guts for a detective.
+ O: хм. ладно. убирайся отсюда.\nу тебя есть яйца для детектива.
+ N: хм. ладно. убирайся отсюда.\nа ты смелый, для детектива-то.
+ W: то же, вариант #6
+ +1 Thanks. | спасибо.
+16 r1696#4 [калька; калька]
+ -1 Thanks. | спасибо.
+ E: <color=ｍonologue>(The rest is up to Shintani.)</color>
+ O: <color=monologue>(остальное зависит от синтани.)</color>
+ N: <color=monologue>(дальше дело за синтани.)</color>
+ W: «the rest is up to» → не «остальное зависит от»; тег монолога как в оригинале
+ +1 Hamura-san is the one punching me in this video.\nThe same man standing here today. | на этом видео меня бьёт хамура-сан.\nтот самый человек, который стоит здесь сегодня.
+17 r1696#6 [калька; калька]
+ -1 Thanks. | спасибо.
+ E: <color=ｍonologue>(The rest is up to Shintani.)</color>
+ O: <color=monologue>(остальное зависит от синтани.)</color>
+ N: <color=monologue>(дальше дело за синтани.)</color>
+ W: «the rest is up to» → не «остальное зависит от»; тег монолога как в оригинале
+ +1 He's the one punching me in this video.\nThe same man standing there. Hamura of the Matsugane Family. | на этом видео меня бьёт он.\nтот самый человек, который стоит там. хамура из семьи мацуганэ.
+18 r1700#4 [калька; калька]
+ -1 So you retract your earlier statement? | так вы отказываетесь от своего предыдущего\nзаявления?
+ E: Yes. My apologies.
+ O: да. мои извинения.
+ N: да. прошу прощения.
+ W: «my apologies» → не «мои извинения»
+ +1 Your Honor!\nClearly this witness has no credibility! | ваша честь!\nочевидно, что этот свидетель не заслуживает доверия!
+19 r1700#6 [калька; калька]
+ -1 So you retract your earlier statement? | так вы отказываетесь от своего предыдущего\nзаявления?
+ E: Yes. My apologies.
+ O: да. мои извинения.
+ N: да. прошу прощения.
+ W: «my apologies» → не «мои извинения»
+ +1 Your Honor!\nClearly this witness has no credibility! | ваша честь!\nочевидно, что этот свидетель не заслуживает доверия!
+20 r1703#4 [калька; калька]
+ -1 How does the defense respond? | что скажет защита?
+ E: I admit, the witness was\nshaken up before.
+ O: я признаю, что свидетель был\nпотрясён раньше.
+ N: я признаю, что ранее свидетель\nбыл взволнован.
+ W: «was shaken up before» → не «был потрясён раньше»
+ +1 But I believe that's a perfectly understandable response.\nThis is his first time in court, after all. | но я считаю, что это вполне объяснимая реакция.\nв конце концов, он впервые в суде.
+21 r1703#6 [калька; калька]
+ -1 How does the defense respond? | что скажет защита?
+ E: I admit, the witness was\nshaken up before.
+ O: я признаю, что свидетель был\nпотрясён раньше.
+ N: я признаю, что ранее свидетель\nбыл взволнован.
+ W: «was shaken up before» → не «был потрясён раньше»
+ +1 However, that's a perfectly understandable response.\nThis is his first time in court, after all. | однако это вполне объяснимая реакция.\nв конце концов, он впервые в суде.
+22 r1705#4 [калька; калька]
+ -1 But I believe that's a perfectly understandable response.\nThis is his first time in court, after all. | но я считаю, что это вполне объяснимая реакция.\nв конце концов, он впервые в суде.
+ E: I have no doubts regarding\nhis credibility.
+ O: у меня нет сомнений относительно\nего надёжности.
+ N: у меня нет сомнений в том,\nчто ему можно верить.
+ W: «regarding his credibility» → не «относительно его надёжности»
+ +1 This Stardust establishment.\nIt's a host club, yes? | это заведение, "звёздная пыль".\nэто хост-клуб, верно?
+23 r1705#6 [калька; калька]
+ -1 However, that's a perfectly understandable response.\nThis is his first time in court, after all. | однако это вполне объяснимая реакция.\nв конце концов, он впервые в суде.
+ E: I have no doubts regarding\nhis credibility.
+ O: у меня нет сомнений относительно\nего надёжности.
+ N: у меня нет сомнений в том,\nчто ему можно верить.
+ W: «regarding his credibility» → не «относительно его надёжности»
+ +1 So this Stardust establishment in Kamurocho.\nIt's a host club, yes? | итак, это заведение "звёздная пыль" в камуротё.\nэто хост-клуб, верно?
+24 r1709#4 [калька; калька]
+ -1 About two years. | около двух лет.
+ E: For that short a timeframe, you seem to\nhave an awful lot of trouble with your customers.
+ O: за такой короткий промежуток времени у вас, похоже,\nвозникает ужасно много проблем с вашими клиентами.
+ N: для такого короткого срока у вас, похоже,\nслишком много проблем с клиентками.
+ W: «an awful lot of trouble with your customers» → не «ужасно много проблем с вашими клиентами»; клиентки хост-клуба — женщины
+ +1 Huh? I'm not sure what you mean. | а? я не совсем понимаю, что\nвы имеете в виду.

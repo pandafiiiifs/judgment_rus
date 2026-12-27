@@ -1,0 +1,351 @@
+## speech_list_judge_main_c05
+1 r902#4
+ E: Given the clearly violent nature of Okubo-san here,\nthat alone would be motivation enough to murder the poor old...
+ R: учитывая явно жестокий характер окубо-сана,\nодного этого было бы достаточно, чтобы убить бедного старика...
+2 r902#6
+ E: In this case, given the defendant's violent nature,\nthat would surely be motive enough for killing the... Uh..
+ R: в этом случае, учитывая жестокий характер обвиняемого,\nэтого было бы достаточно для убийства... э-э...
+3 r904#4 [кальк]
+ E: Is something wrong, ma'am?\nPlease remain seated while court is in session.
+ R: что-то не так, мэм?\nпожалуйста, оставайтесь на своих местах во время заседания суда.
+4 r904#6
+ E: Is something wrong?\nPlease be seated while court is in session.
+ R: что-то не так?\nпожалуйста, оставайтесь на своих местах во время заседания суда.
+5 r905
+ E: Hi.
+ R: привет.
+6 r907#4
+ E: Something wrong?
+ R: что-то не так?
+7 r907#6
+ E: Is something wrong?
+ R: что-то случилось?
+8 r908#4
+ E: No, it's nothing, Vice Minister.
+ R: нет, ничего, заместитель министра.
+9 r908#6
+ E: No, nothing to worry about,\nVice Minister.
+ R: нет, ничего страшного,\nгосподин заместитель министра.
+10 r909
+ E: But...
+ R: но...
+11 r910#4
+ E: I haven't seen you in about three years,\nKido-san. I see you're still the director.
+ R: я не видел вас около трех лет,\nкидо-сан. вижу, вы все еще директор.
+12 r910#6
+ E: It's been three years, Kido-san.\nI see you're still the ADDC's director.
+ R: три года прошло, кидо-сан.\nвижу, вы все еще директор addc.
+13 r911#4
+ E: You look familiar, but I can't quite place the name.\nI seem to recall you looking sharper.
+ R: вы выглядите знакомо, но я не могу вспомнить имя.\nмне кажется, вы выглядели лучше.
+14 r911#6
+ E: You do look familiar, yes.\nThough... perhaps a little worse for wear.
+ R: вы действительно выглядите знакомо.\nхотя... возможно, немного потрепанным.
+15 r912#4
+ E: I'm a detective based in Kamurocho now.
+ R: я теперь детектив в камурочо.
+16 r912#6
+ E: These days, I'm a detective\nbased in Kamurocho.
+ R: сейчас я детектив\nв камурочо.
+17 r913
+ E: The name's Yagami.
+ R: меня зовут ягами.
+18 r914
+ E: I remember now. You're the reason\nTerasawa-kun's no longer with us.
+ R: я вспомнил. вы причина,\nпо которой терасавы-куна больше нет с нами.
+19 r915#4
+ E: Remember, Shono?
+ R: помнишь, шоно?
+20 r915#6
+ E: Isn't that right, Shono?
+ R: не так ли, шоно?
+21 r916
+ E: Okubo-san was unstoppable.\nIf only my testimony had been better...
+ R: окубо-сан был неудержим.\nесли бы только мои показания были лучше...
+22 r917#4
+ E: Shono-san, right?
+ R: шоно-сан, верно?
+23 r917#6
+ E: Is that you, Shono-san?
+ R: вы шоно-сан?
+24 r918#4
+ E: Does it matter?\nWhat brings you here anyway?
+ R: какая разница?\nчто привело вас сюда?
+25 r918#6
+ E: That aside.\nWhat brings you here today?
+ R: кроме того.\nчто привело вас сюда сегодня?
+26 r919
+ E: I'm investigating a murder.
+ R: я расследую убийство.
+27 r920#4
+ E: And I'll need your cooperation with it.\nJust like old times.
+ R: и мне понадобится ваша помощь.\nкак в старые добрые времена.
+28 r920#6
+ E: One I'll need your cooperation on.\nJust like old times.
+ R: и мне нужно ваше сотрудничество.\nкак в старые добрые времена.
+29 r922#4
+ E: Yes, I see. Yes. Thank you.
+ R: да, понимаю. да. спасибо.
+30 r922#6
+ E: Yes. I see.\nI understand... Thank you.
+ R: да, понимаю.\nпонимаю... спасибо.
+31 r923
+ E: It does seem we received a phone call\nfrom this Shintani-san you speak of.
+ R: похоже, мы получили телефонный звонок\nот этого шинтани-сана, о котором вы говорите.
+32 r924
+ E: Do you know who he was calling?
+ R: вы знаете, кому он звонил?
+33 r925#4
+ E: Dr. Shono.
+ R: доктору шоно.
+34 r925#6
+ E: Shono.
+ R: шоно.
+35 r926#4
+ E: The same Shono-san you were just with?
+ R: тому же шоно-сану, с которым вы \n только что были?
+36 r926#6
+ E: Wait, the same Shono-san?
+ R: подождите, тому же шоно-сану?
+37 r927
+ E: <color=ｍonologue>(Why would Shintani call Shono?)</color>
+ R: <color=ｍonologue>(зачем шинтани звонить шоно?)</color>
+38 r928#4
+ E: Yes. However, it's unclear as to what the point\nof the call was meant to be.
+ R: да. однако неясно, в чем был\nсмысл звонка.
+39 r928#6
+ E: Yes. However, it's unclear as to what\nthe point of the call was.
+ R: да. однако неясно, в чем\nбыл смысл звонка.
+40 r929
+ E: Shono was away from his desk at the time, you see,\nand Shintani-san didn't leave a message.
+ R: видите ли, шоно в то время не было за своим столом,\nи шинтани-сан не оставил сообщения.
+41 r930#4
+ E: You have no idea what he wanted to talk about?
+ R: вы понятия не имеете, о чем \n он хотел поговорить?
+42 r930#6
+ E: So you have no idea\nwhat he wanted?
+ R: значит, вы понятия не имеете,\nчего он хотел?
+43 r931
+ E: None. Shono says he doesn't know a Shintani-san,\nand sees no reason why he would be calling.
+ R: никакого. шоно говорит, что не знает никакого шинтани-сана,\nи не видит причин, по которым он мог бы звонить.
+44 r932#4
+ E: Oh really.
+ R: в самом деле.
+45 r932#6
+ E: Then why?
+ R: тогда почему?
+46 r933
+ E: Shono and I co-authored the research paper on AD-9.\nWe're quite well-known, as it turns out.
+ R: мы с шоно были соавторами исследования по ad-9.\nмы довольно известны, как оказалось.
+47 r934#4
+ E: Sometimes complete strangers pretend to be close friends\nor relatives in order to contact us.
+ R: иногда совершенно незнакомые люди притворяются близкими друзьями\nили родственниками, чтобы связаться с нами.
+48 r934#6
+ E: Sometimes, complete strangers pretend to be\nclose friends or relatives in order to contact us.
+ R: иногда совершенно незнакомые люди притворяются\nблизкими друзьями или родственниками, чтобы связаться с нами.
+49 r935#4
+ E: Perhaps Shintani-san fell into that category?
+ R: возможно, шинтани-сан попал в эту категорию?
+50 r935#6
+ E: Perhaps Shintani-san\nfell into that category.
+ R: возможно, шинтани-сан\nпопал в эту категорию.
+51 r936#4
+ E: Have you heard of the Mole murders taking place\nin Kamurocho, Dr. Kido?
+ R: вы слышали об убийствах крота, происходящих\nв камурочо, доктор кидо?
+52 r936#6
+ E: The guy we think is behind Shintani's murder\nis a serial killer in Kamurocho called the Mole.
+ R: мы думаем, что за убийством шинтани стоит\nсерийный убийца из камурочо по прозвищу крот.
+53 r937#4
+ E: Three yakuza, each one with their eyes gouged out.\nIt's a grisly business.
+ R: три якудза, у каждого выколоты глаза.\nжуткое дело.
+54 r937#6
+ E: So far, he's killed three.\nYakuza, with eyes gouged out.
+ R: на данный момент он убил троих.\nякудза, с выколотыми глазами.
+55 r938#4
+ E: Shintani was killed in the same way.
+ R: шинтани был убит таким же образом.
+56 r938#6
+ E: Does that sound familiar at all?
+ R: вам это ничего не напоминает?
+57 r939
+ E: I've seen the news.
+ R: я видел новости.
+58 r940#4
+ E: Can you think of anything\ntying the ADDC to those murders?
+ R: вы можете придумать что-нибудь,\nчто связывает addc с этими убийствами?
+59 r940#6
+ E: Can you think of anything\ntying the ADDC to the Mole's murders?
+ R: вы можете придумать что-нибудь,\nчто связывает addc с убийствами крота?
+60 r941#4
+ E: Huh? Look, just what are you implying!?
+ R: а? послушайте, что вы подразумеваете!?
+61 r941#6
+ E: Huh? What exactly are you implying?
+ R: а? что именно вы подразумеваете?
+62 r942#4
+ E: I believe we're done here.\nThere's nothing I can help you with.
+ R: думаю, на этом все.\nя ничем не могу вам помочь.
+63 r942#6
+ E: I believe we're done here.\nThere is nothing more I can help you with.
+ R: думаю, на этом все.\nя больше ничем не могу вам помочь.
+64 r944#4
+ E: Please, stop!\nYou can't!
+ R: пожалуйста, остановитесь!\nвы не можете!
+65 r944#6
+ E: Ah... Please, stop!\nYou can't!
+ R: ах... пожалуйста, остановитесь!\nвы не можете!
+66 r945#4
+ E: Who are you?
+ R: кто ты?
+67 r945#6
+ E: Who are you?
+ R: кто вы?
+68 r946#4
+ E: Detective Kuroiwa.\nKamuro Police, Organized Crime.
+ R: детектив куроива.\nполиция камуро, отдел по борьбе с организованной преступностью.
+69 r946#6
+ E: The name's Kuroiwa.\nKamuro Police, Organized Crime.
+ R: меня зовут куроива.\nполиция камуро, отдел по борьбе с организованной преступностью.
+70 r947#4
+ E: One of your guests here has information related\nto the case I'm currently investigating.
+ R: у одного из ваших гостей есть информация, связанная\nс делом, которое я сейчас расследую.
+71 r947#6
+ E: Today, I'm here for one of your guests.\nHe's related to my current case.
+ R: сегодня я здесь за одним из ваших гостей.\nон имеет отношение к моему текущему делу.
+72 r948
+ E4: That would be you, Yagami.
+ E6: That'd be you, Yagami.
+ R: это вы, ягами.
+73 r949
+ E: Hm?
+ R: хм?
+74 r950#4
+ E: I'd like to speak to you as a material witness\nto the murder of the lawyer, Masamichi Shintani.
+ R: я хотел бы поговорить с вами как с важным свидетелем\nпо делу об убийстве адвоката масамичи шинтани.
+75 r950#6
+ E: I'd like to speak to you as a material witness\nto the murder of Masamichi Shintani.
+ R: я хотел бы поговорить с вами как с важным свидетелем\nпо делу об убийстве масамичи шинтани.
+76 r951#4
+ E: Is that so?
+ R: вот как?
+77 r951#6 [кальк]
+ E: What the hell?
+ R: что за черт?
+## speech_list_judge_main_c06
+78 r0#4
+ E: I'm Hoshino,\nan attorney at Genda Law Office.
+ R: я хошино,\nадвокат из юридической фирмы "генда".
+79 r0#6
+ E: I'm Hoshino,\nfrom the Genda Law Office.
+ R: я хошино,\nиз юридической фирмы "генда".
+80 r1#4
+ E: Officer, is this interview voluntary, or?
+ R: офицер, этот допрос добровольный или...?
+81 r1#6
+ E: Detective...\nMay I assume this interview is voluntary?
+ R: детектив...\nмогу ли я предположить, что этот допрос добровольный?
+82 r2#4
+ E: ...It is.
+ R: ...добровольный.
+83 r2#6
+ E: Yes.
+ R: да.
+84 r3#4
+ E: It's your call, Yagami-san.
+ R: это ваше решение, ягами-сан.
+85 r3#6
+ E: Yagami-san?\nWhat's your call?
+ R: ягами-сан?\nкаково ваше решение?
+86 r4#4
+ E: I think I'll pass.
+ R: я, пожалуй, откажусь.
+87 r4#6
+ E: I'll pass.
+ R: я откажусь.
+88 r5#4
+ E: Excuse me?
+ R: простите?
+89 r5#6
+ E: What?
+ R: что?
+90 r6#4
+ E: You have your answer, sir.\nYou can go now.
+ R: вы получили свой ответ, сэр.\nвы можете идти.
+91 r6#6
+ E: You have your answer, sir.\nNow please leave.
+ R: вы получили свой ответ, сэр.\nтеперь, пожалуйста, уходите.
+92 r7#4
+ E: You can make this easier if you come now.\nNext time it won't be voluntary.
+ R: вы можете облегчить себе жизнь, если пойдете сейчас.\nв следующий раз это будет не добровольно.
+93 r7#6
+ E: You're better off coming with me now, let me tell you.\nThis won't be voluntary next time.
+ R: вам лучше пойти со мной сейчас, позвольте мне сказать вам.\nв следующий раз это будет не добровольно.
+94 r8#4
+ E: Your empty threats don't\nmean much to a lawyer.
+ R: ваши пустые угрозы не\nимеют особого значения для адвоката.
+95 r8#6
+ E: Threaten all you like,\nbut Yagami-san knows the law.
+ R: угрожайте сколько угодно,\nно ягами-сан знает закон.
+96 r9#4
+ E: Can you take this elsewhere?\nI really must be—
+ R: не могли бы вы продолжить этот разговор в другом месте?\nя действительно должен...
+97 r9#6
+ E: Excuse me, can you take this somewhere else?\nI really must be—
+ R: извините, не могли бы вы продолжить этот разговор в другом месте?\nя действительно должен...
+98 r10#4
+ E: Too bad he's not a lawyer\nanymore then.
+ R: жаль, что он тогда больше не \n адвокат.
+99 r10#6
+ E: Good thing he's not a lawyer anymore.
+ R: хорошо, что он больше не адвокат.
+100 r11
+ E: Your friend's nothing now.
+ R: твой друг теперь никто.
+101 r13#4
+ E: Just come along quietly. I'll come back\nwith a warrant if I have to.
+ R: просто идите спокойно. я вернусь\nс ордером, если придется.
+102 r13#6
+ E: Just come along quietly.\nIf I have to, I'll be more than happy to get a warrant.
+ R: просто идите спокойно.\nесли придется, я с радостью получу ордер.
+103 r14
+ E: I'd like to see you try.
+ R: рад бы посмотреть, как вы попробуете.
+104 r15#4
+ E: Why do you suspect me, anyway?\nI bet you don't even have a reason.
+ R: с чего ты вообще меня подозреваешь?\nготов поспорить, у тебя даже причины нет.
+105 r15#6
+ E: Why do you suspect me?\nDo you even have a reason?
+ R: с чего ты меня подозреваешь?\nу тебя вообще есть причина?
+106 r16#4
+ E: I can come up with a few good ones.
+ R: я могу придумать несколько хороших.
+107 r16#6
+ E: I can always make one.
+ R: я всегда могу придумать.
+108 r17
+ E: Enough!\nGet the hell out of my office!
+ R: хватит!\nвон из моего кабинета!
+109 r18#4
+ E: You'll regret this, Yagami.
+ R: ты пожалеешь об этом, ягами.
+110 r18#6
+ E: You'll regret this.
+ R: ты пожалеешь об этом.
+111 r19#4
+ E: Kuroiwa-san!
+ R: куроива-сан!
+112 r19#6
+ E: Kuroiwa-san.
+ R: куроива-сан.
+113 r21#4
+ E: You too. Out!
+ R: вы тоже. вон!
+114 r21#6
+ E: That includes you two.
+ R: это касается и вас двоих.
+115 r22#4
+ E: Before we go, can we speak\nto Shono-san for a sec?
+ R: прежде чем мы уйдем, можем мы поговорить\nс шоно-саном секундочку?
+116 r22#6
+ E: One thing first. Any chance we could\nstill talk to Shono-san?
+ R: прежде всего, есть ли шанс, что мы все еще можем\nпоговорить с шоно-саном?

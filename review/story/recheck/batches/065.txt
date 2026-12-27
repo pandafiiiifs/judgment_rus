@@ -1,0 +1,148 @@
+## speech_list_judge_main_c05
+1 r760#4 [калька; калька]
+ -1 I always head to the break room\nmyself right around then, too. | я тоже всегда направляюсь в комнату отдыха\nпримерно в это время.
+ E: This break room, to be precise?
+ O: эта комната отдыха, если быть точным?
+ N: вот эта комната отдыха?
+ W: «to be precise?» → не «если быть точным?»
+ +1 That's correct. Our more mobile patients walk there\nfor breakfast instead of eating in their own rooms. | верно. наши более подвижные пациенты идут туда\nна завтрак, вместо того, чтобы есть в своих палатах.
+2 r760#6 [единообразие; единообразие]
+ -1 It's not an unusual occurrence... I always head to the floor's\nday room myself right around then, too. | в этом нет ничего необычного... я тоже всегда\nпримерно в это время иду в комнату отдыха на этаже.
+ E: The "day room" being this one?
+ O: "дневная комната" - это эта?
+ N: то есть "комната отдыха" — вот эта?
+ W: согласовано с #38
+ +1 That's correct. Our more mobile patients walk there for breakfast\ninstead of eating in their own rooms. | верно. наши более подвижные пациенты идут туда на завтрак,\nвместо того, чтобы есть в своих палатах.
+3 r763#6 [формат; имя/термин]
+ -1 Then while the nurses help the patients eat,\nI ask about how they feel and how the medicine is treating them. | затем, пока медсестры помогают пациентам есть,\nя спрашиваю, как они себя чувствуют и как действует лекарство.
+ E: And on the day of Waku-san's disappearance, Shono-san,\nyou passed by his room before going to the break room?
+ O: и в день исчезновения ваку-сана, шoно-сан,\nвы проходили мимо его палаты, прежде чем пойти в комнату отдыха?
+ N: и в день исчезновения ваку-сана, шоно-сан,\nвы проходили мимо его палаты, прежде чем пойти в комнату отдыха?
+ W: латинская «o» в «шоно»
+ +1 Yes. | да.
+4 r767#4 [калька; калька]
+ -1 Yes. | да.
+ E: Can you describe the situation\nto us as you remember it?
+ O: не могли бы вы описать ситуацию\nнам так, как вы ее помните?
+ N: не могли бы вы описать нам,\nкак всё было, насколько вы помните?
+ W: «describe the situation to us as you remember it» — порядок слов калькирован
+ +1 The door has a window, so you can see\ninto the room from the hallway. | на двери есть окно, так что из коридора\nвидно, что происходит в палате.
+5 r767#6 [калька; калька]
+ -1 Yes. | да.
+ E: Can you describe the situation to us\nas you remember it?
+ O: не могли бы вы описать ситуацию нам\nтак, как вы ее помните?
+ N: не могли бы вы описать нам,\nкак всё было, насколько вы помните?
+ W: то же, вариант #6
+ +1 There's a window on the hospital room's doors,\nso you can see inside from the hallway. | на дверях больничной палаты есть окно,\nтак что из коридора видно, что внутри.
+6 r771#4 [калька; калька]
+ -1 That's correct. | верно.
+ E: From where I was standing in the hallway,\nI could see Waku-san lying in bed.
+ O: находясь в коридоре,\nя мог видеть ваку-сана, лежащего в кровати.
+ N: из коридора мне было видно,\nчто ваку-сан лежит в кровати.
+ W: «from where I was standing» → не «находясь в коридоре, я мог видеть»
+ +1 He was asleep, with a blanket\ncovering most of his body. | он спал, укрывшись одеялом\nпочти полностью.
+7 r771#6 [калька; калька]
+ -1 It is. | именно.
+ E: From the hallway,\nI could see Waku-san in his room.
+ O: из коридора\nя мог видеть ваку-сана в его палате.
+ N: из коридора\nмне было видно ваку-сана в палате.
+ W: то же, вариант #6
+ +1 Waku-san had a blanket over himself.\nHe was asleep in his bed. | ваку-сан укрылся одеялом.\nон спал в своей кровати.
+8 r777#4 [калька; калька]
+ -1 No further questions. | вопросов больше нет.
+ E: Yagami-sensei.\nWhy did you call her to the stand?
+ O: ягами-сенсей.\nзачем вы вызвали ее на место для дачи показаний?
+ N: ягами-сенсей.\nзачем вы вызвали её в качестве свидетеля?
+ W: «call her to the stand» → не «на место для дачи показаний»
+ +1 She actually asked to testify.\nIs that a problem? | на самом деле она сама попросила дать показания.\nэто проблема?
+9 r777#6 [калька; калька]
+ -1 No further questions. | вопросов больше нет.
+ E: Yagami-sensei... What's she doing here?\nWhy did you call her to the stand?
+ O: ягами-сенсей... что она здесь делает?\nзачем вы вызвали ее на место для дачи показаний?
+ N: ягами-сенсей... что она здесь делает?\nзачем вы вызвали её в качестве свидетеля?
+ W: то же, вариант #6
+ +1 She actually asked to testify.\nIs that a problem? | на самом деле она сама попросила дать показания.\nэто проблема?
+10 r779#4 [смысл; смысл]
+ -1 She actually asked to testify.\nIs that a problem? | на самом деле она сама попросила дать показания.\nэто проблема?
+ E: Not really, no.
+ O: не совсем, нет.
+ N: нет, в общем-то нет.
+ W: «not really, no» — «нет проблемы», а «не совсем» звучит как частичное согласие
+ +1 <color=ｍonologue>(Here's my chance for a comeback!)</color> | <color=ｍonologue>(вот мой шанс вернуться в игру!)</color>
+11 r779#6 [смысл; смысл]
+ -1 She actually asked to testify.\nIs that a problem? | на самом деле она сама попросила дать показания.\nэто проблема?
+ E: No, not really.
+ O: нет, не совсем.
+ N: да нет, в общем-то.
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(Here's my chance for a comeback!)</color> | <color=ｍonologue>(вот мой шанс вернуться в игру!)</color>
+12 r781#4 [формат; имя/термин]
+ -1 <color=ｍonologue>(Here's my chance for a comeback!)</color> | <color=ｍonologue>(вот мой шанс вернуться в игру!)</color>
+ E: Terasawa-san. You were present for Shono-san's\ntestimony just now, yes?
+ O: терасава-сан. вы присутствовали при даче показаний шoно-саном\nтолько сейчас, верно?
+ N: терасава-сан. вы только что присутствовали\nпри показаниях шоно-сана, верно?
+ W: латинская «o» в «шоно»; «только сейчас» — калька
+ +1 Yes. | да.
+13 r781#6 [формат; имя/термин]
+ -1 <color=ｍonologue>(Here's my chance for a comeback!)</color> | <color=ｍonologue>(вот мой шанс вернуться в игру!)</color>
+ E: Terasawa-san. You were present for\nShono-san's testimony just now, yes?
+ O: терасава-сан. вы присутствовали при даче показаний\nшoно-саном только сейчас, верно?
+ N: терасава-сан. вы только что присутствовали\nпри показаниях шоно-сана, верно?
+ W: то же, вариант #6
+ +1 Yes. | да.
+14 r787#4 [калька; калька]
+ -1 And as a medical professional,\nI felt his actions were negligent. | а как медицинский работник\nя посчитала его действия небрежными.
+ E: Could I ask you to be\na little more specific?
+ O: могу ли я попросить вас быть\nнемного конкретнее?
+ N: не могли бы вы\nвыразиться немного конкретнее?
+ W: «could I ask you to be» → не «могу ли я попросить вас быть»
+ +1 Our witness, Shono-san, claims he saw Waku-san\nsleeping in his bed during his morning rounds. | наш свидетель, шоно-сан, утверждает, что видел ваку-сана\nспящим в своей кровати во время утреннего обхода.
+15 r787#6 [калька; калька]
+ -1 And as a medical professional,\nI felt his actions were negligent. | а как медицинский работник\nя посчитала его действия небрежными.
+ E: Could I ask you to be more specific?
+ O: могу ли я попросить вас быть \n немного конкретнее?
+ N: не могли бы вы\nвыразиться конкретнее?
+ W: то же, вариант #6
+ +1 According to Shono-san, he saw Waku-san\nsleeping under a blanket in his bed. | согласно показаниям шоно-сана, он видел ваку-сана\nспящим под одеялом в своей кровати.
+16 r788#4 [формат; имя/термин]
+ -1 Could I ask you to be\na little more specific? | не могли бы вы\nвыразиться немного конкретнее?
+ E: Our witness, Shono-san, claims he saw Waku-san\nsleeping in his bed during his morning rounds.
+ O: наш свидетель, шoно-сан, утверждает, что видел ваку-сана\nспящим в своей кровати во время утреннего обхода.
+ N: наш свидетель, шоно-сан, утверждает, что видел ваку-сана\nспящим в своей кровати во время утреннего обхода.
+ W: латинская «o» в «шоно»
+ +1 However, there's no way he could have known\nthat just by looking in from the hallway. | однако он никак не мог знать\nэтого, просто заглянув из коридора.
+17 r788#6 [формат; имя/термин]
+ -1 Could I ask you to be more specific? | не могли бы вы\nвыразиться конкретнее?
+ E: According to Shono-san, he saw Waku-san\nsleeping under a blanket in his bed.
+ O: согласно показаниям шoно-сана, он видел ваку-сана\nспящим под одеялом в своей кровати.
+ N: согласно показаниям шоно-сана, он видел ваку-сана\nспящим под одеялом в своей кровати.
+ W: то же
+ +1 However... there's no way he could have known that\njust by looking in from the hallway. | однако... он никак не мог знать этого,\nпросто заглянув из коридора.
+18 r791#6 [калька; калька]
+ -1 Can you explain why? | можете объяснить, почему?
+ E: The head of the bed is obstructed\nby the large cabinet in the room.
+ O: изголовье кровати закрыто\nбольшим шкафом в комнате.
+ N: изголовье кровати закрыто\nбольшим шкафом в палате.
+ W: больничная «room» → «палата»
+ +1 You wouldn't know if the patient was asleep\nunless you walked into the room yourself. | вы не узнаете, спит ли пациент,\nесли не зайдете в палату сами.
+19 r794#4 [формат; имя/термин]
+ -1 I have evidence supporting\nTerasawa-san's testimony. | у меня есть доказательства, подтверждающие\nпоказания терасавы-сан.
+ E: <color=ｍonologue>(Shono shouldn't have been able to see Waku.\nI have evidence to prove that.)</color>
+ O: <color=ｍonologue>(шoно не мог видеть ваку.\nу меня есть доказательства, чтобы это подтвердить.)</color>
+ N: <color=ｍonologue>(шоно не мог видеть ваку.\nу меня есть доказательства, чтобы это подтвердить.)</color>
+ W: латинская «o» в «шоно»
+ +1 Take a look at this if you would. | взгляните на это, пожалуйста.
+20 r794#6 [формат; имя/термин]
+ -1 I have supporting evidence for\nTerasawa-san's testimony. | у меня есть доказательства, подтверждающие\nпоказания терасавы-сан.
+ E: <color=ｍonologue>(Shono shouldn't have been able to see Waku.\nI have evidence to prove that.)</color>
+ O: <color=ｍonologue>(шoно не мог видеть ваку.\nу меня есть доказательства, чтобы это подтвердить.)</color>
+ N: <color=ｍonologue>(шоно не мог видеть ваку.\nу меня есть доказательства, чтобы это подтвердить.)</color>
+ W: латинская «o» в «шоно»
+ +1 Please look at this. | пожалуйста, взгляните на это.
+21 r797#4 [калька; калька]
+ -1 And this is...? | и это...?
+ E: Ah, well it's an important piece of evidence, but the truly\nvital part is what I'm going to show you next.
+ O: ах, ну, это важная улика, но по-настоящему\nважная часть - это то, что я вам сейчас покажу.
+ N: ах, ну, это важная улика, но главное —\nто, что я покажу вам сейчас.
+ W: «the truly vital part» → не «по-настоящему важная часть»; тире
+ +1 Please look at this. | пожалуйста, взгляните на это.

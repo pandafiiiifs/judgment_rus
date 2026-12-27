@@ -1,0 +1,169 @@
+## speech_list_judge_main_c06
+1 r157#4 [калька; калька]
+ -1 I need to know why Shintani called you. | мне нужно знать, зачем шинтани вам\nзвонил.
+ E: And I already told you, I don't know.\nNow please let me get back to work.
+ O: а я уже сказал вам, я не знаю.\nтеперь, пожалуйста, дайте мне вернуться к работе.
+ N: а я уже сказал вам, я не знаю.\nа теперь, пожалуйста, дайте мне работать.
+ W: «let me get back to work» → не «дайте мне вернуться к работе»
+ +1 AD-9 is a pretty revolutionary drug, huh? | ad-9 — довольно революционный препарат, да?
+2 r157#6 [калька; калька]
+ -1 What I need to know is why\nShintani called you. | мне нужно знать, зачем\nшинтани вам звонил.
+ E: I already told you, I don't know.\nNow please let me get back to work.
+ O: я уже сказал вам, я не знаю.\nтеперь, пожалуйста, дайте мне вернуться к работе.
+ N: я уже сказал вам, я не знаю.\nа теперь, пожалуйста, дайте мне работать.
+ W: то же, вариант #6
+ +1 Sounds like AD-9 is a\npretty revolutionary drug, huh? | похоже, ad-9 — довольно\nреволюционный препарат, да?
+3 r162#4 [калька; калька]
+ -1 You're sitting here knee-deep in government cash.\nShintani tries to contact you, then is found dead hours later. | вы тут по уши в государственных деньгах.\nшинтани пытается связаться с вами, а затем его находят мертвым через несколько часов.
+ E: Pretty suspicious if you ask me.
+ O: довольно подозрительно, если вы спросите меня.
+ N: по-моему, это довольно подозрительно.
+ W: «if you ask me» → не «если вы спросите меня»
+ +1 I already told you,\nI don't know who this "Shintani" even is! | я уже говорил вам,\nя даже не знаю, кто такой этот "шинтани"!
+4 r162#6 [калька; калька]
+ -1 You're sitting here knee-deep in government cash.\nShintani tries to contact you, and he's found dead. | вы тут по уши в государственных деньгах.\nшинтани пытается связаться с вами, а потом его находят мертвым.
+ E: Sounds pretty suspicious\nif you ask me.
+ O: довольно подозрительно,\nесли вы спросите меня.
+ N: по-моему, это\nдовольно подозрительно.
+ W: то же, вариант #6
+ +1 I told you, I don't know\nwho you're talking about! | я же сказал, я не знаю,\nо ком вы говорите!
+5 r164#4 [грамматика; ты/вы, род, склонение]
+ -1 I already told you,\nI don't know who this "Shintani" even is! | я уже говорил вам,\nя даже не знаю, кто такой этот "шинтани"!
+ E: If you want to talk money,\nKido-san's the one to ask.
+ O: если хотите поговорить о деньгах,\nто вам нужно к кидо-сан.
+ N: если хотите поговорить о деньгах,\nто вам нужно к кидо-сану.
+ W: «к кидо-сан» — не склонено
+ +1 Now please let me get back to work. | а теперь, пожалуйста, дайте мне\nработать.
+6 r165#4 [калька; калька]
+ -1 If you want to talk money,\nKido-san's the one to ask. | если хотите поговорить о деньгах,\nто вам нужно к кидо-сану.
+ E: Now please let me get back to work.
+ O: теперь, пожалуйста, дайте мне вернуться к \n работе.
+ N: а теперь, пожалуйста, дайте мне\nработать.
+ W: то же, что #9
+ +1 What the...\nWhat are you doing here!? | что за...\nчто вы здесь делаете!?
+7 r165#6 [калька; калька]
+ -1 The Director's the one\nwho handles our finances. | директор занимается нашими финансами.
+ E: Now please let me get back to work.
+ O: теперь, пожалуйста, дайте мне вернуться к \n работе.
+ N: а теперь, пожалуйста, дайте мне\nработать.
+ W: то же, что #9
+ +1 What the hell are you doing here!? | какого чёрта вы здесь делаете!?
+8 r177#4 [смысл; смысл]
+ -1 The Minister? Of Health? | министра? здравоохранения?
+ E: That's right. Minister Kazami\nexpects great things from AD-9.
+ O: верно. министр казама\nвозлагает большие надежды на ad-9.
+ N: верно. министр казами\nвозлагает большие надежды на ad-9.
+ W: Kazami — «казами»; «казама» — другое имя (в c04 «казами»)
+ +1 And he won't tolerate distractions\nfrom your ilk. | и он не потерпит, чтобы такие, как вы,\nмешали работе.
+9 r177#6 [смысл; смысл]
+ -1 The Minister?\nOf Health? | министра?\nздравоохранения?
+ E: That's right.\nMinister Kazami expects great things from AD-9.
+ O: верно. министр казама\nвозлагает большие надежды на ad-9.
+ N: верно. министр казами\nвозлагает большие надежды на ad-9.
+ W: Kazami — «казами»; «казама» — другое имя (в c04 «казами»)
+ +1 He won't be happy to hear\nabout your disruptions. | он не будет рад услышать\nо ваших выходках.
+10 r178#4 [калька; калька]
+ -1 That's right. Minister Kazami\nexpects great things from AD-9. | верно. министр казами\nвозлагает большие надежды на ad-9.
+ E: And he won't tolerate distractions\nfrom your ilk.
+ O: и он не потерпит отвлекающих факторов\nот таких, как вы.
+ N: и он не потерпит, чтобы такие, как вы,\nмешали работе.
+ W: «won't tolerate distractions from your ilk» → не «отвлекающих факторов от таких, как вы»
+ +1 I feel like we came up empty-handed. | мне кажется, мы ушли с пустыми\nруками.
+11 r181#4 [грамматика; ты/вы, род, склонение]
+ -1 I feel like we came up empty-handed. | мне кажется, мы ушли с пустыми\nруками.
+ E: Why would Shintani-sensei\nhave called Shono-san...?
+ O: почему шинтани-сенсей\nзвонил шоно-сан...?
+ N: зачем шинтани-сенсею\nбыло звонить шоно-сану...?
+ W: «звонил шоно-сан» — не склонено; «why would» → «зачем»
+ +1 Yagami-san? | ягами-сан?
+12 r181#6 [грамматика; ты/вы, род, склонение]
+ -1 After all that, we came up empty. | после всего этого мы ушли ни\nс чем.
+ E: Why would Shintani-sensei\nhave called Shono-san...?
+ O: почему шинтани-сенсей\nзвонил шоно-сан...?
+ N: зачем шинтани-сенсею\nбыло звонить шоно-сану...?
+ W: «звонил шоно-сан» — не склонено; «why would» → «зачем»
+ +1 Yagami-san? | ягами-сан?
+13 r184#4 [смысл; смысл]
+ -1 Yagami-san? | ягами-сан?
+ E: That wasn't the first time\nI've heard about Minister Kazami.
+ O: это не первый раз,\nкогда я слышу о министре казама.
+ N: я уже не впервые слышу\nо министре казами.
+ W: «казама» → «казами»; «это не первый раз, когда» — калька
+ +1 Huh? | да?
+14 r188#6 [грамматика; ты/вы, род, склонение]
+ -1 Who was talking to me\nabout the Ministry of Health? | кто говорил со мной\nо министерстве здравоохранения?
+ E: Was it when I was talking to Genda-sensei?
+ O: может, когда я разговаривал с генда-сенсей?
+ N: может, когда я разговаривал с гендой-сенсеем?
+ W: «с генда-сенсей» — не склонено
+ +1 I'm not the right person to ask. | тут я вам не помощник.
+15 r189#6 [калька; калька]
+ -1 Was it when I was talking to Genda-sensei? | может, когда я разговаривал с гендой-сенсеем?
+ E: I'm not the right person to ask.
+ O: я не тот, кого стоит спрашивать.
+ N: тут я вам не помощник.
+ W: «I'm not the right person to ask» → не «я не тот, кого стоит спрашивать»
+ +1 But at least during my time in the office,\nI never heard you two talking about that. | по крайней мере, пока я работал в офисе,\nя никогда не слышал, чтобы вы двое об этом говорили.
+16 r191#4 [калька; калька]
+ -1 I know for sure I've never heard the two\nof you discuss anything like that in the office. | я точно знаю, что никогда не слышал, чтобы вы двое\nобсуждали что-то подобное в офисе.
+ E: In that case...
+ O: в таком случае...
+ N: тогда...
+ W: «in that case» → не «в таком случае»
+ +1 Maybe it was Mafuyu? | может быть, это была мафую?
+17 r191#6 [калька; калька]
+ -1 But at least during my time in the office,\nI never heard you two talking about that. | по крайней мере, пока я работал в офисе,\nя никогда не слышал, чтобы вы двое об этом говорили.
+ E: In that case...
+ O: в таком случае...
+ N: тогда...
+ W: «in that case» → не «в таком случае»
+ +1 Maybe it was Mafuyu? | может быть, это была мафую?
+18 r196#4 [смысл; смысл]
+ -1 It must have been Ayabe.\nWhen we were drinking over at Tender. | должно быть, это был аябе.\nкогда мы выпивали в тендере.
+ E: I definitely remember him\nmentioning Minister Kazami.
+ O: я точно помню, как он\nупоминал министра казама.
+ N: я точно помню, как он\nупоминал министра казами.
+ W: «казама» → «казами»
+ +1 We were talking about how the Kyorei Clan\nended up in Kamurocho. | мы говорили о том, как клан кёрей\nоказался в камурочо.
+19 r196#6 [смысл; смысл]
+ -1 It must have been Ayabe.\nOver at Tender. | должно быть, это был аябе.\nв тендере.
+ E: I definitely remember him\nmentioning Minister Kazami.
+ O: я точно помню, как он\nупоминал министра казама.
+ N: я точно помню, как он\nупоминал министра казами.
+ W: «казама» → «казами»
+ +1 Specifically, we were talking about why\nthe Kyorei came from Kansai to Kamurocho. | точнее, мы говорили о том, почему\nкёрей перебрались из кансая в камурочо.
+20 r197#6 [грамматика; ты/вы, род, склонение]
+ -1 I definitely remember him\nmentioning Minister Kazami. | я точно помню, как он\nупоминал министра казами.
+ E: Specifically, we were talking about why\nthe Kyorei came from Kansai to Kamurocho.
+ O: если быть точным, мы говорили о том, почему\nкёрей перебрались из кансай в камурочо.
+ N: точнее, мы говорили о том, почему\nкёрей перебрались из кансая в камурочо.
+ W: «кансай» склоняется; «если быть точным» — калька
+ +1 Apparently, the Kyorei are being used as muscle\nfor a construction company called the Kajihira Group. | похоже, строительная компания "группа каджихира"\nиспользует кёрей как силовое прикрытие.
+21 r198#4 [калька; калька]
+ -1 We were talking about how the Kyorei Clan\nended up in Kamurocho. | мы говорили о том, как клан кёрей\nоказался в камурочо.
+ E: Apparently they're being used as muscle for a\nconstruction company called the Kajihira Group.
+ O: похоже, их используют в качестве силовой поддержки для\nстроительной компании под названием "группа каджихира".
+ N: похоже, строительная компания "группа каджихира"\nиспользует их как силовое прикрытие.
+ W: «being used as muscle for» → не «в качестве силовой поддержки для»
+ +1 A while back, Chairman Kajihira himself was going around\nlaying the political groundwork for a Tokyo revamp project. | некоторое время назад председатель каджихира сам занимался\nполитической подготовкой к проекту реконструкции токио.
+22 r198#6 [калька; калька]
+ -1 Specifically, we were talking about why\nthe Kyorei came from Kansai to Kamurocho. | точнее, мы говорили о том, почему\nкёрей перебрались из кансая в камурочо.
+ E: Apparently, the Kyorei are being used as muscle\nfor a construction company called the Kajihira Group.
+ O: похоже, кёрей используют в качестве силовой поддержки\nдля строительной компании под названием "группа каджихира".
+ N: похоже, строительная компания "группа каджихира"\nиспользует кёрей как силовое прикрытие.
+ W: то же, вариант #6
+ +1 And Chairman Kajihira himself has been laying\nthe groundwork for a Tokyo revamp for a while now. | и сам председатель каджихира уже давно\nготовит почву для реконструкции токио.
+23 r200#4 [смысл; смысл]
+ -1 A while back, Chairman Kajihira himself was going around\nlaying the political groundwork for a Tokyo revamp project. | некоторое время назад председатель каджихира сам занимался\nполитической подготовкой к проекту реконструкции токио.
+ E: And one of the people he met with...\nwas Naohisa Kazami from the Ministry of Health.
+ O: и один из людей, с которыми он встречался...\nбыл наохиса казама из министерства здравоохранения.
+ N: и среди тех, с кем он встречался...\nбыл наохиса казами из министерства здравоохранения.
+ W: «казама» → «казами»; «один из людей... был» — несогласование
+ +1 Huh... | хм...
+24 r200#6 [смысл; смысл]
+ -1 And Chairman Kajihira himself has been laying\nthe groundwork for a Tokyo revamp for a while now. | и сам председатель каджихира уже давно\nготовит почву для реконструкции токио.
+ E: And one of the people he met with...\nwas Naohisa Kazami from the Ministry of Health.
+ O: и один из людей, с которыми он встречался...\nбыл наохиса казама из министерства здравоохранения.
+ N: и среди тех, с кем он встречался...\nбыл наохиса казами из министерства здравоохранения.
+ W: «казама» → «казами»; «один из людей... был» — несогласование
+ +1 Though... you'd think he'd go to the Ministry of Land.\nHis project has nothing to do with health. | хотя... логичнее было бы обратиться в министерство земельных ресурсов.\nего проект никак не связан со здравоохранением.

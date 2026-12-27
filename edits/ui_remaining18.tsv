@@ -1,0 +1,90 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+меню и подсказки	en/gamer_stat.bin	reach_chapter:title	Furthest Chapter Played	Furthest Chapter Played	последняя достигнутая глава	ранее непереведённая игровая строка
+меню и подсказки	en/gamer_stat.bin	reach_chapter:detail	Chapter ${chapter_number}	Chapter ${chapter_number}	глава ${chapter_number}	ранее непереведённая игровая строка
+меню и подсказки	en/gamer_stat.bin	defeated_enemies:title	Enemies Defeated	Enemies Defeated	побеждено врагов	ранее непереведённая игровая строка
+меню и подсказки	en/gamer_stat.bin	complete:title	No. of KamuroGo Missions	No. of KamuroGo Missions	заданий kamurogo	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_darts_dart_kind.bin	dart_rookie:name	Beginner Darts	Beginner Darts	дротики для новичков	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_darts_dart_kind.bin	dart_intermidiate:name	Standard Darts	Standard Darts	обычные дротики	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_darts_dart_kind.bin	dart_veteran:name	Premier Darts	Premier Darts	профессиональные дротики	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_darts_dart_kind.bin	dart_paul:name	Miracle Darts	Miracle Darts	чудо-дротики	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_decorating_office_message.bin	msg_select_item:message	Select an item to place.	Select an item to place.	выберите предмет для размещения.	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_decorating_office_message.bin	msg_cancel_putting:message	Quit?	Quit?	выйти?	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_decorating_office_message.bin	msg_not_have_any_item:message	You have no items to place...	You have no items to place...	нет предметов для размещения...	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_decorating_office_message.bin	msg_cannot_putting:message	You cannot place any more items.	You cannot place any more items.	больше предметов разместить нельзя.	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_hanafuda_string_mainmenu.bin	start_game:text	Start Game	Start Game	начать игру	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_hanafuda_string_mainmenu.bin	change_setting:text	Change Settings	Change Settings	изменить настройки	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_hanafuda_string_mainmenu.bin	start_manual:text	View Rules	View Rules	правила	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_hanafuda_string_mainmenu.bin	attribute_list:text	View Hands	View Hands	посмотреть комбинации	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_hanafuda_string_mainmenu.bin	confirm_setting:text	Check Settings	Check Settings	проверить настройки	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_hanafuda_string_mainmenu.bin	close:text	Close	Close	закрыть	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	furiten:text	Sacred Discard	Sacred Discard	фуритэн	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	chonbo:text	Foul	Foul	нарушение	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	notenriichi:text	Illegal Riichi	Illegal Riichi	недопустимый риичи	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	suukaikan:text	Four Kan Draw	Four Kan Draw	ничья: четыре кана	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	suuchariichi:text	Four Riichi Draw	Four Riichi Draw	ничья: четыре риичи	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	sanchahou:text	Triple Ron	Triple Ron	тройной рон	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	suufuurenda:text	Wind Discard Draw	Wind Discard Draw	ничья: четыре ветра	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_agari.bin	kyuushukyuuhai:text	Nine Terminal Draw	Nine Terminal Draw	ничья: девять терминалов	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_command.bin	pon:text	Pon	Pon	пон	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_command.bin	chii:text	Chi	Chi	чи	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_command.bin	kan:text	Kan	Kan	кан	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_command.bin	tsumo:text	Tsumo	Tsumo	цумо	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_command.bin	ron:text	Ron	Ron	рон	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_command.bin	riichi:text	Riichi	Riichi	риичи	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_command.bin	open_riichi:text	Open Riichi	Open Riichi	открытый риичи	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mainmenu.bin	start_game:text	Start Game	Start Game	начать игру	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mainmenu.bin	start_ranking:text	Start Ranked Match	Start Ranked Match	рейтинговый матч	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mainmenu.bin	finish_mahjong:text	Quit Game	Quit Game	выйти из игры	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mainmenu.bin	change_rule:text	Change Rules	Change Rules	изменить правила	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mainmenu.bin	manual_mahjong:text	Mahjong Basics	Mahjong Basics	основы маджонга	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mainmenu.bin	look_ranking:text	View Rankings	View Rankings	посмотреть рейтинг	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	mangan:text	Mangan	Mangan	манган	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	haneman:text	Haneman	Haneman	ханэман	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	baiman:text	Baiman	Baiman	байман	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	sanbaiman:text	Sanbaiman	Sanbaiman	санбайман	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	yakuman:text	Yakuman	Yakuman	якуман	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	kouhai:text	Exhaustive Draw	Exhaustive Draw	ничья: стена исчерпана	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	suuchariichi:text	Four Riichi Draw	Four Riichi Draw	ничья: четыре риичи	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	sanchahou:text	Triple Ron	Triple Ron	тройной рон	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	suufuurenda:text	Wind Discard Draw	Wind Discard Draw	ничья: четыре ветра	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_mangan.bin	kyuushukyuuhai:text	Nine Terminal Draw	Nine Terminal Draw	ничья: девять терминалов	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_setting.bin	taisen:text	Game Style	Game Style	стиль игры	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_setting.bin	kuitan:text	Kuitan	Kuitan	куитан	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_setting.bin	ryanhansibari:text	Two Han Minimum	Two Han Minimum	минимум два хана	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_setting.bin	akadora:text	Red Dora	Red Dora	красная дора	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_yakuman.bin	yakuman:text	Yakuman	Yakuman	якуман	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_yakuman.bin	double_yakuman:text	Double Yakuman	Double Yakuman	двойной якуман	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_yakuman.bin	triple_yakuman:text	Triple Yakuman	Triple Yakuman	тройной якуман	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_yakuman.bin	yonbai_yakuman:text	4x Yakuman	4x Yakuman	якуман x4	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_yakuman.bin	gobai_yakuman:text	5x Yakuman	5x Yakuman	якуман x5	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_yakuman.bin	rokubai_yakuman:text	6x Yakuman	6x Yakuman	якуман x6	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_mahjong_string_yakuman.bin	nanabai_yakuman:text	7x Yakuman	7x Yakuman	якуман x7	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_photo_shooting_mission_message.bin	cannot_take_picture:message	You haven't fulfilled all the conditions yet.	You haven't fulfilled all the conditions yet.	вы ещё не выполнили все условия.	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_rail_shooter_telop_text.bin	OPENING000:text	It was not long before the virus completely overwhelmed Kamurocho.	It was not long before the virus completely overwhelmed Kamurocho.	вскоре вирус охватил весь камурочо.	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_rail_shooter_telop_text.bin	OPENING001:text	In order to end this disaster, the government called for an aerial saturation bombing to end the undead outbreak and exterminate the virus once and for all.	In order to end this disaster, the government called for an aerial saturation bombing to end the undead outbreak and exterminate the virus once and for all.	чтобы остановить эпидемию и уничтожить нежить, власти решили подвергнуть город массированной бомбардировке с воздуха.	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_rail_shooter_telop_text.bin	OPENING002:text	However, there are still some survivors left in Kamurocho...	However, there are still some survivors left in Kamurocho...	но в камурочо ещё остались выжившие...	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_rail_shooter_telop_text.bin	OPENING003:text	But only a few scant hours remain until the bombing commences.	But only a few scant hours remain until the bombing commences.	до начала бомбардировки остаются считаные часы.	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_rail_shooter_telop_text.bin	OPENING004:text	Will you make it out of Kamurocho alive? Or die along with it?	Will you make it out of Kamurocho alive? Or die along with it?	сумеешь выбраться из камурочо живым? или погибнешь вместе с городом?	ранее непереведённая игровая строка
+меню и подсказки	en/minigame_rail_shooter_text.bin	TEXT_COMBO_SCORE_SCALE_PREFIX:text	SCORE x 	SCORE x 	счёт x 	ранее непереведённая игровая строка
+меню и подсказки	en/play_go_message.bin	wait_min:text	Installation must complete to\nproceed beyond this point.\nTime remaining: ${hour} hour(s), ${min} minute(s)	Installation must complete to\nproceed beyond this point.\nTime remaining: ${hour} hour(s), ${min} minute(s)	чтобы пройти дальше, дождитесь завершения установки.\\nосталось: ${hour} ч ${min} мин	ранее непереведённая игровая строка
+меню и подсказки	en/play_go_message.bin	download_completed:text	Installation complete.	Installation complete.	установка завершена.	ранее непереведённая игровая строка
+меню и подсказки	en/play_go_message.bin	wait_min2:text	Installation must complete to proceed.\nTime remaining: ${hour} hour(s), ${min} minute(s)	Installation must complete to proceed.\nTime remaining: ${hour} hour(s), ${min} minute(s)	чтобы продолжить, дождитесь завершения установки.\\nосталось: ${hour} ч ${min} мин	ранее непереведённая игровая строка
+меню и подсказки	en/play_go_message.bin	wait_f2p:text	You cannot proceed beyond\nthis point in the trial version.	You cannot proceed beyond\nthis point in the trial version.	в пробной версии пройти дальше нельзя.	ранее непереведённая игровая строка
+меню и подсказки	en/play_go_message.bin	wait_f2p2:text	This content is not available\nin the trial version.	This content is not available\nin the trial version.	этот контент недоступен в пробной версии.	ранее непереведённая игровая строка
+меню и подсказки	en/play_go_message.bin	wait_trial:text	This area is available in the full game.	This area is available in the full game.	эта область доступна в полной игре.	ранее непереведённая игровая строка
+меню и подсказки	en/play_go_message.bin	wait_trial2:text	This is available in the full game.	This is available in the full game.	это доступно в полной игре.	ранее непереведённая игровая строка
+меню и подсказки	en/reward_judge_clear_achievement.bin	judge_open_ex_hard:name	Legend Difficulty	Legend Difficulty	сложность «легенда»	ранее непереведённая игровая строка
+меню и подсказки	en/reward_judge_clear_achievement.bin	judge_open_ex_hard:status	Unlocked	Unlocked	открыто	ранее непереведённая игровая строка
+меню и подсказки	en/reward_judge_clear_achievement.bin	judge_open_premium_adventure:name	Premium Adventure	Premium Adventure	премиальное приключение	ранее непереведённая игровая строка
+меню и подсказки	en/reward_judge_clear_achievement.bin	judge_open_premium_adventure:status	Unlocked	Unlocked	открыто	ранее непереведённая игровая строка
+меню и подсказки	en/reward_judge_clear_achievement.bin	judge_open_premium_new_game:name	Premium New Game Plus	Premium New Game Plus	новая игра +	ранее непереведённая игровая строка
+меню и подсказки	en/reward_judge_clear_achievement.bin	judge_open_premium_new_game:status	Unlocked	Unlocked	открыто	ранее непереведённая игровая строка
+меню и подсказки	en/reward_judge_clear_achievement.bin	judge_get_money:status	Acquired	Acquired	получено	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#1:#1	Blue Mountain	Blue Mountain	блю маунтин	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#2:#1	Jamaican	Jamaican	ямайский	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#3:#1	Mocha	Mocha	мокко	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#4:#1	Blended Coffee	Blended Coffee	кофейный купаж	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#5:#1	Kona	Kona	кона	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#6:#1	Toraja	Toraja	тораджа	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#7:#1	Guatemalan	Guatemalan	гватемальский	ранее непереведённая игровая строка
+меню и подсказки	en/talk_select_random_ls.bin	coffee_comparison:table/#8:#1	Java Robusta	Java Robusta	яванская робуста	ранее непереведённая игровая строка

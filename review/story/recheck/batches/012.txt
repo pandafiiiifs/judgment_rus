@@ -1,0 +1,169 @@
+## speech_list_judge_main_c01
+1 r899#4 [смысл; смысл]
+ -1 You're the ones who have to figure out how\nto get it. That's the deal, remember? | вы должны сами придумать, как\nеё получить. такой уговор, помните?
+ E: The deal, my ass. Pokin' a hornet's nest ain't\ngonna get us anything but stung.
+ O: сделка, чтоб её. если мы полезем в осиное гнездо,\nто нас только покусают.
+ N: уговор, чтоб его. если мы полезем в осиное гнездо,\nнас только пережалят.
+ W: осы жалят, а не «покусают»; «deal» здесь — уговор из предыдущей реплики
+ +1 He's right though. | но он прав.
+2 r899#6 [смысл; смысл]
+ -1 As for how to get it, that's up to you.\nThat's the deal, remember? | а как её получить, решать вам.\nтакой уговор, помните?
+ E: Deal, my ass.\nPokin' this bee's nest ain't gonna—
+ O: сделка, чтоб её.\nесли мы полезем в это змеиное гнездо...
+ N: уговор, чтоб его.\nесли мы разворошим этот улей...
+ W: «bee's nest» переведено как «змеиное гнездо»
+ +1 Point taken. | согласен.
+3 r916#4 [калька; калька]
+ -1 Sounds like the perfect time\nto give the drone a whirl! | похоже, самое время\nопробовать дрон!
+ E: That might be our only choice.
+ O: возможно, это наш единственный выбор.
+ N: похоже, другого выхода у нас нет.
+ W: «our only choice» → не «наш единственный выбор»
+ +1 Fingers crossed.\nAnyway, I'll see you over there. | скрестим пальцы.\nладно, увидимся там.
+4 r916#6 [калька; калька]
+ -1 Hey... Sounds like the perfect job\nfor the drone! | эй... похоже, это идеальная работа\nдля дрона!
+ E: Mm, that might be our only choice.
+ O: м-м, возможно, это наш единственный выбор.
+ N: м-м, похоже, другого выхода у нас нет.
+ W: то же, вариант #6
+ +1 Fingers crossed.\nAnyway, I'll see you at KJ Art. | скрестим пальцы.\nладно, увидимся в "кей джей арт".
+5 r917#4 [калька; калька]
+ -1 That might be our only choice. | похоже, другого выхода у нас нет.
+ E: Fingers crossed.\nAnyway, I'll see you over there.
+ O: скрестим пальцы.\nв любом случае, увидимся там.
+ N: скрестим пальцы.\nладно, увидимся там.
+ W: «anyway» → не «в любом случае»
+ +1 What's up? | как жизнь?
+6 r917#6 [калька; калька]
+ -1 Mm, that might be our only choice. | м-м, похоже, другого выхода у нас нет.
+ E: Fingers crossed.\nAnyway, I'll see you at KJ Art.
+ O: скрестим пальцы.\nв любом случае, увидимся в "кей джей арт".
+ N: скрестим пальцы.\nладно, увидимся в "кей джей арт".
+ W: то же, вариант #6
+ +1 Hello? | алло?
+7 r918#4 [калька; калька]
+ -1 Fingers crossed.\nAnyway, I'll see you over there. | скрестим пальцы.\nладно, увидимся там.
+ E: What's up?
+ O: что случилось?
+ N: как жизнь?
+ W: приветствие «what's up?» → не «что случилось?» (тот же текст и оригинал, что у speech_list_judge_main_c03:table/#166:#4)
+ +1 It's me. You at KJ art yet? | это я. ты уже в "кей\nджей арт"?
+8 r931#4 [калька; калька]
+ -1 <color=ｍonologue>(That's... an employee at the cat café.\nGotta look for Kaito.)</color> | <color=ｍonologue>(это... сотрудник кошачьего кафе. надо искать\nкайто.)</color>
+ E: <color=ｍonologue>(That's... Wait, is he giving her a shoulder massage?\nShe doesn't look too into it.)</color>
+ O: <color=ｍonologue>(это... погодите, он делает ей массаж \n плеч? она выглядит не особо довольной.)</color>
+ N: <color=ｍonologue>(это... стоп, он делает ей массаж\nплеч? она выглядит не особо довольной.)</color>
+ W: «wait» в мысленной реплике → не «погодите»
+ +1 <color=ｍonologue>(Right now I need to look for Kaito.)</color> | <color=ｍonologue>(сейчас мне нужно искать кайто.)</color>
+9 r931#6 [калька; калька]
+ -1 <color=ｍonologue>(That's... an employee at the cat café.\nGotta look for Kaito.)</color> | <color=ｍonologue>(это... сотрудник кошачьего кафе. надо искать\nкайто.)</color>
+ E: <color=ｍonologue>(That's... Wait, is he giving her a shoulder massage?\nShe doesn't look too into it.)</color>
+ O: <color=ｍonologue>(это... погодите, он делает ей массаж \n плеч? она выглядит не особо довольной.)</color>
+ N: <color=ｍonologue>(это... стоп, он делает ей массаж\nплеч? она выглядит не особо довольной.)</color>
+ W: «wait» в мысленной реплике → не «погодите»
+ +1 <color=ｍonologue>(Right now I need to look for Kaito.)</color> | <color=ｍonologue>(сейчас мне нужно искать кайто.)</color>
+10 r942#4 [калька; калька]
+ -1 Come on, let's try again.\nI'll fly it this time. | давай попробуем ещё раз. на этот\nраз я буду управлять.
+ E: When you want something done,\ndo it yourself, right?
+ O: хочешь, чтобы что-то было сделано хорошо, \n сделай это сам, верно?
+ N: хочешь сделать хорошо —\nсделай сам, верно?
+ W: поговорка «when you want something done, do it yourself» — у неё есть русский аналог
+ +1 Sure, ya ass. | конечно, засранец.
+11 r946#4 [калька; калька]
+ -1 This here is Murase. | вот этот — мурасэ.
+ E: Wonder if we can just peek through\nthe windows, see if we can find him.
+ O: интересно, можем ли мы просто заглянуть \n в окна, посмотреть, сможем ли мы его найти.
+ N: может, просто заглянем в окна\nи поищем его?
+ W: «wonder if we can» → не «интересно, можем ли мы... посмотреть, сможем ли мы»
+ +1 You forget we're looking for Murase or something?\nFly that thing back over to KJ Art. | ты забыл, что мы ищем мурасэ,\nили что? подлети обратно к kj art.
+12 r962#4 [калька; калька]
+ -1 We'll need to find another way in if we\nwant to put the squeeze on Murase. | нам нужно найти другой способ попасть внутрь,\nесли мы хотим надавить на мурасэ.
+ E: Agreed. What're you thinking?
+ O: согласен. что ты думаешь?
+ N: согласен. что предлагаешь?
+ W: «what're you thinking?» → не «что ты думаешь?»
+ +1 Well, there's a few options on the table. | ну, есть несколько вариантов.
+13 r962#6 [калька; калька]
+ -1 If we want to put the squeeze on Murase,\nwe'll need to find another way in. | если мы хотим надавить на мурасэ,\nнам нужно найти другой способ попасть внутрь.
+ E: Agreed. What're you thinking?
+ O: согласен. что ты думаешь?
+ N: согласен. что предлагаешь?
+ W: «what're you thinking?» → не «что ты думаешь?»
+ +1 Well, there's a few options on the table. | ну, есть несколько вариантов.
+14 r964#4 [калька; калька]
+ -1 Well, there's a few options on the table. | ну, есть несколько вариантов.
+ E: As for the best one...
+ O: что касается лучшего...
+ N: а лучший из них...
+ W: «as for the best one» → не «что касается лучшего»
+ +1 I could try scaling the side of the building,\nthen climbing in through an open window. | я мог бы попробовать взобраться по стене здания,\nа затем залезть через открытое окно.
+15 r964#6 [калька; калька]
+ -1 Well, there's a few options on the table. | ну, есть несколько вариантов.
+ E: As for the best one...
+ O: что касается лучшего...
+ N: а лучший из них...
+ W: «as for the best one» → не «что касается лучшего»
+ +1 I could try scaling the side of the building,\nthen climb in through an open window. | я мог бы попробовать взобраться по стене здания,\nа затем залезть через открытое окно.
+16 r969#6 [калька; калька]
+ -1 ...Guess so, yeah. | ...пожалуй, да.
+ E: That can't be all you got, right?\nYou got a plan B or something?
+ O: это не всё, что у тебя есть, верно?\nу тебя есть план б или что-то в этом роде?
+ N: это же не всё, что ты придумал?\nесть план б или что-то в этом роде?
+ W: «that can't be all you got» → не «это не всё, что у тебя есть»
+ +1 Maybe I could go undercover. | может, мне стоит поработать под прикрытием.
+17 r971#4 [калька; калька]
+ -1 Maybe I could go undercover. | может, мне стоит поработать под прикрытием.
+ E: Oh yeah? Who as?
+ O: о да? и кем же?
+ N: вот как? и кем же?
+ W: «oh yeah?» → не «о да?»
+ +1 I was thinking pizza delivery. | я думал о доставке пиццы.
+18 r971#6 [калька; калька]
+ -1 Maybe I could go undercover. | может, мне стоит поработать под прикрытием.
+ E: Oh yeah? Who as?
+ O: о да? и кем же?
+ N: вот как? и кем же?
+ W: «oh yeah?» → не «о да?»
+ +1 I was thinking pizza delivery. | я думал о доставке пиццы.
+19 r976#4 [калька; калька]
+ -1 Now you're talking my language.\nThey've got jumpsuits over at Don Quijote. | вот это уже другой разговор.\nу них есть комбинезоны в "дон кихоте".
+ E: Still, you can't show up and expect 'em\nto just let you stroll on in there.
+ O: и всё же, ты не можешь просто прийти и ожидать, что они\nпозволят тебе вот так запросто войти.
+ N: и всё же не можешь же ты просто прийти\nи ждать, что тебя вот так запросто впустят.
+ W: «you can't show up and expect» → не «ты не можешь... и ожидать»
+ +1 True, huh... | и то верно...
+20 r983#4 [калька; калька]
+ -1 I dunno, maybe we could speed things up a bit. | не знаю, может, мы могли бы\nнемного ускорить процесс.
+ E: Never thought I'd see the day\nyou came up with a plan like that.
+ O: никогда бы не подумал, что увижу день,\nкогда ты придумаешь такой план.
+ N: вот уж не думал, что ты\nспособен придумать такой план.
+ W: «never thought I'd see the day» → не «никогда бы не подумал, что увижу день»
+ +1 Who are you and where'd\nyou bury Tak's body? | кто ты такой и где ты закопал\nтело така?
+21 r984#6 [калька; калька]
+ -1 Aha... I get ya. | ага... я тебя понял.
+ E: Listen to you, all devious and shit!\nWhat did you do with the real Tak?
+ O: слушай себя, весь такой коварный и всё такое!\nчто ты сделал с настоящим таком?
+ N: ну ты и хитрюга!\nчто ты сделал с настоящим таком?
+ W: «listen to you, all devious and shit» → не «слушай себя, весь такой коварный»
+ +1 Don't know what you're\ntalking about. | не знаю, о чём ты\nговоришь.
+22 r986#6 [калька; калька]
+ -1 Don't know what you're\ntalking about. | не знаю, о чём ты\nговоришь.
+ E: Now, I'm gonna make things a little chilly\nfor these guys. Kaito-san, you keep watch, okay?
+ O: в общем, я собираюсь устроить этим парням небольшой холодок.\nкайто-сан, ты присматривай, ладно?
+ N: так, устрою-ка я этим парням небольшой холодок.\nкайто-сан, а ты стой на стрёме, ладно?
+ W: «I'm gonna» → не «я собираюсь»; «keep watch» — стоять на стрёме
+ +1 Yeah. Come on, let's do this shit! | ага. давай, погнали, мать его!
+23 r987#4 [калька; калька]
+ -1 Anyway, I'm gonna make things a little chilly\nfor these KJ guys. You keep watch, okay? | короче, я устрою этим парням из kj холодок.\nа ты стой на стрёме, ладно?
+ E: Sounds good.\nLet's do this shit!
+ O: звучит неплохо.\nдавай сделаем это дерьмо!
+ N: звучит неплохо.\nпогнали, мать его!
+ W: «let's do this shit» → не «давай сделаем это дерьмо»
+ +1 I'll force my way in.\nJust kick down the door and go. | я прорвусь силой.\nпросто вышибу дверь и зайду.
+24 r987#6 [калька; калька]
+ -1 Now, I'm gonna make things a little chilly\nfor these guys. Kaito-san, you keep watch, okay? | так, устрою-ка я этим парням небольшой холодок.\nкайто-сан, а ты стой на стрёме, ладно?
+ E: Yeah. Come on, let's do this shit!
+ O: ага. давай, сделаем это дерьмо!
+ N: ага. давай, погнали, мать его!
+ W: то же, вариант #6
+ +1 I'll force my way in.\nJust kick down the door and go. | я прорвусь силой.\nпросто вышибу дверь и зайду.

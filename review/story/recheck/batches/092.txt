@@ -1,0 +1,190 @@
+## speech_list_judge_main_c07
+1 r783#4 [калька; калька]
+ -1 Huh? Well that's not a bad idea.\nLemme see here... | а? ну, это неплохая идея.\nдайте-ка подумать...
+ E: <color=ｍonologue>(Wait, I should let Mika handle this!)</color>
+ O: <color=ｍonologue>(подожди, я должна позволить мике заняться \n этим!)</color>
+ N: <color=ｍonologue>(стоп, пусть этим займётся\nмика!)</color>
+ W: «wait, I should let Mika handle this» → не «подожди, я должна позволить мике заняться этим»
+ +1 <color=ｍonologue>(Eyes up, Mika!)</color> | <color=ｍonologue>(не зевай, мика!)</color>
+2 r783#6 [калька; калька]
+ -1 Huh? Oh, good idea.\nLemme see here... | а? о, хорошая идея.\nдайте-ка подумать...
+ E: <color=ｍonologue>(Wait, I should let Mika handle this!)</color>
+ O: <color=ｍonologue>(подожди, я должна позволить мике заняться \n этим!)</color>
+ N: <color=ｍonologue>(стоп, пусть этим займётся\nмика!)</color>
+ W: «wait, I should let Mika handle this» → не «подожди, я должна позволить мике заняться этим»
+ +1 <color=ｍonologue>(Eyes up, Mika!)</color> | <color=ｍonologue>(не зевай, мика!)</color>
+3 r785#4 [смысл; смысл]
+ -1 <color=ｍonologue>(Wait, I should let Mika handle this!)</color> | <color=ｍonologue>(стоп, пусть этим займётся\nмика!)</color>
+ E: <color=ｍonologue>(Eyes up, Mika!)</color>
+ O: <color=ｍonologue>(взбодрись, мика!)</color>
+ N: <color=ｍonologue>(не зевай, мика!)</color>
+ W: «eyes up» — «будь внимательна», а не «взбодрись»
+ +1 Um, you're running low.\nHow 'bout another drink? | хм, у вас почти пусто.\nможет, ещё что-нибудь выпьете?
+4 r785#6 [смысл; смысл]
+ -1 <color=ｍonologue>(Wait, I should let Mika handle this!)</color> | <color=ｍonologue>(стоп, пусть этим займётся\nмика!)</color>
+ E: <color=ｍonologue>(Eyes up, Mika!)</color>
+ O: <color=ｍonologue>(взбодрись, мика!)</color>
+ N: <color=ｍonologue>(не зевай, мика!)</color>
+ W: «eyes up» — «будь внимательна», а не «взбодрись»
+ +1 O-Oh! You're nearly empty here.\nHow 'bout another drink? | о-о! у вас здесь почти пусто.\nможет, ещё что-нибудь выпьете?
+5 r787#4 [калька; калька]
+ -1 <color=ｍonologue>(Eyes up, Mika!)</color> | <color=ｍonologue>(не зевай, мика!)</color>
+ E: Um, you're running low.\nHow 'bout another drink?
+ O: хм, у вас почти пусто.\nкак насчёт ещё одного напитка?
+ N: хм, у вас почти пусто.\nможет, ещё что-нибудь выпьете?
+ W: «how 'bout another drink?» → не «как насчёт ещё одного напитка?»
+ +1 <color=ｍonologue>(Phew, it worked.)</color> | <color=ｍonologue>(фух, сработало.)</color>
+6 r787#6 [калька; калька]
+ -1 <color=ｍonologue>(Eyes up, Mika!)</color> | <color=ｍonologue>(не зевай, мика!)</color>
+ E: O-Oh! You're nearly empty here.\nHow 'bout another drink?
+ O: о-о! у вас здесь почти пусто.\nкак насчёт ещё одного напитка?
+ N: о-о! у вас здесь почти пусто.\nможет, ещё что-нибудь выпьете?
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(Phew, it worked.)</color> | <color=ｍonologue>(фух, сработало.)</color>
+7 r793#4 [калька; калька]
+ -1 <color=ｍonologue>(Phew...)</color> | <color=ｍonologue>(фух...)</color>
+ E: Why don't you splurge\non something fancy?
+ O: почему бы вам не раскошелиться\nна что-нибудь особенное?
+ N: может, раскошелитесь\nна что-нибудь особенное?
+ W: «why don't you splurge» → не «почему бы вам не раскошелиться»
+ +1 Wish I could, but the wallet's\nkinda light this month... | хотел бы, но кошелёк\nв этом месяце немного пустоват...
+8 r800#4 [калька; калька]
+ -1 Yeah, me too! | да, я тоже!
+ E: C'mon! Do it for us?
+ O: ну же! сделай это для нас?
+ N: ну же! ради нас?
+ W: «do it for us?» → не «сделай это для нас?»
+ +1 Hmmm... | хммм...
+9 r800#6 [калька; калька]
+ -1 Me too, me too! | я тоже, я тоже!
+ E: C'mooon. Do it for us?
+ O: ну же-е. сделай это для нас?
+ N: ну пожа-алуйста. ради нас?
+ W: то же, вариант #6
+ +1 Hmmm... | хммм...
+10 r802#4 [калька; калька]
+ -1 Hmmm... | хммм...
+ E: All right!\nGimme your finest booze!
+ O: хорошо!\nдайте мне ваш лучший алкоголь!
+ N: ладно!\nнесите самое лучшее, что у вас есть!
+ W: «gimme your finest booze» → не «дайте мне ваш лучший алкоголь»
+ +1 Yayyy! You're the best! | ура! ты лучший!
+11 r802#6 [калька; калька]
+ -1 Hmmm... | хммм...
+ E: All right!\nGimme a bottle of your finest!
+ O: хорошо!\nдайте мне бутылку вашего лучшего!
+ N: ладно!\nбутылку самого лучшего!
+ W: то же, вариант #6
+ +1 Yayyy!\nYou're the best! | ура!\nты лучший!
+12 r806#4 [калька; калька]
+ -1 <color=ｍonologue>(I'm just acting... I'm just acting...)</color> | <color=ｍonologue>(я просто играю... я просто играю...)</color>
+ E: Hey, don't be like that.\nYou're here to have fun, aren't you?
+ O: эй, не будь таким.\nты здесь, чтобы повеселиться, не так ли?
+ N: эй, ну что ты такой.\nты ведь пришёл повеселиться?
+ W: «don't be like that... aren't you?» → не «не будь таким... не так ли?»
+ +1 Whoa! | ого!
+13 r806#6 [калька; калька]
+ -1 <color=ｍonologue>(I'm just acting... I'm just acting...)</color> | <color=ｍonologue>(я просто играю... я просто играю...)</color>
+ E: Hey, don't be like that.\nYou're here to have fun, aren't you?
+ O: эй, не будь таким.\nты здесь, чтобы повеселиться, не так ли?
+ N: эй, ну что ты такой.\nты ведь пришёл повеселиться?
+ W: «don't be like that... aren't you?» → не «не будь таким... не так ли?»
+ +1 Whoa! | ого!
+14 r814#6 [калька; калька]
+ -1 Saori-san, thank you so much!\nI've never seen numbers that high before! | саори-сан, огромное спасибо!\nя никогда не видела таких высоких цифр!
+ E: Oh no?\nBut that was all you, Mika-san.
+ O: о нет?\nно это всё ты, мика-сан.
+ N: да что ты?\nэто всё ты, мика-сан.
+ W: «oh no?» → не «о нет?»
+ +1 Hey, let's grab some drinks after work, my treat!\nI owe you big time for this! | эй, пойдём выпьем после работы, я угощаю!\nя твой должник за это!
+15 r818#4 [калька; калька]
+ -1 Actually, I know just the spot. Wanna go there?\nI can't wait to learn more about you, Mika-san! | вообще-то, я знаю отличное местечко. хочешь туда?\nмне не терпится узнать о тебе больше, мика-сан!
+ E: Totally down!\nWe just gotta hang in 'til our shift's over!
+ O: полностью за!\nнам просто нужно дождаться конца смены!
+ N: я только за!\nнам просто нужно дождаться конца смены!
+ W: «totally down!» → не «полностью за!»
+ +1 Hello, Yagami-san? | алло, ягами-сан?
+16 r834#6 [калька; калька]
+ -1 Thanks for taking her, Yagami-san. | спасибо, что проводил её, ягами-сан.
+ E: So what's the plan for tonight?
+ O: итак, какие планы на вечер?
+ N: так какие планы на вечер?
+ W: «so» → не «итак»
+ +1 We wait for Saori-san to call. | мы ждем звонка от саори-сан.
+17 r838#4 [калька; калька]
+ -1 Be careful out there. | будь осторожен.
+ E: Yeah, will do.
+ O: да, буду.
+ N: да, постараюсь.
+ W: «will do» → не «да, буду»
+ +1 (Guess I'll wander a bit.) | (пойду прогуляюсь.)
+18 r841#4 [калька; калька]
+ -1 (Still nothing from Saori-san. What next?) | (саори-сан всё ещё не звонит. что\nдальше?)
+ E: (...Stomach's grumbling.\nThe food stalls at Theater Square sound good.)
+ O: (...в животе урчит.\nзакусочные на театральной площади звучат заманчиво.)
+ N: (...в животе урчит.\nможно перекусить в ларьках на театральной площади.)
+ W: «sound good» → не «звучат заманчиво»
+ +1 There you are, know-it-all asshole! | а вот ты где, умник хренов!
+19 r841#6 [калька; калька]
+ -1 (Still nothing from Saori-san. What next?) | (саори-сан всё ещё не звонит. что\nдальше?)
+ E: (...Stomach's grumbling.\nThe food stalls at Theater Square sound good.)
+ O: (...в животе урчит.\nзакусочные на театральной площади звучат заманчиво.)
+ N: (...в животе урчит.\nможно перекусить в ларьках на театральной площади.)
+ W: «sound good» → не «звучат заманчиво»
+ +1 There you are, know-it-all asshole! | а вот ты где, умник хренов!
+20 r842#4 [калька; калька]
+ -1 (...Stomach's grumbling.\nThe food stalls at Theater Square sound good.) | (...в животе урчит.\nможно перекусить в ларьках на театральной площади.)
+ E: There you are, know-it-all asshole!
+ O: а вот ты где, всезнающая задница!
+ N: а вот ты где, умник хренов!
+ W: «know-it-all asshole» → не «всезнающая задница»
+ +1 You again? I thought you'd\nhave given up by now. | ты опять? я думал, ты уже\nсдался.
+21 r842#6 [калька; калька]
+ -1 (...Stomach's grumbling.\nThe food stalls at Theater Square sound good.) | (...в животе урчит.\nможно перекусить в ларьках на театральной площади.)
+ E: There you are, know-it-all asshole!
+ O: а вот ты где, всезнающая задница!
+ N: а вот ты где, умник хренов!
+ W: «know-it-all asshole» → не «всезнающая задница»
+ +1 You again?\nI thought you'd have given up by now. | ты опять?\nя думал, ты уже сдался.
+22 r851#6 [калька; калька]
+ -1 Kasaiii.\nI'm hungry! | касаиии.\nя голоден!
+ E: This man is Kaito Sakakiba, one of the Keihin Four!\nAnd he's gonna beat you down!
+ O: это кайто сакакиба, один из четверки кэйхин!\nи он собирается тебя размазать!
+ N: это кайто сакакиба, один из четверки кэйхин!\nи он тебя размажет!
+ W: «he's gonna beat you down» → не «он собирается тебя размазать»
+ +1 ...Really? <font_kind=yakuza_italic>Him</font_kind>? | ...серьезно? его?
+23 r852#4 [смысл; смысл]
+ -1 This man is Kaito Sakakiba,\none of the Keihin Four! | это кайто сакакиба,\nодин из четверки кэйхин!
+ E: Him? You let him in?
+ O: его? ты его впустил?
+ N: этот? и его взяли в четвёрку?
+ W: «you let him in?» — его приняли в четвёрку, а не «ты его впустил»
+ +1 Hey, Kasai. You're buyin' me food\nif I take this guy down, yeah? | эй, касаи. ты купишь мне еды,\nесли я разберусь с этим парнем, да?
+24 r863#4 [калька; калька]
+ -1 Hrgh!  | уф!
+ E: Geez, this guy's built\nlike a ton of bricks.
+ O: черт, этот парень сложен\nкак тонна кирпичей.
+ N: черт, этот парень\nздоровенный, как шкаф.
+ W: «built like a ton of bricks» → не «сложен как тонна кирпичей»
+ +1 Hahahaha! You see that!?\nThere's no gettin' through his flabby exterior! | хахахаха! видел!?\nне пробиться сквозь его жирный экстерьер!
+25 r863#6 [калька; калька]
+ -1 Ugh! | ух!
+ E: Geez, this guy's built like\na ton of bricks.
+ O: черт, этот парень сложен как\nтонна кирпичей.
+ N: черт, этот парень здоровенный,\nкак шкаф.
+ W: то же, вариант #6
+ +1 Hahahaha! Throw all the punches you want,\nthere's no gettin' through his flab! | хахахаха! можешь бить сколько угодно,\nне пробиться сквозь его жир!
+26 r876#4 [калька; калька]
+ -1 Shit! | черт!
+ E: Better luck next time, asshole!
+ O: в следующий раз повезёт, придурок!
+ N: повезёт в другой раз, придурок!
+ W: «better luck next time» → не «в следующий раз повезёт»
+ +1 Wait, that would be my line...\nC'mon man. | постой, это моя реплика...\nну же.
+27 r878#4 [калька; калька]
+ -1 Wait, that would be my line...\nC'mon man. | постой, это моя реплика...\nну же.
+ E: (At least that killed some time.)
+ O: (по крайней мере, это убило немного \n времени.)
+ N: (ну, хоть время\nубил.)
+ W: «at least that killed some time» → не «по крайней мере, это убило немного времени»
+ +1 (Shouldn't be too long now 'til Saori-san gets in touch.\nI need a nap...) | (саори-сан скоро свяжется.\nмне нужно вздремнуть...)

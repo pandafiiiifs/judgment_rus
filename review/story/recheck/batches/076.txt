@@ -1,0 +1,169 @@
+## speech_list_judge_main_c06
+1 r321#6 [калька; калька]
+ -1 I can't help it—I'm a prosecutor.\nIt's my job to doubt people. | ничего не могу поделать — я прокурор.\nмоя работа — сомневаться в людях.
+ E: So. Why does Izumida suspect me?\nDoes he have any evidence?
+ O: итак. почему изумида подозревает меня?\nу него есть какие-либо доказательства?
+ N: так. почему изумида подозревает меня?\nу него есть какие-нибудь доказательства?
+ W: то же, вариант #6
+ +1 I'm not sure. They kind of left me out of the loop.\nBut from the sounds of it, even Morita-san suspects you. | я не уверена. меня как-то не посвящают в детали.\nно, судя по всему, даже морита-сан тебя подозревает.
+2 r322#4 [калька; калька]
+ -1 So. Why's Izumida suspect me?\nDoes he even have anything to go on? | так. почему изумида подозревает меня?\nу него вообще есть хоть что-то?
+ E: I'm not sure. They're leaving me out of the loop\non purpose I think. But even Morita-san suspects you.
+ O: я не уверена. они намеренно не посвящают меня в детали,\nя думаю. но даже морита-сан тебя подозревает.
+ N: я не уверена. по-моему, меня нарочно не посвящают в детали.\nно даже морита-сан тебя подозревает.
+ W: «I think» в конце → не «..., я думаю.»
+ +1 They really don't like me, huh? | они меня действительно не любят, да?
+3 r322#6 [калька; калька]
+ -1 So. Why does Izumida suspect me?\nDoes he have any evidence? | так. почему изумида подозревает меня?\nу него есть какие-нибудь доказательства?
+ E: I'm not sure. They kind of left me out of the loop.\nBut from the sounds of it, even Morita-san suspects you.
+ O: я не уверена. они как бы не посвящают меня в детали.\nно, судя по всему, даже морита-сан тебя подозревает.
+ N: я не уверена. меня как-то не посвящают в детали.\nно, судя по всему, даже морита-сан тебя подозревает.
+ W: «they kind of left me out» → не «они как бы не посвящают»
+ +1 They really don't like me, huh? | они меня действительно не любят, да?
+4 r325#4 [грамматика; ты/вы, род, склонение]
+ -1 I don't think they can charge you with a murder\non the grounds of "not liking you", Yagami-kun. | не думаю, что они могут обвинить тебя в убийстве\nна основании "неприязни", ягами-кун.
+ E: Well, either way,\nI'm glad you didn't kill anyone.
+ O: в любом случае,\nя рад, что ты никого не убил.
+ N: так или иначе,\nя рада, что ты никого не убил.
+ W: говорит мафую — женский род; «either way» → не «в любом случае»
+ +1 But if anything comes up...\nfeel free to get in touch. | но если что-то случится...\nобращайся.
+5 r326#4 [калька; калька]
+ -1 Well, either way,\nI'm glad you didn't kill anyone. | так или иначе,\nя рада, что ты никого не убил.
+ E: But if anything comes up...\nfeel free to get in touch.
+ O: но если что-то случится...\nне стесняйся обращаться.
+ N: но если что-то случится...\nобращайся.
+ W: «feel free to get in touch» → не «не стесняйся обращаться»
+ +1 If it's within my power,\nI'll do what I can to help. | если это в моих силах,\nя сделаю все, что смогу, чтобы помочь.
+6 r326#6 [калька; калька]
+ -1 Either way,\nI'm glad you didn't do it, Yagami-kun. | так или иначе,\nя рада, что ты этого не сделал, ягами-кун.
+ E: But if anything comes up...\nfeel free to get in touch.
+ O: но если что-то случится...\nне стесняйся обращаться.
+ N: но если что-то случится...\nобращайся.
+ W: «feel free to get in touch» → не «не стесняйся обращаться»
+ +1 I would be happy to help if I can. | я буду рада помочь, если смогу.
+7 r327#6 [грамматика; ты/вы, род, склонение]
+ -1 But if anything comes up...\nfeel free to get in touch. | но если что-то случится...\nобращайся.
+ E: I would be happy to help if I can.
+ O: я буду рад помочь, если смогу.
+ N: я буду рада помочь, если смогу.
+ W: говорит мафую — женский род
+ +1 Thanks. | спасибо.
+8 r334#4 [грамматика; ты/вы, род, склонение]
+ -1 (Guess I should hear what\nMafuyu has to say.) | (наверное, стоит послушать, что\nскажет мафую.)
+ E: Did Sugiura-san end up finding anything?\nWhat's the latest?
+ O: сугиуре-сан удалось что-нибудь найти?\nкакие новости?
+ N: сугиуре-сану удалось что-нибудь найти?\nкакие новости?
+ W: «сугиуре-сан» — не склонено
+ +1 He did. | нашёл.
+9 r335#4 [калька; калька]
+ -1 Did Sugiura-san end up finding anything?\nWhat's the latest? | сугиуре-сану удалось что-нибудь найти?\nкакие новости?
+ E: He did.
+ O: да.
+ N: нашёл.
+ W: «he did.» → не «да.»
+ +1 Apparently Kajihira was trying to get\nKazami to close down the ADDC. | похоже, каджихира пытался заставить\nказами закрыть addc.
+10 r335#6 [калька; калька]
+ -1 What about Sugiura-san? Any word?\nDid he find anything? | что насчет сугиуры-сана? есть новости?\nон что-нибудь нашел?
+ E: He did.
+ O: да.
+ N: нашёл.
+ W: «he did.» → не «да.»
+ +1 Apparently Kajihira tried to get Kazami\nto close the ADDC. | похоже, каджихира пытался заставить казами\nзакрыть addc.
+11 r336#4 [смысл; смысл, имя/термин]
+ -1 He did. | нашёл.
+ E: Apparently Kajihira was trying to get\nKazami to close down the ADDC.
+ O: похоже, каджихира пытался заставить\nкадзами закрыть цлб.
+ N: похоже, каджихира пытался заставить\nказами закрыть addc.
+ W: «кадзами» → «казами»; «цлб» → «addc», как в словаре
+ +1 Wait, what!? | подожди, что!?
+12 r336#6 [смысл; смысл, имя/термин]
+ -1 He did. | нашёл.
+ E: Apparently Kajihira tried to get Kazami\nto close the ADDC.
+ O: похоже, каджихира пытался заставить кадзами\nзакрыть цлб.
+ N: похоже, каджихира пытался заставить казами\nзакрыть addc.
+ W: то же, вариант #6
+ +1 Hm...? What!? | хм...? что!?
+13 r340#4 [единообразие; единообразие, имя/термин]
+ -1 But then the AD-9 research came out and threw a wrench\ninto things. Kajihira lost a lot of money. | но потом вышло исследование ad-9 и все испортило.\nкаджихира потерял много денег.
+ E: Wait a second... That means he's connected\ndirectly to the ADDC!
+ O: подожди секунду... это значит, что он напрямую связан\nс цлб!
+ N: погоди-ка... это значит, что он напрямую связан\nс addc!
+ W: «цлб» → «addc», как в словаре; «подожди секунду» — калька
+ +1 According to Hattori's article, at least. | судя по статье хаттори, по крайней\nмере.
+14 r340#6 [единообразие; единообразие, имя/термин]
+ -1 But the AD-9 research coming out threw a wrench\nin things. Kajihira lost a lot of money. | но появление исследования ad-9 все испортило.\nкаджихира потерял много денег.
+ E: Wait... Then Kajihira and the ADDC—\nThey've been connected this whole time!?
+ O: подожди... значит, каджихира и цлб —\nони все это время были связаны!?
+ N: подожди... значит, каджихира и addc —\nони все это время были связаны!?
+ W: «цлб» → «addc», как в словаре
+ +1 According to Hattori's article, at least. | судя по статье хаттори, по крайней\nмере.
+15 r344#4 [калька; калька]
+ -1 That's why I stopped by.\nI wanted to ask him about it in person. | вот почему я зашел.\nя хотел спросить его об этом лично.
+ E: So he hangs around when you don't want him,\nand then when you need him he's nowhere in sight...
+ O: то есть он болтается рядом, когда он не нужен,\nа когда он нужен, его нигде нет...
+ N: то есть когда он не нужен — крутится рядом,\nа когда нужен — его нигде нет...
+ W: «he hangs around when you don't want him» → не «он болтается рядом, когда он не нужен»
+ +1 Guy's the worst, seriously. | серьёзно, хуже типа не найти.
+16 r344#6 [смысл; смысл]
+ -1 That's why I stopped by.\nI wanted to ask him about it in person. | вот почему я зашел.\nя хотел спросить его об этом лично.
+ E: I see! Guess he's only ever around\nwhen you don't want him to be.
+ O: понятно! похоже, он появляется только тогда,\nкогда его не ждешь.
+ N: понятно! похоже, он появляется только тогда,\nкогда он не нужен.
+ W: «when you don't want him to be» — когда не нужен, а не «когда его не ждешь»
+ +1 Seriously, that guy's the worst. | серьёзно, хуже этого типа не найти.
+17 r345#4 [калька; калька]
+ -1 So he hangs around when you don't want him,\nand then when you need him he's nowhere in sight... | то есть когда он не нужен — крутится рядом,\nа когда нужен — его нигде нет...
+ E: Guy's the worst, seriously.
+ O: он худший, серьезно.
+ N: серьёзно, хуже типа не найти.
+ W: «guy's the worst» → не «он худший»
+ +1 Hello? | алло?
+18 r345#6 [калька; калька]
+ -1 I see! Guess he's only ever around\nwhen you don't want him to be. | понятно! похоже, он появляется только тогда,\nкогда он не нужен.
+ E: Seriously, that guy's the worst.
+ O: серьезно, этот парень худший.
+ N: серьёзно, хуже этого типа не найти.
+ W: то же, вариант #6
+ +1 Hello? | алло?
+19 r349#4 [калька; калька]
+ -1 Uh, did a woman just leave that\noffice you hang around in? | э, женщина только что вышла из\nофиса, где ты обычно бываешь?
+ E: Hm? Oh, you must mean Mafuyu.
+ O: хм? о, ты, должно быть, имеешь \n в виду мафую.
+ N: хм? а, это, наверное,\nмафую.
+ W: «you must mean» → не «ты, должно быть, имеешь в виду»
+ +1 Oh, I didn't know her name.\nShe's pretty though. | о, я не знал ее имени.\nно она красивая.
+20 r349#6 [калька; калька]
+ -1 Hey, did a woman just leave\nthe Genda office? | слушай, женщина только что вышла из\nофиса генды?
+ E: Hm?\nOh, you must mean Mafuyu.
+ O: хм?\nо, ты, должно быть, имеешь в виду мафую.
+ N: хм?\nа, это, наверное, мафую.
+ W: то же, вариант #6
+ +1 Not sure what her name is.\nGirl's pretty, though. | не знаю, как ее зовут.\nно девушка красивая.
+21 r356#4 [калька; калька]
+ -1 What should I do?\nWe should do something, right? | что мне делать?\nмы должны что-то сделать, верно?
+ E: I'll be right there.\nWhere are you?
+ O: я буду там.\nгде ты?
+ N: я сейчас буду.\nгде ты?
+ W: «I'll be right there» → не «я буду там»
+ +1 Head straight to Theater Square\nonce you're down. | иди прямо на театральную площадь,\nкак выйдешь.
+22 r356#6 [калька; калька]
+ -1 What should I do?\nWe have to do <font_kind=yakuza_italic>something</font_kind>, right? | что мне делать?\nмы должны что-то сделать, верно?
+ E: I'll be right there.\nWhere are you?
+ O: я буду там.\nгде ты?
+ N: я сейчас буду.\nгде ты?
+ W: «I'll be right there» → не «я буду там»
+ +1 Head to Theater Avenue once you\nstep out of the office. | иди на театральную улицу, как только\nвыйдешь из офиса.
+23 r362#4 [калька; калька]
+ -1 Fine for now... but maybe not much longer.\nThose yakuza are getting closer by the minute. | пока все хорошо... но, возможно, ненадолго.\nэти якудза приближаются с каждой минутой.
+ E: You've gotta hurry, Yagami-san.\nShe's just about to cross Theater Square.
+ O: ты должен поторопиться, ягами-сан.\nона вот-вот пересечет театральную площадь.
+ N: поторопись, ягами-сан.\nона вот-вот пересечет театральную площадь.
+ W: «you've gotta hurry» → не «ты должен поторопиться»
+ +1 Are you there, Yagami-san?\nMafuyu just went left down Theater Avenue. | ты там, ягами-сан?\nмафую только что свернула налево на театральную улицу.
+24 r362#6 [калька; калька]
+ -1 Fine for now... but maybe not much longer.\nThey're getting closer to Mafuyu-san by the minute. | пока все хорошо... но, возможно, ненадолго.\nони приближаются к мафую-сан с каждой минутой.
+ E: You've gotta hurry, Yagami-san.\nShe's just about to cross Theater Square.
+ O: ты должен поторопиться, ягами-сан.\nона вот-вот пересечет театральную площадь.
+ N: поторопись, ягами-сан.\nона вот-вот пересечет театральную площадь.
+ W: «you've gotta hurry» → не «ты должен поторопиться»
+ +1 Are you there, Yagami-san?\nMafuyu just hung a left down Theater Avenue. | ты там, ягами-сан?\nмафую только что свернула налево на театральную улицу.

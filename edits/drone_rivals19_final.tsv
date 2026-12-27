@@ -1,0 +1,51 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+гонки дронов	en/drone_enemy_division1.bin	enemy01:text	Jack B. Nimble	Jack B. Nimble	ловкий джек	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy02:text	Sauna Goten CEO	Sauna Goten CEO	директор сауны готэн	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy03:text	Tamotti	Tamotti	тамотти	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy04:text	Kamuro Pioneer	Kamuro Pioneer	пионер камуро	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy05:text	King Koji	King Koji	король кодзи	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy06:text	Ryosuke Iwama	Ryosuke Iwama	рёсукэ ивама	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy07:text	Mushroom Freak	Mushroom Freak	грибной фанат	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy08:text	Thunder Tiger	Thunder Tiger	грозовой тигр	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	enemy09:text	TSUBASA	TSUBASA	цубаса	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division1.bin	player:text	Takayuki Yagami	Takayuki Yagami	такаюки ягами	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy01:text	Jack B. Quick	Jack B. Quick	быстрый джек	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy02:text	Melon Soda	Melon Soda	дынная газировка	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy03:text	One-stringed Kubo	One-stringed Kubo	кубо с одной струной	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy04:text	The Lovely Kanae	The Lovely Kanae	очаровательная канаэ	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy05:text	KAKERU	KAKERU	какэру	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy06:text	Anon	Anon	аноним	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy07:text	Yao	Yao	яо	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy08:text	Sauna Fauna	Sauna Fauna	сауна фауна	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	enemy09:text	Macaulay	Macaulay	маколей	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division2.bin	player:text	Takayuki Yagami	Takayuki Yagami	такаюки ягами	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy01:text	Drunken Dad	Drunken Dad	пьяный папаша	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy02:text	Taro Tanaka	Taro Tanaka	таро танака	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy03:text	Captain Asia	Captain Asia	капитан азия	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy04:text	HIBARI	HIBARI	хибари	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy05:text	Supersonic Masa	Supersonic Masa	сверхзвуковой маса	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy06:text	Stingy Ginji	Stingy Ginji	скупой гиндзи	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy07:text	Jack B. Swift	Jack B. Swift	стремительный джек	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy08:text	Ricardo	Ricardo	рикардо	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	enemy09:text	Koi Groom	Koi Groom	жених кой	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division3.bin	player:text	Takayuki Yagami	Takayuki Yagami	такаюки ягами	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy01:text	Meatman	Meatman	мясник	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy02:text	Akaushimaru Fan	Akaushimaru Fan	фанат акаусимару	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy03:text	Jack B. Lithe	Jack B. Lithe	гибкий джек	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy04:text	Hamilton	Hamilton	гамильтон	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy05:text	Shoeshine Joe	Shoeshine Joe	чистильщик обуви джо	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy06:text	The North Wind	The North Wind	северный ветер	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy07:text	Kenta Yamaguchi	Kenta Yamaguchi	кэнта ямагути	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy08:text	Tomoki	Tomoki	томоки	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	enemy09:text	Aloha Mola	Aloha Mola	алоха мола	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division4.bin	player:text	Takayuki Yagami	Takayuki Yagami	такаюки ягами	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy01:text	Kirara Kisaragi	Kirara Kisaragi	кирара кисараги	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy02:text	Apple Pie Rep	Apple Pie Rep	агент эппл пай	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy03:text	Popcorn Frog	Popcorn Frog	попкорновая лягушка	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy04:text	Little Boy Tetsu	Little Boy Tetsu	малыш тэцу	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy05:text	Taishi Kawaguchi	Taishi Kawaguchi	тайси кавагути	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy06:text	Fernando	Fernando	фернандо	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy07:text	JIN	JIN	дзин	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy08:text	Anonymous	Anonymous	аноним	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	enemy09:text	Jack B. Gone	Jack B. Gone	исчезнувший джек	имя соперника на экране гонки
+гонки дронов	en/drone_enemy_division5.bin	player:text	Takayuki Yagami	Takayuki Yagami	такаюки ягами	имя соперника на экране гонки

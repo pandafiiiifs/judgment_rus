@@ -1,0 +1,315 @@
+## speech_list_judge_main_c01
+1 r428
+ E: <color=ｍonologue>(If I can prove that Hamura was here on the night\nof the crime, then that will solve everything.)</color>
+ R: <color=ｍonologue>(если я смогу доказать, что хамура был здесь в ночь \n преступления, то это всё решит.)</color>
+2 r429
+ E: <color=ｍonologue>(But there supposedly wasn't any promising evidence\nto point to an alibi.)</color>
+ R: <color=ｍonologue>(но, предположительно, не было никаких многообещающих улик, \n указывающих на алиби.)</color>
+3 r430#4
+ E: You guys don't have a security camera?\nSomething we could check, see who was here.
+ R: у вас нет камеры наблюдения? \n что-нибудь, что мы могли бы проверить, посмотреть, кто здесь был.
+4 r430#6
+ E: You guys don't have a security camera?\nSomething we could check?
+ R: у вас нет камеры наблюдения? \n что-нибудь, что мы могли бы проверить?
+5 r431#4
+ E: We do, but it deletes all its footage\nevery three days. Privacy and all.
+ R: есть, но она удаляет все свои записи \n каждые три дня. конфиденциальность и всё такое.
+6 r431#6
+ E: We do, but it automatically deletes all its footage\nevery three days, for privacy.
+ R: есть, но она автоматически удаляет все свои записи \n каждые три дня, для конфиденциальности.
+7 r432#4
+ E: It was already long gone\nby the time the cops came 'round.
+ R: они уже давно исчезли, \n когда пришли копы.
+8 r432#6
+ E: It was already long gone when\nthe cops came 'round.
+ R: они уже давно исчезли, когда \n пришли копы.
+9 r433#4
+ E: Got it, thanks.\nSorry to bother you.
+ R: понял, спасибо. \n извините, что побеспокоил.
+10 r433#6
+ E: That's a shame... Well, thanks.\nSorry to bother you.
+ R: жаль... ну, спасибо. \n извините, что побеспокоил.
+11 r434#4
+ E: (Maybe I should try asking\nsome other people around here.)
+ R: (может быть, мне стоит попробовать спросить \n других людей здесь.)
+12 r434#6
+ E: (Maybe I should try asking\nsome other people around here.)
+ R: (может, стоит поспрашивать\nдругих людей в округе?)
+13 r435
+ E: (So much for that. Guess I should\nhead home for tonight.) 
+ R: (ничего не вышло. похоже, на сегодня\nпора домой.)
+14 r436
+ E: Excuse me.
+ R: извините.
+15 r437#4
+ E: I'm looking for info on a yakuza who stopped by\nSauna Goten on the night of December 3rd.
+ R: я ищу информацию о якудза, который заходил\nв "сауну готэн" ночью 3 декабря.
+16 r437#6
+ E: On the night of December 3rd, I heard a yakuza\nstopped by Sauna Goten.
+ R: ночью 3 декабря я слышал, что якудза\nзаходил в "сауну готэн".
+17 r438
+ E: Did you see anything?
+ R: вы что-нибудь видели?
+18 r439#4
+ E: This is the guy.\nName's Hamura.
+ R: вот этот парень.\nего зовут хамура.
+19 r439#6
+ E: Here. The guy's named Hamura.
+ R: вот. этого парня зовут хамура.
+20 r440
+ E: Can't say I know him.\nThere's tons of yakuza around here.
+ R: не припоминаю.\nтут полно якудза.
+21 r441#4
+ E: Though now that you mention it... I remember something\nabout a host getting smacked in the face that night.
+ R: хотя, раз уж вы об этом заговорили... я помню, что в ту ночь\nхоста ударили по лицу.
+22 r441#6
+ E: Though... A yakuza around here on the 3rd, huh?\nI did hear a host got smacked down that night.
+ R: хотя... якудза в этом районе 3-го числа, да?\nя слышал, что в ту ночь хоста ударили.
+23 r442
+ E: By a yakuza?
+ R: якудза?
+24 r443
+ E: Yup. Don't think he got hurt too bad, though.\nPretty sure it happened right around midnight.
+ R: ага. но вроде не сильно.\nнаверняка это случилось около полуночи.
+25 r444#4
+ E: All this on the night of the incident...
+ R: и всё это в ночь происшествия...
+26 r444#6
+ E: So that night, there was an assault\non a host...?
+ R: значит, в ту ночь было нападение\nна хоста?..
+27 r445
+ E4: But when I went to check things out, the yakuza was\nlong gone. Host was just standing there shouting.
+ E6: But when I went to check things out, the yakuza\nwas long gone. Host was just standing there shouting.
+ R: но когда я пошёл проверить, что случилось, якудза\nуже давно не было. хост просто стоял там и кричал.
+28 r446#4
+ E: That help at all?
+ R: это как-то поможет?
+29 r446#6
+ E: So? That help? It's all I've got.
+ R: ну? это поможет? это всё, что \n у меня есть.
+30 r447#4
+ E: Hm. Uh, any idea who the host was?
+ R: хм. э-э, не знаете, кто был \n этот хост?
+31 r447#6
+ E: Hm. Any idea who the host was?
+ R: хм. не знаете, кто был этот \n хост?
+32 r448#4
+ E: Nah. I mean, they all kind of have\nthat pretty boy look.
+ R: не-а. ну, у них у всех типаж\nсмазливых мальчиков.
+33 r448#6
+ E: No idea. I mean, all those hosts have that\nsame kind of pretty boy look.
+ R: понятия не имею. ну, у всех этих хостов\nодинаковый типаж смазливых мальчиков.
+34 r449#4
+ E: Doubt I'd be able to recognize him\nif he was standing right in front of me.
+ R: вряд ли я смог бы его узнать,\nдаже если бы он стоял прямо передо мной.
+35 r449#6
+ E: Wouldn't know him even if he was\nstanding in front of me.
+ R: не узнал бы его, даже если бы он\nстоял передо мной.
+36 r450
+ E: Does anyone else know about this?
+ R: кто-нибудь ещё знает об этом?
+37 r451
+ E: I dunno.
+ R: не знаю.
+38 r452
+ E: <color=ｍonologue>(Guess this isn't much of a lead, then.)</color>
+ R: <color=ｍonologue>(похоже, это не особо поможет.)</color>
+39 r453#4
+ E: Thanks for your help.
+ R: спасибо за помощь.
+40 r453#6
+ E: Thanks. I appreciate it.
+ R: спасибо. ценю.
+41 r454#4
+ E: You again?\nI already told you what I know.
+ R: ты опять?\nя уже рассказал тебе всё, что знаю.
+42 r454#6
+ E: What, you again?\nI already told you what I know.
+ R: что, ты опять?\nя уже рассказал тебе всё, что знаю.
+43 r455#4
+ E: Some host got hit by a yakuza night of the 3rd. You wanna\nknow more, you're gonna have to find someone else.
+ R: какой-то хост получил от якудза в ночь на 3-е число. хочешь\nузнать больше, придётся найти кого-то другого.
+44 r455#6
+ E: Some host got hit by a yakuza night of the 3rd.\nBut that's all I've got.
+ R: какой-то хост получил от якудза в ночь на 3-е число.\nно это всё, что у меня есть.
+45 r456#4
+ E: Hey, you have a sec? I'm looking for info on a yakuza\nwho went to Sauna Goten on the night of December 3rd.
+ R: эй, у тебя есть минутка? я ищу информацию о якудза,\nкоторый ходил в "сауну готэн" ночью 3 декабря.
+46 r456#6
+ E: Hey, you have a sec? I'm looking for info on a yakuza.\nHe went to Sauna Goten on the night of December 3rd.
+ R: эй, у тебя есть минутка? я ищу информацию о якудза.\nон ходил в "сауну готэн" ночью 3 декабря.
+47 r457#4
+ E: Pfff, you seriously expect me to remember\nsomething from that long ago?
+ R: пффф, ты серьёзно думаешь, что я помню\nчто-то из того, что было так давно?
+48 r457#6
+ E: What, you kidding? How should I remember something\nfrom that long ago?
+ R: что, прикалываешься? откуда мне помнить что-то\nиз того, что было так давно?
+49 r458#4
+ E: I'm trying to work here!\nGet lost!
+ R: я тут работаю!\nсвали!
+50 r458#6
+ E: I'm trying to work here! Get lost!
+ R: я тут работаю! свали!
+51 r459
+ E: Hey, you're out here\npretty often, right?
+ R: эй, ты же тут\nдовольно часто бываешь, верно?
+52 r460#4
+ E: Did you see a yakuza head into\nSauna Goten the night of December 3rd?
+ R: ты видел, как якудза заходил в\n"сауну готэн" ночью 3 декабря?
+53 r460#6
+ E: On the night of December 3rd, did you see a yakuza\nhead into Sauna Goten?
+ R: ночью 3 декабря ты видела, как якудза\nзаходил в "сауну готэн"?
+54 r461#4
+ E: Um, why would I know that?\nYou're crazy, mister.
+ R: эм, почему я должен это знать?\nты псих, дядя.
+55 r461#6
+ E: Hmmm, well... I dunno! Hahah!\nYou're funny, Mister.
+ R: хммм, ну... не знаю! ха-ха-ха!\nты забавный, дядя.
+56 r462
+ E: Nobody pays attention to me,\nso I'm not gonna pay attention to them.
+ R: никто не обращает на меня внимания,\nтак что я тоже не буду обращать на них внимания.
+57 r463#4
+ E: You're back?\nSorry, I don't have much more to say.
+ R: ты вернулся?\nизвини, мне больше нечего сказать.
+58 r463#6
+ E: You're back? Sorry, don't have\nmuch more to say.
+ R: ты вернулся? извини, мне больше\nнечего сказать.
+59 r464
+ E: I mean, look at me. When you get this old,\nyou're gonna have trouble remembering faces, too.
+ R: посмотри на меня. когда ты станешь таким же старым,\nу тебя тоже будут проблемы с запоминанием лиц.
+60 r465
+ E: Yo.
+ R: йо.
+61 r466#4
+ E: You're still here?\nI thought you'd have left hours ago.
+ R: ты все еще здесь?\nя думал, ты ушел несколько часов назад.
+62 r466#6
+ E: Whoa, Kaito-san?\nI thought you'd left hours ago.
+ R: ого, кайто-сан?\nя думал, ты ушел несколько часов назад.
+63 r467#4
+ E: I was gonna, but I realized all I'd do at home\nis pass out. Did go for a drink, though.
+ R: я собирался, но понял, что дома я просто\nотключусь. хотя я все же сходил выпить.
+64 r467#6
+ E: Figured if I went home, I'd just crash.\nDid go out for a drink, though.
+ R: я подумал, что если пойду домой, то просто отключусь.\nхотя я все же сходил выпить.
+65 r468#4 [кальк]
+ E: And now you're having another?\nYou know that bottle's mine?
+ R: и теперь ты пьешь еще?\nты знаешь, что это моя бутылка?
+66 r468#6
+ E: And you're still drinking back here?\nWith my booze?
+ R: и ты все еще пьешь здесь?\nмой алкоголь?
+67 r469#4
+ E: Heh. Well?\nGenda-sensei give you any work?
+ R: хех. ну?\nгенда-сенсей дал тебе какую-нибудь работу?
+68 r469#6
+ E: Heh heh... Well? Pick up any jobs?
+ R: хех-хех... ну? подвернулось какое-нибудь дельце?
+69 r470#4
+ E: Yep, probably thanks to the dorayaki.
+ R: да, наверное, благодаря дораяки.
+70 r470#6
+ E: I guess the dorayaki really did help.
+ R: похоже, дораяки действительно помогли.
+71 r471#4
+ E: He wants me to scrounge up some\nevidence. For a murder trial.
+ R: он хочет, чтобы я раздобыл кое-какие\nулики. для суда по делу об убийстве.
+72 r471#6
+ E: They've got me gathering evidence.\nFor a murder trial.
+ R: они поручили мне собрать улики.\nдля суда по делу об убийстве.
+73 r472
+ E4: You got this from Genda?
+ E6: You got this from <font_kind=yakuza_italic>Genda</font_kind>?
+ R: ты получил это от генды?
+74 r473#4
+ E: I thought he was all about civil suits now.\nCriminals don't pay the bills, right?
+ R: я думал, что сейчас он занимается только гражданскими исками.\nпреступники не платят по счетам, верно?
+75 r473#6
+ E: Ain't he all about the civil suits now?\nSaid there's no money in criminal cases.
+ R: разве он сейчас не занимается только гражданскими исками?\nговорил же, что на уголовных делах денег не заработаешь.
+76 r474
+ E: Well, this one comes straight from Matsugane-san.\nTurns out Hamura went and got himself arrested.
+ R: ну, это дело исходит непосредственно от мацугане-сана.\nоказывается, хамуру арестовали.
+77 r475#4
+ E: What the hell?
+ R: какого черта?
+78 r475#6
+ E: What?
+ R: что?
+79 r476#4
+ E: For one of those Kyorei Clan murders.
+ R: за одно из тех убийств клана \n кёрэй.
+80 r476#6
+ E: For one of those Kyorei murders.
+ R: за одно из тех убийств кёрэй.
+81 r477#4
+ E: You mean that eye gouging shit?
+ R: ты имеешь в виду ту хрень \n с выкалыванием глаз?
+82 r477#6
+ E: Uh... The ones with the gouged eyes?
+ R: э-э... те, что с выколотыми глазами?
+83 r478#4
+ E: Mhm. Just dropped by the jail to see him.\nHe claims he's innocent, though.
+ R: мгм. только что заходил в участок, чтобы увидеть его.\nон утверждает, что невиновен.
+84 r478#6
+ E: Yeah. Just dropped by the jail to see him.\nHe claims he's innocent, though.
+ R: ага. только что заходил в участок, чтобы увидеть его.\nон утверждает, что невиновен.
+85 r479#4
+ E: Huh. Crazy.
+ R: ха. с ума сойти.
+86 r479#6
+ E: Huh. That so?
+ R: ха. вот как?
+87 r480
+ E: Not interested?
+ R: не интересно?
+88 r481
+ E: Can't say I blame you after what Hamura did.\nBooting you from the family was a low blow.
+ R: не могу тебя винить после того, что сделал хамура.\nвыгнать тебя из семьи было подло.
+89 r482#4
+ E: If you want, I'll handle it solo.
+ R: если хочешь, я справлюсь один.
+90 r482#6
+ E: I can go it alone if you want.
+ R: я могу справиться один, если хочешь.
+91 r483#4
+ E: Look, don't worry 'bout it.\nI'm the one who fucked up, not him.
+ R: слушай, не беспокойся об этом.\nэто я облажался, а не он.
+92 r483#6
+ E: Don't worry 'bout it. He didn't just "kick me out."\nI know I fucked up.
+ R: не беспокойся об этом. он не просто "выгнал меня".\nя знаю, что облажался.
+93 r484#4 [кальк]
+ E: Either way, we've got the case.\nCount me in.
+ R: в любом случае, у нас есть дело.\nрассчитывай на меня.
+94 r484#6 [кальк]
+ E: Either way, we've got the case.\nI'll help out.
+ R: в любом случае, у нас есть дело.\nя помогу.
+95 r485
+ E: Heh, good.
+ R: хех, хорошо.
+96 r486
+ E: (Well, I should get some rest.)
+ R: (что ж, мне следует немного отдохнуть.)
+97 r487#4
+ E: What's up, Shintani?
+ R: что случилось, синтани?
+98 r487#6
+ E: Hello?
+ R: алло?
+99 r488#4
+ E: Morning, sunshine.\nI'm on Nakamichi Street.
+ R: с добрым утром, солнышко.\nя на улице накамити.
+100 r488#6
+ E: It's Shintani. I'm on Nakamichi Street.
+ R: это синтани. я на улице накамити.
+101 r489#4
+ E: Yeah, and?
+ R: да, и?
+102 r489#6
+ E: Huh. Okay?
+ R: а? окей?
+103 r490#4
+ E: You know Mijore?\nLittle cafe, killer coffee? C'mere.
+ R: знаешь "мидзёре"?\nмаленькое кафе, убойный кофе? иди сюда.
+104 r490#6
+ E: You know Mijore, the little café?\nI'll wait for you there.
+ R: знаешь "мидзёре", это маленькое кафе?\nя буду ждать тебя там.

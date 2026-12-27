@@ -1,0 +1,141 @@
+## speech_list_judge_main_c13
+1 r810#4 [калька; калька]
+ -1 If someone told you they knew how to make\nmankind immortal at the sacrifice of a few... | если бы кто-то сказал вам, что знает, как сделать\nчеловечество бессмертным ценой нескольких жертв...
+ E: You would've looked the other way\nno matter how many people had to die.
+ O: вы бы смотрели в другую сторону,\nнезависимо от того, сколько людей должно было умереть.
+ N: вы бы закрывали глаза на всё,\nсколько бы людей ни погибло.
+ W: «смотрели в другую сторону, независимо от того, сколько людей должно было умереть» — дословно
+ +1 I do feel guilt, I can't deny that.\nThat's the only reason I'm still here. | я чувствую вину, не могу этого отрицать.\nэто единственная причина, по которой я все еще здесь.
+2 r810#6 [калька; калька]
+ -1 If someone offered you the secret\nto immortality, for a "small" sacrifice... | если бы кто-то предложил вам секрет\nбессмертия за "небольшую" жертву...
+ E: You would've looked the other way.\nNo matter how many people had to die.
+ O: вы бы смотрели в другую сторону.\nнезависимо от того, сколько людей должно было умереть.
+ N: вы бы закрывали глаза.\nсколько бы людей ни погибло.
+ W: то же
+ +1 I don't deny my guilt in this.\nThat's the only reason I've let you carry on. | я не отрицаю свою вину в этом.\nэто единственная причина, по которой я позволил вам продолжать.
+3 r812#4 [калька; калька]
+ -1 I do feel guilt, I can't deny that.\nThat's the only reason I'm still here. | я чувствую вину, не могу этого отрицать.\nэто единственная причина, по которой я все еще здесь.
+ E: Shono has killed people to cover this up.\nEmi Terasawa died for it.
+ O: сёно убивал людей, чтобы скрыть это.\nэми терасава умерла за это.
+ N: сёно убивал людей, чтобы скрыть это.\nиз-за этого погибла эми терасава.
+ W: «эми терасава умерла за это» — дословно
+ +1 What about her?\nDid she deserve that!? | а она?\nона это заслужила!?
+4 r812#6 [калька; калька]
+ -1 I don't deny my guilt in this.\nThat's the only reason I've let you carry on. | я не отрицаю свою вину в этом.\nэто единственная причина, по которой я позволил вам продолжать.
+ E: Shono was so desperate to hide his experiments,\nhe murdered Emi Terasawa.
+ O: сёно был так отчаянно настроен скрыть свои эксперименты,\nчто убил эми терасаву.
+ N: сёно так отчаянно скрывал свои эксперименты,\nчто убил эми терасаву.
+ W: «был так отчаянно настроен скрыть» — дословно
+ +1 What about her?\nDid she deserve that!? | а она?\nона это заслужила!?
+5 r813#4 [калька; калька]
+ -1 Shono has killed people to cover this up.\nEmi Terasawa died for it. | сёно убивал людей, чтобы скрыть это.\nиз-за этого погибла эми терасава.
+ E: What about her?\nDid she deserve that!?
+ O: а как насчет нее?\nона заслужила это!?
+ N: а она?\nона это заслужила!?
+ W: «what about her» → не «а как насчет нее»
+ +1 Meanwhile Shinpei Okubo was\nfalsely convicted, and sentenced to death. | тем временем синпей окубо был осуждён\nпо ложному обвинению и приговорён к смертной казни.
+6 r813#6 [калька; калька]
+ -1 Shono was so desperate to hide his experiments,\nhe murdered Emi Terasawa. | сёно так отчаянно скрывал свои эксперименты,\nчто убил эми терасаву.
+ E: What about her?\nDid she deserve that!?
+ O: а как насчет нее?\nона заслужила это!?
+ N: а она?\nона это заслужила!?
+ W: «what about her» → не «а как насчет нее»
+ +1 Under a false conviction, Shinpei Okubo\nwas sent to death row. | по ложному обвинению синпей окубо\nбыл отправлен в камеру смертников.
+7 r814#4 [калька; калька]
+ -1 What about her?\nDid she deserve that!? | а она?\nона это заслужила!?
+ E: Meanwhile Shinpei Okubo was\nfalsely convicted, and sentenced to death.
+ O: тем временем синпей окубо был\nложно осужден и приговорен к смертной казни.
+ N: тем временем синпей окубо был осуждён\nпо ложному обвинению и приговорён к смертной казни.
+ W: «ложно осужден» — калька
+ +1 He wakes up every day\nnot knowing if it's his last. | он просыпается каждый день,\nне зная, последний ли он.
+8 r817#6 [калька; калька]
+ -1 What did he do to deserve that!? | что он сделал, чтобы заслужить это!?
+ E: Crazy stuff.\nYou said Hattori wrote this?
+ O: безумные вещи.\nты сказал, что хаттори написал это?
+ N: охренеть.\nты сказал, что хаттори написал это?
+ W: «crazy stuff» → не «безумные вещи»
+ +1 Yup. Said he tried to get it out\nin time for the trial. | ага. сказал, что пытался опубликовать это\nкак раз к суду.
+9 r826#4 [калька; калька]
+ -1 Are they gonna set Okubo free\nif you win this trial? | они освободят окубо,\nесли ты выиграешь это дело?
+ E: It's not guaranteed... but if not today, I'll make it\nhappen eventually. Even if it costs me my life.
+ O: это не точно... но если не сегодня, то я добьюсь этого\nрано или поздно. даже ценой собственной жизни.
+ N: гарантий нет... но если не сегодня, я добьюсь этого\nрано или поздно. даже ценой собственной жизни.
+ W: «это не точно» — калька
+ +1 It's time.\nGive 'em hell in there. | пора.\nзадай им там жару.
+10 r837#4 [калька; калька]
+ -1 The defendant... A crooked cop\nby the name of Kazuya Ayabe. | подсудимый... продажный коп\nпо имени казуя аябе.
+ E: The bullet found in Shintani's body bore\nthe rifling marks from Ayabe's gun.
+ O: пуля, найденная в теле синтани, имеет\nследы нарезов от оружия аябе.
+ N: на пуле, найденной в теле синтани,\nостались следы нарезов от оружия аябе.
+ W: «пуля имеет следы нарезов» — калька
+ +1 That's the most significant piece\nof evidence they have against him. | это самая важная улика,\nкоторая у них есть против него.
+11 r837#6 [калька; калька]
+ -1 Masamichi Shintani's supposed killer...\nA crooked cop by the name of Kazuya Ayabe. | предполагаемый убийца масамити синтани...\nпродажный коп по имени казуя аябе.
+ E: The bullet found in Shintani's body\nbore the rifling marks from Ayabe's gun.
+ O: пуля, найденная в теле синтани,\nимеет следы нарезов от оружия аябе.
+ N: на пуле, найденной в теле синтани,\nостались следы нарезов от оружия аябе.
+ W: то же
+ +1 That's the core of their case\nagainst him. | это главная улика,\nкоторая у них есть против него.
+12 r842#6 [калька; калька]
+ -1 In other words, this trial is basically a farce.\nWe're up against powers we can't fight. | другими словами, этот суд — просто фарс.\nмы боремся с силами, которые нам не одолеть.
+ E: At least, not until now.
+ O: по крайней мере, не до сих \n пор.
+ N: по крайней мере, так было\nдо сих пор.
+ W: «не до сих пор» — дословно
+ +1 The prosecution calls a witness to the stand.\nSomeone who can refute this case's link to the ADDC. | обвинение вызывает свидетеля,\nкоторый может опровергнуть связь этого дела с addc.
+13 r843#4 [единообразие; единообразие, имя/термин]
+ -1 At least, until this very moment. | по крайней мере, до этого момента.
+ E: The prosecution moves to call a witness to the stand.\nSomeone who can deny this case's link to the ADDC.
+ O: обвинение вызывает свидетеля.\nтого, кто может опровергнуть связь этого дела с циан.
+ N: обвинение вызывает свидетеля,\nкоторый может опровергнуть связь этого дела с addc.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю
+ +1 The Vice Minister of\nthe Ministry of Health, Kaoru Ichinose. | вице-министра здравоохранения,\nкаору ичиносэ.
+14 r843#6 [единообразие; единообразие, имя/термин]
+ -1 At least, not until now. | по крайней мере, так было\nдо сих пор.
+ E: The prosecution calls a witness to the stand.\nSomeone who can refute this case's link to the ADDC.
+ O: обвинение вызывает свидетеля.\nтого, кто может опровергнуть связь этого дела с циан.
+ N: обвинение вызывает свидетеля,\nкоторый может опровергнуть связь этого дела с addc.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю
+ +1 The Vice Minister of the Ministry of Health,\nKaoru Ichinose-san. | вице-министра здравоохранения,\nкаору ичиносэ-сан.
+15 r845#4 [единообразие; единообразие, имя/термин]
+ -1 The Vice Minister of\nthe Ministry of Health, Kaoru Ichinose. | вице-министра здравоохранения,\nкаору ичиносэ.
+ E: The ADDC bears most of the responsibilities\ncarried out by the Medical Institute.
+ O: циан несёт большую часть обязанностей,\nвыполняемых медицинским институтом.
+ N: addc выполняет большую часть задач\nмедицинского института.
+ W: то же; «несёт большую часть обязанностей» — калька
+ +1 Most notably, the development of AD-9,\nwhich was announced to the world last year. | в первую очередь, это разработка ад-9,\nо котором было объявлено всему миру в прошлом году.
+16 r845#6 [единообразие; единообразие, имя/термин]
+ -1 The Vice Minister of the Ministry of Health,\nKaoru Ichinose-san. | вице-министра здравоохранения,\nкаору ичиносэ-сан.
+ E: The ADDC bears most of the responsibilities\ncarried out by the Medical Institute.
+ O: циан несёт большую часть обязанностей,\nвыполняемых медицинским институтом.
+ N: addc выполняет большую часть задач\nмедицинского института.
+ W: то же; «несёт большую часть обязанностей» — калька
+ +1 Most notably the development of AD-9,\nannounced to the world last year. | в первую очередь, это разработка ад-9,\nо котором было объявлено всему миру в прошлом году.
+17 r849#4 [калька; калька]
+ -1 Can you tell the Court\nwhat exactly AD-9 is?  | не могли бы вы рассказать суду,\nчто именно представляет собой ад-9?
+ E: It is a revolutionary drug meant to be\na complete cure for Alzheimer's disease.
+ O: это революционный препарат,\nкоторый должен стать полным лекарством от болезни альцгеймера.
+ N: это революционный препарат,\nпризванный полностью излечить болезнь альцгеймера.
+ W: «должен стать полным лекарством» — дословно
+ +1 Given how pressing the drastic increase in dementia\npatients is, we've placed great faith and hope into AD-9. | учитывая остроту проблемы резкого роста числа\nпациентов с деменцией, мы возлагаем большие надежды на ад-9.
+18 r849#6 [калька; калька]
+ -1 Can you tell the Court what exactly AD-9 is?  | не могли бы вы рассказать суду,\nчто именно представляет собой ад-9?
+ E: It is a revolutionary drug meant to be\na complete cure for Alzheimer's disease.
+ O: это революционный препарат,\nкоторый должен стать полным лекарством от болезни альцгеймера.
+ N: это революционный препарат,\nпризванный полностью излечить болезнь альцгеймера.
+ W: «должен стать полным лекарством» — дословно
+ +1 Given how pressing the drastic increase in dementia patients is,\nwe've placed great faith in AD-9. | учитывая остроту проблемы резкого роста числа пациентов с деменцией,\nмы возлагаем большие надежды на ад-9.
+19 r852#6 [единообразие; единообразие, имя/термин]
+ -1 Thank you very much. | большое спасибо.
+ E: The ADDC's irrelevance is clear.
+ O: непричастность циан очевидна.
+ N: непричастность addc очевидна.
+ W: «циан» — ошибочная аббревиатура; addc — по словарю
+ +1 Despite the defense's claims that the ADDC\nis somehow related to this case... | несмотря на заявления защиты о том, что addc\nкаким-то образом связан с этим делом...
+20 r853#4 [единообразие; единообразие, имя/термин]
+ -1 I have no further questions. | у меня больше нет вопросов.
+ E: Members of the jury. Despite the defense's claims\nthat the ADDC is somehow related to this case...
+ O: уважаемые присяжные. несмотря на заявления защиты\nо том, что циан каким-то образом связан с этим делом...
+ N: уважаемые присяжные. несмотря на заявления защиты\nо том, что addc каким-то образом связан с этим делом...
+ W: то же
+ +1 The prosecution holds that it is an absurdity to link such a reputable\ninstitution to the horrible murder that took place not long ago. | обвинение считает абсурдом связывать столь уважаемое\nучреждение с ужасным убийством, произошедшим недавно.

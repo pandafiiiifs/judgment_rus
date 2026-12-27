@@ -1,0 +1,169 @@
+## speech_list_judge_main_c05
+1 r896#6 [смысл; смысл]
+ -1 Moreover... the courtroom judges all equally,\neven a defendant with a history of domestic abuse.  | более того... суд судит всех одинаково,\nдаже подсудимого с историей домашнего насилия.
+ E: <color=ｍonologue>(Uh oh. He's gonna bring up Okubo's record...)</color>
+ O: <color=ｍonologue>(о нет. он собирается поднять дело \n окубо...)</color>
+ N: <color=ｍonologue>(о нет. сейчас он вспомнит\nсудимость окубо...)</color>
+ W: «bring up Okubo's record» — судимость, а не «поднять дело»
+ +1 Six years ago, the defendant broke his girlfriend's finger.\nThe poor girl is still suffering from the effects. | шесть лет назад подсудимый сломал палец своей девушке.\nбедная девушка до сих пор страдает от последствий.
+2 r904#4 [калька; калька]
+ -1 Given the clearly violent nature of Okubo-san here,\nthat alone would be motivation enough to murder the poor old... | учитывая явно жестокий характер окубо-сана,\nодного этого было бы достаточно, чтобы убить бедного старика...
+ E: Is something wrong, ma'am?\nPlease remain seated while court is in session.
+ O: что-то не так, мэм?\nпожалуйста, оставайтесь на своих местах во время заседания суда.
+ N: что-то случилось?\nпожалуйста, сядьте — идёт заседание суда.
+ W: «ma'am» → не «мэм»; «remain seated while court is in session» — громоздкая калька
+ +1 Hi. | привет.
+3 r904#6 [калька; калька]
+ -1 In this case, given the defendant's violent nature,\nthat would surely be motive enough for killing the... Uh.. | в этом случае, учитывая жестокий характер обвиняемого,\nэтого было бы достаточно для убийства... э-э...
+ E: Is something wrong?\nPlease be seated while court is in session.
+ O: что-то не так?\nпожалуйста, оставайтесь на своих местах во время заседания суда.
+ N: что-то случилось?\nпожалуйста, сядьте — идёт заседание суда.
+ W: то же, вариант #6
+ +1 Hi. | привет.
+4 r911#4 [калька; калька]
+ -1 I haven't seen you in about three years,\nKido-san. I see you're still the director. | я не видел вас около трех лет,\nкидо-сан. вижу, вы все еще директор.
+ E: You look familiar, but I can't quite place the name.\nI seem to recall you looking sharper.
+ O: вы выглядите знакомо, но я не могу вспомнить имя.\nмне кажется, вы выглядели лучше.
+ N: ваше лицо мне знакомо, но имени я не припомню.\nкажется, раньше вы выглядели солиднее.
+ W: «you look familiar» → не «вы выглядите знакомо»
+ +1 I'm a detective based in Kamurocho now. | я теперь детектив в камурочо.
+5 r914#4 [смысл; смысл]
+ -1 The name's Yagami. | меня зовут ягами.
+ E: I remember now. You're the reason\nTerasawa-kun's no longer with us.
+ O: я вспомнил. вы причина,\nпо которой терасавы-куна больше нет с нами.
+ N: я вспомнил. из-за вас\nтерасава-кун от нас уволилась.
+ W: «no longer with us» — ушла с работы; «терасавы-куна больше нет» звучит как смерть, и род неверный
+ +1 Remember, Shono? | помнишь, шоно?
+6 r914#6 [смысл; смысл]
+ -1 The name's Yagami. | меня зовут ягами.
+ E: I remember now. You're the reason\nTerasawa-kun's no longer with us.
+ O: я вспомнил. вы причина,\nпо которой терасавы-куна больше нет с нами.
+ N: я вспомнил. из-за вас\nтерасава-кун от нас уволилась.
+ W: «no longer with us» — ушла с работы; «терасавы-куна больше нет» звучит как смерть, и род неверный
+ +1 Isn't that right, Shono? | верно, шоно?
+7 r915#6 [калька; калька]
+ -1 I remember now. You're the reason\nTerasawa-kun's no longer with us. | я вспомнил. из-за вас\nтерасава-кун от нас уволилась.
+ E: Isn't that right, Shono?
+ O: не так ли, шоно?
+ N: верно, шоно?
+ W: «isn't that right?» → не «не так ли?»
+ +1 Okubo-san was unstoppable.\nIf only my testimony had been better... | окубо-сан был неудержим.\nесли бы только мои показания были лучше...
+8 r918#6 [смысл; смысл]
+ -1 Is that you, Shono-san? | вы шоно-сан?
+ E: That aside.\nWhat brings you here today?
+ O: кроме того.\nчто привело вас сюда сегодня?
+ N: это неважно.\nчто привело вас сюда сегодня?
+ W: «that aside» — «оставим это», а не «кроме того»
+ +1 I'm investigating a murder. | я расследую убийство.
+9 r928#4 [калька; калька]
+ -1 <color=ｍonologue>(Why would Shintani call Shono?)</color> | <color=ｍonologue>(зачем шинтани звонить шоно?)</color>
+ E: Yes. However, it's unclear as to what the point\nof the call was meant to be.
+ O: да. однако неясно, в чем был\nсмысл звонка.
+ N: да. однако неясно,\nзачем он звонил.
+ W: «what the point of the call was meant to be» → не «в чем был смысл звонка»
+ +1 Shono was away from his desk at the time, you see,\nand Shintani-san didn't leave a message. | видите ли, шоно тогда не было на месте,\nи шинтани-сан не оставил сообщения.
+10 r928#6 [калька; калька]
+ -1 <color=ｍonologue>(Why would Shintani call Shono?)</color> | <color=ｍonologue>(зачем шинтани звонить шоно?)</color>
+ E: Yes. However, it's unclear as to what\nthe point of the call was.
+ O: да. однако неясно, в чем\nбыл смысл звонка.
+ N: да. однако неясно,\nзачем он звонил.
+ W: то же, вариант #6
+ +1 Shono was away from his desk at the time, you see,\nand Shintani-san didn't leave a message. | видите ли, шоно тогда не было на месте,\nи шинтани-сан не оставил сообщения.
+11 r929#4 [калька; калька]
+ -1 Yes. However, it's unclear as to what the point\nof the call was meant to be. | да. однако неясно,\nзачем он звонил.
+ E: Shono was away from his desk at the time, you see,\nand Shintani-san didn't leave a message.
+ O: видите ли, шоно в то время не было за своим столом,\nи шинтани-сан не оставил сообщения.
+ N: видите ли, шоно тогда не было на месте,\nи шинтани-сан не оставил сообщения.
+ W: «away from his desk» → не «не было за своим столом»
+ +1 You have no idea what he wanted to talk about? | вы понятия не имеете, о чем\nон хотел поговорить?
+12 r929#6 [калька; калька]
+ -1 Yes. However, it's unclear as to what\nthe point of the call was. | да. однако неясно,\nзачем он звонил.
+ E: Shono was away from his desk at the time, you see,\nand Shintani-san didn't leave a message.
+ O: видите ли, шоно в то время не было за своим столом,\nи шинтани-сан не оставил сообщения.
+ N: видите ли, шоно тогда не было на месте,\nи шинтани-сан не оставил сообщения.
+ W: «away from his desk» → не «не было за своим столом»
+ +1 So you have no idea\nwhat he wanted? | значит, вы понятия не имеете,\nчего он хотел?
+13 r932#4 [калька; калька]
+ -1 None. Shono says he doesn't know a Shintani-san,\nand sees no reason why he would be calling. | никакого. шоно говорит, что не знает никакого шинтани-сана,\nи не видит причин, по которым он мог бы звонить.
+ E: Oh really.
+ O: в самом деле.
+ N: вот как.
+ W: «oh really.» → не «в самом деле.»
+ +1 Shono and I co-authored the research paper on AD-9.\nWe're quite well-known, as it turns out. | мы с шоно были соавторами исследования по ad-9.\nмы довольно известны, как оказалось.
+14 r935#4 [калька; калька]
+ -1 Sometimes complete strangers pretend to be close friends\nor relatives in order to contact us. | иногда совершенно незнакомые люди притворяются близкими друзьями\nили родственниками, чтобы связаться с нами.
+ E: Perhaps Shintani-san fell into that category?
+ O: возможно, шинтани-сан попал в эту категорию?
+ N: возможно, шинтани-сан был из таких?
+ W: «fell into that category» → не «попал в эту категорию»
+ +1 Have you heard of the Mole murders taking place\nin Kamurocho, Dr. Kido? | вы слышали, что в камурочо орудует\nубийца по прозвищу крот, доктор кидо?
+15 r935#6 [калька; калька]
+ -1 Sometimes, complete strangers pretend to be\nclose friends or relatives in order to contact us. | иногда совершенно незнакомые люди притворяются\nблизкими друзьями или родственниками, чтобы связаться с нами.
+ E: Perhaps Shintani-san\nfell into that category.
+ O: возможно, шинтани-сан\nпопал в эту категорию.
+ N: возможно, шинтани-сан\nбыл из таких.
+ W: то же, вариант #6
+ +1 The guy we think is behind Shintani's murder\nis a serial killer in Kamurocho called the Mole. | мы думаем, что за убийством шинтани стоит\nсерийный убийца из камурочо по прозвищу крот.
+16 r936#4 [калька; калька]
+ -1 Perhaps Shintani-san fell into that category? | возможно, шинтани-сан был из таких?
+ E: Have you heard of the Mole murders taking place\nin Kamurocho, Dr. Kido?
+ O: вы слышали об убийствах крота, происходящих\nв камурочо, доктор кидо?
+ N: вы слышали, что в камурочо орудует\nубийца по прозвищу крот, доктор кидо?
+ W: «the Mole murders taking place» → не «об убийствах крота, происходящих»
+ +1 Three yakuza, each one with their eyes gouged out.\nIt's a grisly business. | три якудза, у каждого выколоты глаза.\nжуткое дело.
+17 r937#6 [калька; калька]
+ -1 The guy we think is behind Shintani's murder\nis a serial killer in Kamurocho called the Mole. | мы думаем, что за убийством шинтани стоит\nсерийный убийца из камурочо по прозвищу крот.
+ E: So far, he's killed three.\nYakuza, with eyes gouged out.
+ O: на данный момент он убил троих.\nякудза, с выколотыми глазами.
+ N: пока что он убил троих.\nвсе якудза, всем выкололи глаза.
+ W: «so far» → не «на данный момент»; фраза «якудза, с выколотыми глазами» оборвана
+ +1 Does that sound familiar at all? | вам это ничего не напоминает?
+18 r940#4 [калька; калька]
+ -1 I've seen the news. | я видел новости.
+ E: Can you think of anything\ntying the ADDC to those murders?
+ O: вы можете придумать что-нибудь,\nчто связывает addc с этими убийствами?
+ N: может, вам что-то приходит в голову,\nчто связывает addc с этими убийствами?
+ W: «can you think of anything» → не «вы можете придумать»
+ +1 Huh? Look, just what are you implying!? | а? послушайте, на что вы намекаете!?
+19 r940#6 [калька; калька]
+ -1 I've seen the news. | я видел новости.
+ E: Can you think of anything\ntying the ADDC to the Mole's murders?
+ O: вы можете придумать что-нибудь,\nчто связывает addc с убийствами крота?
+ N: может, вам что-то приходит в голову,\nчто связывает addc с убийствами крота?
+ W: то же, вариант #6
+ +1 Huh? What exactly are you implying? | а? на что именно вы намекаете?
+20 r941#4 [калька; калька]
+ -1 Can you think of anything\ntying the ADDC to those murders? | может, вам что-то приходит в голову,\nчто связывает addc с этими убийствами?
+ E: Huh? Look, just what are you implying!?
+ O: а? послушайте, что вы подразумеваете!?
+ N: а? послушайте, на что вы намекаете!?
+ W: «implying» → не «подразумеваете»
+ +1 I believe we're done here.\nThere's nothing I can help you with. | думаю, на этом все.\nя ничем не могу вам помочь.
+21 r941#6 [калька; калька]
+ -1 Can you think of anything\ntying the ADDC to the Mole's murders? | может, вам что-то приходит в голову,\nчто связывает addc с убийствами крота?
+ E: Huh? What exactly are you implying?
+ O: а? что именно вы подразумеваете?
+ N: а? на что именно вы намекаете?
+ W: то же, вариант #6
+ +1 I believe we're done here.\nThere is nothing more I can help you with. | думаю, на этом все.\nя больше ничем не могу вам помочь.
+22 r944#4 [калька; калька]
+ -1 I believe we're done here.\nThere's nothing I can help you with. | думаю, на этом все.\nя ничем не могу вам помочь.
+ E: Please, stop!\nYou can't!
+ O: пожалуйста, остановитесь!\nвы не можете!
+ N: пожалуйста, остановитесь!\nтуда нельзя!
+ W: «you can't!» → не «вы не можете!»
+ +1 Who are you? | кто вы?
+23 r944#6 [калька; калька]
+ -1 I believe we're done here.\nThere is nothing more I can help you with. | думаю, на этом все.\nя больше ничем не могу вам помочь.
+ E: Ah... Please, stop!\nYou can't!
+ O: ах... пожалуйста, остановитесь!\nвы не можете!
+ N: ах... пожалуйста, остановитесь!\nтуда нельзя!
+ W: то же, вариант #6
+ +1 Who are you? | кто вы?
+24 r945#4 [единообразие; единообразие]
+ -1 Please, stop!\nYou can't! | пожалуйста, остановитесь!\nтуда нельзя!
+ E: Who are you?
+ O: кто ты?
+ N: кто вы?
+ W: кидо говорит с незнакомцем на «вы», как в варианте #6
+ +1 Detective Kuroiwa.\nKamuro Police, Organized Crime. | детектив куроива.\nполиция камуро, отдел по борьбе с организованной преступностью.

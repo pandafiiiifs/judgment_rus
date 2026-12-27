@@ -1,0 +1,18 @@
+{
+ "records_base": 117818,
+ "records_candidate": 117818,
+ "same_ids": true,
+ "changed": 12333,
+ "planned": 12333,
+ "unplanned_changes": [],
+ "planned_not_changed": [],
+ "english_changed": 0,
+ "changed_with_wrong_text": [],
+ "unparsed_identical": true,
+ "table_status_changes": [],
+ "other_entries_checked": 1221,
+ "other_entries_different": [],
+ "edited_tables": 137,
+ "edited_tables_with_cell_issues": {},
+ "ok": true
+}

@@ -1,0 +1,319 @@
+## speech_list_judge_main_c06
+1 r153#4
+ E: ...it's become quite a political matter.
+ R: ...это стало довольно политическим вопросом.
+2 r153#6
+ E: It's become quite a political matter.
+ R: это стало довольно политическим вопросом.
+3 r154#4
+ E: As such, the director is being extremely cautious about leaks.
+ R: поэтому директор крайне осторожен в отношении \n утечек.
+4 r154#6
+ E: So we can't afford a leak. The director\nhas to control the information.
+ R: поэтому мы не можем допустить утечки. директор\nдолжен контролировать информацию.
+5 r155#4
+ E: But I'm not here to talk about AD-9.
+ R: но я здесь не для того, \n чтобы говорить об ad-9.
+6 r155#6
+ E: But that's not what I'm here for.\nI'm not asking anything about AD-9.
+ R: но я здесь не для этого.\nя не спрашиваю ничего об ad-9.
+7 r156#4
+ E: I need to know why Shintani called you.
+ R: мне нужно знать, почему шинтани вам \n звонил.
+8 r156#6
+ E: What I need to know is why\nShintani called you.
+ R: мне нужно знать, почему\nшинтани вам звонил.
+9 r157#4
+ E: And I already told you, I don't know.\nNow please let me get back to work.
+ R: а я уже сказал вам, я не знаю.\nтеперь, пожалуйста, дайте мне вернуться к работе.
+10 r157#6
+ E: I already told you, I don't know.\nNow please let me get back to work.
+ R: я уже сказал вам, я не знаю.\nтеперь, пожалуйста, дайте мне вернуться к работе.
+11 r158#4
+ E: AD-9 is a pretty revolutionary drug, huh?
+ R: ad-9 - довольно революционный препарат, да?
+12 r158#6
+ E: Sounds like AD-9 is a\npretty revolutionary drug, huh?
+ R: похоже, ad-9 - довольно\nреволюционный препарат, да?
+13 r159
+ E4: I heard the Ministry of Health is even funding a new wing here.\nSounds like there's a lot of money getting thrown around.
+ E6: I heard the Ministry of Health is even funding a new wing here.\nSounds like a lot of money getting thrown around.
+ R: я слышал, что министерство здравоохранения даже финансирует новое крыло здесь.\nпохоже, тут крутятся большие деньги.
+14 r160#4
+ E: And?
+ R: и?
+15 r160#6
+ E: Your point being?
+ R: к чему вы клоните?
+16 r161#4
+ E: You're sitting here knee-deep in government cash.\nShintani tries to contact you, then is found dead hours later.
+ R: вы тут по уши в государственных деньгах.\nшинтани пытается связаться с вами, а затем его находят мертвым через несколько часов.
+17 r161#6
+ E: You're sitting here knee-deep in government cash.\nShintani tries to contact you, and he's found dead.
+ R: вы тут по уши в государственных деньгах.\nшинтани пытается связаться с вами, а потом его находят мертвым.
+18 r162#4
+ E: Pretty suspicious if you ask me.
+ R: довольно подозрительно, если вы спросите меня.
+19 r162#6
+ E: Sounds pretty suspicious\nif you ask me.
+ R: довольно подозрительно,\nесли вы спросите меня.
+20 r163#4
+ E: I already told you,\nI don't know who this "Shintani" even is!
+ R: я уже говорил вам,\nя даже не знаю, кто такой этот "шинтани"!
+21 r163#6
+ E: I told you, I don't know\nwho you're talking about!
+ R: я же сказал, я не знаю,\nо ком вы говорите!
+22 r164#4
+ E: If you want to talk money,\nKido-san's the one to ask.
+ R: если хотите поговорить о деньгах,\nто вам нужно к кидо-сан.
+23 r164#6
+ E: The Director's the one\nwho handles our finances.
+ R: директор занимается нашими финансами.
+24 r165
+ E: Now please let me get back to work.
+ R: теперь, пожалуйста, дайте мне вернуться к \n работе.
+25 r166#4
+ E: What the...\nWhat are you doing here!?
+ R: что за...\nчто вы здесь делаете!?
+26 r166#6
+ E: What the hell are you doing here!?
+ R: какого чёрта вы здесь делаете!?
+27 r167#4
+ E: Kido-san...
+ R: кидо-сан...
+28 r167#6
+ E: Director...
+ R: директор...
+29 r168
+ E: I believe I told you to leave.\nWhat about that didn't you understand!?
+ R: кажется, я просил вас уйти.\nчто вам было непонятно!?
+30 r169#4
+ E: I wanted to ask about Shintani's call.
+ R: я хотел спросить о звонке шинтани.
+31 r169#6
+ E: I needed to ask about Shintani's call.
+ R: мне нужно было спросить о звонке \n шинтани.
+32 r170#4
+ E: About which I already said\nShono doesn't know anything.
+ R: о котором я уже сказал,\nчто шоно ничего не знает.
+33 r170#6
+ E: I already said Shono\ndoesn't know anything!
+ R: я уже сказал, что шоно\nничего не знает!
+34 r171#4
+ E: And I needed to hear that from him,\nnot you.
+ R: и мне нужно было услышать это от него,\nа не от вас.
+35 r171#6
+ E: I wanted to hear him say that himself.
+ R: я хотел услышать это от него \n лично.
+36 r172#4
+ E: Enough. Call security.
+ R: хватит. вызовите охрану.
+37 r172#6
+ E: Get security over here.
+ R: вызовите охрану.
+38 r173#4
+ E: We were just leaving.
+ R: мы уже уходим.
+39 r173#6
+ E: We're leaving.
+ R: мы уходим.
+40 r174
+ E: Come on, Hoshino-kun.
+ R: пойдем, хошино-кун.
+41 r175
+ E: I'll be filing a complaint with the bar association,\nunder the Minister's name.
+ R: я подам жалобу в ассоциацию адвокатов\nот имени министра.
+42 r176#4
+ E: The Minister? Of Health?
+ R: министра? здравоохранения?
+43 r176#6
+ E: The Minister?\nOf Health?
+ R: министра?\nздравоохранения?
+44 r177
+ E4: That's right. Minister Kazami\nexpects great things from AD-9.
+ E6: That's right.\nMinister Kazami expects great things from AD-9.
+ R: верно. министр казама\nвозлагает большие надежды на ad-9.
+45 r178#4
+ E: And he won't tolerate distractions\nfrom your ilk.
+ R: и он не потерпит отвлекающих факторов\nот таких, как вы.
+46 r178#6
+ E: He won't be happy to hear\nabout your disruptions.
+ R: он не будет рад услышать\nо ваших выходках.
+47 r180#4
+ E: I feel like we came up empty-handed.
+ R: мне кажется, мы ушли с пустыми \n руками.
+48 r180#6
+ E: After all that, we came up empty.
+ R: после всего этого мы ушли ни \n с чем.
+49 r181
+ E: Why would Shintani-sensei\nhave called Shono-san...?
+ R: почему шинтани-сенсей\nзвонил шоно-сан...?
+50 r183
+ E: Yagami-san?
+ R: ягами-сан?
+51 r184#4
+ E: That wasn't the first time\nI've heard about Minister Kazami.
+ R: это не первый раз,\nкогда я слышу о министре казама.
+52 r184#6 *
+ E: I feel like I was just talking about Minister Kazami.\nWith someone back in Kamurocho, I mean.
+ R: мне кажется, я только что говорил о министре казами.\nс кем-то в камурочо, в смысле.
+53 r185#4
+ E: Huh?
+ R: да?
+54 r185#6
+ E: Really?
+ R: в самом деле?
+55 r186
+ E4: When was it, though?
+ E6: When was that, though?
+ R: а когда это было?
+56 r187#4
+ E: Who was talking to me about\nthe Ministry of Health?
+ R: кто говорил со мной о\nминистерстве здравоохранения?
+57 r187#6
+ E: Who was talking to me\nabout the Ministry of Health?
+ R: кто говорил со мной\nо министерстве здравоохранения?
+58 r188#4
+ E: Maybe it was Genda-sensei?
+ R: может быть, это был генда-сенсей?
+59 r188#6
+ E: Was it when I was talking to Genda-sensei?
+ R: может, когда я разговаривал с генда-сенсей?
+60 r189#4
+ E: I wouldn't even begin to know, but...
+ R: понятия не имею, но...
+61 r189#6
+ E: I'm not the right person to ask.
+ R: я не тот, кого стоит спрашивать.
+62 r190#4
+ E: I know for sure I've never heard the two\nof you discuss anything like that in the office.
+ R: я точно знаю, что никогда не слышал, чтобы вы двое\nобсуждали что-то подобное в офисе.
+63 r190#6
+ E: But at least during my time in the office,\nI never heard you two talking about that.
+ R: по крайней мере, пока я работал в офисе,\nя никогда не слышал, чтобы вы двое об этом говорили.
+64 r191
+ E: In that case...
+ R: в таком случае...
+65 r192
+ E: Maybe it was Mafuyu?
+ R: может быть, это была мафую?
+66 r193#4
+ E: I dunno. Have you even seen her lately, though,\nYagami-san? I thought, you know.
+ R: не знаю. а вы ее видели в последнее время,\nягами-сан? я подумал, ну, знаете...
+67 r193#6
+ E: Maybe... But Yagami-san, have you\nseen her that recently? In Kamurocho?
+ R: может быть... но ягами-сан, вы ее\nвидели в последнее время? в камурочо?
+68 r194#4
+ E: Yeah, it's been a while.\nSo that means...
+ R: да, давно уже.\nзначит...
+69 r194#6
+ E: Recently...? Well, not in a while, no.\nIn that case...
+ R: в последнее время...? ну, довольно давно не видел, нет.\nв таком случае...
+70 r195#4
+ E: It must have been Ayabe.\nWhen we were drinking over at Tender.
+ R: должно быть, это был аябе.\nкогда мы выпивали в тендере.
+71 r195#6
+ E: It must have been Ayabe.\nOver at Tender.
+ R: должно быть, это был аябе.\nв тендере.
+72 r196
+ E: I definitely remember him\nmentioning Minister Kazami.
+ R: я точно помню, как он\nупоминал министра казама.
+73 r197#4
+ E: We were talking about how the Kyorei Clan\nended up in Kamurocho.
+ R: мы говорили о том, как клан кёрей\nоказался в камурочо.
+74 r197#6
+ E: Specifically, we were talking about why\nthe Kyorei came from Kansai to Kamurocho.
+ R: если быть точным, мы говорили о том, почему\nкёрей перебрались из кансай в камурочо.
+75 r198#4
+ E: Apparently they're being used as muscle for a\nconstruction company called the Kajihira Group.
+ R: похоже, их используют в качестве силовой поддержки для\nстроительной компании под названием "группа каджихира".
+76 r198#6
+ E: Apparently, the Kyorei are being used as muscle\nfor a construction company called the Kajihira Group.
+ R: похоже, кёрей используют в качестве силовой поддержки\nдля строительной компании под названием "группа каджихира".
+77 r199#4
+ E: A while back, Chairman Kajihira himself was going around\nlaying the political groundwork for a Tokyo revamp project.
+ R: некоторое время назад председатель каджихира сам занимался\nполитической подготовкой к проекту реконструкции токио.
+78 r199#6
+ E: And Chairman Kajihira himself has been laying\nthe groundwork for a Tokyo revamp for a while now.
+ R: и сам председатель каджихира уже давно\nготовит почву для реконструкции токио.
+79 r200
+ E: And one of the people he met with...\nwas Naohisa Kazami from the Ministry of Health.
+ R: и один из людей, с которыми он встречался...\nбыл наохиса казама из министерства здравоохранения.
+80 r201#4
+ E: Huh...
+ R: хм...
+81 r202#4
+ E: You'd think he'd go to the Ministry of Land, though.\nHis project has nothing to do with health.
+ R: хотя можно было бы подумать, что он обратится в министерство земельных ресурсов.\nего проект не имеет никакого отношения к здравоохранению.
+82 r202#6
+ E: Though... you'd think he'd go to the Ministry of Land.\nHis project has nothing to do with health.
+ R: хотя... можно было бы подумать, что он обратится в министерство земельных ресурсов.\nего проект не имеет никакого отношения к здравоохранению.
+83 r203#4
+ E: What would he gain from meeting Kazami?
+ R: что он мог получить от встречи \n с казамой?
+84 r203#6
+ E: What would he gain from Kazami?
+ R: что он мог получить от казамы?
+85 r204#4
+ E: That's true. Do you think it has\nto do with our case somehow?
+ R: это правда. думаешь, это как-то\nсвязано с нашим делом?
+86 r204#6
+ E: It does seem a little strange.\nDo you think it has to do with our case?
+ R: это действительно немного странно.\nдумаешь, это как-то связано с нашим делом?
+87 r205#4
+ E: <color=ｍonologue>(Minister Kazami's name won't stop coming up.\nIs that just coincidence, or something more...?)</color>
+ R: <color=ｍonologue>(имя министра казамы постоянно всплывает.\nэто просто совпадение или что-то большее...?)</color>
+88 r205#6
+ E: <color=ｍonologue>(Minister Kazami's name won't stop coming up.\nIs that just coincidence, or something more...?)</color>
+ R: <color=ｍonologue>(имя министра казамы все время всплывает.\nэто просто совпадение или что-то большее...?)</color>
+89 r206#4
+ E: I don't know. Depends on what\nthe two of them were talking about.
+ R: не знаю. зависит от того,\nо чем они вдвоем говорили.
+90 r206#6
+ E: Not sure. Depends on what Kajihira and Kazami\nwere talking about.
+ R: не уверен. зависит от того, о чем кадзихира и казама\nговорили.
+91 r207#4
+ E: In that case, maybe our Kajihira\nexpert can help us out with that.
+ R: в таком случае, может быть, наш эксперт по кадзихире\nпоможет нам разобраться.
+92 r207#6
+ E: In that case... maybe our Kajihira expert\ncan help us out with that.
+ R: в таком случае... может быть, наш эксперт по кадзихире\nпоможет нам разобраться.
+93 r208#4
+ E: Who?
+ R: кто?
+94 r208#6
+ E: Hm?
+ R: хм?
+95 r209#4
+ E: Sugiura-san. He used to work\nfor them, remember?
+ R: сугиура-сан. он раньше работал\nна них, помнишь?
+96 r209#6
+ E: Sugiura-san, of course.\nHe used to work for them, remember?
+ R: сугиура-сан, конечно же.\nон раньше работал на них, помнишь?
+97 r210#4
+ E: Oh yeah!
+ R: точно!
+98 r210#6
+ E: There we go.
+ R: вот оно.
+99 r211#4
+ E: So you wanna know how\nKajihira and Kazami are connected?
+ R: итак, ты хочешь знать, как\nкадзихира и казама связаны?
+100 r211#6
+ E: I get the picture. So, you wanna know\nhow Kajihira and Kazami are connected?
+ R: понял. значит, ты хочешь знать,\nкак кадзихира и казама связаны?
+101 r212#4
+ E: Yeah. Any way you can find that out?
+ R: ага. есть какой-нибудь способ это выяснить?
+102 r212#6
+ E: Yup. Any way you can\nfind that out?
+ R: да. есть какой-нибудь способ\nэто выяснить?
+103 r213#4
+ E: Not really sure, but I'll give it a shot.
+ R: не совсем уверен, но я попробую.
+104 r213#6
+ E: Not really sure,\nbut I'll give it a shot.
+ R: не совсем уверен,\nно я попробую.
+105 r214
+ E: Thanks.
+ R: спасибо.

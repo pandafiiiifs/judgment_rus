@@ -1,0 +1,148 @@
+## speech_list_judge_main_c11
+1 r262#4 [единообразие; единообразие, имя/термин]
+ -1 Talked to Shintani before the trial.\nAnd told him this. | я поговорил с синтани перед судом.\nи сказал ему вот что.
+ E: If the pieces fall into place and I hang for this...\nLook into Shono at the ADDC.
+ O: если всё сложится и меня повесят за это...\nкопни под сёно из ациз.
+ N: если всё сложится так, что меня повесят...\nкопни под сёно из addc.
+ W: «ациз» — ошибочная аббревиатура; addc — по словарю
+ +1 So you told him about the deal\nyou made with Ichinose. | так ты рассказал ему о сделке,\nкоторую заключил с ичиносэ.
+2 r262#6 [единообразие; единообразие, имя/термин]
+ -1 Before the trial, I sat down with Shintani.\nTold him this: | перед судом я поговорил с синтани.\nсказал ему вот что:
+ E: "If the pieces fall into place, and I hang for this...\nlook into Shono at the ADDC."
+ O: "если всё сложится, и меня повесят за это...\nкопни под сёно из ациз".
+ N: если всё сложится так, что меня повесят...\nкопни под сёно из addc.
+ W: то же
+ +1 So he knew everything? You told Shintani\nabout your deal with Ichinose? | так он знал всё? ты рассказал синтани\nо своей сделке с ичиносэ?
+3 r265#6 [калька; калька]
+ -1 I didn't exactly get into the shit with Ichinose.\nI only mentioned Shono. | не совсем так. я упомянул только сёно.\nв дерьмо с ичиносэ я его не посвящал.
+ E: All the same... if anyone found out I told Shintani...\nI'd be marked a snitch.
+ O: и всё же... если бы кто-то узнал, что я рассказал синтани...\nменя бы пометили как стукача.
+ N: и всё же... если бы кто-то узнал, что я рассказал синтани...\nменя бы записали в стукачи.
+ W: «marked a snitch» → не «пометили как стукача»
+ +1 That's why I told him, only go digging\nif shit really hits the fan. Otherwise, stay away. | поэтому я сказал ему копать, только если\nсовсем запахнет жареным. а иначе держаться подальше.
+4 r266#4 [калька; калька]
+ -1 But if anyone found out I spilled the beans to Shintani,\nwell... I'd be betrayin' the cause. | но если бы кто-то узнал, что я слил инфу синтани,\nну... я бы предал дело.
+ E: So I told the bastard.\nOnly go digging if shit really hits the fan.
+ O: поэтому я сказал этому ублюдку:\nкопать, только если дерьмо действительно польётся на вентилятор.
+ N: поэтому я сказал этому ублюдку:\nкопать, только если совсем запахнет жареным.
+ W: «shit hits the fan» → не «дерьмо польётся на вентилятор»
+ +1 Why did he call Shono if he knew it was that important\nto you? Why'd he start digging it up? | зачем он позвонил сёно, если знал, что это так важно\nдля тебя? зачем он начал копать?
+5 r266#6 [калька; калька]
+ -1 All the same... if anyone found out I told Shintani...\nI'd be marked a snitch. | и всё же... если бы кто-то узнал, что я рассказал синтани...\nменя бы записали в стукачи.
+ E: That's why I told him, only go digging\nif shit really hits the fan. Otherwise, stay away.
+ O: поэтому я сказал ему, копать, только если дерьмо\nдействительно польётся на вентилятор. иначе, держаться подальше.
+ N: поэтому я сказал ему копать, только если\nсовсем запахнет жареным. а иначе держаться подальше.
+ W: то же; лишние запятые
+ +1 If he knew it was that big a deal for you...\nthen why did he call Shono directly? | если он знал, что это так важно для тебя...\nтогда зачем он позвонил сёно напрямую?
+6 r270#4 [калька; калька]
+ -1 You wanna hear? | хочешь послушать?
+ E: <color=ｍonologue>(Why did Shintani go out of his way\nto call Shono?)</color>
+ O: <color=ｍonologue>(почему синтани так старался\nпозвонить сёно?)</color>
+ N: <color=ｍonologue>(зачем синтани понадобилось\nзвонить сёно?)</color>
+ W: «go out of his way» → не «так старался»
+ +1 Yeah, do tell. | да, рассказывай.
+7 r270#6 [калька; калька]
+ -1 You wanna hear? | хочешь послушать?
+ E: <color=ｍonologue>(Why did Shintani go out of his way\nto call Shono?)</color>
+ O: <color=ｍonologue>(почему синтани так старался\nпозвонить сёно?)</color>
+ N: <color=ｍonologue>(зачем синтани понадобилось\nзвонить сёно?)</color>
+ W: «go out of his way» → не «так старался»
+ +1 Sure. Let's hear it. | конечно. давай послушаем.
+8 r272#4 [калька; калька]
+ -1 Yeah, do tell. | да, рассказывай.
+ E: My guess? He didn't wanna\nlet you hog all the glory.
+ O: моя догадка? он не хотел,\nчтобы ты забрал себе всю славу.
+ N: по-моему, он не хотел,\nчтобы вся слава досталась тебе.
+ W: «my guess?» → не «моя догадка?»
+ +1 Huh? | а?
+9 r272#6 [калька; калька]
+ -1 Sure. Let's hear it. | конечно. давай послушаем.
+ E: You know Shintani. He didn't wanna let you\nhog all the glory.
+ O: знаешь синтани. он не хотел, чтобы ты\nзабрал себе всю славу.
+ N: ты же знаешь синтани. он не хотел, чтобы\nвся слава досталась тебе.
+ W: «you know Shintani» — без «ты» звучит как вопрос
+ +1 Huh? | а?
+10 r276#6 [калька; калька]
+ -1 Shintani got recognition...\nbut it was only by association. | синтани получил признание...\nно лишь благодаря тебе.
+ E: Nobody said it. Not to his face.\nBut everyone knew.
+ O: никто не говорил этого. не в лицо ему.\nно все знали.
+ N: никто не говорил этого. по крайней мере, в лицо.\nно все знали.
+ W: «not to his face» → не «не в лицо ему»
+ +1 But that didn't stop you.\nYou just kept one-upping the guy. | но это тебя не остановило.\nты продолжал его затыкать за пояс.
+11 r284#4 [смысл; смысл]
+ -1 Shintani wanted to find the truth before\nyou did. Wanted to earn his time in the sun. | синтани хотел найти правду раньше\nтебя. хотел заслужить свой звёздный час.
+ E: Heh. You might as well let\nthis Mole shit go.
+ O: хех. ты бы ещё бросил\nэто дело крота.
+ N: хех. можешь смело бросать\nэто дело с кротом.
+ W: «you might as well let this go» — можешь бросать, а не «ты бы ещё бросил»
+ +1 Think this is some kind of yakuza pissing contest, do you?\nCome on! The Mole is way bigger than you know! | думаешь, это какие-то разборки якудза?\nда ладно! крот — птица куда более высокого полёта!
+12 r285#4 [калька; калька]
+ -1 Heh. You might as well let\nthis Mole shit go. | хех. можешь смело бросать\nэто дело с кротом.
+ E: Think this is some kind of yakuza pissing contest, do you?\nCome on! The Mole is way bigger than you know!
+ O: думаешь, это какие-то разборки якудза?\nда ладно! крот намного крупнее, чем ты думаешь!
+ N: думаешь, это какие-то разборки якудза?\nда ладно! крот — птица куда более высокого полёта!
+ W: «крот намного крупнее» — дословно
+ +1 And that's why he called the ADDC?\nTo investigate the killings himself? | и поэтому он позвонил в addc?\nчтобы самому расследовать убийства?
+13 r285#6 [калька; калька]
+ -1 You're never gonna find the Mole. | можешь забыть про этого крота.
+ E: You think this is just some yakuza dispute?\nThe Mole is bigger than any of that shit!
+ O: думаешь, это просто какие-то разборки якудза?\nкрот намного крупнее, чем всё это дерьмо!
+ N: думаешь, это просто какие-то разборки якудза?\nкрот — птица куда более высокого полёта!
+ W: то же
+ +1 So, Shintani... was trying to investigate the killings himself?\nThat's why he called the ADDC? | так синтани... пытался сам расследовать убийства?\nпоэтому он позвонил в addc?
+14 r286#4 [единообразие; единообразие, имя/термин]
+ -1 Think this is some kind of yakuza pissing contest, do you?\nCome on! The Mole is way bigger than you know! | думаешь, это какие-то разборки якудза?\nда ладно! крот — птица куда более высокого полёта!
+ E: And that's why he called the ADDC?\nTo investigate the killings himself?
+ O: и поэтому он позвонил в ациз?\nчтобы самому расследовать убийства?
+ N: и поэтому он позвонил в addc?\nчтобы самому расследовать убийства?
+ W: «ациз» — ошибочная аббревиатура; addc — по словарю
+ +1 That's my theory. Can't back it up, though.\nEither way, the end result was the same. | это моя теория. доказать её не могу.\nтак или иначе, результат один.
+15 r286#6 [единообразие; единообразие, имя/термин]
+ -1 You think this is just some yakuza dispute?\nThe Mole is bigger than any of that shit! | думаешь, это просто какие-то разборки якудза?\nкрот — птица куда более высокого полёта!
+ E: So, Shintani... was trying to investigate the killings himself?\nThat's why he called the ADDC?
+ O: так синтани... пытался сам расследовать убийства?\nпоэтому он позвонил в ациз?
+ N: так синтани... пытался сам расследовать убийства?\nпоэтому он позвонил в addc?
+ W: то же
+ +1 Sounds pretty fuckin' logical to me.\nEither way, we know how it ended. | звучит чертовски логично.\nтак или иначе, мы знаем, чем всё закончилось.
+16 r287#4 [калька; калька]
+ -1 And that's why he called the ADDC?\nTo investigate the killings himself? | и поэтому он позвонил в addc?\nчтобы самому расследовать убийства?
+ E: That's my theory. Can't back it up, though.\nEither way, the end result was the same.
+ O: это моя теория. не могу её доказать.\nв любом случае, результат один.
+ N: это моя теория. доказать её не могу.\nтак или иначе, результат один.
+ W: «either way» → не «в любом случае»
+ +1 Ichinose found out Shintani was trying to get\nin touch with Shono. Signed his own death sentence. | ичиносэ узнал, что синтани пытался связаться\nс сёно. подписал себе смертный приговор.
+17 r287#6 [калька; калька]
+ -1 So, Shintani... was trying to investigate the killings himself?\nThat's why he called the ADDC? | так синтани... пытался сам расследовать убийства?\nпоэтому он позвонил в addc?
+ E: Sounds pretty fuckin' logical to me.\nEither way, we know how it ended.
+ O: звучит чертовски логично.\nв любом случае, мы знаем, чем всё закончилось.
+ N: звучит чертовски логично.\nтак или иначе, мы знаем, чем всё закончилось.
+ W: то же
+ +1 Shintani definitely tried to get in touch with Shono.\nAnd Ichinose sniffed that out. | синтани определённо пытался связаться с сёно.\nи ичиносэ это просёк.
+18 r292#4 [смысл; смысл]
+ -1 So... I had no choice but to silence Shintani.\nI even paid for the job outta my own pocket. | так что... пришлось мне убрать синтани.\nя даже заплатил за работу из своего кармана.
+ E: And when it came to setting up\na fall guy... we picked Ayabe.
+ O: а когда дело дошло до подставы...\nмы выбрали аябэ.
+ N: а когда дело дошло до козла отпущения...\nмы выбрали аябэ.
+ W: «fall guy» — козёл отпущения, а не «подстава»
+ +1 Stay outta this, boss! | не лезь, босс!
+19 r292#6 [смысл; смысл]
+ -1 So it fell to me. I had no choice but to silence Shintani.\nCalled the Mole... paid for the job outta my own pocket. | так что это выпало мне. пришлось убрать синтани.\nпозвонил кроту... заплатил из своего кармана.
+ E: And when we needed a fall guy...\nwe picked Ayabe.
+ O: а когда нам понадобилась подстава...\nмы выбрали аябэ.
+ N: а когда нам понадобился козёл отпущения...\nмы выбрали аябэ.
+ W: то же
+ +1 Boss! Stay out of our way! | босс! прочь с дороги!
+20 r295#4 [калька; калька]
+ -1 Let the captain go! | отпустите капитана!
+ E: Tak! Get these guys off of me!
+ O: так! убери этих парней от меня!
+ N: так! сними их с меня!
+ W: «get these guys off of me» → не «убери этих парней от меня»
+ +1 Come on, do something! | давай, сделай что-нибудь!
+21 r295#6 [калька; калька]
+ -1 Let the captain go! | отпустите капитана!
+ E: Tak! Get these guys off of me!
+ O: так! убери этих парней от меня!
+ N: так! сними их с меня!
+ W: «get these guys off of me» → не «убери этих парней от меня»
+ +1 Dammit! Come on, do something! | чёрт! давай, сделай что-нибудь!

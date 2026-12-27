@@ -1,0 +1,148 @@
+## speech_list_judge_main_c01
+1 r1532#4 [смысл; смысл, имя/термин]
+ -1 You're kidding me. | ты шутишь.
+ E: Just around midnight on the day of the crime, this guy\nSeiya got hit by Hamura, then saw him go to the sauna.
+ O: как раз около полуночи в день преступления этот парень,\nсэйя, был сбит хамурой, а затем видел, как тот пошёл в сауну.
+ N: как раз около полуночи в день преступления хамура ударил\nэтого парня, сэйю, а потом тот видел, как хамура пошёл в сауну.
+ W: «got hit» — его ударили, а не «был сбит»
+ +1 It was apparently right by Kyushu No. 1 Star.\nIf they have a security camera, it would've caught everything. | это было прямо возле "кюсю итибан боси".\nесли у них есть камера наблюдения, она должна была всё заснять.
+2 r1532#6 [смысл; смысл, имя/термин]
+ -1 Seriously? | серьёзно?
+ E: Just around midnight on the day of the crime,\nthis host Seiya got hit by Hamura, then saw him go to the sauna.
+ O: как раз около полуночи в день преступления\nэтот хост, сэйя, был сбит хамурой, а затем видел, как тот пошёл в сауну.
+ N: как раз около полуночи в день преступления хамура\nударил этого хоста, сэйю, а потом тот видел, как хамура пошёл в сауну.
+ W: то же, вариант #6
+ +1 It was apparently right by Kyushu No. 1 Star.\nIf they have a security camera... it would've caught everything. | это было прямо возле "кюсю итибан боси".\nесли у них есть камера наблюдения... она должна была всё заснять.
+3 r1534#4 [калька; калька]
+ -1 It was apparently right by Kyushu No. 1 Star.\nIf they have a security camera, it would've caught everything. | это было прямо возле "кюсю итибан боси".\nесли у них есть камера наблюдения, она должна была всё заснять.
+ E: I'm heading to check it out now.
+ O: я иду проверить это сейчас.
+ N: сейчас как раз иду проверить.
+ W: «I'm heading to check it out now» → не «я иду проверить это сейчас»
+ +1 Hold up, Isn't that near KJ Art?\nThose Kyorei guys won't be happy to see you. | погоди, разве это не рядом с kj art?\nэтим ребятам из кёрэй не понравится тебя там видеть.
+4 r1538#4 [смысл; смысл, имя/термин]
+ -1 Heh, fair enough.\nLater. | хех, справедливо.\nпока.
+ E: <color=ｍonologue>(This is where Seiya got hit.\nA security camera would have caught something...)</color>
+ O: <color=ｍonologue>(здесь сэйя был сбит.\nкамера наблюдения должна была что-то поймать...)</color>
+ N: <color=ｍonologue>(здесь хамура ударил сэйю.\nкамера наблюдения должна была что-то поймать...)</color>
+ W: «got hit» — его ударили, а не «был сбит»
+ +1 <color=ｍonologue>(So there <font_kind=yakuza_italic>is</font_kind> a camera!)</color> | <color=ｍonologue>(так там есть камера!)</color>
+5 r1538#6 [смысл; смысл, имя/термин]
+ -1 Heh, fair enough.\nLater. | хех, справедливо.\nпока.
+ E: <color=ｍonologue>(This is where Seiya got hit.\nA security camera would have caught something...)</color>
+ O: <color=ｍonologue>(здесь сэйя был сбит.\nкамера наблюдения должна была что-то поймать...)</color>
+ N: <color=ｍonologue>(здесь хамура ударил сэйю.\nкамера наблюдения должна была что-то поймать...)</color>
+ W: «got hit» — его ударили, а не «был сбит»
+ +1 <color=ｍonologue>(So there <font_kind=yakuza_italic>is</font_kind> a camera!)</color> | <color=ｍonologue>(так там есть камера!)</color>
+6 r1543#4 [калька; калька]
+ -1 <color=ｍonologue>(I've dealt with enough of these things for today.)</color> | <color=ｍonologue>(я уже достаточно с этим навозился\nза сегодня.)</color>
+ E: <color=ｍonologue>(The place is dingy, but damn if it isn't good.)</color>
+ O: <color=ｍonologue>(место грязное, но, чёрт возьми, оно \n хорошее.)</color>
+ N: <color=ｍonologue>(место обшарпанное, но, чёрт возьми,\nвкусно.)</color>
+ W: «damn if it isn't good» — о еде; «оно хорошее» — калька
+ +1 <color=ｍonologue>(Their ramen is a Kamurocho classic.)</color> | <color=monologue>(их рамэн — классика камуротё.)</color>
+7 r1543#6 [калька; калька]
+ -1 <color=ｍonologue>(I've dealt with enough of these things for today.)</color> | <color=ｍonologue>(я уже достаточно с этим навозился\nза сегодня.)</color>
+ E: <color=ｍonologue>(The place is dingy, but damn if it isn't good.)</color>
+ O: <color=ｍonologue>(место грязное, но, чёрт возьми, оно \n хорошее.)</color>
+ N: <color=ｍonologue>(место обшарпанное, но, чёрт возьми,\nвкусно.)</color>
+ W: «damn if it isn't good» — о еде; «оно хорошее» — калька
+ +1 <color=ｍonologue>(Their ramen is a Kamurocho classic.)</color> | <color=monologue>(их рамэн — классика камуротё.)</color>
+8 r1548#4 [калька; калька]
+ -1 Think I did.\nCheck out that camera. | кажется, да.\nвзгляни на ту камеру.
+ E: We're in the clear if that thing\nputs Hamura here at midnight.
+ O: мы чисты, если эта штука\nзасекла хамуру здесь в полночь.
+ N: если эта штука засекла хамуру\nздесь в полночь, дело в шляпе.
+ W: «we're in the clear» → не «мы чисты»
+ +1 And if it doesn't? | а если нет?
+9 r1548#6 [калька; калька]
+ -1 Think I did.\nLook, there's a camera. | кажется, да.\nсмотри, там камера.
+ E: If that captured Hamura's fight with the host,\nhis alibi's solid. We're in the clear.
+ O: если она засняла драку хамуры с хостом,\nего алиби железное. мы чисты.
+ N: если она засняла драку хамуры с хостом,\nего алиби железное. дело в шляпе.
+ W: то же, вариант #6
+ +1 And if it didn't? | а если нет?
+10 r1550#4 [калька; калька]
+ -1 And if it doesn't? | а если нет?
+ E: Let's... Let's try and stay optimistic.
+ O: давай... давай постараемся мыслить оптимистично.
+ N: давай... давай не будем унывать.
+ W: «let's try and stay optimistic» → не «постараемся мыслить оптимистично»
+ +1 Well, camera.\nYou got good news for us or what? | ну, камера.\nесть для нас хорошие новости или как?
+11 r1551#6 [калька; калька]
+ -1 Well, if it didn't...\nLet's not think about that. | ну, если нет...\nдавай не будем об этом думать.
+ E: Heh. Well, it must've caught <font_kind=yakuza_italic>something</font_kind>.\nGuess we'll see.
+ O: хех. ну, она должна была что-то заснять.\nполагаю, мы увидим.
+ N: хех. ну, она должна была что-то заснять.\nсейчас увидим.
+ W: «guess we'll see» → не «полагаю, мы увидим»
+ +1 What happened in there, Seiya? | что там произошло, сейя?
+12 r1554#4 [смысл; смысл]
+ -1 I... I can't do it. I'm so sorry. | я... я не могу.\nмне очень жаль.
+ E: But why!? You were all ready to go this morning!
+ O: но почему!? ты же был готов \n пойти этим утром!
+ N: но почему!? утром ты же был\nна всё согласен!
+ W: «you were all ready to go» — был готов дать показания, а не «готов пойти»
+ +1 I... got a phone call earlier. | мне... мне позвонили ранее.
+13 r1554#6 [смысл; смысл]
+ -1 I... I can't do it.\nI'm so sorry. | я... я не могу.\nмне очень жаль.
+ E: But why not!?\nYou were all ready to go this morning!
+ O: но почему нет!?\nты же был готов пойти этим утром!
+ N: но почему!?\nутром ты же был на всё согласен!
+ W: «you were all ready to go» — был готов дать показания, а не «готов пойти»
+ +1 I... got a phone call earlier. | мне... мне позвонили ранее.
+14 r1568#4 [калька; калька, имя/термин]
+ -1 A trial doesn't mean shit\nif you can't protect your witness! | суд ни хрена не значит,\nесли ты не можешь защитить своего свидетеля!
+ E: Buy me as much time as you can.\nI'll get Seiya's sister back.
+ O: выиграй мне столько времени, сколько сможешь.\nя верну сестру сейи.
+ N: потяни время, сколько сможешь.\nя верну сестру сейи.
+ W: «buy me as much time as you can» → не «выиграй мне столько времени»
+ +1 I'm the one who dragged you into this.\nI'll be the one to drag you out. Promise. | это я втянул тебя в это.\nи я вытащу тебя. обещаю.
+15 r1568#6 [калька; калька, имя/термин]
+ -1 A trial doesn't mean shit if you\ncan't protect your witness! | суд ни хрена не значит, если ты не\nможешь защитить своего свидетеля!
+ E: Buy me as much time as you can.\nI'll get Seiya's sister back, no matter what.
+ O: выиграй мне столько времени, сколько сможешь.\nя верну сестру сейи, чего бы это ни стоило.
+ N: потяни время, сколько сможешь.\nя верну сестру сейи, чего бы это ни стоило.
+ W: то же, вариант #6
+ +1 I'm the one who dragged you into this.\nI'll be the one to drag you and your sister out. Promise. | это я втянул тебя в это.\nи я вытащу тебя и твою сестру. обещаю.
+16 r1575#4 [калька; калька]
+ -1 I'm right around the corner. | я уже за углом.
+ E: Place looks kinda deserted, blinds down and everything.\nAre we sure this is where they've got her?
+ O: место выглядит пустынно, жалюзи опущены и всё такое.\nмы уверены, что они держат её здесь?
+ N: там вроде как пусто, жалюзи опущены и всё такое.\nмы уверены, что они держат её здесь?
+ W: «place looks kinda deserted» → не «место выглядит пустынно»
+ +1 They're from Kansai, remember?\nThey can't have that many hideouts. | они из кансая, помнишь?\nу них не может быть много укрытий.
+17 r1575#6 [калька; калька]
+ -1 On my way. Almost there. | я в пути. почти на месте.
+ E: Place looks kinda deserted, blinds down and everything.\nDunno if anyone's even here. You sure they've got her?
+ O: место выглядит пустынно, жалюзи опущены и всё такое.\nне уверен, что тут вообще кто-то есть. ты уверен, что они держат её здесь?
+ N: там вроде как пусто, жалюзи опущены и всё такое.\nне уверен, что тут вообще кто-то есть. ты уверен, что она здесь?
+ W: то же, вариант #6
+ +1 The Kyorei aren't from around here.\nThey can't have that many hideouts. | кёрэй не здешние.\nу них не может быть много укрытий.
+18 r1577#4 [калька; калька]
+ -1 They're from Kansai, remember?\nThey can't have that many hideouts. | они из кансая, помнишь?\nу них не может быть много укрытий.
+ E: Plus...
+ O: плюс...
+ N: к тому же...
+ W: «plus...» → не «плюс...»
+ +1 Plus what? | к тому же что?
+19 r1577#6 [калька; калька]
+ -1 The Kyorei aren't from around here.\nThey can't have that many hideouts. | кёрэй не здешние.\nу них не может быть много укрытий.
+ E: Plus...
+ O: плюс...
+ N: к тому же...
+ W: «plus...» → не «плюс...»
+ +1 Plus what? | к тому же что?
+20 r1578#4 [калька; калька]
+ -1 Plus... | к тому же...
+ E: Plus what?
+ O: плюс что?
+ N: к тому же что?
+ W: «plus what?» → не «плюс что?»
+ +1 I bet there's a reason all the blinds are down.\nIf anything, that makes it more suspicious. | жалюзи опущены не просто так, готов поспорить.\nэто как раз подозрительно.
+21 r1578#6 [калька; калька]
+ -1 Plus... | к тому же...
+ E: Plus what?
+ O: плюс что?
+ N: к тому же что?
+ W: «plus what?» → не «плюс что?»
+ +1 I bet there's a reason all the blinds are down.\nIf anything, that makes it <font_kind=yakuza_italic>more</font_kind> likely they have her. | жалюзи опущены не просто так, готов поспорить.\nтем вероятнее, что она у них.

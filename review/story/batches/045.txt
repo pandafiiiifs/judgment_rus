@@ -1,0 +1,296 @@
+## speech_list_judge_main_c04
+1 r235#6
+ E: So Hamura's been in hiding since last night.\nMaybe you heard? Hasn't been seen in the office.
+ R: итак, хамура скрывается с прошлой ночи.\nможет, слышал? его не видели в офисе.
+2 r236
+ E: Not even the cops can find the guy.
+ R: даже копы не могут его найти.
+3 r237#4
+ E: ...Yeah, Higashi told us as much, actually.
+ R: ...да, хигаши уже нам это рассказал.
+4 r237#6
+ E: Higashi already gave us that.
+ R: хигаши уже нам это рассказал.
+5 r238#4
+ E: You charging us for this old news?\nI'm starting to wonder here...
+ R: ты что, берёшь с нас деньги за старые новости?\nя начинаю сомневаться...
+6 r238#6
+ E: Is that all a drink buys these days?\nAyabe, you're price gouging us.
+ R: это всё, что можно купить на один стакан в наши дни?\nаябе, ты задираешь цены.
+7 r239#4
+ E: Okay, okay. Fine.
+ R: ладно, ладно. хорошо.
+8 r239#6
+ E: I get it, guys...
+ R: я понял, ребята...
+9 r240#4
+ E: You want answers, go ahead and ask.\nEverything's on the house for tonight.
+ R: хотите ответов, спрашивайте.\nсегодня всё за счёт заведения.
+10 r240#6
+ E: Whatever you wanna know, just ask.\nIt's on the house this time.
+ R: что хотите узнать, просто спросите.\nсегодня за мой счёт.
+11 r241#4
+ E: I'd rather talk business\nthan sit here in silence anyway.
+ R: я лучше поговорю о делах,\nчем буду сидеть здесь в тишине.
+12 r241#6
+ E: Sure beats the three of us\nsitting here bored and quiet.
+ R: лучше, чем нам троим\nсидеть здесь скучать в тишине.
+13 r242#4
+ E: Sounds good to me.\nLemme think...
+ R: звучит неплохо.\nдай подумать...
+14 r242#6
+ E: Now there's a bargain.\nLet's see...
+ R: вот это предложение.\nпосмотрим...
+15 r243#4
+ E: Why are the Kyorei in Kamurocho to begin with?\nWhat's a Kansai group doing this far from home?
+ R: почему кёрей вообще в камурочо?\nчто кансайская группировка делает так далеко от дома?
+16 r243#6
+ E: I've been wondering. Why are the Kyorei\nin Kamurocho at all? They're Kansai-based.
+ R: мне вот интересно. почему кёрей\nвообще в камурочо? они же из кансая.
+17 r244#4
+ E: 'Cause they wanted turf in Tokyo, duh.
+ R: потому что они хотели территорию в \n токио, очевидно.
+18 r244#6
+ E: Easy. 'Cause they wanted turf in Tokyo.
+ R: просто. потому что они хотели территорию \n в токио.
+19 r245#4
+ E: Even if it meant war with the Tojo?
+ R: даже если это означало войну с \n тодзё?
+20 r245#6
+ E: Even if it meant war\nwith the Tojo Clan?
+ R: даже если это означало войну\nс кланом тодзё?
+21 r246#4
+ E: They couldn't have the numbers for that.
+ R: у них не могло быть для \n этого достаточно людей.
+22 r246#6
+ E: They don't have the numbers for that.
+ R: у них нет для этого достаточно \n людей.
+23 r247#4
+ E: True. Compared to the Tojo's 25,000...\nThe Kyorei have a meager 1,000 at most.
+ R: верно. по сравнению с 25 000 тодзё...\nу кёрей максимум жалкие 1 000.
+24 r247#6
+ E: True. Compared to the Tojo's 25,000,\nthe Kyorei have a meager 1,000 at most.
+ R: верно. по сравнению с 25 000 тодзё,\nу кёрей максимум жалкие 1 000.
+25 r248#4
+ E: Plus Kamurocho's not exactly\ntheir home turf.
+ R: плюс камурочо - не совсем\nих родная территория.
+26 r248#6
+ E: Plus Kamurocho's not exactly\ntheir home turf. Not even close.
+ R: плюс камурочо — не совсем\nих территория. даже близко нет.
+27 r249#4
+ E: By that logic,\nthey don't stand a chance.
+ R: по этой логике,\nу них нет ни единого шанса.
+28 r249#6
+ E: They shouldn't stand a chance.
+ R: у них не должно быть ни \n единого шанса.
+29 r250#4
+ E:  And yet they've been here almost two years now.\nCrazy when you think about it.
+ R: и тем не менее они здесь уже почти два года.\nс ума сойти, когда об этом подумаешь.
+30 r250#6
+ E: Yeah. And somehow the Kyorei have still been\nin Kamurocho for about two years now.
+ R: ага. и каким-то образом кёрей всё ещё\nв камурочо уже около двух лет.
+31 r251#4
+ E: Even the cops put money on the Tojo Clan\ncrushing them into dust.
+ R: даже копы ставили на то, что клан тодзё\nсотрёт их в порошок.
+32 r251#6
+ E: Everyone figured the Tojo would crush them.\nEven us cops were counting on it.
+ R: все думали, что тодзё раздавят их.\nдаже мы, копы, на это рассчитывали.
+33 r252#4
+ E: So what's the hold up then?
+ R: так в чём же задержка?
+34 r252#6
+ E: So, why didn't that happen?
+ R: так почему же этого не произошло?
+35 r253
+ E: The Kyorei has the backing of the Kajihira Group.\nIn other words, a lot of fucking money.
+ R: кёрей поддерживает группа кадзихира.\nдругими словами, до хрена денег.
+36 r254#4
+ E: Kajihira... Isn't he a construction bigwig?
+ R: кадзихира... разве он не строительный босс?
+37 r254#6
+ E: Kajihira? Construction company, right?
+ R: кадзихира? строительная компания, верно?
+38 r255#4
+ E: Yup. And one of his subsidiaries\nis the perfect Kyorei cover.
+ R: ага. и одна из его дочерних компаний\n— идеальное прикрытие для кёрей.
+39 r255#6
+ E: Yup. And they've got a subsidiary\naround here. The perfect Kyorei front.
+ R: ага. и у них есть дочерняя компания\nздесь. идеальная ширма для кёрей.
+40 r256#4
+ E: I suppose you'd know\nit better as KJ Art.
+ R: полагаю, ты знаешь её\nлучше как kj art.
+41 r256#6
+ E: You might know it as KJ Art.
+ R: ты, возможно, знаешь её как kj \n art.
+42 r257#4
+ E: Yeah, we're familiar.
+ R: да, знакомы.
+43 r257#6
+ E: I get it.
+ R: понятно.
+44 r258
+ E: <color=ｍonologue>(Makes sense. They'd never have made inroads in Kamurocho\nwithout some big time financial backing.)</color>
+ R: <color=ｍonologue>(вполне логично. они бы никогда не проникли в камурочо\nбез серьёзной финансовой поддержки.)</color>
+45 r259#4
+ E: What does Kajihira have to do with the Kyorei?\nWhy is he funding yakuza?
+ R: какое отношение кадзихира имеет к кёрей?\nзачем он финансирует якудза?
+46 r259#6
+ E: What does Kajihira have to do with the Kyorei?\nWhat does he get out of funding yakuza?
+ R: какое отношение кадзихира имеет к кёрей?\nчто он получает от финансирования якудза?
+47 r260#4
+ E: Probably so he can expand east out of Kansai.\nThe real money's out here anyway.
+ R: вероятно, для того, чтобы расшириться на восток из кансай.\nнастоящие деньги всё равно здесь.
+48 r260#6
+ E: Tokyo's valuable territory for expansion.\nNot for the Kyorei Clan. For Kajihira.
+ R: токио — ценная территория для экспансии.\nне для клана кёрей. для кадзихиры.
+49 r261#4
+ E: From what I hear, he's got some big\nredevelopment plans for Tokyo.
+ R: насколько я слышал, у него есть большие\nпланы по перестройке токио.
+50 r261#6
+ E: I hear he's got some big\nredevelopment plans for Tokyo.
+ R: я слышал, у него есть большие\nпланы по перестройке токио.
+51 r262#4
+ E: What kinda plans are we talking?
+ R: о каких планах идёт речь?
+52 r262#6
+ E: Redevelopment? What kind?
+ R: перестройка? какая?
+53 r263
+ E: Not a clue. But if they're comin' from Kansai\nto do it, shit's gotta be important.
+ R: без понятия. но если они едут из кансай\nради этого, дело должно быть важным.
+54 r264#4
+ E: And there's always dirty work\nwith those kinda jobs, y'know?
+ R: и с такими делами всегда связана \n грязная работа, понимаешь?
+55 r264#6
+ E: And... those kind of projects bring\na lot of dirty work with them, huh?
+ R: и... такие проекты приносят\nс собой много грязной работы, да?
+56 r265
+ E: Like what?
+ R: например?
+57 r266#4
+ E: Evictions. Land sharks.\nLaying the political groundwork.
+ R: выселения. земельные акулы.\nподготовка политической почвы.
+58 r266#6
+ E: Evictions, land sharks...\nPolitical groundwork, you know?
+ R: выселения, земельные акулы...\nполитическая подготовка, понимаешь?
+59 r267#4
+ E: The Kyorei's handling all that shit for Kajihira.\nLeast that's the word on the street.
+ R: кёрей занимается всем этим дерьмом для кадзихиры.\nпо крайней мере, так говорят на улицах.
+60 r267#6
+ E: Kajihira's leaving all that shit to the Kyorei.\nLeast that's the rumor.
+ R: кадзихира оставляет всё это дерьмо кёрей.\nпо крайней мере, ходят такие слухи.
+61 r268#4
+ E: Yeah, thanks. These rumors of yours\nare gonna do us a ton of good.
+ R: да, спасибо. эти твои слухи\nнам очень помогут.
+62 r268#6
+ E: Well, rumor or not...\nThat was a helluva tip. Thanks a lot.
+ R: ну, слухи или нет...\nэто был чертовски хороший совет. большое спасибо.
+63 r269#4
+ E: Well what I know for sure is that the\nKajihira CEO's been up in Tokyo a lot lately.
+ R: ну, что я точно знаю, так это то, что\nгенеральный директор кадзихиры в последнее время часто бывает в токио.
+64 r269#6
+ E: The chairman of Kajihira's been coming to\nTokyo for a while. That much I know.
+ R: председатель кадзихиры приезжает в\nтокио уже некоторое время. вот что я знаю.
+65 r270#4
+ E: Schmoozing with politicians, government officials.\nEven Kazami, the head of the Ministry of Health.
+ R: заигрывает с политиками, государственными чиновниками.\nдаже с казами, главой минздрава.
+66 r270#6
+ E: Schmoozing with politicians, government officials.\nEven Minister Kazami, head of the Ministry of Health.
+ R: заигрывает с политиками, государственными чиновниками.\nдаже с министром казами, главой минздрава.
+67 r271#4
+ E: Why would a construction guy be talking to someone\nfrom the Health Ministry? What's the connection?
+ R: зачем строителю общаться с кем-то\nиз минздрава? какая связь?
+68 r271#6
+ E: A construction guy kissing that kind of ass?\nWhat's he trying to accomplish?
+ R: строитель лижет такую задницу?\nчего он пытается добиться?
+69 r272#4
+ E: Beats me. Point is, the Kyorei\naren't here just for yakuza shit.
+ R: понятия не имею. суть в том, что кёрей\nздесь не только ради якудза.
+70 r272#6
+ E: Beats me. But the Kyorei aren't just here\nfor yakuza shit. That's all I'm trying to say.
+ R: понятия не имею. но кёрей здесь не только\nради якудза. вот всё, что я пытаюсь сказать.
+71 r273#4
+ E: It's way more complicated than that.
+ R: всё гораздо сложнее.
+72 r273#6
+ E: It's way more complicated\nthan that.
+ R: всё гораздо сложнее\nэтого.
+73 r274
+ E: How are things in the\nMatsugane Family?
+ R: как дела в\nсемье мацуганэ?
+74 r275
+ E: Well, you already know\nabout the shooting.
+ R: ну, ты уже знаешь\nо стрельбе.
+75 r276
+ E4: Their hands are tied\nwhile the cops are running the show.
+ E6: Their hands are tied\nwhile the cops run the show.
+ R: их руки связаны,\nпока копы всем заправляют.
+76 r277#4
+ E: So, yeah.\nThey've been pretty quiet.
+ R: так что да.\nони довольно тихие.
+77 r277#6
+ E: So yeah, they've been pretty quiet.
+ R: так что да, они довольно тихие.
+78 r278#4
+ E: How's Kamurocho seemed to you lately?
+ R: как тебе показался камурочо в последнее \n время?
+79 r278#6
+ E: As far as you can tell,\nhow's Kamurocho been in general?
+ R: насколько ты можешь судить,\nкак обстоят дела в камурочо в целом?
+80 r279#4
+ E: Tense. And that shooting\nonly made things worse.
+ R: напряжённо. и эта стрельба\nтолько ухудшила ситуацию.
+81 r279#6
+ E: After last night,\nthings have gotten real tense.
+ R: после прошлой ночи\nстало очень напряжённо.
+82 r280#4
+ E: Nobody knows when the next fight'll break out.\nOr where a stray bullet might end up.
+ R: никто не знает, когда начнётся следующая драка.\nили куда может попасть шальная пуля.
+83 r280#6
+ E: Nobody knows when there'll be another fight\nor another stray bullet.
+ R: никто не знает, когда будет следующая драка\nили следующая шальная пуля.
+84 r281#4
+ E: Right. And our killer's only gone for yakuza so far,\nbut he could target anyone next.
+ R: верно. и наш убийца пока охотится только на якудза,\nно он может выбрать следующей целью кого угодно.
+85 r281#6
+ E: Right. The Mole's only gone for yakuza so far,\nbut he could target anyone next.
+ R: верно. "крот" пока охотится только на якудза,\nно он может выбрать следующей целью кого угодно.
+86 r282#4
+ E: Gunfights, a murderer on the loose...\nThis city's a mess.
+ R: перестрелки, убийца на свободе...\nэтот город в хаосе.
+87 r282#6
+ E: We've got gunfights, a murderer on the loose...\nThis city's a mess.
+ R: у нас перестрелки, убийца на свободе...\nэтот город в хаосе.
+88 r283#4
+ E: Heh, you got that right.\nBy the way...
+ R: хех, ты прав.\nкстати...
+89 r283#6
+ E: Heh. Ah, by the way...
+ R: хех. ах, кстати...
+90 r284#4
+ E: Hamura might've walked, but the cops're still\npretty fixated on this Mole case.
+ R: хамура, может, и вышел, но копы всё ещё\nдовольно зациклены на этом деле "крота".
+91 r284#6
+ E: That "Mole" nickname you cooked up?\nMade it into the police casefiles. 
+ R: эта кличка "крот", которую ты придумал?\nпопала в полицейские дела.
+92 r285#4
+ E: Even the public's wondering\nwho'll be next.
+ R: даже общественность задаётся вопросом,\nкто будет следующим.
+93 r285#6
+ E: Even the public's picking it up.
+ R: даже общественность подхватывает это.
+94 r286#4
+ E: ...Huh.
+ R: ...хм.
+95 r286#6
+ E: Niiice.
+ R: отлично.
+96 r287#4
+ E: Just wondering... How does it feel\nwhen people call you a dirty cop?
+ R: просто интересно... каково это,\nкогда тебя называют грязным копом?
+97 r287#6
+ E: Not to make a thing of it, but... How does it\nfeel when people call you a dirty cop?
+ R: не то чтобы я хотел раздувать из этого дело, но... каково это,\nкогда тебя называют грязным копом?
+98 r288#4
+ E: Eh, anyone who knows that side of me\nain't exactly a saint either, y'know?
+ R: э, любой, кто знает эту мою сторону,\nтоже не святой, понимаешь?

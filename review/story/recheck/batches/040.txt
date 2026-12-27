@@ -1,0 +1,176 @@
+## speech_list_judge_main_c03
+1 r362#4 [калька; калька]
+ -1 On my way to the Children's Park.\nThink I might run into the thief. | иду в детский парк.\nможет, наткнусь там на вора.
+ E: You mean the guy who robbed\nus is still in town?
+ O: ты имеешь в виду, что тот, кто ограбил\nнас, всё ещё в городе?
+ N: хочешь сказать, тот, кто ограбил\nнас, всё ещё в городе?
+ W: «you mean» → не «ты имеешь в виду, что»
+ +1 Not sure. But even if he isn't,\nI might find a lead or two. | не уверен. но даже если его нет,\nможет, найду пару зацепок.
+2 r363#4 [калька; калька]
+ -1 You mean the guy who robbed\nus is still in town? | хочешь сказать, тот, кто ограбил\nнас, всё ещё в городе?
+ E: Not sure. But even if he isn't,\nI might find a lead or two.
+ O: не уверен. но даже если его нет,\nя могу найти пару зацепок.
+ N: не уверен. но даже если его нет,\nможет, найду пару зацепок.
+ W: «I might find» → не «я могу найти»
+ +1 According to Ayabe, the thief\nwas a homeless guy by the name of Red Nose. | по словам аябе, вор\nбыл бездомным по имени красный нос.
+3 r363#6 [калька; калька]
+ -1 Wait, you mean the thief is still in Kamurocho?\nEven after pissing off the yakuza? | погоди, ты хочешь сказать, что вор всё ещё в камурочо?\nдаже после того, как разозлил якудза?
+ E: Even if he isn't,\nI might find a lead or two.
+ O: даже если его нет,\nя могу найти пару зацепок.
+ N: даже если его нет,\nможет, найду пару зацепок.
+ W: то же, вариант #6
+ +1 According to Ayabe, the Matsugane's thief was a\nhomeless guy by the name of Red Nose. | по словам аябе, вор мацугане был\nбездомным по имени красный нос.
+4 r367#4 [калька; калька]
+ -1 Looks like it. | похоже на то.
+ E: No clue if he's still alive, though.\nAfter Higashi got to him, that is.
+ O: не знаю, жив ли он ещё.\nпосле того, как хигаши добрался до него.
+ N: не знаю, жив ли он ещё.\nособенно после того, как до него добрался хигаши.
+ W: оборванное придаточное «после того, как хигаши добрался до него»
+ +1 Right. Well, I'm in.\nSee you at the Children's Park, yeah? | хорошо. ну, я в деле.\nувидимся в детском парке, ладно?
+5 r370#6 [калька; калька]
+ -1 You heading to the Children's Park, too? | ты тоже идёшь в детский парк?
+ E: Mm? Nah, I'm good.\nAlready ate.
+ O: мм? не, я в порядке.\nуже поел.
+ N: мм? не, спасибо.\nуже поел.
+ W: «I'm good» → не «я в порядке»
+ +1 By the way, the guy I'm looking for is called Red Nose.\nYou know him? | кстати, парня, которого я ищу, зовут красный нос.\nты его знаешь?
+6 r372#4 [калька; калька]
+ -1 By the way, this guy I'm looking for.\nName's Red Nose. You know him? | кстати, я ищу одного парня.\nего зовут красный нос. знаешь его?
+ E: Naw, man. If you wanna find him,\nyou should go check that food handout.
+ O: не, чувак. если хочешь его найти,\nтебе стоит проверить эту раздачу еды.
+ N: не, чувак. если хочешь его найти,\nсходи на раздачу еды.
+ W: «go check that food handout» → не «тебе стоит проверить эту раздачу»
+ +1 It's gonna end soon, y'know.\nChildren's Park. Don't forget. | она скоро закончится, знаешь ли.\nдетский парк. не забудь.
+7 r374#4 [калька; калька]
+ -1 It's gonna end soon, y'know.\nChildren's Park. Don't forget. | она скоро закончится, знаешь ли.\nдетский парк. не забудь.
+ E: Hey, sorry about this.
+ O: эй, извини за это.
+ N: слушай, извини.
+ W: «sorry about this» → не «извини за это»
+ +1 Looks like they weren't handing\nout food after all. My bad. | похоже, они всё-таки не раздавали\nеду. мой косяк.
+8 r374#6 [калька; калька]
+ -1 It's gonna end soon, y'know.\nDon't forget, Children's Park. | она скоро закончится, знаешь ли.\nне забудь, детский парк.
+ E: Well, sorry 'bout this.
+ O: ну, извини за это.
+ N: ну, ты уж извини.
+ W: то же, вариант #6
+ +1 Looks like they weren't handing out food\nafter all. My bad. | похоже, они всё-таки не раздавали еду.\nмой косяк.
+9 r376#4 [калька; калька]
+ -1 Looks like they weren't handing\nout food after all. My bad. | похоже, они всё-таки не раздавали\nеду. мой косяк.
+ E: So we're doing this instead?
+ O: значит, мы делаем это вместо этого?
+ N: так вот что вы задумали\nвместо этого?
+ W: «so we're doing this instead?» → не «мы делаем это вместо этого»
+ +1 Yup. | ага.
+10 r376#6 [калька; калька]
+ -1 Looks like they weren't handing out food\nafter all. My bad. | похоже, они всё-таки не раздавали еду.\nмой косяк.
+ E: You want something?
+ O: ты хочешь чего-то?
+ N: вам что-то нужно?
+ W: обращение к группе; «ты хочешь чего-то» — калька
+ +1 Yeah. | да.
+11 r381#4 [калька; калька]
+ -1 We wanted...\nto know who you are... | мы хотели...\nзнать, кто ты...
+ E: Why would someone wanna know\nabout Red Nose now?
+ O: зачем кому-то хотеть знать\nо красном носе сейчас?
+ N: с чего кому-то сейчас\nпонадобился красный нос?
+ W: «why would someone wanna know» → не «зачем кому-то хотеть знать»
+ +1 So you're a friend of his?\nIs he still alive? | так ты его друг?\nон ещё жив?
+12 r381#6 [калька; калька]
+ -1 We just wanted...\nto know who you are... | мы просто хотели...\nзнать, кто ты...
+ E: Why would someone wanna\nknow about Red Nose now?
+ O: зачем кому-то хотеть\nзнать о красном носе сейчас?
+ N: с чего кому-то сейчас\nпонадобился красный нос?
+ W: то же, вариант #6
+ +1 So, you're connected to Red Nose?\nIs he still alive? | так ты связан с рыжим носом?\nон ещё жив?
+13 r390#4 [калька; калька]
+ -1 What're the cops gonna do for us?\nDead bum in a ditch is just more paperwork for them. | что копы для нас сделают?\nмёртвый бомж в канаве — это просто лишняя бумажная работа для них.
+ E: Either way, his body's long gone.
+ O: в любом случае, его тела уже \n давно нет.
+ N: так или иначе, его тела\nдавно уже нет.
+ W: «either way» → не «в любом случае»
+ +1 But we still wanna find out what happened to him.\nThat's the best funeral we can give him now. | но мы всё ещё хотим выяснить, что с ним случилось.\nэто лучшие похороны, которые мы можем ему сейчас устроить.
+14 r390#6 [калька; калька]
+ -1 What're the cops gonna do for us?\nDead bum in a ditch is just more paperwork for them. | что копы для нас сделают?\nмёртвый бомж в канаве — это просто лишняя бумажная работа для них.
+ E: Either way, his body's long gone now.
+ O: в любом случае, его тела уже \n давно нет.
+ N: так или иначе, его тела\nдавно уже нет.
+ W: «either way» → не «в любом случае»
+ +1 All the same, we just wanna find out what happened.\nIt's the least we can do for him. | и всё же мы хотим выяснить, что случилось.\nэто меньшее, что мы можем для него сделать.
+15 r391#6 [калька; калька]
+ -1 Either way, his body's long gone now. | так или иначе, его тела\nдавно уже нет.
+ E: All the same, we just wanna find out what happened.\nIt's the least we can do for him.
+ O: всё равно, мы просто хотим выяснить, что случилось.\nэто меньшее, что мы можем для него сделать.
+ N: и всё же мы хотим выяснить, что случилось.\nэто меньшее, что мы можем для него сделать.
+ W: «all the same» → не «всё равно,»
+ +1 ...Right. | ...верно.
+16 r399#4 [калька; калька]
+ -1 We thought if anyone would know something,\nit'd be you. That's why we... | мы подумали, что если кто-то и знает что-то,\nто это ты. вот почему мы...
+ E: Sorry, but my buddy here's got more fight\nin him than some random yakuza.
+ O: извини, но в моём приятеле больше драчливости,\nчем в каком-то случайном якудзе.
+ N: извини, но мой приятель подерётся\nпокруче любого якудзы.
+ W: «more fight in him» → не «больше драчливости»
+ +1 Fighting's been the only constant\nthing in his life. | драки — единственное постоянное\nв его жизни.
+17 r399#6 [калька; калька]
+ -1 So, we thought if anyone would know something,\nit'd be you... | мы подумали, что если кто-нибудь что-то знает,\nто это ты...
+ E: Too bad for you. My buddy here's got more fight in him\nthan some random yakuza.
+ O: очень жаль. в моём друге больше драчливости,\nчем в каком-то случайном якудзе.
+ N: не повезло вам. мой друг подерётся\nпокруче любого якудзы.
+ W: то же, вариант #6
+ +1 Fighting's been the only constant\nin his life. | драки — единственное постоянное\nв его жизни.
+18 r401#4 [калька; калька]
+ -1 Fighting's been the only constant\nthing in his life. | драки — единственное постоянное\nв его жизни.
+ E: Heh, that's Kamurocho for you.
+ O: хех, это камурочо для тебя.
+ N: хех, вот он, камурочо.
+ W: «that's Kamurocho for you» → не «это камурочо для тебя»
+ +1 You're late, Kaito-san. | ты опоздал, кайто-сан.
+19 r401#6 [калька; калька]
+ -1 Fighting's been the only constant\nin his life. | драки — единственное постоянное\nв его жизни.
+ E: ...That's Kamurocho for you.
+ O: ...это камурочо для тебя.
+ N: ...вот он, камурочо.
+ W: то же, вариант #6
+ +1 You're late, Kaito-san. | ты опоздал, кайто-сан.
+20 r406#4 [калька; калька]
+ -1 So. A year ago, Higashi took the money back\nfrom Red Nose and returned it to the Matsugane Family. | итак. год назад хигаси забрал деньги\nу рыжего носа и вернул их семье мацугане.
+ E: Around the same time,\nRed Nose turns up ice-cold in the sewer.
+ O: примерно в то же время,\nрыжий нос всплывает холодным в канализации.
+ N: примерно в то же время\nрыжего носа находят мёртвым в канализации.
+ W: «turns up ice-cold» → не «всплывает холодным»; лишняя запятая
+ +1 Who do you think killed him? | как ты думаешь, кто его убил?
+21 r406#6 [калька; калька]
+ -1 So a year ago, Higashi took the money back\nfrom Red Nose and returned it to the Matsugane Family. | итак, год назад хигаси забрал деньги\nу рыжего носа и вернул их семье мацугане.
+ E: And Red Nose turns up\ncold in the sewer.
+ O: и рыжий нос всплывает\nхолодным в канализации.
+ N: и рыжего носа находят\nмёртвым в канализации.
+ W: то же, вариант #6
+ +1 Who do you think killed him? | как ты думаешь, кто его убил?
+22 r420#4 [калька; калька]
+ -1 What? | что?
+ E: I'm not the one who murdered Red Nose.
+ O: я не тот, кто убил рыжего \n носа.
+ N: это не я убил рыжего\nноса.
+ W: «I'm not the one who» → не «я не тот, кто»
+ +1 Then who the hell was it? | тогда кто, чёрт возьми, это был?
+23 r423#4 [калька; калька]
+ -1 Then who the hell was it? | тогда кто, чёрт возьми, это был?
+ E: Red Nose must have had a contact in the Matsugane Family.\nThat's the only way he got away with it.
+ O: у рыжего носа, должно быть, был контакт в семье мацугане.\nтолько так он мог выйти сухим из воды.
+ N: у рыжего носа, должно быть, был свой человек в семье мацугане.\nтолько так он мог выйти сухим из воды.
+ W: «contact» → не «контакт»
+ +1 And whoever that contact was\ngave him all sorts of info. | и этот человек, кем бы он ни был,\nснабжал его всякими сведениями.
+24 r423#6 [калька; калька]
+ -1 Then who the hell was it? | тогда кто, чёрт возьми, это был?
+ E: Red Nose must have had a contact in the Matsugane Family.\nThat's the only way he got away with it.
+ O: у рыжего носа, должно быть, был контакт в семье мацугане.\nтолько так он мог выйти сухим из воды.
+ N: у рыжего носа, должно быть, был свой человек в семье мацугане.\nтолько так он мог выйти сухим из воды.
+ W: «contact» → не «контакт»
+ +1 And whoever that contact was\ngave him all kinds of info. | и этот человек, кем бы он ни был,\nснабжал его всевозможными сведениями.
+25 r425#4 [калька; калька]
+ -1 Red Nose must have had a contact in the Matsugane Family.\nThat's the only way he got away with it. | у рыжего носа, должно быть, был свой человек в семье мацугане.\nтолько так он мог выйти сухим из воды.
+ E: And whoever that contact was\ngave him all sorts of info.
+ O: и кто бы ни был этим контактом,\nон дал ему всякую информацию.
+ N: и этот человек, кем бы он ни был,\nснабжал его всякими сведениями.
+ W: «whoever that contact was» → не «кто бы ни был этим контактом»
+ +1 When security was light. Where the safe was.\nNot to mention when there'd be the most money. | когда охрана была слабой. где был сейф.\nне говоря уже о том, когда там будет больше всего денег.

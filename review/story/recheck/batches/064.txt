@@ -1,0 +1,162 @@
+## speech_list_judge_main_c05
+1 r721#4 [грамматика; ты/вы, род, склонение]
+ -1 Did you really need to run away like that? | зачем было так убегать?
+ E: I assume you came to see me.
+ O: полагаю, ты пришел ко мне.
+ N: полагаю, ты пришла ко мне.
+ W: терасава — женщина
+ +1 There was something I wanted to talk to you\nabout, yes... but I wasn't sure if I should. | я хотела поговорить с тобой кое о чем...\nно не была уверена, стоит ли.
+2 r721#6 [грамматика; ты/вы, род, склонение]
+ -1 Did you really need to run away? | зачем было убегать?
+ E: I assume you came to see me.
+ O: полагаю, ты пришел ко мне.
+ N: полагаю, ты пришла ко мне.
+ W: терасава — женщина
+ +1 I did want to talk to you about something, Yagami-san...\nbut I wasn't sure if I should. | я хотела поговорить с тобой кое о чём, ягами-сан...\nно не была уверена, стоит ли.
+3 r722#4 [грамматика; ты/вы, род, склонение]
+ -1 I assume you came to see me. | полагаю, ты пришла ко мне.
+ E: There was something I wanted to talk to you\nabout, yes... but I wasn't sure if I should.
+ O: я хотел поговорить с тобой кое о чем...\nно не был уверен, стоит ли.
+ N: я хотела поговорить с тобой кое о чем...\nно не была уверена, стоит ли.
+ W: терасава — женщина
+ +1 Then that pigheaded friend of yours\nstarted shouting, so I just lost it... | потом этот твой упрямый друг\nначал кричать, и я просто не выдержала...
+4 r725#6 [калька; калька]
+ -1 The stun gun was a little over the top... | электрошокер был немного лишним...
+ E: Still... If anyone deserved it, it's him.
+ O: тем не менее... если кто-то и \n заслуживал этого, то это он.
+ N: хотя... если кто и заслуживал этого,\nтак это он.
+ W: «still» → не «тем не менее»
+ +1 Anyway, I'm listening if you wanna talk. | ладно, я слушаю, если\nхочешь поговорить.
+5 r727#4 [калька; калька]
+ -1 Not that he didn't have it coming. | не то чтобы он этого не\nзаслуживал.
+ E: Anyway.\nI'm listening if you wanna talk.
+ O: в любом случае.\nя слушаю, если ты хочешь поговорить.
+ N: ладно.\nя слушаю, если хочешь поговорить.
+ W: «anyway» → не «в любом случае»
+ +1 No matter what it is,\nI'll keep your secret. | что бы это ни было,\nя сохраню твой секрет.
+6 r727#6 [калька; калька]
+ -1 Still... If anyone deserved it, it's him. | хотя... если кто и заслуживал этого,\nтак это он.
+ E: Anyway, I'm listening if you wanna talk.
+ O: в любом случае, я слушаю, если \n ты хочешь поговорить.
+ N: ладно, я слушаю, если\nхочешь поговорить.
+ W: то же, вариант #6
+ +1 No matter what it is, I'll keep your secret. | что бы это ни было, я\nсохраню твой секрет.
+7 r730#4 [калька; калька]
+ -1 Anything you tell me will fall\nunder client-attorney privilege. | все, что ты мне скажешь, подпадает\nпод адвокатскую тайну.
+ E: Well, you know the witness\nwho last saw Waku-san?
+ O: ну, ты знаешь свидетеля,\nкоторый последним видел ваку-сана?
+ N: помнишь свидетеля,\nкоторый последним видел ваку-сана?
+ W: «you know the witness» → не «ты знаешь свидетеля»
+ +1 Said he saw him sleeping in his bed. | сказал, что видел его спящим в\nпостели.
+8 r730#6 [калька; калька]
+ -1 It's my job. Lawyers are sworn\nto confidentiality. | это моя работа. адвокаты присягают\nхранить конфиденциальность.
+ E: Well, you know the witness\nwho last saw Waku-san?
+ O: ну, ты знаешь свидетеля,\nкоторый последним видел ваку-сана?
+ N: помнишь свидетеля,\nкоторый последним видел ваку-сана?
+ W: «you know the witness» → не «ты знаешь свидетеля»
+ +1 Said he saw him sleeping in his bed. | сказал, что видел его спящим в\nпостели.
+9 r733#4 [калька; калька]
+ -1 Uh-huh. | ага.
+ E: Well, that witness is a man\nby the name of Shono-san.
+ O: ну, этот свидетель - мужчина\nпо имени шоно-сан.
+ N: так вот, этого свидетеля\nзовут шоно-сан.
+ W: «a man by the name of» → не «мужчина по имени»; тире
+ +1 He's one of the scientists at the ADDC. Not only that,\nbut he's the director's right-hand man, too. | он один из ученых в addc. более того,\nон еще и правая рука директора.
+10 r733#6 [калька; калька]
+ -1 Yeah. | да.
+ E: I can tell you more. That witness is a man\nby the name of Shono-san.
+ O: я могу рассказать тебе больше. этот свидетель - мужчина\nпо имени шоно-сан.
+ N: я могу рассказать тебе больше. этого свидетеля\nзовут шоно-сан.
+ W: то же, вариант #6
+ +1 He's one of the scientists at the ADDC.\nAnd the director's right-hand man. | он один из ученых в addc.\nи правая рука директора.
+11 r738#4 [грамматика; ты/вы, род, склонение]
+ -1 Yes. He's a very dedicated doctor,\nso the nurses have a lot of faith in him. | да. он очень преданный врач,\nпоэтому медсестры очень ему доверяют.
+ E: But something felt off when I heard\nwhat he had to say about the incident.
+ O: но что-то показалось странным, когда я услышал,\nчто он рассказал об инциденте.
+ N: но что-то показалось мне странным, когда я услышала,\nчто он рассказал об инциденте.
+ W: говорит терасава — женский род
+ +1 And what's that? | и что же это?
+12 r738#6 [грамматика; ты/вы, род, склонение]
+ -1 Yes. The nurses at the ADDC say\nhe's a reliable, diligent worker. | да. медсестры в addc говорят,\nчто он надежный, прилежный работник.
+ E: But when I listened to his testimony,\nsomething about it didn't feel right.
+ O: но когда я выслушал его показания,\nчто-то в них показалось мне не так.
+ N: но когда я выслушала его показания,\nчто-то в них меня насторожило.
+ W: женский род; «показалось мне не так» — неграмотно
+ +1 And what's that? | и что же это?
+13 r740#4 [калька; калька]
+ -1 And what's that? | и что же это?
+ E: I guess I'm just skeptical as to whether\nor not he actually saw Waku-san.
+ O: мне кажется, я просто сомневаюсь,\nвидел ли он на самом деле ваку-сана.
+ N: я просто сомневаюсь,\nчто он на самом деле видел ваку-сана.
+ W: «I guess I'm just skeptical» → не «мне кажется, я просто сомневаюсь»
+ +1 I don't think he's intentionally deceiving us...\nBut he may be mistaken somehow. | я не думаю, что он намеренно обманывает нас...\nно он может каким-то образом ошибаться.
+14 r740#6 [грамматика; ты/вы, род, склонение]
+ -1 And what's that? | и что же это?
+ E: I'm not sure he really saw Waku-san.\nSomething doesn't make sense.
+ O: я не уверен, что он действительно видел ваку-сана.\nчто-то не сходится.
+ N: я не уверена, что он действительно видел ваку-сана.\nчто-то не сходится.
+ W: женский род
+ +1 I don't think he's intentionally deceiving us, but...\nhe may be mistaken somehow. | я не думаю, что он намеренно обманывает нас, но...\nон может каким-то образом ошибаться.
+15 r742#4 [грамматика; ты/вы, род, склонение]
+ -1 I don't think he's intentionally deceiving us...\nBut he may be mistaken somehow. | я не думаю, что он намеренно обманывает нас...\nно он может каким-то образом ошибаться.
+ E: And if I had to guess,\nI'd say the other nurses feel the same.
+ O: если бы мне пришлось гадать,\nя бы сказал, что другие медсестры чувствуют то же самое.
+ N: и, думаю, другие медсёстры\nчувствуют то же самое.
+ W: «я бы сказал» — женский род; «если бы мне пришлось гадать» — калька
+ +1 Still, why hasn't anyone mentioned\nthis until now? | и все же, почему никто не упоминал об этом\nдо сих пор?
+16 r744#6 [калька; калька]
+ -1 Nobody mentioned any of this before. | никто не упоминал об этом раньше.
+ E: Doesn't it feel like talking behind\na doctor's back?
+ O: разве это не похоже на обсуждение \n доктора за его спиной?
+ N: это же всё равно что обсуждать\nврача за его спиной.
+ W: «doesn't it feel like» → не «разве это не похоже на обсуждение»
+ +1 For a nurse especially, that's a scary prospect.\nAnd if it came to a courtroom testimony... | для медсестры это особенно пугающая перспектива.\nа если дело дойдет до судебных показаний...
+17 r746#4 [калька; калька]
+ -1 That's not something a nurse could do without consequences.\nAnd if it came to a courtroom testimony... | медсестра не может сделать это без последствий.\nа если дело дойдет до судебных показаний...
+ E: None of you would testify?
+ O: никто из вас не будет свидетельствовать?
+ N: никто из вас не даст показаний?
+ W: «testify» → не «свидетельствовать»
+ +1 Maybe the other nurses wouldn't, but I would.\nI never really fit in over there anyway. Besides... | возможно, другие медсестры не стали бы, но я — да.\nя все равно никогда по-настоящему не вписывалась туда. кроме того...
+18 r746#6 [калька; калька]
+ -1 For a nurse especially, that's a scary prospect.\nAnd if it came to a courtroom testimony... | для медсестры это особенно пугающая перспектива.\nа если дело дойдет до судебных показаний...
+ E: You wouldn't testify, Terasawa-san?
+ O: вы не будете свидетельствовать, терасава-сан?
+ N: вы не дадите показания, терасава-сан?
+ W: то же, вариант #6
+ +1 ...I could. I never really fit in there\nanyway. Besides... | ...я бы стала. я все равно никогда по-настоящему не вписывалась туда.\nкроме того...
+19 r750#4 [калька; калька]
+ -1 I think Okubo-san is innocent. | я думаю, окубо-сан невиновен.
+ E: Oh really? Sounds like I've\nfinally got an ally on my team.
+ O: правда? похоже, у меня наконец-то\nпоявился союзник в моей команде.
+ N: правда? похоже, у меня наконец-то\nпоявился союзник.
+ W: «an ally on my team» → не «союзник в моей команде»
+ +1 I'm currently employed as a researcher\nat the Advanced Drug Development Center. | в настоящее время я работаю исследователем\nв центре разработки передовых лекарств.
+20 r750#6 [калька; калька]
+ -1 I think Okubo-san is innocent. | я думаю, окубо-сан невиновен.
+ E: Oh yeah? Nice.\nGuess we're on the same team, then.
+ O: правда? отлично.\nполагаю, мы в одной команде.
+ N: правда? отлично.\nзначит, мы в одной команде.
+ W: «guess» → не «полагаю»
+ +1 I'm currently employed as a researcher\nat the Advanced Drug Development Center. | в настоящее время я работаю исследователем\nв центре разработки передовых лекарств.
+21 r753#6 [единообразие; единообразие, имя/термин]
+ -1 I'm currently employed as a researcher\nat the Advanced Drug Development Center. | в настоящее время я работаю исследователем\nв центре разработки передовых лекарств.
+ E: Part of the ADDC's research consists of clinical tests\nwe perform on patients in the general ward.
+ O: часть исследований црпл состоит из клинических испытаний,\nкоторые мы проводим на пациентах в общем отделении.
+ N: часть исследований addc состоит из клинических испытаний,\nкоторые мы проводим на пациентах в общем отделении.
+ W: опечатка
+ +1 So, on the day of the crime,\nI was making my usual rounds through the ward. | так вот, в день преступления\nя совершал свой обычный обход по отделению.
+22 r754#6 [калька; калька]
+ -1 Part of the ADDC's research consists of clinical tests\nwe perform on patients in the general ward. | часть исследований addc состоит из клинических испытаний,\nкоторые мы проводим на пациентах в общем отделении.
+ E: So, on the day of the crime,\nI was making my usual rounds through the ward.
+ O: итак, в день преступления\nя совершал свой обычный обход по отделению.
+ N: так вот, в день преступления\nя совершал свой обычный обход по отделению.
+ W: «so,» → не «итак,»
+ +1 And what time was that? | и в какое это было время?
+23 r759#6 [калька; калька]
+ -1 Yes, the patients eat breakfast\nat precisely 8 o'clock. | да, пациенты завтракают\nровно в 8 часов.
+ E: It's not an unusual occurrence... I always head to the floor's\nday room myself right around then, too.
+ O: это не необычное явление... я тоже всегда направляюсь в дневную комнату этажа\nпримерно в это время.
+ N: в этом нет ничего необычного... я тоже всегда\nпримерно в это время иду в комнату отдыха на этаже.
+ W: «not an unusual occurrence» → не «это не необычное явление»; «дневная комната» → «комната отдыха», как в варианте #4
+ +1 The "day room" being this one? | то есть "комната отдыха" — вот эта?

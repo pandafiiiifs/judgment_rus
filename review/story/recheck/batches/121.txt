@@ -1,0 +1,176 @@
+## speech_list_judge_main_c09
+1 r503#6 [калька; калька]
+ -1 Kuroiwa. | куроива.
+ E: Which makes this your grand return to the courtroom.\nCongratulations are in order.
+ O: что делает это твое грандиозное возвращение в зал суда.\nпоздравления уместны.
+ N: выходит, это твоё громкое возвращение в зал суда.\nтебя можно поздравить.
+ W: «что делает это твое... поздравления уместны» — неграмотно
+ +1 I'm not gonna be the one defending him.\nJust helping with the investigation. | я не буду его защищать.\nпросто помогаю со следствием.
+2 r506#6 [калька; калька]
+ -1 Wasn't Shintani-sensei your mentor?\nYou're "helping" to free the man who murdered him? | разве шинтани-сенсей не был твоим наставником?\nты "помогаешь" освободить человека, который его убил?
+ E: Hmph. Figures. I doubt you realize\njust how confused you are.
+ O: хмф. понятно. сомневаюсь, что ты понимаешь,\nнасколько ты запутался.
+ N: хмф. так я и думал. сомневаюсь, что ты понимаешь,\nнасколько ты запутался.
+ W: «figures» → не «понятно»
+ +1 You keep setting murderers loose in our city.\nIt's getting annoying. | ты всё выпускаешь и выпускаешь убийц в нашем городе.\nэто начинает раздражать.
+3 r514#6 [калька; калька]
+ -1 Say what you will. | говори что хочешь.
+ E: And what's your problem?\nYou need something?
+ O: и в чем твоя проблема?\nтебе что-то нужно?
+ N: а тебе чего надо?\nчто-то нужно?
+ W: «what's your problem?» → не «в чем твоя проблема?»
+ +1 Guess I do. | наверное, да.
+4 r515#4 [калька; калька]
+ -1 Um, hello? \nYou need something? | эм, привет? \nвам что-то нужно?
+ E: More or less.
+ O: более или менее.
+ N: вроде того.
+ W: «more or less» → не «более или менее»
+ +1 Doesn't look like you're here to talk. | что-то не похоже, что ты\nпришёл поговорить.
+5 r516#4 [калька; калька]
+ -1 More or less. | вроде того.
+ E: Doesn't look like you're here to talk.
+ O: не похоже, что ты здесь, чтобы \n поговорить.
+ N: что-то не похоже, что ты\nпришёл поговорить.
+ W: «не похоже, что ты здесь, чтобы поговорить» — дословно
+ +1 That's right. Your little\ndetective game's over, Yagami. | верно. твои игры\nв детектива окончены, ягами.
+6 r516#6 [калька; калька]
+ -1 Guess I do. | наверное, да.
+ E: ...Doesn't look like you're here to talk.
+ O: …не похоже, что ты здесь, чтобы \n поговорить.
+ N: …что-то не похоже, что ты\nпришёл поговорить.
+ W: то же
+ +1 Your little detective game's\nover, Yagami. | твои игры в детектива\nокончены, ягами.
+7 r517#4 [калька; калька]
+ -1 Doesn't look like you're here to talk. | что-то не похоже, что ты\nпришёл поговорить.
+ E: That's right. Your little\ndetective game's over, Yagami.
+ O: верно. твоя маленькая\nдетективная игра окончена, ягами.
+ N: верно. твои игры\nв детектива окончены, ягами.
+ W: «your little detective game's over» → не «твоя маленькая детективная игра окончена»
+ +1 Wait, is that... Yagami-san! | подождите, это… ягами-сан!
+8 r517#6 [калька; калька]
+ -1 ...Doesn't look like you're here to talk. | …что-то не похоже, что ты\nпришёл поговорить.
+ E: Your little detective game's\nover, Yagami.
+ O: твоя маленькая детективная игра\nокончена, ягами.
+ N: твои игры в детектива\nокончены, ягами.
+ W: то же
+ +1 Wait, is that... Yagami-san! | подождите, это… ягами-сан!
+9 r529#4 [калька; калька]
+ -1 I'm fine. But that guy...\nwasn't messing around. | я в порядке. но этот парень…\nне шутил.
+ E: What do you mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «what do you mean?» → не «что ты имеешь в виду?»
+ +1 He would have killed me\nfor sure if I'd let him. | он бы точно убил меня,\nесли бы я ему позволил.
+10 r543#6 [калька; калька]
+ -1 You really think they'll just let us in? | ты серьезно думаешь, что они нас\nпросто так впустят?
+ E: 'Course I do. Now that we've got\nthe big bad chairman on our side.
+ O: конечно. теперь, когда у нас\nбольшой и страшный председатель на нашей стороне.
+ N: конечно. теперь-то большой страшный\nпредседатель на нашей стороне.
+ W: «теперь, когда у нас большой и страшный председатель на нашей стороне» — оборванная фраза
+ +1 We'll go on ahead.\nDon't take too long. | мы пойдём первыми.\nне задерживайся.
+11 r544#4 [калька; калька]
+ -1 'Course I do.\nWe've got Kajihira on our side. | конечно.\nу нас каджихира на нашей стороне.
+ E: We'll go on ahead.\nGet your ass over there quick, yeah?
+ O: мы пойдем вперед.\nподтягивайся побыстрее, ладно?
+ N: мы пойдём первыми.\nподтягивайся побыстрее, ладно?
+ W: «we'll go on ahead» → не «мы пойдем вперед»
+ +1 Sounds like we're meeting at KJ Art. | похоже, встречаемся в kj art.
+12 r544#6 [калька; калька]
+ -1 'Course I do. Now that we've got\nthe big bad chairman on our side. | конечно. теперь-то большой страшный\nпредседатель на нашей стороне.
+ E: We'll go on ahead.\nDon't take too long.
+ O: мы пойдем вперед.\nне задерживайся.
+ N: мы пойдём первыми.\nне задерживайся.
+ W: то же
+ +1 Sounds like we're\nmeeting at KJ Art. | похоже, встречаемся\nв kj art.
+13 r549#4 [калька; калька]
+ -1 This is, um... \nThe Kyorei Clan headquarters, right? | это, эм... \nштаб-квартира клана кёрей, да?
+ E: Last I checked.
+ O: в последний раз, когда я проверял.
+ N: насколько я знаю.
+ W: «last I checked» → не «в последний раз, когда я проверял»
+ +1 This is gonna shave\nsome years off my life... | это мне\nлет жизни сократит...
+14 r555#4 [грамматика; ты/вы, род, склонение]
+ -1 Uh-huh. Well, Kaito-san's already here. | ага. ну, кайто-сан уже здесь.
+ E: Sorry to say Shioya's outta the office,\nbut Murase'll be glad to entertain ya. Come on in.
+ O: извини, шиоя сейчас не в офисе,\nно мурасе будет рад вас принять. заходите.
+ N: извините, шиои сейчас нет в офисе,\nно мурасе будет рад вас принять. заходите.
+ W: к ягами — на «вы» (дальше «вас», «заходите»); «шиоя не в офисе» — калька
+ +1 Well if it isn't Yagami-sensei!\nCome in, come in. | а вот и ягами-сенсей!\nзаходите, заходите.
+15 r555#6 [грамматика; ты/вы, род, склонение]
+ -1 Oh yeah? Well, Kaito-san's already here. | да? ну, кайто-сан уже здесь.
+ E: Sorry to say Shioya's outta the office,\nbut Murase'll be glad to entertain ya. Come on in.
+ O: извини, шиоя сейчас не в офисе,\nно мурасе будет рад вас принять. заходите.
+ N: извините, шиои сейчас нет в офисе,\nно мурасе будет рад вас принять. заходите.
+ W: к ягами — на «вы» (дальше «вас», «заходите»); «шиоя не в офисе» — калька
+ +1 Well if it ain't Yagami-sensei!\nCome in, come in. | а вот и ягами-сенсей!\nзаходите, заходите.
+16 r563#4 [калька; калька]
+ -1 Don't get too carried away, Kaito-san. | не увлекайся, кайто-сан.
+ E: Maybe I'll see if Shioya'll\nmassage me next.
+ O: может, я посмотрю, сделает ли мне шиоя\nмассаж потом.
+ N: может, в следующий раз\nпопросить массаж у шиои.
+ W: «посмотрю, сделает ли мне шиоя массаж потом» — дословно
+ +1 Um, I'm gonna say that's\nprobably a bad idea. | эм, я бы сказал, что это\nплохая идея.
+17 r563#6 [калька; калька]
+ -1 Let's not get carried away... | давай не будем увлекаться...
+ E: Maybe I oughta ask Shioya\nfor a massage next.
+ O: может, мне стоит попросить шиою\nсделать мне массаж потом.
+ N: может, в следующий раз\nпопросить массаж у шиои.
+ W: то же
+ +1 Eh, that might not go over so well. | э, это может не очень хорошо\nзакончиться.
+18 r565#4 [калька; калька]
+ -1 Um, I'm gonna say that's\nprobably a bad idea. | эм, я бы сказал, что это\nплохая идея.
+ E: Anyway, go on and take a load off.
+ O: в любом случае, присаживайтесь и отдыхайте.
+ N: короче, присаживайтесь и отдыхайте.
+ W: «anyway» → не «в любом случае»
+ +1 Hm. So Okubo really didn't kill\nWaku-san all those years ago. | хм. значит, окубо действительно не убивал\nваку-сана тогда, много лет назад.
+19 r565#6 [калька; калька]
+ -1 Eh, that might not go over so well. | э, это может не очень хорошо\nзакончиться.
+ E: Anyway. Go on, take a load off!
+ O: в любом случае. присаживайтесь и отдыхайте!
+ N: короче. присаживайтесь и отдыхайте!
+ W: то же
+ +1 ...I see. So all those years ago...\nOkubo really <font_kind=yakuza_italic>didn't</font_kind> kill him. | ...понятно. значит, тогда, много лет назад...\nокубо действительно его не убивал.
+20 r566#4 [смысл; смысл]
+ -1 Anyway, go on and take a load off. | короче, присаживайтесь и отдыхайте.
+ E: Hm. So Okubo really didn't kill\nWaku-san all those years ago.
+ O: хм. так окубо действительно не убивал\nваку-сана все эти годы.
+ N: хм. значит, окубо действительно не убивал\nваку-сана тогда, много лет назад.
+ W: «all those years ago» — тогда, а не «все эти годы»
+ +1 If his reaction's anything to go by. | если судить по его реакции.
+21 r566#6 [смысл; смысл]
+ -1 Anyway. Go on, take a load off! | короче. присаживайтесь и отдыхайте!
+ E: ...I see. So all those years ago...\nOkubo really <font_kind=yakuza_italic>didn't</font_kind> kill him.
+ O: ...понятно. так все эти годы...\nокубо действительно его не убивал.
+ N: ...понятно. значит, тогда, много лет назад...\nокубо действительно его не убивал.
+ W: то же
+ +1 If his reaction's anything\nto go by. | если судить по его реакции.
+22 r574#4 [калька; калька]
+ -1 You curious? | любопытно?
+ E: Can't blame a guy for asking, can ya?
+ O: нельзя же винить человека за то, \n что он спрашивает, правда?
+ N: что, и спросить нельзя?
+ W: «can't blame a guy for asking» → не «нельзя же винить человека за то, что он спрашивает»
+ +1 Apparently he's afraid of yakuza.\nBetter to just leave him alone. | похоже, он боится якудза.\nлучше его не трогать.
+23 r574#6 [калька; калька]
+ -1 You curious? | любопытно?
+ E: Can ya blame me for asking?
+ O: можно ли меня винить за то, \n что я спрашиваю?
+ N: что, и спросить нельзя?
+ W: то же
+ +1 From the sounds of things, he's afraid of yakuza.\nBetter to leave him be. | судя по всему, он боится якудза.\nлучше его оставить в покое.
+24 r577#4 [калька; калька]
+ -1 Huh. Well okay then... | хм. ну ладно тогда...
+ E: So. Shono's looking more\nsuspicious every day.
+ O: итак. шоно выглядит все более\nподозрительно с каждым днем.
+ N: итак. шоно с каждым днём\nвыглядит всё подозрительнее.
+ W: «выглядит все более подозрительно с каждым днем» — дословно
+ +1 'Bout time for a good old face-to-face? | не пора ли поговорить с ним\nпо-старому, с глазу на глаз?
+25 r577#6 [калька; калька]
+ -1 That so? Just as well... | вот как? ну и ладно...
+ E: So. Shono's looking more\nsuspicious every day.
+ O: итак. шоно выглядит все более\nподозрительно с каждым днем.
+ N: итак. шоно с каждым днём\nвыглядит всё подозрительнее.
+ W: «выглядит все более подозрительно с каждым днем» — дословно
+ +1 Whatcha think? 'Bout time for\na good old face-to-face? | как думаешь? не пора ли поговорить\nс ним по-старому, с глазу на глаз?

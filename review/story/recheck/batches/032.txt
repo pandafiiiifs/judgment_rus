@@ -1,0 +1,177 @@
+## speech_list_judge_main_c02
+1 r341#4 [калька; калька]
+ -1 Isn't that just the sweetest? | правда, мило?
+ E: Well then, let me show you to your room.\nRight this way, sir.
+ O: что ж, тогда позвольте проводить вас в вашу комнату.\nсюда, пожалуйста, сэр.
+ N: что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.
+ W: то же, что #40
+ +1 I'll go with Kanae-chan. | я выберу канаэ-тян.
+2 r341#6 [калька; калька]
+ -1 Isn't that just the sweetest? | правда, мило?
+ E: Well then, let me show you to your room.\nRight this way, sir.
+ O: что ж, тогда позвольте проводить вас в вашу комнату.\nсюда, пожалуйста, сэр.
+ N: что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.
+ W: то же, что #40
+ +1 I'll go with Kanae-chan. | я выберу канаэ-тян.
+3 r345#4 [калька; калька]
+ -1 Something wrong, sir?\nYou wanted Kanae-chan, yes? | что-то не так, сэр?\nвы же хотели канаэ-тян?
+ E: Yup, Kanae-chan it is.
+ O: да, это канаэ-тян.
+ N: да, канаэ-тян.
+ W: «Kanae-chan it is» → не «это канаэ-тян»
+ +1 Oh, all kinds. Although not every girl\nis open to everything, you know. | о, всякие. хотя не каждая девушка\nоткрыта для всего, знаете ли.
+4 r345#6 [калька; калька]
+ -1 Something wrong, sir?\nYou wanted Kanae-chan, yes? | что-то не так, сэр?\nвы же хотели канаэ-тян?
+ E: Yup, Kanae-chan it is.
+ O: да, это канаэ-тян.
+ N: да, канаэ-тян.
+ W: «Kanae-chan it is» → не «это канаэ-тян»
+ +1 The things you like.\nSome things are off the table for certain girls, though. | то, что вам нравится.\nхотя кое-что некоторые девушки не делают.
+5 r346#6 [калька; калька]
+ -1 Yup, Kanae-chan it is. | да, канаэ-тян.
+ E: The things you like.\nSome things are off the table for certain girls, though.
+ O: вещи, которые вам нравятся.\nнекоторые вещи недоступны для определенных девушек.
+ N: то, что вам нравится.\nхотя кое-что некоторые девушки не делают.
+ W: то же, что #37
+ +1 All you need to know about Kanae-chan is,\nshe doesn't do blindfolds. | все, что вам нужно знать о канаэ-тян, это то,\nчто она не приемлет повязки на глазах.
+6 r350#6 [калька; калька]
+ -1 Yes, sir. She... had a bad experience\nwith them when she was younger. | да, сэр. у нее... был плохой опыт\nс ними, когда она была моложе.
+ E: Sorry to hear it. With trauma like that,\nall these murders lately can't be helping.
+ O: жаль это слышать. с такой травмой,\nвсе эти убийства в последнее время явно не помогают.
+ N: жаль это слышать. при такой травме все эти\nнедавние убийства ей вряд ли на пользу.
+ W: «can't be helping» → не «явно не помогают»; лишняя запятая
+ +1 Yes, well... You came here to\nforget all of that, yes? | да, что ж... вы пришли сюда,\nчтобы забыть обо всём этом, верно?
+7 r351#4 [калька; калька]
+ -1 Sorry to hear that. Guess there have been\nall those murders lately, too. | жаль это слышать. наверное, еще и\nвсе эти убийства в последнее время.
+ E: Yes, well... You came here\nto forget all of that, yes?
+ O: да, ну... вы пришли сюда,\nчтобы забыть обо всем этом, верно?
+ N: да, что ж... вы пришли сюда,\nчтобы забыть обо всём этом, верно?
+ W: «yes, well...» → не «да, ну...»
+ +1 Anyway, let me show you to your room.\nRight this way, sir. | что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.
+8 r351#6 [калька; калька]
+ -1 Sorry to hear it. With trauma like that,\nall these murders lately can't be helping. | жаль это слышать. при такой травме все эти\nнедавние убийства ей вряд ли на пользу.
+ E: Yes, well... You came here to\nforget all of that, yes?
+ O: да, ну... вы пришли сюда,\nчтобы забыть обо всем этом, верно?
+ N: да, что ж... вы пришли сюда,\nчтобы забыть обо всём этом, верно?
+ W: «yes, well...» → не «да, ну...»
+ +1 Anyway, let me show you to your room.\nRight this way, sir. | что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.
+9 r352#4 [калька; калька]
+ -1 Yes, well... You came here\nto forget all of that, yes? | да, что ж... вы пришли сюда,\nчтобы забыть обо всём этом, верно?
+ E: Anyway, let me show you to your room.\nRight this way, sir.
+ O: в любом случае, позвольте проводить вас в вашу комнату.\nсюда, пожалуйста, сэр.
+ N: что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.
+ W: «anyway» → не «в любом случае»
+ +1 Welcome, sir.\nThis is your first time here, yes? | добро пожаловать, сэр.\nвы здесь впервые, верно?
+10 r352#6 [калька; калька]
+ -1 Yes, well... You came here to\nforget all of that, yes? | да, что ж... вы пришли сюда,\nчтобы забыть обо всём этом, верно?
+ E: Anyway, let me show you to your room.\nRight this way, sir.
+ O: в любом случае, позвольте проводить вас в вашу комнату.\nсюда, пожалуйста, сэр.
+ N: что ж, позвольте проводить вас в номер.\nсюда, пожалуйста, сэр.
+ W: «anyway» → не «в любом случае»
+ +1 Welcome, sir.\nThis is your first time here, yes? | добро пожаловать, сэр.\nвы здесь впервые, верно?
+11 r358#4 [смысл; смысл]
+ -1 Hey. Take a seat. | эй. присаживайся.
+ E: Forgive me if this is rude,\nbut I'll cut right to the chase, my boy.
+ O: прости, если это грубо,\nно я сразу перейду к делу, парень.
+ N: прости, если это грубо,\nно я сразу перейду к делу, сынок.
+ W: «my boy» — отеческое обращение мацуганэ, а не «парень»
+ +1 Hm? | хм?
+12 r358#6 [калька; калька]
+ -1 Hey. Take a seat. | эй. присаживайся.
+ E: You'll have to excuse my frankness, Tak.\nI'll cut right to the chase.
+ O: прости за мою прямоту, так.\nя сразу перейду к делу.
+ N: прости за прямоту, так.\nя сразу перейду к делу.
+ W: «excuse my frankness» → не «прости за мою прямоту»
+ +1 Hm? | хм?
+13 r361#4 [калька; калька]
+ -1 I don't know what's going on between you and Hamura,\nbut there's nothing I can do to help. | я не знаю, что происходит между тобой и хамурой,\nно я ничем не могу помочь.
+ E: What do you mean? You're not even gonna\nhear my side of the story?
+ O: что ты имеешь в виду? ты даже не выслушаешь\nмою версию?
+ N: в смысле? ты даже не выслушаешь\nмою версию?
+ W: «what do you mean?» → не «что ты имеешь в виду?»
+ +1 You'd just be wasting your time. | ты только зря потратишь время.
+14 r362#4 [калька; калька]
+ -1 What do you mean? You're not even gonna\nhear my side of the story? | в смысле? ты даже не выслушаешь\nмою версию?
+ E: You'd just be wasting your time.
+ O: ты просто потратишь свое время.
+ N: ты только зря потратишь время.
+ W: «you'd just be wasting your time» → не «ты просто потратишь свое время»
+ +1 Hamura's been bankrolling the family for a while now.\nI get by on the scraps he leaves me. I'm... just a figurehead. | хамура уже некоторое время содержит семью.\nя живу на объедки, которые он мне оставляет. я... просто номинальный глава.
+15 r362#6 [калька; калька]
+ -1 What do you mean, you can't help?\nYou're not even gonna hear my side? | что значит, ты не можешь помочь?\nты даже не выслушаешь меня?
+ E: You'd just be wasting your time.
+ O: ты просто потратишь свое время.
+ N: ты только зря потратишь время.
+ W: «you'd just be wasting your time» → не «ты просто потратишь свое время»
+ +1 Hamura's been bankrolling the family for a while now.\nI get by on his scraps, but... I'm just a figurehead. | хамура уже некоторое время содержит семью.\nя живу на его объедки, но... я просто номинальный глава.
+16 r371#6 [калька; калька]
+ -1 Matsugane-san. | мацуганэ-сан.
+ E: If Kaito had only just stuck around...\nmaybe Hamura couldn't have taken control.
+ O: если бы кайто только остался...\nвозможно, хамура не смог бы захватить контроль.
+ N: если бы кайто тогда остался...\nвозможно, хамура не смог бы захватить контроль.
+ W: «if Kaito had only just stuck around» → не «если бы кайто только остался»
+ +1 We're not done here. | мы еще не закончили.
+17 r375#4 [калька; калька]
+ -1 Actually, we are. | вообще-то, закончили.
+ E: I have a message from\nCaptain Hamura, Yagami-san.
+ O: у меня есть сообщение от\nкапитана хамуры, ягами-сан.
+ N: капитан хамура кое-что\nпередал тебе, ягами-сан.
+ W: «I have a message from» → не «у меня есть сообщение от»
+ +1 He says to go see him right away. | он велел тебе немедленно\nприйти к нему.
+18 r375#6 [калька; калька]
+ -1 Actually, we are. | вообще-то, закончили.
+ E: I have a message from Captain Hamura,\nYagami-san.
+ O: у меня есть сообщение от капитана хамуры,\nягами-сан.
+ N: капитан хамура кое-что передал тебе,\nягами-сан.
+ W: то же, вариант #6
+ +1 He says to go see him right away. | он велел тебе немедленно\nприйти к нему.
+19 r376#4 [калька; калька]
+ -1 I have a message from\nCaptain Hamura, Yagami-san. | капитан хамура кое-что\nпередал тебе, ягами-сан.
+ E: He says to go see him right away.
+ O: он говорит, чтобы ты шел к \n нему прямо сейчас.
+ N: он велел тебе немедленно\nприйти к нему.
+ W: «he says to go see him right away» → не «он говорит, чтобы ты шел»
+ +1 He's waiting for you at Café Alps.\nHe... wants to talk. | он ждет тебя в кафе "альпы".\nон... хочет поговорить.
+20 r376#6 [калька; калька]
+ -1 I have a message from Captain Hamura,\nYagami-san. | капитан хамура кое-что передал тебе,\nягами-сан.
+ E: He says to go see him right away.
+ O: он говорит, чтобы ты шел к \n нему прямо сейчас.
+ N: он велел тебе немедленно\nприйти к нему.
+ W: «he says to go see him right away» → не «он говорит, чтобы ты шел»
+ +1 He's waiting for you at Café Alps.\nHe says he wants to talk to you. | он ждет тебя в кафе "альпы".\nон говорит, что хочет поговорить с тобой.
+21 r382#4 [калька; калька]
+ -1 (Hamura's apparently waiting for me\nat Café Alps.) | (хамура, по-видимому, ждет меня\nв кафе "альпы".)
+ E: (Guess it would be bad\nif I didn't show.)
+ O: (наверное, будет плохо,\nесли я не приду.)
+ N: (пожалуй, не прийти\nбудет плохой идеей.)
+ W: «guess it would be bad if I didn't show» → не «наверное, будет плохо»
+ +1 Welcome, sir.\nPlease take a seat wherever you'd like. | добро пожаловать, сэр.\nпожалуйста, присаживайтесь, где вам удобно.
+22 r382#6 [калька; калька]
+ -1 (Hamura's apparently waiting for me\nat Café Alps.) | (хамура, по-видимому, ждет меня\nв кафе "альпы".)
+ E: (Guess it would be bad\nif I didn't show.)
+ O: (наверное, будет плохо,\nесли я не приду.)
+ N: (пожалуй, не прийти\nбудет плохой идеей.)
+ W: «guess it would be bad if I didn't show» → не «наверное, будет плохо»
+ +1 Welcome, sir.\nPlease take a seat wherever you'd like. | добро пожаловать, сэр.\nпожалуйста, присаживайтесь, где вам удобно.
+## speech_list_judge_main_c03
+23 r13#4 [калька; калька]
+ -1 I know. Sounds like he really\ndoesn't want our killer caught. | я знаю. похоже, он очень хочет,\nчтобы нашего убийцу не поймали.
+ E: You're not giving up, are you?
+ O: ты не сдашься, не так ли?
+ N: ты ведь не отступишься?
+ W: «you're not giving up, are you?» → не «не так ли?»
+ +1 With how much it's pissing Hamura off? | учитывая, как это бесит хамуру?
+24 r13#6 [калька; калька]
+ -1 I know. Sounds like he's desperate\nto cover for the Mole. | я знаю. похоже, он отчаянно пытается\nвыгородить крота.
+ E: You're not giving up, are you?
+ O: ты не сдашься, не так ли?
+ N: ты ведь не отступишься?
+ W: «you're not giving up, are you?» → не «не так ли?»
+ +1 With how much it's pissing Hamura off? | учитывая, как это бесит хамуру?
+25 r19#4 [калька; калька]
+ -1 What, something wrong? I thought you were\nall about bein' Hamura's lapdog. | что, что-то не так? я думал, ты\nверная шавка хамуры.
+ E: I'm willing to do a few tricks\nfor the treats he hands out.
+ O: я готов выполнить пару трюков\nза лакомства, которые он раздаёт.
+ N: за угощение можно и пару\nкоманд выполнить.
+ W: «do a few tricks for the treats» → не «выполнить пару трюков за лакомства»
+ +1 And hell, he's a better leader\nthan you were... Kaito-aniki. | и, чёрт, он лидер получше,\nчем был ты... кайто-аники.

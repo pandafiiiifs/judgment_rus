@@ -1,0 +1,306 @@
+## speech_list_judge_main_c01
+1 r251#6
+ E: From the Matsugane Family of the Tojo Clan.\nKyohei Hamura. I assume you know him?
+ R: из семьи мацуганэ клана тодзё.\nкёхэй хамура. полагаю, ты его знаешь?
+2 r252#4
+ E: I ran into him earlier, actually.\nTake it he's your client?
+ R: я, вообще-то, сталкивался с ним раньше.\nполагаю, он твой клиент?
+3 r252#6
+ E: I actually just ran into him.\nSo Captain Hamura... is your client?
+ R: я, вообще-то, только что сталкивался с ним.\nтак капитан хамура... твой клиент?
+4 r253
+ E: Yup, got hauled in earlier.\nThey're charging him with murder.
+ R: ага, его повязали сегодня.\nему предъявляют обвинение в убийстве.
+5 r254
+ E: Seriously?
+ R: серьёзно?
+6 r255#4
+ E: Seriously. So, the Matsugane patriarch\ncame to us for his defense.
+ R: серьёзно. так что патриарх мацуганэ\nобратился к нам за его защитой.
+7 r255#6
+ E: Seriously. So... the Matsugane patriarch\ncame to us for his defense.
+ R: серьёзно. так что... патриарх мацуганэ\nобратился к нам за его защитой.
+8 r256#4
+ E: Genda-sensei's the go-to guy\nfor all his legal problems, y'know.
+ R: гэнда-сэнсэй — это тот, к кому обращаются\nсо всеми его юридическими проблемами, знаешь ли.
+9 r256#6
+ E: Figures. Genda-sensei's the go-to guy\nfor all his legal problems, y'know.
+ R: всё сходится. гэнда-сэнсэй — это тот, к кому обращаются\nсо всеми его юридическими проблемами, знаешь ли.
+10 r257
+ E4: How'd you end up in\nthe driver's seat, then?
+ E6: How'd you end up\nin the driver's seat, then?
+ R: как же ты оказался\nу руля в таком случае?
+11 r258#4
+ E: ...Genda-sensei gave him my card.
+ R: ...гэнда-сэнсэй дал ему мою визитку.
+12 r258#6
+ E: ...'Cause of Genda-sensei. Gave him my card,\nrecommended me...
+ R: ...из-за гэнды-сэнсэя. дал ему мою визитку,\nпорекомендовал меня...
+13 r259
+ E4: Gotta say, not looking forward\nto defending a yakuza.
+ E6: Gotta say, I'm really not looking forward to\ndefending a yakuza.
+ R: должен сказать, я не в восторге\nот защиты якудза.
+14 r260
+ E: Tough luck, I guess.
+ R: не повезло, наверное.
+15 r261#4
+ E: Anyway, you're coming with me to the station.\nNeed to have a word with Hamura.
+ R: в общем, ты пойдёшь со мной в участок.\nнужно переговорить с хамурой.
+16 r261#6
+ E: I'm headed to the station for a word with Hamura.\nYou better come along.
+ R: я направляюсь в участок, чтобы переговорить с хамурой.\nтебе лучше пойти со мной.
+17 r262#4
+ E: You've got way more yakuza\nexperience than me, after all.
+ R: в конце концов, у тебя намного больше\nопыта с якудза, чем у меня.
+18 r262#6
+ E: After all, you're the yakuza expert.
+ R: в конце концов, ты эксперт по \n якудза.
+19 r263#4
+ E: Suppose I do.
+ R: полагаю, что так.
+20 r263#6
+ E: ...Kind of.
+ R: ...в каком-то смысле.
+21 r264#4
+ E: Lemme give you a rundown of the case first.
+ R: сначала позволь ввести тебя в курс \n дела.
+22 r264#6
+ E: Lemme give you a rundown\nof the case first.
+ R: сначала позволь ввести тебя\nв курс дела.
+23 r265#4
+ E: The victim was a yakuza.\nA Kansai guy, part of the Kyorei Clan.
+ R: жертва была якудза.\nпарень из кансая, член клана кёрэй.
+24 r265#6
+ E: The victim was a yakuza.\nA Kansai guy of the Kyorei Clan.
+ R: жертва была якудза.\nпарень из кансая из клана кёрэй.
+25 r266#4
+ E: They found his body tossed\nin a dumpster just about a week ago.
+ R: они нашли его тело, брошенное\nв мусорный бак, примерно неделю назад.
+26 r266#6
+ E: A week ago, they found his body\ntossed in a Kamurocho dumpster.
+ R: неделю назад они нашли его тело,\nброшенное в мусорный бак в камурочо.
+27 r267
+ E: Hold on, this is...
+ R: погоди, это...
+28 r268#4
+ E: The guy who got his eyes gouged out? Yup.
+ R: парень, которому выкололи глаза? да.
+29 r268#6
+ E: Yeah. The guy who got his eyes gouged out...\nHe's our victim.
+ R: ага. парень, которому выкололи глаза...\nэто наша жертва.
+30 r269#4
+ E: Cops think Hamura's the one who did it.
+ R: копы думают, что это сделал хамура.
+31 r269#6
+ E: Cops think Hamura's the one\nwho did it.
+ R: копы думают, что это\nсделал хамура.
+32 r270#4
+ E: Helluva case, man.
+ R: ни хрена себе дельце.
+33 r270#6
+ E: Some case.
+ R: то ещё дельце.
+34 r271#4
+ E: This is the third yakuza they've found like this.
+ R: это уже третий якудза, которого нашли \n в таком виде.
+35 r271#6
+ E: This is the third yakuza\nthey've found like this, too.
+ R: это уже третий якудза, которого\nнашли в таком виде.
+36 r272#4
+ E: Fortunately we're not dealing with\na triple homicide here, so the media isn't swarming.
+ R: к счастью, это не тройное убийство, \n так что пресса не кишит.
+37 r272#6
+ E: They're not treating it like a serial murder case, though.\nCouple complications.
+ R: они не рассматривают это как серийное убийство, хотя есть\nпара сложностей.
+38 r273
+ E: Hm?
+ R: хм?
+39 r274
+ E: Hamura's got an alibi\nfor the first two incidents.
+ R: у хамуры есть алиби\nна первые два случая.
+40 r275#4
+ E: This third murder's the only\none they're pinning on him.
+ R: это третье убийство — единственное,\nкоторое на него вешают.
+41 r275#6
+ E: So, since he's only good for this third one,\nthat's what they're pinning on him.
+ R: так что, поскольку он подходит только по этому третьему случаю,\nего и пытаются на него повесить.
+42 r276#4
+ E: So they won't admit the cases are connected?
+ R: значит, они не признают, что дела \n связаны?
+43 r276#6
+ E: They won't admit the cases\nare connected?
+ R: значит, они не признают, что\nдела связаны?
+44 r277#4
+ E: Nope. Makes sense. Three bodies and not a single\nsuspect isn't exactly givin' the cops credibility.
+ R: не-а. логично. три трупа и ни одного\nподозреваемого — это не добавляет доверия копам.
+45 r277#6
+ E: Nope. Three bodies and not a single suspect\nisn't exactly a boost to the ol' credibility.
+ R: не-а. три трупа и ни одного подозреваемого —\nэто не особо повышает доверие.
+46 r278#4
+ E: Guess they just wanna get this case closed\nand move on, even if they have to force it through.
+ R: похоже, они просто хотят закрыть это дело\nи двигаться дальше, даже если придётся действовать силой.
+47 r278#6
+ E: They just want to close the case,\neven if they have to force it through.
+ R: они просто хотят закрыть это дело,\nдаже если придётся действовать силой.
+48 r279#4
+ E: And hey, the victim was yakuza.\nNobody really cares who hangs for it.
+ R: и кстати, жертва была якудза.\nникого особо не волнует, кого за это повесят.
+49 r279#6
+ E: The victim was a yakuza, anyway.\nNot like anyone cares who killed him.
+ R: жертва всё равно была якудза.\nне то чтобы кого-то волнует, кто его убил.
+50 r280#4
+ E: Why'd they come after Hamura of all people?
+ R: почему они пошли именно за хамурой?
+51 r280#6
+ E: Why'd they go after Hamura,\nof all people?
+ R: почему они пошли именно\nза хамурой?
+52 r281
+ E: Two reasons.
+ R: две причины.
+53 r282
+ E: First, the victim was a Kansai yakuza from a group that's been making\ninroads in Kamurocho. And picking fights with the Tojo Clan along the way.
+ R: во-первых, жертва была якудза из кансая, из группировки, которая\nпродвигалась в камуро-тё. и по пути ввязывалась в драки с кланом тодзё.
+54 r283#4 [кальк]
+ E: Odds are this was a Tojo guy wanting to send a message.\nAnd as you know, Hamura fits the bill.
+ R: скорее всего, это был парень из тодзё, который хотел отправить послание.\nи, как ты знаешь, хамура подходит на эту роль.
+55 r283#6
+ E: Odds are, this was a Tojo yakuza wanting to send a message.\nAnd, well, Hamura fits the bill.
+ R: скорее всего, это был якудза из тодзё, который хотел отправить послание.\nи, ну, хамура подходит на эту роль.
+56 r284
+ E: And the other reason?
+ R: а вторая причина?
+57 r285#4
+ E: Hamura and the victim were seen having\na fight on the day of the crime.
+ R: хамуру и жертву видели дерущимися\nв день преступления.
+58 r285#6
+ E: On the day of, a camera caught footage of\nHamura and the victim arguing.
+ R: в день убийства камера засняла,\nкак хамура и жертва спорят.
+59 r286#4
+ E: I'm guessing there's\nsecurity camera footage then...
+ R: полагаю, есть\nзапись с камеры наблюдения...
+60 r286#6
+ E: So they think the two of them\nhad a fight beforehand...
+ R: значит, они думают, что те двое\nподрались до этого...
+61 r287#4
+ E: You think Hamura really killed him?\nJust curious.
+ R: думаешь, хамура действительно убил его?\nпросто любопытно.
+62 r287#6
+ E: You think Hamura really killed him?\nPersonally, I mean?
+ R: думаешь, хамура действительно убил его?\nлично твоё мнение?
+63 r288#4
+ E: I don't know, and I don't really care.
+ R: я не знаю, и мне всё \n равно.
+64 r288#6
+ E: Personally I don't know, don't care. 
+ R: лично я не знаю, мне всё \n равно.
+65 r289#4
+ E: If he says he's innocent,\nI gotta prove he's innocent. That's my job.
+ R: если он говорит, что невиновен,\nя должен доказать его невиновность. это моя работа.
+66 r289#6
+ E: If he says he's innocent, I gotta prove he's innocent.\nThat's what a defense lawyer does.
+ R: если он говорит, что невиновен, я должен доказать его невиновность.\nэто работа адвоката защиты.
+67 r290#4
+ E: Has Hamura said anything to you?
+ R: хамура что-нибудь тебе говорил?
+68 r290#6
+ E: And Hamura? What's he said to you?
+ R: а хамура? что он тебе сказал?
+69 r291#4
+ E: Yeah, he told me he didn't do it.\nClaimed the cops were falsely accusing him.
+ R: да, он сказал, что не делал этого.\nутверждал, что копы ложно обвиняют его.
+70 r291#6
+ E: Told me he didn't do it.\nClaimed he's being falsely accused.
+ R: сказал, что не делал этого.\nутверждал, что его ложно обвиняют.
+71 r292
+ E: So he insists he's innocent, huh.
+ R: значит, он настаивает на своей невиновности.
+72 r293
+ E: I think I know enough.\nWe should get to the station.
+ R: думаю, я знаю достаточно.\nнам пора в участок.
+73 r294#4
+ E: You go on ahead. I've got some calls\nto make first. Just take a cab there.
+ R: ты иди вперёд. мне нужно сделать\nнесколько звонков. просто возьми такси.
+74 r294#6
+ E: You go on ahead. I've got some calls to make first.\nA Kamurocho taxi's probably your best bet.
+ R: иди вперёд. мне нужно сначала сделать пару звонков.\nдумаю, лучше всего тебе подойдёт такси камурочо.
+75 r295#4
+ E: Will do.
+ R: так и сделаю.
+76 r295#6
+ E: Okay.
+ R: ладно.
+77 r296#4
+ E: Actually, I'm good.\nSee you at the station.
+ R: вообще-то, не надо.\nувидимся на станции.
+78 r296#6
+ E: Nothing. See you at the station.
+ R: ничего. увидимся на станции.
+79 r297#4
+ E: Shintani asked for you specifically, huh?\nWonder what the case is.
+ R: синтани попросил именно тебя, да?\nинтересно, что за дело.
+80 r297#6
+ E: Shintani asked for you specifically, huh...?\nMust be some case.
+ R: синтани попросил именно тебя, да...?\nдолжно быть, какое-то важное дело.
+81 r298#4
+ E: Shintani-sensei is waiting\nfor you at Tender.
+ R: синтани-сэнсэй ждёт\nтебя в "тендере".
+82 r298#6
+ E: Shintani-sensei is waiting for you at Tender.
+ R: синтани-сэнсэй ждёт тебя в "тендере".
+83 r299#4
+ E: Leaving already, Tak?\nAnd only one drink in?
+ R: уже уходишь, так?\nи это после одного стаканчика?
+84 r299#6
+ E: Leaving already, Tak?\nNot staying for a drink?
+ R: уже уходишь, так?\nне останешься выпить?
+85 r300#4
+ E: What can I say, I'm a busy man.
+ R: что я могу сказать, я занятой \n человек.
+86 r300#6
+ E: Guess not.
+ R: пожалуй, нет.
+87 r301#4
+ E: Funny you should say that.\nAnother customer of mine has a job for you.
+ R: забавно, что ты это сказал.\nу ещё одного моего клиента есть для тебя работа.
+88 r301#6
+ E: Another customer of mine actually\nhad a job in mind for you...
+ R: у ещё одного моего клиента как раз\nесть для тебя работка...
+89 r302#4
+ E: Tell you about it when\nyou're not so swamped, okay?
+ R: расскажу тебе о ней, когда\nты будешь не так занят, ладно?
+90 r302#6
+ E: Ah, it can wait until\nyou're not so busy.
+ R: а, это может подождать, пока\nты не освободишься.
+91 r303#4
+ E: Hey, I'm not about to pass up a paying gig.
+ R: эй, я не собираюсь отказываться от \n оплачиваемой работы.
+92 r303#6
+ E: I'm not about to pass up\na paying gig.
+ R: я не собираюсь отказываться\nот оплачиваемой работы.
+93 r304#4
+ E: Then come back when you\nand Shintani-sensei are done.
+ R: тогда возвращайся, когда\nвы с синтани-сэнсэем закончите.
+94 r304#6
+ E: Well, come back when\nyou're done with this one.
+ R: ну, возвращайся, когда\nвы с ним закончите.
+95 r305#4
+ E: Need something?
+ R: что-то нужно?
+96 r305#6
+ E: Yeah?
+ R: да?
+97 r306#4
+ E: Another customer of mine has a job for you, Tak.\nCome back when you and Shintani-sensei are done.
+ R: у ещё одного моего клиента есть для тебя работа, так.\nвозвращайся, когда вы с синтани-сэнсэем закончите.
+98 r306#6
+ E: Tak, a customer of mine has a job for you.\nCome back when you two are done.
+ R: так, у одного из моих клиентов есть для тебя работа.\nвозвращайся, когда вы закончите.
+99 r307#4
+ E: We just keep running into each other\ntonight, eh Tak? Why the long face?
+ R: мы просто продолжаем сталкиваться друг с другом\nсегодня вечером, а, так? чего такой хмурый?
+100 r307#6
+ E: Yo. Beautiful night we're having, huh, Tak...?\nWhat, can't take a joke?
+ R: йоу. прекрасный вечер, не правда ли, так...?\nчто, шуток не понимаешь?
+101 r309
+ E: Hamura-san.
+ R: хамура-сан.

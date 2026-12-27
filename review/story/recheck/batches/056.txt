@@ -1,0 +1,190 @@
+## speech_list_judge_main_c05
+1 r306#6 [калька; калька]
+ -1 I'm sorry, but I can't do that.\nIt's in violation of our personal information policy. | извините, но я не могу этого сделать.\nэто нарушает нашу политику конфиденциальности.
+ E: The truth is... Shintani-sensei passed away\nyesterday, and I'm investigating.
+ O: правда в том, что... шинтани-сенсей скончался\nвчера, и я расследую это дело.
+ N: дело в том, что... шинтани-сенсей вчера скончался,\nи я расследую это дело.
+ W: то же, вариант #6
+ +1 This is the last number he had dialed,\nso I'm calling to ask about him. | это последний номер, который он набрал,\nпоэтому я звоню, чтобы спросить о нем.
+2 r308#4 [калька; калька]
+ -1 This is the last number he dialed,\nso I'm calling to ask about him. | это последний номер, который он набрал,\nпоэтому я звоню, чтобы спросить о нем.
+ E: Are you with the police?\nYou're not, are you?
+ O: вы из полиции?\nвы же не из полиции?
+ N: вы из полиции?\nведь нет?
+ W: «you're not, are you?» → не повтор «вы же не из полиции?»
+ +1 Er, not exactly.\nYou know what... I'll try back later. | э-э, не совсем.\nзнаете что... я перезвоню позже.
+3 r308#6 [калька; калька]
+ -1 This is the last number he had dialed,\nso I'm calling to ask about him. | это последний номер, который он набрал,\nпоэтому я звоню, чтобы спросить о нем.
+ E: ...Are you with the police?\nYou're not, are you?
+ O: ...вы из полиции?\nвы же не из полиции?
+ N: ...вы из полиции?\nведь нет?
+ W: то же, вариант #6
+ +1 Er, not exactly.\nAnyway... gotta run. | эм, не совсем.\nв общем... мне пора.
+4 r316#4 [калька; калька]
+ -1 I really am sorry, sir. | мне очень жаль, сэр.
+ E: I see. Thank you anyway.
+ O: понятно. в любом случае, спасибо.
+ N: понятно. всё равно спасибо.
+ W: «thank you anyway» → не «в любом случае, спасибо»
+ +1 This is Takayuki Yagami.\nI'm a lawyer from the Genda Law Office. | это такаюки ягами.\nя адвокат из юридической фирмы "генда".
+5 r316#6 [калька; калька]
+ -1 I really am sorry, sir. | мне очень жаль, сэр.
+ E: I see...\nThanks anyway.
+ O: понятно...\nспасибо в любом случае.
+ N: понятно...\nвсё равно спасибо.
+ W: то же, вариант #6
+ +1 This is Takayuki Yagami,\na lawyer from the Genda Law Office. | это такаюки ягами,\nадвокат из юридической фирмы "генда".
+6 r323#6 [единообразие; единообразие, имя/термин]
+ -1 No way this happens over the phone. | по телефону это не решить.
+ E: It'll be faster to just head over\nto the ADDC myself.
+ O: быстрее будет самому съездить\nв цзл.
+ N: быстрее будет самому съездить\nв addc.
+ W: «цзл» — ошибочная аббревиатура; в сцене «addc», как в словаре
+ +1 You think that's gonna work? | думаешь, это сработает?
+7 r325#6 [единообразие; единообразие, имя/термин]
+ -1 You think that's gonna work? | думаешь, это сработает?
+ E: Not sure, but I know the ADDC's director.\nWorst-case scenario, I come back empty-handed.
+ O: не уверен, но я знаю директора цзл.\nв худшем случае я вернусь с пустыми руками.
+ N: не уверен, но я знаю директора addc.\nв худшем случае я вернусь с пустыми руками.
+ W: то же
+ +1 I'll come with you, Yagami-san. | я пойду с тобой, ягами-сан.
+8 r327#4 [калька; калька]
+ -1 I'll come with you, Yagami-san. | я пойду с тобой, ягами-сан.
+ E: Kay, me and Higashi'll go check out what's going\non with the Matsugane Family.
+ O: ладно, я и хигаси пойдём проверим, что происходит\nс семьёй мацуганэ.
+ N: ладно, мы с хигаси пойдём посмотрим, что происходит\nс семьёй мацуганэ.
+ W: «me and Higashi» → не «я и хигаси»
+ +1 Shouldn't be tough with Hamura outta the picture. | без хамуры это не должно быть\nсложно.
+9 r327#6 [калька; калька]
+ -1 I'll come with you, Yagami-san. | я пойду с тобой, ягами-сан.
+ E: Alrighty. Me and Higashi'll go see\nwhat the Matsugane Family's up to, then.
+ O: хорошо. я и хигаси пойдём посмотрим,\nчто замышляет семья мацуганэ.
+ N: хорошо. мы с хигаси пойдём посмотрим,\nчто замышляет семья мацуганэ.
+ W: «me and Higashi» → не «я и хигаси»
+ +1 Shouldn't be tough with Hamura gone. | без хамуры это не должно быть\nсложно.
+10 r331#4 [смысл; смысл]
+ -1 By the way, Yagami-san. | кстати, ягами-сан.
+ E: What ever happened to that guy\nfrom three years ago? Shinpei Okubo.
+ O: что случилось с тем парнем\nтри года назад? синпей окубо.
+ N: а что стало с тем парнем\nтрёхлетней давности? синпей окубо.
+ W: «that guy from three years ago» — что с ним стало, а не «что случилось три года назад»
+ +1 He's in the detention center.\nBeen there since they gave him his death sentence. | он в следственном изоляторе.\nсидит там с тех пор, как ему вынесли смертный приговор.
+11 r331#6 [калька; калька]
+ -1 By the way... | кстати...
+ E: Remember that guy you saved? Shinpei Okubo, right?\nWhat happened to that guy?
+ O: помнишь того парня, которого ты спас? синпей окубо, верно?\nчто с ним случилось?
+ N: помнишь того парня, которого ты спас? синпей окубо, верно?\nчто с ним стало?
+ W: «what happened to that guy» → «что с ним стало»
+ +1 He's in prison now. Death row.\nThat's where he'll stay until his time's up. | он сейчас в тюрьме. камера смертников.\nтам он и останется, пока не придёт его время.
+12 r336#4 [калька; калька]
+ -1 Why do you ask anyway? | почему ты вообще спрашиваешь?
+ E: I dunno,\nI was wondering what he was like.
+ O: не знаю,\nмне было интересно, какой он.
+ N: не знаю,\nпросто стало интересно, какой он.
+ W: «I was wondering» → не «мне было интересно»
+ +1 The case got tons of news coverage,\nyou know. | дело получило широкую огласку в прессе,\nзнаешь.
+13 r336#6 [калька; калька]
+ -1 Why are you asking me this? | а почему ты спрашиваешь?
+ E: I dunno. I was wondering\nwhat Okubo was like.
+ O: не знаю. мне было интересно,\nкакой окубо.
+ N: не знаю. просто стало интересно,\nкакой он, этот окубо.
+ W: то же, вариант #6
+ +1 The case got tons of\nnews coverage, you know. | дело получило широкую огласку\nв прессе, знаешь.
+14 r339#4 [калька; калька]
+ -1 The case got tons of news coverage,\nyou know. | дело получило широкую огласку в прессе,\nзнаешь.
+ E: I was also wondering what you thought.\nAbout the case.
+ O: мне также было интересно, что ты думаешь.\nоб этом деле.
+ N: а ещё мне интересно, что ты думаешь.\nоб этом деле.
+ W: «I was also wondering» → не «мне также было интересно»
+ +1 Did you really think that he was innocent? | ты действительно думал, что он невиновен?
+15 r339#6 [калька; калька]
+ -1 The case got tons of\nnews coverage, you know. | дело получило широкую огласку\nв прессе, знаешь.
+ E: Yagami-san... I was also wondering what you thought.\nAbout the case, I mean.
+ O: ягами-сан... мне также было интересно, что ты думаешь.\nоб этом деле, то есть.
+ N: ягами-сан... а ещё мне интересно, что ты думаешь.\nоб этом деле, в смысле.
+ W: то же, вариант #6
+ +1 Did you really think he was innocent? | ты действительно думал, что он невиновен?
+16 r349#4 [калька; калька]
+ -1 But... | но...
+ E: I didn't believe him, no.
+ O: я ему не верил, нет.
+ N: нет, я ему не верил.
+ W: «I didn't believe him, no» — порядок слов калькирован
+ +1 Fighting for him in court made me\nsick to my stomach. | когда я защищал его в суде,\nменя тошнило.
+17 r349#6 [калька; калька]
+ -1 But I... | но я...
+ E: I didn't believe him, no.
+ O: я ему не верил, нет.
+ N: нет, я ему не верил.
+ W: «I didn't believe him, no» — порядок слов калькирован
+ +1 Every time I declared his innocence in that court...\nI felt sick to my stomach. | каждый раз, когда я заявлял о его невиновности в суде...\nменя тошнило.
+18 r356#4 [калька; калька]
+ -1 Nah. | неа.
+ E: If you say so.
+ O: если ты так говоришь.
+ N: ну, как скажешь.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 Um... Yagami-san. | эм... ягами-сан.
+19 r356#6 [калька; калька]
+ -1 Nah. | неа.
+ E: If you say so.
+ O: если ты так говоришь.
+ N: ну, как скажешь.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 Um... Yagami-san? | эм... ягами-сан?
+20 r358#4 [единообразие; единообразие, имя/термин]
+ -1 Um... Yagami-san. | эм... ягами-сан.
+ E: You're heading to the ADDC now, yes?
+ O: ты сейчас направляешься в цзл, верно?
+ N: ты сейчас едешь в addc, верно?
+ W: «цзл» — ошибочная аббревиатура; в сцене «addc», как в словаре
+ +1 I'm gonna grab a taxi for us.\nI'll wait for you over on Park Boulevard. | я поймаю нам такси.\nподожду тебя на парк-бульваре.
+21 r358#6 [единообразие; единообразие, имя/термин]
+ -1 Um... Yagami-san? | эм... ягами-сан?
+ E: You ready to go?\nTo the ADDC, I mean?
+ O: ты готов идти?\nв цзл, то есть?
+ N: ты готов идти?\nв addc, то есть?
+ W: то же
+ +1 I'm going to grab a taxi for us.\nI'll wait for you on Park Boulevard. | я поймаю нам такси.\nподожду тебя на парк-бульваре.
+22 r361#4 [единообразие; единообразие, имя/термин]
+ -1 Over here, Yagami-san!\nI have a taxi for us! | сюда, ягами-сан!\nя поймал нам такси!
+ E: The ADDC, huh?
+ O: в цзл, да?
+ N: в addc, да?
+ W: название центра — «addc», как в словаре
+ +1 This has gotta be fate or somethin'... | это прямо судьба какая-то...
+23 r361#6 [единообразие; единообразие, имя/термин]
+ -1 Yagami-san, over here!\nI have a taxi for us! | ягами-сан, сюда!\nя поймал нам такси!
+ E: The ADDC, huh?
+ O: в цзл, да?
+ N: в addc, да?
+ W: название центра — «addc», как в словаре
+ +1 This has gotta be fate or somethin'... | это прямо судьба какая-то...
+24 r362#4 [калька; калька]
+ -1 The ADDC, huh? | в addc, да?
+ E: This has gotta be fate or somethin'...
+ O: это должно быть судьба или что-то \n в этом роде...
+ N: это прямо судьба какая-то...
+ W: «this has gotta be fate or somethin'» → не «это должно быть судьба или что-то в этом роде»
+ +1 Don't get the wrong idea. | не пойми меня неправильно.
+25 r362#6 [калька; калька]
+ -1 The ADDC, huh? | в addc, да?
+ E: This has gotta be fate or somethin'...
+ O: это должно быть судьба или что-то \n в этом роде...
+ N: это прямо судьба какая-то...
+ W: «this has gotta be fate or somethin'» → не «это должно быть судьба или что-то в этом роде»
+ +1 Don't get the wrong idea, yeah? | не пойми меня неправильно.
+26 r371#4 [калька; калька]
+ -1 Huh? | ха?
+ E: We have a record that he called\nthis center before he was killed.
+ O: у нас есть запись, что он звонил\nв этот центр перед тем, как был убит.
+ N: у нас есть данные, что перед смертью\nон звонил в этот центр.
+ W: «we have a record that» → не «у нас есть запись, что»
+ +1 We're hoping you could help us track down\nexactly who he spoke to? | не могли бы вы помочь нам выяснить,\nс кем именно он разговаривал?
+27 r372#6 [калька; калька]
+ -1 As far as we can tell, he called this center\nbefore he was killed. | насколько нам известно, он звонил в этот центр\nперед тем, как был убит.
+ E: If it's all right, could we maybe find out\nwho he spoke to?
+ O: если можно, не могли бы мы узнать,\nс кем он разговаривал?
+ N: если можно, мы хотели бы узнать,\nс кем он разговаривал.
+ W: «could we maybe find out» → не «не могли бы мы узнать»
+ +1 I'm very sorry, sir...\nbut I can't provide such private information. | мне очень жаль, сэр...\nно я не могу предоставить такую личную информацию.

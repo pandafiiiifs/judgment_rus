@@ -1,0 +1,324 @@
+## speech_list_judge_main_c01
+1 r1290#4
+ E: Murase said there wasn't a soul in sight.
+ R: мурасэ сказал, что там не было \n ни души.
+2 r1290#6
+ E: Murase said there wasn't\na soul in sight.
+ R: мурасэ сказал, что там не было\nни души.
+3 r1291#4
+ E: Well yeah.\nI'd already hopped over to the sauna.
+ R: ну да.\nя уже смотался в сауну.
+4 r1291#6
+ E: Well, yeah.\nI hopped over to the sauna for a quick steam.
+ R: ну да.\nя смотался в сауну погреться.
+5 r1292
+ E: And what did you do with Kume?
+ R: и что ты сделал с кумэ?
+6 r1293
+ E: I already told you,\nI threw him out the back.
+ R: я уже говорил тебе,\nя вышвырнул его через чёрный ход.
+7 r1294
+ E: And before that?
+ R: а до этого?
+8 r1295
+ E: Huh?
+ R: а?
+9 r1296#4
+ E: Around 10:00, you kicked everyone else out\nso you could be alone with Kume.
+ R: около 10:00 ты выгнал всех,\nчтобы остаться наедине с кумэ.
+10 r1296#6
+ E: Around 10:00, you kicked everyone else out of the club.\nAll so you could be alone with Kume.
+ R: около 10:00 ты выгнал всех из клуба.\nвсё, чтобы остаться наедине с кумэ.
+11 r1297
+ E: I have testimony to back that up.
+ R: у меня есть свидетельские показания, подтверждающие \n это.
+12 r1298
+ E4: Why'd you do it though?
+ E6: But why'd you do it?
+ R: но зачем ты это сделал?
+13 r1299#4
+ E: What can I say, I guess Kume\nreminded me of an old friend.
+ R: что я могу сказать, наверное, кумэ\nнапомнил мне старого друга.
+14 r1299#6
+ E: Well... It was that Kume guy.\nReminded me of an old friend.
+ R: ну... это был тот парень, кумэ.\nнапомнил мне старого друга.
+15 r1300#4
+ E: I must've been feeling nostalgic.\nWho knows, though. I was pretty plastered.
+ R: наверное, я ностальгировал.\nкто знает. я был сильно пьян.
+16 r1300#6
+ E: Maybe I was feeling kinda nostalgic?\nYou gotta remember, I was pretty plastered.
+ R: наверное, я ностальгировал?\nты должен помнить, я был сильно пьян.
+17 r1301#4
+ E: <color=ｍonologue>(He's suddenly getting evasive. Even pulled the\n"I was too drunk to remember" card.)</color>
+ R: <color=monologue>(он внезапно стал уклончивым. даже приплёл\n"я был слишком пьян, чтобы помнить".)</color>
+18 r1301#6
+ E: <color=ｍonologue>(He's suddenly getting evasive. Even pulled the\n"I was too drunk to remember" card.)</color>
+ R: <color=monologue>(он вдруг начал юлить. даже разыграл \n карту "я был слишком пьян, чтобы помнить".)</color>
+19 r1302#4
+ E: That so? Did you need to kick\neveryone out just for that?
+ R: правда? тебе нужно было выгнать всех \n только ради этого?
+20 r1302#6
+ E: Is that all? You kicked everyone out\njust for that?
+ R: и это всё? ты выгнал всех \n только ради этого?
+21 r1303#4
+ E: I told you, I was drunk.\nWho knows what I was thinking.
+ R: я же сказал, я был пьян. \n кто знает, о чём я думал.
+22 r1303#6
+ E: I don't know, I was blackout drunk!
+ R: не знаю, я был пьян в \n хлам!
+23 r1304#4
+ E: You seem to remember other parts clearly,\nthough. Like when you left the club.
+ R: но ты, похоже, ясно помнишь другие \n моменты. например, когда ты ушёл из клуба.
+24 r1304#6
+ E: Yet somehow you remember pretty clearly\nwhen you left the club.
+ R: но ты почему-то довольно ясно помнишь, \n как ушёл из клуба.
+25 r1305
+ E: What're you getting at?
+ R: к чему ты клонишь?
+26 r1306#4
+ E: For a so-called innocent man with an alibi...
+ R: для так называемого невиновного человека с \n алиби...
+27 r1306#6
+ E: For a so-called innocent man with an alibi,\neven if you didn't kill Kume...
+ R: для так называемого невиновного человека с \n алиби, даже если ты не убивал кумэ...
+28 r1307
+ E: ...Your story has an awful lot of holes.
+ R: ...в твоей истории слишком много дыр.
+29 r1308
+ E: Oh yeah?
+ R: да неужели?
+30 r1309#4
+ E: You wouldn't hide something\nfrom us, would you?
+ R: ты ведь ничего не скрываешь от \n нас, не так ли?
+31 r1309#6
+ E: You're not hiding something\nfrom us, right?
+ R: ты ведь ничего не скрываешь от \n нас, верно?
+32 r1310
+ E: 'Course not.
+ R: конечно, нет.
+33 r1311
+ E: Something like...\nThe true killer's identity?
+ R: что-то вроде... личности настоящего убийцы?
+34 r1312
+ E: I said I'm not hiding shit!
+ R: я же сказал, что ничего не \n скрываю!
+35 r1313
+ E: Now get the hell out there\nand prove my alibi!
+ R: а теперь иди и докажи моё \n алиби!
+36 r1314
+ E: I was at the sauna all night long.\nProve that and I'm in the clear!
+ R: я был в сауне всю ночь \n напролёт. докажи это, и я чист!
+37 r1315#4
+ E: I need to have a backup plan\nin case your alibi doesn't pan out.
+ R: мне нужен запасной план на случай, \n если твоё алиби не подтвердится.
+38 r1315#6
+ E: There's always a chance your alibi won't hold water.\nI'll need a backup plan just in case.
+ R: всегда есть шанс, что твоё алиби \n не выдержит проверки. на всякий случай мне понадобится запасной план.
+39 r1316#4
+ E: But I can't help you if you're gonna\nhide things from your lawyer.
+ R: но я не смогу тебе помочь, \n если ты будешь скрывать что-то от своего адвоката.
+40 r1316#6
+ E: But... I can't help you if you keep\nhiding stuff from me.
+ R: но... я не смогу тебе помочь, \n если ты будешь скрывать от меня информацию.
+41 r1318#4
+ E: You're suspected of abducting a rival clan member,\ngouging his eyes out, and dumping him in an alleyway.
+ R: тебя подозревают в похищении члена враждебного \n клана, выкалывании ему глаз и оставлении его тела в переулке.
+42 r1318#6
+ E: Abducting a rival clan member, gouging his eyes out\nand dumping the body...
+ R: в похищении члена враждебного клана, выкалывании \n ему глаз и оставлении его тела...
+43 r1319#4
+ E: They'll lock you up and toss the key\nif we can't win this.
+ R: тебя посадят и выбросят ключ, если \n мы не сможем выиграть это дело.
+44 r1319#6
+ E: You'll hang for this if we can't\nclear your name.
+ R: тебя повесят за это, если мы \n не сможем снять с тебя обвинения.
+45 r1321#4
+ E: Has that thought even\ncrossed your mind?
+ R: тебя это вообще беспокоит?
+46 r1321#6
+ E: That doesn't seem to faze you.
+ R: похоже, тебя это не волнует.
+47 r1322#4
+ E: Or are all yakuza just that fearless\nin the face of a life sentence?
+ R: или все якудза так бесстрашны перед \n лицом пожизненного заключения?
+48 r1322#6
+ E: Are all yakuza this fearless?
+ R: или все якудза такие бесстрашные?
+49 r1323#4
+ E: Fear has nothing to do with it.\nBut like hell am I gonna beg you to save me.
+ R: дело не в страхе. но я \n ни за что не стану умолять тебя спасти меня.
+50 r1323#6
+ E: Fear has nothing to do with it. I'm just not\ngonna bow down and beg you to save me.
+ R: страх тут ни при чём. я \n просто не собираюсь кланяться и умолять тебя спасти меня.
+51 r1324
+ E4: Then who would you beg?
+ E6: Then who <font_kind=yakuza_italic>would</font_kind> you beg?
+ R: тогда кого бы ты стал умолять?
+52 r1325#4
+ E: None of your business.
+ R: не твоё дело.
+53 r1325#6
+ E: ...Anyone else.
+ R: ...кого-нибудь другого.
+54 r1326#4
+ E: It's only a matter of time, Hamura.\nI'll figure out what you're hiding.
+ R: это лишь вопрос времени, хамура. я \n выясню, что ты скрываешь.
+55 r1326#6
+ E: It's only a matter of time.\nI'll figure out what you're hiding.
+ R: это лишь вопрос времени. я выясню, \n что ты скрываешь.
+56 r1327
+ E: Hey, Yagami!
+ R: эй, ягами!
+57 r1328
+ E: Yo. Sounds like you've been busy.
+ R: йо. похоже, ты был занят.
+58 r1329#4
+ E: Had a little chat with Hamura.\nWasn't real productive.
+ R: немного поболтал с хамурой. не очень \n продуктивно.
+59 r1329#6
+ E: Had a little chat with Hamura.\nDidn't get much out of him, though.
+ R: немного поболтал с хамурой. впрочем, ничего \n особо не добился.
+60 r1330#4
+ E: Figures.
+ R: ещё бы.
+61 r1330#6
+ E: Too bad.
+ R: жаль.
+62 r1331#4
+ E: He's keeping something from us. There might\nbe more to this case than we thought.
+ R: он что-то скрывает от нас. возможно, \n в этом деле есть нечто большее, чем мы думали.
+63 r1331#6
+ E: Hamura's keeping something from us.\nThere might be more to this case than we thought.
+ R: хамура что-то скрывает от нас. возможно, \n в этом деле есть нечто большее, чем мы думали.
+64 r1332#4
+ E: So what, you telling me we hit a dead end?
+ R: так что, ты говоришь, что мы \n зашли в тупик?
+65 r1332#6
+ E: So what, you telling me we're stuck?
+ R: так что, ты говоришь, что мы \n застряли?
+66 r1333
+ E: More or less.\nI need more to work with.
+ R: более или менее. мне нужно больше \n информации.
+67 r1334#4
+ E: Specifically?
+ R: например?
+68 r1334#6
+ E: More like what?
+ R: например, какой?
+69 r1335
+ E: Like what Hamura and Kume did after\nleaving Amour. Eyewitness testimony.
+ R: вроде того, что хамура и куме сделали после того, как\nпокинули amour. свидетельские показания.
+70 r1336
+ E: We don't have time to scour\nthe city for leads, though.
+ R: но у нас нет времени прочёсывать\nвесь город в поисках зацепок.
+71 r1337#4
+ E: Hey, how much money you got?
+ R: слушай, сколько у тебя денег?
+72 r1337#6
+ E: Tak... You got any cash?
+ R: так... у тебя есть наличка?
+73 r1338#4
+ E: How much you need?
+ R: сколько тебе нужно?
+74 r1338#6
+ E: Mm? How much?
+ R: мм? сколько?
+75 r1339#4
+ E: You'll need 30k or so.
+ R: тебе понадобится около 30 тысяч.
+76 r1339#6
+ E: 30 grand oughta do.
+ R: 30 тысяч должно хватить.
+77 r1340#4
+ E: I've got this friend, a local detective on the force.\nHe'll tell you anything for the right price.
+ R: у меня есть друг, местный детектив в полиции.\nон расскажет тебе всё за определённую цену.
+78 r1340#6
+ E: I've got this friend. Local Kamurocho detective.\nHe'll tell you anything for the right price.
+ R: у меня есть друг. местный детектив камурочо.\nон расскажет тебе всё за определённую цену.
+79 r1341
+ E: Anything?
+ R: всё?
+80 r1342#4
+ E: Anything. Guy's an informant. You want the dirt\nonly cops have access to, he's the guy you hit up.
+ R: всё. парень — информатор. если тебе нужна грязь, к\nкоторой имеют доступ только копы, то он тот, кто тебе нужен.
+81 r1342#6
+ E: Guy's an informant. He's lifting the lid on police investigations\nleft and right. Maybe he's got the info you need.
+ R: парень — информатор. он приоткрывает завесу над полицейскими расследованиями\nналево и направо. может, у него есть информация, которая тебе нужна.
+82 r1343#4
+ E: So you're saying he's a dirty cop?
+ R: так ты говоришь, что он грязный \n коп?
+83 r1343#6
+ E: I see... A dirty cop, huh?
+ R: понятно... грязный коп, да?
+84 r1344
+ E: <color=ｍonologue>(That's an ex-yakuza for you.\nUnderground police info sounds useful.)</color>
+ R: <color=ｍonologue>(это тебе бывший якудза.\nподпольная полицейская информация звучит полезно.)</color>
+85 r1345
+ E: Name's Ayabe.\nHe's a regular over at Tender.
+ R: зовут аябе.\nон завсегдатай в tender.
+86 r1346#4
+ E: Really.
+ R: правда.
+87 r1346#6
+ E: At Tender?
+ R: в tender?
+88 r1347#4
+ E: Yeah, surprised you've never run into him there.\nIt's where everyone goes to meet him.
+ R: да, удивлён, что ты никогда с ним там не сталкивался.\nэто место, где все с ним встречаются.
+89 r1347#6
+ E: Yeah. Shouldn't be too hard to find.\nEveryone usually meets up with him at Tender.
+ R: да. его не должно быть трудно найти.\nвсе обычно встречаются с ним в tender.
+90 r1348#4
+ E: Try asking your pal Masuda.
+ R: попробуй спросить своего приятеля масуду.
+91 r1348#6
+ E: Just ask Masuda-san.
+ R: просто спроси масуду-сан.
+92 r1349#4
+ E: Hey, you have a sec?
+ R: эй, у тебя есть минутка?
+93 r1349#6
+ E: Masuda, you have a sec?
+ R: масуда, у тебя есть минутка?
+94 r1350
+ E: Of course. What do you need?
+ R: конечно. что тебе нужно?
+95 r1351#4
+ E: I'm looking for a detective. Ayabe.\nYou know him?
+ R: я ищу детектива. аябе.\nты знаешь его?
+96 r1351#6
+ E: I'm looking for an Ayabe...?\nYou know him?
+ R: я ищу некоего аябе...?\nты знаешь его?
+97 r1352#4
+ E: Sure do. He hasn't been by\nin a few days, though. Why?
+ R: конечно, знаю. но он не заходил\nуже несколько дней. почему?
+98 r1352#6
+ E: Sure do. He hasn't been by\nin a few days, though. You need Ayabe-san?
+ R: конечно, знаю. но он не заходил\nуже несколько дней. тебе нужен аябе-сан?
+99 r1353#4
+ E: Ah, damn.\nGuess I came at the wrong time.
+ R: ах, чёрт.\nпохоже, я пришёл не вовремя.
+100 r1353#6
+ E: Ah, damn. Guess I've just got\nbad timing...
+ R: ах, чёрт. похоже, у меня просто\nотвратительное чутьё на время...
+101 r1354
+ E: <color=ｍonologue>(I'll have to come back later.\nSure hope this guy is worth the trouble...)</color>
+ R: <color=ｍonologue>(мне придётся вернуться позже.\nнадеюсь, этот парень стоит того...)</color>
+102 r1355
+ E: It's okay. I'll let him know\nyou were looking for him.
+ R: всё в порядке. я сообщу ему, что\nты его искал.
+103 r1356#4
+ E: Why don't you have a drink or two\nin the meantime? First one's on me.
+ R: почему бы тебе пока не выпить пару бокалов?\nпервый за мой счёт.
+104 r1356#6
+ E: In the meantime, why don't you sit and have a drink?\nJust one, even. It's on me.
+ R: а пока, почему бы тебе не присесть и не выпить?\nхотя бы один. за мой счёт.
+105 r1357#4
+ E: What's all this?
+ R: что всё это значит?
+106 r1357#6
+ E: Hm? Why?
+ R: хм? почему?
+107 r1358#4
+ E: Just buttering you up. Remember when I mentioned\nsomeone who had a job for you?
+ R: просто задабриваю тебя. помнишь, я упоминал\nкое-кого, у кого была для тебя работа?

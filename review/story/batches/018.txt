@@ -1,0 +1,265 @@
+## speech_list_judge_main_c01
+1 r1004#6
+ E: KJ Art's chilling out over here. They just noticed their\nheating's down. A repairman's on the way.
+ R: в kj art тут холодина. они только что заметили, что у них\nне работает отопление. мастер уже в пути.
+2 r1005#4
+ E: Perfect. I'll be there as soon as I can.
+ R: отлично. я буду там, как только \n смогу.
+3 r1005#6
+ E: Perfect. So am I.
+ R: отлично. я тоже.
+4 r1006#4
+ E: I'm ready.
+ R: я готов.
+5 r1006#6
+ E: Okay, ready.
+ R: так, готово.
+6 r1007#4
+ E: Get changed then, would ya?
+ R: тогда переодевайся, не так ли?
+7 r1007#6
+ E: Well then, better get changed.
+ R: что ж, тогда лучше переодеться.
+8 r1008#4
+ E: Okay, okay!
+ R: ладно, ладно!
+9 r1008#6
+ E: Right.
+ R: так.
+10 r1009
+ E: (Now to get into that jumpsuit.)
+ R: (теперь нужно влезть в этот комбинезон.)
+11 r1010#4
+ E: Nice, I think this'll work.
+ R: отлично, думаю, это сработает.
+12 r1010#6
+ E: Okay, all suited up.
+ R: так, полностью облачился.
+13 r1011#4
+ E: I know you're in a disguise and all, but don't let\nyour guard down, okay? Try to blend in.
+ R: я знаю, что ты замаскировался и всё такое, но не теряй\nбдительности, ладно? постарайся не выделяться.
+14 r1011#6
+ E: Hey, don't let your guard down in there, okay?\nYou still gotta try to blend in.
+ R: эй, не теряй там бдительности, ладно?\nтебе всё ещё нужно постараться не выделяться.
+15 r1012#4
+ E: Who do you think you're talking to?
+ R: ты с кем разговариваешь?
+16 r1012#6
+ E: Hey, I've got this. See you.
+ R: эй, я справлюсь. увидимся.
+17 r1013
+ E: (Not now. I need to head to KJ Art.)
+ R: (не сейчас. мне нужно в "кей \n джей арт".)
+18 r1014
+ E: (I'm heading into a yakuza hotbed.\nNeed to make sure I don't break character.)
+ R: (я иду в логово якудза.\nнужно убедиться, что я не выдам себя.)
+19 r1015
+ E: (First things first.\nGotta get past reception.)
+ R: (первым делом\nнужно пройти через ресепшен.)
+20 r1016
+ E: Excuse me, Sir.\nDo you have an appointment?
+ R: прошу прощения, сэр,\nу вас назначена встреча?
+21 r1017
+ E: (Guess the uniform alone isn't good enough.\nI'll need to convince her I'm the real deal.)
+ R: (похоже, одной униформы недостаточно.\nмне нужно убедить её, что я настоящий.)
+22 r1018
+ E: (It'll be suspicious if I leave without doing my job.\nBesides, I'm here for Murase.)
+ R: (будет подозрительно, если я уйду, не выполнив свою работу.\nкроме того, я здесь ради мурасе.)
+23 r1019
+ E: <color=ｍonologue>(It's dark... I need to turn on the lights before\nI can look for the blueprints for the building.)<color=ｍonologue>
+ R: <color=monologue>(темно... мне нужно включить свет, прежде чем\nя смогу искать чертежи здания.)<color=monologue>
+24 r1020
+ E: <color=ｍonologue>(All right, time to look for the blueprints.)</color>
+ R: <color=monologue>(ладно, пора искать чертежи.)</color>
+25 r1021
+ E: <color=ｍonologue>(Okay. I found the blueprints.)</color>
+ R: <color=monologue>(так. я нашел чертежи.)</color>
+26 r1022
+ E: <color=ｍonologue>(Hm?)</color>
+ R: <color=monologue>(хм?)</color>
+27 r1023
+ E: <color=ｍonologue>(Looks like you need a key to get to the stairs\non the third floor.)</color>
+ R: <color=monologue>(похоже, тебе нужен ключ, чтобы попасть на лестницу\nна третьем этаже.)</color>
+28 r1024
+ E: <color=ｍonologue>(I won't be able to get to the room Murase's in.)</color>
+ R: <color=monologue>(я не смогу попасть в комнату, \n где находится мурасе.)</color>
+29 r1025
+ E: <color=ｍonologue>(Gotta find a key somehow.)</color>
+ R: <color=monologue>(нужно как-то найти ключ.)</color>
+30 r1026
+ E: <color=ｍonologue>(This is the security room, so the key might be around here.\nI should take a look around.)</color>
+ R: <color=monologue>(это комната охраны, так что ключ может быть где-то здесь.\nмне следует осмотреться.)</color>
+31 r1027
+ E: <color=ｍonologue>(What's this?)</color>
+ R: <color=monologue>(что это?)</color>
+32 r1028
+ E: <color=ｍonologue>(Guess the key's in this room somewhere.)</color>
+ R: <color=monologue>(похоже, ключ где-то в этой комнате.)</color>
+33 r1029
+ E: <color=ｍonologue>(No idea where, though.\nI'll have to look for it.)</color>
+ R: <color=monologue>(понятия не имею, где, правда.\nмне придется его поискать.)</color>
+34 r1030
+ E: <color=ｍonologue>(A safe, huh...?)</color>
+ R: <color=monologue>(сейф, да...?)</color>
+35 r1031
+ E: <color=ｍonologue>(The note on the desk said to keep the key\n"under high security.")</color>
+ R: <color=monologue>(в записке на столе говорилось, что ключ нужно хранить\n"под надежной охраной.")</color>
+36 r1032
+ E: <color=ｍonologue>(Not much higher security than a safe.)</color>
+ R: <color=monologue>(нет ничего надежнее сейфа.)</color>
+37 r1033
+ E: <color=ｍonologue>(Let's see here...)</color>
+ R: <color=monologue>(так, посмотрим...)</color>
+38 r1034#4
+ E: <color=ｍonologue>(Damn, I need the code.)</color>
+ R: <color=monologue>(черт, мне нужен код.)</color>
+39 r1034#6
+ E: <color=ｍonologue>(Damn, I need the code.)</color>
+ R: <color=monologue>(чёрт, мне нужен код.)</color>
+40 r1035
+ E: <color=ｍonologue>(Hmm... hopefully there's a clue to the password\nsomewhere around here...)</color>
+ R: <color=monologue>(хм... надеюсь, где-то здесь есть подсказка к паролю\n...)</color>
+41 r1036
+ E: <color=ｍonologue>(Wait, is this...)</color>
+ R: <color=monologue>(погодите, это...)</color>
+42 r1037
+ E: <color=ｍonologue>(Is this the code to the safe?)</color>
+ R: <color=monologue>(это код от сейфа?)</color>
+43 r1038
+ E: <color=ｍonologue>(Well, worth a shot...)</color>
+ R: <color=monologue>(что ж, стоит попробовать...)</color>
+44 r1039
+ E: <color=ｍonologue>(Dammit, guess not. Better keep looking.)</color>
+ R: <color=monologue>(чёрт, похоже, что нет. надо продолжить \n поиски.)</color>
+45 r1040
+ E: <color=ｍonologue>(Whoa! It worked!)</color>
+ R: <color=monologue>(ого! сработало!)</color>
+46 r1041
+ E: <color=ｍonologue>(Great... This'll get me through to Murase.\nNow I just have to find him.)</color>
+ R: <color=monologue>(отлично... это поможет мне добраться до мурасе.\nтеперь осталось его найти.)</color>
+47 r1042
+ E: <color=ｍonologue>(Maybe this is the code to the safe?)</color>
+ R: <color=monologue>(может, это код от сейфа?)</color>
+48 r1043
+ E: <color=ｍonologue>(Guess not... What's this code for, then?)</color>
+ R: <color=monologue>(похоже, что нет... для чего же \n тогда этот код?)</color>
+49 r1044
+ E: <color=ｍonologue>(I'll try and memorize it just in case.\nBound to be a password for something.)</color>
+ R: <color=monologue>(постараюсь запомнить его на всякий случай.\nнаверняка это пароль от чего-то.)</color>
+50 r1045
+ E: <color=ｍonologue>(Where have I seen her before...?)</color>
+ R: <color=monologue>(где-то я её уже видел...?)</color>
+51 r1046
+ E: <color=ｍonologue>(Hey, it's the smoking lady!\nFrom when I was looking for Kaito-san!)</color>
+ R: <color=monologue>(эй, это же та курящая дама!\nкогда я искал кайто-сана!)</color>
+52 r1047
+ E: <color=ｍonologue>(...Can't blame her, if she works at a stressful place like this.\nThose smoke breaks probably get her through the day.)</color>
+ R: <color=monologue>(...не могу её винить, если она работает в таком напряжённом месте.\nэти перекуры, вероятно, помогают ей продержаться весь день.)</color>
+53 r1048
+ E: <color=ｍonologue>(I got the safe open.\nTime to get moving.)</color>
+ R: <color=monologue>(я открыл сейф.\nпора двигаться дальше.)</color>
+54 r1049
+ E: <color=ｍonologue>(Guess it wasn't the code to that safe.\nMaybe it'll come in handy somewhere else.)</color>
+ R: <color=monologue>(похоже, это был не код от того сейфа.\nможет, он пригодится где-нибудь ещё.)</color>
+55 r1050#4
+ E: Hi there. I heard you're having some heater\ntrouble? I'm here to fix it.
+ R: здравствуйте. я слышал, у вас проблемы с обогревателем\n? я здесь, чтобы починить его.
+56 r1050#6
+ E: Hi there. I heard you're having some\ntrouble with air conditioning?
+ R: здравствуйте. я слышал, у вас проблемы\n с кондиционером?
+57 r1051#4
+ E: Yes, it seems to have stopped.\nThank you for coming on such short notice.
+ R: да, похоже, он перестал работать.\nспасибо, что пришли так быстро.
+58 r1051#6
+ E: Thank you for coming on such short notice.\nWe need our central air fixed.
+ R: спасибо, что пришли так быстро.\nнам нужно починить центральный кондиционер.
+59 r1052#4
+ E: The main unit is just out the door to the left,\nright around the emergency stairwell.
+ R: основной блок находится прямо за дверью слева,\nрядом с пожарной лестницей.
+60 r1052#6
+ E: The main unit is just outside.\nYou can find the door on the left.
+ R: основной блок находится прямо снаружи.\nвы можете найти дверь слева.
+61 r1053#4
+ E: Um, mind if I take a look at an indoor unit\nas well? These things can be pretty complicated.
+ R: эм, не против, если я взгляну и на внутренний блок\n? эти штуки могут быть довольно сложными.
+62 r1053#6
+ E: Well, mind if I take a look at an indoor unit as well?\nI want to make sure I know the whole situation.
+ R: что ж, не возражаете, если я взгляну и на внутренний блок? \n хочу убедиться, что я полностью понимаю ситуацию.
+63 r1054#4
+ E: Is that really necessary sir?
+ R: это действительно необходимо, сэр?
+64 r1054#6
+ E: You need to see... an indoor unit?
+ R: вам нужно увидеть... внутренний блок?
+65 r1055#4
+ E: It'll help me get a better idea of the whole system.\nI'd... rather not bore you with the specifics.
+ R: это поможет мне лучше понять всю систему в целом. \n я бы... не хотел утомлять вас подробностями.
+66 r1055#6
+ E: Yeah, 'cause... it'll help me get a better idea of the whole system.\nI'd... rather not bore you with the specifics.
+ R: да, потому что... это поможет мне лучше понять всю систему в целом. \n я бы... не хотел утомлять вас подробностями.
+67 r1056#4
+ E: Very well then. Sure.\nThere's one in the security office to your left.
+ R: отлично. конечно. \n один есть в комнате охраны слева от вас.
+68 r1056#6
+ E: Is that so...? Well, there's a security office\nto your left.
+ R: неужели...? что ж, слева от вас \n есть комната охраны.
+69 r1057#4
+ E: Thank you very much.\nI'll have you guys heated up in no time.
+ R: большое спасибо. \n я мигом вас согрею.
+70 r1057#6 [кальк]
+ E: I appreciate it. Anyway, I'll let you\nget back to your work...
+ R: я ценю это. в любом случае, я позволю вам \n вернуться к своей работе...
+71 r1058
+ E: (Bingo.)
+ R: (бинго.)
+72 r1059
+ E: (I should check out the security office first,\nget some more info on the building.)
+ R: (сначала нужно заглянуть в комнату охраны, \n узнать побольше информации о здании.)
+73 r1060
+ E: (I shouldn't get too close to those guys.\nDon't want them getting suspicious.)
+ R: (не стоит подходить слишком близко к этим ребятам. \n не хочу, чтобы они что-то заподозрили.)
+74 r1061
+ E: (Looks like the elevator's down for maintenance.\nI'll have to use the fire escape to head up.)
+ R: (похоже, лифт на ремонте. \n придется воспользоваться пожарной лестницей, чтобы подняться наверх.)
+75 r1062
+ E: (Looks like I'm the only one here.\nHave to get in and out before someone shows up.)
+ R: (похоже, я здесь один. \n нужно войти и выйти до того, как кто-нибудь появится.)
+76 r1063
+ E: <color=ｍonologue>(It's dark... I need to turn on the lights before\nI can look for the blueprints for the building.)</color>
+ R: <color=ｍonologue>(темно... нужно включить свет, прежде чем \n я смогу искать чертежи здания.)</color>
+77 r1064
+ E: <color=ｍonologue>(All right, time to look for the blueprints.)</color>
+ R: <color=ｍonologue>(так, пора искать чертежи.)</color>
+78 r1065
+ E: <color=ｍonologue>(Okay. I found the blueprints.)</color>
+ R: <color=ｍonologue>(так. я нашел чертежи.)</color>
+79 r1066
+ E: <color=ｍonologue>(Hm?)</color>
+ R: <color=ｍonologue>(хм?)</color>
+80 r1067
+ E: <color=ｍonologue>(Looks like you need a key to get to the stairs\non the third floor.)</color>
+ R: <color=ｍonologue>(похоже, нужен ключ, чтобы попасть на лестницу \n на третьем этаже.)</color>
+81 r1068
+ E: <color=ｍonologue>(Which means unless I get that key,\nI can't get to Murase...)</color>
+ R: <color=ｍonologue>(а значит, пока я не достану этот ключ, \n я не доберусь до мурасэ...)</color>
+82 r1069
+ E: <color=ｍonologue>(Gotta find the key somehow.)</color>
+ R: <color=ｍonologue>(надо как-то найти ключ.)</color>
+83 r1070
+ E: <color=ｍonologue>(Well, this <font_kind=yakuza_italic>is</font_kind> the security room. Maybe the key's in here.\nI should take a look around.)\n
+ R: <color=ｍonologue>(что ж, это комната охраны. может быть, ключ здесь. \n надо осмотреться.)</color>
+84 r1071
+ E: <color=ｍonologue>(What's this?)</color>
+ R: <color=ｍonologue>(что это?)</color>
+85 r1072
+ E: <color=ｍonologue>(The key's gotta be in this room somewhere.)</color>
+ R: <color=ｍonologue>(ключ должен быть где-то в этой \n комнате.)</color>
+86 r1073
+ E: <color=ｍonologue>(But where would it be...?\nI better get searching.)</color>
+ R: <color=ｍonologue>(но где же он может быть?.. \n лучше начать поиски.)</color>
+87 r1074
+ E: <color=ｍonologue>(A safe, huh...?)</color>
+ R: <color=ｍonologue>(сейф, значит...?)</color>
+88 r1075
+ E: <color=ｍonologue>(The note on the desk said to keep the key\n"under high security.")</color>
+ R: <color=ｍonologue>(в записке на столе сказано хранить ключ\n "под усиленной охраной.")</color>

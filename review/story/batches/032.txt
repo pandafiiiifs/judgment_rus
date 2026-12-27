@@ -1,0 +1,355 @@
+## speech_list_judge_main_c02
+1 r233
+ E: Strong, popular, and always gets his mark.\nThey've got him fast-tracked for promotion.
+ R: сильный, популярный, и всегда добивается своего.\n его ждёт быстрое продвижение по службе.
+2 r234#4
+ E: And you don't like him... why?
+ R: и он тебе не нравится... почему?
+3 r234#6
+ E: So... why don't you like him?
+ R: так... почему он тебе не нравится?
+4 r235#4
+ E: Guy's too damn perfect!
+ R: парень слишком уж идеален!
+5 r235#6
+ E: Guy's too perfect.
+ R: парень слишком идеален.
+6 r236#4
+ E: Think it's any fun working\nwith a perfectionist?
+ R: думаешь, весело работать\n с перфекционистом?
+7 r236#6
+ E: Come on. You really think you'd like working\nwith a fella like that?
+ R: да ладно. ты правда думаешь, что тебе понравится работать\n с таким парнем?
+8 r237
+ E: Not to mention he's a handsome devil.
+ R: не говоря уже о том, что \n он чертовски красив.
+9 r238#4
+ E: Envy's what makes a man ugly, friend.\nEspecially odd coming from a dirty cop.
+ R: зависть делает мужчину уродливым, друг.\n особенно странно слышать это от грязного копа.
+10 r238#6
+ E: Man, envy's an ugly thing.\nEspecially comin' from a dirty cop.
+ R: дружище, зависть - уродливая штука.\n особенно если она исходит от грязного копа.
+11 r239
+ E: I dunno, I think it's kinda refreshing.
+ R: не знаю, по-моему, это довольно освежает.
+12 r240#4
+ E: Glad you see it my way, Yagami-san.\nHere, look at this asshole.
+ R: рад, что ты понимаешь меня, ягами-сан.\n вот, посмотри на этого мудака.
+13 r240#6
+ E: I knew you'd understand, Yagami-san.\nHere, this is Kuroiwa.
+ R: я знал, что ты поймёшь, ягами-сан.\n вот, это куроива.
+14 r241#4
+ E: Yeah, handsome.
+ R: да, симпатичный.
+15 r241#6
+ E: Not a face I'll forget.
+ R: это лицо я не забуду.
+16 r242#4
+ E: Right. He knows who you are,\nby the way.
+ R: верно. кстати, он знает, кто ты.\n
+17 r242#6
+ E: Good. He already knows yours.
+ R: хорошо. он уже знает твою.
+18 r243
+ E: After all, you're the guy\nwho got Hamura acquitted.
+ R: в конце концов, ты тот парень,\n который оправдал хамуру.
+19 r244#4
+ E: Fair enough.
+ R: справедливо.
+20 r244#6
+ E: I see.
+ R: понятно.
+21 r245#4 [кальк]
+ E: Anyway.\nDon't open that here, okay?
+ R: в любом случае.\n не открывай это здесь, ладно?
+22 r245#6 [кальк]
+ E: Anyway, don't open that here, okay?
+ R: в любом случае, не открывай это \n здесь, ладно?
+23 r246#4
+ E: I'll keep it shut tight\nuntil I'm back in my office.
+ R: я не буду открывать его,\n пока не вернусь в свой офис.
+24 r246#6
+ E: I'll keep it shut tight until I'm back in my office.\nToo many prying eyes everywhere else.
+ R: я не буду открывать его, пока не вернусь в свой офис.\n слишком много любопытных глаз повсюду.
+25 r247#4
+ E: That work?
+ R: так пойдёт?
+26 r247#6
+ E: How's that?
+ R: ну как?
+27 r248
+ E4: I'm usually hanging 'round Tender.\nSwing by there if you need anything else.
+ E6: I'm usually hanging 'round Tender.\nSwing by there if you ever need anything else.
+ R: обычно я тусуюсь в "тендере".\n заходи, если что-то ещё понадобится.
+28 r249
+ E: Got it.
+ R: понял.
+29 r250#4
+ E: Glad that's over with.\nI'm gonna play a few hands while I'm here.
+ R: рад, что всё закончилось.\n я сыграю несколько партий, пока я здесь.
+30 r250#6
+ E: Glad that's over with.\nI'm gonna stick around for a few hands.
+ R: рад, что всё закончилось.\n я останусь здесь на несколько партий.
+31 r251#4
+ E: You staying, or...?
+ R: ты остаёшься, или...?
+32 r251#6
+ E: You staying too?
+ R: ты тоже остаёшься?
+33 r252
+ E: I'll think about it.
+ R: я подумаю об этом.
+34 r253#4
+ E: Righto. See ya around.
+ R: ладно. увидимся.
+35 r253#6
+ E: Righto.\nI'll see ya around.
+ R: ладно.\n увидимся.
+36 r254#4
+ E: What was that about?
+ R: о чём это было?
+37 r254#6
+ E: What was that about...?
+ R: о чём это было...?
+38 r255#4
+ E: Were they going after this...?
+ R: они охотились за этим...?
+39 r255#6
+ E: Did they want this?
+ R: им нужно было это?
+40 r256#4
+ E: Glad one of us is earning his pay.\nHow're those docs from Ayabe looking?
+ R: рад, что хоть один из нас отрабатывает зарплату.\n как там документы от аябе?
+41 r256#6
+ E: Still at it, Tak?\nHow're Ayabe's documents comin' along?
+ R: всё ещё возишься, так?\n как там документы аябе?
+42 r257#4
+ E: Not bad.\nHow'd things go at the casino?
+ R: неплохо. как дела в казино?
+43 r257#6
+ E: Not bad.\nAnd you? Any big winnings to report?
+ R: неплохо. а ты? есть чем похвастаться?
+44 r258#4
+ E: I won a mil or so.
+ R: я выиграл около миллиона.
+45 r258#6
+ E: Just a million yen.
+ R: всего миллион йен.
+46 r259#4
+ E: A mil!?
+ R: миллион!?
+47 r259#6
+ E: What!?
+ R: что!?
+48 r260
+ E: I'd've kept going,\nbut that seemed like a good round number.
+ R: я бы продолжил, но это показалось \n мне подходящим круглым числом.
+49 r261#4
+ E: Oh good, guess I don't\nneed to pay you this month.
+ R: о, ну и отлично, значит, в этом месяце\nмогу тебе не платить.
+50 r261#6
+ E: So, Kaito-san...\nI guess you don't need a check this month?
+ R: значит, кайто-сан...\nполагаю, в этом месяце чек тебе не нужен?
+51 r262#4
+ E: Hey, I ain't a charity.
+ R: эй, я не благотворительная организация.
+52 r262#6
+ E: C'mon, that's not the same thing.
+ R: да ладно, это не одно и \n то же.
+53 r263#6
+ E: Yeah, maybe.
+ R: ну, может быть.
+54 r264#4 [кальк]
+ E: Anyway.\nAnything good in there?
+ R: в любом случае, там есть что-нибудь \n стоящее?
+55 r264#6 [кальк]
+ E: Anyway.\nYou find anything on the Mole in there?
+ R: в любом случае, нашёл что-нибудь о \n кроте?
+56 r265#4
+ E: Not yet. The cops only got\nas far as arresting Hamura.
+ R: пока нет. копы смогли\nтолько арестовать хамуру.
+57 r265#6
+ E: Not yet. After all, they had to resort to\narresting our "innocent" captain.
+ R: пока нет. в конце концов, им пришлось\nарестовать нашего "невинного" капитана.
+58 r266#4
+ E: According to this, that was the only lead\nthey had. They're as stumped as we are.
+ R: судя по всему, это была единственная зацепка.\nони в таком же тупике, как и мы.
+59 r266#6
+ E: According to the case history...\nAside from him, they didn't have any other leads.
+ R: судя по истории дела...\nкроме него, у них не было никаких других зацепок.
+60 r267#4
+ E: Huh. No wonder Ayabe was practically\ngiving that shit away.
+ R: ха. неудивительно, что аябэ\nпрактически раздавал это дерьмо.
+61 r267#6
+ E: Guess that kinda makes sense...\nNo wonder Ayabe practically gave that shit away.
+ R: похоже, в этом есть смысл...\nнеудивительно, что аябэ практически раздавал это дерьмо.
+62 r268#4
+ E: There is something in here\nabout the second murder, though.
+ R: тут есть кое-что\nо втором убийстве.
+63 r268#6
+ E: Except... there is something\non the Mole's second victim.
+ R: кроме... тут есть кое-что\nо второй жертве крота.
+64 r269#4
+ E: Apparently they had been tracking the victim,\nKunimura, right up until his death.
+ R: похоже, они следили за жертвой,\nкунимурой, вплоть до его смерти.
+65 r269#6
+ E: Seems like the police had been tracking this guy\nKunimura, right up until his death.
+ R: похоже, полиция следила за этим парнем,\nкунимурой, вплоть до его смерти.
+66 r270
+ E: <color=ｍonologue>(He's the Mole's second victim.\nEyes gouged out, just like Kume's.)</color>
+ R: <color=ｍonologue>(это вторая жертва крота.\nглаза выколоты, как и у кумэ.)</color>
+67 r271#4
+ E: I take it that's Kunimura?
+ R: я так понимаю, это кунимура?
+68 r271#6
+ E: And this is Kunimura?
+ R: а это кунимура?
+69 r272
+ E4: Yup. Two hours before his death, he was seen\nleaving a brothel called Konban Wife.
+ E6: Yup. Two hours before his death,\nhe was seen leaving a brothel called Konban Wife.
+ R: ага. за два часа до смерти его видели\nвыходящим из борделя под названием "konban wife".
+70 r273#4
+ E: Kinda place where the girls pretend they're married.\nSounds like he was there for a Kanae-chan.
+ R: такое место, где девушки притворяются жёнами.\nпохоже, он был там ради канаэ-тян.
+71 r273#6
+ E: Their girls roleplay as their clients' wives.\nSounds like he was there for a Kanae-chan.
+ R: их девушки играют роли жён своих клиентов.\nпохоже, он был там ради канаэ-тян.
+72 r274
+ E: At least the guy had some fun before he went out.\nHell, that's how I wanna go.
+ R: по крайней мере, парень повеселился перед смертью.\nчёрт, я бы тоже так хотел уйти.
+73 r275
+ E: I'm gonna go talk to this Kanae-chan.
+ R: я пойду поговорю с этой канаэ-тян.
+74 r276
+ E: See if she knows anything\nabout Kunimura.
+ R: может, она что-нибудь знает\nо кунимуре.
+75 r277
+ E: With any luck,\nI might even get a lead on the Mole.
+ R: если повезёт,\nя даже смогу выйти на след крота.
+76 r278#4
+ E: C'mon man,\nleave the sexy shit to me!
+ R: да ладно, чувак,\nоставь всю эту сексуальную фигню мне!
+77 r278#6
+ E: C'mon, man,\nleave the sex shops to me!
+ R: да ладно, чувак,\nоставь секс-шопы мне!
+78 r279
+ E: You're too young to handle\na married woman anyway.
+ R: ты слишком молод, чтобы справиться\nс замужней женщиной.
+79 r280#4
+ E: You do realize I'm just gonna\ntalk to her, right?
+ R: ты же понимаешь, что я просто\nпоговорю с ней, верно?
+80 r280#6
+ E: What "handling" do you expect to do?\nI only need to talk to her.
+ R: какого "обращения" ты ожидаешь?\nмне нужно только поговорить с ней.
+81 r281#4
+ E: You're seriously not letting\nme take point on this one?
+ R: ты серьёзно не разрешаешь\nмне заняться этим делом?
+82 r281#6
+ E: You seriously making me sit out\non Konban Wife?
+ R: ты серьёзно заставляешь меня сидеть сложа руки,\nпока дело касается "konban wife"?
+83 r282#4
+ E: ...What if I tell Mafuyu-chan?
+ R: ...что, если я расскажу мафую-тян?
+84 r282#6
+ E: What if I tell Mafuyu-chan?
+ R: что, если я расскажу мафую-тян?
+85 r283
+ E4: Go ahead. No skin off my back.
+ E6: Go ahead.\nNo skin off my back.
+ R: давай. мне-то что.
+86 r284
+ E: (Konban Wife...)
+ R: ("konban wife"...)
+87 r285
+ E: (The last place Kunimura\nwas seen alive.)
+ R: (последнее место, где кунимуру\nвидели живым.)
+88 r286#4
+ E: Welcome, sir.\nAny requests tonight?
+ R: добро пожаловать, господин.\nесть пожелания на сегодня?
+89 r286#6
+ E: Welcome, sir.\nWould you like to request a girl?
+ R: добро пожаловать, сэр.\nне желаете ли заказать девушку?
+90 r287#4
+ E: Huh? Oh...
+ R: а? ох...
+91 r287#6
+ E: Huh? I, uh...
+ R: а? я, э-э...
+92 r288#4
+ E: Yuna-chan, Marin-chan,\nand Kanae-chan are all free tonight.
+ R: юна-чан, марин-чан\nи канаэ-чан свободны сегодня вечером.
+93 r288#6
+ E: Available right now are...\nYuna-chan, Marin-chan, and Kanae-chan.
+ R: прямо сейчас доступны...\nюна-чан, марин-чан и канаэ-чан.
+94 r289#4
+ E: Here's their pictures.\nIt's 1,000 extra to make specific requests.
+ R: вот их фотографии.\nзаказ конкретной девушки стоит на 1000 йен дороже.
+95 r289#6
+ E: Here are their pictures.\nIt'll cost 1,000 extra to request a specific girl.
+ R: вот их фотографии.\nзапрос конкретной девушки обойдётся на 1000 йен дороже.
+96 r290#4
+ E: So I don't have to pick any of them?\nI see.
+ R: то есть я не обязан выбирать кого-то из них?\nпонятно.
+97 r290#6
+ E: So I don't have to pick\nany of them?
+ R: то есть я не обязан выбирать\nкого-то из них?
+98 r291#4
+ E: Is this your first time here, sir?\nWhy don't we start by picking a duration?
+ R: вы у нас впервые, сэр?\nдавайте начнём с выбора продолжительности?
+99 r291#6
+ E: Is this your first time here, sir?\nWell, why don't we start by picking a duration?
+ R: вы у нас впервые, сэр?\nчто ж, давайте начнём с выбора продолжительности?
+100 r292
+ E: Duration...?
+ R: продолжительности...?
+101 r293#4
+ E: And any options you'd like.
+ R: и любых опций, которые вы пожелаете.
+102 r293#6
+ E: We'll need your preferences as well.
+ R: нам также потребуются ваши предпочтения.
+103 r294#4
+ E: Options?
+ R: опций?
+104 r294#6
+ E: ...Preferences?
+ R: ...предпочтения?
+105 r295#4
+ E: Right, let's start at the top, huh?
+ R: что ж, давайте начнём с самого \n начала, а?
+106 r295#6
+ E: Well, let's start from the top.
+ R: что ж, давайте начнём с самого \n начала.
+107 r296
+ E: For durations, we have 35 minutes for 9,000 yen,\n50 minutes for 13,000 yen, or 65 minutes for 17,000 yen.
+ R: что касается продолжительности, у нас есть 35 минут за 9000 йен,\n50 минут за 13 000 йен или 65 минут за 17 000 йен.
+108 r297#4
+ E: Let's do 35 minutes?
+ R: давайте 35 минут?
+109 r297#6
+ E: I'll go with the 35 minute one.
+ R: я выберу 35 минут.
+110 r298#4
+ E: That will work...
+ R: это сработает...
+111 r298#6
+ E: Certainly a reasonable choice.
+ R: определённо разумный выбор.
+112 r299#4
+ E: Though I'd truthfully suggest staying a little longer.\nEspecially for a first-timer like yourself.
+ R: хотя я бы посоветовал остаться подольше.\nособенно для новичка вроде вас.
+113 r299#6
+ E: Though I'd truthfully suggest a little longer\nfor a first-timer like yourself.
+ R: хотя я бы посоветовал подольше\nдля новичка вроде вас.
+114 r300
+ E: Interesting...
+ R: интересно...
+115 r301
+ E: Ultimately it's your choice, though.\nDon't worry, there's no wrong answer.
+ R: в конечном итоге, выбор за вами.\nне волнуйтесь, неправильного ответа нет.
+116 r302#4
+ E: Let's do 50 minutes?
+ R: давайте 50 минут?
+117 r302#6
+ E: I'll go with the 50 minute one.
+ R: я выберу 50 минут.

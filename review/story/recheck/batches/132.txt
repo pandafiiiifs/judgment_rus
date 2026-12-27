@@ -1,0 +1,148 @@
+## speech_list_judge_main_c11
+1 r94#4 [калька; калька]
+ -1 But the dangerous shit's\nwhat really brings in the cash. | но настоящие деньги\nприносят как раз опасные дела.
+ E: So, I started touting his "services"\naround the darker side of Kamurocho.
+ O: итак, я начал рекламировать его "услуги"\nсреди тёмной стороны камурочо.
+ N: так что я начал предлагать его "услуги"\nв тёмных кругах камурочо.
+ W: «рекламировать среди тёмной стороны» — неверное управление
+ +1 Felt like I'd added a new dish to my menu. | будто добавил новое блюдо\nв своё меню.
+2 r94#6 [калька; калька]
+ -1 But... that dangerous shit\nbrings in the real cash. | но... настоящие деньги\nприносят как раз опасные дела.
+ E: So, I started spreading his "services"\naround the darker side of Kamurocho.
+ O: итак, я начал распространять его "услуги"\nсреди тёмной стороны камурочо.
+ N: так что я начал предлагать его "услуги"\nв тёмных кругах камурочо.
+ W: «распространять услуги» — дословно
+ +1 Felt like I'd added a new dish\nto my menu. | будто добавил новое блюдо\nв своё меню.
+3 r95#4 [калька; калька]
+ -1 So, I started touting his "services"\naround the darker side of Kamurocho. | так что я начал предлагать его "услуги"\nв тёмных кругах камурочо.
+ E: Felt like I'd added a new dish to my menu.
+ O: почувствовал, что добавил новое блюдо в \n своё меню.
+ N: будто добавил новое блюдо\nв своё меню.
+ W: «почувствовал, что добавил» — дословно
+ +1 This is no time for jokes, you fool. | сейчас не время для шуток, дурак.
+4 r95#6 [калька; калька]
+ -1 So, I started spreading his "services"\naround the darker side of Kamurocho. | так что я начал предлагать его "услуги"\nв тёмных кругах камурочо.
+ E: Felt like I'd added a new dish\nto my menu.
+ O: почувствовал, что добавил новое блюдо\nв своё меню.
+ N: будто добавил новое блюдо\nв своё меню.
+ W: то же
+ +1 This is no time for jokes, you fool. | сейчас не время для шуток, дурак.
+5 r98#6 [калька; калька]
+ -1 What, you don't approve of my methods? | что, ты не одобряешь мои методы?
+ E: Cash is how you survive in this city.\nOr Kamurocho'll open wide and swallow you whole.
+ O: деньги — это способ выжить в этом городе.\nиначе камурочо откроет пасть и проглотит тебя целиком.
+ N: в этом городе без денег не выжить.\nиначе камурочо разинет пасть и проглотит тебя целиком.
+ W: «деньги — это способ выжить» — дословно
+ +1 And I had to protect the family name.\nThat ain't cheap. | и мне нужно было защищать имя семьи.\nэто недешёвое удовольствие.
+6 r102#4 [калька; калька]
+ -1 You think Kaito could have toughed it out\nwith all his swagger? We'd've vanished by now. | думаешь, кайто смог бы выжить\nсо всей своей бравадой? мы бы уже исчезли.
+ E: But with enough money who knows?\nWe coulda rode it to the top of the Tojo Clan.
+ O: но с достаточным количеством денег, кто знает?\nмы могли бы подняться на вершину клана тодзё.
+ N: но с такими деньгами — кто знает?\nмы могли бы подняться на вершину клана тодзё.
+ W: «с достаточным количеством денег» — дословно
+ +1 Wasn't that always part of the dream, boss? | разве не об этом мы\nвсегда мечтали, босс?
+7 r102#6 [калька; калька]
+ -1 If all we'd had was Kaito's "swagger,"\nthe family would be dust. | если бы у нас была только "бравада" кайто,\nсемья бы уже превратилась в пыль.
+ E: But with enough money, who knows?\nWe coulda become a direct Tojo Clan family.
+ O: но с достаточным количеством денег, кто знает?\nмы могли бы стать прямой семьёй клана тодзё.
+ N: но с такими деньгами — кто знает?\nмы могли бы стать семьёй прямого подчинения клана тодзё.
+ W: то же; «прямой семьёй» — калька
+ +1 Right, boss?\nWasn't that always the dream? | верно, босс?\nразве не об этом мы всегда мечтали?
+8 r103#4 [калька; калька]
+ -1 But with enough money who knows?\nWe coulda rode it to the top of the Tojo Clan. | но с такими деньгами — кто знает?\nмы могли бы подняться на вершину клана тодзё.
+ E: Wasn't that always part of the dream, boss?
+ O: разве это не всегда было частью \n мечты, босс?
+ N: разве не об этом мы\nвсегда мечтали, босс?
+ W: «разве это не всегда было частью мечты» — дословно
+ +1 It was, yes.\nBut not anymore. | было, да.\nно больше нет.
+9 r103#6 [калька; калька]
+ -1 But with enough money, who knows?\nWe coulda become a direct Tojo Clan family. | но с такими деньгами — кто знает?\nмы могли бы стать семьёй прямого подчинения клана тодзё.
+ E: Right, boss?\nWasn't that always the dream?
+ O: верно, босс?\nразве это не всегда было мечтой?
+ N: верно, босс?\nразве не об этом мы всегда мечтали?
+ W: то же
+ +1 It was, yes... but no longer. | было, да... но больше нет.
+10 r106#4 [калька; калька]
+ -1 Heh, that so? | хех, вот как?
+ E: That's funny. Because I spent my\nentire life chasing that dream for you!
+ O: забавно. потому что я провёл всю свою\nжизнь, преследуя эту мечту ради тебя!
+ N: забавно. потому что я всю свою\nжизнь гонялся за этой мечтой ради тебя!
+ W: «преследуя эту мечту» — дословно
+ +1 The goal you fucking told me\nto strive for!  | цель, к которой ты, блядь, велел мне\nстремиться!
+11 r106#6 [калька; калька]
+ -1 Heh, that so? | хех, вот как?
+ E: Funny. 'Cause I... I've spent my whole life\nchasing that dream.
+ O: забавно. потому что я... я провёл всю свою жизнь,\nпреследуя эту мечту.
+ N: забавно. потому что я... я всю свою жизнь\nгонялся за этой мечтой.
+ W: то же
+ +1 The goal you fucking told me\nto strive for! | цель, к которой ты, блядь, велел мне\nстремиться!
+12 r108#6 [калька; калька]
+ -1 The goal you fucking told me\nto strive for! | цель, к которой ты, блядь, велел мне\nстремиться!
+ E: Stick to the answers I ask for!
+ O: придерживайся ответов, о которых я прошу!
+ N: отвечай на мои вопросы!
+ W: «придерживайся ответов, о которых я прошу» — дословно
+ +1 Let's pull it back. So you started shopping\nthe Mole's services around... So? What then? | давай вернёмся к теме. итак, ты начал предлагать\nуслуги крота... и что? что дальше?
+13 r110#4 [калька; калька]
+ -1 Let's get back on topic, shall we!? | давай вернёмся к теме, ладно!?
+ E: Tell me this. You started shopping the Mole's\nservices around. What then? What happened?
+ O: скажи мне вот что. ты начал распространять\nуслуги крота. что дальше? что случилось?
+ N: скажи мне вот что. ты начал предлагать\nуслуги крота. что дальше? что случилось?
+ W: «распространять услуги» — дословно
+ +1 Wasn't long 'til we got our first hit. | вскоре мы получили наш первый заказ.
+14 r110#6 [калька; калька]
+ -1 Stick to the answers I ask for! | отвечай на мои вопросы!
+ E: Let's pull it back. So you started shopping\nthe Mole's services around... So? What then?
+ O: давай вернёмся к теме. итак, ты начал распространять\nуслуги крота... и что? что дальше?
+ N: давай вернёмся к теме. итак, ты начал предлагать\nуслуги крота... и что? что дальше?
+ W: то же
+ +1 ...Wasn't long 'til we got our first hit. | ...вскоре мы получили наш первый заказ.
+15 r114#6 [калька; калька]
+ -1 That someone being... Shono, right? | этот кто-то... сёно, верно?
+ E: Probably. Though I hadn't met the man myself.\nHe did his work through a contact.
+ O: возможно. хотя я сам не встречался с этим человеком.\nон работал через контакт.
+ N: возможно. хотя я сам не встречался с этим человеком.\nон действовал через посредника.
+ W: «through a contact» → не «через контакт»
+ +1 <color=ｍonologue>(I see. So there was a middleman that connected\nthe Kamurocho yakuza to the ADDC.)</color> | <color=ｍonologue>(понятно. значит, был посредник, который связывал\nякудза камурочо с addc.)</color>
+16 r118#6 [калька; калька]
+ -1 Strange guy. Went by Ishimatsu. | странный парень. звали исимацу.
+ E: He was short, and always wearing\nthis creepy fuckin' smile.
+ O: он был невысоким и всегда носил\nэту жуткую, блядь, ухмылку.
+ N: он был невысоким, и вечно у него\nбыла эта жуткая, блядь, ухмылка.
+ W: «wearing this smile» → не «носил ухмылку»
+ +1 At the time, we all thought this was gonna be a one-off.\nDidn't do much prying, y'know? | в то время мы все думали, что это будет разовое дело.\nне особо любопытствовали, знаешь ли.
+17 r121#4 [калька; калька]
+ -1 Never even knew why they wanted the guy dead.\nWe just took the 10 mil and did what we were asked. | даже не знали, почему они хотели смерти этого парня.\nмы просто взяли 10 миллионов и сделали, что просили.
+ E: They wanted him to die\ndiscreetly, though... right?
+ O: но они хотели, чтобы он умер\nскрытно... верно?
+ N: но они хотели, чтобы он умер\nбез шума... верно?
+ W: «discreetly» → не «скрытно»
+ +1 Pretty much... so he did.\nIshimatsu took a real shine to us after that. | типа того... так он и умер.\nисимацу после этого к нам проникся.
+18 r121#6 [калька; калька]
+ -1 Never even knew why they wanted Hashiki dead.\nJust took the ten mil and did our job. | даже не знали, почему они хотели смерти хасики.\nпросто взяли десять миллионов и сделали свою работу.
+ E: They wanted him to die discreetly,\nthough, right?
+ O: но они хотели, чтобы он умер скрытно,\nверно?
+ N: но они хотели, чтобы он умер без шума,\nверно?
+ W: то же
+ +1 Pretty much... so he did.\nIshimatsu took a real shine to us after that. | типа того... так он и умер.\nисимацу после этого к нам проникся.
+19 r128#6 [калька; калька]
+ -1 The guy from the Ministry of Health?\nThey're in on this too? | парень из министерства здравоохранения?\nони тоже в этом замешаны?
+ E: Seems like it. How about the Medical Institute?\nYou familiar?
+ O: похоже, что так. как насчёт медицинского института?\nзнаком с ним?
+ N: похоже, что так. а медицинский институт?\nзнаешь такой?
+ W: «how about» → не «как насчёт»
+ +1 <color=ｍonologue>(The Medical Institute... That's the organization\nthat runs the ADDC.)</color> | <color=ｍonologue>(медицинский институт... это организация,\nкоторая управляет addc.)</color>
+20 r129#4 [формат; имя/термин]
+ -1 Maybe it does.\nYou familiar with the Medical Institute? | может быть, и так.\nты знаком с медицинским институтом?
+ E: <color=ｍonologue>(The Medical Institute... That's the organization\nthat runs the ADDC.)</color>
+ O: <color=ｍonologue>(медицинский институт... это организация,\nкоторая управляет центром разработки лекарств от деменции.)</color>
+ N: <color=ｍonologue>(медицинский институт... это организация,\nкоторая управляет addc.)</color>
+ W: вторая строка была слишком длинной; addc — по словарю
+ +1 Yeah. | да.
+21 r129#6 [формат; имя/термин]
+ -1 Seems like it. How about the Medical Institute?\nYou familiar? | похоже, что так. а медицинский институт?\nзнаешь такой?
+ E: <color=ｍonologue>(The Medical Institute... That's the organization\nthat runs the ADDC.)</color>
+ O: <color=ｍonologue>(медицинский институт... это организация,\nкоторая управляет центром разработки лекарств от деменции.)</color>
+ N: <color=ｍonologue>(медицинский институт... это организация,\nкоторая управляет addc.)</color>
+ W: вторая строка была слишком длинной; addc — по словарю
+ +1 Mhm. | м-м.

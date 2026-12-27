@@ -1,0 +1,331 @@
+## speech_list_judge_main_c05
+1 r669#6
+ E: You must be aware he even admitted\nto dumping it there.
+ R: ты должен знать, что он даже признался,\nчто выбросил его там.
+2 r670#4
+ E: Yes, but he insists he didn't\ncommit the murder.
+ R: да, но он настаивает, что не\nсовершал убийства.
+3 r670#6
+ E: Yes. But he insists he didn't\ncommit the murder.
+ R: да. но он настаивает, что не\nсовершал убийства.
+4 r671#4
+ E: Maybe so, but you're gonna need evidence\nif you wanna prove it.
+ R: может быть, но тебе понадобятся доказательства,\nесли ты хочешь это доказать.
+5 r671#6 [кальк]
+ E: Well, whatever the case, you'll need proof.
+ R: что ж, в любом случае, тебе \n понадобятся доказательства.
+6 r672
+ E: They find anything on the body?
+ R: они что-нибудь нашли на теле?
+7 r673#4
+ E: Maybe something that'd give\nour man an alibi?
+ R: может быть, что-то, что дало бы\nнашему человеку алиби?
+8 r673#6
+ E: For example... something that'd give\nour man an alibi?
+ R: например... что-то, что дало бы\nнашему человеку алиби?
+9 r674
+ E: ...No, nothing like that.
+ R: ...нет, ничего подобного.
+10 r675#4
+ E: That's a shame.
+ R: очень жаль.
+11 r675#6
+ E: Too bad.
+ R: жаль.
+12 r676
+ E4: That's not my point, though.\nThe evidence I showed you is...
+ E6: That's not my point, though.\nThe evidence I showed you is—
+ R: но дело не в этом.\nдоказательства, которые я вам показал...
+13 r677
+ E: That evidence won't win you the case.
+ R: эти доказательства не помогут вам выиграть \n дело.
+14 r679#4
+ E: The DNA sample they\nfound from Waku-san.
+ R: образец днк, который они\nнашли у ваку-сана.
+15 r679#6
+ E: This is the DNA sample they found\nfrom Waku-san.
+ R: это образец днк, который они нашли\nу ваку-сана.
+16 r680
+ E: It was in the flatbed of the truck\nOkubo-kun used for work.
+ R: он был в кузове грузовика,\nкоторый окубо-кун использовал для работы.
+17 r681#4
+ E: Right, that's why they went after\nOkubo in the first place.
+ R: точно, поэтому они сначала\nпошли за окубо.
+18 r681#6
+ E: Right. That's why they went after Okubo\nin the first place.
+ R: верно. поэтому они сначала пошли за \n окубо.
+19 r682#6
+ E: As for Waku-san's body, it was hidden in the pile of sheets\nthat had been loaded into the truck.
+ R: что касается тела ваку-сана, оно было спрятано в куче простыней,\nкоторые были загружены в грузовик.
+20 r683#6
+ E: Okubo-kun said he didn't notice it until\nhe got to the linen supplier's factory.
+ R: окубо-кун сказал, что не заметил его, пока\nне добрался до фабрики поставщика белья.
+21 r684#4
+ E: As for Waku-san's body, it was hidden in the pile\nof sheets that had been loaded into the truck.
+ R: что касается тела ваку-сана, оно было спрятано в куче\nпростыней, которые были загружены в грузовик.
+22 r684#6
+ E: As for Waku-san's body, it was hidden in the pile of sheets\nthat had been loaded into the truck.
+ R: что касается тела ваку-сана, оно было спрятано в куче простыней,\nкоторые были загружены в грузовик.
+23 r685#4
+ E: He said he noticed it when he was\njust about to leave the ADDC.
+ R: он сказал, что заметил это, когда\nсобирался покинуть addc.
+24 r685#6
+ E: According to Okubo-kun,\nhe didn't notice it until he was leaving the ADDC.
+ R: по словам окубо-куна,\nон не заметил этого, пока не уехал из addc.
+25 r686#4
+ E: And then he panicked and buried\nthe body in the mountains of Okutama.
+ R: а потом он запаниковал и закопал\nтело в горах окутамы.
+26 r686#6
+ E: So, he panicked and buried the body\nin the mountains of Okutama?
+ R: итак, он запаниковал и закопал тело\nв горах окутамы?
+27 r687#4
+ E: As I've seen, he's admitted\nto that much at least, right?
+ R: насколько я вижу, он признался\nхотя бы в этом, верно?
+28 r687#6
+ E: He admitted to that much, didn't he?
+ R: он признался в этом, не так \n ли?
+29 r688#4
+ E: Maybe so, but you're gonna\nneed evidence if you wanna prove it.
+ R: может быть, но тебе понадобятся\nдоказательства, если ты хочешь это доказать.
+30 r688#6 [кальк]
+ E: Well, whatever the case, you'll need proof.
+ R: в любом случае, тебе понадобятся доказательства.
+31 r689
+ E4: Did we get anything else from that truck?
+ E6: Did we get anything else from the truck?
+ R: мы нашли что-нибудь еще в этом \n грузовике?
+32 r690
+ E: Like maybe a DNA sample\nfrom the actual killer?
+ R: например, образец днк\nнастоящего убийцы?
+33 r691#4
+ E: This is the laundry bin that was thought\nto have been used to transport Waku-san's body.
+ R: это корзина для белья, которую, как предполагалось,\nиспользовали для перевозки тела ваку-сана.
+34 r691#6
+ E: This is the laundry cart thought to have been used\nto transport Waku-san's body.
+ R: это тележка для белья, которую, как предполагалось, использовали\nдля перевозки тела ваку-сана.
+35 r692#4
+ E: Okubo-kun, the laundry man,\nwould have been responsible for it.
+ R: окубо-кун, прачечник,\nбыл бы за это ответственен.
+36 r692#6
+ E: Okubo-kun would have been\nresponsible for it.
+ R: окубо-кун был бы\nза это ответственен.
+37 r693#4
+ E: Where exactly are you going\nwith this, Yagami?
+ R: куда именно ты ведешь,\nягами?
+38 r693#6
+ E: I understand that, just...\nWhere are you going with this?
+ R: я понимаю, просто...\nк чему ты клонишь?
+39 r694#4
+ E: It was only about 40 minutes between when\nWaku-san was last seen and when he disappeared.
+ R: прошло всего около 40 минут с тех пор, как\nваку-сана видели в последний раз, и до его исчезновения.
+40 r694#6
+ E: It was only about 40 minutes between when\nWaku-san was last seen and his disappearance.
+ R: прошло всего около 40 минут между тем, как\nваку-сана видели в последний раз, и его исчезновением.
+41 r695#4
+ E: There's only one way his body\ncould have been carried out discreetly.
+ R: есть только один способ, которым его тело\nмогли незаметно вынести.
+42 r695#6
+ E: So, we know the corpse was removed\nwithout anyone noticing.
+ R: итак, мы знаем, что труп был вывезен,\nи никто этого не заметил.
+43 r696#4
+ E: And that's...\nin Okubo-kun's laundry bin.
+ R: и это...\nв корзине для белья окубо-куна.
+44 r696#6 [кальк]
+ E: And Okubo-kun had his laundry cart.\nIt would have been a perfect hiding place.
+ R: и у окубо-куна была его тележка для белья.\nэто было бы идеальным укрытием.
+45 r697#4
+ E: This is the last place Waku-san\nwas seen before he disappeared.
+ R: это последнее место, где видели ваку-сана\nперед его исчезновением.
+46 r697#6
+ E: The victim was in his room one minute\nand then gone the next.
+ R: жертва была в своей комнате, а в следующую минуту\nисчезла.
+47 r698#4
+ E: The window doesn't open,\nso the only way out is through the door.
+ R: окно не открывается,\nтак что единственный выход - через дверь.
+48 r698#6
+ E: His window didn't open, so the only way he could\nhave been taken out was through the door.
+ R: его окно не открывалось, поэтому единственный способ, которым его\nмогли вынести, был через дверь.
+49 r699#4
+ E: No one saw him leave though, even though\nthere are always people in the halls.
+ R: никто не видел, как он уходил, хотя\nв коридорах всегда есть люди.
+50 r699#6
+ E: But nobody saw that happen, even though\nthere were people in the hallway.
+ R: но никто этого не видел, хотя\nв коридоре были люди.
+51 r700#4
+ E: And the only one who entered the room\nwas Okubo with his laundry cart.
+ R: и единственный, кто вошел в комнату,\nбыл окубо со своей тележкой для белья.
+52 r700#6
+ E: And the only one who went in the victim's room\nwas Shinpei Okubo with his laundry cart.
+ R: и единственный, кто вошел в комнату жертвы,\nбыл шинпей окубо со своей тележкой для белья.
+53 r701#4
+ E: Hey, I don't wanna be a downer... \nBut doesn't that point to Okubo being the killer?
+ R: эй, я не хочу тебя расстраивать...\nно разве это не указывает на то, что окубо - убийца?
+54 r701#6
+ E: Right. Not to interrupt you, of course, but...\ndoesn't that point to Okubo being the killer?
+ R: да. не перебиваю, конечно, но...\nразве это не указывает на то, что окубо - убийца?
+55 r702#4
+ E: What the hell's your problem!?
+ R: какого черта ты творишь!?
+56 r702#6
+ E: Hey! What the hell's your problem!?
+ R: эй! какого черта ты творишь!?
+57 r703#4
+ E: Was that Shintani!?
+ R: это был шинтани!?
+58 r703#6
+ E: Hold on, isn't that Shintani?
+ R: подождите, это не шинтани?
+59 r704#4
+ E: I think so!
+ R: думаю, да!
+60 r704#6
+ E: I think so.
+ R: думаю, да.
+61 r705
+ E: Get back here!
+ R: вернись!
+62 r706
+ E: That bastard...\nwas eavesdropping on you...
+ R: этот ублюдок...\nподслушивал тебя...
+63 r707#4 [кальк]
+ E: What the hell?
+ R: что за черт?
+64 r707#6
+ E: What!?
+ R: что!?
+65 r708#4
+ E: I tried to stop him,\nbut he pulled a stun gun on me...
+ R: я пытался его остановить,\nно он приставил ко мне электрошокер...
+66 r708#6
+ E: Yeah... I tried to stop him,\nbut he pulled a stun gun on me...
+ R: да... я пытался его остановить,\nно он приставил ко мне электрошокер...
+67 r709
+ E: Hey!
+ R: эй!
+68 r710
+ E: Wait up!
+ R: подожди!
+69 r711
+ E: A woman...?
+ R: женщина...?
+70 r712#4
+ E: Help!\nSomeone help me!
+ R: помогите!\nкто-нибудь, помогите мне!
+71 r712#6
+ E: Somebody help!\nI'm getting molested!
+ R: кто-нибудь, помогите!\nменя домогаются!
+72 r713#4
+ E: What!?
+ R: что!?
+73 r713#6
+ E: What the!?
+ R: что за!?
+74 r714#4
+ E: Aren't you... Terasawa-san!?
+ R: разве ты не... терасава-сан!?
+75 r714#6
+ E: Wait, you're Terasawa-san!\nAren't you?
+ R: подожди, ты терасава-сан!\nне так ли?
+76 r715
+ E4: Let me go!
+ E6: Let go of me!
+ R: отпусти меня!
+77 r716#4
+ E: We got a groper out here!?\nScum of the earth!
+ R: у нас тут извращенец!?\nотброс общества!
+78 r716#6
+ E: Groping a pretty young lady in public, huh?\nYou scumbag!
+ R: лапаешь молоденькую девушку на публике, да?\nты, подонок!
+79 r717#4
+ E: Not on my watch,\nyou son of a bitch!
+ R: не на моем посту,\nсукин ты сын!
+80 r717#6
+ E: You're gonna pay for that! Come on!
+ R: ты за это заплатишь! ну же!
+81 r718
+ E: Can all lawyers fight like that?
+ R: все ли адвокаты так дерутся?
+82 r720#4
+ E: Did you really need to run away like that?
+ R: тебе действительно нужно было так убегать?
+83 r720#6
+ E: Did you really need to run away?
+ R: тебе действительно нужно было убегать?
+84 r721
+ E: I assume you came to see me.
+ R: полагаю, ты пришел ко мне.
+85 r722#4
+ E: There was something I wanted to talk to you\nabout, yes... but I wasn't sure if I should.
+ R: я хотел поговорить с тобой кое о чем...\nно не был уверен, стоит ли.
+86 r722#6
+ E: I did want to talk to you about something, Yagami-san...\nbut I wasn't sure if I should.
+ R: я хотел поговорить с тобой о чем-то, ягами-сан...\nно не был уверен, стоит ли.
+87 r723#4
+ E: Then that pigheaded friend of yours\nstarted shouting, so I just lost it...
+ R: потом этот твой упрямый друг\nначал кричать, и я просто не выдержал...
+88 r723#6
+ E: Then that pigheaded friend of yours\nstarted shouting, and...
+ R: потом этот твой упрямый друг\nначал кричать, и...
+89 r724#4
+ E: Okay, but did you have to tase him?
+ R: ладно, но зачем ты его оглушил?
+90 r724#6
+ E: The stun gun was a little over the top...
+ R: электрошокер был немного лишним...
+91 r725#4
+ E: Not that he didn't have it coming.
+ R: не то чтобы он этого не \n заслуживал.
+92 r725#6
+ E: Still... If anyone deserved it, it's him.
+ R: тем не менее... если кто-то и \n заслуживал этого, то это он.
+93 r727#4 [кальк]
+ E: Anyway.\nI'm listening if you wanna talk.
+ R: в любом случае.\nя слушаю, если ты хочешь поговорить.
+94 r727#6 [кальк]
+ E: Anyway, I'm listening if you wanna talk.
+ R: в любом случае, я слушаю, если \n ты хочешь поговорить.
+95 r728#4
+ E: No matter what it is,\nI'll keep your secret.
+ R: что бы это ни было,\nя сохраню твой секрет.
+96 r728#6
+ E: No matter what it is, I'll keep your secret.
+ R: что бы это ни было, я \n сохраню твой секрет.
+97 r729#4
+ E: Anything you tell me will fall\nunder client-attorney privilege.
+ R: все, что ты мне скажешь, подпадает\nпод адвокатскую тайну.
+98 r729#6
+ E: It's my job. Lawyers are sworn\nto confidentiality.
+ R: это моя работа. адвокаты присягают\nхранить конфиденциальность.
+99 r730
+ E: Well, you know the witness\nwho last saw Waku-san?
+ R: ну, ты знаешь свидетеля,\nкоторый последним видел ваку-сана?
+100 r731
+ E: Said he saw him sleeping in his bed.
+ R: сказал, что видел его спящим в \n постели.
+101 r732#4
+ E: Uh-huh.
+ R: ага.
+102 r732#6
+ E: Yeah.
+ R: да.
+103 r733#4
+ E: Well, that witness is a man\nby the name of Shono-san.
+ R: ну, этот свидетель - мужчина\nпо имени шоно-сан.
+104 r733#6
+ E: I can tell you more. That witness is a man\nby the name of Shono-san.
+ R: я могу рассказать тебе больше. этот свидетель - мужчина\nпо имени шоно-сан.
+105 r734#4
+ E: He's one of the scientists at the ADDC. Not only that,\nbut he's the director's right-hand man, too.
+ R: он один из ученых в addc. более того,\nон еще и правая рука директора.
+106 r734#6
+ E: He's one of the scientists at the ADDC.\nAnd the director's right-hand man.
+ R: он один из ученых в addc.\nи правая рука директора.
+107 r735#4
+ E: And this is him?
+ R: и это он?
+108 r735#6
+ E: That's Shono?
+ R: это шоно?
+109 r736
+ E: <color=ｍonologue>(Pretty much your run-of-the-mill researcher.)</color>
+ R: <color=ｍonologue>(довольно обычный исследователь.)</color>

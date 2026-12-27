@@ -1,0 +1,127 @@
+## speech_list_judge_main_c13
+1 r902#6 [единообразие; единообразие, имя/термин]
+ -1 And I have evidence to prove that.\nRight here, in this courtroom. | и у меня есть доказательства этого.\nпрямо здесь, в этом зале суда.
+ E: <color=ｍonologue>(The ADDC's secrets were leaked to an outsider.\nWhat evidence shows that?)</color>
+ O: <color=ｍonologue>(секреты црлд просочились наружу.\nкакие есть доказательства?)</color>
+ N: <color=ｍonologue>(секреты addc просочились наружу.\nкакие доказательства это подтверждают?)</color>
+ W: то же
+ +1 The victim in this case, Shintani-sensei,\nwas inching ever closer to the truth. | погибший по этому делу синтани-сенсей\nвсё ближе подбирался к правде.
+2 r903#6 [формат; имя/термин]
+ -1 <color=ｍonologue>(The ADDC's secrets were leaked to an outsider.\nWhat evidence shows that?)</color> | <color=ｍonologue>(секреты addc просочились наружу.\nкакие доказательства это подтверждают?)</color>
+ E: The victim in this case, Shintani-sensei,\nwas inching ever closer to the truth.
+ O: жертва по этому делу, синьсэй синтани,\nвсё ближе подбирался к правде.
+ N: погибший по этому делу синтани-сенсей\nвсё ближе подбирался к правде.
+ W: «синьсэй синтани» — искажённое «синтани-сенсей»
+ +1 Take a look at this. | взгляните сюда.
+3 r905#4 [формат; имя/термин]
+ -1 Take a look at this. | взгляните сюда.
+ E: The victim in this case, Shintani-sensei,\nwas inching ever closer to the truth.
+ O: жертва по этому делу, синьсэй синтани,\nвсё ближе подбирался к правде.
+ N: погибший по этому делу синтани-сенсей\nвсё ближе подбирался к правде.
+ W: то же
+ +1 That's why he called the ADDC.\nIsn't that right, Ichinose-san? | вот почему он позвонил в addc.\nверно, итиносэ-сан?
+4 r905#6 [формат; имя/термин]
+ -1 Take a look at this. | взгляните сюда.
+ E: The victim in this case, Shintani-sensei, came across a piece of info\nconnected to the top secret human experiments.
+ O: жертва по этому делу, синьсэй синтани, наткнулся на информацию,\nсвязанную с секретными экспериментами над людьми.
+ N: погибший по этому делу синтани-сенсей наткнулся на сведения,\nсвязанные с секретными экспериментами над людьми.
+ W: то же
+ +1 That's why the ADDC appears in his call history.\nAm I wrong, Ichinose-san? | вот почему в истории его звонков есть addc.\nя не прав, итиносэ-сан?
+5 r907#4 [формат; имя/термин]
+ -1 That's why he called the ADDC.\nIsn't that right, Ichinose-san? | вот почему он позвонил в addc.\nверно, итиносэ-сан?
+ E: Not long before his death, Shintani-sensei was told a secret by Captain\nHamura of the Matsugane Family. A secret that led him right to the ADDC.
+ O: незадолго до своей смерти синьсэй синтани узнал секрет от капитана\nхамуры из семьи мацуганэ. секрет, который привёл его прямо в addc.
+ N: незадолго до смерти синтани-сенсей узнал секрет от капитана\nхамуры из семьи мацуганэ. секрет, который привёл его прямо в addc.
+ W: то же
+ +1 <color=ｍonologue>(The secret Shintani heard\nfrom Hamura was...)</color> | <color=ｍonologue>(секрет, который синтани узнал\nот хамуры, был...)</color>
+6 r907#6 [формат; имя/термин]
+ -1 That's why the ADDC appears in his call history.\nAm I wrong, Ichinose-san? | вот почему в истории его звонков есть addc.\nя не прав, итиносэ-сан?
+ E: Shintani-sensei heard a secret, from a yakuza\nnamed Hamura of the Matsugane Family.
+ O: синьсэй синтани узнал секрет от якудза\nпо имени хамура из семьи мацуганэ.
+ N: синтани-сенсей узнал секрет от якудза\nпо имени хамура из семьи мацуганэ.
+ W: то же
+ +1 <color=ｍonologue>(The secret Shintani heard\nfrom Hamura was...)</color> | <color=ｍonologue>(секрет, который синтани узнал\nот хамуры, был...)</color>
+7 r909#6 [формат; имя/термин]
+ -1 <color=ｍonologue>(The secret Shintani heard\nfrom Hamura was...)</color> | <color=ｍonologue>(секрет, который синтани узнал\nот хамуры, был...)</color>
+ E: What Shintani-sensei heard was about the murder\nof Hashiki-san, the vice-director of the ADDC...?
+ O: что услышал синьсэй синтани, так это об убийстве\nхасики-сан, заместителя директора addc...?
+ N: синтани-сенсей услышал об убийстве\nхасики-сана, заместителя директора addc...?
+ W: то же; «хасики-сан» не склонено
+ +1 I think it was, at least. | я думаю, что так, по крайней\nмере.
+8 r911#4 [калька; калька]
+ -1 At least, I think it was. | по крайней мере, я так думаю.
+ E: <color=ｍonologue>(Wait, is that how it went?)</color>
+ O: <color=ｍonologue>(подождите, так ли всё было?)</color>
+ N: <color=ｍonologue>(стоп, так ли всё было?)</color>
+ W: «wait» в мыслях — «стоп», не «подождите»
+ +1 <color=ｍonologue>(I messed up. I have to start from the beginning.)</color> | <color=ｍonologue>(я облажался. придётся начать с самого\nначала.)</color>
+9 r911#6 [калька; калька]
+ -1 I think it was, at least. | я думаю, что так, по крайней\nмере.
+ E: <color=ｍonologue>(Wait, is that how it went?)</color>
+ O: <color=ｍonologue>(подождите, так ли всё было?)</color>
+ N: <color=ｍonologue>(стоп, так ли всё было?)</color>
+ W: «wait» в мыслях — «стоп», не «подождите»
+ +1 <color=ｍonologue>(I messed up. I have to start from the beginning.)</color> | <color=ｍonologue>(я облажался. придётся начать с самого\nначала.)</color>
+10 r915#6 [калька; калька]
+ -1 The ADDC was carrying out dangerous human experiments\nin order to complete AD-9. | addc проводил опасные эксперименты на людях,\nчтобы завершить ad-9.
+ E: However, whispers of that secret started to\nleak to outsiders.
+ O: тем не менее, слухи об этом секрете начали\nпросачиваться к посторонним.
+ N: однако слухи об этом секрете\nначали просачиваться наружу.
+ W: «however» → не «тем не менее»; «к посторонним» — дословно
+ +1 And I have evidence to prove that.\nRight here, in this very courtroom. | и у меня есть доказательства этого.\nпрямо здесь, в этом зале суда.
+11 r917#4 [калька; калька]
+ -1 And I have the evidence to prove it. | и у меня есть доказательства этого.
+ E: This secret was about\nCaptain Hamura's own livelihood.
+ O: этот секрет касался\nсобственного заработка капитана хамуры.
+ N: этот секрет касался того,\nчем зарабатывал сам капитан хамура.
+ W: «собственного заработка капитана хамуры» — дословно
+ +1 The truth of it was, the Matsugane Family,\na Tojo Clan subsidiary, was killing people for money. | правда была в том, что семья мацуганэ,\nвходящая в клан тодзё, убивала людей за деньги.
+12 r917#6 [формат; имя/термин]
+ -1 And I have evidence to prove that.\nRight here, in this very courtroom. | и у меня есть доказательства этого.\nпрямо здесь, в этом зале суда.
+ E: What Shintani-sensei heard from Hamura\nwas about his work for the Matsugane Family.
+ O: то, что синьсэй синтани услышал от хамуры,\nкасалось его работы на семью мацуганэ.
+ N: то, что синтани-сэнсэй услышал от хамуры,\nкасалось его работы на семью мацуганэ.
+ W: «синьсэй синтани» — искажённое «синтани-сэнсэй»
+ +1 That the Matsugane Family, a Tojo Clan\nyakuza organization, was killing people for money. | что семья мацуганэ, якудза\nиз клана тодзё, убивала людей за деньги.
+13 r918#4 [калька; калька]
+ -1 This secret was about\nCaptain Hamura's own livelihood. | этот секрет касался того,\nчем зарабатывал сам капитан хамура.
+ E: The truth of it was, the Matsugane Family,\na Tojo Clan subsidiary, was killing people for money.
+ O: правда заключалась в том, что семья мацуганэ,\nдочерняя организация клана тодзё, убивала людей за деньги.
+ N: правда была в том, что семья мацуганэ,\nвходящая в клан тодзё, убивала людей за деньги.
+ W: «subsidiary» → не «дочерняя организация»
+ +1 Hm? I thought this was about the ADDC. | хм? я думал, речь шла об\naddc.
+14 r918#6 [калька; калька]
+ -1 What Shintani-sensei heard from Hamura\nwas about his work for the Matsugane Family. | то, что синтани-сэнсэй услышал от хамуры,\nкасалось его работы на семью мацуганэ.
+ E: That the Matsugane Family, a Tojo Clan\nyakuza organization, was killing people for money.
+ O: что семья мацуганэ, организация якудза\nклана тодзё, убивала людей за деньги.
+ N: что семья мацуганэ, якудза\nиз клана тодзё, убивала людей за деньги.
+ W: «организация якудза клана тодзё» — громоздко
+ +1 Hm...? But... wasn't the secret Shintani-sensei learned\nsupposed to be about the ADDC?     | хм...? но... разве секрет, который узнал синтани-сэнсэй,\nне должен был касаться addc?
+15 r919#6 [формат; имя/термин]
+ -1 That the Matsugane Family, a Tojo Clan\nyakuza organization, was killing people for money. | что семья мацуганэ, якудза\nиз клана тодзё, убивала людей за деньги.
+ E: Hm...? But... wasn't the secret Shintani-sensei learned\nsupposed to be about the ADDC?    
+ O: хм...? но... разве секрет, который узнал синьсэй синтани,\nне должен был быть об addc?
+ N: хм...? но... разве секрет, который узнал синтани-сэнсэй,\nне должен был касаться addc?
+ W: «синьсэй синтани» — искажённое «синтани-сэнсэй»
+ +1 Unless it's your intention to\nindict the Matsugane Family? | если только вы не намерены\nобвинить семью мацуганэ?
+16 r922#6 [формат; имя/термин]
+ -1 Huh? What? | а? что?
+ E: What Shintani-sensei heard from Hamura\nwas that the data for AD-9 was falsified.
+ O: то, что синьсэй синтани услышал от хамуры,\nбыло то, что данные по ad-9 были сфальсифицированы.
+ N: синтани-сэнсэй узнал от хамуры,\nчто данные по ad-9 были сфальсифицированы.
+ W: то же; «было то, что» — калька
+ +1 What!? Really? | что!? правда?
+17 r925#6 [формат; имя/термин]
+ -1 AD-9's data was being falsified?\nWhat evidence proves that? | данные ad-9 были сфальсифицированы?\nкакие есть доказательства?
+ E: What Shintani-sensei heard from Hamura... was that someone at the ADDC\nhad a connection to the serial murders in Kamurocho.
+ O: то, что синьсэй синтани услышал от хамуры... что кто-то из addc\nбыл причастен к серийным убийствам в камуротё.
+ N: синтани-сэнсэй узнал от хамуры... что кто-то из addc\nпричастен к серийным убийствам в камуротё.
+ W: «синьсэй синтани» — искажённое «синтани-сэнсэй»
+ +1 And so, Shintani-sensei placed a call to the ADDC,\nand asked for a man named Shono. | и поэтому синтани-сэнсэй позвонил в addc\nи попросил к телефону человека по имени сёно.
+18 r926#4 [формат; имя/термин]
+ -1 This secret was that someone from the ADDC was connected\nto the serial murders taking place in Kamurocho. | секрет заключался в том, что кто-то из addc был связан\nс серийными убийствами, происходящими в камуротё.
+ E: And so, Shintani-sensei called the Center\nand asked specifically for a researcher named Shono.
+ O: и поэтому синьсэй синтани позвонил в центр\nи попросил к телефону исследователя по имени сёно.
+ N: и поэтому синтани-сэнсэй позвонил в центр\nи попросил к телефону исследователя по имени сёно.
+ W: то же
+ +1 The man spearheading\nthe AD-9 human experiments. | человека, возглавляющего\nэксперименты ad-9 над людьми.

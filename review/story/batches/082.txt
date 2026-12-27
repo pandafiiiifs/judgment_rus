@@ -1,0 +1,377 @@
+## speech_list_judge_main_c07
+1 r854#6
+ E: You better believe it! Steak, ramen, pizza...\nWhatever you want!
+ R: ещё бы! стейк, рамэн, пицца...\nвсё, что захочешь!
+2 r855#4
+ E: I hope you're not lyin'.\nAnd... that mean I get dessert, too?
+ R: надеюсь, ты не врёшь.\nи... это значит, что мне тоже достанется десерт?
+3 r855#6
+ E: You serious!?\nAnd... that mean I get dessert, too?
+ R: ты серьезно!?\nи... это значит, что мне тоже достанется десерт?
+4 r856#4
+ E: Sure, sure!\nCake, pudding, anything!
+ R: конечно, конечно!\nторт, пудинг, всё что угодно!
+5 r856#6
+ E: Cake, pudding, whatever you want!
+ R: торт, пудинг, что угодно!
+6 r857#4
+ E: Does, uh...\nDoes curry count as dessert?
+ R: а...\nа карри считается десертом?
+7 r857#6
+ E: Does, um...\nDoes curry count as dessert?
+ R: а, хм...\nа карри считается десертом?
+8 r858#4
+ E: Literally anything you want, as much of it\nas you want! Just beat his ass!
+ R: буквально всё, что захочешь, и столько,\nсколько захочешь! просто набей ему морду!
+9 r858#6
+ E: Anything you want, and as much of it\nas you can eat!
+ R: всё, что захочешь, и столько,\nсколько сможешь съесть!
+10 r859
+ E: C'mon, you can't let him\njust talk you into...
+ R: да ладно, ты же не можешь позволить ему\nпросто уговорить тебя...
+11 r860
+ E: F... F-F...
+ R: е... е-е...
+12 r861
+ E: Foooooood!
+ R: едаааа!
+13 r862#4
+ E: Hrgh! 
+ R: уф!
+14 r862#6
+ E: Ugh!
+ R: ух!
+15 r863#4
+ E: Geez, this guy's built\nlike a ton of bricks.
+ R: черт, этот парень сложен\nкак тонна кирпичей.
+16 r863#6
+ E: Geez, this guy's built like\na ton of bricks.
+ R: черт, этот парень сложен как\nтонна кирпичей.
+17 r864#4
+ E: Hahahaha! You see that!?\nThere's no gettin' through his flabby exterior!
+ R: хахахаха! видел!?\nне пробиться сквозь его жирный экстерьер!
+18 r864#6
+ E: Hahahaha! Throw all the punches you want,\nthere's no gettin' through his flab!
+ R: хахахаха! можешь бить сколько угодно,\nне пробиться сквозь его жир!
+19 r865#4
+ E: Now go, Sakakiba!\nSmash this bitch!
+ R: а теперь вперёд, сакакиба!\nразмажь эту суку!
+20 r865#6
+ E: Now go, Sakakiba!\nSmash this bitch!
+ R: а теперь вперед, сакакиба!\nразмажь эту суку!
+21 r866
+ E: Hmmm?
+ R: хмм?
+22 r868#4
+ E: What're you spacin' out for!?\nGet him!
+ R: чего ты застыл!?\nвзять его!
+23 r868#6
+ E: Hey, what're you spacin' out for!?\nGet him!
+ R: эй, чего ты застыл!?\nвзять его!
+24 r869#4
+ E: ...I'm hungry.
+ R: ...я голоден.
+25 r869#6
+ E: ...My stomach hurts.
+ R: ...у меня болит живот.
+26 r870#4
+ E: What!?
+ R: что!?
+27 r870#6
+ E: Huh?
+ R: а?
+28 r871
+ E: It's dinner time.
+ R: время ужина.
+29 r872#4
+ E: But...
+ R: но...
+30 r872#6
+ E: Eh?
+ R: э?
+31 r873#4
+ E: Looks like your buddy abandoned you.
+ R: похоже, твой приятель бросил тебя.
+32 r873#6
+ E: So much for your buddy.\nYou've been abandoned.
+ R: вот тебе и приятель.\nтебя бросили.
+33 r875#4
+ E: Shit!
+ R: черт!
+34 r875#6
+ E: D-Dammit!
+ R: т-черт возьми!
+35 r876#4
+ E: Better luck next time, asshole!
+ R: в следующий раз повезёт, придурок!
+36 r876#6
+ E: And don't come back!
+ R: и не возвращайся!
+37 r877#4
+ E: Wait, that would be my line...\nC'mon man.
+ R: постой, это моя реплика...\nну же.
+38 r877#6
+ E: Wait, that's <font_kind=yakuza_italic>my</font_kind> line...
+ R: постой, это моя реплика...
+39 r878
+ E: (At least that killed some time.)
+ R: (по крайней мере, это убило немного \n времени.)
+40 r879
+ E: (Shouldn't be too long now 'til Saori-san gets in touch.\nI need a nap...)
+ R: (саори-сан скоро свяжется.\nмне нужно вздремнуть...)
+41 r880
+ E: ...Kuroiwa?
+ R: ...куроива?
+42 r881
+ E: I've been waiting for you.
+ R: я ждал тебя.
+43 r882
+ E: Why don't we step inside for a little chat?
+ R: почему бы нам не зайти внутрь \n и немного поболтать?
+44 r883
+ E: Another voluntary interrogation?\nThought I told you to bring a warrant next time.
+ R: ещё один добровольный допрос?\nкажется, я говорил тебе принести ордер в следующий раз.
+45 r884#4
+ E: The hell was that!?
+ R: что это было!?
+46 r884#6
+ E: You wanna repeat that?
+ R: ты хочешь повторить это?
+47 r885
+ E: Let's be civilized here, Yagami-san.
+ R: давай будем цивилизованными, ягами-сан.
+48 r886#4
+ E: ...Fine.\nOffice is pretty dirty, though.
+ R: ...ладно.\nв кабинете довольно грязно.
+49 r886#6
+ E: ...Fine. Office is pretty dirty, though.
+ R: ...ладно. в кабинете довольно грязно.
+50 r887#4
+ E: So? To what do I owe the honor?
+ R: итак? чем обязан чести?
+51 r887#6
+ E: So? What's the occasion?
+ R: итак? по какому поводу?
+52 r888#4
+ E: There's a leak in the prosecutor's office.
+ R: в прокуратуре утечка.
+53 r888#6
+ E: There's a spy in the\nprosecutor's office.
+ R: в прокуратуре есть\nкрот.
+54 r889#4
+ E: Pretty sure it's a woman. Got her hands\non some pretty important case files.
+ R: уверен, что это женщина. заполучила\nдовольно важные материалы дела.
+55 r889#6
+ E: Pretty sure it's a woman.\nGot her hands on some pretty important case files.
+ R: уверен, что это женщина.\nзаполучила довольно важные материалы дела.
+56 r891#4
+ E: The ones about the vice director of the ADDC\ngetting beaten to death in the street.
+ R: те, что о заместителе директора addc,\nзабитом до смерти на улице.
+57 r891#6
+ E: Chief among them... a file about the vice director\nof the ADDC getting beaten to death in the street.
+ R: главный из них... файл о заместителе директора\naddc, забитом до смерти на улице.
+58 r892#4
+ E: You have any ideas?
+ R: есть какие-нибудь идеи?
+59 r892#6
+ E: So? Any idea who?
+ R: итак? есть идеи, кто это?
+60 r893#4
+ E: Sorry, not a clue.
+ R: извини, ни малейшего понятия.
+61 r893#6
+ E: Ehhh, not a one.
+ R: эээ, ни одной.
+62 r894#4
+ E: What kind of lowlife would sell police secrets?\nScum... Right, Ayabe?
+ R: что за подонок продает полицейские секреты?\nмразь... верно, аябе?
+63 r894#6
+ E: What kind of lowlife would sell police secrets? Honestly...\nPretty scummy. Wouldn't you say, Ayabe?
+ R: что за подонок продает полицейские секреты? честно...\nдовольно мерзко. не так ли, аябе?
+64 r895#4
+ E: Totally. The worst.
+ R: полностью согласен. хуже некуда.
+65 r895#6
+ E: ...With you there.
+ R: ...согласен с тобой.
+66 r896#4
+ E: Nobody takes us seriously around here.
+ R: нас тут никто всерьез не воспринимает.
+67 r896#6
+ E: Hmph. Nobody takes us seriously\naround here.
+ R: хмф. нас тут никто всерьез не \n воспринимает.
+68 r897
+ E4: That all you came to ask?
+ E6: Is that all you wanted to ask?
+ R: это всё, что ты хотел спросить?
+69 r898
+ E: I'm sure you guys are\njust as busy as I am.
+ R: уверен, вы, ребята,\nтак же заняты, как и я.
+70 r899#4
+ E: So if you're finished,\nI'm gonna have to ask you to—
+ R: так что, если вы закончили,\nя попрошу вас—
+71 r899#6
+ E: If so, I'm gonna ask you to—
+ R: если да, то я попрошу вас—
+72 r900#4
+ E: Right. Izumida wants to\ntalk to you tomorrow.
+ R: верно. изумида хочет\nпоговорить с тобой завтра.
+73 r900#6
+ E: Izumida wants to talk\nto you tomorrow.
+ R: изумида хочет поговорить\nс тобой завтра.
+74 r901#4
+ E: About Shintani's murder.\nYou'll be there. In cuffs if need be.
+ R: об убийстве синтани.\nты будешь там. в наручниках, если потребуется.
+75 r901#6
+ E: About Shintani's murder.\nYou're coming in cuffs if need be.
+ R: об убийстве синтани.\nты придешь в наручниках, если потребуется.
+76 r902
+ E: <color=ｍonologue>(So, these guys are just Izumida's errand boys.)</color>
+ R: <color=ｍonologue>(значит, эти парни просто мальчики на \n побегушках у изумиды.)</color>
+77 r903#4
+ E: Why am I being treated like a suspect?
+ R: почему ко мне относятся как к \n подозреваемому?
+78 r903#6
+ E: Why am I getting treated\nlike a murderer here?
+ R: почему ко мне относятся\nкак к убийце?
+79 r904#4
+ E: Sorry, that's classified.
+ R: извини, это секретная информация.
+80 r904#6
+ E: Afraid that's classified.
+ R: боюсь, это секретная информация.
+81 r905#4
+ E: Just drop by the public prosecutor's office.\nIf you're innocent, you'll have nothing to worry about.
+ R: просто зайди в прокуратуру.\nесли ты невиновен, тебе не о чем беспокоиться.
+82 r905#6
+ E: Just drop by the public prosecutor's office.\nIf you're innocent, you'll be fine.
+ R: просто зайди в прокуратуру.\nесли ты невиновен, всё будет хорошо.
+83 r907#4
+ E: You don't wanna deal with getting arrested,\ntrust me.
+ R: поверь мне, ты не хочешь связываться \n с арестом.
+84 r907#6
+ E: Trust me here, you don't wanna deal with\ngetting arrested.
+ R: поверь мне, ты не хочешь связываться\nс арестом.
+85 r908#4
+ E: Better to handle this before it gets\nto that point. Think of it like that.
+ R: лучше разобраться с этим до того, как дойдёт\nдо этого. думай об этом так.
+86 r908#6
+ E: Better to handle this before it gets to that point.\nThink of it like that.
+ R: лучше разобраться с этим до того, как дойдет до этого.\nдумай об этом так.
+87 r909
+ E: Thanks for the advice.
+ R: спасибо за совет.
+88 r910#4
+ E: Besides, you and Izumida go way back.
+ R: кроме того, вы с изумидой давно \n знакомы.
+89 r910#6
+ E: Besides, you and Izumida go back, right?
+ R: кроме того, вы с изумидой давно \n знакомы, верно?
+90 r911#4
+ E: But how am I gonna defend myself\nif I don't know why he suspects me?
+ R: но как я буду защищаться,\nесли не знаю, почему он меня подозревает?
+91 r911#6
+ E: But if I don't know why he suspects me,\nhow am I supposed to defend myself?
+ R: но если я не знаю, почему он меня подозревает,\nкак я должен защищаться?
+92 r913#4
+ E: Lemme guess,\nI'll find out when I get there.
+ R: дай угадаю,\nя узнаю, когда приду туда.
+93 r913#6
+ E: Guess I'll find out when I get there.
+ R: наверное, узнаю, когда приду туда.
+94 r914#4
+ E: More or less.\nWho knows what angle Izumida'll take.
+ R: более или менее.\nкто знает, какой точки зрения будет придерживаться изумида.
+95 r914#6
+ E: Pretty much.\nWho knows what angle Izumida'll take.
+ R: вроде того.\nкто знает, какой точки зрения будет придерживаться изумида.
+96 r915#4
+ E: Have it your way. I'll come in and clear the air,\nand we'll be done with this.
+ R: как хочешь. я приду и проясню ситуацию,\nи на этом мы закончим.
+97 r915#6
+ E: I get it. Fine. Sounds like I'll have to\ngo clear the air.
+ R: понял. хорошо. похоже, мне придется\nидти прояснять ситуацию.
+98 r916#4
+ E: I'll be in touch tomorrow.
+ R: я свяжусь с тобой завтра.
+99 r916#6
+ E: Tomorrow, you'll hear from us.
+ R: завтра ты от нас услышишь.
+100 r917#4
+ E: Ugh, asshole's been dragging me everywhere.\nI can't do a damn thing on my own.
+ R: уф, этот придурок таскает меня повсюду.\nя ничего не могу сделать самостоятельно.
+101 r917#6
+ E: Ugh, that asshole. Been dragging me everywhere lately.\nI can't do a damn thing on my own.
+ R: уф, этот придурок. таскает меня повсюду в последнее время.\nя ничего не могу сделать самостоятельно.
+102 r918#4
+ E: I can tell. Looks rough.
+ R: я вижу. тяжело.
+103 r918#6
+ E: I can tell. My condolences.
+ R: я вижу. сочувствую.
+104 r919
+ E: Hello, Yagami-san?
+ R: алло, ягами-сан?
+105 r920#4
+ E: Hey, any luck?
+ R: привет, есть успехи?
+106 r920#6
+ E: Hey. Any luck over there?
+ R: привет. ну как успехи?
+107 r921#4
+ E: Yes. I made friends with the girl\nwho served Hashiki six months ago.
+ R: да. я подружилась с девушкой,\nкоторая обслуживала хашики шесть месяцев назад.
+108 r921#6
+ E: Yes. I made friends with the girl who\nserved Hashiki's table six months ago.
+ R: да. я подружилась с девушкой, которая\nобслуживала столик хашики шесть месяцев назад.
+109 r922#4
+ E: We're gonna bounce\nand go to Tender in a few.
+ R: мы сейчас свалим\nи поедем в тендер.
+110 r922#6
+ E: We're gonna bounce over to\nTender in a few.
+ R: мы сейчас свалим в\nтендер.
+111 r923#4
+ E: Perfect.\nWait, did you just say "bounce"?
+ R: отлично.\nподожди, ты только что сказала "свалим"?
+112 r923#6
+ E: Perfect! Nice job.\nWait, did you just say "bounce"?
+ R: отлично! хорошая работа.\nподожди, ты только что сказала "свалим"?
+113 r924
+ E: (Saori-san's waiting for me at Tender.\nGotta hurry.)
+ R: (саори-сан ждет меня в тендере.\nнадо торопиться.)
+114 r925
+ E: Saori-san...
+ R: саори-сан...
+115 r926
+ E: Took you long enough.\nThis is Mika-san.
+ R: долго же тебя не было.\nэто мика-сан.
+116 r927
+ E: Hey, I'm Yagami.\nMind if I join you?
+ R: привет, я ягами.\nне возражаете, если я присоединюсь к вам?
+117 r928
+ E: Be my guest.
+ R: будь как дома.
+118 r929#4
+ E: This is the man you served\nsix months ago? You're certain?
+ R: это тот мужчина, которого вы обслуживали\nшесть месяцев назад? вы уверены?
+119 r929#6
+ E: ...This is the man you served six months ago?\nYou're certain?
+ R: ...это тот мужчина, которого вы обслуживали шесть месяцев назад?\nвы уверены?
+120 r930#4
+ E: Yeah, that's him.
+ R: да, это он.
+121 r930#6
+ E: Yeah, I'm sure.
+ R: да, я уверена.
+122 r931
+ E: We already discussed Hashiki and Shono.
+ R: мы уже обсуждали хашики и шоно.
+123 r932
+ E: Mika-san was at their table,\nwithout a doubt.
+ R: мика-сан была за их столиком,\nбез сомнения.
+124 r933#4
+ E: That's Shono-san, right?
+ R: это шоно-сан, верно?
+125 r933#6
+ E: That guy...\nThat's Shono-san, right?
+ R: этот парень...\nэто шоно-сан, верно?

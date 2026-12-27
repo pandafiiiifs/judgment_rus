@@ -1,0 +1,375 @@
+## speech_list_judge_main_c08
+1 r459#4
+ E: Won't be saved for long if we stick\naround here. Let's get moving!
+ R: долго мы тут не протянем.\nнадо двигать!
+2 r459#6
+ E: Won't be saved for long if we stick around here.\nLet's get moving!
+ R: долго мы тут не протянем.\nнадо уходить!
+3 r460
+ E: Yeah.
+ R: ага.
+4 r461
+ E: Think we're safe now. What about the bugs?\nCan you hear what they're saying?
+ R: кажется, мы в безопасности. что насчёт жучков?\nслышно, что они говорят?
+5 r462
+ E: Gimme a sec.
+ R: секунду.
+6 r463
+ E4: That's all it takes?
+ E6: That's all you need?
+ R: и всё?
+7 r464#4
+ E: Yup. Well, everything seems fine.
+ R: ага. вроде всё спокойно.
+8 r464#6
+ E: Yup... Well, everything <font_kind=yakuza_italic>seems</font_kind> fine.
+ R: ага... вроде всё спокойно.
+9 r466
+ E: Huh? Sounds like they're\nmakin' a call already.
+ R: а? похоже, они уже\nзвонят кому-то.
+10 r467#4
+ E: ...To the man of the hour himself. Hamura.\nThey're reporting what just went down.
+ R: ...самому главному. хамуре.\nдокладывают о случившемся.
+11 r467#6
+ E: Oh man. To the man of the hour, Hamura.\nThey're reporting what just went down.
+ R: ого. самому хамуре.\nдокладывают о случившемся.
+12 r468#4
+ E: Can you tell where he's hiding?
+ R: можешь определить, где он прячется?
+13 r468#6
+ E: Can you tell where Hamura's hiding?
+ R: можешь определить, где прячется хамура?
+14 r469
+ E: One sec...
+ R: секунду...
+15 r470#4
+ E: Uh, something about "cho-han"?
+ R: э-э, что-то про "чо-хан"?
+16 r470#6
+ E: Huh? What's "cho-han"?
+ R: а? что такое "чо-хан"?
+17 r471#4
+ E: Isn't that some kinda dice game?
+ R: разве это не игра в кости?
+18 r471#6
+ E: The dice game?
+ R: игра в кости?
+19 r472#4
+ E: Guess he's at a gambling hall, then.\nBut where can you play cho-han?
+ R: значит, он в игорном зале.\nно где можно сыграть в чо-хан?
+20 r472#6
+ E: At a Kamurocho gambling hall, then.\nBut where can you play cho-han?
+ R: значит, он в игорном зале камурочо.\nно где можно сыграть в чо-хан?
+21 r473
+ E4: If we wanna gamble,\nall we have to do is ask a gambler.
+ E6: If we wanna gamble,\nwe ask a gambler.
+ R: если хотим поиграть,\nнадо спросить у игрока.
+22 r474#4
+ E: And I think I know just the spot.
+ R: и я знаю, где его найти.
+23 r474#6
+ E: We'd better head to a casino.\nAnd I think I know just the spot.
+ R: лучше отправиться в казино.\nи я знаю, где его найти.
+24 r475#4
+ E: Oh, you mean the casino?\nThe one under Koi Bride!
+ R: о, ты имеешь в виду казино?\nто, что под "koi bride"!
+25 r475#6
+ E: Oh, the basement casino?\nUnder Koi Bride!
+ R: о, подземное казино?\nпод "koi bride"!
+26 r476#4
+ E: Somebody there has to know where\nto find cho-han in this town.
+ R: там кто-нибудь точно знает, где\nв этом городе найти чо-хан.
+27 r476#6
+ E: Gotta be someone there\nwho knows cho-han places.
+ R: там кто-нибудь точно знает, где\nиграют в чо-хан.
+28 r477#4
+ E: For sure.\nGuess in that case...
+ R: точно.\nв таком случае...
+29 r477#6
+ E: For sure. Guess in that case...
+ R: точно. в таком случае...
+30 r478
+ E: Yeah. I'll handle it from here.
+ R: да. дальше я сам.
+31 r479
+ E4: Got it.
+ E6: Gotcha.
+ R: понял.
+32 r480#4
+ E: Thanks for the backup, though.
+ R: спасибо за помощь.
+33 r480#6
+ E: Thanks, though.\nYou did good.
+ R: спасибо.\nты молодец.
+34 r481#4
+ E: (No better place to find\navid gamblers.)
+ R: (лучшего места для поиска\nза заядлыми игроками не найти.)
+35 r481#6
+ E: (No better place to find\navid gamblers.)
+ R: (лучшего места для поиска\nзаядлых игроков не найти.)
+36 r482
+ E: (Time to start looking, I guess.\nJust need someone who'll know where to play cho-han.)
+ R: (пора начинать поиски, наверное.\nнужно найти кого-то, кто знает, где играют в чо-хан.)
+37 r483#4
+ E: Fucking shit! Look at the ass on her!
+ R: черт возьми! какая у нее задница!
+38 r483#6
+ E: Fucking 'a!\nLook at the ass on her!
+ R: вот это задница!\nты только посмотри!
+39 r484
+ E: (He's certainly not here to play cards...\nHow'd he even know about this place?)
+ R: (он явно не для карт сюда пришел...\nоткуда он вообще знает об этом месте?)
+40 r485
+ E: (Maybe I should see if\nhe knows anything.)
+ R: (может, стоит узнать,\nчто он знает.)
+41 r486
+ E: Hey, sorry to interrupt.
+ R: эй, извините, что прерываю.
+42 r487
+ E: Hm? Whaddya want?
+ R: хм? чего тебе?
+43 r488#4
+ E: Know anywhere around here\na guy can play some cho-han?
+ R: знаешь, где здесь можно\nсыграть в чо-хан?
+44 r488#6
+ E: Know anywhere in Kamurocho\na guy can play some cho-han?
+ R: не знаешь, где в камурочо\nможно сыграть в чо-хан?
+45 r489
+ E: Cho-han, huh?
+ R: чо-хан, значит?
+46 r490#4
+ E: Yeah, I think there's a joint in the Champion District.\nHeard they're exclusive as all fuck.
+ R: ага, вроде есть заведение в квартале чемпионов.\nслышал, туда попасть непросто.
+47 r490#6
+ E: Yeah, think there's a joint in the Champion District.\nHeard they're pretty damn exclusive.
+ R: да, вроде есть заведение в квартале чемпионов.\nслышал, туда попасть непросто.
+48 r491#4
+ E: You actually know a place?\nCould you maybe tell me the name?
+ R: ты правда знаешь такое место?\nне мог бы ты назвать мне его?
+49 r491#6
+ E: Whoa, you actually know a place?\nCould you maybe tell me the name?
+ R: в самом деле знаешь такое место?\nне мог бы ты назвать мне его?
+50 r492#4
+ E: Hmmm. I could, sure. But...
+ R: хммм. мог бы, конечно. но...
+51 r492#6
+ E: Hmmm. I <font_kind=yakuza_italic>could</font_kind>, sure, but...
+ R: хммм. мог бы, конечно, но...
+52 r493
+ E: But what?
+ R: но что?
+53 r494#4
+ E: Check her out.\nThat chick's got the goods, right?
+ R: глянь на нее.\nу этой цыпочки есть все, правда?
+54 r494#6
+ E: Check her out!\nAin't that the juiciest ass you've ever seen?
+ R: глянь на нее!\nвот это задница, правда?
+55 r495
+ E: Huh?
+ R: а?
+56 r496#4
+ E: Uh, sure. I guess she's got... goods.\nWhat's your point?
+ R: ну, да. у нее есть... все.\nк чему ты клонишь?
+57 r496#6
+ E: Uh, sure. I guess it's pretty... juicy.\nWhat's your point?
+ R: ну, да. впечатляет...\nк чему ты клонишь?
+58 r497#4
+ E: I wanna have a drink with her!\nCan you go make introductions for me?
+ R: я хочу выпить с ней!\nможешь нас познакомить?
+59 r497#6
+ E: I wanna drink with the girl it belongs to.\nThink you could talk to her for me?
+ R: хочу выпить с обладательницей этой задницы.\nможешь нас познакомить?
+60 r498#4
+ E: I have to be your wingman!?
+ R: мне что, тебя сватать!?
+61 r498#6 [кальк]
+ E: The hell? Why can't you do it yourself?
+ R: что за черт? почему сам не \n можешь?
+62 r499#4
+ E: Good lookin' guy like you's got a better chance\nof sealin' the deal, right? I mean, look at me.
+ R: у такого красавчика, как ты, больше шансов\nдобиться своего, разве нет? ты на меня посмотри.
+63 r499#6
+ E: Good lookin' guy like you's got a better chance\nof sealin' the deal. I mean, look at me.
+ R: у такого красавчика, как ты, больше шансов\nдобиться своего. ты на меня посмотри.
+64 r500#4 [кальк]
+ E: Ugh, I can't believe this.\nYou better tell me if I do this for you.
+ R: фу, не могу поверить.\nскажешь потом, получилось или нет.
+65 r500#6
+ E: Tch, the things I do...\nYou better tell me after all this.
+ R: тьфу, на что только не пойдешь...\nскажешь потом, получилось или нет.
+66 r501#4
+ E: Course, man!
+ R: конечно, мужик!
+67 r501#6
+ E: 'Course.
+ R: конечно.
+68 r502
+ E: (Maybe I'll ask someone else.)
+ R: (может, спросить у кого-нибудь еще.)
+69 r503
+ E: Dammit, next game's gonna be mine!
+ R: черт, следующая игра будет моей!
+70 r504
+ E: (His eyes are bloodshot.\nLooks like he's pretty serious about this.)
+ R: (у него глаза кровью налиты.\nпохоже, он серьезно настроен.)
+71 r505
+ E: (Maybe I should see if\nhe knows anything.)
+ R: (может, стоит узнать,\nчто он знает.)
+72 r506
+ E: Hey, sorry to interrupt.
+ R: эй, извините, что прерываю.
+73 r507#4
+ E: Not now, dickhead!\nCan't you see I'm in the middle of something!?
+ R: не сейчас, придурок!\nне видишь, я занят!?
+74 r507#6
+ E: Shut up!\nCan't you see I'm busy!?
+ R: заткнись!\nне видишь, я занят!?
+75 r508#4
+ E: It won't take long, promise.
+ R: это не займет много времени, обещаю.
+76 r508#6
+ E: Sorry, but it won't take long...
+ R: извини, но это не займет много \n времени...
+77 r509#4
+ E: Urghhh, I lost again!\nSee what you did!?
+ R: ааррргх, я снова проиграл!\nвидел, что ты наделал!?
+78 r509#6
+ E: Urghhh, I lost again!\nDammit, see what you did!?
+ R: ааррргх, я снова проиграл!\nвот видишь, что ты наделал!?
+79 r510#4
+ E: No, I'm pretty sure you\njust have awful luck.
+ R: нет, я почти уверен, что у тебя\nпросто ужасная удача.
+80 r510#6
+ E: I'm pretty sure you just\nhave awful luck.
+ R: я почти уверен, что у тебя\nпросто ужасная удача.
+81 r511#4
+ E: The shit did you say? Let's take\nthis outside, pal. You're gonna pay!
+ R: что ты сказал? выйдем,\nприятель. ты за это заплатишь!
+82 r511#6
+ E: The shit did you say?\nLet's take this outside, pal. You're gonna pay!
+ R: что ты сказал?\nвыйдем, приятель. ты за это заплатишь!
+83 r512
+ E4: Man, I'm gonna be raking in the cash in no time!\nHow should I spend my newfound wealth...?
+ E6: Man, I'm gonna be raking in the cash in no time!\nHow am I gonna spend all this...?
+ R: чувак, я скоро буду купаться в деньгах!\nна что бы потратить это богатство...?
+84 r513
+ E: (Looks like he's doing\npretty well.)
+ R: (похоже, у него\nхорошо идут дела.)
+85 r514
+ E: (Maybe I should see if\nhe knows anything.)
+ R: (может, стоит узнать,\nчто он знает.)
+86 r515
+ E: Hey, sorry to interrupt.
+ R: эй, извините, что прерываю.
+87 r516#4
+ E: Huh? It's okay. What's up?
+ R: а? все в порядке. что случилось?
+88 r516#6
+ E: Huh? It's okay.\nWhat's up?
+ R: а? все в порядке.\nчто случилось?
+89 r517
+ E4: Know anywhere around here a guy\ncan play some cho-han?
+ E6: Know anywhere around here\na guy can play some cho-han?
+ R: не знаешь, где здесь можно\nсыграть в чо-хан?
+90 r518
+ E: Cho-han? Sorry, can't say I do.
+ R: чо-хан? извини, не знаю.
+91 r519#4 [кальк]
+ E: Oh. Well, thanks anyway.
+ R: о. ну, в любом случае спасибо.
+92 r519#6
+ E: Oh. Well, thanks for trying.
+ R: о. ну, спасибо, что попытался.
+93 r520#4
+ E: This is actually my first time here. The good times\nkeep coming, though! I'm gonna be rich!
+ R: вообще-то я здесь впервые. но удача мне улыбается!\nя разбогатею!
+94 r520#6
+ E: This is actually my first time here.\nThe good times keep coming, though! I'm gonna be rich!
+ R: вообще-то я здесь впервые.\nно удача мне улыбается! я разбогатею!
+95 r521
+ E: (Typical. He'll be broke\nbefore he knows it.)
+ R: (типично. он все проиграет,\nпрежде чем успеет оглянуться.)
+96 r522#4
+ E: I'm on a roll!\nTime to go all in!
+ R: мне везет!\nпора идти ва-банк!
+97 r522#6
+ E: I'm on a roll!\nTime to turn things around!
+ R: мне везет!\nпора отыграться!
+98 r523
+ E: (Huh, this guy doesn't look half bad.)
+ R: (хм, этот парень выглядит неплохо.)
+99 r524
+ E: (Maybe I should see if\nhe knows anything.)
+ R: (может, стоит узнать,\nчто он знает.)
+100 r525
+ E: Hey, sorry to interrupt.
+ R: эй, извините, что прерываю.
+101 r526
+ E: You there!
+ R: ты!
+102 r527#4
+ E: ...What?
+ R: ...что?
+103 r527#6
+ E: Huh? What?
+ R: а? что?
+104 r528#4
+ E: I need cash.\n100 grand'll do the trick!
+ R: мне нужны деньги.\n100 тысяч хватит!
+105 r528#6
+ E: I need 100 grand...\n100 grand'll do the trick!
+ R: мне нужны 100 тысяч...\n100 тысяч хватит!
+106 r529#4
+ E: 100 grand!?
+ R: 100 тысяч!?
+107 r529#6
+ E: What?
+ R: что?
+108 r530 [кальк]
+ E: Look man, I'm riding a wave of good luck here.\nI'm about to make some serious bank!
+ R: слушай, мне сейчас везет.\nя собираюсь сорвать большой куш!
+109 r531
+ E: (That's a lot of money...)
+ R: (это большие деньги...)
+110 r532
+ E: Sorry, I actually don't have enough.
+ R: извини, у меня не хватает.
+111 r533
+ E: There goes my chance...
+ R: вот и упустил свой шанс...
+112 r534
+ E: Anyway, there's something\nI wanna ask you.
+ R: кстати, хотел кое-что\nу тебя спросить.
+113 r535#4
+ E: Dammit, no choice but to go all in!
+ R: черт, ничего не остается, кроме как \n идти ва-банк!
+114 r535#6
+ E: Dammit, no choice now\nbut to go all in!
+ R: черт, ничего не остается,\nкроме как идти ва-банк!
+115 r536
+ E: He's not even listening to me...
+ R: он меня даже не слушает...
+116 r537
+ E: (Guess there's no guarantee he'd know, even if\nI lent him the cash. Maybe I'll find someone else.)
+ R: (даже если бы я дал ему денег, нет гарантии, что он знает.\nпоищу кого-нибудь еще.)
+117 r538#4
+ E: Here. This is enough, right? 
+ R: вот. этого хватит, правда?
+118 r538#6
+ E: Here. 100 grand, right? 
+ R: вот. 100 тысяч, правда?
+119 r539#4
+ E: You betcha! Time to reinvest...\nand go all in!
+ R: еще бы! время реинвестировать...\nи идти ва-банк!
+120 r539#6
+ E: You betcha!\nTime to reinvest... and go all in!
+ R: еще бы!\nвремя реинвестировать... и идти ва-банк!
+121 r540#4
+ E: And he lost.
+ R: и он проиграл.
+122 r540#6
+ E: He lost...
+ R: он проиграл...
+123 r541
+ E: Fuck! I was so goddamn close\nto winning it all back!
+ R: черт! я был так близок\nк тому, чтобы отыграться!

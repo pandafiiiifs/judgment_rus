@@ -1,0 +1,296 @@
+## speech_list_judge_main_c01
+1 r866#4
+ E: I'm more interested in what you think, though.
+ R: но меня больше интересует, что думаешь \n ты.
+2 r866#6
+ E: But... I want to know what <font_kind=yakuza_italic>you</font_kind> think.
+ R: но... мне интересно, что думаешь ты.
+3 r867#4
+ E: Did Hamura actually kill Kume?
+ R: хамура действительно убил кумэ?
+4 r867#6
+ E: Do you believe Hamura actually killed Kume?\nShintani-sensei?
+ R: как думаешь, хамура действительно убил кумэ,\nсинтани-сенсей?
+5 r868#4
+ E: I dunno. The guy rubs me the wrong way, yeah...\nBut I'm pretty sure he's innocent.
+ R: не знаю. он меня бесит, конечно...\nно я почти уверен, что он невиновен.
+6 r868#6
+ E: Hamura rubs me the wrong way, yeah...\nBut I dunno. I think he's innocent.
+ R: хамура меня бесит, конечно...\nно, не знаю. думаю, он невиновен.
+7 r869#4
+ E: A cunning yakuza like Hamura wouldn't just offload\nthe corpse in an alley like that. Too sloppy.
+ R: такой хитрый якудза, как хамура, не стал бы\nвыбрасывать тело в переулке. слишком небрежно.
+8 r869#6
+ E: Hamura's a smart, veteran gangster. He wouldn't\njust offload the corpse in an alley like that. Too sloppy.
+ R: хамура — умный и опытный гангстер. он бы не стал\nвыбрасывать тело в переулке. слишком небрежно.
+9 r870#4
+ E: If he really did it... forget about the eyes.\nYou'd never even find the body.
+ R: если бы это действительно сделал он... забудь про глаза.\nты бы вообще не нашел тело.
+10 r870#6
+ E: Forget about the eyes.\nYou'd never even find the body.
+ R: забудь про глаза.\nты бы вообще не нашел тело.
+11 r871
+ E: Agreed.
+ R: согласен.
+12 r872
+ E: That's our Shintani-sensei. Prickliest guy in town,\nbut damn if he's not a terrific lawyer.
+ R: это наш синтани-сенсей. самый колючий парень в городе,\nно, черт возьми, он потрясающий адвокат.
+13 r873
+ E: With you there.
+ R: поддерживаю.
+14 r874
+ E: Um...
+ R: эм...
+15 r875
+ E: Was that supposed to be a compliment?
+ R: это должен был быть комплимент?
+16 r876
+ E: What? Something wrong?
+ R: что? что-то не так?
+17 r877
+ E: If Hamura didn't do it, the person who did\nis still out there somewhere.
+ R: если хамура этого не делал, то тот, кто сделал,\nвсе еще где-то на свободе.
+18 r878#4
+ E: Huh?
+ R: а?
+19 r878#6
+ E: ...Huh?
+ R: ...а?
+20 r879
+ E: We've just gotta find them if we\nwant to clear Hamura's name.
+ R: нам просто нужно найти его, если мы\nхотим очистить имя хамуры.
+21 r880#4
+ E: Hah. You think we've got\nthe manpower for that?
+ R: ха. думаешь, у нас хватит\nна это людей?
+22 r880#6
+ E: Hah. Just like that?\nWe don't have the manpower.
+ R: ха. просто так?\nу нас не хватит людей.
+23 r881#4
+ E: Tracking down a criminal like that takes an entire organized front.\nBest leaving that to the cops if you ask me.
+ R: чтобы выследить такого преступника, нужен целый организованный фронт.\nлучше оставить это копам, как по мне.
+24 r881#6
+ E: Tracking down a criminal? That takes an entire organized front.\nIf I were you, I'd leave that to the cops.
+ R: чтобы выследить преступника, нужен целый организованный фронт.\nна твоем месте я бы оставил это копам.
+25 r882
+ E: My only job here is defending Hamura.
+ R: моя единственная задача здесь — защищать \n хамуру.
+26 r884
+ E: <color=ｍonologue>(A lawyer's job is only to prove\nreasonable doubt, not the defendant's innocence...)</color>
+ R: <color=monologue>(задача адвоката — лишь доказать\nобоснованное сомнение, а не невиновность подзащитного...)</color>
+27 r885
+ E: <color=ｍonologue>(To them, the truth... is irrelevant.)</color>
+ R: <color=monologue>(для них правда... не имеет значения.)</color>
+28 r886
+ E: Then what's your next move?
+ R: тогда каков твой следующий шаг?
+29 r887
+ E: Gonna need some more info\non the victim.
+ R: нужно больше информации\nо жертве.
+30 r888#4
+ E: Remember Kume's buddy? The one who ran off\nwhen the Matsugane boys jumped them.
+ R: помнишь приятеля кумэ? который сбежал,\nкогда на них напали ребята мацуганэ.
+31 r888#6
+ E: Remember Kume's buddy?\nThe one who ran off during the attack?
+ R: помнишь приятеля кумэ?\nтого, который сбежал во время нападения?
+32 r889#4
+ E: Name's Akira Murase, from the Kyorei Clan.\nI want to hear what he has to say.
+ R: его зовут акира мурасэ, из клана кёрэй.\nя хочу услышать, что он скажет.
+33 r889#6
+ E: Another Kyorei thug. Akira Murase.\nI want to hear what he has to say.
+ R: еще один головорез кёрэй. акира мурасэ.\nя хочу услышать, что он скажет.
+34 r890
+ E: About what?
+ R: о чем?
+35 r891#4
+ E: About what he did after he watched\nKume get dragged into the club.
+ R: о том, что он делал после того, как увидел,\nкак кумэ затащили в клуб.
+36 r891#6
+ E: After Kume got dragged into the club,\nwhat did Murase do next?
+ R: после того, как кумэ затащили в клуб,\nчто сделал мурасэ дальше?
+37 r892#4
+ E: Did he really just abandon his friend?\nHard to believe.
+ R: неужели он просто бросил своего друга?\nтрудно поверить.
+38 r892#6
+ E: A yakuza doesn't just abandon his brothers.\nThere's gotta be more to the story.
+ R: якудза не бросают своих братьев.\nв этой истории должно быть что-то еще.
+39 r893
+ E: <color=ｍonologue>(He's right. No self-respecting yakuza\nwould run off and leave his buddy to die.)</color>
+ R: <color=ｍonologue>(он прав. ни один уважающий себя якудза\nне сбежит, бросив своего товарища умирать.)</color>
+40 r894
+ E: <color=ｍonologue>(Murase must have at least attempted a rescue,\nbut to find out for sure, that would mean...)</color>
+ R: <color=ｍonologue>(мурасэ, должно быть, хотя бы попытался его спасти,\nно чтобы узнать наверняка, это значит...)</color>
+41 r895#4
+ E: C'mon, man. Is this the time to go knocking on the\nKyorei Clan's door? Sounds like suicide to me.
+ R: слушай, мужик. сейчас самое время стучаться\nв дверь клана кёрэй? по-моему, это самоубийство.
+42 r895#6
+ E: C'mon, man. You want us to go knockin' on the\nKyorei's door? Some of their boys just got murdered.
+ R: слушай, мужик. ты хочешь, чтобы мы постучали\nв дверь кёрэй? некоторых из их парней только что убили.
+43 r896#4
+ E: I bet they're out for blood\nafter what happened to Kume.
+ R: бьюсь об заклад, они жаждут крови\nпосле того, что случилось с кумэ.
+44 r896#6
+ E: They're probably out for blood, yeah.
+ R: они, наверное, жаждут крови, да.
+45 r897#4
+ E: One way or another,\nI want that info from Murase.
+ R: так или иначе,\nмне нужна информация от мурасэ.
+46 r897#6
+ E: I want to hear it from Murase.
+ R: я хочу услышать это от мурасэ.
+47 r898#4
+ E: You're the ones who have to figure out how\nto get it. That's the deal, remember?
+ R: вы должны сами придумать, как\nеё получить. такой уговор, помните?
+48 r898#6
+ E: As for how to get it, that's up to you.\nThat's the deal, remember?
+ R: а как её получить, решать вам.\nтакой уговор, помните?
+49 r899#4
+ E: The deal, my ass. Pokin' a hornet's nest ain't\ngonna get us anything but stung.
+ R: сделка, чтоб её. если мы полезем в осиное гнездо,\nто нас только покусают.
+50 r899#6
+ E: Deal, my ass.\nPokin' this bee's nest ain't gonna—
+ R: сделка, чтоб её.\nесли мы полезем в это змеиное гнездо...
+51 r900#4
+ E: He's right though.
+ R: но он прав.
+52 r900#6
+ E: Point taken.
+ R: согласен.
+53 r901#4
+ E: Come on, Kaito-san.
+ R: давай, кайто-сан.
+54 r901#6
+ E: Okay. Come on, Kaito-san.
+ R: ладно. давай, кайто-сан.
+55 r902
+ E: Fine.
+ R: ладно.
+56 r903#4
+ E: First things first, we need to find out where the Kyorei Clan's\nhiding. They've gotta have a base or something.
+ R: прежде всего, нам нужно выяснить, где прячется\nклан кёрэй. у них должна быть база или что-то в этом роде.
+57 r903#6
+ E: First, we gotta find out where the Kyorei Clan's hiding\nin Kamurocho. They've gotta have a base or something.
+ R: сначала нам нужно выяснить, где прячется клан кёрэй\nв камуротё. у них должна быть база или что-то в этом роде.
+58 r904#4
+ E: Probably quickest to just go ask Matsugane-san.\nHe's got all the real Tojo Clan dirt.
+ R: наверное, быстрее всего будет спросить мацуганэ-сана.\nу него есть все сведения о клане тодзё.
+59 r904#6
+ E: Probably quickest to just go ask Matsugane-san.\nHe has all the Tojo intel a guy could want.
+ R: наверное, быстрее всего будет спросить мацуганэ-сана.\nу него есть все сведения о тодзё, какие только можно пожелать.
+60 r905
+ E: Oh, uh... I guess I'll pass.\nCan't exactly waltz in, bein' expelled and all.
+ R: о, э-э... пожалуй, я пас.\nне могу я просто так туда заявиться, будучи изгнанным.
+61 r906#4
+ E: Yeah I'll take care of this one by myself.\nI'll call you when I'm done.
+ R: да, я разберусь с этим сам.\nя позвоню, когда закончу.
+62 r906#6
+ E: Makes sense. I figured I'd head over alone.\nI'll call you when I'm done.
+ R: логично. я думал пойти туда один.\nя позвоню, когда закончу.
+63 r907
+ E: Go talk to that Kyorei guy, Murase.
+ R: поговори с этим парнем из кёрэй, \n мурасэ.
+64 r908
+ E: I wanna know what he did\nafter Kume got nabbed.
+ R: я хочу знать, что он делал\nпосле того, как кумэ схватили.
+65 r909
+ E: You should go see Matsugane-san alone.\nSorry I'm kinda useless here.
+ R: тебе стоит сходить к мацуганэ-сану одному.\nизвини, что я здесь бесполезен.
+66 r910
+ E: Kaito-san. Just left the Matsugane Office.
+ R: кайто-сан. только что вышел из офиса \n мацуганэ.
+67 r911#4
+ E: The Kyorei are shacked up\nin some place called KJ Art.
+ R: кёрэй укрываются\nв месте под названием "кей джей арт".
+68 r911#6
+ E: Sounds like the Kyorei are shacked up\nin some place called KJ Art.
+ R: похоже, кёрэй укрываются\nв месте под названием "кей джей арт".
+69 r912
+ E: Huh. And that's where we'll find Murase?
+ R: хм. и там мы найдём мурасэ?
+70 r913#4
+ E: Not sure. We won't know if we\ndon't check it out ourselves.
+ R: не уверен. мы не узнаем, пока\nсами не проверим.
+71 r913#6
+ E: Well, we won't know until we\ncheck it out ourselves.  
+ R: ну, мы не узнаем, пока\nсами не проверим.
+72 r914
+ E: You're thinking stakeout, huh?
+ R: ты думаешь об засаде, да?
+73 r915#4
+ E: Sounds like the perfect time\nto give the drone a whirl!
+ R: похоже, самое время\nопробовать дрон!
+74 r915#6
+ E: Hey... Sounds like the perfect job\nfor the drone!
+ R: эй... похоже, это идеальная работа\nдля дрона!
+75 r916#4
+ E: That might be our only choice.
+ R: возможно, это наш единственный выбор.
+76 r916#6
+ E: Mm, that might be our only choice.
+ R: м-м, возможно, это наш единственный выбор.
+77 r917#4 [кальк]
+ E: Fingers crossed.\nAnyway, I'll see you over there.
+ R: скрестим пальцы.\nв любом случае, увидимся там.
+78 r917#6 [кальк]
+ E: Fingers crossed.\nAnyway, I'll see you at KJ Art.
+ R: скрестим пальцы.\nв любом случае, увидимся в "кей джей арт".
+79 r918#4
+ E: What's up?
+ R: что случилось?
+80 r918#6
+ E: Hello?
+ R: алло?
+81 r919#4
+ E: It's me. You at KJ art yet?
+ R: это я. ты уже в "кей \n джей арт"?
+82 r919#6
+ E: It's Kaito. You at KJ Art yet?
+ R: это кайто. ты уже в kj \n art?
+83 r920#4
+ E: Looks like it.\nWhere are you?
+ R: похоже на то. а ты где?
+84 r920#6
+ E: Yeah, looks like it.\nKaito, where are you?
+ R: да, похоже на то. кайто, ты \n где?
+85 r921#4
+ E: I'm on the opposite roof.\nLook up.
+ R: я на крыше напротив. посмотри наверх.
+86 r921#6
+ E: Face KJ Art and look right.
+ R: встань лицом к kj art и \n посмотри направо.
+87 r922
+ E: <color=ｍonologue>(There he is!\nThat shirt's like a homing beacon.)</color>
+ R: <color=ｍonologue>(вот он! эта рубашка - как \n сигнальный маяк.)</color>
+88 r923
+ E4: I see you.\nBe up in a sec.
+ E6: I see you. Be up in a sec.
+ R: вижу тебя. сейчас поднимусь.
+89 r924#4
+ E: Face KJ Art and look right.\nI'm up on the roof.
+ R: встань лицом к kj art и \n посмотри направо. я на крыше.
+90 r924#6
+ E: Face KJ, look to the right,\nand he should be on the roof...
+ R: встань лицом к kj, посмотри направо, \n и он должен быть на крыше...
+91 r925#4
+ E: What are you doing?\nQuit farting around and get over here.
+ R: что ты делаешь? перестань валять дурака \n и иди сюда.
+92 r925#6
+ E: Hey, Tak, what are you doing?\nGet over here.
+ R: эй, так, что ты делаешь? иди \n сюда.
+93 r926
+ E: <color=ｍonologue>(Well, that's <font_kind=yakuza_italic>definitely</font_kind> not Kaito.)</color>
+ R: <color=ｍonologue>(ну, это точно не кайто.)</color>
+94 r927
+ E: <color=ｍonologue>(How'd those two even get up there?)</color>
+ R: <color=ｍonologue>(как эти двое вообще туда забрались?)</color>
+95 r928
+ E: <color=ｍonologue>(That's... just some woman smoking.\nGotta look for Kaito.)</color>
+ R: <color=ｍonologue>(это... просто какая-то курящая женщина. надо \n искать кайто.)</color>
+96 r929
+ E: <color=ｍonologue>(A calico. Pretty cute. is it true all calicos are\nfemale? Er... I should probably find Kaito.)</color>
+ R: <color=ｍonologue>(трёхцветная. довольно милая. интересно, правда ли, \n что все трёхцветные кошки - самки? эм... наверное, мне стоит поискать кайто.)</color>
+97 r930
+ E: <color=ｍonologue>(That's... an employee at the cat café.\nGotta look for Kaito.)</color>
+ R: <color=ｍonologue>(это... сотрудник кошачьего кафе. надо искать \n кайто.)</color>
+98 r931
+ E: <color=ｍonologue>(That's... Wait, is he giving her a shoulder massage?\nShe doesn't look too into it.)</color>
+ R: <color=ｍonologue>(это... погодите, он делает ей массаж \n плеч? она выглядит не особо довольной.)</color>

@@ -1,0 +1,346 @@
+## speech_list_judge_main_c05
+1 r119#6
+ E: Just, um... It can wait if you're busy, but\nthere's something I want to talk to you about.
+ R: просто, э-э... если ты занят, то можно и потом, но \nмне нужно кое-что тебе сказать.
+2 r120
+ E4: Uh, it can wait until you get back though.
+ E6: Ah, but don't let me keep you.
+ R: ах, но не буду тебя задерживать.
+3 r121#4
+ E: Um, Yagami-san...\nDo you have a minute?
+ R: эм, ягами-сан... \nу тебя есть минутка?
+4 r121#6
+ E: Ah... Do you have a minute?\nI'd like to speak with you privately.
+ R: ах... у тебя есть минутка? \nя хотел бы поговорить с тобой наедине.
+5 r122#4
+ E: Sure, what's up?
+ R: конечно, в чем дело?
+6 r122#6
+ E: Sure. What's up?
+ R: конечно. в чем дело?
+7 r123#4
+ E: Well, it's about Shintani-sensei...
+ R: ну, это насчет синтани-сенсея...
+8 r123#6
+ E: Yes, well... it's about Shintani-sensei...
+ R: да, ну... это насчет синтани-сенсея...
+9 r124
+ E: In a bit, okay?
+ R: чуть позже, ладно?
+10 r125#4
+ E: ...Yeah, okay.
+ R: ...да, хорошо.
+11 r125#6
+ E: I understand.
+ R: понимаю.
+12 r126#4
+ E: Yagami-san.
+ R: ягами-сан.
+13 r126#6
+ E: Yagami-san, about what you said earlier...
+ R: ягами-сан, насчет того, что ты сказал \n ранее...
+14 r127#4
+ E: I know you just told Genda-sensei\nyou're gonna lay low...
+ R: я знаю, ты только что сказал генде-сенсею, \nчто заляжешь на дно...
+15 r127#6
+ E: I know you told Genda-sensei\nyou're going to lay low...
+ R: я знаю, ты сказал генде-сенсею, \nчто заляжешь на дно...
+16 r128#4
+ E: But that's not true, is it?\nYou want to keep hunting down this killer.
+ R: но это неправда, ведь так? \nты хочешь продолжить охоту на этого убийцу.
+17 r128#6
+ E: But you're just going to keep looking\nfor the Mole, right?
+ R: но ты же продолжишь поиски \n"крота", верно?
+18 r129#4
+ E: And if I said yes?
+ R: а если я скажу "да"?
+19 r129#6
+ E: And what if I am?
+ R: а что, если да?
+20 r130
+ E: Don't worry, I won't tell Genda-sensei.\nBut in return...
+ R: не волнуйся, я не скажу генде-сенсею. \nно взамен...
+21 r131#4
+ E: Hm?
+ R: хм?
+22 r131#6
+ E: ...Hm?
+ R: ...хм?
+23 r132#4
+ E: I want to help you.\nLook for the Mole, that is.
+ R: я хочу помочь тебе. \nискать "крота", то есть.
+24 r132#6
+ E: Can I help out too?\nLooking for the Mole, that is.
+ R: можно мне тоже помочь? \nискать "крота", то есть.
+25 r133#4
+ E: I won't slow you down, I promise.
+ R: я не буду тебя тормозить, обещаю.
+26 r133#6
+ E: I won't slow you down,\nI promise! So...
+ R: я не буду тебя тормозить, \nобещаю! так что...
+27 r134#4
+ E: Looking to avenge Shintani, huh?
+ R: хочешь отомстить за синтани, да?
+28 r134#6
+ E: Don't tell me... you're looking to\navenge Shintani?
+ R: не говори мне... ты хочешь \nотомстить за синтани?
+29 r135#4
+ E: He wasn't as strong as he let on. The tough guy act\nwas a mask he wore to hide his insecurities.
+ R: он был не так силен, как хотел казаться. образ крутого парня \nбыл маской, скрывающей его неуверенность.
+30 r135#6
+ E: You know... He only acted tough or arrogant to cover up his\ninsecurities. He was less confident than he let on.
+ R: знаешь... он только притворялся крутым и высокомерным, чтобы скрыть свою \nнеуверенность. он был менее уверен в себе, чем хотел казаться.
+31 r136#4
+ E: Deep down, he was just... weak. 
+ R: в глубине души он был просто... \n слабым.
+32 r136#6
+ E: He was always trying to hide\nhow weak he was.
+ R: он всегда пытался скрыть, \nнасколько он слаб.
+33 r137#4
+ E: That's why he was going along with Hamura.\nNot because he wanted to.
+ R: вот почему он был заодно с хамурой. \nне потому, что хотел.
+34 r137#6
+ E: That's why he was in with Captain Hamura.\nNot because he wanted to.
+ R: вот почему он был заодно с капитаном хамурой. \nне потому, что хотел.
+35 r138#4
+ E: I mean, who can say no to a yakuza...?
+ R: ну, кто может отказать якудзе...?
+36 r138#6
+ E: He couldn't stand up to a yakuza, y'know?
+ R: он не мог противостоять якудзе, понимаешь?
+37 r140
+ E: And now look how it turned out.
+ R: и посмотри, чем все закончилось.
+38 r141#4
+ E: I was sitting right next to him this whole time...\nYet there was nothing I could do to help.
+ R: все это время я сидел рядом с ним... \nи ничем не мог ему помочь.
+39 r141#6
+ E: The whole time, I just sat right next to him...\nand there was nothing I could do to help.
+ R: все это время я просто сидел рядом с ним... \nи ничем не мог ему помочь.
+40 r143#4
+ E: You know, I'm still young, I don't even know\nwhat kind of lawyer I want to be.
+ R: знаешь, я еще молод, я даже не знаю, \nкаким адвокатом хочу быть.
+41 r143#6
+ E: Really, I can't do much... I don't even know\nwhat kind of lawyer I want to be.
+ R: на самом деле, я мало что могу... я даже не знаю, \nкаким адвокатом хочу быть.
+42 r144
+ E: Criminal, civil...\nNot the slightest idea.
+ R: уголовное, гражданское право... \nни малейшего понятия.
+43 r145#4
+ E: But I know one thing. I don't want to be the kind of lawyer\nwho sits on his hands after his friend gets murdered.
+ R: но одно я знаю точно. я не хочу быть тем адвокатом, \nкоторый сидит сложа руки, когда его друга убивают.
+44 r145#6
+ E: But if there's one thing I do know...  I'm not a lawyer\nwho sits on his hands after his friend gets murdered.
+ R: но одно я знаю точно... я не адвокат, \nкоторый сидит сложа руки, когда его друга убивают.
+45 r146#4
+ E: Which means...
+ R: значит...
+46 r146#6
+ E: So...
+ R: итак...
+47 r147#4
+ E: Are you sure about this, Hoshino?\nGenda-sensei told me to lay low.
+ R: ты уверен в этом, хошино? \nгенда-сенсей велел мне залечь на дно.
+48 r147#6
+ E: You sure about this?\nGenda-sensei already slapped my wrist.
+ R: ты уверен в этом? \nгенда-сенсей уже меня отчитал.
+49 r148
+ E4: If you're seen helping me...
+ E6: If you're seen helping me... 
+ R: если тебя увидят, как ты мне \n помогаешь...
+50 r149
+ E: Don't worry about that.
+ R: не беспокойся об этом.
+51 r150
+ E: I'll defend myself in court if I need to.
+ R: я буду защищаться в суде, если \n понадобится.
+52 r152
+ E: Now, Yagami-san.
+ R: итак, ягами-сан.
+53 r153#4
+ E: Do you... mind if I tag along?
+ R: ты... не против, если я присоединюсь?
+54 r153#6
+ E: Is it okay? Can I tag along?
+ R: можно? могу я присоединиться?
+55 r154#4
+ E: You'll just tell Genda-sensei\nif I refuse, huh?
+ R: ты просто расскажешь генде-сенсею, \nесли я откажусь, да?
+56 r154#6
+ E: You'll just tell Genda-sensei if I refuse, huh?
+ R: ты просто расскажешь генде-сенсею, если я \n откажусь, да?
+57 r155#4
+ E: Yeah, you got that right.
+ R: да, ты прав.
+58 r155#6
+ E: ...Yeah! Sorry, though.
+ R: ...да! извини, конечно.
+59 r156#4
+ E: Not much choice, then.\nWelcome aboard.
+ R: тогда выбора нет. \nдобро пожаловать на борт.
+60 r156#6
+ E: Well, not much choice.\nSure, welcome aboard.
+ R: что ж, выбора нет. \nконечно, добро пожаловать на борт.
+61 r157#4
+ E: Glad to be working with you.
+ R: рад работать с тобой.
+62 r157#6
+ E: The pleasure's mine.
+ R: взаимно.
+63 r158#4
+ E: Well, let's get down to business.  First off,\nI wanna know what Shintani was doing before he died.
+ R: ладно, давайте перейдем к делу. во-первых, \nя хочу знать, чем занимался синтани перед смертью.
+64 r158#6
+ E: Now, first we need to investigate what\nShintani was doing before he died.
+ R: итак, сначала нам нужно выяснить, \nчем занимался синтани перед смертью.
+65 r159
+ E4: And I have some evidence\nthat may tell us just that.
+ E6: And I have some evidence that\nmay tell us just that.
+ R: и у меня есть улики, \nкоторые могут нам это рассказать.
+66 r160
+ E: Take a look at this.
+ R: взгляни на это.
+67 r161
+ E: <color=ｍonologue>(I should have something that hints at\nwhat Shintani was doing before he died.)</color>
+ R: <color=ｍonologue>(у меня должно быть что-то, что укажет на то, \nчем занимался синтани перед смертью.)</color>
+68 r162#4
+ E: I managed to take this\nbefore the cops showed up.
+ R: мне удалось взять это, \nпрежде чем приехали копы.
+69 r162#6
+ E: I took this before the cops showed up.
+ R: я взял это до того, как \n приехали копы.
+70 r163#4
+ E: Yeah that's...\nShintani-sensei alright.
+ R: да, это... \nсинтани-сенсей, точно.
+71 r163#6
+ E: That's... Shintani-sensei, isn't it.
+ R: это... синтани-сенсей, не так ли?
+72 r164#4
+ E: Yup.
+ R: ага.
+73 r164#6
+ E: Yeah.
+ R: да.
+74 r165#4
+ E: I'm not sure what this tells us about\nwhat he was doing before the murder.
+ R: я не уверен, что это говорит нам о том, \nчем он занимался перед убийством.
+75 r165#6
+ E: But... I'm not sure what this tells us about\nhis actions before the murder.
+ R: но... я не уверен, что это говорит нам о его \nдействиях перед убийством.
+76 r166#4
+ E: Hm? Oh, right. My bad.
+ R: хм? ой, точно. виноват.
+77 r166#6
+ E: Hm? Really? Uh...\nWell, never mind.
+ R: хм? правда? э-э... \nну ладно.
+78 r167#4
+ E: If we wanna know what Shintani\nwas up to before he got killed...
+ R: если мы хотим знать, чем занимался синтани, \nпрежде чем его убили...
+79 r167#6
+ E: We need a clue... one that'll show us\nwhat Shintani did before his death.
+ R: нам нужна улика... такая, которая покажет нам, \nчто делал синтани перед смертью.
+80 r168
+ E: This might be just what we need.
+ R: это может быть как раз то, \n что нам нужно.
+81 r169#4
+ E: Shintani dialed this number earlier today.
+ R: синтани набрал этот номер ранее сегодня.
+82 r169#6
+ E: Look. Shintani dialed this number\nearlier today.
+ R: смотри. синтани набрал этот номер \nранее сегодня.
+83 r170#4
+ E: I wanna know where it goes.
+ R: я хочу знать, куда он ведет.
+84 r170#6
+ E: And I'm wondering,\nwho's on the other end?
+ R: и мне интересно, \nкто на другом конце провода?
+85 r171
+ E: Right, that makes sense.
+ R: верно, это имеет смысл.
+86 r172#4
+ E: It's a good thing the killer forgot\nto take Shintani's phone, huh?
+ R: хорошо, что убийца забыл \nзабрать телефон синтани, да?
+87 r172#6
+ E: I guess we got lucky, huh?\nThe killer must've forgotten to take his phone.
+ R: повезло, наверное, да? \nубийца, должно быть, забыл забрать его телефон.
+88 r173#4
+ E: This way we can see who he was calling.
+ R: так мы можем увидеть, кому он \n звонил.
+89 r173#6
+ E: Now we've got a trail we can follow.
+ R: теперь у нас есть след, по \n которому мы можем идти.
+90 r174#4
+ E: The killer didn't forget. Even if the phone was gone,\nwe'd still be able to get Shintani's data from his provider.
+ R: убийца не забыл. даже если бы телефона не было, \nмы все равно смогли бы получить данные синтани от его провайдера.
+91 r174#6
+ E: No, they didn't forget. Even if the phone was gone,\nwe could get Shintani's data from his provider.
+ R: нет, они не забыли. даже если бы телефона не было, \nмы могли бы получить данные синтани от его провайдера.
+92 r175
+ E: Really? I had no idea.
+ R: правда? я понятия не имел.
+93 r176#4
+ E: Yup. I'd bet he left the phone so I'd find the body quicker.
+ R: ага. готов поспорить, он оставил телефон, \n чтобы я быстрее нашел тело.
+94 r176#6
+ E: I'd say... the Mole specifically left the phone\nso I'd find the body quicker.
+ R: я бы сказал... крот специально оставил телефон,\nчтобы я быстрее нашёл тело.
+95 r177#4
+ E: Huh?
+ R: а?
+96 r177#6
+ E: Huh...?
+ R: а...?
+97 r178#4
+ E: I mean, he went through the trouble of hiding\nit in my office of all places.
+ R: в смысле, он постарался спрятать его\nименно в моём кабинете.
+98 r178#6
+ E: I mean, he went through the trouble of\nhiding it in my office of all places.
+ R: в смысле, он же постарался\nспрятать его именно в моём кабинете.
+99 r179#4
+ E: Probably wanted to cause as much chaos\nas possible, you know?
+ R: наверное, хотел вызвать как можно больше \n хаоса, понимаешь?
+100 r179#6
+ E: He probably just wanted to stir up\nsome fast, messy chaos... I guess.
+ R: он, наверное, просто хотел устроить\nбыстрый и грязный хаос... наверное.
+101 r180#4
+ E: Hey! The number got a hit in the search.
+ R: эй! номер есть в базе.
+102 r180#6
+ E: ...Ah! I found the number.\nIt's listed on the internet...
+ R: ...а! я нашёл номер.\nон есть в интернете...
+103 r181#4
+ E: It's apparently for the...\nAdvanced Drug Development Center?
+ R: похоже, это...\nцентр передовых разработок лекарств?
+104 r181#6
+ E: "Advanced Drug Development Center"?\nI guess it's a business number...
+ R: "центр передовых разработок лекарств"?\nнаверное, это рабочий номер...
+105 r182#4
+ E: What the hell?
+ R: что за чертовщина?
+106 r182#6
+ E: For real?
+ R: серьёзно?
+107 r183
+ E: What, do you know it?
+ R: что, ты его знаешь?
+108 r184#4
+ E: Three years ago...\nThere was a pretty famous murder there.
+ R: три года назад...\nтам было довольно известное убийство.
+109 r184#6
+ E: Three years ago... there was\na famous murder there.
+ R: три года назад... там было\nизвестное убийство.
+110 r185#4
+ E: A patient was killed,\nand their body dumped in the mountains.
+ R: пациента убили,\nа тело сбросили в горах.
+111 r185#6
+ E: A patient was brutally murdered.\nThe body was dumped in the mountains.
+ R: пациента жестоко убили.\nтело сбросили в горах.
+112 r186#4
+ E: Whoa.
+ R: вот это да.
+113 r186#6
+ E: Whoa...
+ R: вот это да...
+114 r187#4
+ E: And the man they arrested for it\nwas named Shinpei Okubo.
+ R: и человека, которого за это арестовали,\nзвали шинпей окубо.

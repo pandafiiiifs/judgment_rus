@@ -1,0 +1,313 @@
+## speech_list_judge_main_c09
+1 r314#4
+ E: Shono murdered a patient, Waku-san, three years ago.\nHe and the Mole may have started working together then.
+ R: три года назад шоно убил пациента, ваку-сана.\nвозможно, тогда они с кротом начали работать вместе.
+2 r314#6
+ E: Three years ago, Shono murdered that patient.\nMaybe he got in contact with the Mole around then.
+ R: три года назад шоно убил того пациента.\nвозможно, он связался с кротом примерно тогда.
+3 r315#4
+ E: But that was probably an accident, right?\nHe didn't mean for Waku-san to die.
+ R: но это, вероятно, был несчастный случай, верно?\nон не хотел, чтобы ваку-сан умер.
+4 r315#6
+ E: But everything points to that death being an accident.\nHe didn't <font_kind=yakuza_italic>mean</font_kind> for Waku-san to die.
+ R: но все указывает на то, что эта смерть была случайной.\nон не хотел, чтобы ваку-сан умер.
+5 r316#4
+ E: In other words,\nhe wouldn't need the Mole.
+ R: другими словами,\nему не нужен был крот.
+6 r316#6
+ E: He wouldn't need the Mole for that.
+ R: для этого ему не нужен был \n крот.
+7 r317#4
+ E: Oh, right.\nMaybe it was a different time, then.
+ R: ах, точно.\nвозможно, это было в другое время.
+8 r317#6
+ E: Oh, right. Then... maybe the\ntiming was different.
+ R: ах, точно. тогда... возможно,\nвремя было другое.
+9 r318#4
+ E: Well? When was it?
+ R: ну? когда это было?
+10 r318#6
+ E: So when was it?
+ R: так когда это было?
+11 r319#4
+ E: Probably Hashiki's death six months ago.
+ R: вероятно, смерть хашики шесть месяцев назад.
+12 r319#6
+ E: Probably when the Mole murdered\nHashiki six months ago.
+ R: вероятно, когда крот убил\nхашики шесть месяцев назад.
+13 r320
+ E: And why do you say that?
+ R: и почему ты так говоришь?
+14 r321#4
+ E: Hashiki inching closer to the truth about AD-9\nwas a serious problem for Shono.
+ R: то, что хашики приближался к правде об ad-9,\nбыло серьезной проблемой для шоно.
+15 r321#6
+ E: Shono had to silence him. He couldn't let Hashiki\nget closer to the truth of AD-9.
+ R: шоно должен был заставить его замолчать. он не мог позволить хашики\nприблизиться к правде об ad-9.
+16 r322#4
+ E: But as we know,\nShono was in a taxi at the time of the beating.
+ R: но, как мы знаем,\nшоно был в такси во время избиения.
+17 r322#6
+ E: But as we know, Shono's alibi placed him in a taxi\nat the time of the beating.
+ R: но, как мы знаем, алиби шоно помещает его в такси\nво время избиения.
+18 r323#4
+ E: Meaning someone else must have been\nresponsible for Hashiki's death.
+ R: значит, кто-то другой должен был быть\nответственным за смерть хашики.
+19 r323#6
+ E: If we know that's true, someone else must have\nbeen responsible for Hashiki's death.
+ R: если мы знаем, что это правда, то кто-то другой\nдолжен быть ответственен за смерть хашики.
+20 r324#4
+ E: The man in the black raincoat.\nHe's the Mole?
+ R: человек в черном плаще.\nон и есть крот?
+21 r324#6
+ E: So that leaves the man in the black raincoat.\nHe's the Mole?
+ R: значит, остается человек в черном плаще.\nон и есть крот?
+22 r325
+ E: When those Kyorei guys started\ngetting their eyes gouged out.
+ R: когда этим парням из кёрей начали\nвыкалывать глаза.
+23 r326#4 [кальк]
+ E: That would make the most sense.
+ R: это было бы наиболее логично.
+24 r326#6
+ E: The timing checks out.
+ R: время совпадает.
+25 r327#4
+ E: Well that's pretty damn recent.
+ R: ну, это чертовски недавно.
+26 r327#6
+ E: Pretty damn recent.
+ R: чертовски недавно.
+27 r328
+ E: Hm. What about Hashiki's death, then?
+ R: хм. а как насчет смерти хашики?
+28 r329
+ E: Hm?
+ R: хм?
+29 r330
+ E: Shono has an alibi for the night\nHashiki was beat to death.
+ R: у шоно есть алиби на ту ночь,\nкогда хашики был забит до смерти.
+30 r331
+ E: If he didn't hire somebody to do it...
+ R: если он не нанимал кого-то для \n этого...
+31 r332#4
+ E: Maybe it really was\njust a random passerby.
+ R: может быть, это действительно был\nпросто случайный прохожий.
+32 r332#6
+ E: ...Maybe Hashiki's death really was\njust the fault of a random passerby?
+ R: ...может быть, смерть хашики действительно была\nвиной случайного прохожего?
+33 r333#4
+ E: No, that doesn't fit\nwith the rest of the story.
+ R: нет, это не вяжется\nс остальной историей.
+34 r333#6
+ E: No, that doesn't fit with the\nrest of the story.
+ R: нет, это не вяжется с\nостальной историей.
+35 r334#4
+ E: Hashiki inching closer to the truth about\nAD-9 was a serious problem for Shono.
+ R: то, что хашики приближался к правде о\nad-9, было серьезной проблемой для шоно.
+36 r334#6
+ E: Shono had to silence him. He couldn't let Hashiki\nget closer to the truth of AD-9.
+ R: шоно должен был заставить его замолчать. он не мог позволить хашики\nприблизиться к правде об ad-9.
+37 r335#4
+ E: So, Shono hired someone to off him.
+ R: итак, шоно нанял кого-то, чтобы убрать \n его.
+38 r335#6
+ E: So... to get Hashiki out of the picture...\nhe hired the Mole.
+ R: итак... чтобы убрать хашики с дороги...\nон нанял крота.
+39 r336#4
+ E: The man in the black raincoat.\nHe's the Mole?
+ R: человек в черном плаще.\nон и есть крот?
+40 r336#6
+ E: Then, the man in the black raincoat?\nHe's the Mole?
+ R: тогда, человек в черном плаще?\nон и есть крот?
+41 r337#4
+ E: That must've been his first job, huh?
+ R: должно быть, это была его первая \n работа, да?
+42 r337#6
+ E: Man, that must've been his\nfirst assignment.
+ R: блин, должно быть, это было его\nпервое задание.
+43 r338#4
+ E: Yeah. Only the best of the best assassins would have\nthe skill to do what they did to Hashiki.
+ R: ага. только лучшие из лучших убийц обладали бы\nнавыками, чтобы сделать то, что они сделали с хашики.
+44 r338#6
+ E: Yeah. Judging by how he was beaten,\nthe killer had real skills.
+ R: ага. судя по тому, как его избили,\nубийца был очень умелым.
+45 r339#4
+ E: Can't argue with that.
+ R: не могу с этим поспорить.
+46 r339#6
+ E: Seems right... Told you that myself.
+ R: кажется, верно... сам тебе это говорил.
+47 r340#4
+ E: Who knows how close Hashiki was to finding out about\nthe human experimentation before he died.
+ R: кто знает, насколько близко хашики был к тому, чтобы узнать о\nэкспериментах над людьми, прежде чем он умер.
+48 r340#6
+ E: Who knows how close Hashiki was to finding out\nabout the human experimentation before he died.
+ R: кто знает, насколько близко хашики был к тому, чтобы узнать\nоб экспериментах над людьми, прежде чем он умер.
+49 r341#4
+ E: Yeah and if he had, that would have been\nthe end of the line for Shono.
+ R: да, и если бы он узнал, это был бы\nконец для шоно.
+50 r341#6
+ E: Yes. It would have spelled\nthe end for Shono.
+ R: да. это означало бы\nконец для шоно.
+51 r342#4
+ E: Seems like a plausible motive to me.
+ R: мне кажется, это правдоподобный мотив.
+52 r342#6
+ E: Seems like a plausible motive\nto kill Hashiki.
+ R: кажется, это правдоподобный мотив\nдля убийства хашики.
+53 r343
+ E: Hm...
+ R: хм...
+54 r344#4
+ E: So what, everything just... makes sense?
+ R: так что, все просто... имеет смысл?
+55 r344#6
+ E: So what, everything just makes sense?
+ R: так что, все просто имеет смысл?
+56 r345#4
+ E: I dunno...
+ R: я не знаю...
+57 r345#6
+ E: Man, I dunno...
+ R: блин, я не знаю...
+58 r346
+ E: <color=ｍonologue>(Looks like Sugiura still isn't\ntotally on board.)</color>
+ R: <color=ｍonologue>(похоже, сугиура все еще не\nдо конца уверен.)</color>
+59 r347#4
+ E: If you have something to say,\nsay it.
+ R: если тебе есть что сказать,\nговори.
+60 r347#6
+ E: Got something to say? Go ahead.
+ R: есть что сказать? давай.
+61 r348#4 [кальк]
+ E: I mean... this is still\njust a theory, right?
+ R: я имею в виду... это все еще\nпросто теория, верно?
+62 r348#6
+ E: We came up with plenty of theories,\nbut they're still just theories.
+ R: мы придумали множество теорий,\nно они все еще просто теории.
+63 r349#4
+ E: It all sounds almost too convenient.
+ R: все это звучит слишком удобно.
+64 r349#6
+ E: If you ask me, all your guesses\nsound <font_kind=yakuza_italic>too</font_kind> convenient.
+ R: если меня спросить, все ваши догадки\nзвучат слишком удобно.
+65 r350#4
+ E: Hm...?
+ R: хм...?
+66 r350#6
+ E: Hm?
+ R: хм?
+67 r351
+ E: Whaddya mean?
+ R: что ты имеешь в виду?
+68 r352#4
+ E: If Shono killed Waku-san\nat the ADDC three years ago...
+ R: если шоно убил ваку-сана\nв addc три года назад...
+69 r352#6
+ E: If Shono killed Waku-san at the ADDC\nthree years ago...
+ R: если шоно убил ваку-сана в addc\nтри года назад...
+70 r353#4
+ E: Then Okubo, the primary suspect in the case,\nwould be totally in the clear.
+ R: тогда окубо, главный подозреваемый по делу,\nбыл бы полностью оправдан.
+71 r353#6
+ E: Well, Okubo would be totally in the clear.\nHe'd be cleared of all suspicion.
+ R: ну, окубо был бы полностью оправдан.\nего бы сняли со всех подозрений.
+72 r354#4
+ E: Yup. Already proved that in court, remember?
+ R: ага. уже доказали это в суде, \n помнишь?
+73 r354#6
+ E: Yup. Guy's innocent.\nAlready proved that in court, remember?
+ R: ага. парень невиновен.\nуже доказали это в суде, помнишь?
+74 r355#4
+ E: But Okubo, he...\nHe killed his girlfriend right after.
+ R: но окубо, он...\nон убил свою девушку сразу после этого.
+75 r355#6
+ E: But Okubo, he... He killed\nhis girlfriend right after.
+ R: но окубо, он... он убил\nсвою девушку сразу после этого.
+76 r356
+ E: He stabbed her over and over.\nEven set the place on fire.
+ R: он зарезал ее снова и снова.\nдаже поджег место.
+77 r357#4
+ E: Reeked of booze too,\neven though he was supposed to be dry.
+ R: от него разило выпивкой,\nхотя он должен был быть трезвым.
+78 r357#6
+ E: Reeked of booze too, even though\nhe was supposed to be dry.
+ R: от него разило выпивкой, хотя\nон должен был быть трезвым.
+79 r358#4
+ E: Defend him all you want,\nbut the guy's a murderer.
+ R: защищай его сколько хочешь,\nно этот парень убийца.
+80 r358#6
+ E: Defend him all you want...\nbut the guy's a murderer.
+ R: защищай его сколько хочешь...\nно этот парень убийца.
+81 r359#4
+ E: That's why the whole thing was such a big deal.\nEveryone realized the court made a mistake.
+ R: вот почему все это было таким важным делом.\nвсе поняли, что суд ошибся.
+82 r359#6
+ E: Isn't that why everyone freaked out?\nThey realized the court made a mistake.
+ R: разве не поэтому все так взбесились?\nони поняли, что суд ошибся.
+83 r360#4
+ E: It took the death of an innocent girl for them\nto realize that Okubo probably did it after all.
+ R: потребовалась смерть невинной девушки, чтобы они\nпоняли, что окубо, вероятно, все-таки сделал это.
+84 r360#6
+ E: After all that, Okubo probably\nwas the real murderer.
+ R: после всего этого, окубо, вероятно,\nбыл настоящим убийцей.
+85 r362#4
+ E: Yet here you are, claiming the court\ngot it right. Claiming Okubo's innocent.
+ R: и все же ты утверждаешь, что суд\nбыл прав. утверждаешь, что окубо невиновен.
+86 r362#6
+ E: Yet here you are, claiming the court got it right\nand Okubo's innocent.
+ R: и все же ты утверждаешь, что суд был прав\nи окубо невиновен.
+87 r363#4
+ E: But you just don't want to feel responsible\nfor Emi Terasawa's death. That's it, isn't it?
+ R: но ты просто не хочешь чувствовать себя ответственным\nза смерть эми терасавы. вот и все, не так ли?
+88 r363#6
+ E: But Emi Terasawa's still dead. And you just can't\nface the fact that it was your fault. Right?
+ R: но эми терасава все еще мертва. и ты просто не можешь\nсмириться с тем, что это была твоя вина. верно?
+89 r364#4
+ E: Enough, Sugiura! You're way outta line,\nand you don't know shit!
+ R: хватит, сугиура! ты переходишь все границы,\nи ты ни хрена не знаешь!
+90 r364#6
+ E: That's enough, Sugiura!\nLearn to shut the fuck up!
+ R: хватит, сугиура!\nнаучись держать язык за зубами!
+91 r365#4
+ E: ...Look, I know I get swept up in\nmy emotions pretty easily sometimes.
+ R: ...слушай, я знаю, что иногда\nподдаюсь эмоциям.
+92 r365#6
+ E: ...Look, I get it. I know it's easy for me\nto get swept up in my emotions.
+ R: ...слушай, я понимаю. я знаю, что мне легко\nподдаться эмоциям.
+93 r366#4
+ E: All the same,\nI'm trying to be fair here.
+ R: тем не менее,\nя пытаюсь быть справедливым.
+94 r366#6
+ E: That's why I'm trying\nto be fair here.
+ R: вот почему я пытаюсь\nбыть справедливым.
+95 r367#4
+ E: Are you?
+ R: правда?
+96 r367#6
+ E: Say what?
+ R: что?
+97 r368#4
+ E: So, if we wanna treat Yagami-san's\ntheory like it's the truth...
+ R: итак, если мы хотим рассматривать\nтеорию ягами-сана как правду...
+98 r368#6
+ E: If we wanna treat Yagami-san's theory\nlike it's the truth...
+ R: если мы хотим рассматривать теорию ягами-сана\nкак правду...
+99 r369#4
+ E: Then we'll have to figure out whether or not\nOkubo is innocent. If he actually killed Waku-san.
+ R: тогда нам нужно выяснить, виновен ли\nокубо или нет. действительно ли он убил ваку-сана.
+100 r369#6
+ E: ...Then we'll have to know if Okubo's really innocent.\nOr that he did kill Waku-san back at the ADDC.
+ R: ...тогда нам нужно знать, действительно ли окубо невиновен.\nили он убил ваку-сана в addc.
+101 r370#4
+ E: And how're you suggesting we do that?
+ R: и как ты предлагаешь нам это \n сделать?
+102 r370#6
+ E: Just like that?\nWhat're we s'posed to do?
+ R: вот так просто?\nчто мы должны делать?
+103 r371#4
+ E: It's simple.
+ R: это просто.
+104 r371#6
+ E: We talk to Okubo.
+ R: мы поговорим с окубо.

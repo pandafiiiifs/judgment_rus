@@ -1,0 +1,506 @@
+## speech_list_auth_gaya
+1 r0#4
+ E: Wait, you're inviting all your friends...\nAnd you're paying? You loaded or something?
+ R: погоди, ты приглашаешь всех своих друзей...\nи ты платишь? ты что, при деньгах?
+2 r1#4
+ E: They say your body actually gets weaker if you\ntrain everyday. Is that true? Weird, right?
+ R: говорят, что тело слабеет, если\nтренироваться каждый день. это правда? странно, да?
+3 r2#4
+ E: Where'd all that brand-name shit come from?\nYou come it some money? How'd you get it?
+ R: откуда у тебя все эти брендовые шмотки?\nнакопил деньжат? как ты их достал?
+4 r3#4
+ E: I heard you got a new car?\nHow'd you afford it? What happened?
+ R: я слышал, ты купил новую тачку?\nкак ты смог себе её позволить? что случилось?
+5 r4#4
+ E: You partied all night at that cabaret?\nYou got money to burn or something?
+ R: ты всю ночь тусил в том кабаре?\nу тебя что, денег куры не клюют?
+6 r5#4
+ E: I made a reservation for a haircut.\nYes, I asked for Matsushita-san.
+ R: я записался на стрижку.\nда, я просил мацусита-сан.
+7 r6#4
+ E: I'm in Kamurocho right now.\nYeah. Yeah, got it, I'll head over.
+ R: я сейчас в камурочо.\nда. да, понял, сейчас буду.
+8 r7#4
+ E: Huh? If the street's on that side,\nthat means... this way?
+ R: а? если улица с той стороны,\nзначит... в эту сторону?
+9 r8#4
+ E: Whoa, I kinda overspent this month,\ndidn't I? Credit cards are scary...
+ R: ух, что-то я в этом месяце потратился,\nда? страшная вещь эти кредитки...
+10 r9#4
+ E: Yeah, exactly. It stopped working after that.\nWhen can I get it replaced?
+ R: да, точно. она перестала работать после этого.\nкогда я смогу её заменить?
+## speech_list_btl_hact
+11 r0
+ E: Huh? Who the hell're you!?
+ R: а? ты ещё кто такой!?
+12 r1
+ E: Shhh. I'm just here to talk, Murase-san.
+ R: тихо. я просто хочу поговорить, мурасэ-сан.
+13 r2#4
+ E: Look, I risked my life to get in here. Just—
+ R: слушай, я жизнью рисковал, чтобы попасть \n сюда. просто...
+14 r2#6
+ E: Look, I risked my life\nto get in here. Just—
+ R: слушай, я жизнью рисковал,\nчтобы попасть сюда. просто...
+15 r3
+ E: I don't have to do shit!\nYou can't boss a yakuza around!
+ R: да пошёл ты!\nне указывай якудза!
+16 r4
+ E: You're not gettin' away!
+ R: тебе не уйти!
+17 r5#4
+ E: Sugiura: Let go, asshole!\nKaito: Bastard's got my leg!
+ R: сугиура: отпусти, урод!\nкайто: ублюдок вцепился мне в ногу!
+18 r5#6
+ E: Let go, asshole!
+ R: отпусти, урод!
+19 r6#6
+ E: Just stay down!
+ R: просто лежи!
+20 r7#4
+ E: Shit!
+ R: дерьмо!
+21 r7#6
+ E: Aw shit!
+ R: черт!
+22 r8#6
+ E: We'll be fine, Tak!
+ R: мы справимся, так!
+23 r9#4
+ E: There's more!
+ R: их ещё больше!
+24 r9#6
+ E: Yeah, but...!
+ R: да, но...!
+25 r10#4
+ E: Just go, Tak!\nWe'll be fine!
+ R: просто иди, так!\nмы справимся!
+26 r10#6
+ E: I told you, just go!
+ R: я же сказал, просто иди!
+27 r11#4
+ E: All right. You've got this!
+ R: ладно. удачи вам!
+28 r11#6
+ E: Got it.\nGood luck, guys!
+ R: понял.\nудачи, парни!
+29 r12
+ E: Here! This way!
+ R: сюда! сюда!
+30 r13#4
+ E: It's Yagami!
+ R: это ягами!
+31 r13#6
+ E: Yagami!
+ R: ягами!
+32 r14#4
+ E: Holy shit!
+ R: черт возьми!
+33 r14#6
+ E: That was close!
+ R: это было близко!
+34 r15#4
+ E: Don't shoot, dumbass!
+ R: не стреляй, придурок!
+35 r15#6
+ E: Whoa!\nD-Don't shoot!
+ R: ого!\nн-не стреляй!
+36 r16
+ E: You fuckin' coward!\nLet go of him!
+ R: трусливый ублюдок!\nотпусти его!
+37 r17
+ E: And why would I do that?
+ R: и с какой стати?
+38 r18
+ E: I'll kill ya!
+ R: я убью тебя!
+39 r19
+ E: What the!?
+ R: что за!?
+40 r20
+ E: Shit!
+ R: черт!
+41 r21
+ E: You dropped something!
+ R: ты что-то уронил!
+42 r22
+ E: What the... Yagami!?
+ R: что за... ягами!?
+43 r23
+ E: Hehehe...
+ R: хе-хе-хе...
+44 r24
+ E: Hah!
+ R: ха!
+45 r25
+ E: Buy me some time, boys.\nDo whatever it takes.
+ R: потяните время, парни.\nделайте что угодно.
+46 r26
+ E: Yes sir!
+ R: есть, сэр!
+47 r27
+ E: Yes sir!
+ R: есть, сэр!
+48 r28
+ E: Yes sir!
+ R: есть, сэр!
+49 r29
+ E: Yes sir!
+ R: есть, сэр!
+50 r30
+ E: Yes sir!
+ R: есть, сэр!
+51 r31
+ E: This guy's tougher than he looks...
+ R: этот парень крепче, чем кажется...
+52 r32
+ E: Keep him busy, boys.
+ R: займите его, парни.
+53 r33
+ E: This guy won't give up...
+ R: этот парень не сдается...
+54 r34
+ E: Get in there, boys.
+ R: давайте, парни.
+55 r35#4
+ E: Heh, I've been waiting for you.
+ R: хех, а я тебя заждался.
+56 r35#6
+ E: Heh, took you long enough.
+ R: хех, долго же ты.
+57 r36
+ E: Dammit! Gonna have to try something else...
+ R: черт! придется попробовать что-нибудь другое...
+58 r37
+ E: Let's do this, Yagami!
+ R: давай сделаем это, ягами!
+59 r38#4
+ E: Dammit, stupid gun...
+ R: черт, дурацкий пистолет...
+60 r38#6
+ E: Dammit, that's not working...
+ R: черт, это не работает...
+61 r39
+ E4: Finally. I was getting bored of waiting.
+ E6: Finally. I was gettin' bored.
+ R: наконец-то. а то я уже заскучал.
+62 r40
+ E: Hrgh!
+ R: аргх!
+63 r41
+ E: Sugiura!
+ R: сугиура!
+64 r42
+ E: Don't worry 'bout me!\nJust go find Kaito-san!
+ R: не беспокойся обо мне!\nпросто иди и найди кайто-сана!
+65 r43
+ E4: You think I'd let you do that?
+ E6: You think I'm gonna let you do that?
+ R: думаешь, я позволю тебе это сделать?
+66 r44
+ E: You never learn, huh?
+ R: ты ничему не учишься, да?
+67 r45
+ E: Hrgh... Heh, not bad.
+ R: аргх... хех, неплохо.
+68 r46#4
+ E: I'm done playing.\nTime to go in for the kill!
+ R: я наигрался.\nпора прикончить его!
+69 r46#6
+ E: Time to go in for the kill!
+ R: пора прикончить его!
+70 r47
+ E4: We've got to go, Matsugane-san!
+ E6: Let's get out of here, Matsugane-san!
+ R: нам нужно уходить, мацуганэ-сан!
+71 r48
+ E: Right! Leave Hamura to me!
+ R: точно! оставь хамуру мне!
+72 r49#4
+ E: Don't just stand there!\nHelp me, you fucks!
+ R: не стойте столбом!\nпомогите мне, ублюдки!
+73 r49#6
+ E: Don't just stand there!\nHelp me, you fucks!
+ R: не стой столбом! \n помогите мне, ублюдки!
+74 r50#4
+ E: Tak! Do whatever you can to\nkeep them away from us!
+ R: так! сделайте всё возможное, чтобы \n не подпустить их к нам!
+75 r50#6
+ E: Tak! Keep them away from us!
+ R: так! не подпускайте их к нам!
+76 r51
+ E: Got it!
+ R: понял!
+77 r52
+ E: Sorry 'bout this, Boss!
+ R: извини, босс!
+78 r53
+ E: Guh!
+ R: гха!
+79 r54
+ E: Heh, appreciate it!
+ R: хех, ценю!
+80 r55
+ E: Matsugane-san!
+ R: мацуганэ-сан!
+81 r56
+ E: Hrgh!
+ R: хр-р-р!
+82 r57
+ E: Dammit...
+ R: черт...
+83 r58
+ E: Yagami!
+ R: ягами!
+84 r59#4
+ E: I'm gonna tear you apart!
+ R: я порву тебя на части!
+85 r59#6
+ E: I'm gonna tear you limb from limb!
+ R: я оторву тебе все конечности!
+86 r60
+ E: I'll handle this, stay back.
+ R: я разберусь, отойди.
+87 r65
+ E: Heh...
+ R: хех...
+88 r66
+ E: Not so fast!
+ R: не так быстро!
+89 r69
+ E: What is it this time?
+ R: что на этот раз?
+90 r70
+ E: ...Sugiura?
+ R: ...сугиура?
+91 r71
+ E: This isn't funny, man!\nWhere are you?
+ R: это не смешно, чувак! \n где ты?
+92 r72
+ E: ...Dammit!
+ R: ...черт!
+93 r73#4
+ E: You've got this!
+ R: ты справишься!
+94 r73#6
+ E: Get him!
+ R: взять его!
+95 r75
+ E: Mafuyu!
+ R: мафую!
+96 r77
+ E: Not happening!
+ R: не бывать этому!
+97 r78
+ E: Thank you, Yagami-kun!
+ R: спасибо, ягами-кун!
+98 r79
+ E: Keep going!
+ R: продолжай!
+99 r80#4
+ E: Hell yeah!
+ R: черт возьми, да!
+100 r80#6
+ E: Will do!
+ R: будет сделано!
+101 r81
+ E: What, no love for me, Mafuyu-chan?
+ R: что, никакой любви для меня, мафую-тян?
+102 r82#4
+ E: Hang in there too, Kaito-san!
+ R: держись там, кайто-сан!
+103 r82#6
+ E: You hang in there too, Kaito-san!
+ R: ты тоже держись, кайто-сан!
+104 r83#4
+ E: Now we're talking!
+ R: вот это уже разговор!
+105 r83#6
+ E: That's what I'm talkin' about!
+ R: вот это по-нашему!
+106 r84#4
+ E: Alright! Mafuyu-chan's watching...\nSo let's not screw this up!
+ R: отлично! мафую-тян смотрит... \n так что не облажаемся!
+107 r84#6
+ E: Mafuyu-chan's watchin' us...\nNo backing down!
+ R: мафую-тян смотрит на нас... \n не отступать!
+108 r85
+ E: Right!
+ R: верно!
+109 r87
+ E: Mafuyu!
+ R: мафую!
+110 r89
+ E: Yagami-kun!
+ R: ягами-кун!
+111 r90
+ E: Mafuyu...
+ R: мафую...
+112 r92
+ E: This way!
+ R: сюда!
+113 r93#4
+ E: Dammit...
+ R: черт...
+114 r93#6
+ E: Piece of shit...
+ R: кусок дерьма...
+115 r94
+ E: Dammit, these guys\nwon't stop comin' on us!
+ R: черт, эти парни \n не перестают на нас переть!
+116 r95#4
+ E: Uh... I meant at us!
+ R: эм... я имел в виду нападать \n на нас!
+117 r95#6
+ E: Uh... Wait, I meant for us!
+ R: эм... погоди, я имел в виду \n для нас!
+118 r96#4
+ E: Dude, that's gross.
+ R: чувак, это мерзко.
+119 r96#6
+ E: Was that really necessary?
+ R: это действительно было необходимо?
+120 r97
+ E: Aniki...
+ R: аники...
+121 r98
+ E: C'mon, that ain't what I meant!
+ R: блин, я не это имел в \n виду!
+122 r99
+ E: Keep your head in the game,\nKaito-san. Now let's go!
+ R: соберись, \n кайто-сан. а теперь пошли!
+123 r100
+ E: Kuroiwa!
+ R: куроива!
+124 r102
+ E: Wait!
+ R: подожди!
+125 r105
+ E: You okay?
+ R: ты в порядке?
+126 r106
+ E: Yeah, somehow.
+ R: да, вроде того.
+127 r107#4
+ E: Hey, you okay man?
+ R: эй, ты в порядке, чувак?
+128 r107#6
+ E: Yagami-san!\nAre you okay?
+ R: ягами-сан! \n вы в порядке?
+129 r108
+ E: We're gonna need another way in...
+ R: нам понадобится другой путь...
+130 r109
+ E: What about the underground parking lot? \nThe same way we got in before.
+ R: как насчет подземной парковки? \n тем же путем, которым мы попали сюда раньше.
+131 r110#4
+ E: Good idea, Yagami-san! That'll get us into the hospital.\nWe can get to the research wing from there.
+ R: хорошая идея, ягами-сан! так мы попадем в больницу. \n оттуда мы сможем добраться до исследовательского крыла.
+132 r110#6
+ E: Good idea, Yagami-san!\nWe can get to the research wing from the hospital, right?
+ R: хорошая идея, ягами-сан! \n мы сможем добраться до исследовательского крыла из больницы, верно?
+133 r111
+ E: Especially now that we have the keycard.
+ R: тем более, что теперь у нас \n есть ключ-карта.
+134 r112#4
+ E: That might work.
+ R: это может сработать.
+135 r112#6
+ E: Good idea.
+ R: хорошая идея.
+136 r113
+ E: Then we've gotta try.\nWe can't let Kuroiwa get away with this!
+ R: тогда мы должны попробовать. \n мы не можем позволить куроиве уйти безнаказанным!
+137 r114
+ E: Damn right.
+ R: черт возьми, верно.
+138 r115
+ E: Crap...
+ R: черт...
+139 r116
+ E: Careful, now!
+ R: осторожнее!
+140 r117
+ E: Huh? The hell're you doing!?
+ R: а? какого хрена ты творишь!?
+141 r118
+ E: What do you want!?
+ R: что тебе нужно!?
+142 r119
+ E: Who're you!?
+ R: кто ты такой!?
+143 r120
+ E: You bastard!
+ R: ты ублюдок!
+144 r126
+ E: Help me! Someone help me!
+ R: помогите мне! кто-нибудь, помогите!
+145 r129
+ E: ...Damn it!
+ R: ...черт возьми!
+146 r130#4
+ E: This is Shono.
+ R: это сёно.
+147 r130#6
+ E: Hello? This is Shono.
+ R: алло? это сёно.
+148 r131#4
+ E: 30 seconds!?\nJust get over here!
+ R: 30 секунд!? \n просто приезжайте сюда!
+149 r131#6
+ E: Thirty seconds!?\nFine, but please hurry!
+ R: тридцать секунд!? \n ладно, но пожалуйста, поторопитесь!
+150 r132
+ E: There you are!
+ R: вот ты где!
+151 r133
+ E: Two minutes!?\n...Please come faster!
+ R: две минуты!? \n ...пожалуйста, приезжайте быстрее!
+152 r134
+ E: I won't go easy on you...
+ R: я не буду с тобой церемониться...
+153 r135
+ E: You need two whole minutes!?
+ R: тебе нужно целых две минуты!?
+154 r136#4
+ E: Three minutes!?\nI can't wait for three minutes!
+ R: три минуты!? \n я не могу ждать три минуты!
+155 r136#6
+ E: Three minutes!? Please get here quicker than that!
+ R: три минуты!? пожалуйста, приезжайте быстрее!
+156 r137#4
+ E: Now you're fucked!
+ R: ну всё, тебе пиздец!
+157 r137#6
+ E: This time you're dead!
+ R: на этот раз ты труп!
+158 r138
+ E: Four minutes!? That's too slow!
+ R: четыре минуты!? слишком медленно!
+159 r139
+ E: It won't take you five minutes!
+ R: пять минут тебе не понадобится!
+160 r140
+ E: I'll have support in 30 seconds!
+ R: поддержка будет через 30 секунд!
+161 r141
+ E: I'll have support in one minute!
+ R: поддержка будет через минуту!
+162 r142
+ E: I-I'm in front of Dayroom!
+ R: я-я перед комнатой отдыха!
+163 r143
+ E: I'm at the admissions building!
+ R: я у здания приёмной!
+164 r144
+ E: Why isn't it going through!\nDamn it!
+ R: почему не проходит!\nчёрт!
+165 r145
+ E: What are my supports doing...!
+ R: что делает моя поддержка...!
+166 r146
+ E: Yagami-san!\nBetter luck next time!
+ R: ягами-сан!\nв следующий раз повезёт больше!
+167 r147
+ E: Great job! Keep it up!
+ R: отличная работа! так держать!

@@ -1,0 +1,148 @@
+## speech_list_judge_main_c05
+1 r832#6 [калька; калька]
+ -1 How so? It would be common sense\nto suppose Waku-san is in his own bed. | как так? здравый смысл подсказывает,\nчто в кровати лежит сам ваку-сан.
+ E: In our training as nurses, we always enter a room\nwhen checking in on a patient.
+ O: согласно нашему обучению, медсестры всегда входят в палату\nпри осмотре пациента.
+ N: нас, медсестёр, учат всегда заходить\nв палату при осмотре пациента.
+ W: «in our training as nurses» → не «согласно нашему обучению»
+ +1 And in the course of a day,\nhow often does a nurse visit each patient? | а как часто за день\nмедсестра навещает каждого пациента?
+2 r839#6 [калька; калька]
+ -1 In Waku-san's case, it's impossible to tell\njust by looking in from the hallway. | в случае с ваку-саном невозможно что-либо сказать,\nпросто заглянув из коридора.
+ E: In one instance, we believed we saw him\nunder the covers in his room...
+ O: однажды мы подумали, что увидели его\nпод одеялом в его комнате...
+ N: однажды нам показалось, что он\nлежит под одеялом в палате...
+ W: «room» → «палата»; «мы подумали, что увидели» — калька
+ +1 ...Only to find him eating\nin the day room a second later. | ...а через секунду увидели, что он\nзавтракает в комнате отдыха.
+3 r840#6 [единообразие; единообразие]
+ -1 In one instance, we believed we saw him\nunder the covers in his room... | однажды нам показалось, что он\nлежит под одеялом в палате...
+ E: ...Only to find him eating\nin the day room a second later.
+ O: ...но через секунду обнаружили его за едой\nв общей комнате.
+ N: ...а через секунду увидели, что он\nзавтракает в комнате отдыха.
+ W: «общая комната» → «комната отдыха», как в сцене
+ +1 After we entered the room ourselves to check,\nwe realized it had just been a bunched-up pillow. | а когда мы сами зашли в палату, чтобы проверить,\nто поняли, что это была просто скомканная подушка.
+4 r841#6 [калька; калька]
+ -1 ...Only to find him eating\nin the day room a second later. | ...а через секунду увидели, что он\nзавтракает в комнате отдыха.
+ E: After we entered the room ourselves to check,\nwe realized it had just been a bunched-up pillow.
+ O: после того, как мы сами вошли в комнату, чтобы проверить,\nмы поняли, что это была просто скомканная подушка.
+ N: а когда мы сами зашли в палату, чтобы проверить,\nто поняли, что это была просто скомканная подушка.
+ W: «room» → «палата»
+ +1 Our witness makes an important point. | наш свидетель делает важное замечание.
+5 r844#4 [калька; калька]
+ -1 The prosecution asserts that\nShono-san's testimony is clear. | обвинение утверждает, что\nпоказания шоно-сана ясны.
+ E: That the victim was taken out of his room\nat some point between 7:50 and 8:30 in the morning.
+ O: что жертва была вынесена из своей комнаты\nгде-то между 7:50 и 8:30 утра.
+ N: что жертву вывезли из палаты\nгде-то между 7:50 и 8:30 утра.
+ W: «was taken out of his room» → не «была вынесена из своей комнаты»
+ +1 They claim that because of this time frame, the defendant must\nhave smuggled Waku-san's body out in his laundry bin. | они утверждают, что при таких временных рамках тело ваку-сана\nмог вынести только подсудимый — в своей корзине для белья.
+6 r845#4 [калька; калька]
+ -1 That the victim was taken out of his room\nat some point between 7:50 and 8:30 in the morning. | что жертву вывезли из палаты\nгде-то между 7:50 и 8:30 утра.
+ E: They claim that because of this time frame, the defendant must\nhave smuggled Waku-san's body out in his laundry bin.
+ O: они утверждают, что из-за этих временных рамок подсудимый должен был\nвынести тело ваку-сана в своей корзине для белья.
+ N: они утверждают, что при таких временных рамках тело ваку-сана\nмог вынести только подсудимый — в своей корзине для белья.
+ W: «because of this time frame, the defendant must have» → не «из-за этих временных рамок подсудимый должен был»
+ +1 <color=ｍonologue>(That's why Okubo-kun was assumed to be\nthe only person who could have killed Waku-san.)</color> | <color=ｍonologue>(вот почему предполагалось, что окубо-кун был\nединственным человеком, который мог убить ваку-сана.)</color>
+7 r865#4 [смысл; смысл]
+ -1 Isn't that right? | не так ли?
+ E: Objection!\nThe defense is leading the witness.
+ O: возражение!\nзащита наводит свидетеля.
+ N: возражение!\nзащита задаёт свидетелю наводящие вопросы.
+ W: «leading the witness» — наводящие вопросы, а не «наводит свидетеля»
+ +1 Sustained.\nPlease rephrase the question. | поддерживаю.\nперефразируйте вопрос.
+8 r865#6 [смысл; смысл]
+ -1 Isn't that right? | не так ли?
+ E: Objection!\nCouncil is leading the witness.
+ O: возражение!\nзащита наставляет свидетеля.
+ N: возражение!\nзащита задаёт свидетелю наводящие вопросы.
+ W: то же; «наставляет» — ошибка
+ +1 Sustained.\nPlease rephrase the question. | поддерживаю.\nперефразируйте вопрос.
+9 r866#4 [калька; калька]
+ -1 Objection!\nThe defense is leading the witness. | возражение!\nзащита задаёт свидетелю наводящие вопросы.
+ E: Sustained.\nPlease rephrase the question.
+ O: принято.\nперефразируйте вопрос.
+ N: поддерживаю.\nперефразируйте вопрос.
+ W: «sustained» → не «принято»
+ +1 Shono-san. Can you say without a doubt that Waku-san\nwas in that bed when you checked on him? | шоно-сан. можете ли вы с уверенностью сказать, что ваку-сан\nбыл в той кровати, когда вы его проверяли?
+10 r866#6 [калька; калька]
+ -1 Objection!\nCouncil is leading the witness. | возражение!\nзащита задаёт свидетелю наводящие вопросы.
+ E: Sustained.\nPlease rephrase the question.
+ O: принято.\nперефразируйте вопрос.
+ N: поддерживаю.\nперефразируйте вопрос.
+ W: «sustained» → не «принято»
+ +1 Can you say beyond a reasonable doubt\nthat Waku-san was in that bed? | можете ли вы сказать вне всяких разумных сомнений,\nчто ваку-сан был в той кровати?
+11 r867#4 [калька; калька]
+ -1 Sustained.\nPlease rephrase the question. | поддерживаю.\nперефразируйте вопрос.
+ E: Shono-san. Can you say without a doubt that Waku-san\nwas in that bed when you checked on him?
+ O: шоно-сан. можете ли вы без сомнения сказать, что ваку-сан\nбыл в той кровати, когда вы его проверяли?
+ N: шоно-сан. можете ли вы с уверенностью сказать, что ваку-сан\nбыл в той кровати, когда вы его проверяли?
+ W: «without a doubt» → не «без сомнения сказать»
+ +1 I... don't think I can, no. | я... не думаю, что могу.
+12 r877#4 [калька; калька]
+ -1 However, the defense has proven without a doubt that Shono-san's\ntestimony is unreliable, establishing reasonable doubt for my client. | однако защита без сомнения доказала, что показания шоно-сана\nненадёжны, что создаёт разумные сомнения в виновности моего клиента.
+ E: I would suggest, then...
+ O: я бы предложил тогда...
+ N: поэтому я предлагаю...
+ W: «I would suggest, then» → не «я бы предложил тогда»
+ +1 That you withdraw the charges\nagainst my client. | снять обвинения\nс моего клиента.
+13 r885#4 [калька; калька]
+ -1 Dr. Shono is a bright\nand diligent researcher. | доктор шоно — блестящий\nи усердный исследователь.
+ E: After watching his own grandmother develop dementia,\nhe vowed to create a drug that could cure the disease.
+ O: после того, как он наблюдал, как у его бабушки развивается деменция,\nон поклялся создать лекарство, которое могло бы вылечить эту болезнь.
+ N: увидев, как деменция разрушает его собственную бабушку,\nон поклялся создать лекарство от этой болезни.
+ W: «after watching... develop» → не «после того, как он наблюдал, как... развивается»
+ +1 After paying his own way through medical school,\nhe went on to become the head researcher at the ADDC. | оплатив своё обучение в медицинском институте,\nон стал ведущим исследователем в addc.
+14 r885#6 [калька; калька]
+ -1 The witness, Dr. Shono,\nis a devoted researcher. | свидетель, доктор шоно,\n— преданный своему делу исследователь.
+ E: After watching his own grandmother develop dementia,\nhe vowed to create a cure.
+ O: после того, как он наблюдал, как у его бабушки развивается деменция,\nон поклялся найти лекарство.
+ N: увидев, как деменция разрушает его собственную бабушку,\nон поклялся найти лекарство.
+ W: то же, вариант #6
+ +1 He paid his own way through medical school\nand went on to become the ADDC's head researcher. | он сам оплатил своё обучение в медицинском институте\nи стал ведущим исследователем addc.
+15 r888#4 [калька; калька]
+ -1 Day after day, Dr. Shono visits his sick\npatients out of the kindness of his heart. | день за днём доктор шоно навещает своих больных\nпациентов из доброты душевной.
+ E: Leading to his valiant testimony here today.
+ O: что привело к его доблестным показаниям \n здесь сегодня.
+ N: вот почему он и дал сегодня\nсвои мужественные показания.
+ W: «leading to his valiant testimony» → не «что привело к его доблестным показаниям»
+ +1 If you want to know whether I trust this man,\nthen my answer is a resounding yes! | если вы хотите знать, доверяю ли я этому человеку,\nто мой ответ — однозначное да!
+16 r888#6 [калька; калька]
+ -1 Day after day, Dr. Shono visits his patients\nout of the kindness of his heart. | день за днём доктор шоно навещает своих пациентов\nиз доброты душевной.
+ E: Leading to the testimony we heard today.
+ O: что привело к показаниям, которые мы \n услышали сегодня.
+ N: вот почему мы и услышали\nсегодня его показания.
+ W: то же, вариант #6
+ +1 If you want to know whether I trust this man,\nthen my answer is a resounding yes. | если вы хотите знать, доверяю ли я этому человеку,\nто мой ответ — однозначное да.
+17 r891#4 [калька; калька]
+ -1 In other words, because he's such a great researcher, his testimony\nis infallible? His own admission that he's not sure is somehow overlooked? | другими словами, поскольку он такой замечательный исследователь, его показания\nнепогрешимы? его собственное признание в том, что он не уверен, каким-то образом игнорируется?
+ E: Is that the sum of it?
+ O: в этом всё дело?
+ N: я правильно понимаю?
+ W: «is that the sum of it?» → не «в этом всё дело?»
+ +1 Because from here, it sounds like you're putting\nyour faith in Shono-san's title, not his testimony today. | потому что со стороны кажется, что вы верите\nдолжности шоно-сана, а не его сегодняшним показаниям.
+18 r891#6 [калька; калька]
+ -1 So what you're saying is that no matter his claims,\nthe prosecution believes him with blind faith. | то есть вы хотите сказать, что, несмотря на его заявления,\nобвинение слепо верит ему.
+ E: Does that sum it up?
+ O: это всё?
+ N: я правильно вас понял?
+ W: «does that sum it up?» → не «это всё?»
+ +1 If you ask me, it sounds like you're putting your faith\nin Shono-san's title, not his testimony. | по-моему, вы верите должности\nшоно-сана, а не его показаниям.
+19 r893#6 [калька; калька]
+ -1 Does that sum it up? | я правильно вас понял?
+ E: If you ask me, it sounds like you're putting your faith\nin Shono-san's title, not his testimony.
+ O: если вы спросите меня, то мне кажется, что вы верите\nдолжности шоно-сана, а не его показаниям.
+ N: по-моему, вы верите должности\nшоно-сана, а не его показаниям.
+ W: «if you ask me» → не «если вы спросите меня, то мне кажется»
+ +1 The prosecution would not be swayed\nby something so petty. | обвинение не поддастся\nтаким мелким уловкам.
+20 r895#4 [калька; калька]
+ -1 The prosecution is not as easily\nswayed as you think! | обвинение не так легко\nсбить с толку, как вы думаете!
+ E: And you want to talk reputation,\nwhat of your client's history of domestic abuse?
+ O: и вы говорите о репутации,\nа как насчёт истории домашнего насилия вашего клиента?
+ N: и раз уж вы заговорили о репутации,\nкак насчёт истории домашнего насилия вашего клиента?
+ W: «and you want to talk reputation» → не «и вы говорите о репутации»
+ +1 <color=ｍonologue>(Uh oh. He's gonna bring up Okubo's record...)</color> | <color=ｍonologue>(о нет. сейчас он вспомнит\nсудимость окубо...)</color>
+21 r896#4 [смысл; смысл]
+ -1 And you want to talk reputation,\nwhat of your client's history of domestic abuse? | и раз уж вы заговорили о репутации,\nкак насчёт истории домашнего насилия вашего клиента?
+ E: <color=ｍonologue>(Uh oh. He's gonna bring up Okubo's record...)</color>
+ O: <color=ｍonologue>(о нет. он собирается поднять дело \n окубо...)</color>
+ N: <color=ｍonologue>(о нет. сейчас он вспомнит\nсудимость окубо...)</color>
+ W: «bring up Okubo's record» — судимость, а не «поднять дело»
+ +1 Six years ago, the defendant broke his girlfriend's finger.\nThe poor girl is still suffering from the effects. | шесть лет назад подсудимый сломал палец своей девушке.\nбедная девушка до сих пор страдает от последствий.

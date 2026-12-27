@@ -1,0 +1,301 @@
+## speech_list_judge_main_c07
+1 r370#4
+ E: Hmmm, that's hundreds of hits too many.\nCan't do a lot with results like that.
+ R: хмм, это на сотни результатов больше, чем нужно.\nс такими результатами ничего не сделаешь.
+2 r370#6
+ E: Hmmm, not much help there. Over 999 hits.\nResults like that won't tell you anything.
+ R: хмм, не очень-то помогло. более 999 совпадений.\nс такими результатами ничего не узнаешь.
+3 r371#4
+ E: So much for limited.
+ R: вот тебе и лимитированные.
+4 r371#6
+ E: So much for "limited."
+ R: вот тебе и "лимитированные".
+5 r372#4
+ E: Let's try adding another word\nto narrow it down, Yagami-shi.
+ R: давай попробуем добавить ещё одно слово,\nчтобы сузить поиск, ягами-ши.
+6 r372#6
+ E: Yagami-shi? Give me another word,\nso we can narrow this down.
+ R: ягами-ши? давай ещё одно слово,\nчтобы сузить поиск.
+7 r373
+ E: (Something that Saori-san would die for...\nWhat words would get me closer?)
+ R: (что-то, ради чего саори-сан готова умереть...\nкакие слова помогут мне приблизиться?)
+8 r374#4
+ E: Nope, barely made a dent.\nGuess the whole country's dying for matcha.
+ R: нет, почти ничего не изменилось.\nпохоже, вся страна сходит с ума по матче.
+9 r374#6
+ E: No good there. Barely made a dent.\nGuess the whole country's dying for matcha.
+ R: ничего хорошего. почти ничего не изменилось.\nпохоже, вся страна сходит с ума по матче.
+10 r375#4
+ E: It's the only damn flavor anyone makes!
+ R: это единственный чёртов вкус, который кто-либо \n делает!
+11 r375#6
+ E: For crying out loud, it's the only goddamn flavor\nanyone makes these days!
+ R: господи, это единственный чёртов вкус,\nкоторый кто-либо делает в эти дни!
+12 r376#4
+ E: Well, looks like that's out of the question.\nLet's uh, try something else.
+ R: ну, похоже, это не подходит.\nдавай, э-э, попробуем что-нибудь другое.
+13 r376#6
+ E: Well, looks like matcha's out of the question.\nLet's try something else.
+ R: ну, похоже, матча не подходит.\nдавай попробуем что-нибудь другое.
+14 r377#4
+ E: Hmmm. That sorta worked, but not well enough.\nYour girl especially into red beans?
+ R: хмм. это вроде как сработало, но недостаточно хорошо.\nтвоя девушка особенно любит красную фасоль?
+15 r377#6
+ E: Hmmm. That sorta worked, but not well enough.\nYour target especially into red beans?
+ R: хмм. это вроде как сработало, но недостаточно хорошо.\nтвоя цель особенно любит красную фасоль?
+16 r378#4
+ E: Nah, she's not too picky.
+ R: не, она не слишком привередлива.
+17 r378#6
+ E: Nah, not especially.
+ R: нет, не особо.
+18 r379#4
+ E: How about we try something else then?
+ R: как насчёт того, чтобы попробовать что-нибудь \n ещё?
+19 r379#6
+ E: Mm, well... How about we try\nsomething else, then?
+ R: хм, ну... как насчёт того, чтобы попробовать\nчто-нибудь ещё?
+20 r380#4
+ E: Incredible!\nYou narrowed it down to one result!
+ R: невероятно!\nты сузил поиск до одного результата!
+21 r380#6
+ E: Whoa, awesome!\nYou narrowed it down to one result!
+ R: ух ты, потрясающе!\nты сузил поиск до одного результата!
+22 r381#4
+ E: Really!? Nice!
+ R: серьёзно!? отлично!
+23 r381#6
+ E: Seriously? Great!
+ R: серьёзно? здорово!
+24 r382
+ E: (Wait, this is Hoshino's account!\nThis is what he posts about?)
+ R: (подожди, это аккаунт хошино!\nвот о чём он пишет?)
+25 r383
+ E: ...Yagami-shi?
+ R: ...ягами-ши?
+26 r384
+ E: Oh, uh... This one isn't gonna work.\nLet's try a different word.
+ R: о, э-э... этот вариант не подойдёт.\nдавай попробуем другое слово.
+27 r385#4
+ E: Hey, that one brought it down a lot!
+ R: эй, это сильно сократило количество результатов!
+28 r385#6
+ E: Nice job!\nThat one brought it down a lot!
+ R: отличная работа!\nэто сильно сократило количество результатов!
+29 r386#4
+ E: Hmmm, smart, smart. I'd never have thought\nto go by the shop and not the snack.
+ R: хмм, умно, умно. я бы никогда не додумался\nискать по магазину, а не по сладости.
+30 r386#6
+ E: I see, smart, smart... I'd never have thought to\ngo by the shop and not the snack.
+ R: понятно, умно, умно... я бы никогда не додумался\nискать по магазину, а не по сладости.
+31 r387#4
+ E: I mean, she can't have had a dessert\nfrom a store that just opened.
+ R: в смысле, она не могла попробовать десерт\nиз магазина, который только что открылся.
+32 r387#6
+ E: Yeah. I figure if the shop only just opened,\nshe probably hasn't tried any of their stuff.
+ R: да. я подумал, что если магазин только что открылся,\nона, вероятно, ещё ничего там не пробовала.
+33 r388#4
+ E: Heh, that's my Yagami-shi.\nShould be easy to keep going from here.
+ R: хех, это мой ягами-ши.\nдальше должно быть легко.
+34 r388#6
+ E: That's my Yagami-shi. Should be easy\nto keep going from here.
+ R: это мой ягами-ши. дальше должно быть\nлегко.
+35 r389#4
+ E: Yeah. Let's toss "Kamurocho" into the mix.
+ R: ага. давай добавим "камурочо" в смесь.
+36 r389#6
+ E: Yup. Let's toss "Kamurocho"\ninto the mix.
+ R: ага. давай добавим "камурочо"\nв смесь.
+37 r390#4
+ E: That did it!
+ R: вот оно!
+38 r390#6
+ E: Nice! That did it!
+ R: отлично! вот оно!
+39 r391#4
+ E: What do we have here? "Famous Kyoto sweet shop\nTakemitsu's Kamurocho branch now open on Shichifuku Street."
+ R: что тут у нас? "знаменитая кондитерская из киото\n"такэмицу" открыла филиал в камурочо на улице ситифуку".
+40 r391#6
+ E: Let's see... "Famous Kyoto sweet shop Takemitsu's\nKamurocho branch now open on Shichifuku Street."
+ R: посмотрим... "знаменитая кондитерская из киото "такэмицу"\nоткрыла филиал в камурочо на улице ситифуку".
+41 r392
+ E: Perfect!\nI'll head over there now.
+ R: идеально!\nя сейчас же туда отправлюсь.
+42 r393#4
+ E: You know those are limited quantity, right?\nI dunno if you can still get them this time of day...
+ R: ты же знаешь, что их количество ограничено, да?\nне знаю, сможешь ли ты ещё их достать в это время суток...
+43 r393#6
+ E: Hold on, Yagami-shi, aren't those limited stock?\nAre there even any left?
+ R: погоди, ягами-ши, разве их количество не ограничено?\nостались ли они вообще?
+44 r394#4
+ E: Guess I should get moving, then.
+ R: тогда, пожалуй, мне стоит поторопиться.
+45 r394#6
+ E: Guess I'd better go find out, right?
+ R: тогда, пожалуй, мне лучше пойти и \n узнать, верно?
+46 r395#4
+ E: Heh. I don't know who you're going through all this trouble for...\nbut she's a lucky girl. Good luck, Yagami-shi.
+ R: хех. я не знаю, ради кого ты идёшь на все эти трудности...\nно ей повезло. удачи, ягами-ши.
+47 r395#6
+ E: If this is for your sweetheart or some other\nplan you're cooking, I hope she loves it!
+ R: если это для твоей возлюбленной или для какого-то другого\nтвоего плана, надеюсь, ей понравится!
+48 r396#4
+ E: Gotta run, Tsukumo.\nThanks again!
+ R: мне пора, цукумо.\nещё раз спасибо!
+49 r396#6
+ E: Gotta run now.\nThank you!
+ R: мне пора бежать.\nспасибо!
+50 r397#4
+ E: I'll be rooting for you!
+ R: я буду болеть за тебя!
+51 r397#6
+ E: I'll be rooting for you! Bye!
+ R: я буду болеть за тебя! пока!
+52 r398
+ E: Look, pal.
+ R: слушай, приятель.
+53 r399#4
+ E: I don't care how long you've been runnin' in Kyoto.\nIf you wanna open a shop in this town, you gotta follow the rules.
+ R: мне плевать, сколько ты в киото крутишься.\nхочешь открыть лавку в этом городе — следуй правилам.
+54 r399#6
+ E: I don't care how long you've been runnin' in Kyoto.\nIf you wanna open shop here, you follow our rules.
+ R: мне плевать, сколько ты в киото крутишься.\nхочешь открыть лавку — следуй нашим правилам.
+55 r400#4
+ E: I told you,\nI already submitted all my documents!
+ R: я же сказал,\nя уже подал все документы!
+56 r400#6
+ E: I-I told you, I already submitted\nall my documents!
+ R: я же говорил, я уже подал\nвсе документы!
+57 r401#4
+ E: We don't give a shit about your documents!\nThis is about knowin' your place.
+ R: нам плевать на твои документы!\nзнай свое место.
+58 r401#6
+ E: And I said, we don't give a shit about <font_kind=yakuza_italic>documents</font_kind>!\nThis is about knowin' your place.
+ R: я сказал, нам плевать на документы!\nзнай свое место.
+59 r402#4
+ E: You don't mean... protection money?
+ R: вы что, намекаете на...\nкрышу?
+60 r402#6
+ E: You don't mean...\nthis is about protection money?
+ R: вы что, намекаете...\nна крышу?
+61 r403
+ E: Protection? I don't know what you're talkin' about.\nWe just wanna make sure you're following the rules.
+ R: крышу? не знаю, о чем ты говоришь.\nмы просто хотим убедиться, что ты соблюдаешь правила.
+62 r404#4
+ E: 'Scuse me.\nMind if I squeeze past you fellas?
+ R: прошу прощения.\nможно пройти?
+63 r404#6
+ E: Uh... 'Scuse me.\nMind if I squeeze past you fellas?
+ R: э... простите.\nможно пройти?
+64 r405#4
+ E: And who the hell're you, huh?
+ R: а ты кто такой, а?
+65 r405#6
+ E: Huh!? And who the hell're you?
+ R: а!? а ты кто такой?
+66 r406#4
+ E: Sorry buddy, but you're gonna have to come back later.\nWe're in the middle of somethin'.
+ R: извини, приятель, но тебе придется вернуться позже.\nмы тут заняты.
+67 r406#6
+ E: Sorry buddy, but you're gonna have to come back later.\nWe're in the middle of somethin'.
+ R: извини, приятель, но тебе придется вернуться позже.\nмы тут кое-чем заняты.
+68 r407
+ E: I'm looking for one of\nyour special mochi, sir.
+ R: я ищу ваш особый моти, сэр.
+69 r408
+ E: Huh? Well, um...
+ R: а? ну, эм...
+70 r409#4
+ E: This ain't a joke, asshole!\nWe're talkin' here!
+ R: это не шутка, придурок!\nмы тут разговариваем!
+71 r409#6
+ E: This ain't a joke, asshole!\nWe're in the middle of a conversation here!
+ R: это не шутка, придурок!\nмы тут беседуем!
+72 r410#4
+ E: You better beat it before\nthis gets ugly.
+ R: лучше тебе убраться отсюда, пока\nне стало хуже.
+73 r410#6
+ E: Buddy... I suggest you beat it\nbefore this gets ugly.
+ R: приятель... советую тебе убраться,\nпока не стало хуже.
+74 r411
+ E: If anyone needs to "beat it," it's you.
+ R: убраться отсюда стоит вам.
+75 r412
+ E: Oh yeah?
+ R: да ну?
+76 r413#4
+ E: Somebody might see you shaking this poor guy down\nand call the cops. Heck, I'll do it myself.
+ R: кто-нибудь может увидеть, как вы трясете этого беднягу,\nи вызвать копов. да я сам это сделаю.
+77 r413#6
+ E: Somebody might see you shaking this poor guy down\nand call the cops. Heck, I'll do it myself.
+ R: кто-нибудь может увидеть, как вы трясете этого беднягу,\nи вызвать копов. черт, да я сам это сделаю.
+78 r414#4
+ E: Hmph. You think you're safe 'cause\nyou're a civilian, huh? Well think again.
+ R: хмф. думаешь, ты в безопасности, потому что\nты гражданский, а? ну, подумай еще раз.
+79 r414#6
+ E: Hmph. You think you're safe 'cause you're a civilian, huh?\nWell, think again.
+ R: хмф. думаешь, ты в безопасности, потому что ты гражданский, а?\nну, подумай еще раз.
+80 r415#4
+ E: C'mon, let's wreck this shithead and show\nthese Kyoto fucks how things work 'round here!
+ R: давайте разберемся с этим мудаком и покажем этим киотским хмырям,\nкак здесь все устроено!
+81 r415#6
+ E: C'mon, let's wreck this shithead\nand show these Kyoto fucks how things work 'round here!
+ R: давайте разберемся с этим мудаком\nи покажем этим киотским хмырям, как здесь все устроено!
+82 r416
+ E: Everyone raves about this place online.\nWe're so lucky they opened a branch here in Kamurocho!
+ R: все в восторге от этого места в интернете.\nнам так повезло, что они открыли филиал здесь, в камурочо!
+83 r417#4
+ E: Mannn, only one per person?\nGuess I can't complain. Least I got one!
+ R: блин, только один на человека?\nладно, не жалуюсь. хоть один достался!
+84 r417#6
+ E: Mannn, only one per person?\nGuess I can't complain. At least I got one!
+ R: блин, только один на человека?\nладно, не буду жаловаться. хоть один урвал!
+85 r418
+ E: Some kinda famous sweets shop, huh?\nNo line, though. Guess they're sold out.
+ R: какая-то знаменитая кондитерская, да?\nочереди нет. наверное, все распродали.
+86 r419
+ E: Dude, what the shit...
+ R: чувак, какого черта...
+87 r420#4
+ E: Leave now and I won't call the cops.\nNow go.
+ R: уходи сейчас, и я не вызову копов.\nа теперь проваливай.
+88 r420#6
+ E: Leave now and I won't call the cops.\nBut you'd better move quick.
+ R: уходи сейчас, и я не вызову копов.\nно лучше поторопись.
+89 r421
+ E: Dammit...
+ R: черт...
+90 r422#4
+ E: Thank you so much, sir.
+ R: спасибо вам большое, сэр.
+91 r422#6
+ E: Um... Thank you so much, sir.
+ R: эм... спасибо вам большое, сэр.
+92 r423#4
+ E: Oh, that? It was nothing.
+ R: а, это? да пустяки.
+93 r423#6
+ E: Oh, no problem.\nIt was nothing.
+ R: да без проблем.\nпустяки.
+94 r424
+ E: As I was saying,\nI'm looking for one of your special mochi.
+ R: как я уже говорил,\nя ищу ваш особый моти.
+95 r425
+ E: My apologies, sir.\nWe're all sold out for today.
+ R: прошу прощения, сэр.\nна сегодня все распродано.
+96 r426#4
+ E: Sold out!? Dammit,\nI should've come sooner...!
+ R: распродано!? черт,\nнадо было прийти раньше...!
+97 r426#6
+ E: Sold out!? Gah...\nDammit, I should've come sooner...!
+ R: распродано!? блин...\nчерт, надо было прийти раньше...!
+98 r427
+ E: Hm... Wait, sir!\nI think I have one!
+ R: хм... постойте, сэр!\nкажется, у меня есть один!
+99 r428
+ E: Huh?
+ R: а?
+100 r429#4
+ E: We keep a few separate from our regular sales batch.\nYou know, for TV interviews and the like.
+ R: мы храним несколько штук отдельно от основной партии.\nну, знаете, для телевизионных интервью и тому подобного.

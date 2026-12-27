@@ -1,0 +1,309 @@
+## speech_list_judge_main_c07
+1 r1135#6
+ E: Where were you on the night of Shintani-sensei's murder?\nWhat were you doing, Yagami-sensei?
+ R: где вы были в ночь убийства синтани-сенсея?\nчто вы делали, ягами-сенсей?
+2 r1136
+ E: Answer my question with another question?\nNow that's not very nice.
+ R: отвечаете на мой вопрос вопросом?\nэто не очень красиво.
+3 r1137
+ E: Do you have an alibi for that evening?
+ R: у вас есть алиби на тот \n вечер?
+4 r1138#4
+ E: You heard of a company called KJ Art? The place is\na front for some Kansai yakuza. The Kyorei Clan.
+ R: вы слышали о компании под названием kj art? это место\nприкрытие для якудза из кансай. клан кёрей.
+5 r1138#6
+ E: The Kyorei yakuza have a base around here.\nIt's in a building for KJ Art.
+ R: у якудза кёрей есть база здесь.\nона в здании kj art.
+6 r1139#4
+ E: On the night of the crime,\nI was near there with their captain, Shioya.
+ R: в ночь преступления\nя был рядом с их капитаном, шиоей.
+7 r1139#6
+ E: On the night of the crime, I was near there with\ntheir captain, Shioya.
+ R: в ночь преступления я был рядом с\nих капитаном, шиоей.
+8 r1140#4
+ E: He'll back my story up, I'm sure.
+ R: уверен, он подтвердит мои слова.
+9 r1140#6
+ E: He'll back up my alibi, I'm sure.
+ R: уверен, он подтвердит мое алиби.
+10 r1141
+ E4: Then care to explain why Shintani-sensei's\ncorpse was found in your office?
+ E6: Then, care to explain why Shintani-sensei's corpse\nwas found in your office?
+ R: тогда объясните, почему тело синтани-сенсея\nбыло найдено в вашем офисе?
+11 r1142#4
+ E: I was hoping you could tell me.
+ R: я надеялся, что вы сможете мне \n это сказать.
+12 r1142#6
+ E: That's what I'd like to know.
+ R: вот что я хотел бы знать.
+13 r1143#4
+ E: Maybe the real killer\ncould answer that for you.
+ R: может быть, настоящий убийца\nсмог бы ответить на этот вопрос.
+14 r1143#6
+ E: You should be asking the killer that.
+ R: вам следует спросить об этом убийцу.
+15 r1144
+ E: Naturally. That's why I called you here.
+ R: естественно. именно поэтому я позвал вас \n сюда.
+16 r1145
+ E: <color=ｍonologue>(Dammit. They had no intention of listening to\nwhat I had to say from the start.)</color>
+ R: <color=ｍonologue>(черт. они с самого начала не собирались слушать\nто, что я хотел сказать.)</color>
+17 r1147
+ E4: Mind if I interject?
+ E6: May I interject?
+ R: можно мне вмешаться?
+18 r1148#4
+ E: Go right ahead, Morita-san.
+ R: конечно, морита-сан.
+19 r1148#6
+ E: Your floor, Prosecutor Morita.
+ R: вам слово, прокурор морита.
+20 r1150#4
+ E: Yagami-san. You stole a look at Shintani-sensei's\ncall history before the police arrived, yes?
+ R: ягами-сан. вы взглянули на историю звонков синтани-сенсея\nдо прибытия полиции, да?
+21 r1150#6
+ E: Yagami-san. You stole a look at\nShintani-sensei's call history, yes?
+ R: ягами-сан. вы взглянули на\nисторию звонков синтани-сенсея, да?
+22 r1151#4
+ E: Not long before his death, he placed a call\nto the Advanced Drug Development Center.
+ R: незадолго до смерти он позвонил\nв центр передовой разработки лекарств.
+23 r1151#6
+ E: Not long before Shintani-san's death, he placed a call\nto the Advanced Drug Development Center.
+ R: незадолго до смерти синтани-сан позвонил\nв центр передовой разработки лекарств.
+24 r1152#4
+ E: Knowing that, you barged into the Center\nand interrogated both Kido-san and Shono-san.
+ R: зная это, вы ворвались в центр\nи допросили кидо-сан и шоно-сан.
+25 r1152#6
+ E: Based on that information, you barged into the Center,\nand interrogated both Kido-san and Shono-san.
+ R: основываясь на этой информации, вы ворвались в центр\nи допросили кидо-сан и шоно-сан.
+26 r1153
+ E: Why would you do such a thing?
+ R: зачем вы это сделали?
+27 r1154#4
+ E: I wanted to figure out what made\nShintani a target. Who wanted him dead.
+ R: я хотел выяснить, почему синтани стал \n мишенью. кто хотел его смерти.
+28 r1154#6
+ E: I wanted to find out why Shintani died.\nFigured I was on my own.
+ R: я хотел выяснить, почему синтани умер.\nрешил, что сам разберусь.
+29 r1155
+ E: Is that not the police's job?
+ R: разве это не работа полиции?
+30 r1156
+ E4: I couldn't leave it to them,\nor the prosecution.
+ E6: I couldn't leave it to them\nor the prosecution.
+ R: я не мог оставить это им\nили прокуратуре.
+31 r1157#4
+ E: After all, you guys have a bad habit of going\nafter the wrong guy. Kinda like right now.
+ R: в конце концов, у вас, ребята, есть плохая привычка преследовать\nне того парня. как сейчас, например.
+32 r1157#6
+ E: You guys tend to chase down the wrong guys.\nKinda like right now.
+ R: у вас, ребята, есть привычка ловить не тех.\nпрямо как сейчас.
+33 r1158#4
+ E: I see. So you mean to imply\nsomeone else killed Shintani-sensei.
+ R: понятно. значит, вы хотите сказать,\nчто синтани-сенсея убил кто-то другой.
+34 r1158#6
+ E: I see.\nYou're saying someone else killed him?
+ R: понятно.\nвы говорите, что его убил кто-то другой?
+35 r1159#4
+ E: Do you have anything that\ncould prove that claim?
+ R: у вас есть что-нибудь, что\nможет доказать это утверждение?
+36 r1159#6
+ E: Can you prove that claim?
+ R: можете ли вы доказать это утверждение?
+37 r1160#4
+ E: You want proof, I think I can find it.
+ R: хотите доказательств, думаю, я смогу их \n найти.
+38 r1160#6
+ E: If that's what you want.\nI'll do it.
+ R: если это то, что вам нужно.\nя сделаю это.
+39 r1161
+ E: This better not be a waste of time.
+ R: надеюсь, это не будет пустой тратой \n времени.
+40 r1162#4
+ E: Funny, I could have said the same thing\nwhen you dragged me in here.
+ R: забавно, я мог бы сказать то же самое,\nкогда вы притащили меня сюда.
+41 r1162#6
+ E: After you dragged me in here,\nI could say the same.
+ R: после того, как вы притащили меня сюда,\nя мог бы сказать то же самое.
+42 r1163#4
+ E: ...Yes. Please begin.
+ R: ...да. пожалуйста, начните.
+43 r1163#6
+ E: ...Fine, go ahead. You can begin.
+ R: ...хорошо, продолжайте. можете начинать.
+44 r1164#4
+ E: The burden of proof rests\non the prosecution.
+ R: бремя доказательства лежит\nна обвинении.
+45 r1164#6
+ E: That sounds an awful lot like\nwhat you should be doing.
+ R: звучит очень похоже на то,\nчем вы должны заниматься.
+46 r1165#4
+ E: It's not my place to take on such\na heavy responsibility.
+ R: не мое дело брать на себя такую\nтяжелую ответственность.
+47 r1165#6
+ E: The burden of proof is far\ntoo heavy for me to bear.
+ R: бремя доказательства слишком\nтяжело для меня.
+48 r1166#4
+ E: There's no need to be like that, Yagami-san.\nAs we said before, this isn't a courtroom.
+ R: нет необходимости так себя вести, ягами-сан.\nкак мы уже говорили, это не зал суда.
+49 r1166#6
+ E: There's no need to be like that.\nAs we said, this isn't a courtroom.
+ R: нет необходимости так себя вести.\nкак мы уже говорили, это не зал суда.
+50 r1167#4
+ E: It'd be an honor to hear your\nthoughts on the matter.
+ R: для меня будет честью услышать ваши\nмысли по этому поводу.
+51 r1167#6
+ E: I would be honored to hear your thoughts\non the matter.
+ R: для меня будет честью услышать ваши мысли\nпо этому поводу.
+52 r1168#4
+ E: Yeah? How about someone says please?
+ R: да? а как насчет того, чтобы \n кто-нибудь сказал "пожалуйста"?
+53 r1168#6
+ E: Yeah? Then start with "please" next time.
+ R: да? тогда начните со слова "пожалуйста" \n в следующий раз.
+54 r1170
+ E: ...Please.
+ R: ...пожалуйста.
+55 r1171
+ E: Great. I'll tell you what I know.
+ R: отлично. я расскажу вам, что знаю.
+56 r1172
+ E: That's the only reason I'm here.
+ R: только поэтому я здесь.
+57 r1173
+ E: Oh? How responsible of you.
+ R: о? как ответственно с вашей стороны.
+58 r1174#4
+ E: The prosecution's proven unreliable, after all.\nI've been working my ass off 'cause of you guys.
+ R: в конце концов, прокуратура оказалась ненадежной.\nя надрываюсь из-за вас, ребята.
+59 r1174#6
+ E: The prosecution's proven unreliable, after all.\nYou guys are making me work my ass off.
+ R: в конце концов, прокуратура оказалась ненадежной.\nвы, ребята, заставляете меня надрываться.
+60 r1176#4
+ E: Now, can we begin?
+ R: теперь мы можем начать?
+61 r1176#6
+ E: Shall I get started?
+ R: можно мне начать?
+62 r1177#4
+ E: Yes, you have the floor, Yagami.
+ R: да, вам слово, ягами.
+63 r1177#6
+ E: Yes, do enlighten us.
+ R: да, просветите нас.
+64 r1178
+ E: <color=ｍonologue>(This is to my benefit, too. This way,\nI can find out how the prosecution sees Shintani's case.)</color>
+ R: <color=ｍonologue>(это и в моих интересах. так\nя смогу узнать, как прокуратура рассматривает дело синтани.)</color>
+65 r1179
+ E4: Before we get to Shintani's murder,\nthere are a few things I need to cover.
+ E6: Now, there are a couple things I need to cover\nbefore we get to Shintani's murder.
+ R: прежде чем мы перейдем к убийству синтани,\nмне нужно кое-что прояснить.
+66 r1180
+ E4: One year ago, the ADDC published a research paper\non a new drug they were developing called AD-9. 
+ E6: One year ago, the ADDC published a research paper\non a new drug they were developing called AD-9.
+ R: год назад addc опубликовала исследовательскую работу\nо новом разрабатываемом ими препарате под названием ad-9.
+67 r1181#4
+ E: This drug has gained global recognition as\nthe thing that may finally cure Alzheimer's disease.
+ R: этот препарат получил мировое признание как\nто, что может наконец-то вылечить болезнь альцгеймера.
+68 r1181#6
+ E: This drug has gained global recognition\nas a potential end to Alzheimer's disease.
+ R: этот препарат получил мировое признание\nкак потенциальное лекарство от болезни альцгеймера.
+69 r1182#4
+ E: What hasn't gained recognition is the fact\nthat someone from the ADDC was murdered six months ago.
+ R: что не получило признания, так это тот факт,\nчто шесть месяцев назад кто-то из addc был убит.
+70 r1182#6
+ E: What hasn't gained recognition is the fact that\nsix months ago, someone from the ADDC was murdered.
+ R: что не получило признания, так это тот факт, что\nшесть месяцев назад кто-то из addc был убит.
+71 r1183#4
+ E: An ADDC member murdered? Who?
+ R: сотрудник addc убит? кто?
+72 r1183#6
+ E: An ADDC member murdered?\nWho?
+ R: сотрудник addc убит?\nкто?
+73 r1184#4
+ E: A nurse by the name of Emi Terasawa.
+ R: медсестра по имени эми тэрасава.
+74 r1184#6
+ E: A nurse at the ADDC.\nEmi Terasawa.
+ R: медсестра в addc.\nэми тэрасава.
+75 r1185#4
+ E: Come on. Emi died three years ago,\nnot six months.
+ R: да ладно. эми умерла три года назад,\nа не шесть месяцев.
+76 r1185#6
+ E: Come on. Emi died three years ago,\nnot in the last six months.
+ R: да ладно. эми умерла три года назад,\nа не шесть месяцев назад.
+77 r1186#4
+ E: I'd think you of all people would remember that.\nSeems you're not as sharp as I thought.
+ R: я думал, что уж вы-то должны это помнить.\nпохоже, вы не так проницательны, как я думал.
+78 r1186#6
+ E: You of all people should remember that.\nYou're losing your edge.
+ R: вы-то должны это помнить.\nвы теряете хватку.
+79 r1187#4
+ E: Actually, uh... hold on.
+ R: вообще-то, э-э... подождите.
+80 r1187#6
+ E: Actually, uh... hold on.
+ R: вообще-то, э-э... погодите.
+81 r1188#4
+ E: The ADDC employee who got murdered was...
+ R: сотрудник addc, которого убили...
+82 r1188#6
+ E: The ADDC employee who\ngot murdered was...
+ R: сотрудник addc, которого\nубили...
+83 r1189#4
+ E: A researcher by the name of Yoji Shono.
+ R: исследователь по имени йоджи шоно.
+84 r1189#6
+ E: A researcher by the name\nof Yoji Shono.
+ R: исследователь по имени\nйоджи шоно.
+85 r1190#4
+ E: Wait, he was murdered? When?
+ R: постойте, его убили? когда?
+86 r1190#6
+ E: He was murdered?\nReally? When?
+ R: его убили?\nв самом деле? когда?
+87 r1191#4
+ E: Hm? Wait, you're right.\nHe's still alive.
+ R: хм? погодите, вы правы.\nон всё ещё жив.
+88 r1191#6
+ E: Hm? Wait... right. He's still alive.
+ R: хм? погодите... точно. он всё ещё \n жив.
+89 r1192#4
+ E: ...Let me know when you're ready\nto stop wasting my time.
+ R: ...дайте мне знать, когда будете готовы\nперестать тратить моё время.
+90 r1192#6
+ E: ...Are you done wasting my time yet?
+ R: ...вы уже закончили тратить моё время?
+91 r1193
+ E: Sorry, all these people are making me nervous.\nGive me another chance.
+ R: извините, все эти люди заставляют меня нервничать.\nдайте мне ещё один шанс.
+92 r1195
+ E: Starting over.\nThe ADDC employee who got murdered was...
+ R: начну сначала.\nсотрудника addc, которого убили...
+93 r1196
+ E: The director, Ryusuke Kido.
+ R: директор, рюсуке кидо.
+94 r1197
+ E: ...He's still alive.
+ R: ...он всё ещё жив.
+95 r1198
+ E: Hm?
+ R: хм?
+96 r1199
+ E: Nobody murdered Director Kido.
+ R: никто не убивал директора кидо.
+97 r1200
+ E: Oh... right.\nHold on a sec.
+ R: о... точно.\nсекундочку.
+98 r1202
+ E: The vice director, Toru Hashiki.
+ R: заместитель директора, тору хашики.
+99 r1203#4
+ E: Hashiki was seen arguing with a strange man in Kamurocho\nbefore being found lying beaten in the street.
+ R: хашики видели спорящим со странным человеком в камурочо,\nпрежде чем его нашли избитым на улице.
+100 r1203#6
+ E: Hashiki was seen arguing with a strange man in Kamurocho,\nand was found afterwards lying in the street.
+ R: хашики видели спорящим со странным человеком в камурочо,\nа потом нашли лежащим на улице.
+101 r1204#4
+ E: He died in the hospital three weeks later.
+ R: он умер в больнице три недели \n спустя.

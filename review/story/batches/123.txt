@@ -1,0 +1,299 @@
+## speech_list_judge_main_c12
+1 r119#4
+ E: The Kyorei chairman, Koba,\nhas been getting on my case.
+ R: председатель клана кёрэй, коба, \n достаёт меня.
+2 r119#6
+ E: It's the Kyorei Clan chairman, Koba.
+ R: это председатель клана кёрэй, коба.
+3 r120#4
+ E: He wants me to put a button\non all this murder business.
+ R: он хочет, чтобы я прикрыл\n всю эту историю с убийствами.
+4 r120#6
+ E: He wants this Mole business\ntaken care of.
+ R: он хочет, чтобы мы разобрались\n с этим делом крота.
+5 r121#4
+ E: Not that I can blame him. His successor\njust had his eyes gouged out, after all.
+ R: не то чтобы я мог его винить. его преемнику\n только что выкололи глаза, в конце концов.
+6 r121#6
+ E: Though considering Shioya's grisly end, and even\nhaving his eyes gouged out... I can't blame him.
+ R: хотя, учитывая ужасный конец сиои, и то, что\n ему даже выкололи глаза... я не могу его винить.
+7 r122
+ E: What's your point?
+ R: к чему ты клонишь?
+8 r123#4
+ E: I want you to bring an end to these killings.\nThat detective, Kuroiwa, is behind it all, right?
+ R: я хочу, чтобы ты положил конец этим убийствам. \n за всем этим стоит детектив куроива, верно?
+9 r123#6
+ E: I want you to bring an end to the Mole.\nIt's that Detective Kuroiwa, right?
+ R: я хочу, чтобы ты покончил с кротом. \n это тот детектив куроива, верно?
+10 r124#4
+ E: Whaddya take us for, assassins?
+ R: ты принимаешь нас за убийц?
+11 r124#6
+ E: You for real?\nWhaddya take us for, assassins?
+ R: ты серьёзно? \n за кого ты нас принимаешь, за убийц?
+12 r125#4
+ E: I have confidence that the two\nof you can do what I ask.
+ R: я уверен, что вы двое\n сможете сделать то, о чем я прошу.
+13 r125#6
+ E: Oh, I'm sure you could manage it.
+ R: о, я уверен, ты справишься.
+14 r126#4
+ E: What do you say?\nI'll give you a handsome reward.
+ R: что скажешь? \n я дам тебе солидное вознаграждение.
+15 r126#6
+ E: Well? I'll give you a handsome reward.
+ R: ну что? я дам тебе солидное \n вознаграждение.
+16 r127
+ E: <color=ｍonologue>(Tch. He's as much\na yakuza as any of 'em.)</color>
+ R: <color=ｍonologue>(тьфу. да он такой же \n, как и любой другой якудза.)</color>
+17 r128
+ E: ...Yeah, I think we'll be going now.
+ R: ...да, думаю, мы пойдём.
+18 r129#4
+ E: All right, all right!\nIt was a joke.
+ R: ладно, ладно! \n это была шутка.
+19 r129#6
+ E: Oh, fine, fine! It was a joke.
+ R: ой, ладно, ладно! это была шутка.
+20 r130#4
+ E: Though the Kyorei Clan\nhas been getting on my case.
+ R: хотя клан кёрэй\n и достаёт меня.
+21 r130#6
+ E: Though the Kyorei Clan <font_kind=yakuza_italic>has</font_kind> been\ngetting on my case.
+ R: хотя клан кёрэй и \n достаёт меня.
+22 r131#4
+ E: So you were half-joking.
+ R: так ты шутил наполовину.
+23 r131#6
+ E: So you were only half-joking.
+ R: так ты шутил только наполовину.
+24 r132#4
+ E: Heh. The real reason I called\nthe two of you here...
+ R: хех. настоящая причина, по которой я позвал\n вас двоих сюда...
+25 r132#6
+ E: ...The real reason I called\nthe two of you here...
+ R: ...настоящая причина, по которой я позвал\n вас двоих сюда...
+26 r133#4
+ E: ...Was to say thanks.\nIn Hashiki's place.
+ R: ...сказать спасибо. \n вместо хасики.
+27 r133#6
+ E: ...was to say thank you in Hashiki's place.
+ R: ...сказать спасибо вместо хасики.
+28 r134
+ E: Hm?
+ R: хм?
+29 r135
+ E4: It must be frustrating for him to look down on this world\njust to see people say he died in a drunken brawl.
+ E6: It must be frustrating for him to look down upon the world,\nonly for people to say he died in a drunken brawl.
+ R: должно быть, ему обидно смотреть на этот мир \n и видеть, как люди говорят, что он умер в пьяной драке.
+30 r136#4
+ E: But you saw through that false narrative.
+ R: но вы разглядели эту ложь.
+31 r136#6
+ E: But you saw through the lies.\nYou found the truth of his death.
+ R: но вы разглядели эту ложь. \n вы узнали правду о его смерти.
+32 r138#4
+ E: Once we have proof and crush AD-9\nfor good, he'll finally be avenged.
+ R: как только у нас будут доказательства, и мы раздавим ал-9 \n навсегда, он наконец будет отомщён.
+33 r138#6
+ E: Once we have the proof to crush AD-9 for good,\nhe'll finally be avenged.
+ R: как только у нас будут доказательства, чтобы раздавить ал-9 навсегда, \n он наконец будет отомщён.
+34 r139#4
+ E: And you'll finally make good\non your 100 billion yen investment.
+ R: и вы, наконец, оправдаете\n свои инвестиции в 100 миллиардов йен.
+35 r139#6
+ E: And you'll finally make good on your\n100 billion yen investment, of course.
+ R: и вы, наконец, оправдаете свои\n инвестиции в 100 миллиардов йен, конечно.
+36 r140
+ E: Not that I care either way.
+ R: хотя мне всё равно.
+37 r142#4
+ E: So, Yagami-san.\nWhat comes next?
+ R: итак, ягами-сан. \n что дальше?
+38 r142#6
+ E: So what's your next move, Yagami-san?
+ R: итак, что вы будете делать дальше, \n ягами-сан?
+39 r143
+ E: Well, Ayabe's trial is coming up, right?
+ R: что ж, скоро суд над аябэ, \n верно?
+40 r144#4
+ E: We'll use that stage to bring the real crimes into\nthe spotlight. That'll also mean lifting the veil on AD-9.
+ R: мы используем эту сцену, чтобы вывести настоящие преступления на\n свет. это также будет означать разоблачение ал-9.
+41 r144#6
+ E: That's our opportunity. We'll use that stage to bring the real crimes\ninto the spotlight. If we can do that, we'll lift the veil on AD-9.
+ R: это наша возможность. мы используем эту сцену, чтобы вывести настоящие преступления\n на свет. если мы сможем это сделать, мы сорвём покров тайны с ал-9.
+42 r145
+ E: Hm...
+ R: хм...
+43 r146#4
+ E: Okubo'll be in the clear, too.
+ R: окубо тоже будет чист.
+44 r146#6
+ E: And more than that,\nOkubo'll be in the clear.
+ R: и более того, \n окубо тоже будет чист.
+45 r147
+ E4: Interesting. I think you're still\nmissing some evidence, though.
+ E6: Interesting. I think you're still missing\nsome evidence, though.
+ R: интересно. однако, я думаю, вам всё ещё\n не хватает некоторых доказательств.
+46 r148#4
+ E: You're not wrong.\nWe don't know where Hamura is, either.
+ R: ты прав. \n мы также не знаем, где хамура.
+47 r148#6
+ E: ...You're not wrong. We don't know\nwhere Hamura is, either.
+ R: ...ты прав. мы также не знаем, \n где хамура.
+48 r149
+ E4: Well then? What now?
+ E6: Well then, what now?
+ R: ну и что дальше?
+49 r150
+ E: <color=ｍonologue>(If we want to expose the secrets of AD-9,\nthere's one man we have to chase down.)</color>
+ R: <color=ｍonologue>(если мы хотим раскрыть секреты ал-9, \n есть один человек, за которым мы должны погнаться.)</color>
+50 r151
+ E: I'm gonna keep going after Kuroiwa.\nStay on his tail 'til I get a solid lead.
+ R: я продолжу преследовать куроиву. \n буду идти по его следу, пока не найду твёрдую зацепку.
+51 r152#4
+ E: You may be waiting a long time, then.\nHe's not the type of man to slip up.
+ R: тогда вам, возможно, придётся долго ждать. \n он не из тех, кто допускает ошибки.
+52 r152#6
+ E: Well, you may be waiting a long time.\nHe's not the type of man to slip up.
+ R: что ж, тогда вам, возможно, придётся долго ждать. \n он не из тех, кто допускает ошибки.
+53 r153
+ E: I know. It'll take some time for sure,\nbut there's no other way.
+ R: я знаю. это наверняка займёт некоторое время, \n но другого пути нет.
+54 r154#4
+ E: I'm not sure you have\nthe time you think you do.
+ R: я не уверен, что у вас есть\n время, которое, как вы думаете, у вас есть.
+55 r154#6
+ E: I'm not sure you have the time\nyou think you do.
+ R: я не уверен, что у вас есть время, \n которое, как вы думаете, у вас есть.
+56 r155#4
+ E: What do you mean?
+ R: что ты имеешь в виду?
+57 r155#6
+ E: ...What do you mean?
+ R: ...что ты имеешь в виду?
+58 r156#4
+ E: It won't be long until\nShinpei Okubo is executed.
+ R: скоро синпэй окубо казнят.
+59 r156#6
+ E: Shinpei Okubo... doesn't have\nmuch time left.
+ R: синпэй окубо... у него не\n осталось много времени.
+60 r157
+ E4: What?
+ E6: Huh?
+ R: что?
+61 r158
+ E: So say my connections, at least.
+ R: так говорят мои связи, по крайней \n мере.
+62 r159#4
+ E: There's a top-secret list stating which death row\ninmates are potential execution candidates for the near future.
+ R: существует совершенно секретный список, в котором указаны приговорённые к смертной казни, \n которые являются потенциальными кандидатами на казнь в ближайшем будущем.
+63 r159#6
+ E: You see... there's a top-secret list stating which death row inmates\nare potential execution candidates.
+ R: видите ли... существует совершенно секретный список, в котором указаны приговорённые к смертной казни, \n которые являются потенциальными кандидатами на казнь.
+64 r160
+ E: Apparently Okubo is on that list.
+ R: по-видимому, окубо есть в этом списке.
+65 r161#4
+ E: Once the Minister of Justice rubberstamps\nthe execution, it's over.
+ R: как только министр юстиции подпишет\n приказ о казни, всё кончено.
+66 r161#6
+ E: The Minister of Justice\njust needs to approve it.
+ R: министру юстиции\n достаточно одобрить его.
+67 r162#4
+ E: What? But why!?
+ R: что? но почему!?
+68 r162#6
+ E: What? Why?
+ R: что? почему?
+69 r163#4
+ E: Someone must have pressured\nthe ministry to put Okubo on the list.
+ R: кто-то, должно быть, надавил\n на министерство, чтобы окубо внесли в список.
+70 r163#6
+ E: Someone must have pressured the ministry\nto put Okubo on the list.
+ R: кто-то, должно быть, надавил на министерство, \n чтобы окубо внесли в список.
+71 r164#4
+ E: Dammit! If I don't do something soon,\nI'm gonna lose my chance forever...
+ R: чёрт! если я не сделаю что-нибудь в ближайшее время, \n я потеряю свой шанс навсегда...
+72 r164#6
+ E: Dammit!\nThen we have to act now, or...
+ R: чёрт! \n тогда мы должны действовать сейчас, или...
+73 r165
+ E4: If it were me, I'd try going after\nan easier target than Kuroiwa.
+ E6: If it were up to me, I'd try going after\nan easier target than Kuroiwa.
+ R: на твоём месте я бы попробовал пойти за\n более лёгкой целью, чем куроива.
+74 r166
+ E: And who would that be?
+ R: и кто бы это мог быть?
+75 r167#4
+ E: Look. This is an article\nof mine that got scrapped.
+ R: смотри. это моя статья, \n которую забраковали.
+76 r167#6
+ E: Take a look at this. This is an article of mine\nthat got scrapped.
+ R: взгляни. это моя статья, \n которую забраковали.
+77 r168
+ E: <color=ｍonologue>("Researcher Mired in Scandal"?\n"Millions of Yen Paid in Hush Money"?)</color>
+ R: <color=ｍonologue>("исследователь погряз в скандале"? \n "миллионы йен выплачены за молчание"?)</color>
+78 r169#4
+ E: Kido-san? Really?
+ R: кидо-сан? серьёзно?
+79 r169#6
+ E: ...Wait, really? Kido-san?
+ R: ...подождите, серьёзно? кидо-сан?
+80 r170
+ E4: His womanizing ways are actually pretty well-known.\nGuess he's really cut loose since they announced AD-9.
+ E6: His womanizing habits are actually pretty well-known.\nGuess he's really cut loose since they announced AD-9.
+ R: его любвеобильность на самом деле довольно хорошо известна. \n полагаю, он действительно распустился с тех пор, как они объявили об ал-9.
+81 r171#4
+ E: Underneath the lab coat he's nothing but a\nshameless pervert. If anything <font_kind=yakuza_italic>he's</font_kind> the one you should be going after.
+ R: под лабораторным халатом он не что иное, как\n бесстыдный извращенец. если уж на то пошло, то именно за ним тебе и стоит погнаться.
+82 r171#6
+ E: Underneath the lab coat he's nothing but a shameless horndog.\nKuroiwa's not that vulnerable, but maybe <font_kind=yakuza_italic>he</font_kind> is.
+ R: под лабораторным халатом он не что иное, как бесстыдный сластолюбец. \n куроива не так уязвим, а вот он, возможно, да.
+83 r172#4
+ E: No way am I getting into\nthe ADDC, though. Not now.
+ R: но я не попаду\n в циал, никак. не сейчас.
+84 r172#6
+ E: But I can't get back into the ADDC.\nI've played that card already.
+ R: но я не попаду обратно в циал. \n я уже разыграл эту карту.
+85 r173#4
+ E: Then you'll just have to lure him out.
+ R: тогда тебе просто придётся выманить его.
+86 r173#6
+ E: Well then, Yagami-san, you'll just\nhave to lure him out.
+ R: что ж, тогда, ягами-сан, тебе просто\n придётся выманить его.
+87 r174
+ E4: That's the only way to get\na cautious quarry to leave its nest.
+ E6: That's the only way to get a\ncautious quarry to leave its nest.
+ R: это единственный способ заставить\n осторожную добычу покинуть своё гнездо.
+88 r175#4
+ E: And how're we gonna do that?
+ R: и как мы это сделаем?
+89 r175#6
+ E: But how?
+ R: но как?
+90 r176#4
+ E: Offer him a delicious meal.\nFor Kido, that would be...
+ R: предложите ему вкусное угощение.\nкидо оценил бы...
+91 r176#6
+ E: All you need is the perfect bait to tempt him out.\nFor Kido, that would be...
+ R: вам нужна лишь идеальная приманка, чтобы выманить его.\nдля кидо это будет...
+92 r177#4
+ E: A woman.\nA beautiful one, ideally.
+ R: женщина.\nв идеале красивая.
+93 r177#6
+ E: A woman. A beautiful one, ideally.
+ R: женщина. в идеале красивая.
+94 r178
+ E: A woman...?
+ R: женщина...?
+95 r179
+ E: A woman...?
+ R: женщина...?
+96 r180#4
+ E: Well that was the last place\nI expected to get any good advice.
+ R: ну, это было последнее место,\nгде я ожидал получить хороший совет.
+97 r180#6
+ E: Weird guy to take advice from.
+ R: странный парень, чтобы у него совета \n спрашивать.

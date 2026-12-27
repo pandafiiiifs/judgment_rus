@@ -1,0 +1,162 @@
+## speech_list_judge_main_c03
+1 r192#4 [калька; калька]
+ -1 You need something? | тебе что-то нужно?
+ E: Yeah, info I hear you've got.
+ O: да, информация, которая, как я слышал, \n у тебя есть.
+ N: да, говорят, у тебя есть\nинформация.
+ W: «info I hear you've got» → не «информация, которая, как я слышал, у тебя есть»
+ +1 You got the cash?\nI'm done handing out freebies. | у тебя есть деньги?\nхалява кончилась.
+2 r193#4 [калька; калька]
+ -1 Yeah, info I hear you've got. | да, говорят, у тебя есть\nинформация.
+ E: You got the cash?\nI'm done handing out freebies.
+ O: у тебя есть деньги?\nя закончил раздавать халяву.
+ N: у тебя есть деньги?\nхалява кончилась.
+ W: «I'm done handing out freebies» → не «я закончил раздавать халяву»
+ +1 Oh, and the price'll depend on\nwhat you wanna know. | ах да, цена будет зависеть от того,\nчто ты хочешь узнать.
+3 r193#6 [калька; калька]
+ -1 I'm looking for more information. | я ищу дополнительную информацию.
+ E: You got the cash for it?\nI'm done handing out freebies.
+ O: у тебя есть деньги на это?\nя закончил раздавать халяву.
+ N: у тебя есть на это деньги?\nхалява кончилась.
+ W: то же, вариант #6
+ +1 Oh, and the price'll depend on\nwhat you wanna know. | ах да, цена будет зависеть от того,\nчто ты хочешь узнать.
+4 r197#4 [калька; калька]
+ -1 Hm? | хм?
+ E: You know how all that money got stolen from\nthe Matsugane? I want to know what happened to it.
+ O: ты знаешь, как все эти деньги были украдены у\nмацугане? я хочу знать, что с ними случилось.
+ N: помнишь, у мацугане украли\nкучу денег? я хочу знать, что с ними стало.
+ W: «you know how all that money got stolen» → не «ты знаешь, как все эти деньги были украдены»
+ +1 And what, I said it'd be 200k? | и что, я сказал, что это\nбудет стоить 200 тысяч?
+5 r199#4 [калька; калька]
+ -1 And what, I said it'd be 200k? | и что, я сказал, что это\nбудет стоить 200 тысяч?
+ E: That's what he told me.
+ O: это то, что он мне сказал.
+ N: так он мне сказал.
+ W: «that's what he told me» → не «это то, что он мне сказал»
+ +1 In that case, let's make it 100.\nPrice drops with age. | в таком случае пусть будет 100.\nстарая информация дешевеет.
+6 r199#6 [калька; калька]
+ -1 And what, I said it'd be 200k? | и что, я сказал, что это\nбудет стоить 200 тысяч?
+ E: That's what he told me.
+ O: это то, что он мне сказал.
+ N: так он мне сказал.
+ W: «that's what he told me» → не «это то, что он мне сказал»
+ +1 Well, since that's old news,\nlet's drop it down to 100. | ну, раз это старые новости,\nдавай снизим цену до 100.
+7 r200#4 [калька; калька]
+ -1 That's what he told me. | так он мне сказал.
+ E: In that case, let's make it 100.\nPrice drops with age.
+ O: в таком случае, давай сделаем 100.\nцена падает с возрастом.
+ N: в таком случае пусть будет 100.\nстарая информация дешевеет.
+ W: «let's make it 100. price drops with age» → не «давай сделаем 100. цена падает с возрастом»
+ +1 Oh, does it? | о, правда?
+8 r212#4 [калька; калька]
+ -1 It's Ayabe. | это аябе.
+ E: Wake up and look behind you.
+ O: проснись и посмотри назад.
+ N: проснись и оглянись.
+ W: «look behind you» → не «посмотри назад»
+ +1 Huh!? | а!?
+9 r216#6 [калька; калька]
+ -1 <color=ｍonologue>(Those must be the files he promised.)</color>  | <color=ｍonologue>(должно быть, это те самые файлы,\nкоторые он обещал.)</color>
+ E: So, those are the investigation files\nfor the Matsugane case?
+ O: так, это файлы расследования\nпо делу мацугане?
+ N: значит, это файлы расследования\nпо делу мацугане?
+ W: «so,» → не «так,»
+ +1 Investigation?\nWhat have you been smoking? | расследование?\nты что, обкурился?
+10 r221#4 [калька; калька]
+ -1 Wait... | погоди...
+ E: The Matsugane incident was never a formal case.\nI rounded all of this up myself.
+ O: инцидент с мацугане никогда официально не расследовался.\nя все это сам собрал.
+ N: история с мацугане официально не расследовалась.\nвсё это я собрал сам.
+ W: «incident... never a formal case» → не «инцидент... никогда официально не»
+ +1 You have the cash? | деньги у тебя?
+11 r221#6 [калька; калька]
+ -1 Huh... | хм...
+ E: The Matsugane incident was never a formal case.\nI rounded all of this up myself.
+ O: инцидент с мацугане никогда официально не расследовался.\nя все это сам собрал.
+ N: история с мацугане официально не расследовалась.\nвсё это я собрал сам.
+ W: «incident... never a formal case» → не «инцидент... никогда официально не»
+ +1 You have the cash? | деньги у тебя?
+12 r225#4 [калька; калька]
+ -1 Nice. | отлично.
+ E: Everything's so clear.\nThese are practically real case files.
+ O: все так четко.\nпрямо как настоящие файлы дела.
+ N: всё так подробно.\nпрямо как настоящее дело.
+ W: «practically real case files» → не «прямо как настоящие файлы дела»
+ +1 You wanna know how long\nI spend on this stuff? | знаешь, сколько времени\nя на все это потратил?
+13 r225#6 [калька; калька]
+ -1 Much obliged. | весьма признателен.
+ E: Everything's so clear.\nThese are practically real case files.
+ O: все так четко.\nпрямо как настоящие файлы дела.
+ N: всё так подробно.\nпрямо как настоящее дело.
+ W: «practically real case files» → не «прямо как настоящие файлы дела»
+ +1 You know how long\nI spend on this stuff? | знаешь, сколько времени\nя на все это потратил?
+14 r229#4 [калька; калька]
+ -1 Someone's proud of himself. | кто-то собой гордится.
+ E: Heh. Now then. This is the floor plan\nfor the Matsugane Family office.
+ O: хех. итак. это план этажа\nофиса семьи мацугане.
+ N: хех. так вот. это план\nофиса семьи мацугане.
+ W: «now then» → не «итак»; «floor plan» → не «план этажа»
+ +1 It's from a year ago, when the break-in happened.\nThey haven't remodeled since then, have they? | он годичной давности, со времени ограбления.\nони же с тех пор не перестраивались?
+15 r229#6 [калька; калька]
+ -1 Someone's proud of himself. | кто-то собой гордится.
+ E: Heh heh... This is the floor plan\nfor the Matsugane office.
+ O: хе-хе... это план этажа\nофиса мацугане.
+ N: хе-хе... это план\nофиса мацугане.
+ W: то же, вариант #6
+ +1 It's from a year ago, when the break-in happened.\nThey haven't remodeled since then, have they? | он годичной давности, со времени ограбления.\nони же с тех пор не перестраивались?
+16 r231#6 [смысл; смысл]
+ -1 It's from a year ago, when the break-in happened.\nThey haven't remodeled since then, have they? | он годичной давности, со времени ограбления.\nони же с тех пор не перестраивались?
+ E: Not that I know of.
+ O: не в курсе.
+ N: насколько я знаю, нет.
+ W: «not that I know of» — «насколько знаю, нет», а не «не в курсе»
+ +1 <color=ｍonologue>(So the question is, how did the thief break in,\nget the money, <font_kind=yakuza_italic>and</font_kind> make it out?)</color>  | <color=ｍonologue>(итак, вопрос в том, как вор проник внутрь,\nзабрал деньги и выбрался?)</color>
+17 r234#6 [калька; калька]
+ -1 Now, the robbery. To avoid the cameras,\nthe thief snuck in behind a Matsugane guy coming in. | итак, ограбление. чтобы не попасться на камеру,\nвор проскользнул внутрь за одним из людей мацугане.
+ E: Then, once they were in the camera's blind spot,\nhe pistol-whipped the guy and knocked him out cold.
+ O: как только они оказались в мертвой зоне камеры,\nон оглушил парня рукояткой пистолета и вырубил его.
+ N: как только они оказались в мертвой зоне камеры,\nон ударил парня рукояткой пистолета и вырубил его.
+ W: «оглушил... и вырубил» — повтор
+ +1 At the time, Kaito was the only one\nwatching over the office. | в то время кайто был единственным,\nкто следил за офисом.
+18 r239#4 [калька; калька]
+ -1 But there was only one thief.\nWhy didn't Kaito-san fight back? | но вор был один.\nпочему кайто-сан не сопротивлялся?
+ E: What would you do if a guy pointed a gun at your head,\nthen shot the ceiling to prove his point?
+ O: что бы ты сделал, если бы тебе в голову уперли пистолет,\nа потом выстрелили в потолок, чтобы доказать свою точку зрения?
+ N: что бы ты сделал, если бы тебе в голову уперли пистолет,\nа потом для убедительности выстрелили в потолок?
+ W: «to prove his point» → не «чтобы доказать свою точку зрения»
+ +1 Even a guy like him would freeze up under that kind\nof pressure. You really gonna chance playing hero? | даже такой парень, как он, оцепенеет под таким\nдавлением. ты правда рискнёшь строить из себя героя?
+19 r240#4 [калька; калька]
+ -1 What would you do if a guy pointed a gun at your head,\nthen shot the ceiling to prove his point? | что бы ты сделал, если бы тебе в голову уперли пистолет,\nа потом для убедительности выстрелили в потолок?
+ E: Even a guy like him would freeze up under that kind\nof pressure. You really gonna chance playing hero?
+ O: даже такой парень, как он, оцепенеет под таким\nдавлением. ты действительно хочешь рискнуть и изобразить героя?
+ N: даже такой парень, как он, оцепенеет под таким\nдавлением. ты правда рискнёшь строить из себя героя?
+ W: «you really gonna chance playing hero?» → не «ты действительно хочешь рискнуть и изобразить героя»
+ +1 Once the safe was open, the thief smacked Kaito, too.\nKnocked him out just like the last guy. | как только сейф был открыт, вор ударил и кайто.\nвырубил его, как и предыдущего парня.
+20 r242#4 [калька; калька]
+ -1 Once the safe was open, the thief smacked Kaito, too.\nKnocked him out just like the last guy. | как только сейф был открыт, вор ударил и кайто.\nвырубил его, как и предыдущего парня.
+ E: And that's how the story ends.
+ O: и на этом история заканчивается.
+ N: на этом всё и закончилось.
+ W: «that's how the story ends» → не «на этом история заканчивается»
+ +1 <color=ｍonologue>(So he broke in specifically when nobody was around.\nBallsy, raiding a yakuza office with just a pistol.)</color>  | <color=ｍonologue>(значит, он вломился именно тогда, когда никого не было.\nсмело — грабить офис якудза с одним лишь пистолетом.)</color>
+21 r244#6 [калька; калька]
+ -1 <color=ｍonologue>(So he broke in specifically when nobody was around.\nBallsy, raiding a yakuza office with just a pistol.)</color>  | <color=ｍonologue>(значит, он вломился именно тогда, когда никого не было.\nсмело — грабить офис якудза с одним лишь пистолетом.)</color>
+ E: A lot of planning went into this.\nMight even be a little too planned out.
+ O: в это было вложено много планирования.\nможет быть, даже слишком много.
+ N: тут всё тщательно спланировано.\nможет, даже слишком тщательно.
+ W: «a lot of planning went into this» → не «в это было вложено много планирования»
+ +1 Yeah. Not only was this guy a pro... | да. мало того, что этот парень\nбыл профи...
+22 r248#6 [калька; калька]
+ -1 Way I see it, this guy must have had\na contact on the inside. | на мой взгляд, у этого парня должен был быть\nинформатор внутри.
+ E: I see your point, but...
+ O: я понимаю твою точку зрения, но...
+ N: понимаю, к чему ты клонишь, но...
+ W: «I see your point» → не «я понимаю твою точку зрения»
+ +1 I don't get why Kaito-san reacted like that.\nNormally he'd put up way more of a fight. | я не понимаю, почему кайто-сан так отреагировал.\nобычно он сопротивлялся бы куда сильнее.
+23 r249#4 [калька; калька]
+ -1 Maybe, but still... | возможно, но все же...
+ E: I don't understand why Kaito-san reacted like that.\nNormally he'd have killed the guy or died trying.
+ O: я не понимаю, почему кайто-сан так отреагировал.\nобычно он бы убил этого парня или умер, пытаясь.
+ N: я не понимаю, почему кайто-сан так отреагировал.\nобычно он бы убил этого парня или погиб бы сам.
+ W: «died trying» → не «умер, пытаясь»
+ +1 Heh, thought you'd say that. | хех, так и думал, что ты\nэто скажешь.

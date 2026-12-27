@@ -1,0 +1,162 @@
+## speech_list_judge_main_c03
+1 r249#6 [калька; калька]
+ -1 I see your point, but... | понимаю, к чему ты клонишь, но...
+ E: I don't get why Kaito-san reacted like that.\nNormally he'd put up way more of a fight.
+ O: я не понимаю, почему кайто-сан так отреагировал.\nобычно он бы оказал гораздо большее сопротивление.
+ N: я не понимаю, почему кайто-сан так отреагировал.\nобычно он сопротивлялся бы куда сильнее.
+ W: «put up way more of a fight» → не «оказал гораздо большее сопротивление»
+ +1 Heh. Thought you'd say that. | хех, так и думал, что ты\nэто скажешь.
+2 r252#4 [калька; калька]
+ -1 Hm? | хм?
+ E: That was all just a warm-up.\nThis next bit is what's worth the 100 grand.
+ O: это была всего лишь разминка.\nследующая часть стоит тех самых 100 штук.
+ N: это была всего лишь разминка.\nа вот то, что дальше, и стоит этих 100 штук.
+ W: «this next bit is what's worth» → не «следующая часть стоит»
+ +1 Hm? | хм?
+3 r252#6 [калька; калька]
+ -1 Hm? | хм?
+ E: See, everything I just told you was the leadup.\nThis next bit is what's worth the 100 grand.
+ O: видишь ли, все, что я тебе только что рассказал, было прелюдией.\nследующая часть стоит тех самых 100 штук.
+ N: видишь ли, всё, что я тебе рассказал, было лишь вступлением.\nа вот то, что дальше, и стоит этих 100 штук.
+ W: то же, вариант #6; «прелюдия» не к месту
+ +1 I said Kaito was alone\nin the office, right? | так вот. я говорил, что кайто был один\nв офисе, верно?
+4 r254#4 [калька; калька]
+ -1 Hm? | хм?
+ E: So. I said Kaito was alone\nin the office, right?
+ O: итак. я сказал, что кайто был один\nв офисе, верно?
+ N: так вот. я говорил, что кайто был один\nв офисе, верно?
+ W: «so. I said» → не «итак. я сказал»
+ +1 Well... Turns out someone\nelse was there, too. | ну... оказывается, кто-то\nеще там был.
+5 r254#6 [калька; калька]
+ -1 See, everything I just told you was the leadup.\nThis next bit is what's worth the 100 grand. | видишь ли, всё, что я тебе рассказал, было лишь вступлением.\nа вот то, что дальше, и стоит этих 100 штук.
+ E: I said Kaito was alone\nin the office, right?
+ O: итак. я сказал, что кайто был один\nв офисе, верно?
+ N: так вот. я говорил, что кайто был один\nв офисе, верно?
+ W: «so. I said» → не «итак. я сказал»
+ +1 The truth is, there was someone else\nthere with him. | на самом деле с ним там был\nкто-то ещё.
+6 r255#6 [калька; калька]
+ -1 I said Kaito was alone\nin the office, right? | так вот. я говорил, что кайто был один\nв офисе, верно?
+ E: The truth is, there was someone else\nthere with him.
+ O: правда в том, что там был еще кто-то\nвместе с ним.
+ N: на самом деле с ним там был\nкто-то ещё.
+ W: «the truth is» → не «правда в том, что»
+ +1 Huh? | а?
+7 r258#6 [грамматика; ты/вы, род, склонение]
+ -1 Higashi. | хигаши.
+ E: He was right at the scene of the crime,\nand he saw the whole thing go down.
+ O: он был прямо на месте преступления,\nи видел все своими глазами.
+ N: он был прямо на месте преступления\nи видел всё своими глазами.
+ W: лишняя запятая перед «и» при однородных сказуемых
+ +1 You can figure out the rest.\nKaito never told anyone about Higashi. | дальше сам догадаешься.\nкайто никому не рассказывал о хигаси.
+8 r259#6 [калька; калька]
+ -1 He was right at the scene of the crime,\nand he saw the whole thing go down. | он был прямо на месте преступления\nи видел всё своими глазами.
+ E: You can figure out the rest.\nKaito never told anyone about Higashi.
+ O: ты и сам можешь догадаться.\nкайто никому не рассказывал о хигаси.
+ N: дальше сам догадаешься.\nкайто никому не рассказывал о хигаси.
+ W: «you can figure out the rest» → не «ты и сам можешь догадаться»
+ +1 He just took the fall for the missing 100 mil,\nand got himself kicked out. | он просто взял вину за пропавшие 100 миллионов на себя\nи вылетел из семьи.
+9 r260#4 [калька; калька]
+ -1 Kaito never did tell anyone else that Higashi\nfroze like a deer in the headlights. | кайто никому не рассказал, что хигаси\nзастыл как олень в свете фар.
+ E: Instead, he took the fall for the missing\n100 mil and got himself tossed out of the family.
+ O: вместо этого он взял вину за пропавшие\n100 миллионов на себя и был изгнан из семьи.
+ N: вместо этого он взял вину за пропавшие\n100 миллионов на себя и вылетел из семьи.
+ W: «got himself tossed out» → не «был изгнан»
+ +1 Tch, why am I not surprised? That sounds\nexactly like what Kaito-san would do. | тц, кто бы сомневался. это так\nпохоже на кайто-сана.
+10 r260#6 [калька; калька]
+ -1 You can figure out the rest.\nKaito never told anyone about Higashi. | дальше сам догадаешься.\nкайто никому не рассказывал о хигаси.
+ E: He just took the fall for the missing 100 mil,\nand got himself kicked out.
+ O: он просто взял вину за пропавшие 100 миллионов на себя\nи был вышвырнут.
+ N: он просто взял вину за пропавшие 100 миллионов на себя\nи вылетел из семьи.
+ W: то же, вариант #6
+ +1 Everything makes more sense now... And yeah.\nThat sounds like Kaito-san. | теперь все стало понятнее... и да.\nэто похоже на кайто-сана.
+11 r261#4 [калька; калька]
+ -1 Instead, he took the fall for the missing\n100 mil and got himself tossed out of the family. | вместо этого он взял вину за пропавшие\n100 миллионов на себя и вылетел из семьи.
+ E: Tch, why am I not surprised? That sounds\nexactly like what Kaito-san would do.
+ O: тц, почему я не удивлен? это очень похоже\nна то, что сделал бы кайто-сан.
+ N: тц, кто бы сомневался. это так\nпохоже на кайто-сана.
+ W: «why am I not surprised?» → не «почему я не удивлен?»
+ +1 Right? | скажи?
+12 r262#4 [калька; калька]
+ -1 Tch, why am I not surprised? That sounds\nexactly like what Kaito-san would do. | тц, кто бы сомневался. это так\nпохоже на кайто-сана.
+ E: Right?
+ O: правда?
+ N: скажи?
+ W: «right?» → не «правда?»
+ +1 But what happened next? How did Higashi\nget the money back? It couldn't have been easy. | но что случилось потом? как хигаси\nвернул деньги? вряд ли это было легко.
+13 r262#6 [калька; калька]
+ -1 Everything makes more sense now... And yeah.\nThat sounds like Kaito-san. | теперь все стало понятнее... и да.\nэто похоже на кайто-сана.
+ E: Don't it?
+ O: не так ли?
+ N: скажи?
+ W: «don't it?» → не «не так ли?»
+ +1 But what happened next? Higashi got that 100 million\nback somehow. What did he do? | но что случилось потом? хигаси каким-то образом вернул\nэти 100 миллионов. что он сделал?
+14 r263#4 [калька; калька]
+ -1 Right? | скажи?
+ E: But what happened next? How did Higashi\nget the money back? It couldn't have been easy.
+ O: но что случилось потом? как хигаси\nвернул деньги? это не могло быть легко.
+ N: но что случилось потом? как хигаси\nвернул деньги? вряд ли это было легко.
+ W: «it couldn't have been easy» → не «это не могло быть легко»
+ +1 He chased the thief down\nand took it back. | он выследил вора\nи забрал деньги обратно.
+15 r265#4 [калька; калька]
+ -1 He chased the thief down\nand took it back. | он выследил вора\nи забрал деньги обратно.
+ E: Thought that'd get Kaito back into\nthe fold. Which it obviously didn't.
+ O: думал, что это поможет кайто вернуться\nв семью. что, очевидно, не произошло.
+ N: думал, что это поможет кайто вернуться\nв семью. чего, как видишь, не случилось.
+ W: «which it obviously didn't» → не «что, очевидно, не произошло»
+ +1 Thing is, he needed access to\nthe police database to search for faces. | дело в том, что ему нужен был доступ к\nполицейской базе данных для поиска лиц.
+16 r266#6 [калька; калька]
+ -1 Thought that'd get Kaito back into the fold,\nthough it obviously didn't. | думал, что это поможет кайто вернуться в семью,\nхотя, очевидно, не помогло.
+ E: Anyway, he wanted to use the police database\nto search for the guy's face.
+ O: в общем, он хотел использовать полицейскую базу данных\nдля поиска лица этого парня.
+ N: в общем, ему понадобилась полицейская база,\nчтобы найти того парня по лицу.
+ W: «use the database to search for the guy's face» → не «для поиска лица этого парня»
+ +1 <color=ｍonologue>(The police database? That means...)</color>  | <color=ｍonologue>(полицейская база данных? это значит...)</color>
+17 r270#4 [калька; калька]
+ -1 You think so? | ты так думаешь?
+ E: That's the only way you'd know about this case.\nThey never filed a police report, after all.
+ O: это единственный способ, которым ты мог узнать об этом деле.\nв конце концов, они не подавали заявление в полицию.
+ N: иначе ты бы об этом деле не узнал.\nони ведь не заявляли в полицию.
+ W: «that's the only way you'd know» → не «это единственный способ, которым ты мог узнать»
+ +1 Haha, ding ding ding. | ха-ха, в яблочко.
+18 r270#6 [калька; калька]
+ -1 What makes you so sure? | почему ты так уверен?
+ E: That's the only way you'd know about this case.\nThey never filed a police report, after all.
+ O: это единственный способ, которым ты мог узнать об этом деле.\nв конце концов, они не подавали заявление в полицию.
+ N: иначе ты бы об этом деле не узнал.\nони ведь не заявляли в полицию.
+ W: «that's the only way you'd know» → не «это единственный способ, которым ты мог узнать»
+ +1 Pretty sharp. | а ты сообразительный.
+19 r271#4 [калька; калька]
+ -1 That's the only way you'd know about this case.\nThey never filed a police report, after all. | иначе ты бы об этом деле не узнал.\nони ведь не заявляли в полицию.
+ E: Haha, ding ding ding.
+ O: ха-ха, динь-динь-динь.
+ N: ха-ха, в яблочко.
+ W: «ding ding ding» → не «динь-динь-динь»
+ +1 Long story short, Higashi used\nthe database and found his man. | короче говоря, хигаси использовал\nбазу данных и нашел своего человека.
+20 r271#6 [калька; калька]
+ -1 That's the only way you'd know about this case.\nThey never filed a police report, after all. | иначе ты бы об этом деле не узнал.\nони ведь не заявляли в полицию.
+ E: Pretty sharp.
+ O: довольно сообразительно.
+ N: а ты сообразительный.
+ W: «pretty sharp» → не «довольно сообразительно»
+ +1 Well, Higashi used the database\nand found his man. | в общем, хигаси использовал базу данных\nи нашел своего человека.
+21 r276#4 [калька; калька]
+ -1 <color=ｍonologue>(...This is Red Nose?)</color>  | <color=ｍonologue>(...это красный нос?)</color>
+ E: I don't think his nose is all that red.
+ O: не думаю, что его нос такой \n уж красный.
+ N: по-моему, нос у него\nне такой уж красный.
+ W: «I don't think his nose is» → не «не думаю, что его нос»
+ +1 Not my name, don't ask me. | не я его так прозвал,\nне спрашивай.
+22 r277#4 [смысл; смысл]
+ -1 I don't think his nose is all that red. | по-моему, нос у него\nне такой уж красный.
+ E: Not my name, don't ask me.
+ O: это не мое имя, не спрашивай \n меня.
+ N: не я его так прозвал,\nне спрашивай.
+ W: «not my name» — «не я придумал прозвище», а не «это не мое имя»
+ +1 Anyway, I think you know what came next. | в общем, думаю, ты знаешь, что\nбыло дальше.
+23 r277#6 [смысл; смысл]
+ -1 Huh. Is his nose really that red? | хм. его нос действительно такой красный?
+ E: Not my nickname, don't ask me.
+ O: это не моя кличка, не спрашивай \n меня.
+ N: не я придумал эту кличку,\nне спрашивай.
+ W: то же, вариант #6
+ +1 Well, anyway...\nI think you know what came next. | ну, в общем...\nдумаю, ты знаешь, что было дальше.

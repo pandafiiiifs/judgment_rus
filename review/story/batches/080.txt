@@ -1,0 +1,274 @@
+## speech_list_judge_main_c07
+1 r706
+ E: <color=ｍonologue>(Hm, I suppose anything goes so long as it's a compliment.\nMaybe I really <font_kind=yakuza_italic>can</font_kind> do this.)</color>
+ R: <color=ｍonologue>(хм, думаю, все сгодится, пока это комплимент.\nможет, я действительно справлюсь.)</color>
+2 r707#4
+ E: Sorry to interrupt the fun. You've been\nrequested by another customer, Sumire-san.
+ R: извините, что прерываю веселье. вас\nпросит другой клиент, сумирэ-сан.
+3 r707#6
+ E: Sorry to interrupt the fun...\nSumire-san? You've been requested by another customer.
+ R: извините, что прерываю веселье...\nсумирэ-сан? вас просит другой клиент.
+4 r708#4
+ E: Ah, apologies.\nYou'll have to excuse me.
+ R: ах, прошу прощения.\nвы должны меня извинить.
+5 r708#6
+ E: Ah... Apologies.\nYou'll have to excuse me.
+ R: ах... прошу прощения.\nвы должны меня извинить.
+6 r709
+ E4: Well, that's how the professional world is.\nIf you want to climb the ladder, you have to be persistent.
+ E6: Well, that's just how the professional world is.\nIf you want to climb the ladder, you have to be persistent.
+ R: что ж, таков профессиональный мир.\nесли хочешь подняться по карьерной лестнице, нужно быть настойчивым.
+7 r710
+ E: Yes, precisely!
+ R: да, точно!
+8 r711#4
+ E: Have you ever experienced\nsomething like that?
+ R: вы когда-нибудь испытывали\nчто-то подобное?
+9 r711#6
+ E: What about you?\nDo you know what that's like?
+ R: а вы?\nзнаете, каково это?
+10 r712#4
+ E: Huh!? I, ummm...
+ R: а!? я, эммм...
+11 r712#6
+ E: Huh!? I, umm...
+ R: а!? я, эмм...
+12 r713
+ E: Who's imposing now?
+ R: кто теперь навязывается?
+13 r714
+ E: Wait, you mean <font_kind=yakuza_italic>me</font_kind>?\nWhat's wrong with that question!?
+ R: подождите, вы имеете в виду меня?\nчто не так с этим вопросом!?
+14 r715#4
+ E: Everything's wrong!\nThe poor girl's about to faint from the pressure!
+ R: все не так!\nбедная девушка вот-вот упадет в обморок от давления!
+15 r715#6
+ E: Everything's wrong!\nThe poor girl's about to faint from the pressure!
+ R: всё не так!\nбедная девушка вот-вот упадёт в обморок от давления!
+16 r716#4
+ E: Hahaha! Yeah, you can't just\nspring that on me!
+ R: ха-ха-ха! да, нельзя же так\nвнезапно спрашивать!
+17 r716#6
+ E: Hahaha!\nYeah, you can't just spring that on me!
+ R: ха-ха-ха!\nда, нельзя же так внезапно спрашивать!
+18 r717
+ E: <color=ｍonologue>(Phew, you have to think fast\nif you want to succeed as a hostess...)</color>
+ R: <color=ｍonologue>(фух, нужно быстро соображать,\nесли хочешь преуспеть в качестве хостесс...)</color>
+19 r718
+ E: Did you fall asleep?
+ R: ты уснула?
+20 r719
+ E: Of course I didn't!\nMy mind just... wandered off!
+ R: конечно, нет!\nмои мысли просто... улетели!
+21 r720
+ E: Objection. You're simply rephrasing\nthe same conclusion.
+ R: возражение. ты просто перефразируешь\nтот же вывод.
+22 r721#4
+ E: Objection!?\nAm I on trial now?
+ R: возражение!?\nя что, на суде?
+23 r721#6
+ E: "Objection"?\nAm I on trial!?
+ R: "возражение"!?\nя что, на суде!?
+24 r722#4
+ E: Hahaha! You two would make\na great comedy duo!
+ R: ха-ха-ха! из вас двоих получился бы\nотличный комедийный дуэт!
+25 r722#6
+ E: Hahaha!\nYou two would make a great comedy duo!
+ R: ха-ха-ха!\nиз вас двоих получился бы отличный комедийный дуэт!
+26 r723
+ E: <color=ｍonologue>(Phew, you have to think fast\nif you want to succeed as a hostess...)</color>
+ R: <color=ｍonologue>(фух, нужно быстро соображать,\nесли хочешь преуспеть в качестве хостесс...)</color>
+27 r724#4
+ E: You'd make a great lawyer, Saori-chan!\nHey, maybe I'll hire you as a consultant!
+ R: из тебя вышел бы отличный адвокат, саори-тян!\nэй, может, я найму тебя консультантом!
+28 r724#6
+ E: Saori-chan, you'd make a great lawyer!\nMaybe I'll hire you as a consultant!
+ R: саори-тян, из тебя вышел бы отличный адвокат!\nможет, я найму тебя консультантом!
+29 r725
+ E: I may just take you up on that\nif you're not careful.
+ R: я могу и согласиться,\nесли ты не будешь осторожна.
+30 r726#4
+ E: Have I mentioned how much I love your tie?
+ R: я уже говорила, как мне нравится \n твой галстук?
+31 r726#6
+ E: I <font_kind=yakuza_italic>love</font_kind> your tie. It's so stylish!
+ R: мне нравится твой галстук. он такой \n стильный!
+32 r727
+ E: What, this old thing? I bought it on a whim\nwhile I was in Italy for business.
+ R: что, эта старая вещь? я купил его спонтанно,\nкогда был в италии по делам.
+33 r728#4
+ E: You have great fashion sense. Not many\nJapanese men could pull off that look.
+ R: у тебя отличное чувство стиля. немногие\nяпонские мужчины могут так выглядеть.
+34 r728#6
+ E: You have great fashion sense.\nNot many Japanese men could pull off that look.
+ R: у тебя отличное чувство стиля.\nнемногие японские мужчины могут так выглядеть.
+35 r729
+ E: So true!\nI can't look away!
+ R: так и есть!\nне могу оторвать глаз!
+36 r730
+ E: Wow, I didn't realize you had such a good eye!\nMaybe I'll check that brand out myself someday.
+ R: вау, я не знал, что у тебя такой хороший вкус!\nможет, я сам когда-нибудь посмотрю этот бренд.
+37 r731#4
+ E: Hahaha! Just warning you,\nthey're not cheap!
+ R: ха-ха-ха! просто предупреждаю,\nони недешевые!
+38 r731#6
+ E: Hahaha!\nJust warning you, they're not cheap!
+ R: ха-ха-ха!\nпросто предупреждаю, они недешевые!
+39 r732
+ E: <color=ｍonologue>(Phew, you have to think fast\nif you want to succeed as a hostess...)</color>
+ R: <color=ｍonologue>(фух, нужно быстро соображать,\nесли хочешь преуспеть в качестве хостесс...)</color>
+40 r733
+ E: <color=ｍonologue>(Those businessmen finally went home.)</color>
+ R: <color=ｍonologue>(эти бизнесмены наконец-то ушли домой.)</color>
+41 r734
+ E: <color=ｍonologue>(I was so focused on talking to them\nthat I couldn't focus on the investigation...)</color>
+ R: <color=ｍonologue>(я была так сосредоточена на разговоре с ними,\nчто не могла сосредоточиться на расследовании...)</color>
+42 r736#4
+ E: I'm so sorry about that.\nYou were covering for me that whole time.
+ R: извини за это.\nты все это время меня прикрывала.
+43 r736#6
+ E: I'm so sorry about that.\nYou were covering for me that whole time.
+ R: извини за это.\nты всё это время меня прикрывала.
+44 r737#4
+ E: Don't worry about it. I'm used to paying\nattention to my surroundings.
+ R: не беспокойся об этом. я привыкла обращать\nвнимание на свое окружение.
+45 r737#6
+ E: Oh, no... Don't worry about it.\nI'm used to having an eye for details.
+ R: не беспокойся... не бери в голову.\nя привыкла обращать внимание на детали.
+46 r738#4
+ E: You really have what it takes,\nSaori-san... Way more than me.
+ R: у тебя действительно есть все необходимое,\nсаори-сан... гораздо больше, чем у меня.
+47 r738#6
+ E: You really are a natural hostess.\nWay better than me...
+ R: ты прирождённая хостесс.\nгораздо лучше меня...
+48 r739
+ E: I don't know, you seem to be far better adjusted.\nHow long have you been working here?
+ R: не знаю, ты кажешься гораздо более адаптированной.\nкак давно ты здесь работаешь?
+49 r740#4
+ E: Hmmm, maybe six months?\nAt least I'm better now than I was back then.
+ R: хмм, может, шесть месяцев?\nпо крайней мере, сейчас я лучше, чем была тогда.
+50 r740#6
+ E: Hmmm, maybe six months?\nBut at least I'm better now than I used to be.
+ R: хмм, может, шесть месяцев?\nпо крайней мере, сейчас я лучше, чем была раньше.
+51 r741
+ E4: I was the worst girl in the club, without a doubt!\nOne time a customer even yelled at me.
+ E6: I was definitely the worst girl in the club!\nOne time, a customer even yelled at me.
+ R: я была худшей девушкой в клубе, без сомнения!\nоднажды клиент даже накричал на меня.
+52 r742#4
+ E: I remember it like it was yesterday,\nand I'm always so scared that it'll happen again...
+ R: я помню это, как будто это было вчера,\nи мне всегда так страшно, что это повторится...
+53 r742#6
+ E: I still remember it super clearly to this day,\nand I worry it'll happen again all the time...
+ R: я до сих пор очень чётко это помню,\nи всё время боюсь, что это повторится...
+54 r743#4
+ E: It's okay. We all have down days\nat work every so often.
+ R: всё в порядке. у всех нас бывают плохие дни\nна работе.
+55 r743#6
+ E: Don't let it bother you.\nWe all have our off days.
+ R: не переживай.\nу всех бывают неудачные дни.
+56 r745#4
+ E: About that customer, um... \nWell, after he left the club that day, he... died.
+ R: что касается того клиента, хм...\nну, после того, как он в тот день ушёл из клуба, он... умер.
+57 r745#6
+ E: It's just... That particular customer...\nAfter he left the club that day, he died.
+ R: просто... тот самый клиент...\nпосле того, как он в тот день ушёл из клуба, он умер.
+58 r746
+ E: What!?
+ R: что!?
+59 r747#4
+ E: You probably heard about it when it happened.\nHe got drunk, got in a fight, then died from his injuries.
+ R: ты, наверное, слышала об этом, когда это случилось.\nон напился, подрался, а потом умер от полученных травм.
+60 r747#6
+ E: Didn't you hear? He got drunk,\ngot in a fight, then he died in the hospital.
+ R: разве ты не слышала? он напился,\nподрался, а потом умер в больнице.
+61 r748#4
+ E: He was apparently pretty important, too.\nInvolved in researching this new drug called AD-9.
+ R: он, видимо, был довольно важной персоной.\nучаствовал в исследовании нового препарата под названием ad-9.
+62 r748#6
+ E: He was apparently pretty important, too.\nSome bigwig on that new drug, AD-9.
+ R: он, видимо, был довольно важной персоной.\nкакая-то большая шишка, работавшая над новым препаратом, ad-9.
+63 r749
+ E: You mean Shono-san from the ADDC!?
+ R: ты имеешь в виду шооно-сана из \n addc!?
+64 r750
+ E: Huh? Shono...?
+ R: а? шооно...?
+65 r751#4
+ E: Oh yeah! He was there, too! \nThat's the guy who was drinking with Hashiki-san.
+ R: о да! он тоже там был!\nэто тот парень, который пил с хашики-саном.
+66 r751#6
+ E: Oh yeah, he was there, too!\nThat's the guy who was drinking with Hashiki-san.
+ R: о да, он тоже там был!\nэто тот парень, который пил с хашики-саном.
+67 r752#4
+ E: Right, Hashiki-san!\nHe's the one who died.
+ R: точно, хашики-сан!\nэто он умер.
+68 r752#6
+ E: Right, right. Hashiki-san!\nHe's the one who died.
+ R: верно, верно. хашики-сан!\nэто он умер.
+69 r753
+ E: <color=ｍonologue>(That was such a careless mistake!\nI need to think about every word I say!)</color>
+ R: <color=ｍonologue>(это была такая нелепая ошибка!\nмне нужно думать о каждом слове, которое я говорю!)</color>
+70 r754#4
+ E: Wait, you knew him?
+ R: подожди, ты его знала?
+71 r754#6
+ E: Wait, what?\nYou mean you knew him?
+ R: подожди, что?\nты хочешь сказать, что знала его?
+72 r755
+ E: Oh, um... yes.\nIt was all over the news.
+ R: о, хм... да.\nоб этом везде писали в новостях.
+73 r756
+ E: You mean Hashiki-san from the ADDC!?
+ R: ты имеешь в виду хашики-сана из \n addc!?
+74 r757#4
+ E: Yeah, that's the guy!\nYou knew him?
+ R: да, это он!\nты его знала?
+75 r757#6
+ E: Right, him.\nSo, you know about it?
+ R: точно, он.\nтак ты знаешь об этом?
+76 r758#4
+ E: The case was all over the news, yes.\nI read quite a lot about his death.
+ R: это дело было во всех новостях, да.\nя много читала о его смерти.
+77 r758#6
+ E: The case was all over the news, yes.\nI read articles about it too.
+ R: это дело было во всех новостях, да.\nя тоже читала статьи об этом.
+78 r759
+ E: You mean Hoshino-san!?
+ R: ты имеешь в виду хошино-сана!?
+79 r760#4
+ E: Huh? Who's Hoshino?\nDid he die, too?
+ R: а? кто такой хошино?\nон тоже умер?
+80 r760#6
+ E: Huh? Hoshino?\nThat wasn't it. Is he dead, too?
+ R: а? хошино?\nэто был не он. он тоже умер?
+81 r761
+ E: I was talking about a man named Hashiki.\nHe used to work at the ADDC.
+ R: я говорила о человеке по имени хашики.\nон раньше работал в addc.
+82 r762#4
+ E: Oh, right.\nSorry, that's my mistake.
+ R: о, точно.\nизвини, это моя ошибка.
+83 r762#6
+ E: Oh, is that right?\nSorry, that's my mistake.
+ R: о, правда?\nизвини, это моя ошибка.
+84 r763
+ E: <color=ｍonologue>(Why did I bring up Hoshino-kun?\nThis is too important to mess up...)</color>
+ R: <color=ｍonologue>(зачем я упомянула хошино-куна?\nэто слишком важно, чтобы всё испортить...)</color>
+85 r764#4
+ E: I poured the drinks Hashiki-san got drunk off of...\nand it was my carelessness that made him upset.
+ R: я наливала напитки, от которых хашики-сан напился...\nи именно моя невнимательность его расстроила.
+86 r764#6
+ E: That night, I poured the drinks that got Hashiki-san drunk...\nand it was my carelessness that upset him.
+ R: в ту ночь я наливала напитки, от которых хашики-сан напился...\nи именно моя невнимательность его расстроила.
+87 r765
+ E4: I can't help but feel responsible for him\ngetting in the fight that killed him...
+ E6: I can't help but feel responsible that he\ngot into the fight that killed him...
+ R: я не могу не чувствовать ответственности за то, что он\nввязался в драку, которая его убила...
+88 r766
+ E: <color=ｍonologue>(So Mika-san was the one serving Hashiki-san.)</color>
+ R: <color=ｍonologue>(значит, мика-сан обслуживала хашики-сана.)</color>
+89 r767#4
+ E: My sales numbers aren't so good, either.\nI'm kinda worried that they're gonna fire me.
+ R: мои показатели продаж тоже не очень.\nя немного волнуюсь, что меня уволят.
+90 r767#6
+ E: My sales numbers aren't that great, either,\nso I'm kinda worried they're gonna fire me.
+ R: мои показатели продаж тоже не очень,\nпоэтому я немного волнуюсь, что меня уволят.

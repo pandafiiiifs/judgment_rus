@@ -1,0 +1,155 @@
+## speech_list_judge_main_c06
+1 r1#6 [калька; калька]
+ -1 I'm Hoshino,\nfrom the Genda Law Office. | я хошино,\nиз юридической фирмы "генда".
+ E: Detective...\nMay I assume this interview is voluntary?
+ O: детектив...\nмогу ли я предположить, что этот допрос добровольный?
+ N: детектив...\nнасколько я понимаю, это добровольный допрос?
+ W: «may I assume» → не «могу ли я предположить»
+ +1 Yes. | да.
+2 r3#6 [калька; калька]
+ -1 Yes. | да.
+ E: Yagami-san?\nWhat's your call?
+ O: ягами-сан?\nкаково ваше решение?
+ N: ягами-сан?\nчто скажете?
+ W: «what's your call?» → не «каково ваше решение?»
+ +1 I'll pass. | я откажусь.
+3 r6#4 [калька; калька]
+ -1 Excuse me? | простите?
+ E: You have your answer, sir.\nYou can go now.
+ O: вы получили свой ответ, сэр.\nвы можете идти.
+ N: вот вам и ответ, сэр.\nможете идти.
+ W: «you have your answer» → не «вы получили свой ответ»
+ +1 You can make this easier if you come now.\nNext time it won't be voluntary. | вы можете облегчить себе жизнь, если пойдете сейчас.\nв следующий раз это будет не добровольно.
+4 r6#6 [калька; калька]
+ -1 What? | что?
+ E: You have your answer, sir.\nNow please leave.
+ O: вы получили свой ответ, сэр.\nтеперь, пожалуйста, уходите.
+ N: вот вам и ответ, сэр.\nа теперь, пожалуйста, уходите.
+ W: то же, вариант #6
+ +1 You're better off coming with me now, let me tell you.\nThis won't be voluntary next time. | поверьте, вам лучше пойти со мной сейчас.\nв следующий раз это будет не добровольно.
+5 r7#6 [калька; калька]
+ -1 You have your answer, sir.\nNow please leave. | вот вам и ответ, сэр.\nа теперь, пожалуйста, уходите.
+ E: You're better off coming with me now, let me tell you.\nThis won't be voluntary next time.
+ O: вам лучше пойти со мной сейчас, позвольте мне сказать вам.\nв следующий раз это будет не добровольно.
+ N: поверьте, вам лучше пойти со мной сейчас.\nв следующий раз это будет не добровольно.
+ W: «let me tell you» → не «позвольте мне сказать вам»
+ +1 Threaten all you like,\nbut Yagami-san knows the law. | угрожайте сколько угодно,\nно ягами-сан знает закон.
+6 r8#4 [калька; калька]
+ -1 You can make this easier if you come now.\nNext time it won't be voluntary. | вы можете облегчить себе жизнь, если пойдете сейчас.\nв следующий раз это будет не добровольно.
+ E: Your empty threats don't\nmean much to a lawyer.
+ O: ваши пустые угрозы не\nимеют особого значения для адвоката.
+ N: на адвоката ваши пустые угрозы\nне действуют.
+ W: «don't mean much to a lawyer» → не «не имеют особого значения для адвоката»
+ +1 Can you take this elsewhere?\nI really must be— | не могли бы вы продолжить этот разговор в другом месте?\nя действительно должен...
+7 r13#4 [калька; калька]
+ -1 Your friend's nothing now. | твой друг теперь никто.
+ E: Just come along quietly. I'll come back\nwith a warrant if I have to.
+ O: просто идите спокойно. я вернусь\nс ордером, если придется.
+ N: просто пройдёмте без шума. я вернусь\nс ордером, если придется.
+ W: «come along quietly» → не «просто идите спокойно»
+ +1 I'd like to see you try. | ну попробуйте.
+8 r13#6 [калька; калька]
+ -1 Your friend's nothing now. | твой друг теперь никто.
+ E: Just come along quietly.\nIf I have to, I'll be more than happy to get a warrant.
+ O: просто идите спокойно.\nесли придется, я с радостью получу ордер.
+ N: просто пройдёмте без шума.\nесли придется, я с радостью получу ордер.
+ W: то же, вариант #6
+ +1 I'd like to see you try. | ну попробуйте.
+9 r14#4 [калька; калька]
+ -1 Just come along quietly. I'll come back\nwith a warrant if I have to. | просто пройдёмте без шума. я вернусь\nс ордером, если придется.
+ E: I'd like to see you try.
+ O: рад бы посмотреть, как вы попробуете.
+ N: ну попробуйте.
+ W: «I'd like to see you try» → не «рад бы посмотреть, как вы попробуете»
+ +1 Why do you suspect me, anyway?\nI bet you don't even have a reason. | с чего ты вообще меня подозреваешь?\nготов поспорить, у тебя даже причины нет.
+10 r14#6 [калька; калька]
+ -1 Just come along quietly.\nIf I have to, I'll be more than happy to get a warrant. | просто пройдёмте без шума.\nесли придется, я с радостью получу ордер.
+ E: I'd like to see you try.
+ O: рад бы посмотреть, как вы попробуете.
+ N: ну попробуйте.
+ W: «I'd like to see you try» → не «рад бы посмотреть, как вы попробуете»
+ +1 Why do you suspect me?\nDo you even have a reason? | с чего ты меня подозреваешь?\nу тебя вообще есть причина?
+11 r22#4 [калька; калька]
+ -1 You too. Out! | вы тоже. вон!
+ E: Before we go, can we speak\nto Shono-san for a sec?
+ O: прежде чем мы уйдем, можем мы поговорить\nс шоно-саном секундочку?
+ N: прежде чем мы уйдем, можно нам на секунду\nпоговорить с шоно-саном?
+ W: «can we speak for a sec» → не «можем мы поговорить секундочку»
+ +1 We need to know why\nShintani called him. | нам нужно знать, почему\nсинтани ему звонил.
+12 r22#6 [калька; калька]
+ -1 That includes you two. | это касается и вас двоих.
+ E: One thing first. Any chance we could\nstill talk to Shono-san?
+ O: прежде всего, есть ли шанс, что мы все еще можем\nпоговорить с шоно-саном?
+ N: сначала один вопрос. можно нам\nвсё-таки поговорить с шоно-саном?
+ W: «any chance we could still» → не «есть ли шанс, что мы все еще можем»
+ +1 We need to know why Shintani called him.\nThat's all. | нам нужно знать, почему синтани звонил ему.\nвот и все.
+13 r26#4 [калька; калька]
+ -1 Now. Please leave. | а теперь уходите, пожалуйста.
+ E: No problem.\nWe'll let you get back to work.
+ O: без проблем.\nмы дадим вам вернуться к работе.
+ N: без проблем.\nне будем отвлекать вас от работы.
+ W: «we'll let you get back to work» → не «мы дадим вам вернуться к работе»
+ +1 This is really getting out\nof hand, don't you think? | тебе не кажется, что всё это\nвыходит из-под контроля?
+14 r27#4 [калька; калька]
+ -1 No problem.\nWe'll let you get back to work. | без проблем.\nне будем отвлекать вас от работы.
+ E: This is really getting out\nof hand, don't you think?
+ O: это действительно выходит из-под\nконтроля, как думаешь?
+ N: тебе не кажется, что всё это\nвыходит из-под контроля?
+ W: «don't you think?» → не «как думаешь?» в конце
+ +1 I can't believe that detective\nthinks you're a material witness. | не могу поверить, что детектив\nсчитает тебя важным свидетелем.
+15 r30#6 [смысл; смысл]
+ -1 Yeah. I dunno what he's\ntalking about. | да. без понятия, о чем он\nговорит.
+ E: That aside, what I'm more interested in is\nhow he even knew where to find me.
+ O: кроме того, мне интересно,\nоткуда он вообще узнал, где меня найти.
+ N: но меня больше интересует,\nоткуда он вообще узнал, где меня найти.
+ W: «that aside» — «но важнее другое», а не «кроме того»
+ +1 Good point. How would the police\nknow we were here? | верно. откуда полиции\nзнать, что мы здесь?
+16 r33#4 [калька; калька]
+ -1 Beats me. | понятия не имею.
+ E: For now let's focus on Shono, though. It would be\na waste coming here and not talking to him.
+ O: а пока давайте сосредоточимся на шоно. было бы\nпустой тратой времени приехать сюда и не поговорить с ним.
+ N: а пока давайте сосредоточимся на шоно. обидно было бы\nприехать сюда и не поговорить с ним.
+ W: «it would be a waste» → не «было бы пустой тратой времени»
+ +1 Agreed. Let's see if the\nreceptionist can help us. | согласен. посмотрим, сможет ли\nнам помочь администратор.
+17 r33#6 [калька; калька]
+ -1 No clue. | без понятия.
+ E: For now, let's focus on Shono.\nIt'd be a waste, coming here and not talking to him.
+ O: пока что давайте сосредоточимся на шоно.\nбыло бы пустой тратой времени приехать сюда и не поговорить с ним.
+ N: пока что давайте сосредоточимся на шоно.\nобидно было бы приехать сюда и не поговорить с ним.
+ W: то же, вариант #6
+ +1 Agreed.\nLet's see if the receptionist can help us. | согласен.\nпосмотрим, сможет ли нам помочь администратор.
+18 r35#4 [калька; калька]
+ -1 Agreed. Let's see if the\nreceptionist can help us. | согласен. посмотрим, сможет ли\nнам помочь администратор.
+ E: Can I help you?
+ O: могу я вам помочь?
+ N: чем могу помочь?
+ W: «can I help you?» → не «могу я вам помочь?»
+ +1 Actually, I've already been here.\nI was just with Director Kido, remember? | вообще-то, я уже был здесь.\nя только что был у директора кидо, помните?
+19 r41#4 [калька; калька]
+ -1 Where would I be able to find him? | где я могу его найти?
+ E: Let me see, that should be the research wing.\nI believe he's in the protein abnormalities lab.
+ O: позвольте посмотреть, это должно быть исследовательское крыло.\nкажется, он в лаборатории аномалий белка.
+ N: сейчас посмотрю... это в исследовательском крыле.\nкажется, он в лаборатории аномалий белка.
+ W: «let me see, that should be» → не «позвольте посмотреть, это должно быть»
+ +1 Probably need a gold keycard\nto get in there, huh? | наверное, нужна золотая ключ-карта,\nчтобы попасть туда, да?
+20 r41#6 [калька; калька]
+ -1 Where would I be able to find him? | где я могу его найти?
+ E: Let me see... That should be the research wing.\nI believe he's in the protein abnormalities lab.
+ O: позвольте посмотреть... это должно быть исследовательское крыло.\nкажется, он в лаборатории аномалий белка.
+ N: сейчас посмотрю... это в исследовательском крыле.\nкажется, он в лаборатории аномалий белка.
+ W: то же, вариант #6
+ +1 Probably need a gold keycard\nto get in there, huh? | наверное, нужна золотая ключ-карта,\nчтобы попасть туда, да?
+21 r43#4 [калька; калька]
+ -1 Probably need a gold keycard\nto get in there, huh? | наверное, нужна золотая ключ-карта,\nчтобы попасть туда, да?
+ E: That's correct, sir. I should be able to lend\nyou one with the director's approval, though.
+ O: верно. но я могу одолжить\nвам одну с разрешения директора.
+ N: верно. но с разрешения директора\nя могу выдать вам карту.
+ W: «lend you one» → не «одолжить вам одну»
+ +1 Just give me a moment to ask.\nCould you tell me your name, sir? | одну минуту, я спрошу.\nназовите, пожалуйста, ваше имя.
+22 r43#6 [калька; калька]
+ -1 Probably need a gold keycard\nto get in there, huh? | наверное, нужна золотая ключ-карта,\nчтобы попасть туда, да?
+ E: Yes. But I should be able to lend you one\nwith the director's approval.
+ O: да. но я могу одолжить вам одну\nс одобрения директора.
+ N: да. но с одобрения директора\nя могу выдать вам карту.
+ W: то же, вариант #6
+ +1 Just give me a moment to ask.\nCould you tell me your name, sir? | одну минуту, я спрошу.\nназовите, пожалуйста, ваше имя.

@@ -1,0 +1,147 @@
+## speech_list_judge_main_c08
+1 r646#4 [калька; калька]
+ -1 Guess I said it wrong.\nShoulda wrote that down. | наверное, я неправильно сказал.\nнадо было записать.
+ E: Don't tell me you forgot\nthe password.
+ O: не говори мне, что ты забыл\nпароль.
+ N: только не говори, что ты забыл\nпароль.
+ W: «don't tell me» → не «не говори мне»
+ +1 What? No, of course not.\nI'll get it, I'll get it. | что? нет, конечно, нет.\nя вспомню, вспомню.
+2 r646#6 [калька; калька]
+ -1 Guess I gave him the wrong password.\nWhat was it again? | наверное, я назвал не тот пароль.\nкакой же он был?
+ E: Don't tell me you forgot\nthe password.
+ O: не говори мне, что ты забыл\nпароль.
+ N: только не говори, что ты забыл\nпароль.
+ W: «don't tell me» → не «не говори мне»
+ +1 It's fine! We'll be fine. | все нормально! все будет хорошо.
+3 r648#4 [смысл; смысл]
+ -1 What? No, of course not.\nI'll get it, I'll get it. | что? нет, конечно, нет.\nя вспомню, вспомню.
+ E: You ever been mooned?
+ O: тебя когда-нибудь лунали?
+ N: тебе когда-нибудь показывали "луну"?
+ W: «лунали» — несуществующее слово; mooned — показать голый зад
+ +1 I'm looking for a guy named Moon. | я ищу парня по имени луна.
+4 r648#6 [смысл; смысл]
+ -1 It's fine! We'll be fine. | все нормально! все будет хорошо.
+ E: You ever been mooned?
+ O: тебя когда-нибудь лунали?
+ N: тебе когда-нибудь показывали "луну"?
+ W: «лунали» — несуществующее слово; mooned — показать голый зад
+ +1 I'm looking for a guy named Moon. | я ищу парня по имени луна.
+5 r651#4 [калька; калька]
+ -1 Can I talk to Moon? | можно поговорить с луной?
+ E: ...He says he wants steak.\nPick one for him.
+ O: ...он говорит, что хочет стейк.\nвыберите ему один.
+ N: ...он говорит, что хочет стейк.\nвыберите, какой.
+ W: «pick one for him» → не «выберите ему один»
+ +1 (Onto step two.\nThe second password is...) | (переходим ко второму шагу.\nвторой пароль...)
+6 r656#4 [калька; калька]
+ -1 Ugh, why'd they have to make this so complicated?\nI'm gonna get it this time! | уф, зачем они все так усложнили?\nв этот раз у меня получится!
+ E: You hungry, man? I can go grab\nyou something if you want.
+ O: проголодался, чувак? я могу сходить захватить\nтебе что-нибудь, если хочешь.
+ N: проголодался, чувак? могу сбегать\nтебе за чем-нибудь, если хочешь.
+ W: «go grab you something» → не «сходить захватить»
+ +1 No, it's part of this damn password.\nThough now that you mention it... | нет, это часть этого чёртова пароля.\nхотя, раз уж ты заговорил об этом...
+7 r657#4 [калька; калька]
+ -1 You hungry, man? I can go grab\nyou something if you want. | проголодался, чувак? могу сбегать\nтебе за чем-нибудь, если хочешь.
+ E: No, it's part of this damn password.\nThough now that you mention it...
+ O: нет, это часть этого чертового пароля.\nхотя, раз уж ты упомянул...
+ N: нет, это часть этого чёртова пароля.\nхотя, раз уж ты заговорил об этом...
+ W: «now that you mention it» → не «раз уж ты упомянул»
+ +1 Ribeye, well done. | рибай, хорошо прожаренный.
+8 r657#6 [калька; калька]
+ -1 You're not placing an order\nfor dinner here, right? | ты же не будешь заказывать\nужин здесь, правда?
+ E: I'm <font_kind=yakuza_italic>trying</font_kind> to get this damn password.\nThough now that you mention it...
+ O: я пытаюсь вспомнить этот чертов пароль.\nхотя, раз уж ты упомянул...
+ N: я пытаюсь вспомнить этот чёртов пароль.\nхотя, раз уж ты заговорил об этом...
+ W: то же
+ +1 Ribeye, well done. | рибай, хорошо прожаренный.
+9 r661#4 [калька; калька]
+ -1 Chateaubriand, blue. | шатобриан, с кровью.
+ E: Thank you for your order.\nEnjoy your meal.
+ O: спасибо за ваш заказ.\nприятного аппетита.
+ N: благодарим за заказ.\nприятного аппетита.
+ W: «thank you for your order» → не «спасибо за ваш заказ»
+ +1 Nice goin', Tak! | отлично сработано, так!
+10 r661#6 [калька; калька]
+ -1 Chateaubriand, blue. | шатобриан, с кровью.
+ E: Thank you for your order.\nEnjoy your meal.
+ O: спасибо за ваш заказ.\nприятного аппетита.
+ N: благодарим за заказ.\nприятного аппетита.
+ W: «thank you for your order» → не «спасибо за ваш заказ»
+ +1 Yeah! Nice goin', Tak! | да! отлично сработано, так!
+## speech_list_judge_main_c09
+11 r0#4 [калька; калька]
+ E: Smoke continues to billow out of\nthe Champion District fire as we speak.
+ O: дым продолжает валить из\nрайона чемпиона, где пожар, пока мы говорим.
+ N: в эти минуты над районом чемпиона\nвсё ещё поднимается дым от пожара.
+ W: «as we speak» → не «пока мы говорим»; «где пожар» — оборванная конструкция
+ +1 The apparent cause is a small explosion which\ntook place in a covert gambling hall not long ago. | по предварительным данным, причиной стал небольшой взрыв,\nнедавно произошедший в подпольном игорном зале.
+12 r0#6 [калька; калька]
+ E: Smoke continues to billow out of\nthe Champion District fire as we speak.
+ O: дым продолжает валить из\nрайона чемпион, пока мы говорим.
+ N: в эти минуты над районом чемпион\nвсё ещё поднимается дым от пожара.
+ W: то же
+ +1 The apparent cause is a small explosion\nwhich took place in a covert gambling hall not long ago. | по предварительным данным, причиной стал небольшой взрыв,\nнедавно произошедший в подпольном игорном зале.
+13 r1#4 [смысл; смысл]
+ -1 Smoke continues to billow out of\nthe Champion District fire as we speak. | в эти минуты над районом чемпиона\nвсё ещё поднимается дым от пожара.
+ E: The apparent cause is a small explosion which\ntook place in a covert gambling hall not long ago.
+ O: очевидная причина - небольшой взрыв, который\nпроизошел в тайном игорном зале не так давно.
+ N: по предварительным данным, причиной стал небольшой взрыв,\nнедавно произошедший в подпольном игорном зале.
+ W: «apparent cause» — предполагаемая, а не «очевидная»; дефис вместо тире
+ +1 Eyewitnesses claim they heard the sound of explosives\nbeing detonated in the establishment. | очевидцы утверждают, что слышали\nв заведении звук взрыва.
+14 r1#6 [смысл; смысл]
+ -1 Smoke continues to billow out of\nthe Champion District fire as we speak. | в эти минуты над районом чемпион\nвсё ещё поднимается дым от пожара.
+ E: The apparent cause is a small explosion\nwhich took place in a covert gambling hall not long ago.
+ O: очевидная причина - небольшой взрыв,\nкоторый произошел в тайном игорном зале не так давно.
+ N: по предварительным данным, причиной стал небольшой взрыв,\nнедавно произошедший в подпольном игорном зале.
+ W: то же
+ +1 According to our sources, a grenade may have\nbeen detonated inside the building. | по данным наших источников, внутри здания\nмогла взорваться граната.
+15 r2#4 [калька; калька]
+ -1 The apparent cause is a small explosion which\ntook place in a covert gambling hall not long ago. | по предварительным данным, причиной стал небольшой взрыв,\nнедавно произошедший в подпольном игорном зале.
+ E: Eyewitnesses claim they heard the sound of explosives\nbeing detonated in the establishment.
+ O: очевидцы утверждают, что слышали звук взрывчатки,\nкоторая была взорвана в заведении.
+ N: очевидцы утверждают, что слышали\nв заведении звук взрыва.
+ W: «звук взрывчатки, которая была взорвана» — тавтология
+ +1 However, the building was deserted by the time firefighters\nand police arrived on the scene. | однако к прибытию пожарных и полиции\nв здании уже никого не было.
+16 r2#6 [калька; калька]
+ -1 The apparent cause is a small explosion\nwhich took place in a covert gambling hall not long ago. | по предварительным данным, причиной стал небольшой взрыв,\nнедавно произошедший в подпольном игорном зале.
+ E: According to our sources, a grenade may have\nbeen detonated inside the building.
+ O: согласно нашим источникам, граната могла быть\nвзорвана внутри здания.
+ N: по данным наших источников, внутри здания\nмогла взорваться граната.
+ W: «граната могла быть взорвана» — канцелярит
+ +1 However, the structure was deserted by the time\nfirefighters and police arrived on the scene. | однако к прибытию пожарных и полиции\nв здании уже никого не было.
+17 r3#4 [калька; калька]
+ -1 Eyewitnesses claim they heard the sound of explosives\nbeing detonated in the establishment. | очевидцы утверждают, что слышали\nв заведении звук взрыва.
+ E: However, the building was deserted by the time firefighters\nand police arrived on the scene.
+ O: однако здание было пусто к тому времени, как пожарные\nи полиция прибыли на место происшествия.
+ N: однако к прибытию пожарных и полиции\nв здании уже никого не было.
+ W: «здание было пусто к тому времени, как» — дословно
+ +1 With the horror of gang violence still fresh in our minds,\nthe incident only raises tension across the city. | на фоне недавних бандитских разборок\nэтот инцидент лишь усиливает напряжённость в городе.
+18 r3#6 [калька; калька]
+ -1 According to our sources, a grenade may have\nbeen detonated inside the building. | по данным наших источников, внутри здания\nмогла взорваться граната.
+ E: However, the structure was deserted by the time\nfirefighters and police arrived on the scene.
+ O: однако здание было пусто к тому времени, как\nпожарные и полиция прибыли на место происшествия.
+ N: однако к прибытию пожарных и полиции\nв здании уже никого не было.
+ W: то же
+ +1 With Kamurocho's gang violence still fresh in our minds,\ntension is high throughout the city. | на фоне недавних бандитских разборок в камурочо\nнапряжённость в городе остаётся высокой.
+19 r6#4 [калька; калька]
+ -1 Sounds like the plan didn't go so well. | похоже, план не удался.
+ E: They were desperate.\nStill, we did manage to talk to Hamura.
+ O: они были в отчаянии.\nтем не менее, нам удалось поговорить с хамурой.
+ N: они были в отчаянии.\nно с хамурой нам всё-таки удалось поговорить.
+ W: «still» → не «тем не менее»
+ +1 Which is how you found out Shono is the one\ngiving him orders, right? Not Director Kido. | так ты и узнал, что приказы ему отдаёт\nшоно, верно? не директор кидо.
+20 r6#6 [калька; калька]
+ -1 Yikes... Sounds like the plan\ndidn't go so well. | упс... похоже, план\nне удался.
+ E: They were desperate.\nStill, we did manage to talk to Hamura.
+ O: они были в отчаянии.\nтем не менее, нам удалось поговорить с хамурой.
+ N: они были в отчаянии.\nно с хамурой нам всё-таки удалось поговорить.
+ W: «still» → не «тем не менее»
+ +1 And... that's how you found out Shono is the one\ngiving him orders, yes? Not Director Kido. | и... так ты и узнал, что приказы ему\nотдаёт шоно, да? не директор кидо.
+21 r7#4 [формат; имя/термин]
+ -1 They were desperate.\nStill, we did manage to talk to Hamura. | они были в отчаянии.\nно с хамурой нам всё-таки удалось поговорить.
+ E: Which is how you found out Shono is the one\ngiving him orders, right? Not Director Kido.
+ O: именно так ты узнал, что шoно \n отдает ему приказы, верно? не директор кидо.
+ N: так ты и узнал, что приказы ему отдаёт\nшоно, верно? не директор кидо.
+ W: латинская «o» в «шoно»; пробелы у переноса
+ +1 Yup. At least, that's the\nlook he was giving us. | ага. во всяком случае, это\nчиталось в его взгляде.

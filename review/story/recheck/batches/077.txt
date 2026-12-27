@@ -1,0 +1,183 @@
+## speech_list_judge_main_c06
+1 r379#4 [калька; калька]
+ -1 Kaito-san. | кайто-сан.
+ E: I'm kinda bummed you started the party\nwithout me, man. I'm raring to go.
+ O: я немного расстроен, что ты начал вечеринку\nбез меня, чувак. я весь горю.
+ N: я немного расстроен, что ты начал вечеринку\nбез меня, чувак. я так и рвусь в бой.
+ W: «I'm raring to go» → не «я весь горю»
+ +1 What the hell!? | чего-о!?
+2 r379#6 [калька; калька]
+ -1 Oh, Kaito-san. | о, кайто-сан.
+ E: I'm kinda bummed you started the party without me, man.\nI'm raring to go.
+ O: я немного расстроен, что ты начал вечеринку без меня, чувак.\nя весь горю.
+ N: я немного расстроен, что ты начал вечеринку без меня, чувак.\nя так и рвусь в бой.
+ W: то же, вариант #6
+ +1 Wh-What!? | ч-что!?
+3 r380#4 [калька; калька]
+ -1 I'm kinda bummed you started the party\nwithout me, man. I'm raring to go. | я немного расстроен, что ты начал вечеринку\nбез меня, чувак. я так и рвусь в бой.
+ E: What the hell!?
+ O: что за черт!?
+ N: чего-о!?
+ W: возмущённое «what the hell!?» → не «что за черт!?» (тот же текст и оригинал, что у speech_list_judge_main_c05:table/#218:#4)
+ +1 Not a second too late. Mind taking care\nof these guys? I've gotta get after Mafuyu. | как раз вовремя. не мог бы ты разобраться\nс этими парнями? мне нужно догнать мафую.
+4 r381#4 [смысл; смысл]
+ -1 What the hell!? | чего-о!?
+ E: Not a second too late. Mind taking care\nof these guys? I've gotta get after Mafuyu.
+ O: в самый последний момент. не мог бы ты разобраться\nс этими парнями? мне нужно догнать мафую.
+ N: как раз вовремя. не мог бы ты разобраться\nс этими парнями? мне нужно догнать мафую.
+ W: «not a second too late» — как раз вовремя; «в самый последний момент» звучит как упрёк
+ +1 Mafuyu-chan?\nShe's not in trouble is she? | мафую-тян?\nона не в беде?
+5 r383#6 [калька; калька]
+ -1 Mafuyu-chan?\nWho're these chumps? | мафую-тян?\nкто эти болваны?
+ E: Just do it! See you soon!
+ O: просто сделай это! увидимся!
+ N: просто разберись! увидимся!
+ W: «just do it!» → не «просто сделай это!»
+ +1 I get it now.\nYou guys are tailin' Mafuyu-chan, huh? | теперь понятно.\nвы, ребята, следите за мафую-тян, да?
+6 r403#4 [калька; калька]
+ -1 Kaito-san helped, too.\nDon't forget to thank him later. | кайто-сан тоже помог.\nне забудь поблагодарить его позже.
+ E: I don't understand, though.\nWhy would the yakuza come after me?
+ O: я не понимаю, правда.\nзачем якудза преследовать меня?
+ N: только я не понимаю...\nзачем якудза за мной охотиться?
+ W: «I don't understand, though» → не «я не понимаю, правда»
+ +1 Sorry, gimme a second. | извини, секунду.
+7 r408#6 [калька; калька]
+ -1 Glad to hear it. | рад слышать.
+ E: And just so you know,\nI'm tailing that van now.
+ O: и просто чтобы ты знал,\nя сейчас слежу за тем фургоном.
+ N: и кстати, я сейчас\nслежу за тем фургоном.
+ W: «just so you know» → не «просто чтобы ты знал»
+ +1 Van...? The one they tried to\nshove Mafuyu into? | фургон...? тот, в который они пытались\nзапихнуть мафую?
+8 r415#4 [калька; калька]
+ -1 Why would the Kyorei go after Mafuyu? | зачем кёрей преследовать мафую?
+ E: We might be better off asking them that in person.\nThink you can head over now?
+ O: лучше спросить их об этом лично.\nдумаешь, сможешь приехать сейчас?
+ N: лучше спросить их об этом лично.\nсможешь сейчас подъехать?
+ W: «think you can head over now?» → не «думаешь, сможешь приехать сейчас?»
+ +1 No, I need to make sure Mafuyu gets home\nsafe first. I'll call you later. | нет, сначала мне нужно убедиться, что мафую\nблагополучно доберётся до дома. я позвоню тебе позже.
+9 r415#6 [калька; калька]
+ -1 Why would the Kyorei go after Mafuyu? | зачем кёрей преследовать мафую?
+ E: Well, maybe we better ask them in person.\nThink you can head over now?
+ O: ну, может быть, лучше спросить их лично.\nдумаешь, сможешь приехать сейчас?
+ N: ну, может быть, лучше спросить их лично.\nсможешь сейчас подъехать?
+ W: то же, вариант #6
+ +1 No, I need to make sure she gets home safe first.\nI'll call you later. | нет, сначала мне нужно убедиться, что она благополучно доберётся до дома.\nя позвоню тебе позже.
+10 r416#4 [калька; калька]
+ -1 We might be better off asking them that in person.\nThink you can head over now? | лучше спросить их об этом лично.\nсможешь сейчас подъехать?
+ E: No, I need to make sure Mafuyu gets home\nsafe first. I'll call you later.
+ O: нет, мне нужно убедиться, что мафую доберётся домой\nв безопасности. я позвоню тебе позже.
+ N: нет, сначала мне нужно убедиться, что мафую\nблагополучно доберётся до дома. я позвоню тебе позже.
+ W: «gets home safe» → не «доберётся домой в безопасности»
+ +1 I'll be fine, don't worry. | со мной всё будет хорошо, не волнуйся.
+11 r416#6 [калька; калька]
+ -1 Well, maybe we better ask them in person.\nThink you can head over now? | ну, может быть, лучше спросить их лично.\nсможешь сейчас подъехать?
+ E: No, I need to make sure she gets home safe first.\nI'll call you later.
+ O: нет, мне нужно убедиться, что она доберётся домой в безопасности.\nя позвоню тебе позже.
+ N: нет, сначала мне нужно убедиться, что она благополучно доберётся до дома.\nя позвоню тебе позже.
+ W: то же, вариант #6
+ +1 I'll be fine, don't worry. | со мной всё будет хорошо, не волнуйся.
+12 r417#4 [калька; калька]
+ -1 No, I need to make sure Mafuyu gets home\nsafe first. I'll call you later. | нет, сначала мне нужно убедиться, что мафую\nблагополучно доберётся до дома. я позвоню тебе позже.
+ E: I'll be fine, don't worry.
+ O: я буду в порядке, не волнуйся.
+ N: со мной всё будет хорошо, не волнуйся.
+ W: «I'll be fine» → не «я буду в порядке»
+ +1 Izumida-san says he'll send\nsome officers over for me. | изумида-сан сказал, что пришлёт\nза мной полицейских.
+13 r417#6 [калька; калька]
+ -1 No, I need to make sure she gets home safe first.\nI'll call you later. | нет, сначала мне нужно убедиться, что она благополучно доберётся до дома.\nя позвоню тебе позже.
+ E: I'll be fine, don't worry.
+ O: я буду в порядке, не волнуйся.
+ N: со мной всё будет хорошо, не волнуйся.
+ W: «I'll be fine» → не «я буду в порядке»
+ +1 Izumida-san says he'll send\nsome officers over for me. | изумида-сан сказал, что пришлёт\nза мной полицейских.
+14 r418#4 [калька; калька]
+ -1 I'll be fine, don't worry. | со мной всё будет хорошо, не волнуйся.
+ E: Izumida-san says he'll send\nsome officers over for me.
+ O: изумида-сан сказал, что пришлёт\nко мне несколько офицеров.
+ N: изумида-сан сказал, что пришлёт\nза мной полицейских.
+ W: «send some officers over» → не «пришлёт ко мне несколько офицеров»
+ +1 The Kyorei Clan is a Kansai-based group, yes?\nThey're the ones who were harassing me? | клан кёрей базируется в кансае, да?\nэто они меня донимали?
+15 r418#6 [калька; калька]
+ -1 I'll be fine, don't worry. | со мной всё будет хорошо, не волнуйся.
+ E: Izumida-san says he'll send\nsome officers over for me.
+ O: изумида-сан сказал, что пришлёт\nко мне несколько офицеров.
+ N: изумида-сан сказал, что пришлёт\nза мной полицейских.
+ W: «send some officers over» → не «пришлёт ко мне несколько офицеров»
+ +1 ...Aren't the Kyorei Clan based in Kansai?\nYou said that was them back there? | ...разве клан кёрей не базируется в кансае?\nты сказал, что это были они?
+16 r420#4 [калька; калька]
+ -1 The Kyorei Clan is a Kansai-based group, yes?\nThey're the ones who were harassing me? | клан кёрей базируется в кансае, да?\nэто они меня донимали?
+ E: Looks like it.\nAs for why...
+ O: похоже на то.\nчто касается причины...
+ N: похоже на то.\nа зачем...
+ W: «as for why» → не «что касается причины»
+ +1 It was probably to get revenge\non the justice system. | вероятно, чтобы отомстить\nсистеме правосудия.
+17 r420#6 [калька; калька]
+ -1 ...Aren't the Kyorei Clan based in Kansai?\nYou said that was them back there? | ...разве клан кёрей не базируется в кансае?\nты сказал, что это были они?
+ E: Looks like it.\nAs for why...
+ O: похоже на то.\nчто касается причины...
+ N: похоже на то.\nа зачем...
+ W: «as for why» → не «что касается причины»
+ +1 To get revenge on\nthe justice system. | чтобы отомстить\nсистеме правосудия.
+18 r423#6 [калька; калька]
+ -1 The Mole killed three of their guys, right?\nBut he's still out there somewhere. | крот убил троих их парней, верно?\nно он всё ещё где-то там.
+ E: Wait... If that's their reasoning,\nwhy target me?
+ O: подожди... если это их рассуждения,\nзачем им преследовать меня?
+ N: подожди... если они так рассуждают,\nзачем им преследовать меня?
+ W: «if that's their reasoning» → не «если это их рассуждения»
+ +1 Aren't there other people who would\nmake more sense? | разве нет других людей, которые были бы\nболее логичной целью?
+19 r428#4 [калька; калька]
+ -1 Uh, what? That is ridiculous! | э-э, что? это смешно!
+ E: Er, I shouldn't be making\njokes right now. Sorry.
+ O: эм, мне не следует шутить\nпрямо сейчас. извини.
+ N: эм, сейчас не время шутить.\nизвини.
+ W: «I shouldn't be making jokes right now» → не «мне не следует шутить прямо сейчас»
+ +1 Yeah, it's still a little fresh... | да, ещё немного рановато...
+20 r430#4 [калька; калька]
+ -1 Yeah, it's still a little fresh... | да, ещё немного рановато...
+ E: I think it was probably to get to me.
+ O: я думаю, это, вероятно, было сделано, \n чтобы добраться до меня.
+ N: думаю, через тебя хотели\nдобраться до меня.
+ W: «I think it was probably to get to me» → не «это, вероятно, было сделано, чтобы»
+ +1 Huh? | а?
+21 r433#4 [калька; калька]
+ -1 I got kinda...\ninvolved with the Kyorei Clan. | я немного...\nсвязался с кланом кёрей.
+ E: That's gotta have something\nto do with this.
+ O: это должно иметь какое-то\nотношение к этому.
+ N: наверняка дело\nв этом.
+ W: «that's gotta have something to do with this» → не «это должно иметь какое-то отношение к этому»
+ +1 What are you doing messing with yakuza? | зачем ты связываешься с якудза?
+22 r433#6 [калька; калька]
+ -1 The Kyorei aren't too happy with me. | кёрей не слишком мной довольны.
+ E: So... that might be\nthe root of all this.
+ O: так что... это может быть\nкорнем всего этого.
+ N: так что... возможно,\nвсё дело в этом.
+ W: «the root of all this» → не «корнем всего этого»
+ +1 You're mixed up with\nKamurocho yakuza...? | ты связан с\nякудза камурочо...?
+23 r434#4 [калька; калька]
+ -1 That's gotta have something\nto do with this. | наверняка дело\nв этом.
+ E: What are you doing messing with yakuza?
+ O: что ты делаешь, связываясь с якудза?
+ N: зачем ты связываешься с якудза?
+ W: «what are you doing messing with» → не «что ты делаешь, связываясь с»
+ +1 What is it? | что такое?
+24 r436#4 [грамматика; ты/вы, род, склонение]
+ -1 What is it? | что такое?
+ E: I saw them hit you earlier.\nAre you hurt?
+ O: я видел, как они ударили тебя раньше.\nты ранен?
+ N: я видела, как они тебя ударили.\nты ранен?
+ W: говорит мафую — женский род
+ +1 Uh... No. | э-э... нет.
+25 r441#4 [калька; калька]
+ -1 I'll sort this out with those Kyorei guys. | я разберусь с этими парнями из\nкёрей.
+ E: You can't!\nThat's not safe!
+ O: ты не можешь!\nэто небезопасно!
+ N: нельзя!\nэто опасно!
+ W: «you can't!» → не «ты не можешь!»
+ +1 Don't worry about me, okay?\nI'll stay far away from Kamurocho for a while. | не волнуйся за меня, ладно?\nя на время останусь подальше от камурочо.
+26 r441#6 [калька; калька]
+ -1 I'm gonna have a chat\nwith the Kyorei Clan. | я поговорю\nс кланом кёрей.
+ E: You can't.\nIt's not safe.
+ O: ты не можешь.\nэто небезопасно.
+ N: нельзя.\nэто опасно.
+ W: то же, вариант #6
+ +1 I'll be fine, really. I'll stay as far away\nfrom Kamurocho as I can. | всё будет хорошо, правда. я буду держаться как можно дальше\nот камурочо.

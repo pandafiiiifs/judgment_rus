@@ -1,0 +1,155 @@
+## speech_list_judge_main_c11
+1 r50#4 [калька; калька]
+ -1 Only the most skilled killer could\npull something like that off. | только самый умелый убийца\nмог такое провернуть.
+ E: In other words...\nThe assassin you and Shono have been using.
+ O: другими словами...\nубийца, которого ты и сёно использовали.
+ N: другими словами...\nубийца, услугами которого пользовались ты и сёно.
+ W: «которого ты и сёно использовали» — дословно
+ +1 Heh, think you struck a nerve. | хех, кажется, ты задел его\nза живое.
+2 r52#4 [смысл; смысл]
+ -1 In other words...\nThe assassin you and Shono have been using. | другими словами...\nубийца, услугами которого пользовались ты и сёно.
+ E: Heh, think you struck a nerve.
+ O: хех, думаешь, ты задел его за \n живое.
+ N: хех, кажется, ты задел его\nза живое.
+ W: «think you struck a nerve» — утверждение, а не вопрос «думаешь»
+ +1 You're a real crack detective, Yagami. | а ты отличный сыщик, ягами.
+3 r53#4 [калька; калька]
+ -1 Heh, think you struck a nerve. | хех, кажется, ты задел его\nза живое.
+ E: You're a real crack detective, Yagami.
+ O: ты настоящий детектив, ягами.
+ N: а ты отличный сыщик, ягами.
+ W: «crack detective» — первоклассный сыщик; «ты настоящий детектив» — дословно
+ +1 You know, I personally funded his time at law school.\nHe never would've passed the bar without me. | знаешь, я лично оплачивал его обучение на юриста.\nон бы никогда не сдал экзамен без меня.
+4 r61#4 [калька; калька]
+ -1 You're doing good, Yagami.\nJust lemme know if you need the instruments. | ты хорошо справляешься, ягами.\nесли понадобятся инструменты — только скажи.
+ E: Tak. What are you going to ask next?
+ O: так. что ты собираешься спросить дальше?
+ N: так. о чём спросишь дальше?
+ W: «what are you going to ask next» → не «что ты собираешься спросить дальше»
+ +1 Who the Mole is. Hamura's the only one\nwho knows his true identity. | кто такой крот. хамура — единственный, кто\nзнает его настоящее имя.
+5 r61#6 [калька; калька]
+ -1 You're doin' good, Yagami. Remember, just say the word...\nand I'll bring out some of my favorite toys. | ты хорошо справляешься, ягами. помни: только скажи...\nи я принесу пару моих любимых игрушек.
+ E: Tak. What are you going to\nask Hamura next?
+ O: так. что ты собираешься\nспросить у хамуры дальше?
+ N: так. о чём ты\nспросишь хамуру дальше?
+ W: то же
+ +1 Who the Mole is. The only one who knows\nhis identity... is Hamura himself. | кто такой крот. единственный, кто знает\nего настоящее имя... это сам хамура.
+6 r67#4 [калька; калька]
+ -1 Oh is he now!? I'd love to have\na "chat" with the lad... | да неужели!? я бы с удовольствием\n"поболтал" с этим парнем...
+ E: Keep dreaming, pal. He'd wipe the floor\nwith your backcountry ass.
+ O: мечтай, приятель. он бы вытер пол\nтвоей деревенской задницей.
+ N: мечтай, приятель. он бы размазал по полу\nтвою деревенскую задницу.
+ W: «wipe the floor with» → не «вытер пол»
+ +1 Enough, Hamura. Tell us who the Mole is.\nAnd how you started working with him. | хватит, хамура. расскажи нам, кто такой крот.\nи как ты начал с ним работать.
+7 r67#6 [калька; калька]
+ -1 Heh, let him come.\nI could use a new punching bag. | хех, пусть приходит.\nмне не помешает новая боксёрская груша.
+ E: Keep dreaming, pal. He'd wipe the floor\nwith your backcountry ass.
+ O: мечтай, приятель. он бы вытер пол\nтвоей деревенской задницей.
+ N: мечтай, приятель. он бы размазал по полу\nтвою деревенскую задницу.
+ W: «wipe the floor with» → не «вытер пол»
+ +1 Tell us who the Mole is. Is he just a killer?\nHow did you start working with him? | расскажи нам, кто такой крот. он просто убийца?\nкак ты начал с ним работать?
+8 r73#4 [калька; калька]
+ -1 All right, all right!\nI'll talk! | ладно, ладно!\nя всё расскажу!
+ E: That's almost a shame!\nI like when it's tool time.
+ O: а жаль!\nмне нравится, когда приходит время инструментов.
+ N: а жаль!\nобожаю, когда в ход идут инструменты.
+ W: «tool time» → не «время инструментов»
+ +1 Now, who is the Mole? | итак, кто такой крот?
+9 r75#4 [калька; калька]
+ -1 Now, who is the Mole? | итак, кто такой крот?
+ E: ...At first, he was just an informant feeding\noff the chaos that breeds in Kamurocho like flies.
+ O: ...сначала он был просто информатором, кормящимся\nот хаоса, который плодится в камурочо, как мухи.
+ N: ...сначала он был простым информатором и кормился\nхаосом, что плодится в камурочо, как мухи.
+ W: «кормящимся от хаоса» — неверное управление
+ +1 An informant? | информатором?
+10 r75#6 [калька; калька]
+ -1 Now, who is the Mole? | итак, кто такой крот?
+ E: The Mole... At first, he was just an informant.\nFeeding off the chaos that is Kamurocho.
+ O: крот... сначала он был просто информатором,\nкормящимся от хаоса камурочо.
+ N: крот... сначала он был простым информатором,\nкормился хаосом камурочо.
+ W: то же
+ +1 An informant? | информатором?
+11 r77#4 [калька; калька]
+ -1 An informant? | информатором?
+ E: Yup. And he was trained by one\nof the best in the business.
+ O: ага. и он был обучен одним\nиз лучших в этом деле.
+ N: ага. и учил его один\nиз лучших в этом деле.
+ W: «он был обучен» — страдательный оборот по-английски
+ +1 Rose to prominence after the cops busted his mentor,\nand that made the Mole the top guy in the biz. | когда копы повязали его наставника, крот пошёл в гору\nи стал лучшим в этом бизнесе.
+12 r77#6 [калька; калька]
+ -1 An informant? | информатором?
+ E: Yup. A good one. Trained by\none of the best in the business.
+ O: ага. хороший информатор. обучен\nодним из лучших в этом деле.
+ N: ага. хороший информатор. учил его\nодин из лучших в этом деле.
+ W: то же
+ +1 But the cops finally busted his mentor.\nAnd the Mole filled the gap when he was gone. | но копы в конце концов повязали его наставника.\nи крот занял его место, когда тот ушёл.
+13 r80#4 [калька; калька]
+ -1 Rose to prominence after the cops busted his mentor,\nand that made the Mole the top guy in the biz. | когда копы повязали его наставника, крот пошёл в гору\nи стал лучшим в этом бизнесе.
+ E: One of those situations where the student surpassed\nthe master. Nobody could beat his intel.
+ O: одна из тех ситуаций, когда ученик превзошёл\nучителя. никто не мог сравниться с его разведданными.
+ N: тот случай, когда ученик превзошёл\nучителя. ни у кого не было таких сведений, как у него.
+ W: «никто не мог сравниться с его разведданными» — неграмотно
+ +1 Could get his hands on anything you needed, too.\nGuns, forged documents, you name it. | мог достать всё, что тебе нужно.\nоружие, поддельные документы, что угодно.
+14 r81#6 [калька; калька]
+ -1 Turns out, the student had become the master.\nThe guy had the best info in town. | оказалось, что ученик стал мастером.\nу парня была лучшая информация в городе.
+ E: Guns, forged documents, you name it.\nHe could supply whatever you wanted.
+ O: оружие, поддельные документы, что угодно.\nон мог предоставить всё, что ты пожелаешь.
+ N: оружие, поддельные документы, что угодно.\nон мог достать всё, что пожелаешь.
+ W: «предоставить всё, что ты пожелаешь» — канцелярит
+ +1 Before long, we'd formed a nice little partnership\nand made a name for ourselves. | вскоре у нас сложилось неплохое партнёрство,\nи мы сделали себе имя.
+15 r82#4 [калька; калька]
+ -1 Could get his hands on anything you needed, too.\nGuns, forged documents, you name it. | мог достать всё, что тебе нужно.\nоружие, поддельные документы, что угодно.
+ E: Before long we'd formed a nice little partnership.\nStarted making a name for ourselves.
+ O: вскоре мы заключили неплохое партнёрство.\nначали делать себе имя.
+ N: вскоре у нас сложилось неплохое партнёрство.\nначали делать себе имя.
+ W: «заключили партнёрство» — дословно
+ +1 Thinking about it...\nIt's been about 20 years now. | если подумать...\nпрошло уже около 20 лет.
+16 r82#6 [калька; калька]
+ -1 Guns, forged documents, you name it.\nHe could supply whatever you wanted. | оружие, поддельные документы, что угодно.\nон мог достать всё, что пожелаешь.
+ E: Before long, we'd formed a nice little partnership\nand made a name for ourselves.
+ O: вскоре мы заключили неплохое партнёрство\nи сделали себе имя.
+ N: вскоре у нас сложилось неплохое партнёрство,\nи мы сделали себе имя.
+ W: то же
+ +1 Think it's been about...\ntwenty years now. | думаю, прошло около...\nдвадцати лет.
+17 r86#4 [калька; калька]
+ -1 Once I got the gig as captain of the Matsugane Family,\nI started relying on him even more. | получив место капитана семьи мацуганэ,\nя стал ещё больше полагаться на него.
+ E: Lemme tell you, the guy could dispose of a corpse\nlike it was the easiest damn thing in the world.
+ O: скажу тебе, этот парень мог избавиться от трупа\nтак, будто это было самой лёгкой чертовщиной в мире.
+ N: скажу тебе, этот парень избавлялся от трупов\nтак, будто это проще простого.
+ W: «самой лёгкой чертовщиной в мире» — дословно
+ +1 He had nerves of steel.\nAnd he's never even sworn up. | у него были стальные нервы.\nи при этом он даже не был якудза.
+18 r86#6 [калька; калька]
+ -1 Once I got the gig as Matsugane Family captain,\nI relied on the Mole even more. | получив место капитана семьи мацуганэ,\nя стал ещё больше полагаться на крота.
+ E: Lemme tell you, guy could dispose of a corpse fast.\nLike it was the easiest damn thing in the world.
+ O: скажу тебе, этот парень мог быстро избавиться от трупа.\nбудто это было самой лёгкой чертовщиной в мире.
+ N: скажу тебе, этот парень мигом избавлялся от трупов.\nбудто это проще простого.
+ W: то же
+ +1 He had nerves of steel.\nAnd he never even swore up. | у него были стальные нервы.\nи при этом он даже не был якудза.
+19 r87#4 [смысл; смысл, имя/термин]
+ -1 Lemme tell you, the guy could dispose of a corpse\nlike it was the easiest damn thing in the world. | скажу тебе, этот парень избавлялся от трупов\nтак, будто это проще простого.
+ E: He had nerves of steel.\nAnd he's never even sworn up.
+ O: у него были стальные нервы.\nи он никогда не давал клятву.
+ N: у него были стальные нервы.\nи при этом он даже не был якудза.
+ W: «never sworn up» — не вступал в якудза, а не «никогда не давал клятву»
+ +1 Flash forward to a couple years ago.\nHe said he was ready to start doing hits. | перенесёмся на пару лет назад.\nон сказал, что готов начать убивать.
+20 r87#6 [смысл; смысл, имя/термин]
+ -1 Lemme tell you, guy could dispose of a corpse fast.\nLike it was the easiest damn thing in the world. | скажу тебе, этот парень мигом избавлялся от трупов.\nбудто это проще простого.
+ E: He had nerves of steel.\nAnd he never even swore up.
+ O: у него были стальные нервы.\nи он никогда не давал клятву.
+ N: у него были стальные нервы.\nи при этом он даже не был якудза.
+ W: «never sworn up» — не вступал в якудза, а не «никогда не давал клятву»
+ +1 Then, couple years ago.\nHe said he was ready to do hits. | а пару лет назад\nон сказал, что готов убивать.
+21 r93#4 [калька; калька]
+ -1 Honestly, I wasn't that big\non the whole murder thing. | честно говоря, я не был в восторге\nот всей этой темы с убийствами.
+ E: But the dangerous shit's\nwhat really brings in the cash.
+ O: но опасные дела\nдействительно приносят деньги.
+ N: но настоящие деньги\nприносят как раз опасные дела.
+ W: «действительно приносят деньги» — дословно
+ +1 So, I started touting his "services"\naround the darker side of Kamurocho. | так что я начал предлагать его "услуги"\nв тёмных кругах камурочо.
+22 r93#6 [калька; калька]
+ -1 If I'm bein' honest,\nhits weren't my thing. | если честно,\nубийства были не по моей части.
+ E: But... that dangerous shit\nbrings in the real cash.
+ O: но... опасные дела\nприносят реальные деньги.
+ N: но... настоящие деньги\nприносят как раз опасные дела.
+ W: то же
+ +1 So, I started spreading his "services"\naround the darker side of Kamurocho. | так что я начал предлагать его "услуги"\nв тёмных кругах камурочо.

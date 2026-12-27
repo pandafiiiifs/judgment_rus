@@ -1,0 +1,176 @@
+## speech_list_judge_main_c10
+1 r152#4 [калька; калька]
+ -1 You know, that might actually work. Just point me\nto a club and we'll go from there. | знаешь, это может сработать. просто подскажи,\nв какой клуб идти, а там посмотрим.
+ E: Lemme see... Why don't you try Alvin,\nover on Tenkaichi Street?
+ O: давай посмотрим... почему бы тебе не попробовать "элвин",\nна улице тэнкаити?
+ N: дай подумать... может, попробуешь "элвин"\nна улице тэнкаити?
+ W: «lemme see» → не «давай посмотрим»; лишняя запятая
+ +1 All right, I'll head over now. | хорошо, я сейчас туда отправлюсь.
+2 r152#6 [калька; калька]
+ -1 I see... That might actually work.\nJust point me to the nearest club. | понятно... это может сработать.\nпросто укажи мне на ближайший клуб.
+ E: Lemme see... Why don't you try\nAlvin, over on Tenkaichi Street?
+ O: давай посмотрим... почему бы тебе не попробовать\n"элвин", на улице тэнкаити?
+ N: дай подумать... может, попробуешь\n"элвин" на улице тэнкаити?
+ W: то же
+ +1 Okay, sure. I'll head over now. | хорошо, конечно. я сейчас туда отправлюсь.
+3 r157#4 [калька; калька]
+ -1 Please, it's not exactly possible right now. | пожалуйста, сейчас это невозможно.
+ E: It better be fucking possible!
+ O: это должно быть, чёрт возьми, возможно!
+ N: так сделай, чтоб было возможно!
+ W: «it better be fucking possible» → не «это должно быть, чёрт возьми, возможно»
+ +1 With how fast your management costs're rising,\nof course your protection's gonna cost more! | раз ваши расходы на управление так быстро растут,\nзащита, ясное дело, тоже дорожает!
+4 r157#6 [калька; калька]
+ -1 Please, it's not exactly possible... | пожалуйста, сейчас это невозможно...
+ E: It better be fucking possible!
+ O: это должно быть, чёрт возьми, возможно!
+ N: так сделай, чтоб было возможно!
+ W: «it better be fucking possible» → не «это должно быть, чёрт возьми, возможно»
+ +1 When management costs go up,\nprotection goes up right along with it! | когда управленческие расходы растут,\nцена защиты растёт вместе с ними!
+5 r158#4 [калька; калька]
+ -1 It better be fucking possible! | так сделай, чтоб было возможно!
+ E: With how fast your management costs're rising,\nof course your protection's gonna cost more!
+ O: с тем, как быстро растут ваши управленческие расходы,\nконечно, ваша защита будет стоить дороже!
+ N: раз ваши расходы на управление так быстро растут,\nзащита, ясное дело, тоже дорожает!
+ W: «с тем, как быстро растут... ваша защита будет стоить» — дословно
+ +1 N-No... | н-нет...
+6 r159#6 [калька; калька]
+ -1 When management costs go up,\nprotection goes up right along with it! | когда управленческие расходы растут,\nцена защиты растёт вместе с ними!
+ E: N-No way...
+ O: н-никак...
+ N: н-не может быть...
+ W: «no way» → не «никак»
+ +1 Tak, take a look.\nThose thugs are Matsugane boys for sure. | так, взгляни.\nэти головорезы точно из мацуганэ.
+7 r162#6 [калька; калька]
+ -1 Yeah, looks like. | да, похоже на то.
+ E: You can step in if you want?\nI dunno, that guy might appreciate it.
+ O: можешь вмешаться, если хочешь?\nне знаю, этот парень может быть благодарен.
+ N: можешь вмешаться, если хочешь.\nне знаю, парень, наверное, будет рад.
+ W: «этот парень может быть благодарен» — дословно
+ +1 Kaito-san... At least <font_kind=yakuza_italic>try</font_kind> to sound interested. | кайто-сан... мог бы хоть сделать вид, что тебе интересно.
+8 r163#4 [калька; калька]
+ -1 Maybe you should, uh... help or something?\nThat guy looks like he could use a hand. | может, тебе стоит, э... помочь ему?\nпохоже, ему не помешает помощь.
+ E: You could at least <font_kind=yakuza_italic>try</font_kind>\nto sound interested.
+ O: ты мог бы хотя бы попытаться\nвыглядеть заинтересованным.
+ N: ты мог бы хоть сделать вид,\nчто тебе интересно.
+ W: «try to sound interested» → не «попытаться выглядеть заинтересованным»
+ +1 Just hurry up and get it over with. | просто поторопись и покончи с этим.
+9 r163#6 [калька; калька]
+ -1 You can step in if you want?\nI dunno, that guy might appreciate it. | можешь вмешаться, если хочешь.\nне знаю, парень, наверное, будет рад.
+ E: Kaito-san... At least <font_kind=yakuza_italic>try</font_kind> to sound interested.
+ O: кайто-сан... хотя бы попытайся выглядеть заинтересованным.
+ N: кайто-сан... мог бы хоть сделать вид, что тебе интересно.
+ W: то же
+ +1 Just hurry up and get it over with. | просто поторопись и покончи с этим.
+10 r169#4 [калька; калька]
+ -1 Wait, that's Yagami!\nThe hell're you doin' here!? | подожди, это ягами!\nкакого чёрта ты здесь делаешь!?
+ E: My question first.\nWhy are you threatening this civilian?
+ O: сначала мой вопрос.\nзачем вы угрожаете этому мирному жителю?
+ N: сначала мой вопрос.\nзачем вы угрожаете этому человеку?
+ W: «civilian» → не «мирный житель»
+ +1 None of your fuckin' business! | не твоё собачье дело!
+11 r194#4 [единообразие; единообразие]
+ -1 Lemme ask you something.\nThis is a Matsugane establishment, right? | можно кое-что спросить.\nэто заведение мацугане, верно?
+ E: Who are you?
+ O: кто ты?
+ N: кто вы?
+ W: кидо говорит с незнакомцем на «вы», как в варианте #6 (тот же текст и оригинал, что у speech_list_judge_main_c05:table/#945:#4)
+ +1 The name's Yagami. Don't worry,\nI won't stick around much longer. | меня зовут ягами. не волнуйся,\nя надолго не задержусь.
+12 r194#6 [единообразие; единообразие]
+ -1 Lemme ask you something.\nThis is a Matsugane establishment, right? | можно кое-что спросить.\nэто заведение мацугане, верно?
+ E: Who are you?
+ O: кто ты?
+ N: кто вы?
+ W: кидо говорит с незнакомцем на «вы», как в варианте #6 (тот же текст и оригинал, что у speech_list_judge_main_c05:table/#945:#4)
+ +1 The name's Yagami.\nDon't worry, I won't stick around much longer. | меня зовут ягами.\nне волнуйся, я надолго не задержусь.
+13 r198#6 [калька; калька]
+ -1 ...What's going on here? | ...что здесь происходит?
+ E: Nothing. Just tell him, okay?\nAnyway, I've gotta run.
+ O: ничего. просто скажи ему, ладно?\nв любом случае, мне нужно бежать.
+ N: ничего. просто скажи ему, ладно?\nв общем, мне пора бежать.
+ W: «anyway» → не «в любом случае»
+ +1 (That should do it.\nWhere to next?) | (должно сработать.\nкуда дальше?)
+14 r207#6 [калька; калька]
+ -1 It's not like that. | всё не так.
+ E: Just tell your boss something.\nYagami stopped by.
+ O: просто скажи своему боссу что-нибудь.\nягами заходил.
+ N: просто передай боссу кое-что.\nягами заходил.
+ W: «просто скажи своему боссу что-нибудь» — смысл «передай кое-что»
+ +1 Yagami? I don't get it... | ягами? я не понимаю...
+15 r218#6 [калька; калька]
+ -1 Hey, Tak! Looks like you're right on time! | эй, так! похоже, ты как раз\nвовремя!
+ E: Go on, let's see your big entrance!
+ O: давай, покажи свой грандиозный вход!
+ N: давай, эффектно появись!
+ W: «let's see your big entrance» → не «покажи свой грандиозный вход»
+ +1  Yeah, sure. | да, конечно.
+16 r225#6 [калька; калька]
+ -1 Who the fuck do you think you are,\nstrollin' up on us like it's no big deal? | какого чёрта ты о себе возомнил,\nразгуливаешь тут, как ни в чём не бывало?
+ E: I wanna see Captain Hamura.\nGot any idea where he is?
+ O: я хочу видеть капитана хамуру.\nесть идеи, где он?
+ N: я хочу видеть капитана хамуру.\nне знаешь, где он?
+ W: «got any idea» → не «есть идеи»
+ +1 You what...? Little shit.\nWho do you think you're talking to!? | что ты...? мелкий засранец.\nты хоть знаешь, с кем разговариваешь!?
+17 r226#4 [калька; калька]
+ -1 I wanna see Captain Hamura.\nKnow where he is? | я хочу видеть капитана хамуру.\nзнаешь, где он?
+ E: You little shit.\nWho do you think you're talking to!?
+ O: ты, мелкий засранец.\nс кем, ты думаешь, разговариваешь!?
+ N: ты, мелкий засранец.\nты хоть знаешь, с кем разговариваешь!?
+ W: «с кем, ты думаешь, разговариваешь» — дословно
+ +1 You're never meetin' Hamura...\n'cause you're gonna die right here! | ты никогда не встретишься с хамурой...\nпотому что ты умрёшь прямо здесь!
+18 r226#6 [калька; калька]
+ -1 I wanna see Captain Hamura.\nGot any idea where he is? | я хочу видеть капитана хамуру.\nне знаешь, где он?
+ E: You what...? Little shit.\nWho do you think you're talking to!?
+ O: что ты...? мелкий засранец.\nс кем, ты думаешь, разговариваешь!?
+ N: что ты...? мелкий засранец.\nты хоть знаешь, с кем разговариваешь!?
+ W: то же
+ +1 You're never meetin' the captain...\n'cause you're gonna die right here! | ты никогда не встретишься с капитаном...\nпотому что ты умрёшь прямо здесь!
+19 r236#4 [калька; калька]
+ -1 You think? | ты так думаешь?
+ E: Yup, absolute perfection.\nHamura'll have guys on your ass in no time.
+ O: ага, абсолютное совершенство.\nхамура мигом пришлёт своих ребят.
+ N: ага, просто идеально.\nхамура мигом пришлёт своих ребят.
+ W: «absolute perfection» → не «абсолютное совершенство»
+ +1 Just keep walkin' around town.\nWon't be long 'til they jump you. | просто гуляй по городу.\nскоро они на тебя набросятся.
+20 r243#4 [калька; калька]
+ -1 I was thinkin' the Champion District. | я думал о районе чемпионов.
+ E: Streets're so narrow there they'll\nbe more than happy to ambush you.
+ O: улицы там такие узкие, что они\nбудут более чем рады устроить тебе засаду.
+ N: улицы там такие узкие, что\nустроить тебе засаду — милое дело.
+ W: «будут более чем рады устроить» — дословно
+ +1 Well that's a scary thought...\nBut okay. I'll head over now. | ну, звучит жутковато...\nно ладно. я сейчас пойду туда.
+21 r244#4 [калька; калька]
+ -1 Streets're so narrow there they'll\nbe more than happy to ambush you. | улицы там такие узкие, что\nустроить тебе засаду — милое дело.
+ E: Well that's a scary thought...\nBut okay. I'll head over now.
+ O: ну, это страшная мысль...\nно ладно. я сейчас пойду туда.
+ N: ну, звучит жутковато...\nно ладно. я сейчас пойду туда.
+ W: «that's a scary thought» → не «это страшная мысль»
+ +1 Get after him, Tak! Make him cough\nup all he knows about Hamura! | за ним, так! заставь его выложить\nвсё, что он знает о хамуре!
+22 r244#6 [калька; калька]
+ -1 Streets're so narrow there, they'll be\nlicking their chops. | улицы там такие узкие, что они будут\nоблизываться.
+ E: Well, that's a scary thought... but okay.
+ O: ну, это страшная мысль... но ладно.
+ N: ну, звучит жутковато... но ладно.
+ W: то же
+ +1 Get after him, Tak!\nWe need his info on Hamura! | за ним, так!\nнам нужна информация о хамуре!
+23 r245#4 [калька; калька]
+ -1 Well that's a scary thought...\nBut okay. I'll head over now. | ну, звучит жутковато...\nно ладно. я сейчас пойду туда.
+ E: Get after him, Tak! Make him cough\nup all he knows about Hamura!
+ O: взять его, так! заставь его выложить\nвсё, что он знает о хамуре!
+ N: за ним, так! заставь его выложить\nвсё, что он знает о хамуре!
+ W: «get after him» — погоня, а не «взять его»
+ +1 Got it! | понял!
+24 r245#6 [калька; калька]
+ -1 Well, that's a scary thought... but okay. | ну, звучит жутковато... но ладно.
+ E: Get after him, Tak!\nWe need his info on Hamura!
+ O: взять его, так!\nнам нужна информация о хамуре!
+ N: за ним, так!\nнам нужна информация о хамуре!
+ W: то же
+ +1 Got it! | понял!
+25 r250#4 [калька; калька]
+ -1 Phew. I think we lost 'em. | фух. кажется, мы от них оторвались.
+ E: What about... Kaito-san?
+ O: а как насчет... кайто-сана?
+ N: а... кайто-сан?
+ W: «what about» → не «а как насчет»
+ +1 Hamura shot him in the stomach...\nso he'd have to carry him out. After that, I dunno. | хамура выстрелил ему в живот...\nтак что им пришлось его унести. что было дальше, не знаю.

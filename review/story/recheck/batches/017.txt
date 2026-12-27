@@ -1,0 +1,155 @@
+## speech_list_judge_main_c01
+1 r1299#4 [калька; калька]
+ -1 Why'd you do it though? | но зачем ты это сделал?
+ E: What can I say, I guess Kume\nreminded me of an old friend.
+ O: что я могу сказать, наверное, кумэ\nнапомнил мне старого друга.
+ N: что тут скажешь, наверное, кумэ\nнапомнил мне старого друга.
+ W: «what can I say» → не «что я могу сказать»
+ +1 I must've been feeling nostalgic.\nWho knows, though. I was pretty plastered. | наверное, я ностальгировал.\nкто знает. я был сильно пьян.
+2 r1300#6 [смысл; смысл]
+ -1 Well... It was that Kume guy.\nReminded me of an old friend. | ну... это был тот парень, кумэ.\nнапомнил мне старого друга.
+ E: Maybe I was feeling kinda nostalgic?\nYou gotta remember, I was pretty plastered.
+ O: наверное, я ностальгировал?\nты должен помнить, я был сильно пьян.
+ N: наверное, я ностальгировал?\nне забывай, я был сильно пьян.
+ W: «you gotta remember» — «не забывай», а не «ты должен помнить»
+ +1 <color=ｍonologue>(He's suddenly getting evasive. Even pulled the\n"I was too drunk to remember" card.)</color> | <color=monologue>(он вдруг начал юлить. даже прикрылся\nтем, что "был слишком пьян, чтобы помнить".)</color>
+3 r1301#6 [калька; калька]
+ -1 Maybe I was feeling kinda nostalgic?\nYou gotta remember, I was pretty plastered. | наверное, я ностальгировал?\nне забывай, я был сильно пьян.
+ E: <color=ｍonologue>(He's suddenly getting evasive. Even pulled the\n"I was too drunk to remember" card.)</color>
+ O: <color=monologue>(он вдруг начал юлить. даже разыграл \n карту "я был слишком пьян, чтобы помнить".)</color>
+ N: <color=monologue>(он вдруг начал юлить. даже прикрылся\nтем, что "был слишком пьян, чтобы помнить".)</color>
+ W: «pulled the card» → не «разыграл карту»; тег монолога как в оригинале
+ +1 Is that all? You kicked everyone out\njust for that? | и это всё? ты выгнал всех\nтолько ради этого?
+4 r1302#4 [калька; калька]
+ -1 <color=ｍonologue>(He's suddenly getting evasive. Even pulled the\n"I was too drunk to remember" card.)</color> | <color=monologue>(он внезапно стал уклончивым. даже приплёл\n"я был слишком пьян, чтобы помнить".)</color>
+ E: That so? Did you need to kick\neveryone out just for that?
+ O: правда? тебе нужно было выгнать всех \n только ради этого?
+ N: вот как? и ради этого надо было\nвсех выгонять?
+ W: «that so?» → не «правда?»; «did you need to» — калька
+ +1 I told you, I was drunk.\nWho knows what I was thinking. | я же сказал, я был пьян.\nкто знает, о чём я думал.
+5 r1309#4 [калька; калька]
+ -1 Oh yeah? | да неужели?
+ E: You wouldn't hide something\nfrom us, would you?
+ O: ты ведь ничего не скрываешь от \n нас, не так ли?
+ N: ты ведь ничего от\nнас не скрываешь?
+ W: «you wouldn't..., would you?» → не «не так ли?»
+ +1 'Course not. | конечно, нет.
+6 r1311#4 [калька; калька]
+ -1 'Course not. | конечно, нет.
+ E: Something like...\nThe true killer's identity?
+ O: что-то вроде... личности настоящего убийцы?
+ N: например...\nкто настоящий убийца?
+ W: «the true killer's identity» → не «личности настоящего убийцы»
+ +1 I said I'm not hiding shit! | я же сказал, что ничего не\nскрываю!
+7 r1311#6 [калька; калька]
+ -1 'Course not. | конечно, нет.
+ E: Something like...\nThe true killer's identity?
+ O: что-то вроде... личности настоящего убийцы?
+ N: например...\nкто настоящий убийца?
+ W: «the true killer's identity» → не «личности настоящего убийцы»
+ +1 I said I'm not hiding shit! | я же сказал, что ничего не\nскрываю!
+8 r1314#4 [калька; калька]
+ -1 Now get the hell out there\nand prove my alibi! | а теперь иди и докажи моё\nалиби!
+ E: I was at the sauna all night long.\nProve that and I'm in the clear!
+ O: я был в сауне всю ночь \n напролёт. докажи это, и я чист!
+ N: я был в сауне всю ночь\nнапролёт. докажи это, и я вне подозрений!
+ W: «I'm in the clear» → не «я чист»
+ +1 I need to have a backup plan\nin case your alibi doesn't pan out. | мне нужен запасной план на случай,\nесли твоё алиби не подтвердится.
+9 r1314#6 [калька; калька]
+ -1 Now get the hell out there\nand prove my alibi! | а теперь иди и докажи моё\nалиби!
+ E: I was at the sauna all night long.\nProve that and I'm in the clear!
+ O: я был в сауне всю ночь \n напролёт. докажи это, и я чист!
+ N: я был в сауне всю ночь\nнапролёт. докажи это, и я вне подозрений!
+ W: «I'm in the clear» → не «я чист»
+ +1 There's always a chance your alibi won't hold water.\nI'll need a backup plan just in case. | всегда есть шанс, что твоё алиби\nне выдержит проверки. на всякий случай мне понадобится запасной план.
+10 r1318#4 [калька; калька]
+ -1 But I can't help you if you're gonna\nhide things from your lawyer. | но я не смогу тебе помочь,\nесли ты будешь скрывать что-то от своего адвоката.
+ E: You're suspected of abducting a rival clan member,\ngouging his eyes out, and dumping him in an alleyway.
+ O: тебя подозревают в похищении члена враждебного \n клана, выкалывании ему глаз и оставлении его тела в переулке.
+ N: тебя подозревают в том, что ты похитил члена враждебного\nклана, выколол ему глаза и выбросил тело в переулке.
+ W: отглагольные «в выкалывании ему глаз и оставлении тела» — канцелярит
+ +1 They'll lock you up and toss the key\nif we can't win this. | если мы не выиграем это дело,\nтебя посадят навсегда.
+11 r1318#6 [калька; калька]
+ -1 But... I can't help you if you keep\nhiding stuff from me. | но... я не смогу тебе помочь,\nесли ты будешь скрывать от меня информацию.
+ E: Abducting a rival clan member, gouging his eyes out\nand dumping the body...
+ O: в похищении члена враждебного клана, выкалывании \n ему глаз и оставлении его тела...
+ N: похитил члена враждебного клана, выколол\nему глаза и выбросил тело...
+ W: то же, вариант #6
+ +1 You'll hang for this if we can't\nclear your name. | тебя повесят за это, если мы\nне сможем снять с тебя обвинения.
+12 r1319#4 [калька; калька]
+ -1 You're suspected of abducting a rival clan member,\ngouging his eyes out, and dumping him in an alleyway. | тебя подозревают в том, что ты похитил члена враждебного\nклана, выколол ему глаза и выбросил тело в переулке.
+ E: They'll lock you up and toss the key\nif we can't win this.
+ O: тебя посадят и выбросят ключ, если \n мы не сможем выиграть это дело.
+ N: если мы не выиграем это дело,\nтебя посадят навсегда.
+ W: «lock you up and toss the key» → не «посадят и выбросят ключ»
+ +1 Has that thought even\ncrossed your mind? | ты вообще об этом\nзадумывался?
+13 r1321#4 [смысл; смысл]
+ -1 They'll lock you up and toss the key\nif we can't win this. | если мы не выиграем это дело,\nтебя посадят навсегда.
+ E: Has that thought even\ncrossed your mind?
+ O: тебя это вообще беспокоит?
+ N: ты вообще об этом\nзадумывался?
+ W: «has that thought even crossed your mind?» — «ты вообще об этом думал?», а не «тебя это беспокоит?»
+ +1 Or are all yakuza just that fearless\nin the face of a life sentence? | или все якудза так бесстрашны перед\nлицом пожизненного заключения?
+14 r1325#6 [смысл; смысл]
+ -1 Then who <font_kind=yakuza_italic>would</font_kind> you beg? | тогда кого бы ты стал умолять?
+ E: ...Anyone else.
+ O: ...кого-нибудь другого.
+ N: ...кого угодно, только не тебя.
+ W: «anyone else» — «кого угодно, кроме тебя», а не «кого-нибудь другого»
+ +1 It's only a matter of time.\nI'll figure out what you're hiding. | это лишь вопрос времени. я выясню,\nчто ты скрываешь.
+15 r1329#4 [калька; калька]
+ -1 Yo. Sounds like you've been busy. | йо. похоже, ты был занят.
+ E: Had a little chat with Hamura.\nWasn't real productive.
+ O: немного поболтал с хамурой. не очень \n продуктивно.
+ N: немного поболтал с хамурой. толку\nмало.
+ W: «wasn't real productive» → не «не очень продуктивно»
+ +1 Figures. | ещё бы.
+16 r1331#4 [калька; калька]
+ -1 Figures. | ещё бы.
+ E: He's keeping something from us. There might\nbe more to this case than we thought.
+ O: он что-то скрывает от нас. возможно, \n в этом деле есть нечто большее, чем мы думали.
+ N: он что-то скрывает от нас. похоже,\nдело сложнее, чем мы думали.
+ W: «there might be more to this case» → не «в этом деле есть нечто большее»
+ +1 So what, you telling me we hit a dead end? | так что, хочешь сказать,\nмы в тупике?
+17 r1331#6 [калька; калька]
+ -1 Too bad. | жаль.
+ E: Hamura's keeping something from us.\nThere might be more to this case than we thought.
+ O: хамура что-то скрывает от нас. возможно, \n в этом деле есть нечто большее, чем мы думали.
+ N: хамура что-то скрывает от нас. похоже,\nдело сложнее, чем мы думали.
+ W: то же, вариант #6
+ +1 So what, you telling me we're stuck? | так что, хочешь сказать,\nмы застряли?
+18 r1332#4 [калька; калька]
+ -1 He's keeping something from us. There might\nbe more to this case than we thought. | он что-то скрывает от нас. похоже,\nдело сложнее, чем мы думали.
+ E: So what, you telling me we hit a dead end?
+ O: так что, ты говоришь, что мы \n зашли в тупик?
+ N: так что, хочешь сказать,\nмы в тупике?
+ W: «you telling me» → не «ты говоришь, что»
+ +1 More or less.\nI need more to work with. | вроде того. мне нужно больше\nинформации.
+19 r1332#6 [калька; калька]
+ -1 Hamura's keeping something from us.\nThere might be more to this case than we thought. | хамура что-то скрывает от нас. похоже,\nдело сложнее, чем мы думали.
+ E: So what, you telling me we're stuck?
+ O: так что, ты говоришь, что мы \n застряли?
+ N: так что, хочешь сказать,\nмы застряли?
+ W: то же, вариант #6
+ +1 More or less.\nI need more to work with. | вроде того. мне нужно больше\nинформации.
+20 r1333#4 [калька; калька]
+ -1 So what, you telling me we hit a dead end? | так что, хочешь сказать,\nмы в тупике?
+ E: More or less.\nI need more to work with.
+ O: более или менее. мне нужно больше \n информации.
+ N: вроде того. мне нужно больше\nинформации.
+ W: «more or less» → не «более или менее»
+ +1 Specifically? | например?
+21 r1333#6 [калька; калька]
+ -1 So what, you telling me we're stuck? | так что, хочешь сказать,\nмы застряли?
+ E: More or less.\nI need more to work with.
+ O: более или менее. мне нужно больше \n информации.
+ N: вроде того. мне нужно больше\nинформации.
+ W: «more or less» → не «более или менее»
+ +1 More like what? | например, какой?
+22 r1335#4 [калька; калька]
+ -1 Specifically? | например?
+ E: Like what Hamura and Kume did after\nleaving Amour. Eyewitness testimony.
+ O: вроде того, что хамура и куме сделали после того, как\nпокинули amour. свидетельские показания.
+ N: например, что делали хамура и куме после того,\nкак покинули amour. свидетельские показания.
+ W: «like what... did» → не «вроде того, что... сделали»
+ +1 We don't have time to scour\nthe city for leads, though. | но у нас нет времени прочёсывать\nвесь город в поисках зацепок.

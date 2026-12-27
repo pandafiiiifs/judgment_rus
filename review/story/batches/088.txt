@@ -1,0 +1,316 @@
+## speech_list_judge_main_c07
+1 r1259#6
+ E: Lifting the lid might be too much for\nme to handle all on my own.
+ R: раскрыть всю правду в одиночку может быть мне\nне по силам.
+2 r1260#4
+ E: And besides, I think I'd rather work\nwith you than Izumida here.
+ R: и кроме того, я думаю, что лучше буду работать\nс вами, чем с изумидой.
+3 r1260#6
+ E: Izumida's never done much to help me.\nMaybe you'll be different.
+ R: изумида мне никогда особо не помогал.\nможет, с вами будет иначе.
+4 r1261#4
+ E: Director Kido was meeting\nHashiki in Kamurocho?
+ R: директор кидо встречался\nс хашики в камурочо?
+5 r1261#6
+ E: Director Kido was meeting Hashiki\nin Kamurocho?
+ R: директор кидо встречался с хашики\nв камурочо?
+6 r1262#4
+ E: Hm? Wait, I'm not sure\nI have that right.
+ R: хм? подождите, я не уверен,\nчто правильно понял.
+7 r1262#6
+ E: Hm? Wait... That's not right.
+ R: хм? подождите... что-то не так.
+8 r1263#4
+ E: Hmph. Get your facts straight.
+ R: хмф. разберитесь в фактах.
+9 r1263#6
+ E: Honestly... Get your facts straight.
+ R: честно говоря... разберитесь в фактах.
+## speech_list_judge_main_c08
+10 r0#4
+ E: (Hoshino-kun should've made the arrangements to see Ayabe.\nGuess I should head over to Genda's.)
+ R: (хошино-кун должен был договориться о встрече с аябе.\nдумаю, мне стоит заглянуть к генде.)
+11 r0#6
+ E: (Hoshino-kun should've made the arrangements to see Ayabe.\nGuess I should head over to Genda's.)
+ R: (хошино-кун должен был договориться о встрече с аябе.\nпожалуй, мне стоит зайти к генде.)
+12 r1#4
+ E: I've been waiting for you, Yagami-san.
+ R: я ждал вас, ягами-сан.
+13 r1#6
+ E: Yagami-san. I've been waiting for you.
+ R: ягами-сан. я ждал вас.
+14 r2#4
+ E: We can go see Ayabe whenever you want.\nWe'll just need to grab a taxi to get there.
+ R: мы можем навестить аябе, когда захотите.\nнам просто нужно взять такси, чтобы добраться туда.
+15 r2#6
+ E: We can go see Ayabe whenever you want.\nWe'll just need a taxi.
+ R: мы можем поехать к аябе, когда захотите.\nнам просто нужно такси.
+16 r3
+ E: Hey, good luck down at the station.
+ R: эй, удачи тебе в участке.
+17 r4#4
+ E: It seems the news of Ayabe's arrest\nis spreading like wildfire.
+ R: похоже, новость об аресте аябе\nраспространяется как лесной пожар.
+18 r4#6
+ E: News of Ayabe's arrest traveled fast.\nIt's spreading like wildfire.
+ R: новости об аресте аябе разлетелись мгновенно.\nони распространяются, как лесной пожар.
+19 r5#4
+ E: An on-duty detective, arrested\nfor murder. Now this is a shock.
+ R: действующий детектив, арестованный\nза убийство. вот это шок.
+20 r5#6
+ E: An active detective, arrested for murder.\nShocking development, huh?
+ R: действующий детектив, арестованный за убийство.\nшокирующая новость, да?
+21 r6#4
+ E: Try not to look so happy about it then.
+ R: постарайся не выглядеть таким довольным.
+22 r6#6
+ E: Try saying it without a smile\nnext time.
+ R: тогда постарайся в следующий раз говорить об этом\nбез улыбки.
+23 r7#4
+ E: This is Hoshino-sensei, from the Genda Law Office.\nHe's young, but he's reliable.
+ R: это хошино-сенсей, из юридической фирмы "генда".\nон молод, но надежен.
+24 r7#6
+ E: This is Hoshino-sensei, from the Genda Law Office.\nHe's young, but he's reliable.
+ R: это хошино-сенсей из юридической фирмы "генда".\nон молод, но надёжен.
+25 r8#4
+ E: Oh, here I thought the great\nTakayuki Yagami would represent me.
+ R: о, а я думал, что великий\nтакаюки ягами будет меня представлять.
+26 r8#6
+ E: Hey, I thought you were\nrepresenting me.
+ R: эй, я думал, ты будешь\nменя представлять.
+27 r9#4
+ E: It's been years since\nI've defended someone in court.
+ R: прошли годы с тех пор, как\nя защищал кого-то в суде.
+28 r9#6
+ E: It's been years since I've\ndefended someone in court.
+ R: прошли годы с тех пор, как я\nзащищал кого-то в суде.
+29 r10#4
+ E: I'll still be gathering all the evidence,\nthough. Don't worry, it worked for Hamura.
+ R: но я все равно буду собирать все улики.\nне волнуйтесь, это сработало с хамурой.
+30 r10#6
+ E: I'll still be gathering all the evidence, though.\nDon't worry, it worked for Hamura.
+ R: но я всё равно буду собирать улики.\nне волнуйся, это сработало с хамурой.
+31 r11#4
+ E: I'm Hoshino. I'll do whatever\nit takes to clear your name.
+ R: я хошино. я сделаю все,\nчтобы очистить ваше имя.
+32 r11#6
+ E: I'm Hoshino.\nI'm here to help.
+ R: я хошино.\nя здесь, чтобы помочь.
+33 r12#4
+ E: You sure, kid?
+ R: ты уверен, парень?
+34 r12#6
+ E: ...You sure?
+ R: ...ты уверен?
+35 r13#4
+ E: Shintani was practically your boss,\nyeah? If I'm really the killer...
+ R: синтани был практически твоим начальником,\nда? если я действительно убийца...
+36 r13#6
+ E: Shintani was practically your boss, yeah?\nIf I'm really the killer...
+ R: синтани был практически твоим начальником, да?\nесли я действительно убийца...
+37 r14#4 [кальк]
+ E: Well, I mean...\nYou're not the killer, right?
+ R: ну, я имею в виду...\nты же не убийца, верно?
+38 r14#6 [кальк]
+ E: Well, I mean... You're <font_kind=yakuza_italic>not</font_kind> the killer,\nare you?
+ R: ну, я имею в виду... ты же не убийца,\nтак ведь?
+39 r15#4
+ E: He's not the killer, is he?
+ R: он же не убийца, правда?
+40 r15#6
+ E: Uh... Right? He's <font_kind=yakuza_italic>not</font_kind>, is he?
+ R: э... правда? он же не убийца?
+41 r16#4
+ E: ...Probably not.
+ R: ...наверное, нет.
+42 r16#6
+ E: Hmm. Probably not.
+ R: хм. наверное, нет.
+43 r17
+ E4: What do you mean, probably?
+ E6: What do you mean, <font_kind=yakuza_italic>probably</font_kind>?
+ R: что значит, наверное?
+44 r18#4
+ E: <color=ｍonologue>(I need to get the facts straight\nbefore I can defend Ayabe.)</color>
+ R: <color=ｍonologue>(мне нужно разобраться в фактах,\nпрежде чем я смогу защищать аябе.)</color>
+45 r18#6
+ E: <color=ｍonologue>(I need to get the facts straight\nbefore I can defend Ayabe.)</color>
+ R: <color=ｍonologue>(мне нужно разобраться во всех фактах,\nпрежде чем я смогу защищать аябе.)</color>
+46 r20#4
+ E: I hear your gun's the one\nShintani was murdered with.
+ R: я слышал, что синтани был убит\nиз твоего пистолета.
+47 r20#6
+ E: So Shintani was killed with your gun, huh?\nAccording to the prosecution, anyway.
+ R: так синтани был убит из твоего пистолета, да?\nво всяком случае, так утверждает обвинение.
+48 r21
+ E: Yup. Apparently the rifling\non the bullet matched.
+ R: ага. видимо, нарезы\nна пуле совпали.
+49 r22#4
+ E: Um... what's rifling again?
+ R: эм... что такое нарезы?
+50 r22#6
+ E: Excuse me, but...\nWhat's a rifling?
+ R: извините, но...\nчто такое нарезы?
+51 r23#4
+ E: Really?
+ R: серьезно?
+52 r23#6
+ E: Really?
+ R: серьёзно?
+53 r24#4
+ E: ...Sorry.
+ R: ...извини.
+54 r24#6
+ E: Sorry...
+ R: извини...
+55 r25#4
+ E: So. Guns have these spiral-shaped grooves on the\ninside of the barrel to stabilize the bullet's trajectory.
+ R: итак. внутри ствола пистолета есть спиралевидные канавки,\nкоторые стабилизируют траекторию пули.
+56 r25#6
+ E: So guns have these spiral-shaped grooves on the inside\nof the barrel, to stabilize the bullet's trajectory.
+ R: итак, у пистолетов внутри ствола есть спиралевидные канавки,\nстабилизирующие траекторию пули.
+57 r26#4
+ E: These grooves are called the rifling,\nand leave a mark on the bullet itself.
+ R: эти канавки называются нарезами,\nи они оставляют след на самой пуле.
+58 r26#6
+ E: See, these grooves are called the rifling.\nThey leave a mark on the bullet itself.
+ R: видите ли, эти канавки называются нарезами.\nони оставляют след на самой пуле.
+59 r27
+ E: Whoa.
+ R: вот это да.
+60 r28#4
+ E: Now the rifling's slightly different\non every gun, kinda like its fingerprints.
+ R: на каждом пистолете нарезы немного отличаются,\nкак отпечатки пальцев.
+61 r28#6
+ E: Now each gun's got it's own distinctive rifling,\nkinda like its fingerprints. They're all different.
+ R: у каждого пистолета свои уникальные нарезы,\nкак отпечатки пальцев. все они разные.
+62 r29#4
+ E: And apparently, the marks on the bullet\nthat killed Shintani matched my gun's rifling.
+ R: и, видимо, следы на пуле,\nкоторой убили синтани, совпали с нарезами моего пистолета.
+63 r29#6
+ E: And, apparently, they found a match to the bullets\nthat killed Shintani. It's the rifling from my gun.
+ R: и, похоже, они нашли совпадение с пулями,\nкоторыми убили синтани. это нарезы с моего пистолета.
+64 r30#4
+ E: So your gun must have\nkilled Shintani-sensei.
+ R: значит, твой пистолет точно\nубил синтани-сенсея.
+65 r30#6
+ E: So the weapon that killed Shintani-sensei...\nwas definitely your firearm.
+ R: значит, оружие, которым убили синтани-сенсея...\nопределённо твой пистолет.
+66 r31#4
+ E: Yeah, it was the murder weapon for sure.
+ R: да, это точно было орудие убийства.
+67 r31#6
+ E: Yup. It was the murder weapon\nfor sure.
+ R: ага. это точно было орудие\nубийства.
+68 r32#4
+ E: So someone used my gun to commit\nthe crime, and I'm being set up.
+ R: значит, кто-то использовал мой пистолет, чтобы совершить\nпреступление, и меня подставили.
+69 r32#6
+ E: That means one thing.\nSomebody set me up.
+ R: значит, меня подставили.
+70 r33#4
+ E: <color=ｍonologue>(Someone went through the trouble of stealing\na <font_kind=yakuza_italic>detective's</font_kind> gun just to kill Shintani?)</color>
+ R: <color=ｍonologue>(кто-то украл пистолет детектива, чтобы убить \n синтани?)</color>
+71 r33#6
+ E: <color=ｍonologue>(Someone went through the trouble of stealing\na <font_kind=yakuza_italic>detective's</font_kind> gun just to kill Shintani?)</color>
+ R: <color=ｍonologue>(кто-то потрудился украсть\nпистолет детектива, чтобы убить синтани?)</color>
+72 r34
+ E: But how?
+ R: но как?
+73 r35#4
+ E: You remember the day he died?
+ R: помнишь день его смерти?
+74 r35#6
+ E: Go back to the day Shintani died.\nYou remember?
+ R: вернёмся к дню смерти синтани.\nпомнишь?
+75 r36#4
+ E: We were having a nice, stiff drink at Tender.\nYou, me, and Kaito.
+ R: мы хорошо выпивали в "тендере".\nты, я и кайто.
+76 r36#6
+ E: We had a nice buzz going over at Tender.\nKaito was there too.
+ R: мы неплохо накатили в "тендере".\nкайто тоже был там.
+77 r37
+ E: Yeah, I remember.\nThat was my first time meeting Kuroiwa.
+ R: да, помню.\nтогда я впервые встретил куроиву.
+78 r38
+ E: I hung around after you guys beat it.\nWasn't a while 'til I decided to go home.
+ R: я задержался после того, как вы ушли.\nпрошло немало времени, прежде чем я решил пойти домой.
+79 r39#4
+ E: Thing is, I don't remember\nwhat happened next.
+ R: дело в том, что я не помню,\nчто случилось потом.
+80 r39#6
+ E: Thing is... I don't remember\nwhat happened next.
+ R: дело в том... я не помню,\nчто случилось потом.
+81 r40
+ E: Huh?
+ R: а?
+82 r41
+ E: Someone smacked me in the back of the head.\nCrept up so I couldn't see 'em.
+ R: кто-то ударил меня по затылку.\nподкрался так, что я его не видел.
+83 r42
+ E: You got ambushed?\nWhere was this?
+ R: на тебя напали?\nгде это было?
+84 r43
+ E: Close to the bar, I bet... but I'm not sure.\nIt all happened so damn fast.
+ R: рядом с баром, наверное... но я не уверен.\nвсё произошло так чертовски быстро.
+85 r44
+ E: Some great detective work there.
+ R: отличная детективная работа.
+86 r45#4
+ E: Whaddya expect? Whoever knocked me out moved me,\ntoo. That just fucks with things even more.
+ R: а чего ты ожидал? тот, кто меня вырубил, ещё и перетащил меня.\nэто ещё больше всё запутывает.
+87 r45#6
+ E: Whaddya expect? Whoever knocked me out\nmoved me, too. That just fucks with things even more.
+ R: а чего ты ожидал? тот, кто меня вырубил,\nещё и перетащил меня. это ещё больше всё запутывает.
+88 r46#4
+ E: Moved you to where?
+ R: куда тебя перетащили?
+89 r46#6
+ E: To where?
+ R: куда?
+90 r47#4
+ E: Random bench, over in\nthe Kamurocho Children's Park.
+ R: на случайную скамейку\nв детском парке камурочо.
+91 r47#6
+ E: Some random bench.\nOver in the Kamurocho Children's Park.
+ R: на какую-то скамейку\nв детском парке камурочо.
+92 r48
+ E: Not a soul around when I came to.
+ R: когда я очнулся, вокруг ни души.
+93 r49
+ E: That's a ways from Tender.\nThey must have taken you in a car.
+ R: это довольно далеко от "тендера".\nдолжно быть, тебя увезли на машине.
+94 r50
+ E: How long were you out for?
+ R: как долго ты был без сознания?
+95 r51
+ E: Hour or so, tops.
+ R: от силы час.
+96 r52
+ E: But as I found out later,\nthat hour's when Shintani was murdered.
+ R: но, как я позже узнал,\nименно в этот час был убит синтани.
+97 r53
+ E: ...With my fucking gun.
+ R: ...из моего чёртового пистолета.
+98 r55
+ E: So the real killer still has your gun?
+ R: значит, у настоящего убийцы всё ещё \n твой пистолет?
+99 r56#4
+ E: Nah, it was in its holster when I woke up.
+ R: нет, он был в кобуре, когда \n я очнулся.
+100 r56#6
+ E: Nah, it was in its holster\nwhen I woke up.
+ R: нет, он был в кобуре,\nкогда я очнулся.
+101 r57#4
+ E: Wait, what?
+ R: подожди, что?
+102 r57#6
+ E: Huh?
+ R: а?
+103 r58
+ E4: Whoever attacked me took my gun,\nmurdered Shintani...
+ E6: Whoever attacked me took my gun,\nmurdered Shintani with it...
+ R: тот, кто напал на меня, взял мой пистолет,\nубил синтани...
+104 r59#4
+ E: ...then put it back where they found it,\nall within the course of an hour.
+ R: ...а потом вернул его на место,\nи всё это в течение часа.

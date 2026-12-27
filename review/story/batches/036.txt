@@ -1,0 +1,355 @@
+## speech_list_judge_main_c03
+1 r152#6
+ E: Yeah. At least, since I got the boot.
+ R: ага. по крайней мере, после увольнения.
+2 r153
+ E: Hamura would've been all over him\nif we kept in touch.
+ R: хамура бы следил за ним,\nесли бы мы поддерживали связь.
+3 r154#4
+ E: I didn't wanna weigh him\ndown, y'know?
+ R: я не хотел обременять его,\nпонимаешь?
+4 r154#6
+ E: I didn't wanna weigh him down, y'know?
+ R: я не хотел обременять его, понимаешь?
+5 r155
+ E: Gotcha.
+ R: понял.
+6 r156#4
+ E: I wonder what Hamura'll do next...
+ R: интересно, что хамура будет делать дальше...
+7 r156#6
+ E: Wonder what Hamura's gonna try next...
+ R: интересно, что хамура задумал дальше...
+8 r157
+ E: He'll be back here soon enough.\nIt's just a matter of time.
+ R: он скоро вернется сюда.\nэто всего лишь вопрос времени.
+9 r158#4
+ E: Wouldn't even be surprised\nif he tried to off us.
+ R: даже не удивлюсь,\nесли он попытается нас убрать.
+10 r158#6
+ E: Hell, wouldn't even be surprised\nif he tried to off us.
+ R: черт, даже не удивлюсь,\nесли он попытается нас убрать.
+11 r159
+ E: You think we pissed him off\nthat much?
+ R: думаешь, мы его так сильно разозлили?
+12 r160#4
+ E: Well he doesn't want us catching\nthe Mole, that's for sure.
+ R: ну, он точно не хочет, чтобы мы поймали\n"крота".
+13 r160#6
+ E: Whatever it takes to keep us from\ncatching the Mole.
+ R: он сделает все, чтобы мы не поймали\n"крота".
+14 r161#4
+ E: Other than that,\nI think he just hates our guts. 
+ R: кроме того,\nя думаю, он просто ненавидит нас.
+15 r161#6
+ E: Of course, it doesn't help that\nhe just hates our guts. 
+ R: конечно, не помогает то, что\nон просто ненавидит нас.
+16 r162#4
+ E: Damn, even though we're the\nreason he's a free man?
+ R: черт, даже несмотря на то, что мы\nпричина того, что он на свободе?
+17 r162#6
+ E: Seriously. Even though we're the reason\nhe's a free man?
+ R: серьезно. даже несмотря на то, что мы причина\nтого, что он на свободе?
+18 r163
+ E: Guess we just can't catch a break.
+ R: похоже, нам просто не везет.
+19 r164
+ E: You heading to Tender? Whatever info\nAyabe's got is gonna cost you, y'know.
+ R: идешь в "тендер"? какая бы информация\nни была у аябе, она будет стоить тебе денег, знаешь ли.
+20 r165
+ E: Hope I have enough, then.\nI'll figure something out if not.
+ R: надеюсь, у меня достаточно.\nесли нет, что-нибудь придумаю.
+21 r166#4
+ E: What's up?
+ R: что случилось?
+22 r166#6
+ E: Yo. What's up?
+ R: эй. что случилось?
+23 r167#4
+ E: Welcome back, Tak.
+ R: с возвращением, так.
+24 r167#6
+ E: Hey.\nCome right in.
+ R: привет.\nпроходи.
+25 r168#4
+ E: So, rumor has it you've been\nserving drinks to a dirty cop?
+ R: итак, ходят слухи, что ты подавал напитки\nгрязному копу?
+26 r168#6
+ E: Word is, you've been keeping a dirty cop\n'round here.
+ R: говорят, ты привечал у себя грязного \n копа.
+27 r169#4
+ E: In my bar?\nI take offense to that.
+ R: в моем баре?\nя оскорблен.
+28 r169#6
+ E: Really now... A corrupt official, in my bar?\nI take offense to that.
+ R: в самом деле... коррумпированный чиновник в моем баре?\nя оскорблен.
+29 r170#4
+ E: Heh. Ayabe here yet?
+ R: хех. аябе здесь?
+30 r170#6
+ E: Ayabe here yet?
+ R: аябе здесь?
+31 r171#4
+ E: He said he's heading over.
+ R: он сказал, что скоро будет.
+32 r171#6
+ E: Soon. He said he's heading over.
+ R: скоро. он сказал, что скоро будет.
+33 r172#4
+ E: Before that though, Tak. I've got a little job\nI'd like you to handle, if you would.
+ R: но прежде, так. у меня есть небольшая работенка,\nкоторой я хотел бы тебя поручить, если ты не против.
+34 r172#6
+ E: Before that though, Tak. You've got good timing—\nthere's something I need you to do.
+ R: но прежде, так. ты как раз вовремя —\nесть кое-что, что мне нужно от тебя.
+35 r173#4
+ E: A job, huh?
+ R: работенка, да?
+36 r173#6
+ E: A job?
+ R: работенка?
+37 r174#4
+ E: Only the best detective in Kamurocho\ncan handle this case.
+ R: только лучший детектив в камурочо\nможет справиться с этим делом.
+38 r174#6
+ E: A job for only the best detective\nin Kamurocho.
+ R: работа только для лучшего детектива\nв камурочо.
+39 r175#4
+ E: Oh yeah?\nWell then how can I refuse?
+ R: о да?\nну тогда как я могу отказаться?
+40 r175#6
+ E: Huh... Well, I can't exactly say no\nafter that.
+ R: хм... ну, я не могу сказать "нет"\nпосле такого.
+41 r176
+ E: Aw, you're blushing.\nI mean it, though.
+ R: о, ты краснеешь.\nно я серьезно.
+42 r177
+ E: <color=ｍonologue>(Masuda always has had a way with words...)</color> 
+ R: <color=ｍonologue>(масуда всегда умел подбирать слова...)</color>
+43 r178#4
+ E: Then clue me in.
+ R: тогда введи меня в курс дела.
+44 r178#6
+ E: So what's the job?
+ R: так в чем заключается работа?
+45 r179#4
+ E: Would if I could.
+ R: сказал бы, если бы мог.
+46 r179#6
+ E: No idea.
+ R: понятия не имею.
+47 r180
+ E4: I never actually asked. The client's a regular\nof mine, though, so you don't need to worry.
+ E6: I never actually asked. Still, the client's a regular\nof mine, so you don't need to worry.
+ R: я не спрашивал. но клиент — мой постоянник,\nтак что тебе не о чем беспокоиться.
+48 r181
+ E: Anyway, you'll need to head over to a place\ncalled Hills Garden on Park Boulevard.
+ R: в общем, тебе нужно отправиться в место\nпод названием "хиллс гарден" на парк-бульваре.
+49 r182
+ E: Anyway, you'll need to head over to a place\ncalled Hills Garden on Park Boulevard.
+ R: в общем, тебе нужно отправиться в место\nпод названием "хиллс гарден" на парк-бульваре.
+50 r183
+ E: Right now?
+ R: прямо сейчас?
+51 r184
+ E: Right now. And I'll let you know\nwhen Ayabe-san comes in.
+ R: прямо сейчас. и я дам тебе знать,\nкогда придет аябе-сан.
+52 r185#4
+ E: C'mon, detective. It's not like you\nto turn down a paying job.
+ R: ну же, детектив. ты не из тех, кто\nотказывается от оплачиваемой работы.
+53 r185#6
+ E: You're not going to turn down a paying job,\nare you, Yagami?
+ R: ты же не откажешься от оплачиваемой работы,\nягами?
+54 r186#4
+ E: You got me there.
+ R: подловил.
+55 r186#6
+ E: ...Got me there.
+ R: ...подловил.
+56 r187
+ E: Hello?
+ R: алло?
+57 r188#4
+ E: It's Ayabe.\nMasuda told me to give you a ring.
+ R: это аябе.\nмасуда сказал мне позвонить тебе.
+58 r188#6
+ E: It's Ayabe.\nTender's barman told me to give you a ring.
+ R: это аябе.\nбармен из "тендера" сказал мне позвонить тебе.
+59 r189
+ E: <color=ｍonologue>(Guess Masuda kept his word.)</color> 
+ R: <color=ｍonologue>(похоже, масуда сдержал слово.)</color>
+60 r190#6
+ E: Yup.
+ R: ага.
+61 r191
+ E: You need something?
+ R: тебе что-то нужно?
+62 r192#4
+ E: Yeah, info I hear you've got.
+ R: да, информация, которая, как я слышал, \n у тебя есть.
+63 r192#6
+ E: I'm looking for more information.
+ R: я ищу дополнительную информацию.
+64 r193#4
+ E: You got the cash?\nI'm done handing out freebies.
+ R: у тебя есть деньги?\nя закончил раздавать халяву.
+65 r193#6
+ E: You got the cash for it?\nI'm done handing out freebies.
+ R: у тебя есть деньги на это?\nя закончил раздавать халяву.
+66 r194
+ E: Oh, and the price'll depend on\nwhat you wanna know.
+ R: ах да, цена будет зависеть от того,\nчто ты хочешь узнать.
+67 r195#4
+ E: It just so happens you already\ntold Kaito-san the price. 200 grand.
+ R: так уж получилось, что ты уже\nназвал кайто-сану цену. 200 тысяч.
+68 r195#6
+ E: The price...? Well, you've already given\nKaito-san a quote of 200 grand.
+ R: цена...? ну, ты уже назвал\nкайто-сану цену в 200 тысяч.
+69 r196
+ E4: Hm?
+ E6: Huh?
+ R: хм?
+70 r197#4 [кальк]
+ E: You know how all that money got stolen from\nthe Matsugane? I want to know what happened to it.
+ R: ты знаешь, как все эти деньги были украдены у\nмацугане? я хочу знать, что с ними случилось.
+71 r197#6
+ E: A year ago, the Matsugane Family got robbed of\n100 million. I want to know what happened to it.
+ R: год назад у семьи мацугане украли\n100 миллионов. я хочу знать, что с ними случилось.
+72 r198
+ E: And what, I said it'd be 200k?
+ R: и что, я сказал, что это \n будет стоить 200 тысяч?
+73 r199
+ E: That's what he told me.
+ R: это то, что он мне сказал.
+74 r200#4
+ E: In that case, let's make it 100.\nPrice drops with age.
+ R: в таком случае, давай сделаем 100.\nцена падает с возрастом.
+75 r200#6
+ E: Well, since that's old news,\nlet's drop it down to 100.
+ R: ну, раз это старые новости,\nдавай снизим цену до 100.
+76 r201#4
+ E: Oh, does it?
+ R: о, правда?
+77 r201#6
+ E: Whoa. Really?
+ R: вот это да. серьезно?
+78 r202
+ E: Look, I'm not pulling the numbers outta my ass.\nI've got calculations. A system.
+ R: слушай, я не высасываю цифры из пальца.\nу меня есть расчеты. система.
+79 r203
+ E: Anyway, I'll drop by your place tomorrow.\nHave the cash ready.
+ R: в общем, я зайду к тебе завтра.\nподготовь деньги.
+80 r204
+ E: <color=ｍonologue>(Ayabe's stopping by tomorrow.\nMight be a good idea to get some shuteye...)</color>
+ R: <color=ｍonologue>(аябе зайдет завтра.\nможет, стоит немного поспать...)</color>
+81 r205
+ E: <color=ｍonologue>(Ayabe said his info will cost 100 grand.\nI've gotta have the money by tomorrow, so...)</color>
+ R: <color=ｍonologue>(аябе сказал, что его информация стоит 100 штук.\nденьги нужны к завтрашнему дню, так что...)</color>
+82 r206
+ E: <color=ｍonologue>(I could always ask Saori-san or Masuda over at Tender\nif they've got any work for me.)</color>
+ R: <color=ｍonologue>(можно спросить саори-сан или масуду из "тендера",\nнет ли у них для меня какой-нибудь работы.)</color>
+83 r207
+ E: <color=ｍonologue>(Or maybe I can just head to L'Amant, hit the tables.)</color>
+ R: <color=ｍonologue>(или можно просто заглянуть в "l'amant", \n сыграть пару партий.)</color>
+84 r208
+ E: <color=ｍonologue>(Phew, I'm exhausted...)</color>
+ R: <color=ｍonologue>(уф, я вымотался...)</color>
+85 r209
+ E: <color=ｍonologue>(Actually, not yet.\nThere's still more I need to do first.) </color>
+ R: <color=ｍonologue>(хотя нет.\nмне еще кое-что нужно сделать.)</color>
+86 r210#4
+ E: ...Hello?
+ R: ...алло?
+87 r210#6
+ E: ...Yeah, hello?
+ R: ...да, алло?
+88 r211
+ E: It's Ayabe.
+ R: это аябе.
+89 r212#4
+ E: Wake up and look behind you.
+ R: проснись и посмотри назад.
+90 r212#6
+ E: Look behind you.
+ R: оглянись.
+91 r213#4
+ E: Huh!?
+ R: а!?
+92 r214#4
+ E: Next time just knock, would you?
+ R: в следующий раз просто постучи.
+93 r214#6
+ E: Knock next time, would you?
+ R: в следующий раз постучи, ладно?
+94 r215
+ E: <color=ｍonologue>(Those must be the files he promised.)</color> 
+ R: <color=ｍonologue>(должно быть, это те самые файлы, \n которые он обещал.)</color>
+95 r216#4
+ E: Those the files on\nthe Matsugane robbery investigation?
+ R: это файлы по расследованию\nограбления мацугане?
+96 r216#6
+ E: So, those are the investigation files\nfor the Matsugane case?
+ R: так, это файлы расследования\nпо делу мацугане?
+97 r217
+ E: Investigation?\nWhat have you been smoking?
+ R: расследование?\nты что, обкурился?
+98 r218
+ E: No yakuza's gonna report\na robbery on their office.
+ R: ни один якудза не станет заявлять\nоб ограблении своего офиса.
+99 r219
+ E: I mean, they'd have cops\nswarming the place.
+ R: то есть, у них бы тут же\nкопы все вверх дном перевернули.
+100 r220#4
+ E: Wait...
+ R: погоди...
+101 r220#6
+ E: Huh...
+ R: хм...
+102 r221
+ E: The Matsugane incident was never a formal case.\nI rounded all of this up myself.
+ R: инцидент с мацугане никогда официально не расследовался.\nя все это сам собрал.
+103 r222
+ E: You have the cash?
+ R: деньги у тебя?
+104 r223
+ E: 100 grand, just like you asked.
+ R: 100 штук, как ты и просил.
+105 r224#4
+ E: Nice.
+ R: отлично.
+106 r224#6
+ E: Much obliged.
+ R: весьма признателен.
+107 r225
+ E: Everything's so clear.\nThese are practically real case files.
+ R: все так четко.\nпрямо как настоящие файлы дела.
+108 r226
+ E4: You wanna know how long\nI spend on this stuff?
+ E6: You know how long\nI spend on this stuff?
+ R: знаешь, сколько времени\nя на все это потратил?
+109 r227#4
+ E: Way more than I do on the streets,\nthat's for sure.
+ R: гораздо больше, чем на улицах,\nэто уж точно.
+110 r227#6
+ E: Longer than I do on the beat,\nthat's for damn sure.
+ R: дольше, чем на службе,\nэто уж точно.
+111 r228
+ E: Someone's proud of himself.
+ R: кто-то собой гордится.
+112 r229#4
+ E: Heh. Now then. This is the floor plan\nfor the Matsugane Family office.
+ R: хех. итак. это план этажа\nофиса семьи мацугане.
+113 r229#6
+ E: Heh heh... This is the floor plan\nfor the Matsugane office.
+ R: хе-хе... это план этажа\nофиса мацугане.
+114 r230
+ E: It's from a year ago, when the break-in happened.\nThey haven't remodeled since then, have they?
+ R: он годичной давности, со времени ограбления.\nони же с тех пор не перестраивались?
+115 r231#4
+ E: Doubt it.
+ R: сомневаюсь.
+116 r231#6
+ E: Not that I know of.
+ R: не в курсе.
+117 r232
+ E: <color=ｍonologue>(So the question is, how did the thief break in,\nget the money, <font_kind=yakuza_italic>and</font_kind> make it out?)</color> 
+ R: <color=ｍonologue>(итак, вопрос в том, как вор проник внутрь,\nзабрал деньги и выбрался?)</color>

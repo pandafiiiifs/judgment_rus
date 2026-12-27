@@ -1,0 +1,176 @@
+## speech_list_judge_main_c02
+1 r199#4 [калька; калька]
+ -1 Fine by me! | да без проблем!
+ E: Well, wanna see what they've got to offer?\nMay as well put those chips to use.
+ O: что ж, хочешь посмотреть, что они могут предложить?\nможем заодно и фишки потратить.
+ N: ну что, посмотрим, что тут есть?\nзаодно и фишки потратим.
+ W: «wanna see what they've got to offer» → не «хочешь посмотреть, что они могут предложить»
+ +1 Playtime's over, Tak.\nC'mon, Ayabe's waiting. | всё, так, хватит играть.\nпошли, аябэ ждёт.
+2 r209#4 [калька; калька]
+ -1 So, how are you liking the casino?\nPretty swanky, huh? | ну, и как вам казино?\nшикарно, а?
+ E: Why, you the owner or something?
+ O: почему, ты вроде как владелец?
+ N: а что, ты тут владелец?
+ W: «why, you the owner?» → не «почему, ты вроде как владелец?»
+ +1 Not quite.\nI do my part to keep it hidden, though. | не совсем.\nно я помогаю держать его в секрете.
+3 r212#4 [калька; калька]
+ -1 Cut a deal with the Tojo, too.\nBarely pay a lick of protection money now. | заключил сделку с тодзё.\nтеперь они почти не платят за крышу.
+ E: I guess I do practically run the place.
+ O: полагаю, я практически управляю этим местом.
+ N: пожалуй, я практически заправляю этим местом.
+ W: «I guess» → не «полагаю»
+ +1 And you never invited me?\nI'm hurt. | и ты ни разу меня не пригласил?\nмне обидно.
+4 r212#6 [калька; калька]
+ -1 I cut a deal with the Tojo Clan,\nand now they barely pay a lick of protection money. | я заключил сделку с кланом тодзё,\nи теперь они почти не платят за крышу.
+ E: ...You know, I guess I do\npractically run the place.
+ O: ...знаешь, полагаю, я\nпрактически управляю этим местом.
+ N: ...знаешь, пожалуй, я\nпрактически заправляю этим местом.
+ W: то же, вариант #6
+ +1 And somehow, you never found the time\nto invite me. | и почему-то ты так и не нашёл времени\nменя пригласить.
+5 r213#6 [калька; калька]
+ -1 ...You know, I guess I do\npractically run the place. | ...знаешь, пожалуй, я\nпрактически заправляю этим местом.
+ E: And somehow, you never found the time\nto invite me.
+ O: и каким-то образом ты ни разу не нашёл время\nменя пригласить.
+ N: и почему-то ты так и не нашёл времени\nменя пригласить.
+ W: «somehow» → не «каким-то образом»
+ +1 You want VIP treatment when all you buy is my cheap dirt?\nSorry, but that's not how it works. | хочешь vip-обслуживание, когда всё, что ты покупаешь, — это моя дешёвая грязь?\nизвини, но так не пойдёт.
+6 r218#4 [калька; калька]
+ -1 He's the one who brought your captain in. | это он арестовал вашего капитана.
+ E: But thanks to you, Hamura walked,\nand now Kuroiwa's got egg on his face.
+ O: но благодаря вам хамура вышел,\nи теперь куроива облажался.
+ N: но благодаря вам хамура вышел сухим из воды,\nи теперь куроива опозорился.
+ W: «Hamura walked» — «хамура вышел» неполно
+ +1 Felt good, lemme tell you.\nI'm a fan of your work. | было приятно, скажу я вам.\nмне нравится ваша работа.
+7 r218#6 [калька; калька]
+ -1 He's the one who brought Hamura in. | это он арестовал хамуру.
+ E: But... thanks to you, Hamura walked.\nAnd Kuroiwa got egg on his face.
+ O: но... благодаря вам хамура вышел.\nи куроива облажался.
+ N: но... благодаря вам хамура вышел сухим из воды.\nи куроива опозорился.
+ W: то же, вариант #6
+ +1 Now <font_kind=yakuza_italic>that</font_kind> felt good.\nLemme tell you, I'm a fan of your work. | было приятно.\nскажу я вам, мне нравится ваша работа.
+8 r220#6 [смысл; смысл]
+ -1 Now <font_kind=yakuza_italic>that</font_kind> felt good.\nLemme tell you, I'm a fan of your work. | было приятно.\nскажу я вам, мне нравится ваша работа.
+ E: So here you go.\nFirst hit's free.
+ O: так что вот.\nпервый раз за мой счёт.
+ N: так что вот.\nпервая доза бесплатно.
+ W: «first hit's free» — присказка дилеров, а не «первый раз за мой счёт»
+ +1 Guess we got Kuroiwa\nto thank for this. | похоже, за это стоит\nблагодарить куроиву.
+9 r221#4 [калька; калька]
+ -1 So here, the first one's on the house. | так что вот, первый раз за\nсчёт заведения.
+ E: Guess we got Kuroiwa to thank for this.
+ O: полагаю, за это мы должны благодарить \n куроиву.
+ N: похоже, за это стоит благодарить\nкуроиву.
+ W: «I guess» → не «полагаю»
+ +1 Now, I pulled together reports\non all the cases so far. | так вот, я собрал отчёты\nпо всем делам на сегодня.
+10 r222#4 [калька; калька]
+ -1 Guess we got Kuroiwa to thank for this. | похоже, за это стоит благодарить\nкуроиву.
+ E: Now, I pulled together reports\non all the cases so far.
+ O: итак, я собрал отчёты\n по всем делам на данный момент.
+ N: так вот, я собрал отчёты\nпо всем делам на сегодня.
+ W: «now, ... so far» → не «итак... на данный момент»
+ +1 Three in total, including\nthe trial the other day. | всего три, включая\nнедавний суд.
+11 r222#6 [калька; калька]
+ -1 Guess we got Kuroiwa\nto thank for this. | похоже, за это стоит\nблагодарить куроиву.
+ E: Now, I pulled together the reports\non all your Mole's cases so far.
+ O: итак, я собрал отчёты\n по всем делам твоего крота на данный момент.
+ N: так вот, я собрал отчёты\nпо всем делам твоего крота на сегодня.
+ W: то же, вариант #6
+ +1 Three in total,\nincluding the trial the other day. | всего три,\nвключая недавний суд.
+12 r224#4 [калька; калька]
+ -1 Three in total, including\nthe trial the other day. | всего три, включая\nнедавний суд.
+ E: Not so fast.\nYou're on the hook if this shit gets out.
+ O: не так быстро.\n ты на крючке, если это дерьмо всплывёт.
+ N: не так быстро.\nесли это дерьмо всплывёт, отвечать будешь ты.
+ W: «you're on the hook» → не «ты на крючке»
+ +1 Pretty scary.\nAnd what happens if it does? | звучит угрожающе.\nи что будет, если всплывёт?
+13 r224#6 [калька; калька]
+ -1 Three in total,\nincluding the trial the other day. | всего три,\nвключая недавний суд.
+ E: Let's get one thing clear.\nYou're on the hook if this shit gets out.
+ O: давай проясним.\n ты на крючке, если это дерьмо всплывёт.
+ N: давай проясним.\nесли это дерьмо всплывёт, отвечать будешь ты.
+ W: то же, вариант #6
+ +1 Scary.\nAnd what's the price if it does? | страшно.\nи чем мне это грозит?
+14 r225#4 [калька; калька]
+ -1 Not so fast.\nYou're on the hook if this shit gets out. | не так быстро.\nесли это дерьмо всплывёт, отвечать будешь ты.
+ E: Pretty scary.\nAnd what happens if it does?
+ O: довольно страшно.\n и что будет, если всплывёт?
+ N: звучит угрожающе.\nи что будет, если всплывёт?
+ W: «pretty scary» → не «довольно страшно»
+ +1 You're dead. | ты труп.
+15 r225#6 [калька; калька]
+ -1 Let's get one thing clear.\nYou're on the hook if this shit gets out. | давай проясним.\nесли это дерьмо всплывёт, отвечать будешь ты.
+ E: Scary.\nAnd what's the price if it does?
+ O: страшно.\n и какова цена, если всплывёт?
+ N: страшно.\nи чем мне это грозит?
+ W: «what's the price» → не «какова цена»
+ +1 Death. | смерть.
+16 r226#4 [калька; калька]
+ -1 Pretty scary.\nAnd what happens if it does? | звучит угрожающе.\nи что будет, если всплывёт?
+ E: You're dead.
+ O: ты мертв.
+ N: ты труп.
+ W: «you're dead» → не «ты мёртв»
+ +1 Figured as much. | я так и думал.
+17 r228#4 [калька; калька]
+ -1 Figured as much. | я так и думал.
+ E: Protect that with your life, huh?
+ O: защищай это ценой своей жизни, а?
+ N: береги это пуще жизни, понял?
+ W: «protect that with your life» → не «защищай ценой своей жизни, а?»
+ +1 Will do. | сделаю.
+18 r228#6 [калька; калька]
+ -1 I figured as much. | я так и думал.
+ E: In other words,\nprotect that envelope with your life.
+ O: другими словами,\n защищай этот конверт ценой своей жизни.
+ N: иными словами,\nбереги этот конверт пуще жизни.
+ W: то же, вариант #6
+ +1 Roger. | понял.
+19 r229#6 [калька; калька]
+ -1 In other words,\nprotect that envelope with your life. | иными словами,\nбереги этот конверт пуще жизни.
+ E: Roger.
+ O: ясно.
+ N: понял.
+ W: «Roger» → не «ясно»
+ +1 <color=ｍonologue>(That's Kamurocho for you.\nShady as all hell, but you can get anything you want.)</color> | <color=ｍonologue>(вот он, камурочо.\nтёмное место, но здесь можно достать что угодно.)</color>
+20 r230#4 [калька; калька]
+ -1 Will do. | сделаю.
+ E: <color=ｍonologue>(That's Kamurocho for you.\nShady as all hell, but you can get anything you want.)</color>
+ O: <color=ｍonologue>(это камурочо.\n тёмное место, но ты можешь получить всё, что захочешь.)</color>
+ N: <color=ｍonologue>(вот он, камурочо.\nтёмное место, но здесь можно достать что угодно.)</color>
+ W: «that's Kamurocho for you» → не «это камурочо»; «ты можешь получить» — калька
+ +1 Can you tell me more\nabout this Kuroiwa guy? | можешь рассказать мне больше\nоб этом парне, куроиве?
+21 r230#6 [калька; калька]
+ -1 Roger. | понял.
+ E: <color=ｍonologue>(That's Kamurocho for you.\nShady as all hell, but you can get anything you want.)</color>
+ O: <color=ｍonologue>(это камурочо.\n тёмное место, но ты можешь получить всё, что захочешь.)</color>
+ N: <color=ｍonologue>(вот он, камурочо.\nтёмное место, но здесь можно достать что угодно.)</color>
+ W: «that's Kamurocho for you» → не «это камурочо»; «ты можешь получить» — калька
+ +1 Can you tell me more\nabout this Kuroiwa guy? | можешь рассказать мне больше\nоб этом парне, куроиве?
+22 r238#4 [калька; калька]
+ -1 Not to mention he's a handsome devil. | не говоря уже о том, что\nон чертовски красив.
+ E: Envy's what makes a man ugly, friend.\nEspecially odd coming from a dirty cop.
+ O: зависть делает мужчину уродливым, друг.\n особенно странно слышать это от грязного копа.
+ N: зависть уродует человека, дружище.\nособенно странно слышать такое от продажного копа.
+ W: «envy's what makes a man ugly» → не «делает мужчину уродливым, друг»; «dirty cop» → «продажный коп»
+ +1 I dunno, I think it's kinda refreshing. | не знаю, по-моему, это даже подкупает.
+23 r238#6 [калька; калька]
+ -1 Not to mention he's a handsome devil. | не говоря уже о том, что\nон чертовски красив.
+ E: Man, envy's an ugly thing.\nEspecially comin' from a dirty cop.
+ O: дружище, зависть - уродливая штука.\n особенно если она исходит от грязного копа.
+ N: дружище, зависть — уродливая штука.\nособенно у продажного копа.
+ W: то же, вариант #6
+ +1 I dunno, I think it's kinda refreshing. | не знаю, по-моему, это даже подкупает.
+24 r239#4 [калька; калька]
+ -1 Envy's what makes a man ugly, friend.\nEspecially odd coming from a dirty cop. | зависть уродует человека, дружище.\nособенно странно слышать такое от продажного копа.
+ E: I dunno, I think it's kinda refreshing.
+ O: не знаю, по-моему, это довольно освежает.
+ N: не знаю, по-моему, это даже подкупает.
+ W: «kinda refreshing» → не «довольно освежает»
+ +1 Glad you see it my way, Yagami-san.\nHere, look at this asshole. | рад, что ты понимаешь меня, ягами-сан.\nвот, посмотри на этого мудака.
+25 r239#6 [калька; калька]
+ -1 Man, envy's an ugly thing.\nEspecially comin' from a dirty cop. | дружище, зависть — уродливая штука.\nособенно у продажного копа.
+ E: I dunno, I think it's kinda refreshing.
+ O: не знаю, по-моему, это довольно освежает.
+ N: не знаю, по-моему, это даже подкупает.
+ W: «kinda refreshing» → не «довольно освежает»
+ +1 I knew you'd understand, Yagami-san.\nHere, this is Kuroiwa. | я знал, что ты поймёшь, ягами-сан.\nвот, это куроива.

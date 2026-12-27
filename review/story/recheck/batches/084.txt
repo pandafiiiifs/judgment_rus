@@ -1,0 +1,162 @@
+## speech_list_judge_main_c07
+1 r296#4 [калька; калька]
+ -1 We wanna know what happened that night. | мы хотим знать, что случилось той\nночью.
+ E: You think I'm a goddamn elephant, man?\nI can't remember something from that long ago.
+ O: ты думаешь, я чёртов слон, чувак?\nя не могу вспомнить что-то из того, что было так давно.
+ N: у меня что, память как у слона, чувак?\nя не помню, что было так давно.
+ W: английская идиома «goddamn elephant» без пояснения непонятна
+ +1 We don't need you to tell us. | от тебя нам ничего не нужно.
+2 r297#4 [калька; калька]
+ -1 You think I'm a goddamn elephant, man?\nI can't remember something from that long ago. | у меня что, память как у слона, чувак?\nя не помню, что было так давно.
+ E: We don't need you to tell us.
+ O: нам не нужно, чтобы ты нам \n рассказывал.
+ N: от тебя нам ничего не нужно.
+ W: «we don't need you to tell us» → не «нам не нужно, чтобы ты нам рассказывал»
+ +1 You have girls working here, yeah? | у тебя здесь работают девушки, да?
+3 r301#4 [калька; калька]
+ -1 Get out of my face.\nI have no obligation to help you. | убирайтесь с глаз моих.\nя не обязан вам помогать.
+ E: How 'bout this. I'll talk to you once you're a member.\nIf you can get a recommendation, that is.
+ O: как насчёт этого. я поговорю с вами, когда вы станете членом клуба.\nесли вы сможете получить рекомендацию, конечно.
+ N: давай так. я поговорю с вами, когда вы станете членом клуба.\nесли вы сможете получить рекомендацию, конечно.
+ W: «how 'bout this» → не «как насчёт этого»
+ +1 Lemme say, though... Our rates aren't\nexactly what I would call cheap. | но учтите... цены у нас\nне то чтобы дешёвые.
+4 r301#6 [калька; калька]
+ -1 Go whine at someone else.\nI got no reason to help you. | иди поной кому-нибудь другому.\nу меня нет причин вам помогать.
+ E: How 'bout you come back with a membership,\nrecommendation and all.
+ O: как насчёт того, чтобы вы вернулись с членством,\nрекомендацией и всем остальным.
+ N: возвращайтесь, когда станете членом клуба,\nс рекомендацией и всем прочим.
+ W: «how 'bout you come back with a membership» → не «как насчёт того, чтобы вы вернулись с членством»
+ +1 But... you probably oughta know,\nour rates aren't exactly cheap. | но... имейте в виду,\nцены у нас не самые дешёвые.
+5 r302#4 [калька; калька]
+ -1 How 'bout this. I'll talk to you once you're a member.\nIf you can get a recommendation, that is. | давай так. я поговорю с вами, когда вы станете членом клуба.\nесли вы сможете получить рекомендацию, конечно.
+ E: Lemme say, though... Our rates aren't\nexactly what I would call cheap.
+ O: позвольте сказать, однако... наши цены не совсем\nто, что я бы назвал дешёвыми.
+ N: но учтите... цены у нас\nне то чтобы дешёвые.
+ W: «lemme say, though... our rates aren't exactly what I would call cheap» — громоздкая калька
+ +1 I don't have time to go hunt\ndown a recommendation. | у меня нет времени охотиться\nза рекомендацией.
+6 r302#6 [калька; калька]
+ -1 How 'bout you come back with a membership,\nrecommendation and all. | возвращайтесь, когда станете членом клуба,\nс рекомендацией и всем прочим.
+ E: But... you probably oughta know,\nour rates aren't exactly cheap.
+ O: но... вам, вероятно, следует знать,\nнаши цены не совсем дешёвые.
+ N: но... имейте в виду,\nцены у нас не самые дешёвые.
+ W: «you probably oughta know» → не «вам, вероятно, следует знать»
+ +1 I don't have time to hunt down\na recommendation. | у меня нет времени искать\nрекомендацию.
+7 r305#4 [калька; калька]
+ -1 Then get out of my face. | тогда убирайтесь с глаз моих.
+ E: <color=ｍonologue>(Ugh, I can't afford to waste time with this crap.)</color>
+ O: <color=ｍonologue>(фу, я не могу позволить себе \n тратить время на эту хрень.)</color>
+ N: <color=ｍonologue>(тьфу, некогда мне тратить время\nна эту ерунду.)</color>
+ W: «ugh, I can't afford to waste time» → не «фу, я не могу позволить себе тратить время»
+ +1 Hold on, you guys're recruiting? | подождите, вы, ребята, набираете персонал?
+8 r305#6 [калька; калька]
+ -1 Then get out of my face. | тогда убирайтесь с глаз моих.
+ E: <color=ｍonologue>(Ugh, I can't afford to waste time with this crap.)</color>
+ O: <color=ｍonologue>(фу, я не могу позволить себе \n тратить время на эту хрень.)</color>
+ N: <color=ｍonologue>(тьфу, некогда мне тратить время\nна эту ерунду.)</color>
+ W: «ugh, I can't afford to waste time» → не «фу, я не могу позволить себе тратить время»
+ +1 Hey. Says here...\nyou guys're recruiting? | эй. здесь написано...\nвы, ребята, набираете персонал?
+9 r311#4 [калька; калька]
+ -1 Not bad? | неплохая?
+ E: You, my friend,\nhave impossibly high standards.
+ O: у тебя, мой друг,\nневероятно высокие стандарты.
+ N: у тебя, друг мой,\nзапросы запредельные.
+ W: «impossibly high standards» → не «невероятно высокие стандарты»
+ +1 Look, we only go for the hottest chicks.\nThat's how we rake in the big bucks. | слушай, мы работаем только с самыми горячими цыпочками.\nвот так мы и гребём бабки.
+10 r311#6 [калька; калька]
+ -1 Not bad!? | неплохая!?
+ E: <font_kind=yakuza_italic>She's not bad?</font_kind>\nYou got some high standards.
+ O: она неплохая?\nу тебя высокие стандарты.
+ N: она неплохая?\nну у тебя и запросы.
+ W: то же, вариант #6
+ +1 Look, we only go for the hottest chicks.\nThat's how we rake in the big bucks. | слушай, мы работаем только с самыми горячими цыпочками.\nвот так мы и гребём бабки.
+11 r314#4 [формат; имя/термин]
+ -1 But there's more to being hot than just looks.\nYou gotta have something extra. Some charm, y'know? | но быть горячей — это не только внешность.\nдолжна быть какая-то изюминка. очарование, понимаешь?
+ E: What the hell are you doing, Kaito-san?\nMafuyu's gonna be pissed.
+ O: какого чёрта ты творишь, каито-сан?\nмафую будет в ярости.
+ N: какого чёрта ты творишь, кайто-сан?\nмафую будет в ярости.
+ W: опечатка «каито» → «кайто»
+ +1 If you can think of a better way,\nbe my guest. | если ты можешь придумать способ получше,\nмилости прошу.
+12 r314#6 [формат; имя/термин]
+ -1 But there's more to being hot than just looks.\nYou gotta have a little extra oomph, some charm. | но быть горячей — это не только внешность.\nдолжна быть какая-то изюминка, очарование.
+ E: What the hell are you doing, Kaito-san?\nMafuyu's gonna be pissed.
+ O: какого чёрта ты творишь, каито-сан?\nмафую будет в ярости.
+ N: какого чёрта ты творишь, кайто-сан?\nмафую будет в ярости.
+ W: опечатка «каито» → «кайто»
+ +1 If you can think of a better way,\nbe my guest. | если ты можешь придумать способ получше,\nмилости прошу.
+13 r315#4 [калька; калька]
+ -1 What the hell are you doing, Kaito-san?\nMafuyu's gonna be pissed. | какого чёрта ты творишь, кайто-сан?\nмафую будет в ярости.
+ E: If you can think of a better way,\nbe my guest.
+ O: если ты можешь придумать способ получше,\nпожалуйста.
+ N: если ты можешь придумать способ получше,\nмилости прошу.
+ W: «be my guest» → не «пожалуйста»
+ +1 All Mafuyu's gotta do is get hired and find out\nwhat Shono and Hashiki were talking about. | всё, что нужно сделать мафую, это устроиться на работу и выяснить,\nо чём говорили шоно и хашики.
+14 r315#6 [калька; калька]
+ -1 What the hell are you doing, Kaito-san?\nMafuyu's gonna be pissed. | какого чёрта ты творишь, кайто-сан?\nмафую будет в ярости.
+ E: If you can think of a better way,\nbe my guest.
+ O: если ты можешь придумать способ получше,\nпожалуйста.
+ N: если ты можешь придумать способ получше,\nмилости прошу.
+ W: «be my guest» → не «пожалуйста»
+ +1 If she gets hired,\nwe'll get our story. | если её возьмут на работу,\nмы узнаем всю историю.
+15 r322#4 [калька; калька]
+ -1 Who else do we got? | кто у нас ещё есть?
+ E: Whoa, whoa, who's that?\nNow there's a girl I wanna see.
+ O: ого, ого, кто это?\nвот девушка, которую я хочу увидеть.
+ N: ого, ого, кто это?\nвот на эту я бы посмотрел.
+ W: «now there's a girl I wanna see» → не «вот девушка, которую я хочу увидеть»
+ +1 Huh? | а?
+16 r322#6 [калька; калька]
+ -1 Who else do we got? | кто у нас ещё есть?
+ E: Whoa, who's <font_kind=yakuza_italic>that</font_kind>?\nNow there's a girl I wanna see.
+ O: ого, кто это?\nвот девушка, которую я хочу увидеть.
+ N: ого, кто это?\nвот на эту я бы посмотрел.
+ W: то же, вариант #6
+ +1 Huh!? | а!?
+17 r327#4 [калька; калька]
+ -1 Trust me, boys. | поверьте мне, ребята.
+ E: See what I mean?\nEven Hoshino-kun's got the hots for her.
+ O: видите, что я имею в виду?\nдаже хошино-кун от неё без ума.
+ N: понимаете, о чём я?\nдаже хошино-кун от неё без ума.
+ W: «see what I mean?» → не «видите, что я имею в виду?»
+ +1 Seriously? | серьёзно?
+18 r333#4 [калька; калька]
+ -1 I think we can manage that. C'mon, Tak. | думаю, мы справимся. пошли, так.
+ E: Ugh...
+ O: фу...
+ N: ох...
+ W: «ugh...» → не «фу...»
+ +1 I'll be waiting! | я буду ждать!
+19 r333#6 [калька; калька]
+ -1 I think we can manage that. See you later.\nLet's go, Tak. | думаю, мы справимся. увидимся позже.\nпошли, так.
+ E: Come on...
+ O: давай...
+ N: да ладно...
+ W: «come on...» → не «давай...»
+ +1 I'll be waiting, you two! | я буду ждать вас двоих!
+20 r340#4 [формат; имя/термин]
+ -1 You think she'd really go for that?\nI bring sweets to the office all the time. | думаешь, она на это клюнет?\nя постоянно приношу сладости в офис.
+ E: Sounds to me like you're gonna need the Kaito of desserts.\nA dessert to crush all other desserts.
+ O: мне кажется, тебе понадобится каито десертов.\nдесерт, который сокрушит все остальные десерты.
+ N: мне кажется, тебе понадобится кайто среди десертов.\nдесерт, который сокрушит все остальные десерты.
+ W: опечатка «каито» → «кайто»
+ +1 Oh yeah?\nWhat'd you have in mind? | да ну?\nчто ты имеешь в виду?
+21 r342#4 [калька; калька]
+ -1 Oh yeah?\nWhat'd you have in mind? | да ну?\nчто ты имеешь в виду?
+ E: Do I look like a dessert menu?\nThis is all you, buddy.
+ O: я что, похож на меню десертов?\nэто всё на тебе, приятель.
+ N: я что, похож на меню десертов?\nэто уж ты сам, приятель.
+ W: «this is all you, buddy» → не «это всё на тебе»
+ +1 It was your idea, jackass... | это была твоя идея, придурок...
+22 r347#4 [калька; калька]
+ -1 (I bet Mafuyu would know\nwhat kinda sweets Saori-san likes.) | (готов поспорить, мафую знает,\nкакие сладости любит саори-сан.)
+ E: (I don't know how I'd even begin\nto explain it to her, though.)
+ O: (хотя я не знаю, как я вообще начну\nей это объяснять.)
+ N: (хотя я не знаю, как ей\nвообще такое объяснить.)
+ W: «how I'd even begin to explain» → не «как я вообще начну ей это объяснять»
+ +1 (After she got that file for us, too...\nI don't want to saddle her with more of this.) | (после того, как она достала для нас тот файл...\nне хочу нагружать её ещё и этим.)
+23 r347#6 [калька; калька]
+ -1 (I bet Mafuyu would know\nwhat kinda sweets Saori-san likes.) | (спорим, мафую знает,\nкакие сладости любит саори-сан.)
+ E: (I don't know how I'd even begin\nto explain it to her, though.)
+ O: (хотя я не знаю, как я вообще начну\nей это объяснять.)
+ N: (хотя я не знаю, как ей\nвообще такое объяснить.)
+ W: «how I'd even begin to explain» → не «как я вообще начну ей это объяснять»
+ +1 (After she got that file for us, too...\nI don't want to saddle her with more of this.) | (после того, как она достала для нас тот файл...\nне хочу нагружать её ещё и этим.)

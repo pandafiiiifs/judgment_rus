@@ -1,0 +1,148 @@
+## speech_list_judge_main_c13
+1 r673#4 [калька; калька]
+ -1 Ichinose will testify at the trial. | ичиносэ будет давать показания на суде.
+ E: So you convinced him, huh?\nRun into any trouble?
+ O: значит, ты убедил его, а? \nстолкнулся с какими-нибудь проблемами?
+ N: значит, ты убедил его, а?\nбыли трудности?
+ W: «столкнулся с какими-нибудь проблемами» — дословно
+ +1 No. It went fairly smoothly. | нет. всё прошло довольно гладко.
+2 r673#6 [калька; калька]
+ -1 ...Ichinose will testify at the trial. | ...ичиносэ будет давать показания на суде.
+ E: So you convinced him, huh?\nRun into any trouble?
+ O: значит, ты убедил его, а? \nстолкнулся с какими-нибудь проблемами?
+ N: значит, ты убедил его, а?\nбыли трудности?
+ W: «столкнулся с какими-нибудь проблемами» — дословно
+ +1 No. It all went smoothly. | нет. всё прошло гладко.
+3 r677#4 [калька; калька]
+ -1 Yes, at the upcoming trial. | да, на предстоящем суде.
+ E: And by that you mean the one\nfor the murdered lawyer?
+ O: и под этим ты подразумеваешь тот, \nчто по делу об убитом адвокате?
+ N: и речь о процессе\nпо делу об убитом адвокате?
+ W: «под этим ты подразумеваешь тот, что» — дословно
+ +1 That's right. Before his death, \nthat lawyer made a phone call to Dr. Shono. | верно. перед смертью\nэтот адвокат звонил доктору сёно.
+4 r678#4 [калька; калька]
+ -1 And by that you mean the one\nfor the murdered lawyer? | и речь о процессе\nпо делу об убитом адвокате?
+ E: That's right. Before his death, \nthat lawyer made a phone call to Dr. Shono.
+ O: верно. перед смертью \nэтот адвокат сделал телефонный звонок доктору сёно.
+ N: верно. перед смертью\nэтот адвокат звонил доктору сёно.
+ W: «сделал телефонный звонок» — дословно
+ +1 Of course, we have no reason to believe\nthat call had anything to do with the killing. | конечно, у нас нет причин полагать,\nчто звонок имел какое-либо отношение к убийству.
+5 r678#6 [смысл; смысл]
+ -1 The trial in question... being the one for\nthat Kamurocho lawyer's death? | судебный процесс... это тот, что по делу\nо смерти адвоката из камуро-тё?
+ E: This lawyer, Shintani, made a call before his death.\nIt was apparently to Dr. Shono.
+ O: этот адвокат, синтани, сделал звонок перед смертью. \nочевидно, доктору сёно.
+ N: этот адвокат, синтани, перед смертью кому-то звонил.\nвидимо, доктору сёно.
+ W: «apparently» — видимо, а не «очевидно»
+ +1 Of course, the call likely had nothing to do\nwith his death. | конечно, звонок, скорее всего, не имел никакого отношения\nк его смерти.
+6 r680#4 [калька; калька]
+ -1 Of course, we have no reason to believe\nthat call had anything to do with the killing. | конечно, у нас нет причин полагать,\nчто звонок имел какое-либо отношение к убийству.
+ E: Dr. Shono and AD-9, involved in a murder?\nIt's quite far-fetched, if you ask me.
+ O: доктор сёно и ad-9 причастны к убийству? \nэто довольно надуманно, если ты спросишь меня.
+ N: доктор сёно и ad-9 причастны к убийству?\nпо-моему, это довольно надуманно.
+ W: «если ты спросишь меня» — дословно
+ +1 A preposterous notion. | нелепая мысль.
+7 r680#6 [калька; калька]
+ -1 Of course, the call likely had nothing to do\nwith his death. | конечно, звонок, скорее всего, не имел никакого отношения\nк его смерти.
+ E: After all, he died in Kamurocho. It's hard to imagine\nDr. Shono or AD-9 are involved.
+ O: в конце концов, он умер в камуро-тё. трудно представить, \nчто доктор сёно или ad-9 причастны к этому.
+ N: ведь он умер в камуро-тё. трудно представить,\nчто доктор сёно или ad-9 причастны к этому.
+ W: «after all» → «ведь», не «в конце концов»
+ +1 A preposterous notion. | нелепая мысль.
+8 r698#4 [калька; калька]
+ -1 If you'll excuse me.\nI have another meeting to get to. | прошу прощения,\nмне нужно идти на другую встречу.
+ E: Nice going. You made it sound like if Ichinose\ndidn't testify, Shono would.
+ O: неплохо. ты сделал так, будто если итиносэ\nне даст показания, то сёно даст.
+ N: ловко. ты дал понять, что если итиносэ\nне даст показания, их даст сёно.
+ W: «ты сделал так, будто» — дословно
+ +1 It worked. | сработало.
+9 r707#4 [единообразие; единообразие]
+ -1 All we have to do now\nis find a way to corner him. | всё, что нам теперь нужно, — это найти\nспособ загнать его в угол.
+ E: What about Hamura, from the Matsugane Family?\nCan we ask him to testify?
+ O: как насчёт хамуры из клана мацуганэ?\nможем ли мы попросить его дать показания?
+ N: а хамура из семьи мацуганэ?\nможем мы попросить его дать показания?
+ W: «family» — семья, а не «клан»; «как насчёт» — калька
+ +1 He's still on the run. Guy couldn't even be bothered\nto come to his patriarch's funeral. | он всё ещё в бегах. парень даже не удосужился\nприйти на похороны своего патриарха.
+10 r707#6 [единообразие; единообразие]
+ -1 All we have to do now\nis find a way to corner him. | всё, что нам теперь нужно, — это найти\nспособ загнать его в угол.
+ E: What about Hamura, from the Matsugane Family?\nCan we ask him to testify?
+ O: как насчёт хамуры из клана мацуганэ?\nможем ли мы попросить его дать показания?
+ N: а хамура из семьи мацуганэ?\nможем мы попросить его дать показания?
+ W: «family» — семья, а не «клан»; «как насчёт» — калька
+ +1 He's still missing in action.\nDidn't even come to his patriarch's funeral. | он всё ещё в бегах.\nдаже не пришёл на похороны своего патриарха.
+11 r718#4 [калька; калька]
+ -1 It's Mafuyu. | это мафую.
+ E: What's up?
+ O: что случилось?
+ N: как жизнь?
+ W: приветствие «what's up?» → не «что случилось?» (тот же текст и оригинал, что у speech_list_judge_main_c03:table/#166:#4)
+ +1 Ayabe's casino is getting\nraided by the police. | в казино аябэ нагрянула\nполиция.
+12 r718#6 [калька; калька]
+ -1 It's Mafuyu. | это мафую.
+ E: What's up?
+ O: что случилось?
+ N: как жизнь?
+ W: приветствие «what's up?» → не «что случилось?» (тот же текст и оригинал, что у speech_list_judge_main_c03:table/#166:#4)
+ +1 They're at Ayabe's casino.\nThe police are raiding it. | они в казино аябэ.\nполиция устроила облаву.
+13 r723#4 [калька; калька]
+ -1 They've already arrested\nmost of the employees. | они уже арестовали\nбольшую часть сотрудников.
+ E: I get it.\nIt's a character assassination.
+ O: ясно.\nэто покушение на репутацию.
+ N: ясно.\nэто кампания по очернению.
+ W: «character assassination» → не «покушение на репутацию»
+ +1 A crooked cop running an illegal casino...\nNo surprise if he commits a murder, too. | продажный коп, управляющий нелегальным казино...\nнеудивительно, если он ещё и убийства совершает.
+14 r729#4 [калька; калька]
+ -1 Just wanted to give you a heads up. | просто хотел держать тебя в курсе.
+ E: So... how's it looking, Yagami-kun?\nDo you think you can win?
+ O: так... как всё выглядит, ягами-кун?\nдумаешь, ты сможешь победить?
+ N: ну... как обстановка, ягами-кун?\nдумаешь, ты сможешь победить?
+ W: «how's it looking» → не «как всё выглядит»
+ +1 I'll do the best I can. The good news is,\nI have a lot of help. Thanks for the call, Mafuyu. | я сделаю всё, что смогу. к счастью, помощников у меня много.\nспасибо за звонок, мафую.
+15 r735#6 [калька; калька]
+ -1 Not like he'd come here. | вряд ли он придёт сюда.
+ E: Still, caution never hurt.
+ O: тем не менее, осторожность никогда не \n помешает.
+ N: и всё же осторожность\nне помешает.
+ W: «still» → не «тем не менее»
+ +1 If they're raiding the casino,\nKuroiwa's probably there, too. | если они устраивают облаву на казино,\nкуроива, вероятно, тоже там.
+16 r766#4 [смысл; смысл]
+ -1 I think it's time you dropped the act. | думаю, вам пора прекратить этот спектакль.
+ E: My mother, she... was afflicted with early onset\nAlzheimer's. The disease progressed quickly.
+ O: моя мать... у неё была ранняя \n стадия болезни альцгеймера. болезнь быстро прогрессировала.
+ N: моя мать... у неё был альцгеймер\nс ранним началом. болезнь быстро прогрессировала.
+ W: «early onset» — с ранним началом, а не «ранняя стадия»
+ +1 <color=ｍonologue>(So this is Morita's family...)</color> | <color=ｍonologue>(так это семья мориты...)</color>
+17 r766#6 [смысл; смысл]
+ -1 I know everything, so drop the act. | я всё знаю, так что прекратите\nэтот спектакль.
+ E: My mother, she... she was afflicted with early onset Alzheimer's.\nThe disease progressed quickly.
+ O: моя мать... у неё была ранняя стадия болезни альцгеймера. \n болезнь быстро прогрессировала.
+ N: моя мать... у неё был альцгеймер с ранним началом.\nболезнь быстро прогрессировала.
+ W: то же
+ +1 <color=ｍonologue>(So this is Morita's family...)</color> | <color=ｍonologue>(так это семья мориты...)</color>
+18 r769#4 [калька; калька]
+ -1 <color=ｍonologue>(So this is Morita's family...)</color> | <color=ｍonologue>(так это семья мориты...)</color>
+ E: Not long after she started showing symptoms,\nshe couldn't even recognize my face.
+ O: вскоре после того, как у неё появились симптомы, \n она перестала узнавать моё лицо.
+ N: вскоре после того, как у неё появились симптомы,\nона перестала меня узнавать.
+ W: «узнавать моё лицо» — дословно
+ +1 Whenever I went to visit her, I was greeted with\n"nice to meet you". As if she didn't know who I was. | каждый раз, когда я навещал её, она говорила мне\n"приятно познакомиться". будто не знала, кто я.
+19 r769#6 [калька; калька]
+ -1 <color=ｍonologue>(So this is Morita's family...)</color> | <color=ｍonologue>(так это семья мориты...)</color>
+ E: Not long after she started showing symptoms,\nshe couldn't even recognize my face.
+ O: вскоре после того, как у неё появились симптомы, \n она перестала узнавать моё лицо.
+ N: вскоре после того, как у неё появились симптомы,\nона перестала меня узнавать.
+ W: «узнавать моё лицо» — дословно
+ +1 Soon every visit began with,\n"Nice to meet you." | вскоре каждый мой визит начинался со слов:\n"приятно познакомиться".
+20 r774#4 [калька; калька]
+ -1 Watching my mother's mind deteriorate...\nWell, it nearly broke me. | видеть, как угасает разум моей матери...\nэто почти сломило меня.
+ E: And yet, my brother continued caring for her.\nHe was there when I couldn't be, all by himself.
+ O: и всё же мой брат продолжал заботиться о ней. \n он был рядом, когда я не мог, совсем один.
+ N: и всё же мой брат продолжал заботиться о ней.\nсовсем один, когда меня не было рядом.
+ W: «он был рядом, когда я не мог, совсем один» — порядок слов английского
+ +1 When we were young,\nhe and I had both dreamt of becoming lawyers. | когда мы были молоды,\nмы оба мечтали стать юристами.
+21 r777#4 [калька; калька]
+ -1 He devoted himself to his studies, far better\nthan I ever did. Practically worked himself to the bone. | он отдавался учёбе куда больше,\nчем я. буквально работал на износ.
+ E: Yet ultimately,\nhe never managed to pass the bar.
+ O: и всё же, в конечном итоге, \n ему так и не удалось сдать экзамен на адвоката.
+ N: но в итоге\nон так и не сдал экзамен на адвоката.
+ W: «в конечном итоге» — калька
+ +1 I can only imagine how he felt\nwhen I passed on my first attempt. | я могу только представить, что он чувствовал,\nкогда я сдал с первой попытки.

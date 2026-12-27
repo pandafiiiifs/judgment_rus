@@ -1,0 +1,379 @@
+## speech_list_judge_main_c10
+1 r265#4
+ E: Hard to tell from out here.\nLooks like their guard's down, though.
+ R: трудно сказать отсюда.\nпохоже, что они потеряли бдительность.
+2 r265#6
+ E: Hard to tell from out here.\nBut... looks like their guard's down.
+ R: трудно сказать отсюда.\nно... похоже, что они потеряли бдительность.
+3 r266
+ E4: Guess we've just gotta bust in,\nthen. Sooner the better.
+ E6: Guess we've just gotta bust in, then.\nSooner the better.
+ R: полагаю, нам просто нужно ворваться туда,\nчем раньше, тем лучше.
+4 r267#4
+ E: You ready, Yagami-san?
+ R: ты готов, ягами-сан?
+5 r267#6
+ E: Yagami-san, you all set?
+ R: ягами-сан, ты готов?
+6 r268#4
+ E: Yeah, let's do it.
+ R: да, давай сделаем это.
+7 r268#6
+ E: Yup, let's go.
+ R: да, пошли.
+8 r269
+ E: Not yet, sorry.
+ R: ещё нет, извини.
+9 r270#4
+ E: Gotcha. Lemme know\nwhen you wanna go.
+ R: понял. дай мне знать,\nкогда захочешь идти.
+10 r270#6
+ E: Gotcha. Lemme know when\nyou wanna go.
+ R: понял. дай мне знать, когда\nзахочешь идти.
+11 r271#4
+ E: You ready yet, Yagami-san?\nWe're breakin' in there, right?
+ R: ты уже готов, ягами-сан?\nмы же туда вламываемся, верно?
+12 r271#6
+ E: Yagami-san? We're breakin' in there, right?\nYou ready to go?
+ R: ягами-сан? мы же туда вламываемся, верно?\nты готов идти?
+13 r272#4
+ E: Yeah, let's do it.
+ R: да, давай сделаем это.
+14 r272#6
+ E: Yup, let's go.
+ R: да, пошли.
+15 r273
+ E: Huh? Oh, good.
+ R: а? о, хорошо.
+16 r274
+ E: Not yet, sorry.
+ R: ещё нет, извини.
+17 r275#4
+ E: Gotcha.\nLemme know when you wanna go.
+ R: понял.\nдай мне знать, когда захочешь идти.
+18 r275#6
+ E: Gotcha. Lemme know when\nyou wanna go.
+ R: понял. дай мне знать, когда\nзахочешь идти.
+19 r276
+ E4: Hey, that's... Yagami!\nYou got balls showin' up around here!
+ E6: Hey, that's... Yagami!\nYou got balls showin' up here!
+ R: эй, это... ягами!\nу тебя есть яйца появляться здесь!
+20 r277
+ E: Let's go, Yagami-san.
+ R: пошли, ягами-сан.
+21 r278#4
+ E: Okay.
+ R: хорошо.
+22 r278#6
+ E: Yeah.
+ R: да.
+23 r279#4
+ E: Is it... over, Yagami-san?
+ R: всё... кончено, ягами-сан?
+24 r279#6
+ E: Yagami-san? Is it over?
+ R: ягами-сан? всё кончено?
+25 r280#4
+ E: Shit, we can't fight like this!\nFind the light switch, Yagami-san!
+ R: черт, мы не можем так драться!\nнайди выключатель, ягами-сан!
+26 r280#6
+ E: Whoa, shit... Yagami-san, get the lights!\nWe can't fight like this!
+ R: вот черт... ягами-сан, включи свет!\nмы не можем так драться!
+27 r281
+ E: Gimme a second.
+ R: секунду.
+28 r282#4
+ E: Phew, thanks.
+ R: фух, спасибо.
+29 r282#6
+ E: Thanks.
+ R: спасибо.
+30 r283
+ E: (It's locked.\nCan't pick a lock without light.)
+ R: (заперто.\nне могу взломать замок без света.)
+31 r284
+ E: Yagami-san!
+ R: ягами-сан!
+32 r285#4
+ E: Lemme guess, turn the lights on?\nCan't you do it yourself?
+ R: дай угадаю, включить свет?\nты не можешь сделать это сам?
+33 r285#6
+ E: Yeah, yeah, the lights.\nI get it already.
+ R: да, да, свет.\nя уже понял.
+34 r286#4
+ E: How... DARE you!
+ R: как... ты смеешь!
+35 r286#6
+ E: You think you're real clever, huh?
+ R: ты думаешь, ты очень умный, да?
+36 r287#4
+ E: Yeah. Glad you're okay.\nCome gimme a hand.
+ R: да. рад, что ты в порядке.\nпомоги мне.
+37 r287#6
+ E: Sugiura... Glad you're okay.\nHelp me with this lug.
+ R: сугиура... рад, что ты в порядке.\nпомоги мне с этим громилой.
+38 r288#4
+ E: How do you feel, Kaito-san?
+ R: как ты себя чувствуешь, кайто-сан?
+39 r288#6
+ E: Kaito-san, how do you feel?
+ R: кайто-сан, как ты себя чувствуешь?
+40 r289#4
+ E: What, me? It was just a scratch.
+ R: что, я? это была просто царапина.
+41 r289#6
+ E: What, me? It's just a scratch.
+ R: что, я? это просто царапина.
+42 r290#4
+ E: I'm good on my own.
+ R: я сам справлюсь.
+43 r290#6
+ E: I can handle myself...
+ R: я сам справлюсь...
+44 r291
+ E: Ngh!
+ R: нгх!
+45 r292#4
+ E: Still acting tough with lead in your stomach?\nWho you trying to impress?
+ R: всё ещё строишь из себя крутого со свинцом в животе?\nна кого ты пытаешься произвести впечатление?
+46 r292#6
+ E: Still actin' tough with lead in your stomach?\nCome on...
+ R: всё ещё строишь из себя крутого со свинцом в животе?\nну же...
+47 r293#4
+ E: Yo. Lemme jump in, too.
+ R: эй. дайте и мне присоединиться.
+48 r293#6
+ E: Yo. We don't have all day.
+ R: эй. у нас не весь день.
+49 r294
+ E: Higashi...
+ R: хигаши...
+50 r295#4
+ E: Matsugane-san, too...
+ R: мацугане-сан тоже...
+51 r295#6
+ E: Matsugane-san...
+ R: мацугане-сан...
+52 r296
+ E: My van's right outside.
+ R: мой фургон прямо снаружи.
+53 r297
+ E4: Got it.
+ E6: Gotcha.
+ R: понял.
+54 r298
+ E: You two get him to a doctor.\nThere's something I still need to do here.
+ R: вы двое отвезите его к врачу.\nмне ещё нужно кое-что здесь сделать.
+55 r299
+ E: Guess I'm joining your little party.
+ R: думаю, я присоединюсь к вашей маленькой \n вечеринке.
+56 r300#4
+ E: Not even the threat of death\ncan stop you guys.
+ R: даже угроза смерти\nвас не остановит.
+57 r300#6
+ E: You stubborn boys...\nNot even the threat of death stops you.
+ R: упрямые вы, ребята...\nдаже угроза смерти вас не останавливает.
+58 r301#4
+ E: Took you long enough.
+ R: долго же вы добирались.
+59 r301#6
+ E: At least you understand now, boss.
+ R: по крайней мере, теперь ты всё \n понимаешь, босс.
+60 r303#4
+ E: Hey. It's about time\nyou give us some answers.
+ R: эй. давно пора\nдать нам ответы.
+61 r303#6
+ E: Hey. It's about time we got\nsome answers.
+ R: эй. давно пора получить\nкакие-то ответы.
+62 r304#4
+ E: I'm done wasting time on you,\nso just cooperate and it'll all be fine.
+ R: я больше не буду тратить на вас время,\nтак что просто сотрудничайте, и всё будет хорошо.
+63 r304#6
+ E: I'm done wasting time on you,\nso I suggest you cooperate.
+ R: я больше не буду тратить на вас время,\nпоэтому предлагаю вам сотрудничать.
+64 r305#6
+ E: Ngh...
+ R: нгх...
+65 r306#4
+ E: What, your murderer friend abandon you?\nNot much use if he won't come when you need help.
+ R: что, твой дружок-убийца бросил тебя?\nне очень-то он полезен, если не приходит, когда нужна помощь.
+66 r306#6
+ E: Don't tell me the Mole abandoned you?\nNot much use if he won't come when you need help.
+ R: не говори мне, что крот тебя бросил?\nне очень-то он полезен, если не приходит, когда нужна помощь.
+67 r307#4
+ E: Boss, listen. Things're gonna\nget ugly if I die here.
+ R: босс, послушай. всё станет\nнамного хуже, если я здесь умру.
+68 r307#6
+ E: Boss... If I die here,\nthis is gonna get even uglier.
+ R: босс... если я здесь умру,\nвсё станет ещё хуже.
+69 r308#4
+ E: Neither of you will survive the aftermath.\nIt's not too late to put a stop to this.
+ R: никто из вас не переживет последствий.\nещё не поздно всё это остановить.
+70 r308#6
+ E: Neither of you will survive the aftermath.\nIt's not too late to stop this.
+ R: никто из вас не переживет последствий.\nещё не поздно это остановить.
+71 r309
+ E: Just end this fucker\nand be done with it.
+ R: просто прикончи этого ублюдка\nи покончим с этим.
+72 r310#4
+ E: And if I don't, the Mole will kill us both?\nIs that what you're saying?
+ R: а если нет, то крот убьет нас обоих?\nэто ты хочешь сказать?
+73 r310#6
+ E: And if I don't, what do you imagine will happen?\nThe Mole will come to kill us both?
+ R: а если нет, то что, по-твоему, произойдет?\nкрот придет убить нас обоих?
+74 r311#4
+ E: Look. Some people you can get away\nwith betraying, and some people you can't.
+ R: послушай. некоторых людей можно\nпредать безнаказанно, а некоторых нельзя.
+75 r311#6
+ E: Some people in this world... you can get\naway with betraying. And some people you can't.
+ R: в этом мире есть люди, которых можно\nпредать безнаказанно. а есть те, кого нельзя.
+76 r312
+ E: And which am I, I wonder?
+ R: и интересно, к каким отношусь я?
+77 r313#4
+ E: Boss!
+ R: босс!
+78 r313#6
+ E: Boss...
+ R: босс...
+79 r314#4
+ E: Pick your poison, Hamura. You die betraying\nthe Mole, or you die defending him.
+ R: выбирай свою смерть, хамура. ты умрешь, предав\nкрота, или умрешь, защищая его.
+80 r314#6
+ E: You can die betraying the Mole,\nor die defending him. What'll it be?
+ R: ты можешь умереть, предав крота,\nили умереть, защищая его. что выберешь?
+81 r315#6
+ E: Ngh...
+ R: нгх...
+82 r316
+ E: <color=ｍonologue>(This oughta be good.)</color>
+ R: <color=ｍonologue>(вот это будет интересно.)</color>
+83 r317#4
+ E: We're going to bring\nthis murderer to justice.
+ R: мы привлечем\nэтого убийцу к ответственности.
+84 r317#6
+ E: We'll bring the Mole to justice.
+ R: мы привлечем крота к ответственности.
+85 r318
+ E: Now tell me where I can find him.\nAnd his identity.
+ R: теперь скажи мне, где я могу его найти.\nи его имя.
+86 r320#4
+ E: Answer me!
+ R: отвечай!
+87 r320#6
+ E: If you want to live, answer me!
+ R: если хочешь жить, отвечай!
+88 r321
+ E: I'd rather die.
+ R: я лучше умру.
+89 r322#4
+ E: What?
+ R: что?
+90 r322#6
+ E: Huh?
+ R: а?
+91 r323#4
+ E: Don't play dumb with me.\nYou think I'm gonna talk that easy!?
+ R: не прикидывайся дурачком.\nдумаешь, я так легко заговорю!?
+92 r323#6
+ E: Don't play dumb.\nYou think I'm gonna talk that easy!?
+ R: не валяй дурака.\nдумаешь, я так легко заговорю!?
+93 r326
+ E: Pull the fuckin' trigger!
+ R: жми на курок, блядь!
+94 r327
+ E: If you say so.
+ R: как скажешь.
+95 r328#6
+ E: Ngh...
+ R: нгх...
+96 r329#4
+ E: Huh. Didn't think you'd\nreally stand your ground.
+ R: ха. не думал, что ты\nдействительно будешь стоять на своем.
+97 r329#6
+ E: I'm kind of impressed.\nDidn't think you'd stand your ground.
+ R: я впечатлен.\nне думал, что ты будешь стоять на своем.
+98 r331#4
+ E: We can't stay here.\nWho knows when his backup might arrive.
+ R: мы не можем здесь оставаться.\nкто знает, когда может прибыть его подкрепление.
+99 r331#6
+ E: We can't stay here for much longer.\nWho knows when his backup might arrive.
+ R: мы не можем здесь больше оставаться.\nкто знает, когда может прибыть его подкрепление.
+100 r332
+ E: Are the Matsugane still after us?
+ R: мацугане всё ещё за нами охотятся?
+101 r333#4
+ E: Most likely.\nEmbarrassing as that is to admit.
+ R: скорее всего.\nкак ни стыдно это признавать.
+102 r333#6
+ E: Most likely, yes. Though as the patriarch,\nit's embarrassing to admit.
+ R: скорее всего, да. хотя, как патриарху,\nмне стыдно это признавать.
+103 r334#4
+ E: Well, guess we've gotta figure out\nhow to make you talk.
+ R: ну, думаю, нам придется выяснить,\nкак заставить тебя говорить.
+104 r334#6
+ E: ...Guess we've gotta figure out\nhow to make you talk.
+ R: ...думаю, нам придется выяснить,\nкак заставить тебя говорить.
+105 r335
+ E: Huh?
+ R: а?
+106 r336#4
+ E: Luckily, I've got a place in mind.\nYou heard of the Honmaruen cabaret?
+ R: к счастью, у меня есть местечко на примете.\nслышал о кабаре "хонмаруэн"?
+107 r336#6
+ E: Luckily, I've got a place in mind.\nYou know the Honmaruen cabaret?
+ R: к счастью, у меня есть местечко на примете.\nзнаешь кабаре "хонмаруэн"?
+108 r338#4
+ E: It's a Kyorei stronghold.
+ R: это оплот кёрей.
+109 r338#6
+ E: It's a Kyorei Clan stronghold.
+ R: это оплот клана кёрей.
+110 r339
+ E: What!?
+ R: что!?
+111 r340#4
+ E: I'm sure your former prey\nwill be thrilled to see you.
+ R: уверен, твоя бывшая добыча\nбудет в восторге тебя увидеть.
+112 r340#6
+ E: I'm sure the Mole's former prey\nwill be thrilled to see you.
+ R: уверен, бывшая добыча крота\nбудет в восторге тебя увидеть.
+113 r341
+ E: If they can't break you, I don't know what can.\nI doubt you'll last, though.
+ R: если они не смогут тебя сломать, то я не знаю, что сможет.\nхотя сомневаюсь, что ты продержишься.
+114 r342 [кальк]
+ E: It'll be damn interesting\neither way.
+ R: в любом случае будет чертовски интересно.
+115 r343#4
+ E: Now c'mon. Let's go.
+ R: а теперь пошли. поехали.
+116 r343#6
+ E: Now. Let's go!
+ R: а теперь! поехали!
+117 r344#4
+ E: Here he is, the man of the hour.\nGlad you could make it, Hamura.
+ R: вот он, герой часа.\nрад, что ты смог прийти, хамура.
+118 r344#6
+ E: Glad you could make it, Hamura!\nYou're the man of the hour, y'know?
+ R: рад, что ты смог прийти, хамура!\nты же герой часа, знаешь ли?
+119 r345#4
+ E: And you must be Patriarch Matsugane?\nIt's a pleasure to meet you.
+ R: а вы, должно быть, патриарх мацугане?\nприятно познакомиться.
+120 r345#6
+ E: And you must be Patriarch Matsugane?\nIt's a real pleasure.
+ R: а вы, должно быть, патриарх мацугане?\nочень приятно.
+121 r346#4
+ E: Though if you ask me, Tojo leadership should be\nbetter at keeping their dogs chained up.
+ R: хотя, если хотите знать мое мнение, руководство тодзё должно\nлучше следить за своими собаками.
+122 r346#6
+ E: Though if you ask me, the Tojo Clan\noughta keep its dogs on tighter leashes.
+ R: хотя, если хотите знать мое мнение, клан тодзё\nдолжен держать своих собак на более коротких поводках.
+123 r347#4
+ E: Agreed. There is no excuse\nfor how I acted.
+ R: согласен. нет оправдания\nтому, как я себя вел.
+124 r347#6
+ E: Agreed.\nI make no excuses.
+ R: согласен.\nя не оправдываюсь.
+125 r348
+ E: Shioya-san.
+ R: шиоя-сан.

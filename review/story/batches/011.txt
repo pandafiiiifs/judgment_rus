@@ -1,0 +1,287 @@
+## speech_list_judge_main_c01
+1 r556#4
+ E: Nah, I have a plan.\nSomeone I can use to help me find him.
+ R: не, у меня есть план.\n кое-кто поможет мне его найти.
+2 r556#6
+ E: Nah, I've got a plan to find him.\nI know someone who can help me out.
+ R: не, у меня есть план, как его найти.\n я знаю кое-кого, кто может мне помочь.
+3 r557#4
+ E: With a name and photo,\nit shouldn't be much of a problem.
+ R: с именем и фотографией\n это не должно составить большого труда.
+4 r557#6
+ E: As long as I've got a name and a photo\nto work from, I'll be fine.
+ R: если у меня есть имя и \n фотография, с которыми можно работать, всё будет в порядке.
+5 r558#4
+ E: Huh, if you say so, man.\nGood luck.
+ R: хм, раз ты так говоришь, чувак.\n удачи.
+6 r558#6
+ E: Huh... Sounds like a real hotshot.\nGood luck.
+ R: хм... говорите как настоящий профи.\n удачи.
+7 r559#4
+ E: Thanks for the help.
+ R: спасибо за помощь.
+8 r559#6
+ E: Thanks. You've been a big help.
+ R: спасибо. ты очень помог.
+9 r560
+ E: (Oh yeah, there's supposed to be a back door, too.\nHamura said that's where he left from.)
+ R: (ага, тут ещё должна быть задняя дверь.\n хамура сказал, что он ушёл оттуда.)
+10 r561#4
+ E: <color=ｍonologue>(So this is the back of the club.)</color>
+ R: <color=ｍonologue>(так это и есть задняя часть \n клуба.)</color>
+11 r561#6
+ E: (So this is the back of the club.)
+ R: (так это и есть задняя часть \n клуба.)
+12 r562
+ E: (Camera's definitely broken. No way to tell\nwho came through here.)
+ R: (камера определённо сломана. невозможно определить, \n кто здесь проходил.)
+13 r563
+ E: <color=ｍonologue>(Oh! It's a security camera.)</color>
+ R: <color=ｍonologue>(о! это камера наблюдения.)</color>
+14 r564
+ E: <color=ｍonologue>(Oh wait, it's broken? Damn.)</color>
+ R: <color=ｍonologue>(ой, подождите, она сломана? чёрт.)</color>
+15 r565
+ E: <color=ｍonologue>(The night of the crime, Hamura said he and Kume\nleft the club from this door.)</color>
+ R: <color=ｍonologue>(в ночь преступления хамура сказал, что он и куме\n покинули клуб через эту дверь.)</color>
+16 r566
+ E: <color=ｍonologue>(This camera would've caught that\nif it had been working.)</color>
+ R: <color=ｍonologue>(эта камера зафиксировала бы это, \n если бы она работала.)</color>
+17 r567
+ E: <color=ｍonologue>(As for where the owner is...\nI know just the person to ask.)</color>
+ R: <color=ｍonologue>(что касается того, где находится владелец...\n я знаю, у кого спросить.)</color>
+18 r568
+ E: <color=ｍonologue>(I have a feeling he'll be where he always is:\nMantai Internet Café.)</color>
+ R: <color=ｍonologue>(у меня такое чувство, что он будет там, где и всегда:\n в интернет-кафе "мантай".)</color>
+19 r569
+ E: (Oh yeah, there's supposed to be a back door, too.\nHamura said that's where he left from.)
+ R: (ага, тут ещё должна быть задняя дверь.\n хамура сказал, что он ушёл оттуда.)
+20 r570
+ E: Somehow I knew I'd find you here.
+ R: почему-то я знал, что найду тебя \n здесь.
+21 r571#4 [кальк]
+ E: Oh, Yagami-shi. You here to join\nthis raid I'm about to get going?
+ R: о, ягами-сан. ты здесь, чтобы присоединиться\nк рейду, который я собираюсь начать?
+22 r571#6
+ E: Oh. If it isn't Yagami-shi. Then...\nare you here to play a game with me?
+ R: о, это же ягами-сан. тогда...\nты здесь, чтобы поиграть со мной?
+23 r572#4
+ E: Probably not, huh.\nWhat can I do for you?
+ R: наверное, нет, да?\nчто я могу для тебя сделать?
+24 r572#6
+ E: ...Well, I thought I'd at least ask.\nWhat's up?
+ R: ...ну, я подумал, что хотя бы спрошу.\nчто случилось?
+25 r573#4
+ E: Got something I need a guy like you for, Tsukumo.
+ R: есть кое-что, для чего мне нужен \n такой парень, как ты, цукумо.
+26 r573#6
+ E: Got something I need\na hand with, Tsukumo.
+ R: есть кое-что, с чем мне нужна\nпомощь, цукумо.
+27 r574#4
+ E: This is Makoto Tsukumo.\nHe's... Well, he's a character.
+ R: это макото цукумо.\nон... ну, он тот ещё персонаж.
+28 r574#6
+ E: This is Makoto Tsukumo.\nWeird name for a weird guy.
+ R: это макото цукумо.\nстранное имя для странного парня.
+29 r575#4
+ E: Tsukumo makes a living digging up dirt on\nthe internet. A modern-day informant, if you will.
+ R: цукумо зарабатывает на жизнь тем, что ищет грязь в\nинтернете. современный информатор, если угодно.
+30 r575#6
+ E: Tsukumo makes a living digging up dirt on the internet.\nIn other words, a modern-day informant.
+ R: цукумо зарабатывает на жизнь тем, что ищет грязь в интернете.\nдругими словами, современный информатор.
+31 r576#6
+ E: He was a pretty serious shut-in when we first met, but I got to\nknow him better after I helped him through some family trouble.
+ R: он был довольно серьёзным затворником, когда мы впервые встретились, но я узнал его\nполучше после того, как помог ему с некоторыми семейными проблемами.
+32 r577#6
+ E: He can at least leave his house now, but he still\nends up spending all his time in this internet café...
+ R: теперь он хотя бы может выходить из дома, но всё равно\nпроводит всё своё время в этом интернет-кафе...
+33 r578#4
+ E: More detective work, I assume?
+ R: полагаю, очередное детективное расследование?
+34 r578#6
+ E: Let me guess.\nMore detective work?
+ R: дай угадаю.\nочередное детективное расследование?
+35 r579#4
+ E: What's the mark this time?\nA lost cat? Someone go missing?
+ R: какая цель на этот раз?\nпотерявшийся кот? кто-то пропал?
+36 r579#6
+ E: You looking for a lost cat again?\nOr maybe it's a person this time?
+ R: ты снова ищешь потерявшегося кота?\nили, может быть, на этот раз человека?
+37 r580#4
+ E: I'm looking for someone.\nThe owner of Club Amour, man named Aragaki.
+ R: я ищу человека.\nвладельца клуба amour, мужчину по имени арагаки.
+38 r580#6
+ E: I'm trying to find someone. The owner of Club Amour,\na man named Aragaki.
+ R: я пытаюсь найти человека. владельца клуба amour,\nмужчину по имени арагаки.
+39 r581#4
+ E: He's probably somewhere nearby, but I don't\nhave time to scour all of Kamurocho either.
+ R: он, вероятно, где-то поблизости, но у меня нет\nвремени прочёсывать весь камуро-тё.
+40 r581#6
+ E: He's probably in the city somewhere, but I don't\nhave time to scour Kamurocho for him.
+ R: он, вероятно, где-то в городе, но у меня нет\nвремени прочёсывать весь камуро-тё в его поисках.
+41 r582#4
+ E: You've got that right.\nSearching on foot's for cave men.
+ R: ты прав.\nискать на своих двоих — это для пещерных людей.
+42 r582#6
+ E: You've got that right.\nSearching on foot's sooo outdated.
+ R: ты прав.\nискать на своих двоих — это тааак устарело.
+43 r585#4
+ E: Here, can I see your phone\nfor a quick second?
+ R: слушай, можно мне твой телефон\nна секунду?
+44 r585#6
+ E: Here, can I see your phone\nfor a second?
+ R: слушай, можно мне твой телефон\nна секундочку?
+45 r586
+ E: I was hoping you'd say that.
+ R: я надеялся, что ты это скажешь.
+46 r587
+ E: My phone? Sure.
+ R: мой телефон? конечно.
+47 r588#4
+ E: Hmmm? What do we have here?
+ R: хммм? что тут у нас?
+48 r588#6
+ E: Well. Well, well, well.
+ R: так, так, так, так.
+49 r589
+ E: ...What?
+ R: ...что?
+50 r590#4
+ E: You already have the Chatter app, Yagami-shi!
+ R: у тебя уже есть приложение chatter, \n ягами-сан!
+51 r590#6
+ E: Yagami-shi! You've already got\nthe Chatter app! 
+ R: ягами-сан! у тебя уже установлено\nприложение chatter!
+52 r591#4
+ E: I do? Oh.\nGuess it came preinstalled.
+ R: правда? о.\nнаверное, оно было предустановлено.
+53 r591#6
+ E: Chatter? Huh. Guess it came preinstalled.
+ R: chatter? хм. наверное, оно было предустановлено.
+54 r592#4
+ E: Well you're in luck. In my hands, this stupid app\nbecomes a powerful way to find people!
+ R: что ж, тебе повезло. в моих руках это дурацкое приложение\nстановится мощным инструментом для поиска людей!
+55 r592#6
+ E: Well, that means you're in luck. In my hands,\nthis simple app becomes a powerful tracking tool!
+ R: что ж, значит, тебе повезло. в моих руках\nэто простое приложение становится мощным инструментом для отслеживания!
+56 r593
+ E: Really? How?
+ R: правда? как?
+57 r594#4
+ E: Hold on.\nI'm busting into their servers now.
+ R: подожди.\nя сейчас взламываю их серверы.
+58 r594#6
+ E: I'm breaking into their servers now,\nhold on a sec...
+ R: я сейчас взламываю их серверы,\nподожди секунду...
+59 r595#4
+ E: Annnnd there we go.\nHere, take a look.
+ R: ииии готово.\nвот, взгляни.
+60 r595#6
+ E: That should do it...\nYagami-shi, take a look.
+ R: должно сработать...\nягами-сан, взгляни.
+61 r597#6
+ E: GPS... You mean the location info?
+ R: gps... ты имеешь в виду информацию \n о местоположении?
+62 r598#4
+ E: Go ahead, try searching\nfor something. Maybe a name?
+ R: давай, попробуй поискать\nчто-нибудь. может быть, имя?
+63 r598#6
+ E: We'll need a keyword to put in the search terms.\nDo you have a name to give me?
+ R: нам понадобится ключевое слово, чтобы ввести его в поисковый запрос.\nу тебя есть имя?
+64 r599#4
+ E: That would be Aragaki.
+ R: это будет арагаки.
+65 r599#6
+ E: Yeah: Aragaki.
+ R: да: арагаки.
+66 r600#4
+ E: Okay, and let's limit the time period\nwhile we're at it. Say, today.
+ R: хорошо, и давай заодно ограничим период времени.\nскажем, сегодня.
+67 r600#6
+ E: Next, we should narrow the results.\nHow about... within the day?
+ R: далее, нам следует сузить результаты.\nкак насчёт... в пределах дня?
+68 r601#6
+ E: Search period?
+ R: период поиска?
+69 r602#4
+ E: See? That map'll tell you the GPS\nposition of all the relevant Chatter posts.
+ R: видишь? эта карта покажет тебе gps\nположение всех соответствующих постов в chatter.
+70 r602#6
+ E: There. See the map? It tells you the GPS position\nof all the relevant Chatter posts.
+ R: вот. видишь карту? она показывает тебе gps-положение\nвсех соответствующих постов в chatter.
+71 r605#4
+ E: Not gonna lie, I had to give myself admin\nprivileges to get that one though! Hehe!
+ R: не буду врать, мне пришлось дать себе права администратора,\nчтобы провернуть это! хе-хе!
+72 r605#6
+ E: Though I had to give myself admin privileges\nfor that, though! Hehe!
+ R: хотя мне пришлось дать себе права администратора,\nчтобы провернуть это! хе-хе!
+73 r606
+ E: Wow.
+ R: вот это да.
+74 r607#6
+ E: Wait, so you mean you hacked in?
+ R: постой, то есть ты взломал?
+75 r608#4
+ E: Hmmmm, 128 hits. We're gonna need\nto narrow down the search.
+ R: хмммм, 128 совпадений. нам нужно сузить \n поиск.
+76 r608#6
+ E: Hmmmm, we got about 128 hits... We're gonna\nneed to narrow down the search.
+ R: хмммм, у нас около 128 совпадений... \n нам нужно сузить поиск.
+77 r609#4
+ E: Not sure what else we can put in, though.
+ R: но я не уверен, что ещё \n мы можем добавить.
+78 r609#6
+ E: But we need more terms...
+ R: но нам нужно больше условий...
+79 r610#4
+ E: Didn't you say the name of the club,\nYagami-shi? Some crazy French word?
+ R: разве ты не говорил название клуба, \n ягами-сан? какое-то безумное французское слово?
+80 r610#6
+ E: Well, any related terms could be useful here.\nYagami-shi, didn't you say the name of the club?
+ R: что ж, любые связанные термины могут \n быть полезны здесь. ягами-сан, разве ты не говорил название клуба?
+81 r611#4
+ E: Oh yeah. It's Club Amour.
+ R: ах да. это club amour.
+82 r611#6
+ E: It's Club Amour in Kamurocho.
+ R: это club amour в камурочо.
+83 r612#4
+ E: Great. Let's try "Aragaki" and "Club Amour".
+ R: отлично. давай попробуем "арагаки" и "club \n amour".
+84 r612#6
+ E: So... "Aragaki" and "Club Amour"\nmight work out.
+ R: так... "арагаки" и "club amour" могут \n сработать.
+85 r614
+ E4: Well looky there!\nNarrowed it down to one.
+ E6: Well, looky there!\nNarrowed it down to one.
+ R: ну посмотри-ка! сузилось до одного.
+86 r615
+ E: So, Aragaki wrote this, huh?
+ R: значит, это написал арагаки, да?
+87 r616#4
+ E: Nope! Just someone who saw him.\nThat's still a massive hint, though.
+ R: неа! просто кто-то, кто видел его. \n но это всё равно огромная подсказка.
+88 r616#6
+ E: No, no! It's just someone who saw him.\nOf course, that's still a massive hint, though.
+ R: нет, нет! это просто кто-то, кто \n видел его. конечно, это всё равно огромная подсказка.
+89 r617#6
+ E: So, how are we supposed to use it?
+ R: и как мы должны это использовать?
+90 r618#4
+ E: See, it got posted only 10 minutes ago,\nmeaning the poster might still be nearby.
+ R: смотри, это было опубликовано всего 10 \n минут назад, а значит, автор поста может быть всё ещё поблизости.
+91 r618#6
+ E: See that time marker? It got posted only ten minutes ago.\nMeaning the poster might still be nearby.
+ R: видишь эту отметку времени? это было \n опубликовано всего десять минут назад. а значит, автор поста может быть всё ещё поблизости.
+92 r619#4
+ E: So if I were you... I'd get down there\nand see if you can find out where your man went.
+ R: так что на твоём месте... я \n бы спустился туда и попытался узнать, куда делся твой человек.
+93 r619#6
+ E: That way, you can head right over there.\nAsk them where Aragaki went, and follow the trail.
+ R: таким образом, ты можешь направиться прямо \n туда. спроси их, куда пошёл арагаки, и следуй по следу.
+94 r620#4
+ E: Great. I'll go check it out now.
+ R: отлично. я пойду проверю прямо сейчас.
+95 r620#6
+ E: Really? Great, I'll go check it out.
+ R: правда? отлично, я пойду проверю.

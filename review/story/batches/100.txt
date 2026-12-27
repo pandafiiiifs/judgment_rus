@@ -1,0 +1,324 @@
+## speech_list_judge_main_c09
+1 r134#6
+ E: The vice director of the ADDC suspected\nsomething fishy was going on with AD-9.
+ R: заместитель директора addc подозревал,\nчто с ad-9 что-то не так.
+2 r135
+ E: But when he started digging around...
+ R: но когда он начал копать...
+3 r136#4
+ E: Someone offed him to keep their secret safe.\nMade it look like a brawl so nobody'd get suspicious.
+ R: кто-то убрал его, чтобы сохранить свою тайну.\nсделали так, чтобы это выглядело как драка, чтобы никто не заподозрил.
+4 r136#6
+ E: ...Someone offed him to keep their secret safe.\nMade it look like a brawl so nobody'd get suspicious.
+ R: ...кто-то убрал его, чтобы сохранить свою тайну.\nсделали так, чтобы это выглядело как драка, чтобы никто не заподозрил.
+5 r137
+ E: What kind of secret are we talking?
+ R: что за секрет?
+6 r138
+ E: Like the drug's effects being falsified.
+ R: например, фальсификация эффектов препарата.
+7 r139
+ E: Oh, there's no chance of that.
+ R: о, такого быть не может.
+8 r140#4
+ E: Huh? How do you know?
+ R: хм? откуда ты знаешь?
+9 r140#6
+ E: Hm? Why?
+ R: хм? почему?
+10 r141#4
+ E: Since the announcement of AD-9,\ncountless animal tests have proven successful.
+ R: с момента объявления о ad-9\nбесчисленные испытания на животных доказали его эффективность.
+11 r141#6
+ E: They've been doing successful tests of AD-9\non mice ever since it was first announced.
+ R: они проводили успешные испытания ad-9\nна мышах с момента его первого анонса.
+12 r142#4
+ E: It's no fabrication.
+ R: это не фальшивка.
+13 r142#6
+ E: Those results are no fabrication.
+ R: эти результаты не фальшивка.
+14 r143#4
+ E: One test after another,\nthey've proven its viability.
+ R: одно испытание за другим\nдоказали его жизнеспособность.
+15 r143#6
+ E: They've already scientifically proven\nit's a viable medicine.
+ R: они уже научно доказали\nего жизнеспособность как лекарства.
+16 r144
+ E: And you're sure?
+ R: и ты уверен?
+17 r145#4
+ E: Yes.
+ R: да.
+18 r145#6
+ E: Very sure.
+ R: абсолютно уверен.
+19 r146#4
+ E: I'm of the mind they should push forward faster.\nEven if the paper was a little rough around the edges.
+ R: я считаю, что им следует продвигаться быстрее.\nдаже если статья была немного грубоватой.
+20 r146#6
+ E: Honestly, I think they should push forward faster,\neven if the paper was a little rough around the edges.
+ R: честно говоря, я думаю, что им следует продвигаться быстрее,\nдаже если статья была немного грубоватой.
+21 r147#4
+ E: After all, dementia drugs are being\ndeveloped all around the world.
+ R: в конце концов, лекарства от деменции разрабатываются\nпо всему миру.
+22 r147#6
+ E: Dementia drugs are being\ndeveloped all around the world.
+ R: лекарства от деменции разрабатываются\nпо всему миру.
+23 r148#4
+ E: It would be a shame if someone beat them\nto the punch. Both for the ADDC and for Japan.
+ R: было бы стыдно, если бы кто-то опередил их.\nи для addc, и для японии.
+24 r148#6
+ E: If someone beat them to the punch,\nit'd be a national shame.
+ R: если кто-то опередит их,\nэто будет национальным позором.
+25 r150
+ E: Kido-san is far too cautious.\nThis is no time to be testing on animals.
+ R: кидо-сан слишком осторожен.\nсейчас не время проводить испытания на животных.
+26 r151#4
+ E: They need to move to clinical trials\nand get this thing out.
+ R: им нужно переходить к клиническим испытаниям\nи выпускать эту вещь.
+27 r151#6
+ E: They need to get this into clinical trials.
+ R: им нужно переходить к клиническим испытаниям.
+28 r152
+ E: By which you mean...
+ R: то есть...
+29 r153#4
+ E: Experimenting on humans.
+ R: эксперименты на людях.
+30 r153#6
+ E: Bring in human subjects.
+ R: привлечь людей в качестве испытуемых.
+31 r154#4
+ E: Human experimentation.
+ R: эксперименты на людях.
+32 r154#6
+ E: Human testing, huh...?
+ R: испытания на людях, да...?
+33 r155
+ E: Wait...
+ R: подожди...
+34 r156
+ E: What's wrong?
+ R: что случилось?
+35 r157#4
+ E: Oh, nothing. Just... are you absolutely\nsure there's nothing off about AD-9?
+ R: о, ничего. просто... ты абсолютно\nуверен, что с ad-9 все в порядке?
+36 r157#6
+ E: Nothing. Just... are you absolutely sure\nthere's nothing off about AD-9?
+ R: ничего. просто... ты абсолютно уверен,\nчто с ad-9 все в порядке?
+37 r158#4
+ E: I guess there is an\ninteresting detail I noticed.
+ R: думаю, есть одна\nинтересная деталь, которую я заметил.
+38 r158#6
+ E: Well, let's see... I guess there <font_kind=yakuza_italic>is</font_kind> an\ninteresting detail.
+ R: ну, посмотрим... думаю, есть одна\nинтересная деталь.
+39 r159
+ E: Hm?
+ R: хм?
+40 r160#4
+ E: Kido-san is listed as the sole author\nof the AD-9 research.
+ R: кидо-сан указан как единственный автор\nисследования ad-9.
+41 r160#6
+ E: On the paperwork for AD-9's research,\nKido-san is listed as the lead author.
+ R: в документах по исследованию ad-9\nкидо-сан указан в качестве ведущего автора.
+42 r161#4
+ E: But in truth, he only put his name\non the paper to lend it credibility.
+ R: но на самом деле он поставил свое имя\nна статью только для того, чтобы придать ей авторитет.
+43 r161#6
+ E: But... his name was only on that paper\nto give it some industry credibility.
+ R: но... его имя было на этой статье только\nдля того, чтобы придать ей авторитет в отрасли.
+44 r162#4
+ E: The key researcher was someone else entirely.\nA guy you know, too. Man by the name of Shono.
+ R: ключевым исследователем был совсем другой человек.\nпарень, которого ты тоже знаешь. человек по имени шоно.
+45 r162#6
+ E: The key researcher was someone else entirely.\nWell, maybe you know the guy. A researcher named Shono.
+ R: ключевым исследователем был совсем другой человек.\nвозможно, ты знаешь этого парня. исследователь по имени шоно.
+46 r164#4
+ E: So you're saying...\nShono's the creator of AD-9?
+ R: значит, ты говоришь...\nшоно - создатель ad-9?
+47 r164#6
+ E: So AD-9's actual architect... is Shono?
+ R: значит, настоящий создатель ad-9... это шоно?
+48 r165#4
+ E: Seems so. The paper would never have gained such\nworldwide traction without Kido-san, though.
+ R: похоже на то. однако статья никогда бы не получила такого\nмирового признания без кидо-сана.
+49 r165#6
+ E: Seems so. But the paper would never have gained\nsuch worldwide traction without Kido-san.
+ R: похоже на то. однако статья никогда бы не получила\nтакого мирового признания без кидо-сана.
+50 r166#4
+ E: They needed a leading expert to rubberstamp\nthe research and make it seem more official.
+ R: им нужен был ведущий эксперт, чтобы одобрить\nисследование и сделать его более официальным.
+51 r166#6
+ E: Naturally, they needed a leading expert to rubberstamp\nthe research, make it seem more official.
+ R: естественно, им нужен был ведущий эксперт, чтобы одобрить\nисследование и сделать его более официальным.
+52 r167
+ E4: That kinda thing is pretty common,\nthough. Not really a cause for concern.
+ E6: That kinda thing is pretty common.\nNot really a cause for concern.
+ R: такое довольно часто случается.\nне повод для беспокойства.
+53 r169#4
+ E: Shono...\nWhat's your role in all of this?
+ R: шоно...\nкакова твоя роль во всем этом?
+54 r169#6
+ E: Yoji Shono... What's your role\nin all of this?
+ R: йоджи шоно... какова твоя роль\nво всем этом?
+55 r170#4
+ E: So the one I want... It's Shono, huh?
+ R: так тот, кого я хочу... это \n шоно, да?
+56 r170#6
+ E: Is it... really Shono?
+ R: неужели... это действительно шоно?
+57 r171#4
+ E: Yo, welcome back.
+ R: привет, с возвращением.
+58 r171#6
+ E: Yo. You miss us?
+ R: привет. соскучился?
+59 r172#4
+ E: Hey there, Yagami-san.
+ R: привет, ягами-сан.
+60 r172#6
+ E: Hey there.
+ R: привет.
+61 r173#4
+ E: The gang's all here, huh?
+ R: все в сборе, да?
+62 r173#6
+ E: Whoa, the gang's all here.
+ R: ого, все в сборе.
+63 r174
+ E: How did things go with Hattori-san?\nDid you learn anything useful?
+ R: как все прошло с хаттори-саном?\nты узнал что-нибудь полезное?
+64 r175#4
+ E: Yeah, I guess.
+ R: да, наверное.
+65 r175#6
+ E: ...Yeah, I guess.
+ R: ...да, наверное.
+66 r176#4
+ E: You should go over what Hattori-san told you\nwhile everyone's here, Yagami-san.
+ R: тебе следует рассказать о том, что сказал хаттори-сан,\nпока все здесь, ягами-сан.
+67 r176#6
+ E: Yagami-san, as long as you've got everyone here,\nyou should go over your findings.
+ R: ягами-сан, раз уж все здесь,\nтебе следует рассказать о своих находках.
+68 r177
+ E: Take a seat.
+ R: садись.
+69 r178#4
+ E: Wait, are you saying there isn't\nactually anything up with AD-9?
+ R: подожди, ты хочешь сказать, что с ad-9\nна самом деле все в порядке?
+70 r178#6
+ E: What? So you think AD-9 might be legit\nafter all?
+ R: что? так ты думаешь, что ad-9 может быть\nвсе-таки нормальным?
+71 r179
+ E4: That's what Hattori said, yeah.
+ E6: That's what Hattori said.
+ R: хаттори так сказал.
+72 r180#4
+ E: This is the first time I'm hearing about\nKido not really being involved, though.
+ R: но я впервые слышу о том,\nчто кидо на самом деле не участвует.
+73 r180#6
+ E: But... this is the first I've heard that\nKido might not be involved.
+ R: но... я впервые слышу, что\nкидо может быть не участвует.
+74 r181#4
+ E: It's possible Shono's hiding\nthe truth from even him.
+ R: возможно, шоно скрывает\nправду даже от него.
+75 r181#6
+ E: It's possible Shono's hiding the truth\nfrom even him.
+ R: возможно, шоно скрывает правду\nдаже от него.
+76 r182
+ E: Maybe.
+ R: может быть.
+77 r183#4
+ E: But first... one term in particular stuck\nwith me from my chat with Hattori-san.
+ R: но сначала... один термин особенно запомнился\nмне из моего разговора с хаттори-саном.
+78 r183#6
+ E: But first... one term in particular stuck with me\nfrom my chat with Hattori-san.
+ R: но сначала... один термин особенно запомнился мне\nиз моего разговора с хаттори-саном.
+79 r184
+ E: Which is?
+ R: какой?
+80 r185
+ E: Human experimentation.
+ R: эксперименты на людях.
+81 r186#4
+ E: Go on.
+ R: продолжай.
+82 r186#6
+ E: Oh yeah?
+ R: да?
+83 r187
+ E: Apparently AD-9 is just about ready\nto be tested on real human subjects.
+ R: похоже, ad-9 уже почти готов\nк испытаниям на реальных людях.
+84 r188#4
+ E: Well that's gross. Side effects include bloating,\nblindness, and <font_kind=yakuza_italic>death</font_kind>, right?
+ R: это отвратительно. побочные эффекты включают вздутие живота,\nслепоту и смерть, верно?
+85 r188#6
+ E: Well, that's kinda gross. Makes me think of\nthe corpses with their eyes gouged out.
+ R: это довольно отвратительно. напоминает мне\nтрупы с выколотыми глазами.
+86 r189#4
+ E: Knock it off.
+ R: прекрати.
+87 r189#6
+ E: Damn, kid.
+ R: черт, парень.
+88 r190#4
+ E: Sorry, sorry. What's bothering you\nabout that, Yagami-san?
+ R: извини, извини. что тебя беспокоит\nв этом, ягами-сан?
+89 r190#6 [кальк]
+ E: Anyhow, what's bothering you\nabout that?
+ R: в любом случае, что тебя беспокоит\nв этом?
+90 r191#4
+ E: Well, it's just...
+ R: ну, просто...
+91 r191#6
+ E: Well, uh...
+ R: ну, э...
+92 r192#4
+ E: I've just been thinking, what if all these murders\nwere secretly experimental trials for AD-9?
+ R: я тут подумал, а что, если все эти убийства\nбыли тайными испытаниями ad-9?
+93 r192#6
+ E: With all the Mole's murders... If they were all just\nexperimental trials for AD-9, what would that mean?
+ R: со всеми убийствами крота... если бы это были просто\nэкспериментальные испытания ad-9, что бы это значило?
+94 r193#4
+ E: You're... You're serious?
+ R: ты... ты серьёзно?
+95 r193#6
+ E: Hold up a sec...\nYou're serious here?
+ R: погоди секунду...\nты это серьёзно?
+96 r194#4
+ E: If Shono's the one behind all this...
+ R: если за всем этим стоит шоно...
+97 r194#6
+ E: Just, if Shono's the one behind the Mole...
+ R: если шоно стоит за кротом...
+98 r195#4
+ E: What, you think this guy Shono went out,\nhired an assassin, and started killing people?
+ R: что, ты думаешь, этот шоно пошёл,\nнанял убийцу и начал убивать людей?
+99 r195#6
+ E: Then what? You think this guy Shono hired an assassin\nand started <font_kind=yakuza_italic>killing people</font_kind>?
+ R: тогда что? ты думаешь, этот шоно нанял убийцу\nи начал убивать людей?
+100 r196
+ E: Guess it's a bit of a stretch, huh?
+ R: немного натянуто, да?
+101 r197#4
+ E: Even if these people were test cases,\nwhy would Shono have to murder them?
+ R: даже если эти люди были подопытными,\nзачем шоно их убивать?
+102 r197#6
+ E: Even if these people <font_kind=yakuza_italic>were</font_kind> test cases,\nwhat reason would Shono have to murder them?
+ R: даже если эти люди были подопытными,\nкакая причина была у шоно их убивать?
+103 r198#4
+ E: This is a dementia drug,\nnot some kind of chemical weapon.
+ R: это лекарство от деменции,\nа не какое-то химическое оружие.
+104 r198#6
+ E: He's making a cure, not a virus.
+ R: он создаёт лекарство, а не вирус.
+105 r199#4
+ E: No but, what if it really did have some\nkinda crazy side effects, though?
+ R: нет, но что, если у него действительно были какие-то\nбезумные побочные эффекты?
+106 r199#6
+ E: I know, but... what if it had\nsome kinda crazy side effects?
+ R: я знаю, но... что, если у него были\nкакие-то безумные побочные эффекты?
+107 r200#4
+ E: Like, they didn't wanna kill the people,\nbut they ended up dying anyways.
+ R: например, они не хотели убивать людей,\nно они всё равно умирали.

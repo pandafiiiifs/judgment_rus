@@ -1,0 +1,169 @@
+## speech_list_judge_main_c08
+1 r143#4 [смысл; смысл]
+ -1 It's been some time, Tak. | давно не виделись, так.
+ E: And you I haven't seen since your expulsion.
+ O: а вас я не видел с \n вашего исключения.
+ N: а тебя я не видел с тех пор,\nкак тебя изгнали.
+ W: мацугане обращается к кайто на «ты»; «expulsion» — изгнание из семьи, а не «исключение»
+ +1 Yes, sir! | так точно!
+2 r143#6 [смысл; смысл]
+ -1 It's been some time, Tak. | давно не виделись, так.
+ E: And you I haven't seen\nsince your expulsion.
+ O: а вас я не видел\nс вашего исключения.
+ N: а тебя я не видел\nс тех пор, как тебя изгнали.
+ W: то же
+ +1 Right. | верно.
+3 r146#4 [смысл; смысл]
+ -1 Matsugane-san. I'm sure Higashi mentioned this,\nbut I want to ask you directly. | мацугане-сан. уверен, хигаши упоминал об этом,\nно я хочу спросить вас напрямую.
+ E: Come, now.\nLet's at least have a drink first, huh?
+ O: пойдемте.\nдавайте хотя бы сначала выпьем, а?
+ N: ну-ну.\nдавайте хотя бы сначала выпьем, а?
+ W: «come, now» — «ну-ну», а не «пойдемте»
+ +1 ...If you say so. | ...если вы настаиваете.
+4 r146#6 [смысл; смысл]
+ -1 Matsugane-san. I'm sure Higashi mentioned,\nbut I want to ask you... | мацугане-сан. уверен, хигаши упоминал,\nно я хочу спросить вас...
+ E: Come, now. Let's at least\nhave a drink first, right?
+ O: пойдемте. давайте хотя бы\nсначала выпьем, ладно?
+ N: ну-ну. давайте хотя бы\nсначала выпьем, ладно?
+ W: то же
+ +1 ...If you say so. | ...если вы настаиваете.
+5 r158#6 [калька; калька]
+ -1 I don't know. | я не знаю.
+ E: He tells me what I need to know,\nnot the little details.
+ O: он говорит мне то, что мне нужно знать,\nа не мелкие детали.
+ N: он сообщает мне только то, что нужно,\nбез подробностей.
+ W: «not the little details» → не «а не мелкие детали»
+ +1 Then why call us all the way here? | тогда зачем было звать\nнас в такую даль?
+6 r159#6 [калька; калька]
+ -1 He tells me what I need to know,\nnot the little details. | он сообщает мне только то, что нужно,\nбез подробностей.
+ E: Then why call us all the way here?
+ O: тогда зачем вызывать нас сюда?
+ N: тогда зачем было звать\nнас в такую даль?
+ W: «why call us all the way here» → не «зачем вызывать нас сюда»
+ +1 This is a little much\njust to brush us off. | многовато хлопот,\nчтобы просто нас отшить.
+7 r160#6 [калька; калька]
+ -1 Then why call us all the way here? | тогда зачем было звать\nнас в такую даль?
+ E: This is a little much\njust to brush us off.
+ O: это немного чересчур,\nчтобы просто отшить нас.
+ N: многовато хлопот,\nчтобы просто нас отшить.
+ W: «this is a little much just to brush us off» → не «это немного чересчур, чтобы»
+ +1 In times like this...\neven the drinks go sour. | в такие времена...\nдаже выпивка не в радость.
+8 r161#6 [калька; калька]
+ -1 This is a little much\njust to brush us off. | многовато хлопот,\nчтобы просто нас отшить.
+ E: In times like this...\neven the drinks go sour.
+ O: в такие времена...\nдаже напитки становятся кислыми.
+ N: в такие времена...\nдаже выпивка не в радость.
+ W: «even the drinks go sour» → не «даже напитки становятся кислыми»
+ +1 The Mole you're searching for...\nis a hired gun, employed by Hamura. | крот, которого вы ищете...\nнаемный убийца, работающий на хамуру.
+9 r168#6 [калька; калька]
+ -1 But who are they, really? | но кто он на самом деле?
+ E: Who indeed. Well, whoever he is,\nhe's goddamn good.
+ O: кто же. ну, кто бы он ни был,\nон чертовски хорош.
+ N: вот именно, кто? ну, кто бы он ни был,\nон чертовски хорош.
+ W: «who indeed» → не «кто же»
+ +1 He's killed several people now the exact\nsame way... but barely left a trace. | он уже убил нескольких человек точно\nтаким же способом... но почти не оставил следов.
+10 r170#4 [грамматика; ты/вы, род, склонение]
+ -1 He's killed several people now the exact\nsame way... yet barely left a trace. | он уже убил нескольких человек точно\nтаким же способом... и почти не оставил следов.
+ E: Do you know what he looks like, at least?
+ O: ты хотя бы знаешь, как он \n выглядит?
+ N: вы хотя бы знаете, как он\nвыглядит?
+ W: к мацугане обращаются на «вы»
+ +1 No. The only one who does... is Hamura. | нет. единственный, кто знает... это хамура.
+11 r173#4 [калька; калька]
+ -1 No. The only one who does... is Hamura. | нет. единственный, кто знает... это хамура.
+ E: Are you still going to pursue this, Tak?
+ O: ты все еще собираешься продолжать это, \n так?
+ N: ты всё ещё собираешься этим\nзаниматься, так?
+ W: «pursue this» → не «продолжать это»
+ +1 That's the plan. | да, собираюсь.
+12 r174#4 [калька; калька]
+ -1 Are you still going to pursue this, Tak? | ты всё ещё собираешься этим\nзаниматься, так?
+ E: That's the plan.
+ O: таков план.
+ N: да, собираюсь.
+ W: «that's the plan» → не «таков план»
+ +1 You should know, even if you track down\nHamura and the Mole... that won't be the end of it. | учти: даже если ты выследишь\nхамуру и крота... это ещё не конец.
+13 r175#4 [калька; калька]
+ -1 That's the plan. | да, собираюсь.
+ E: You should know, even if you track down\nHamura and the Mole... that won't be the end of it.
+ O: ты должен знать, даже если ты выследишь\nхамуру и крота... это еще не конец.
+ N: учти: даже если ты выследишь\nхамуру и крота... это ещё не конец.
+ W: «you should know» → не «ты должен знать»
+ +1 They're just puppets on a stage\nmuch larger than you realize. | они всего лишь марионетки на сцене,\nнамного большей, чем ты думаешь.
+14 r187#4 [грамматика; ты/вы, род, склонение]
+ -1 The Matsugane Family I know would never\nturn a blind eye to cold-blooded murder like this. | семья мацугане, которую я знаю, никогда бы\nне закрыла глаза на хладнокровное убийство.
+ E: You say you can't exist without Hamura, but...
+ O: ты говоришь, что не можешь существовать \n без хамуры, но...
+ N: вы говорите, что не можете обойтись\nбез хамуры, но...
+ W: ягами говорит мацугане «вы»; «не можешь существовать» — калька
+ +1 Don't make me repeat myself. Times have changed.\nHamura is the Matsugane Family now. | не заставляй меня повторяться. времена изменились.\nхамура теперь — семья мацугане.
+15 r195#4 [калька; калька]
+ -1 We're back to square one. | мы вернулись к исходной точке.
+ E: Not exactly.\nThe boss slipped us a pretty big hint.
+ O: не совсем.\nбосс дал нам довольно большую подсказку.
+ N: не совсем.\nбосс нам здорово подсказал.
+ W: «a pretty big hint» → не «довольно большую подсказку»
+ +1 Oh yeah? | да ну?
+16 r195#6 [калька; калька]
+ -1 We're back to square one. | мы вернулись к исходной точке.
+ E: Not exactly. The boss did give us somethin'...\na pretty big hint.
+ O: не совсем. босс кое-что нам дал...\nдовольно большую подсказку.
+ N: не совсем. босс кое-что нам дал...\nочень важную подсказку.
+ W: то же
+ +1 Oh yeah? | да ну?
+17 r199#4 [калька; калька]
+ -1 Hm? | хм?
+ E: He might be in hiding, yeah...\nBut the family looks to Hamura for guidance now.
+ O: он может скрываться, да...\nно семья теперь обращается к хамуре за руководством.
+ N: пусть он и скрывается...\nно семья теперь ждёт указаний от хамуры.
+ W: «looks to Hamura for guidance» → не «обращается к хамуре за руководством»
+ +1 He's gotta be communicating\nwith them somehow. | он наверняка как-то\nс ними связывается.
+18 r199#6 [калька; калька]
+ -1 Hm? | хм?
+ E: Hamura may be hiding, but he's still in command.\nThe family looks to him for guidance now.
+ O: хамура может скрываться, но он все еще командует.\nсемья теперь обращается к нему за руководством.
+ N: хамура, может, и скрывается, но он всё ещё командует.\nсемья теперь ждёт его указаний.
+ W: то же
+ +1 So I figure, he's gotta be communicating\nwith them from wherever he is. | значит, он наверняка как-то связывается\nс ними оттуда, где прячется.
+19 r200#4 [смысл; смысл]
+ -1 He might be in hiding, yeah...\nBut the family looks to Hamura for guidance now. | пусть он и скрывается...\nно семья теперь ждёт указаний от хамуры.
+ E: He's gotta be communicating\nwith them somehow.
+ O: он должен как-то\nс ними общаться.
+ N: он наверняка как-то\nс ними связывается.
+ W: «he's gotta be» — наверняка, а не «он должен»
+ +1 If we can just listen in on one of their conversations,\nthat should lead us straight to him. | если мы сможем подслушать один из их разговоров,\nэто должно привести нас прямо к нему.
+20 r200#6 [смысл; смысл]
+ -1 Hamura may be hiding, but he's still in command.\nThe family looks to him for guidance now. | хамура, может, и скрывается, но он всё ещё командует.\nсемья теперь ждёт его указаний.
+ E: So I figure, he's gotta be communicating\nwith them from wherever he is.
+ O: значит, я полагаю, он должен как-то\nс ними общаться, где бы он ни был.
+ N: значит, он наверняка как-то связывается\nс ними оттуда, где прячется.
+ W: то же; «значит, я полагаю» — лишнее
+ +1 If we can just listen in on their conversations,\nthat should lead us straight to Hamura. | если мы сможем подслушать их разговоры,\nэто должно привести нас прямо к хамуре.
+21 r208#4 [калька; калька]
+ -1 But after everything that\njust went down... | но после всего, что\nтолько что произошло...
+ E: You know what'll happen\nif we get caught. They'll kill us.
+ O: ты знаешь, что случится,\nесли нас поймают. они нас убьют.
+ N: сам знаешь, что будет,\nесли нас поймают. нас убьют.
+ W: «you know what'll happen» → не «ты знаешь, что случится»
+ +1 Which means we'll just have to enlist\nthe help of an expert burglar. | значит, нам придется заручиться\nпомощью опытного взломщика.
+22 r215#4 [калька; калька]
+ -1 (We can't afford to\ndo this half-assed.) | (мы не можем позволить себе\nделать это спустя рукава.)
+ E: (If it's technology I need, Tsukumo's the guy.\nBet he's over at his usual haunt.)
+ O: (если мне нужны технологии, то цукумо — тот, кто нужен.\nдержу пари, он в своем обычном логове.)
+ N: (если нужна техника, то это к цукумо.\nнаверняка он в своём обычном логове.)
+ W: «Tsukumo's the guy» → не «цукумо — тот, кто нужен»; «держу пари»
+ +1 Hey, Tsukumo. | эй, цукумо.
+23 r215#6 [калька; калька]
+ -1 (We can't afford to\ndo this half-assed.) | (мы не можем позволить себе\nделать это спустя рукава.)
+ E: (If it's technology I need, Tsukumo's the guy.\nBet he's over at his usual haunt.)
+ O: (если мне нужны технологии, то цукумо — тот, кто нужен.\nдержу пари, он в своем обычном логове.)
+ N: (если нужна техника, то это к цукумо.\nнаверняка он в своём обычном логове.)
+ W: «Tsukumo's the guy» → не «цукумо — тот, кто нужен»; «держу пари»
+ +1 Hey. | эй.
+24 r219#4 [калька; калька]
+ -1 I'm trying to keep this on the down-low here...\nBut I'm looking for bugs. | я пытаюсь держать это в секрете...\nно мне нужны жучки.
+ E: Think you can help me with that?
+ O: думаешь, ты можешь мне с этим \n помочь?
+ N: сможешь мне\nс этим помочь?
+ W: «think you can help me» → не «думаешь, ты можешь мне помочь»
+ +1 Hehe, you know who you're talking to,\nright? Of course I can! | хе-хе, вы же знаете, с кем говорите?\nконечно, могу!

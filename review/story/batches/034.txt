@@ -1,0 +1,373 @@
+## speech_list_judge_main_c02
+1 r381
+ E: (Hamura's apparently waiting for me\nat Café Alps.)
+ R: (хамура, по-видимому, ждет меня\nв кафе "альпы".)
+2 r382
+ E: (Guess it would be bad\nif I didn't show.)
+ R: (наверное, будет плохо,\nесли я не приду.)
+3 r383
+ E: Welcome, sir.\nPlease take a seat wherever you'd like.
+ R: добро пожаловать, сэр.\nпожалуйста, присаживайтесь, где вам удобно.
+4 r384#4
+ E: (Wasn't Hamura supposed to\nbe here already?)
+ R: (разве хамура не должен\nбыть уже здесь?)
+5 r384#6
+ E: (Wasn't Hamura supposed to\nbe here already?)
+ R: (хамура должен был уже быть здесь?)
+## speech_list_judge_main_c03
+6 r0#4
+ E: And don't show your face again until you've got him!\nSearch the whole fucking city if you have to!
+ R: и не показывайся мне на глаза, пока не найдёшь его!\nхоть весь чёртов город обыщи!
+7 r0#6
+ E: Don't show your face 'til you've got Tak!\nSearch the whole fucking city if you have to!
+ R: и не показывайся мне на глаза, пока не найдёшь така!\nхоть весь чёртов город обыщи!
+8 r1#4
+ E: What, the kid in the mask?\nFind him too, dumbass!
+ R: что, мальчишку в маске?\nего тоже найди, болван!
+9 r1#6
+ E: What, the kid in the mask...?\nWhat do you think!? Find him too, dumbass!
+ R: что, мальчишку в маске...?\nты о чём вообще!? его тоже найди, болван!
+10 r2#4
+ E: Come on, Kaito-san.\nPick up, pick up. You've gotta hide.
+ R: кайто-сан.\nответьте, ответьте. вам нужно спрятаться.
+11 r2#6
+ E: Pick up, Kaito-san...\nThe Matsugane Family is out for blood...
+ R: кайто-сан...\nсемья мацугане жаждет крови...
+12 r3
+ E: Where is he...?
+ R: где он...?
+13 r4
+ E: (Kaito-san better not be back at the office.\nThat's the first place they'll look...!)
+ R: (только бы кайто-сан не вернулся в офис.\nэто первое место, где они будут искать...!)
+14 r6#4
+ E: Yo. Tak.
+ R: йоу. так.
+15 r6#6
+ E: Yo, Tak.
+ R: йоу, так.
+16 r7#4
+ E: Heh. Long time no see, Yagami.
+ R: хех. давно не виделись, ягами.
+17 r7#6
+ E: Yagami.\nLong time no see.
+ R: ягами.\nдавно не виделись.
+18 r8#4
+ E: Higashi? Is that you?
+ R: хигаси? это ты?
+19 r8#6
+ E: Is that you...? Higashi?
+ R: это ты...? хигаси?
+20 r10
+ E: <color=ｍonologue>(Higashi from the Matsugane Family.\nHe and Kaito-san were close before Kaito-san got booted.)</color>
+ R: <color=ｍonologue>(хигаси из семьи мацугане.\nон и кайто-сан были близки, пока кайто-сана не вышвырнули.)</color>
+21 r11
+ E4: Said he's here on captain's orders.\nThey've been looking for you.
+ E6: Said he's here on the captain's orders.\nThey've been looking for you.
+ R: сказал, что он здесь по приказу капитана.\nони тебя ищут.
+22 r12#4
+ E: I know. Sounds like he really\ndoesn't want our killer caught.
+ R: я знаю. похоже, он очень хочет,\nчтобы нашего убийцу не поймали.
+23 r12#6
+ E: I know. Sounds like he's desperate\nto cover for the Mole.
+ R: я знаю. похоже, он отчаянно пытается\nвыгородить крота.
+24 r13
+ E: You're not giving up, are you?
+ R: ты не сдашься, не так ли?
+25 r14
+ E: With how much it's pissing Hamura off?
+ R: учитывая, как это бесит хамуру?
+26 r15
+ E: I wouldn't dream of it.
+ R: и не подумаю.
+27 r16
+ E: Keep your nose out of this, asshole.
+ R: не лезь не в своё дело, \n мудак.
+28 r17
+ E: It's your fault I'm here\ncleaning this shit up.
+ R: из-за тебя я здесь\nубираю это дерьмо.
+29 r18#4
+ E: What, something wrong? I thought you were\nall about bein' Hamura's lapdog.
+ R: что, что-то не так? я думал, ты\nвесь из себя хамурин шавка.
+30 r18#6
+ E: Something wrong? Way I heard it,\nyou were all about bein' Hamura's lapdog.
+ R: что-то не так? насколько я слышал,\nты весь из себя хамурин шавка.
+31 r19#4
+ E: I'm willing to do a few tricks\nfor the treats he hands out.
+ R: я готов выполнить пару трюков\nза лакомства, которые он раздаёт.
+32 r19#6
+ E: He's got the treats,\nso I do his tricks.
+ R: у него есть лакомства,\nпоэтому я выполняю его трюки.
+33 r20
+ E: And hell, he's a better leader\nthan you were... Kaito-aniki.
+ R: и, чёрт, он лучший лидер,\nчем ты был... кайто-аники.
+34 r21#4
+ E: You've got no business\ncalling me that now.
+ R: у тебя нет права\nтак меня называть.
+35 r21#6
+ E: Don't call me that.\nI'm not your aniki anymore.
+ R: не называй меня так.\nя больше не твой аники.
+36 r22#4
+ E: I suppose not.
+ R: пожалуй, нет.
+37 r22#6
+ E: Guess you're right.
+ R: наверное, ты прав.
+38 r23
+ E4: Then take your thugs and go, Higashi.
+ E6: Now take your thugs and go, Higashi.
+ R: тогда бери своих головорезов и уходи, \n хигаси.
+39 r24#4
+ E: Fine.\nWe can call it here for today.
+ R: ладно.\nна сегодня всё.
+40 r24#6
+ E: Fine.\nThat's enough for today.
+ R: ладно.\nна сегодня хватит.
+41 r25
+ E: Looks like if I wanna fight you...
+ R: похоже, если я хочу драться с \n тобой...
+42 r26
+ E: I'll have to be ready to kill you.
+ R: мне придётся быть готовым убить тебя.
+43 r27#4
+ E: Looking forward to it.
+ R: с нетерпением жду этого.
+44 r27#6
+ E: Fine. Looking forward to it.
+ R: отлично. с нетерпением жду этого.
+45 r28
+ E: We're done here.\nCome on.
+ R: мы закончили.\nпошли.
+46 r29
+ E: Remember what I told you.
+ R: помни, что я тебе сказал.
+47 r30#4
+ E: Yagami here is a ticking time bomb.\nGet rid of him if you wanna survive.
+ R: этот ягами - бомба замедленного действия.\nизбавься от него, если хочешь выжить.
+48 r30#6
+ E: Yagami here is like a goddamn disease.\nGet over him if you wanna survive.
+ R: этот ягами как чёртова болезнь.\nизбавься от него, если хочешь выжить.
+49 r31#4
+ E: Damn, Higashi. You're finally looking\nlike a real yakuza these days.
+ R: чёрт, хигаси. ты наконец-то выглядишь\nкак настоящий якудза.
+50 r31#6
+ E: Higashi. You're finally looking like\na real yakuza.
+ R: хигаси. ты наконец-то выглядишь как\nнастоящий якудза.
+51 r32#4
+ E: Whatever, asshole.
+ R: да что угодно, мудак.
+52 r32#6
+ E: Shut up.
+ R: заткнись.
+53 r33#4
+ E: Tak, think you can tail\nHigashi real quick?
+ R: так, думаешь, сможешь проследить\nза хигаси?
+54 r33#6
+ E: Tak.\nCan you tail Higashi for me?
+ R: так.\nможешь проследить за хигаси?
+55 r34
+ E: Huh?
+ R: а?
+56 r35#4
+ E: If I'm bein' honest... I've been worried\nabout him ever since I left the clan.
+ R: если честно... я волновался за него\nс того момента, как покинул клан.
+57 r35#6
+ E: If I'm bein' honest... I'm worried about him.\nHave been ever since I left the family.
+ R: если честно... я волнуюсь за него.\nс тех пор, как покинул семью.
+58 r36#4
+ E: Yeah, he's changed a lot.
+ R: да, он сильно изменился.
+59 r36#6
+ E: Yeah. He's like a different person...
+ R: да. он как будто другой человек...
+60 r37#4
+ E: I couldn't tell you what he's been through,\nbut it's pretty clear he's had it rough.
+ R: не могу сказать, через что он прошёл,\nно ясно, что ему пришлось нелегко.
+61 r37#6
+ E: Can't argue with you there.\nI barely even recognized him.
+ R: не могу с тобой не согласиться.\nя его едва узнал.
+62 r38#4
+ E: It's like you said.\nHe's changed a lot.
+ R: как ты и сказал.\nон сильно изменился.
+63 r38#6
+ E: It's just like you said.\nHe's changed.
+ R: как ты и сказал.\nон изменился.
+64 r39#4
+ E: All right. I'm on it.
+ R: хорошо. я займусь этим.
+65 r39#6
+ E: Sure, I'll go after him.
+ R: конечно, я пойду за ним.
+66 r40
+ E: Here, lemme pay you.\nIt's the least I can do.
+ R: вот, позволь мне заплатить тебе.\nэто наименьшее, что я могу сделать.
+67 r41#4
+ E: You really think I want your money?
+ R: ты правда думаешь, что мне нужны \n твои деньги?
+68 r41#6
+ E: You think I want your money?
+ R: ты думаешь, мне нужны твои деньги?
+69 r42
+ E4: Besides. How else am I gonna\nget more dirt on Hamura?
+ E6: Besides. How else am I gonna get\nmore dirt on Hamura?
+ R: кроме того. как ещё я смогу\nнакопать компромат на хамуру?
+70 r43
+ E: Hello?
+ R: алло?
+71 r44#4
+ E: It's Kaito. I have a read on Higashi.\nJust turned right down Nakamichi Street, alone.
+ R: это кайто. я засек хигаси.\nтолько свернул направо на улицу накамичи, один.
+72 r44#6
+ E: It's Kaito. I've got a read on Higashi.\nHe's alone right now—just turned right on Nakamichi Street.
+ R: это кайто. я засек хигаси.\nон сейчас один - только свернул направо на улицу накамичи.
+73 r45
+ E: Right on Nakamichi.\nGot it.
+ R: направо на накамичи.\nпонял.
+74 r46#4
+ E: Thanks again.
+ R: ещё раз спасибо.
+75 r46#6
+ E: I'm counting on you.
+ R: рассчитываю на тебя.
+76 r47
+ E: (I need to find Higashi...) 
+ R: (мне нужно найти хигаси...)
+77 r48
+ E: (There he is!)
+ R: (вот он!)
+78 r49
+ E: (That's definitely not Higashi.\nWhat am I, blind?)
+ R: (это точно не хигаси.\nя что, слепой?)
+79 r50
+ E: (I'll wait here for Higashi\nto start moving.) 
+ R: (я подожду здесь, пока хигаси\nне начнёт двигаться.)
+80 r51
+ E4: This is Kaito.
+ E6: It's Kaito.
+ R: это кайто.
+81 r52
+ E: Higashi went into an arcade\non Park Boulevard. Ring any bells?
+ R: хигаси зашёл в игровой зал\nна парк-бульваре. знакомо?
+82 r53
+ E: An arcade?
+ R: игровой зал?
+83 r54
+ E: Yeah. Looks like it's called Charles?
+ R: ага. кажется, он называется "чарльз"?
+84 r55
+ E: Oh, that. I used to manage the place.\nGuess the family has him running it now.
+ R: о, это. я раньше управлял этим местом.\nпохоже, теперь им заправляет семья.
+85 r56
+ E: A yakuza arcade?\nThey have a casino in the back or something?
+ R: якудзовский игровой зал?\nу них там казино в подвале или что-то типа того?
+86 r57#4
+ E: Naw, we just used it for deals every so often.\nIt's pretty much a regular shop. Y'know, for kids.
+ R: не, мы просто использовали его для сделок время от времени.\nв основном это обычный магазин. ну, знаешь, для детей.
+87 r57#6
+ E: Naw, we just used it for deals every so often.\nOther than that, it's still all family-friendly.
+ R: не, мы просто использовали его для сделок время от времени.\nв остальном, это всё ещё место для семейного отдыха.
+88 r58
+ E: Okay. I'll see what I can find.
+ R: хорошо. посмотрю, что смогу найти.
+89 r59#4
+ E: Hey, just a sec.
+ R: эй, погоди секунду.
+90 r59#6
+ E: Hey, hold on.
+ R: эй, погоди.
+91 r60
+ E: What?
+ R: что?
+92 r61#4
+ E: It's, uh, pretty tight in there. You're gonna need\nto be covert if you don't want him spotting you.
+ R: там, э-э, довольно тесно. тебе нужно будет\nбыть скрытным, если не хочешь, чтобы он тебя заметил.
+93 r61#6
+ E: Not much room for brute force in there.\nYou should prolly get a disguise first.
+ R: там не развернёшься.\nтебе, наверное, стоит сначала замаскироваться.
+94 r62#4
+ E: Right, I'll change real quick.
+ R: точно, я быстро переоденусь.
+95 r62#6
+ E: Makes sense, but what kind...?
+ R: логично, но во что...?
+96 r63
+ E: I was thinking maybe school uniform?\nYou'd blend in perfectly.
+ R: я думал, может быть, школьная форма?\nты идеально впишешься.
+97 r64
+ E4: You do know how old I am, right?
+ E6: You know how old I am, right?
+ R: ты в курсе, сколько мне лет?
+98 r65
+ E: Look, you're never gonna get anywhere as a detective\nif you're too embarrassed to dress like a kid.
+ R: слушай, ты никогда не станешь хорошим детективом,\nесли тебе слишком стыдно одеваться как ребёнок.
+99 r66
+ E: ...If you say so.
+ R: ...если ты так говоришь.
+100 r67#4
+ E: Got it.
+ R: понял.
+101 r67#6
+ E: All right.
+ R: хорошо.
+102 r68
+ E: (This should help me blend in over at Charles.\nTime to head back there.)
+ R: (это должно помочь мне затеряться в "чарльзе".\nпора возвращаться туда.)
+103 r69
+ E: (Wait, I need to put a disguise on first.) 
+ R: (погоди, сначала нужно замаскироваться.)
+104 r70#4
+ E: Hey, um...\nThe machine ate my coin.
+ R: эй, э-э...\nавтомат съел мою монетку.
+105 r70#6
+ E: Hey, um...\nThe machine ate my coin.
+ R: эй, э-э...\nавтомат сожрал мою монету.
+106 r71#4
+ E: Pipe down, brat.\nCan't you see I'm busy here?
+ R: заткнись, сопляк.\nне видишь, я занят?
+107 r71#6
+ E: Pipe down, brat.\nCan't you see I'm busy here?
+ R: заткнись, малявка.\nне видишь, я занят?
+108 r72#4
+ E: Yeah, but...
+ R: да, но...
+109 r72#6
+ E: Aw, but...
+ R: ну, но...
+110 r73#4
+ E: I said beat it, kid!
+ R: я сказал, проваливай, малыш!
+111 r73#6
+ E: Just back the fuck off!
+ R: проваливай отсюда, блин!
+112 r74
+ E: Ow!
+ R: ой!
+113 r75#4
+ E: Sorry about that, kid.\nHere, go have some fun.
+ R: извини, малыш.\nвот, иди повеселись.
+114 r75#6
+ E: Sorry about that, kid.\nHere, go have some fun.
+ R: извини, малыш.\nвот, иди, развлекись.
+115 r76#4 [кальк]
+ E: Whoa, really!?\nThanks, mister!
+ R: вау, правда!?\nспасибо, мистер!
+116 r76#6 [кальк]
+ E: Really!?\nThanks, mister!
+ R: правда!?\nспасибо, мистер!
+117 r77#4
+ E: Heh.
+ R: хех.
+118 r77#6
+ E: ...Heh.
+ R: ...хех.
+119 r78
+ E: (Can't go in looking like this.\nI need to change...) 
+ R: (не могу войти в таком виде.\nмне нужно переодеться...)
+120 r79#4
+ E: What do you think you're doing, huh?\nOff limits.
+ R: что ты творишь, а?\nпосторонним вход воспрещён.
+121 r79#6
+ E: What do you think you're doing, huh?\nOff limits.
+ R: что ты творишь, а?\nпосторонним вход воспрещен.
+122 r80#4
+ E: <color=ｍonologue>(Wouldn't have much to report if I went back to the office now.)</color>
+ R: <color=ｍonologue>(вернуться сейчас в офис — и \n что я там расскажу?)</color>

@@ -1,0 +1,354 @@
+## speech_list_judge_main_c08
+1 r122#4
+ E: Just say we wanna have a few words.
+ R: просто скажи, что мы хотим поговорить.
+2 r122#6
+ E: Just say we wanna have\na few words.
+ R: просто скажи, что мы хотим\nперекинуться парой слов.
+3 r123#4
+ E: I can try.\nI'll let you know once I figure shit out.
+ R: я могу попробовать.\nдам знать, как только что-нибудь выясню.
+4 r123#6
+ E: ...I can try. I'll let you know\nonce I figure shit out.
+ R: ...я могу попробовать. дам знать,\nкак только что-нибудь выясню.
+5 r124#4
+ E: You know how to pick up a phone, yeah?
+ R: ты же знаешь, как пользоваться телефоном, \n да?
+6 r124#6
+ E: You know how to pick up\na phone, yeah?
+ R: ты же знаешь, как пользоваться\nтелефоном, да?
+7 r125
+ E: Yeah. Thanks.
+ R: да. спасибо.
+8 r126#4
+ E: Hoshino-kun told me about Ayabe.\nSaid the Mole framed him.
+ R: хошино-кун рассказал мне об аябе.\nсказал, что крот его подставил.
+9 r126#6
+ E: About Ayabe... Hoshino-kun told me his story.\nSaid the Mole framed him.
+ R: насчет аябе... хошино-кун рассказал мне свою историю.\nсказал, что крот его подставил.
+10 r127#4
+ E: Guess he's really behind all of this.
+ R: похоже, он действительно стоит за всем \n этим.
+11 r127#6
+ E: After all that, guess it's no surprise\nthe Mole's behind all of this.
+ R: после всего этого, наверное, не удивительно,\nчто крот стоит за всем этим.
+12 r128#4
+ E: Yup. Which brings us right\nback to Hamura.
+ R: ага. что возвращает нас\nобратно к хамуре.
+13 r128#6
+ E: Yup. Which brings us right back to\nthe Mole's contact. Captain Hamura.
+ R: ага. что возвращает нас обратно\nк контакту крота. капитану хамуре.
+14 r129#4
+ E: We'll start from him and go\nfrom there. Plain and simple.
+ R: мы начнем с него и будем двигаться\nдальше. все просто.
+15 r129#6
+ E: We'll start there.\nPlain and simple.
+ R: мы начнем отсюда.\nвсе просто.
+16 r130#4
+ E: Let's just hope Matsugane-san\nknows where he is.
+ R: будем надеяться, что мацугане-сан\nзнает, где он.
+17 r130#6
+ E: Let's just hope the\ncaptain's on a short leash.
+ R: будем надеяться, что капитан\nна коротком поводке.
+18 r131#4
+ E: Well, no point worrying about that\nuntil Higashi gets back to us.
+ R: ну, нет смысла беспокоиться об этом,\nпока хигаши не свяжется с нами.
+19 r131#6
+ E: Well, guess we wait\nfor word from Higashi-san.
+ R: ну, полагаю, мы ждем\nвестей от хигаши-сана.
+20 r132
+ E: Hello?
+ R: алло?
+21 r133
+ E: Yo, it's Higashi.
+ R: эй, это хигаши.
+22 r134#4
+ E: Hey, any word from Matsugane-san?\nWhat'd he say?
+ R: привет, есть новости от мацугане-сана?\nчто он сказал?
+23 r134#6
+ E: Hey. Any word from Matsugane-san?\nWhat's he say?
+ R: привет. есть новости от мацугане-сана?\nчто он сказал?
+24 r135#4
+ E: Meet at a restaurant called Kamuro Kikunoya.\nLittle ways outta the city.
+ R: встретимся в ресторане под названием камуро кикуноя.\nнемного за городом.
+25 r135#6
+ E: Meet at a restaurant called Kamuro Kikunoya.\nLittle ways off the main drag.
+ R: встретимся в ресторане под названием камуро кикуноя.\nнемного в стороне от главной улицы.
+26 r136#4
+ E: Take a cab.\nThe boss is already there.
+ R: возьмите такси.\nбосс уже там.
+27 r136#6
+ E: Better grab a taxi.\nThe boss is already there.
+ R: лучше возьмите такси.\nбосс уже там.
+28 r137#4
+ E: Got it. Thanks, Higashi.
+ R: понял. спасибо, хигаши.
+29 r137#6
+ E: Kamuro Kikunoya, huh?
+ R: камуро кикуноя, да?
+30 r138#4
+ E: Don't keep him waiting.
+ R: не заставляйте его ждать.
+31 r138#6
+ E: Don't keep the boss waiting.
+ R: не заставляйте босса ждать.
+32 r139#4
+ E: Matsugane-san.\nOur guests have arrived.
+ R: мацугане-сан.\nнаши гости прибыли.
+33 r139#6
+ E: Boss, you have guests.
+ R: босс, у вас гости.
+34 r140
+ E: Good.
+ R: хорошо.
+35 r141
+ E: Please, take a seat.
+ R: пожалуйста, присаживайтесь.
+36 r142
+ E: It's been some time, Tak.
+ R: давно не виделись, так.
+37 r143#4
+ E: And you I haven't seen since your expulsion.
+ R: а вас я не видел с \n вашего исключения.
+38 r143#6
+ E: And you I haven't seen\nsince your expulsion.
+ R: а вас я не видел\nс вашего исключения.
+39 r144#4
+ E: Yes, sir!
+ R: так точно!
+40 r144#6
+ E: Right.
+ R: верно.
+41 r145#4
+ E: Matsugane-san. I'm sure Higashi mentioned this,\nbut I want to ask you directly.
+ R: мацугане-сан. уверен, хигаши упоминал об этом,\nно я хочу спросить вас напрямую.
+42 r145#6
+ E: Matsugane-san. I'm sure Higashi mentioned,\nbut I want to ask you...
+ R: мацугане-сан. уверен, хигаши упоминал,\nно я хочу спросить вас...
+43 r146#4
+ E: Come, now.\nLet's at least have a drink first, huh?
+ R: пойдемте.\nдавайте хотя бы сначала выпьем, а?
+44 r146#6
+ E: Come, now. Let's at least\nhave a drink first, right?
+ R: пойдемте. давайте хотя бы\nсначала выпьем, ладно?
+45 r147
+ E: ...If you say so.
+ R: ...если вы настаиваете.
+46 r148
+ E: Here.
+ R: вот.
+47 r149
+ E: Place is pretty fancy.
+ R: место довольно шикарное.
+48 r150#4
+ E: It's been a while since\nthe three of us drank.
+ R: мы давно не выпивали втроем.
+49 r150#6
+ E: We haven't drank together\nin a while.
+ R: мы давно не выпивали\nвместе.
+50 r152#4
+ E: But Tak, I have a favor to ask.\nYou need to stay away from Hamura.
+ R: но, так, у меня есть к тебе просьба.\nтебе нужно держаться подальше от хамуры.
+51 r152#6
+ E: ...Look, Tak. From here out,\nstay away from Hamura.
+ R: ...слушай, так. отныне\nдержись подальше от хамуры.
+52 r153#4
+ E: What?
+ R: что?
+53 r153#6
+ E: What do you mean?
+ R: что вы имеете в виду?
+54 r154#4
+ E: This family is nothing without him.\nHell, he's the only thing keeping us afloat.
+ R: эта семья ничто без него.\nчерт, он единственное, что держит нас на плаву.
+55 r154#6
+ E: This family is nothing without Hamura.\nHell, he's the only thing keeping us afloat.
+ R: эта семья ничто без хамуры.\nчерт, он единственное, что держит нас на плаву.
+56 r155#4
+ E: Yeah, you told me that already.
+ R: да, вы уже говорили мне это.
+57 r155#6
+ E: You've told me that already.
+ R: вы уже говорили мне это.
+58 r156#4
+ E: Where is he?
+ R: где он?
+59 r156#6
+ E: Where <font_kind=yakuza_italic>is</font_kind> Hamura?
+ R: где хамура?
+60 r157
+ E: I don't know.
+ R: я не знаю.
+61 r158#4
+ E: He has no reason to keep me\ninformed of his every move.
+ R: у него нет причин держать меня\nв курсе каждого своего шага.
+62 r158#6
+ E: He tells me what I need to know,\nnot the little details.
+ R: он говорит мне то, что мне нужно знать,\nа не мелкие детали.
+63 r159#4
+ E: Then why did you call us here?
+ R: тогда зачем вы нас сюда позвали?
+64 r159#6
+ E: Then why call us all the way here?
+ R: тогда зачем вызывать нас сюда?
+65 r160#4
+ E: We didn't need to come all this way\nif that's all you had to tell us.
+ R: нам не нужно было ехать сюда,\nесли это все, что вы хотели нам сказать.
+66 r160#6
+ E: This is a little much\njust to brush us off.
+ R: это немного чересчур,\nчтобы просто отшить нас.
+67 r161#4
+ E: In times like these it's hard\nto even enjoy a drink.
+ R: в такие времена трудно\nдаже насладиться выпивкой.
+68 r161#6
+ E: In times like this...\neven the drinks go sour.
+ R: в такие времена...\nдаже напитки становятся кислыми.
+69 r163
+ E4: The Mole you're searching for...\nis a hired gun employed by Hamura.
+ E6: The Mole you're searching for...\nis a hired gun, employed by Hamura.
+ R: крот, которого вы ищете...\nнаемный убийца, работающий на хамуру.
+70 r164
+ E: An assassin?
+ R: убийца?
+71 r165#4
+ E: Yes. It seems Hamura always turns to the same\nperson when he needs someone taken care of.
+ R: да. кажется, хамура всегда обращается к одному и тому же\nчеловеку, когда ему нужно с кем-то разобраться.
+72 r165#6
+ E: Yes. It seems Hamura always turns to the same person\nwhen he needs someone taken care of.
+ R: да. кажется, хамура всегда обращается к одному и тому же человеку,\nкогда ему нужно с кем-то разобраться.
+73 r166#4
+ E: That's your killer, without a doubt.
+ R: это ваш убийца, без сомнения.
+74 r166#6
+ E: I'd bet that's your killer.
+ R: готов поспорить, что это ваш убийца.
+75 r167#4
+ E: Do you know anything about him?
+ R: вы что-нибудь о нем знаете?
+76 r167#6
+ E: But who are they, really?
+ R: но кто он на самом деле?
+77 r168#4
+ E: No. But whoever he is,\nhe's a goddamn pro.
+ R: нет. но кто бы он ни был,\nон чертовски профессионал.
+78 r168#6
+ E: Who indeed. Well, whoever he is,\nhe's goddamn good.
+ R: кто же. ну, кто бы он ни был,\nон чертовски хорош.
+79 r169#4
+ E: He's killed several people now the exact\nsame way... yet barely left a trace.
+ R: он уже убил нескольких человек точно\nтаким же способом... и почти не оставил следов.
+80 r169#6
+ E: He's killed several people now the exact\nsame way... but barely left a trace.
+ R: он уже убил нескольких человек точно\nтаким же способом... но почти не оставил следов.
+81 r170#4
+ E: Do you know what he looks like, at least?
+ R: ты хотя бы знаешь, как он \n выглядит?
+82 r170#6
+ E: Do you know what the Mole\nlooks like, at least?
+ R: ты хотя бы знаешь, как выглядит крот\n("mole")?
+83 r171#4
+ E: No. The only one who does... is Hamura.
+ R: нет. единственный, кто знает... это хамура.
+84 r171#6
+ E: No. Only one man knows\nthe Mole's face... Hamura.
+ R: нет. только один человек знает\nлицо крота... хамура.
+85 r173#4
+ E: Are you still going to pursue this, Tak?
+ R: ты все еще собираешься продолжать это, \n так?
+86 r173#6
+ E: Tak. Are you still going to pursue this?
+ R: так. ты все еще собираешься этим \n заниматься?
+87 r174#4
+ E: That's the plan.
+ R: таков план.
+88 r174#6
+ E: Yes.
+ R: да.
+89 r175#4
+ E: You should know, even if you track down\nHamura and the Mole... that won't be the end of it.
+ R: ты должен знать, даже если ты выследишь\nхамуру и крота... это еще не конец.
+90 r175#6
+ E: But even if you track down Hamura\nand the Mole... that won't be the end of it.
+ R: но даже если ты выследишь хамуру\nи крота... это еще не конец.
+91 r176#4
+ E: They're just puppets on a stage\nmuch larger than you realize.
+ R: они всего лишь марионетки на сцене,\nнамного большей, чем ты думаешь.
+92 r176#6
+ E: They're just puppets on a stage.\nA stage larger than you realize.
+ R: они всего лишь марионетки на сцене.\nсцене большей, чем ты думаешь.
+93 r178
+ E: And once you step foot on that stage,\nthere's no hiding from the limelight.
+ R: и как только ты ступишь на эту сцену,\nот света софитов не скрыться.
+94 r179#4
+ E: Do you understand!?
+ R: ты понимаешь!?
+95 r179#6
+ E: You get that!?\nDo you understand me!?
+ R: ты это понимаешь!?\nты меня понимаешь!?
+96 r180#4
+ E: I'd rather try and regret\nit than never try at all.
+ R: я лучше попробую и пожалею об этом,\nчем вообще не попробую.
+97 r180#6
+ E: If I'm going to regret this,\nit can wait until I've finished the job.
+ R: если я и буду об этом жалеть,\nто пусть это подождет, пока я не закончу дело.
+98 r181#4
+ E: Hmph. Nobody listens to\ntheir elders these days.
+ R: хмф. в наши дни никто не слушает\nсвоих старших.
+99 r181#6
+ E: Hmph. I've tried to give you sound advice,\nbut nobody listens to their elders these days.
+ R: хмф. я пытался дать тебе дельный совет,\nно в наши дни никто не слушает своих старших.
+100 r182#4
+ E: Sorry about this, Boss.\nSeriously.
+ R: извините, босс.\nсерьезно.
+101 r182#6
+ E: Boss... I'm sorry about this.
+ R: босс... простите меня за это.
+102 r184#4
+ E: Can I say just one thing, Matsugane-san?
+ R: можно мне сказать кое-что, мацугане-сан?
+103 r184#6
+ E: Matsugane-san, can I say just one thing?
+ R: мацугане-сан, можно мне кое-что сказать?
+104 r185
+ E: What is it?
+ R: что такое?
+105 r186#4
+ E: The Matsugane Family I know would never\nturn a blind eye to cold-blooded murder like this.
+ R: семья мацугане, которую я знаю, никогда бы\nне закрыла глаза на хладнокровное убийство.
+106 r186#6
+ E: I know the Matsugane Family by now. It'd never\nturn a blind eye to cold-blooded murder like this.
+ R: я знаю семью мацугане. она бы никогда\nне закрыла глаза на хладнокровное убийство.
+107 r187#4
+ E: You say you can't exist without Hamura, but...
+ R: ты говоришь, что не можешь существовать \n без хамуры, но...
+108 r187#6
+ E: You say you can't exist\nwithout Hamura, but...
+ R: ты говоришь, что не можешь существовать\nбез хамуры, но...
+109 r188
+ E4: Don't make me repeat myself. Times have changed.\nHamura is the Matsugane Family now.
+ E6: Don't make me repeat myself. Times have changed.\nHamura <font_kind=yakuza_italic>is</font_kind> the Matsugane Family now.
+ R: не заставляй меня повторяться. времена изменились.\nхамура теперь — семья мацугане.
+110 r189#4
+ E: It's not my place to interfere anymore.
+ R: мне больше не следует вмешиваться.
+111 r189#6
+ E: It's not my place to\ninterfere anymore.
+ R: мне больше не следует\nвмешиваться.
+112 r190
+ E: That's my prerogative as patriarch.
+ R: это моя прерогатива как патриарха.
+113 r191#4
+ E: Matsugane-san...
+ R: мацугане-сан...
+114 r191#6
+ E: Matsugane-san.
+ R: мацугане-сан.
+115 r192#4
+ E: Thank you, for everything.
+ R: спасибо вам за все.
+116 r192#6
+ E: Thank you. For everything.
+ R: спасибо. за все.
+117 r193#4
+ E: All that and still\nno clue where Hamura is.
+ R: после всего этого, а мы все еще\nне знаем, где хамура.

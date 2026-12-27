@@ -1,0 +1,155 @@
+## speech_list_judge_main_c07
+1 r539#4 [калька; калька]
+ -1 Good afternoon, sir.\nWelcome to Le Marche. | добрый день, сэр.\nдобро пожаловать в le marche.
+ E: Hey, we're looking for a dress.
+ O: привет, мы ищем платье.
+ N: здравствуйте, мы ищем платье.
+ W: продавцу — не «привет»
+ +1 Specifically one for a club called Queen Rouge.\nAny recommendations? | для клуба queen rouge.\nчто посоветуете?
+2 r540#4 [калька; калька]
+ -1 Hey, we're looking for a dress. | здравствуйте, мы ищем платье.
+ E: Specifically one for a club called Queen Rouge.\nAny recommendations?
+ O: в частности, для клуба queen rouge.\nчто-нибудь посоветуете?
+ N: для клуба queen rouge.\nчто посоветуете?
+ W: «specifically» → не «в частности»
+ +1 But of course, sir. | конечно, сэр.
+3 r545#4 [калька; калька]
+ -1 But of course, sir. | конечно, сэр.
+ E: Now then,\nour dresses are right this way.
+ O: теперь,\nнаши платья находятся здесь.
+ N: итак,\nплатья у нас вот здесь.
+ W: «now then, our dresses are right this way» → не «теперь, наши платья находятся здесь»
+ +1 How's it going in there, Saori-san?\nAlmost done? | как дела, саори-сан?\nуже почти готово?
+4 r545#6 [калька; калька]
+ -1 Appreciated. | благодарю.
+ E: Our dresses are right this way.
+ O: наши платья находятся здесь.
+ N: платья у нас вот здесь.
+ W: то же, вариант #6
+ +1 So, Saori-san?\nAlmost done? | ну что, саори-сан?\nуже почти готово?
+5 r546#6 [калька; калька]
+ -1 Our dresses are right this way. | платья у нас вот здесь.
+ E: So, Saori-san?\nAlmost done?
+ O: итак, саори-сан?\nуже почти готово?
+ N: ну что, саори-сан?\nуже почти готово?
+ W: «so,» → не «итак,»
+ +1 Hold on a second.\nI'm not really used to this. | подожди секунду.\nя к такому не привыкла.
+6 r547#6 [калька; калька]
+ -1 So, Saori-san?\nAlmost done? | ну что, саори-сан?\nуже почти готово?
+ E: Hold on a second.\nI'm not really used to this.
+ O: подожди секунду.\nя не очень привыкла к этому.
+ N: подожди секунду.\nя к такому не привыкла.
+ W: «I'm not really used to this» → не «я не очень привыкла к этому»
+ +1 Y'know... it almost feels like\nwe're a couple on a date. | знаешь... почти как будто\nмы на свидании.
+7 r553#4 [калька; калька]
+ -1 Right, I remember now. | точно, я вспомнил.
+ E: Mafuyu's family was wealthy,\nso she knew how to socialize.
+ O: семья мафую была богатой,\nпоэтому она знала, как общаться.
+ N: семья мафую была богатой,\nпоэтому она умела вести себя в обществе.
+ W: «knew how to socialize» → не «знала, как общаться»
+ +1 Whereas I preferred to keep to myself.\nMy classmates often bullied me. | а я предпочитала быть одна.\nодноклассники часто издевались надо мной.
+8 r553#6 [калька; калька]
+ -1 I remember now. | вспомнил.
+ E: Mafuyu's family was wealthy,\nso she knew how to socialize.
+ O: семья мафую была богатой,\nпоэтому она знала, как общаться.
+ N: семья мафую была богатой,\nпоэтому она умела вести себя в обществе.
+ W: «knew how to socialize» → не «знала, как общаться»
+ +1 Whereas all I did was keep to myself.\nMy classmates often bullied me. | а я только и делала, что держалась особняком.\nодноклассники часто издевались надо мной.
+9 r558#4 [калька; калька]
+ -1 Even then,\nshe wanted to be a prosecutor. | даже тогда\nона хотела стать прокурором.
+ E: She didn't know it at the time,\nbut I really respected her.
+ O: она не знала этого тогда,\nно я очень уважала ее.
+ N: тогда она этого не знала,\nно я очень её уважала.
+ W: «she didn't know it at the time» — порядок слов калькирован
+ +1 Is that why you decided\nto go into law? | вот почему ты решила\nизучать право?
+10 r561#4 [калька; калька]
+ -1 Yes. At first,\nI wanted to be a prosecutor, too. | да. сначала\nя тоже хотела стать прокурором.
+ E: But ultimately, protecting the weak fits my\npersonality better than punishing evil.
+ O: но в конечном счете, защита слабых подходит моей\nличности больше, чем наказание зла.
+ N: но в итоге я поняла, что защищать слабых\nмне ближе, чем наказывать зло.
+ W: «fits my personality better» → не «подходит моей личности больше»
+ +1 Sorry, Yagami-san.\nI'm not normally this talkative. | извини, ягами-сан.\nя обычно не такая болтливая.
+11 r561#6 [калька; калька]
+ -1 Yes. At first, I wanted to\nbe a prosecutor, too. | да. сначала я тоже хотела\nстать прокурором.
+ E: But ultimately, protecting the weak fits my personality\nbetter than punishing evil.
+ O: но в конечном счете, защита слабых больше подходит моей личности,\nчем наказание зла.
+ N: но в итоге я поняла, что защищать слабых\nмне ближе, чем наказывать зло.
+ W: то же, вариант #6
+ +1 Sorry. I'm not normally this talkative. | извини. я обычно не такая болтливая.
+12 r567#4 [калька; калька]
+ -1 Hm? | хм?
+ E: When she was just a young girl, she and her mother\nwere victims of a hit and run.
+ O: когда она была маленькой девочкой, она и ее мать\nстали жертвами наезда и оставления места происшествия.
+ N: когда она была маленькой девочкой, её и её мать\nсбила машина, а водитель скрылся.
+ W: «victims of a hit and run» → не «стали жертвами наезда и оставления места происшествия»
+ +1 Yeah, she told me about that. | да, она рассказывала мне об этом.
+13 r567#6 [калька; калька]
+ -1 Hm? | хм?
+ E: When she was just a young girl,\nshe and her mother were victims of a hit-and-run.
+ O: когда она была маленькой девочкой,\nони с матерью стали жертвами наезда и оставления места происшествия.
+ N: когда она была маленькой девочкой,\nеё с матерью сбила машина, а водитель скрылся.
+ W: то же, вариант #6
+ +1 Yeah, she told me about that. | да, она рассказывала мне об этом.
+14 r569#4 [калька; калька]
+ -1 Yeah, she told me about that. | да, она рассказывала мне об этом.
+ E: Her mother threw herself in front of Mafuyu...\nBut ended up unstable and unconscious for a while afterward.
+ O: ее мать бросилась перед мафую...\nно в итоге ее состояние стало нестабильным, и она какое-то время была без сознания.
+ N: мать заслонила мафую собой...\nно сама надолго оказалась в тяжёлом состоянии, без сознания.
+ W: «threw herself in front of» → не «бросилась перед»; «состояние стало нестабильным» — калька
+ +1 Yes. They ultimately caught the culprit, but Mafuyu's\nmother was still comatose at the time of the trial. | да. виновника в итоге поймали, но мать мафую\nна момент суда все еще была в коме.
+15 r570#4 [калька; калька]
+ -1 Her mother threw herself in front of Mafuyu...\nBut ended up unstable and unconscious for a while afterward. | мать заслонила мафую собой...\nно сама надолго оказалась в тяжёлом состоянии, без сознания.
+ E: Yes. They ultimately caught the culprit, but Mafuyu's\nmother was still comatose at the time of the trial.
+ O: да. в конце концов они поймали виновника, но мать мафую\nвсе еще была в коме на момент суда.
+ N: да. виновника в итоге поймали, но мать мафую\nна момент суда все еще была в коме.
+ W: безличное «they caught» → не «они поймали»
+ +1 With how young Mafuyu was at the time, it was difficult\nfor her to explain to the police what happened. | учитывая, насколько мафую была мала в то время, ей было трудно\nобъяснить полиции, что произошло.
+16 r570#6 [калька; калька]
+ -1 Her mother shielded Mafuyu from the worst...\nbut ended up in critical condition for a while afterward. | ее мать закрыла мафую собой...\nно в итоге оказалась в критическом состоянии на какое-то время.
+ E: Yes. They ultimately caught the culprit,\nbut Mafuyu's mother was still comatose at the time of the trial.
+ O: да. в конце концов они поймали виновника,\nно мать мафую все еще была в коме на момент суда.
+ N: да. виновника в итоге поймали,\nно мать мафую на момент суда все еще была в коме.
+ W: то же, вариант #6
+ +1 With how young Mafuyu was at the time,\nit was difficult for her to explain to the police what happened. | учитывая, насколько мафую была мала в то время,\nей было трудно объяснить полиции, что произошло.
+17 r576#4 [калька; калька]
+ -1 He fought for justice in place of a victim\nwho couldn't fight for herself. | он боролся за справедливость вместо жертвы,\nкоторая не могла бороться за себя.
+ E: In fact, that may have been\nMafuyu's first love.
+ O: на самом деле, это, возможно, была\nпервая любовь мафую.
+ N: пожалуй, это и была\nпервая любовь мафую.
+ W: «in fact» → не «на самом деле»
+ +1 Huh? The prosecutor? | а? прокурор?
+18 r580#4 [калька; калька]
+ -1 Huh? | а?
+ E: That's pretty crazy.\nNever expected she'd be into older men.
+ O: это довольно безумно.\nникогда не ожидал, что ей нравятся мужчины постарше.
+ N: ну и ну.\nникогда бы не подумал, что ей нравятся мужчины постарше.
+ W: «that's pretty crazy» → не «это довольно безумно»; «никогда не ожидал» — калька
+ +1 Do you remember when I first introduced you two,\nYagami-san? We were all drinking together at Tender. | помнишь, как я впервые познакомила вас,\nягами-сан? мы все вместе выпивали в тендере.
+19 r581#4 [грамматика; ты/вы, род, склонение]
+ -1 That's pretty crazy.\nNever expected she'd be into older men. | ну и ну.\nникогда бы не подумал, что ей нравятся мужчины постарше.
+ E: Do you remember when I first introduced you two,\nYagami-san? We were all drinking together at Tender.
+ O: помнишь, когда я впервые познакомил вас двоих,\nягами-сан? мы все вместе выпивали в тендере.
+ N: помнишь, как я впервые познакомила вас,\nягами-сан? мы все вместе выпивали в тендере.
+ W: говорит саори — женский род; «помнишь, когда» — калька
+ +1 Hm? | хм?
+20 r584#4 [грамматика; ты/вы, род, склонение]
+ -1 That was the day Morita-san\nhad married another woman. | это был день, когда морита-сан\nженился на другой женщине.
+ E: So, I wanted Mafuyu to meet someone better.\nThat's why I invited you.
+ O: поэтому я хотел, чтобы мафую встретила кого-то получше.\nвот почему я пригласил тебя.
+ N: поэтому я хотела, чтобы мафую встретила кого-то получше.\nвот почему я пригласила тебя.
+ W: говорит саори — женский род
+ +1 Now that you mention it,\nshe did seem kinda down that night. | кстати, да...\nона и правда выглядела подавленной в тот вечер.
+21 r590#4 [грамматика; ты/вы, род, склонение]
+ -1 I mean, we were raised\nin a totally different— | мы росли в совершенно разных...
+ E: Sorry, I get it.\nYou don't have to keep going.
+ O: извини, я понял.\nне надо продолжать.
+ N: извини, я поняла.\nне надо продолжать.
+ W: говорит саори — женский род, как в варианте #6
+ +1 ...If you say so. | ...ладно.
+22 r604#4 [калька; калька]
+ -1 Wait, what!? | погоди, что!?
+ E: Where is this coming from?
+ O: что это значит?
+ N: с чего это вдруг?
+ W: «where is this coming from?» → не «что это значит?»
+ +1 If this is a joke, Yagami-san,\nyou have terrible comedic timing. | если это шутка, ягами-сан,\nто ты выбрал ужасное время.

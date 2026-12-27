@@ -1,0 +1,322 @@
+## speech_list_judge_main_c07
+1 r98
+ E: (A full night's sleep sounds pretty good\nright about now.)
+ R: (полный ночной сон сейчас бы очень \n пригодился.)
+2 r99
+ E: (I've gotta get over to Genda's office.\nI hope Hoshino-kun found some info...)
+ R: (мне нужно попасть в офис генды.\nнадеюсь, хошино-кун нашел какую-нибудь информацию...)
+3 r100#4
+ E: There you are, Tak.
+ R: вот ты где, так.
+4 r100#6
+ E: Tak, there you are.
+ R: так, вот ты где.
+5 r101#4
+ E: Kaito-san. You're here early.
+ R: кайто-сан. ты рано.
+6 r101#6
+ E: You're here early, Kaito-san.
+ R: ты рано, кайто-сан.
+7 r102#4
+ E: Early bird nabs the murderer, yeah?\nHoshino-kun dug up some dirt on Hashiki.
+ R: кто рано встает, того и убийца ждет, да?\nхошино-кун накопал кое-какой компромат на хашики.
+8 r102#6
+ E: Hoshino-kun dug up some pretty interesting dirt.\nThere's stuff in there on Hashiki.
+ R: хошино-кун накопал довольно интересную информацию.\nтам есть кое-что о хашики.
+9 r103#4
+ E: I heard the Kyorei Clan\nattacked Mafuyu last night.
+ R: я слышал, клан кёрей\nнапал на мафую прошлой ночью.
+10 r103#6
+ E: Um... I heard Mafuyu got attacked last night.\nBy the Kyorei Clan.
+ R: хм... я слышал, на мафую напали прошлой ночью.\nклан кёрей.
+11 r104#4
+ E: You already talked to her...?
+ R: ты уже говорил с ней...?
+12 r104#6
+ E: Ah. You already talked to her?
+ R: а. ты уже говорил с ней?
+13 r105#4
+ E: Yeah. She seemed... happy.\nProbably because you came to the rescue.
+ R: да. она казалась... счастливой.\nнаверное, потому что ты пришел на помощь.
+14 r105#6
+ E: Yeah. But... she seemed a little happy.\nMaybe because you're the one who rescued her.
+ R: да. но... она казалась немного счастливой.\nможет быть, потому что ты ее спас.
+15 r106#4
+ E: Yagami-san!
+ R: ягами-сан!
+16 r106#6
+ E: Yagami-san.
+ R: ягами-сан.
+17 r107
+ E: Is Genda-sensei still out of commission?
+ R: генда-сенсей всё ещё вне игры?
+18 r108#4
+ E: No, he'll be here this afternoon. He didn't sound\nvery energetic when we spoke, though.
+ R: нет, он будет здесь сегодня днем. правда, он говорил не очень\nбодро, когда мы разговаривали.
+19 r108#6
+ E: No, he'll be here this afternoon.\nThough he didn't sound very energetic.
+ R: нет, он будет здесь сегодня днем.\nхотя говорил он не очень бодро.
+20 r109
+ E: Gotcha.
+ R: понятно.
+21 r110#4
+ E: Anyway, back to what you asked me last night.
+ R: в общем, вернемся к тому, о \n чем ты просил меня прошлой ночью.
+22 r110#6
+ E: Anyway, about your request...
+ R: в общем, насчет твоей просьбы...
+23 r111#4
+ E: I looked into Hashiki's murder.
+ R: я расследовал убийство хашики.
+24 r111#6
+ E: I looked into Hashiki's death,\nand found some details.
+ R: я разузнал о смерти хашики\nи нашел некоторые подробности.
+25 r112#4
+ E: Hold up, I wanna hear this, too.
+ R: подожди, я тоже хочу это услышать.
+26 r112#6
+ E: I wanna hear this, too.
+ R: я тоже хочу это услышать.
+27 r113#4
+ E: Toru Hashiki, former vice director of the ADDC.\n51 years old at the time of his death six months ago.
+ R: тору хашики, бывший заместитель директора addc.\n51 год на момент смерти шесть месяцев назад.
+28 r113#6
+ E: Toru Hashiki, former vice director of the ADDC.\n51 years old at the time of his death, six months ago.
+ R: тору хашики, бывший заместитель директора addc.\n51 год на момент смерти, шесть месяцев назад.
+29 r114#4
+ E: Found lying face-down in a Kamurocho\nback alley in the middle of the night.
+ R: найден лежащим лицом вниз в переулке камурочо\nпосреди ночи.
+30 r114#6
+ E: He was found unconscious in a Kamurocho back alley\nin the middle of the night.
+ R: его нашли без сознания в переулке камурочо\nпосреди ночи.
+31 r115#4
+ E: He was unconscious, horribly beaten.\nHe died in the hospital three weeks later.
+ R: он был без сознания, ужасно избит.\nон умер в больнице три недели спустя.
+32 r115#6
+ E: From what they could tell, he'd been horribly beaten.\nHe died in the hospital three weeks later.
+ R: судя по всему, он был ужасно избит.\nон умер в больнице три недели спустя.
+33 r116#4
+ E: It took that long?
+ R: так долго?
+34 r116#6
+ E: It took three weeks?
+ R: три недели?
+35 r117#4
+ E: Yes. Apparently he was\ncomatose the entire time.
+ R: да. видимо, он\nвсё это время был в коме.
+36 r117#6
+ E: Yes. It seems he was comatose\nthe entire time.
+ R: да. кажется, он был в коме\nвсё это время.
+37 r118
+ E: <color=ｍonologue>(Doesn't sound quite as premeditated\nas Kajihira was making it seem.)</color>
+ R: <color=ｍonologue>(звучит не так преднамеренно,\nкак представлял каджихира.)</color>
+38 r119
+ E: Were there any witnesses?
+ R: были ли свидетели?
+39 r120#4
+ E: Not to the crime itself, no.
+ R: нет, самого преступления никто не видел.
+40 r120#6
+ E: Nobody actually witnessed\nthe crime itself.
+ R: никто не видел\nсамого преступления.
+41 r121#4
+ E: However, quite a few people saw Hashiki\nin a drunken argument beforehand.
+ R: однако довольно много людей видели хашики\nв пьяной ссоре незадолго до этого.
+42 r121#6
+ E: However, according to several accounts,\nHashiki had been in a drunken argument...
+ R: однако, согласно нескольким свидетельствам,\nхашики участвовал в пьяной ссоре...
+43 r122
+ E: With a man in a black raincoat.
+ R: с мужчиной в черном плаще.
+44 r123
+ E: A black raincoat...?
+ R: черный плащ...?
+45 r124#4
+ E: And, that's all we know\nabout the culprit.
+ R: и это всё, что мы знаем\nо преступнике.
+46 r124#6
+ E: Yes. That's all we know\nabout the culprit.
+ R: да. это всё, что мы знаем\nо преступнике.
+47 r125#4
+ E: As far as I can tell, the police never found him.\nBut who knows how hard they looked, right?
+ R: насколько я могу судить, полиция так и не нашла его.\nно кто знает, как усердно они искали, верно?
+48 r125#6
+ E: As far as I can tell, the police never\ngot anywhere searching for him.
+ R: насколько я могу судить, полиция так и не\nсмогла его найти.
+49 r126#4
+ E: And... that's all I could find.\nLittle more than a general overview.
+ R: и... это всё, что я смог найти.\nнемного больше, чем общий обзор.
+50 r126#6
+ E: And... that about sums up all I could find.\nJust a general overview, really.
+ R: и... это всё, что я смог найти.\nпросто общий обзор, на самом деле.
+51 r127#4
+ E: Thanks, Hoshino-kun.\nThis is great for now.
+ R: спасибо, хошино-кун.\nэтого пока достаточно.
+52 r127#6
+ E: Nah. This is great for now.
+ R: не за что. этого пока достаточно.
+53 r128#4
+ E: Kajihira claimed Hashiki's murder\nwas premeditated, yes?
+ R: каджихира утверждал, что убийство хашики\nбыло преднамеренным, да?
+54 r128#6
+ E: According to Kajihira, Hashiki's murder\nwas premeditated?
+ R: по словам каджихиры, убийство хашики\nбыло преднамеренным?
+55 r129#4
+ E: Huh? Yeah, that's right.
+ R: а? да, это так.
+56 r129#6
+ E: Hm? Yeah, that's right.
+ R: хм? да, это так.
+57 r130#4
+ E: But there's no evidence to\nsupport it whatesover.
+ R: но нет никаких доказательств,\nподтверждающих это.
+58 r130#6
+ E: But everything there points to\na random street fight.
+ R: но всё указывает на\nслучайную уличную драку.
+59 r131#4
+ E: Yeah, I was thinking the same thing.
+ R: да, я думал о том же.
+60 r131#6
+ E: Yeah. I was thinking the same thing.
+ R: да. я думал о том же.
+61 r132#4
+ E: If the culprit intended to kill Hashiki, wouldn't\nhe have finished the job? Seems kind of sloppy.
+ R: если бы преступник намеревался убить хашики, разве он\nне закончил бы дело? кажется немного небрежным.
+62 r132#6
+ E: If the culprit intended to kill Hashiki outright,\nwouldn't he have finished him off on the spot?
+ R: если бы преступник хотел убить хашики сразу,\nразве он не добил бы его на месте?
+63 r133#4
+ E: On the other hand, if it was just an unfortunate run-in,\nthe circumstances would make more sense.
+ R: с другой стороны, если это была просто неудачная стычка,\nобстоятельства имели бы больше смысла.
+64 r133#6
+ E: I mean, if it were a random drunken brawl,\nhe'd just leave him out cold.
+ R: то есть, если бы это была случайная пьяная драка,\nон бы просто оставил его без сознания.
+65 r135#4
+ E: I dunno,\nI think it's the other way around.
+ R: не знаю,\nдумаю, всё наоборот.
+66 r135#6
+ E: Nah. I think it's the other way around.
+ R: нет. думаю, всё наоборот.
+67 r136
+ E: Huh?
+ R: а?
+68 r137#4
+ E: If you ask me,\nwhoever killed Hashiki was a freakin' pro.
+ R: если хочешь знать мое мнение,\nтот, кто убил хашики, был чертовски профессионалом.
+69 r137#6
+ E: This killer was a pro,\nand a damn good one.
+ R: этот убийца был профессионалом,\nи чертовски хорошим.
+70 r138
+ E: What makes you say that?
+ R: с чего ты это взял?
+71 r139#4
+ E: Yes, do tell.
+ R: да, расскажи.
+72 r139#6
+ E: Yeah. What do you mean?
+ R: да. что ты имеешь в виду?
+73 r140#4
+ E: Just look at the end result. Hashiki died,\nand whoever's responsible got away with it.
+ R: просто посмотри на конечный результат. хашики умер,\nа виновный ушел от ответственности.
+74 r140#6
+ E: Just take a look at the end result.\nHashiki died, and whoever's responsible got away scot-free.
+ R: просто посмотри на конечный результат.\nхашики умер, а виновный остался безнаказанным.
+75 r141#4
+ E: Now imagine if the cops found him dead in that alley.\nThat alone'd be cause for investigation.
+ R: а теперь представь, что копы нашли его мертвым в том переулке.\nодин этот факт стал бы поводом для расследования.
+76 r141#6
+ E: If the cops found him dead in that alley,\nthey'd be all over that investigation.
+ R: если бы копы нашли его мертвым в том переулке,\nони бы развернули целое расследование.
+77 r142#4
+ E: If he's just unconscious, though... It's easier\nto just call it a street brawl and move on.
+ R: однако, если он просто без сознания... легче\nпросто назвать это уличной дракой и забыть.
+78 r142#6
+ E: But, if they just find him out cold,\nthey peg it as just another street brawl.
+ R: но, если они просто найдут его без сознания,\nони спишут это на очередную уличную драку.
+79 r143#4
+ E: I mean, that's just another day\nin Kamurocho, right?
+ R: в смысле, это обычное дело\nв камурочо, верно?
+80 r143#6
+ E: They recognize that shit.\nHappens in Kamurocho every day.
+ R: они знают такое.\nв камурочо это случается каждый день.
+81 r144#4
+ E: True enough.
+ R: вполне верно.
+82 r144#6
+ E: True.
+ R: верно.
+83 r145#4
+ E: I suppose the incident never made the news\nbecause his death didn't come until so much later.
+ R: полагаю, инцидент не попал в новости\nпотому, что его смерть наступила гораздо позже.
+84 r145#6
+ E: The incident never made the news, either.\nMaybe because his death came so much later.
+ R: инцидент не попал в новости.\nможет быть, потому что его смерть наступила гораздо позже.
+85 r146#4
+ E: Despite how well-known he was in the\nscientific community, that is.
+ R: хотя в научном\nсообществе он был довольно известен.
+86 r146#6
+ E: Strange, considering his position in\nJapan's scientific community.
+ R: странно, учитывая его положение в\nяпонском научном сообществе.
+87 r147#4
+ E: So the killer beat Hashiki until he sustained\na fatal wound, then backed off?
+ R: то есть убийца избивал хашики до тех пор, пока не нанес ему\nсмертельную рану, а потом отступил?
+88 r147#6
+ E: So the killer beat Hashiki until he sustained a fatal wound,\nthen stopped at that specific point?
+ R: то есть убийца избивал хашики до тех пор, пока не нанес ему смертельную рану,\nа потом остановился именно в этот момент?
+89 r148#4
+ E: Is such a thing even possible?
+ R: разве такое вообще возможно?
+90 r148#6
+ E: Is that even possible?
+ R: это вообще возможно?
+91 r149#4
+ E: It is if you're a pro. Guys that good totally exist,\nit's just rare to see it happen.
+ R: если ты профи, то да. такие мастера существуют,\nпросто редко такое увидишь.
+92 r149#6
+ E: It is if you're good.\nGets to be second-nature for guys like that.
+ R: если ты хорош, то да.\nдля таких парней это становится второй натурой.
+93 r150#4
+ E: Know what I mean?
+ R: понимаешь, о чем я?
+94 r150#6
+ E: Y'know?
+ R: понимаешь?
+95 r151
+ E: <color=ｍonologue>(Not sure I do, actually.)</color>
+ R: <color=ｍonologue>(если честно, не совсем.)</color>
+96 r152#4
+ E: I admit it would make sense.
+ R: должен признать, это имело бы смысл.
+97 r152#6
+ E: Well... it <font_kind=yakuza_italic>would</font_kind> make sense.
+ R: ну... это имело бы смысл.
+98 r153#4
+ E: But we can't say for sure\nwithout evidence.
+ R: но без доказательств мы не можем \n быть уверены.
+99 r153#6
+ E: Still, we can't say for sure\nwithout evidence.
+ R: тем не менее, без доказательств мы \n не можем быть уверены.
+100 r154#4
+ E: ...More or less.
+ R: ...более или менее.
+101 r154#6
+ E: Guess not.
+ R: наверное, нет.
+102 r155#4
+ E: What kind of evidence do you mean?
+ R: какие доказательства ты имеешь в виду?
+103 r155#6
+ E: What kind of evidence?
+ R: какие доказательства?
+104 r156#4
+ E: Something like an investigation report.
+ R: что-то вроде отчета о расследовании.
+105 r156#6
+ E: Something like an autopsy...
+ R: что-то вроде результатов вскрытия...
+106 r157#4
+ E: I wanna know the cause of death.
+ R: я хочу знать причину смерти.
+107 r157#6
+ E: I wanna know the\ncause of death.
+ R: я хочу знать\nпричину смерти.

@@ -1,0 +1,162 @@
+## speech_list_judge_main_c08
+1 r346#4 [калька; калька]
+ -1 Hm, sounds like you were\nright on the money. | хм, похоже, ты был\nабсолютно прав.
+ E: 'Course. That's how shit goes around here.\nIt's only fair that we take his clothes, yeah?
+ O: конечно. так всё и происходит здесь. \nсправедливо, что мы заберём его одежду, да?
+ N: конечно. здесь так дела и делаются.\nтак что будет честно, если мы заберём его одежду, да?
+ W: «that's how shit goes around here» → не «так всё и происходит здесь»
+ +1 Whaddya mean?\nThe hell're you talking about? | что ты имеешь в виду?\nо чём ты, чёрт возьми, говоришь?
+2 r346#6 [калька; калька]
+ -1 Huh. Sounds pretty defensive.\nMust've guessed right. | хм, что-то он слишком рьяно оправдывается.\nзначит, угадал.
+ E: 'Course. That's how shit goes around here.\nIt's only fair that we take his clothes, yeah?
+ O: конечно. так всё и происходит здесь. \nсправедливо, что мы заберём его одежду, да?
+ N: конечно. здесь так дела и делаются.\nтак что будет честно, если мы заберём его одежду, да?
+ W: «that's how shit goes around here» → не «так всё и происходит здесь»
+ +1 My clothes?\nThe hell're you talking about? | мою одежду?\nо чём ты, чёрт возьми, говоришь?
+3 r351#4 [калька; калька]
+ -1 Not a one. But you know how dangerous Kamurocho is.\nShoulda expected somebody'd wanna jump you. | ни малейшего понятия. но ты же знаешь, как опасен камурочо.\nнадо было ожидать, что кто-нибудь захочет тебя ограбить.
+ E: We won't have to hurt you if you just hand them over.\nEverything'll stay nice and clean, too.
+ O: нам не придётся причинять тебе боль, если ты просто отдашь её. \nвсё останется чистым и мирным.
+ N: отдашь по-хорошему — и бить тебя не придётся.\nвсё будет чисто и аккуратно.
+ W: «we won't have to hurt you» → не «не придётся причинять тебе боль»
+ +1 It's a win-win. So?\nAre you stripping or not? | все в выигрыше. ну?\nты раздеваешься или нет?
+4 r352#4 [калька; калька]
+ -1 We won't have to hurt you if you just hand them over.\nEverything'll stay nice and clean, too. | отдашь по-хорошему — и бить тебя не придётся.\nвсё будет чисто и аккуратно.
+ E: It's a win-win. So?\nAre you stripping or not?
+ O: выгодное предложение для всех. итак? \nты раздеваешься или нет?
+ N: все в выигрыше. ну?\nты раздеваешься или нет?
+ W: «win-win» → не «выгодное предложение для всех»
+ +1 What kinda question is that, pretty boy!?\nIf you want my clothes, you're gonna have to rip 'em off! | что за вопрос, красавчик!?\nесли хочешь мою одежду, придётся её с меня снять!
+5 r352#6 [калька; калька]
+ -1 Just hand them over, and we can keep everything\nnice, clean, and nonviolent. | просто отдай её, и мы сможем всё решить\nмирно и без насилия.
+ E: It's a win-win.\nSo, are you stripping or no?
+ O: выгодное предложение для всех. \nитак, ты раздеваешься или нет?
+ N: все в выигрыше.\nну, ты раздеваешься или нет?
+ W: то же
+ +1 What kinda question is that!?\nIf you want my clothes, you're gonna have to <font_kind=yakuza_italic>take</font_kind> 'em! | что за вопрос!?\nесли хочешь мою одежду, придётся её снять!
+6 r360#4 [калька; калька]
+ -1 Like I said earlier,\nwe're just borrowing them for a bit. | как я уже говорил,\nмы её просто ненадолго одолжим.
+ E: If you say so.\nYou're the lawyer.
+ O: если ты так говоришь.\nты же юрист.
+ N: как скажешь.\nты же юрист.
+ W: «if you say so» → не «если ты так говоришь»
+ +1 Man, they fit even better than I was expecting.\nYou look good, Tak. | блин, они сидят даже лучше, чем я ожидал.\nвыглядишь отлично, так.
+7 r360#6 [калька; калька]
+ -1 We're just borrowing them\nfor a bit, right? | мы её просто ненадолго\nодолжим, так?
+ E: If you say so. You're the lawyer.
+ O: если ты так говоришь. ты же \n юрист.
+ N: как скажешь. ты же юрист.
+ W: то же
+ +1 Man, they fit better than I was expecting.\nIt suits you, Tak! | блин, они сидят даже лучше, чем я ожидал.\nтебе идёт, так!
+8 r362#4 [калька; калька]
+ -1 Man, they fit even better than I was expecting.\nYou look good, Tak. | блин, они сидят даже лучше, чем я ожидал.\nвыглядишь отлично, так.
+ E: That's the last thing I wanna hear.
+ O: мне совсем не хотелось бы это \n слышать.
+ N: меньше всего я хотел\nэто услышать.
+ W: «that's the last thing I wanna hear» → не «мне совсем не хотелось бы это слышать»
+ +1 Anyway. You better get to the Matsugane office\nand plant those bugs before our friend wakes up. | ладно. тебе лучше добраться до офиса мацуганэ\nи установить жучки, пока наш друг не очнулся.
+9 r364#4 [смысл; смысл]
+ -1 Anyway. You better get to the Matsugane office\nand plant those bugs before our friend wakes up. | ладно. тебе лучше добраться до офиса мацуганэ\nи установить жучки, пока наш друг не очнулся.
+ E: Speaking of, Kaito-san.\nThink you can take care of him?
+ O: кстати, кайто-сан.\nдумаешь, сможешь с ним разобраться?
+ N: кстати, кайто-сан.\nможешь о нём позаботиться?
+ W: «take care of him» — присмотреть за раздетым таширо, а не «разобраться»
+ +1 Huh? Whaddya mean? | а? в смысле?
+10 r364#6 [смысл; смысл]
+ -1 Anyway. You better get to the Matsugane office.\nPlant those bugs before our friend wakes up. | ладно. тебе лучше добраться до офиса мацуганэ.\nустанови жучки, пока наш друг не очнулся.
+ E: Oh, Kaito-san.\nThink you can handle Tashiro-kun?
+ O: кстати, кайто-сан.\nдумаешь, справишься с тасиро-куном?
+ N: кстати, кайто-сан.\nприсмотришь за тасиро-куном?
+ W: то же
+ +1 Huh? "Handle" how? | а? что значит "присмотришь"?
+11 r365#4 [калька; калька]
+ -1 Speaking of, Kaito-san.\nThink you can take care of him? | кстати, кайто-сан.\nможешь о нём позаботиться?
+ E: Huh? Whaddya mean?
+ O: а? что ты имеешь в виду?
+ N: а? в смысле?
+ W: то же, вариант #6 (тот же текст и оригинал, что у speech_list_judge_main_c04:table/#302:#6)
+ +1 We can't leave the guy naked\noutside at this time of year. | мы не можем оставить парня голым\nна улице в это время года.
+12 r365#6 [смысл; смысл]
+ -1 Oh, Kaito-san.\nThink you can handle Tashiro-kun? | кстати, кайто-сан.\nприсмотришь за тасиро-куном?
+ E: Huh? "Handle" how?
+ O: а? что значит "справишься"?
+ N: а? что значит "присмотришь"?
+ W: то же, ответ на предыдущую реплику
+ +1 We can't leave the guy naked outside\nat this time of year. | мы не можем оставить парня голым на улице\nв это время года.
+13 r368#4 [смысл; смысл, имя/термин]
+ -1 Heh, always a big softie. | хех, вечно ты такой жалостливый.
+ E: Sure, I'll handle him. Can't go with you,\nanyway. Not lookin' like regular old Kaito.
+ O: конечно, я с ним разберусь. всё равно не могу с тобой пойти,\nя же не похож на обычного кайто.
+ N: конечно, я им займусь. всё равно мне с тобой нельзя —\nменя-то в таком виде любой узнает.
+ W: «not lookin' like regular old Kaito» — кайто узнают, а не «не похож на обычного кайто»
+ +1 Thanks. | спасибо.
+14 r368#6 [калька; калька]
+ -1 Heh, you always were a big softie. | хех, вечно ты такой жалостливый.
+ E: Sure, I'll take care of it. Not like I can come along\nanyway... No disguise for me.
+ O: конечно, я позабочусь об этом. не могу же я с тобой пойти,\nвсё равно... нет у меня маскировки.
+ N: конечно, я им займусь. всё равно я не могу пойти с тобой...\nмне-то переодеться не во что.
+ W: «не могу же я с тобой пойти, всё равно» — порядок слов
+ +1 Thanks. | спасибо.
+15 r374#4 [калька; калька]
+ -1 Whoa, what in the absolute fuck is this!? | ого, какого чёрта это такое!?
+ E: Oh spare me.\nThey're not my clothes.
+ O: пощади меня.\nэто не моя одежда.
+ N: ой, да брось.\nэто не моя одежда.
+ W: «oh spare me» → не «пощади меня»
+ +1 Okay, okay. I'm okay.\nSee you out front of the Matsugane office. | ладно, ладно. я в порядке.\nувидимся перед офисом мацуганэ.
+16 r383#4 [калька; калька]
+ -1 We don't have time for this. | у нас нет на это времени.
+ E: I can't help it, man! That's the loudest disguise\nI've ever seen in my life!
+ O: я не могу, чувак! это самый громкий камуфляж,\nкоторый я когда-либо видел!
+ N: я не могу, чувак! это самая кричащая маскировка,\nкоторую я видел в жизни!
+ W: «the loudest disguise» → не «самый громкий камуфляж»
+ +1 Maybe you wanna try\nplanting these instead? | может, ты хочешь попробовать\nустановить их вместо меня?
+17 r386#4 [калька; калька]
+ -1 Sorry, sorry.\nIt's perfect, honest. | извини, извини.\nвсё идеально, честно.
+ E: Yeah, whatever.\nCan we get this over with now?
+ O: ага, как скажешь.\nможем мы уже с этим покончить?
+ N: ага, как скажешь.\nможет, уже покончим с этим?
+ W: «can we get this over with now?» → не «можем мы уже с этим покончить?»
+ +1 Yagami-san. I should be able to get a read\non the bugs right after you set 'em. | ягами-сан. сигнал с жучков пойдёт ко мне\nсразу, как только ты их поставишь.
+18 r387#4 [смысл; смысл]
+ -1 Yeah, whatever.\nCan we get this over with now? | ага, как скажешь.\nможет, уже покончим с этим?
+ E: Yagami-san. I should be able to get a read\non the bugs right after you set 'em.
+ O: ягами-сан. я смогу отслеживать жучки\nсразу после того, как ты их установишь.
+ N: ягами-сан. сигнал с жучков пойдёт ко мне\nсразу, как только ты их поставишь.
+ W: «get a read on the bugs» — принимать сигнал, а не «отслеживать жучки»
+ +1 Just come on out when you're all done. | просто выходи, когда закончишь.
+19 r387#6 [смысл; смысл]
+ -1 Sure. Let's just get this over with. | конечно. давай просто покончим с этим.
+ E: Yagami-san, I should be able to monitor the bugs\nright after you set 'em.
+ O: ягами-сан, я смогу отслеживать жучки\nсразу после того, как ты их установишь.
+ N: ягами-сан, сигнал с жучков пойдёт ко мне\nсразу, как только ты их поставишь.
+ W: то же
+ +1 Just come on out when\nyou're all done. | просто выходи, когда\nзакончишь.
+20 r396#4 [калька; калька]
+ -1 Really? Eh, no harm in bein' careful.\nWe've only got one shot at this! | серьёзно? ну, осторожность не помешает.\nу нас только один шанс!
+ E: What're you doing, Yagami-san!?\nYou can't go in like that!
+ O: что ты делаешь, ягами-сан!?\nты не можешь войти туда в таком виде!
+ N: что ты делаешь, ягами-сан!?\nв таком виде туда нельзя!
+ W: «you can't go in like that» → не «ты не можешь войти туда»
+ +1 But... | но...
+21 r396#6 [калька; калька]
+ -1 ...Really? Eh, no harm in bein' careful.\nWe've only got one chance here. | ...серьёзно? ну, осторожность не помешает.\nу нас только один шанс!
+ E: Whoa, Yagami-san!?\nYou can't go in like that!
+ O: эй, ягами-сан!?\nты не можешь войти туда в таком виде!
+ N: эй, ягами-сан!?\nв таком виде туда нельзя!
+ W: то же
+ +1 Uh, but... those are... | э, но... это же...
+22 r404#4 [калька; калька]
+ -1 Stylish as ever, Tashiro! Me and you,\nwe gotta hit the clubs sometime! | стильный, как всегда, тасиро! нам с тобой\nнужно как-нибудь сходить в клуб!
+ E: You're totally in the clear.\nNobody's gonna doubt that you're Tashiro-kun.
+ O: ты полностью в безопасности.\nникто не усомнится, что ты тасиро-кун.
+ N: всё чисто.\nникто не усомнится, что ты тасиро-кун.
+ W: «you're totally in the clear» → не «ты полностью в безопасности»
+ +1 (I've gotta get these bugs planted, fast.\nI don't wanna wander around town dressed like this anyway.) | (надо поскорее поставить эти жучки.\nда и разгуливать по городу в таком виде мне не хочется.)
+23 r405#4 [калька; калька]
+ -1 You're totally in the clear.\nNobody's gonna doubt that you're Tashiro-kun. | всё чисто.\nникто не усомнится, что ты тасиро-кун.
+ E: (I've gotta get these bugs planted, fast.\nI don't wanna wander around town dressed like this anyway.)
+ O: (мне нужно быстро установить эти жучки.\nв любом случае, я не хочу разгуливать по городу в таком виде.)
+ N: (надо поскорее поставить эти жучки.\nда и разгуливать по городу в таком виде мне не хочется.)
+ W: «anyway» → не «в любом случае»
+ +1 (I've gotta get these bugs planted, fast.\nThe less time I spend here, the better.) | (мне нужно быстро установить эти жучки.\nчем меньше времени я здесь проведу, тем лучше.)

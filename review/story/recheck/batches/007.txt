@@ -1,0 +1,134 @@
+## speech_list_judge_main_c01
+1 r565#4 [смысл; смысл, имя/термин]
+ -1 <color=ｍonologue>(Oh wait, it's broken? Damn.)</color> | <color=ｍonologue>(так, стоп, она сломана? чёрт.)</color>
+ E: <color=ｍonologue>(The night of the crime, Hamura said he and Kume\nleft the club from this door.)</color>
+ O: <color=ｍonologue>(в ночь преступления хамура сказал, что он и куме\n покинули клуб через эту дверь.)</color>
+ N: <color=ｍonologue>(по словам хамуры, в ночь преступления он и кумэ\nвышли из клуба через эту дверь.)</color>
+ W: порядок слов «в ночь преступления хамура сказал» искажает смысл
+ +1 <color=ｍonologue>(This camera would've caught that\nif it had been working.)</color> | <color=ｍonologue>(эта камера зафиксировала бы это,\nесли бы она работала.)</color>
+2 r565#6 [смысл; смысл, имя/термин]
+ -1 <color=ｍonologue>(Oh wait, it's broken? Damn.)</color> | <color=ｍonologue>(так, стоп, она сломана? чёрт.)</color>
+ E: <color=ｍonologue>(The night of the crime, Hamura said he and Kume\nleft the club from this door.)</color>
+ O: <color=ｍonologue>(в ночь преступления хамура сказал, что он и куме\n покинули клуб через эту дверь.)</color>
+ N: <color=ｍonologue>(по словам хамуры, в ночь преступления он и кумэ\nвышли из клуба через эту дверь.)</color>
+ W: порядок слов «в ночь преступления хамура сказал» искажает смысл
+ +1 <color=ｍonologue>(This camera would've caught that\nif it had been working.)</color> | <color=ｍonologue>(эта камера зафиксировала бы это,\nесли бы она работала.)</color>
+3 r571#4 [калька; калька]
+ -1 Somehow I knew I'd find you here. | почему-то я знал, что найду тебя\nздесь.
+ E: Oh, Yagami-shi. You here to join\nthis raid I'm about to get going?
+ O: о, ягами-сан. ты здесь, чтобы присоединиться\nк рейду, который я собираюсь начать?
+ N: о, ягами-си. пришёл присоединиться\nк рейду, который я как раз начинаю?
+ W: «I'm about to get going» → не «собираюсь начать»; в оригинале «Yagami-shi»
+ +1 Probably not, huh.\nWhat can I do for you? | наверное, нет, да?\nчем могу помочь?
+4 r572#4 [калька; калька]
+ -1 Oh, Yagami-shi. You here to join\nthis raid I'm about to get going? | о, ягами-си. пришёл присоединиться\nк рейду, который я как раз начинаю?
+ E: Probably not, huh.\nWhat can I do for you?
+ O: наверное, нет, да?\nчто я могу для тебя сделать?
+ N: наверное, нет, да?\nчем могу помочь?
+ W: «what can I do for you» → не «что я могу для тебя сделать»
+ +1 Got something I need a guy like you for, Tsukumo. | у меня дело как раз для такого, как ты, цукумо.
+5 r573#4 [калька; калька]
+ -1 Probably not, huh.\nWhat can I do for you? | наверное, нет, да?\nчем могу помочь?
+ E: Got something I need a guy like you for, Tsukumo.
+ O: есть кое-что, для чего мне нужен \n такой парень, как ты, цукумо.
+ N: у меня дело как раз для такого, как ты, цукумо.
+ W: «got something I need a guy like you for» — громоздкая калька
+ +1 This is Makoto Tsukumo.\nHe's... Well, he's a character. | это макото цукумо.\nон... ну, он тот ещё персонаж.
+6 r576#6 [калька; калька]
+ -1 Tsukumo makes a living digging up dirt on the internet.\nIn other words, a modern-day informant. | цукумо зарабатывает на жизнь тем, что ищет грязь в интернете.\nдругими словами, современный информатор.
+ E: He was a pretty serious shut-in when we first met, but I got to\nknow him better after I helped him through some family trouble.
+ O: он был довольно серьёзным затворником, когда мы впервые встретились, но я узнал его\nполучше после того, как помог ему с некоторыми семейными проблемами.
+ N: когда мы познакомились, он был настоящим затворником, но я узнал его\nполучше после того, как помог ему с семейными проблемами.
+ W: «pretty serious shut-in» → не «довольно серьёзный затворник»
+ +1 He can at least leave his house now, but he still\nends up spending all his time in this internet café... | теперь он хотя бы может выходить из дома, но всё равно\nпроводит всё своё время в этом интернет-кафе...
+7 r597#6 [калька; калька]
+ -1 That should do it...\nYagami-shi, take a look. | должно сработать...\nягами-сан, взгляни.
+ E: GPS... You mean the location info?
+ O: gps... ты имеешь в виду информацию \n о местоположении?
+ N: gps... в смысле, данные\nо местоположении?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 We'll need a keyword to put in the search terms.\nDo you have a name to give me? | нам понадобится ключевое слово, чтобы ввести его в поисковый запрос.\nу тебя есть имя?
+8 r599#4 [калька; калька]
+ -1 Go ahead, try searching\nfor something. Maybe a name? | давай, попробуй поискать\nчто-нибудь. может быть, имя?
+ E: That would be Aragaki.
+ O: это будет арагаки.
+ N: арагаки.
+ W: «that would be Aragaki» → не «это будет арагаки»
+ +1 Okay, and let's limit the time period\nwhile we're at it. Say, today. | хорошо, и давай заодно ограничим период времени.\nскажем, сегодня.
+9 r600#6 [калька; калька]
+ -1 Yeah: Aragaki. | да: арагаки.
+ E: Next, we should narrow the results.\nHow about... within the day?
+ O: далее, нам следует сузить результаты.\nкак насчёт... в пределах дня?
+ N: теперь сузим результаты.\nскажем... за сегодня?
+ W: «within the day» → не «в пределах дня»; «далее, нам следует» — канцелярит
+ +1 Search period? | период поиска?
+10 r602#4 [калька; калька]
+ -1 Okay, and let's limit the time period\nwhile we're at it. Say, today. | хорошо, и давай заодно ограничим период времени.\nскажем, сегодня.
+ E: See? That map'll tell you the GPS\nposition of all the relevant Chatter posts.
+ O: видишь? эта карта покажет тебе gps\nположение всех соответствующих постов в chatter.
+ N: видишь? на этой карте видно, где сделаны\nвсе подходящие посты в chatter.
+ W: «GPS position of all the relevant posts» → не «gps положение соответствующих постов»
+ +1 Not gonna lie, I had to give myself admin\nprivileges to get that one though! Hehe! | не буду врать, мне пришлось дать себе права администратора,\nчтобы провернуть это! хе-хе!
+11 r602#6 [калька; калька]
+ -1 Search period? | период поиска?
+ E: There. See the map? It tells you the GPS position\nof all the relevant Chatter posts.
+ O: вот. видишь карту? она показывает тебе gps-положение\nвсех соответствующих постов в chatter.
+ N: вот. видишь карту? на ней видно, где сделаны\nвсе подходящие посты в chatter.
+ W: то же, вариант #6
+ +1 Though I had to give myself admin privileges\nfor that, though! Hehe! | хотя мне пришлось дать себе права администратора,\nчтобы провернуть это! хе-хе!
+12 r610#6 [калька; калька]
+ -1 But we need more terms... | но нам нужно больше условий...
+ E: Well, any related terms could be useful here.\nYagami-shi, didn't you say the name of the club?
+ O: что ж, любые связанные термины могут \n быть полезны здесь. ягами-сан, разве ты не говорил название клуба?
+ N: тут пригодится любое связанное слово.\nягами-сан, разве ты не говорил название клуба?
+ W: «any related terms could be useful here» — громоздкая калька
+ +1 It's Club Amour in Kamurocho. | это club amour в камурочо.
+13 r619#4 [смысл; смысл]
+ -1 See, it got posted only 10 minutes ago,\nmeaning the poster might still be nearby. | смотри, это было опубликовано всего 10\nминут назад, а значит, автор поста может быть всё ещё поблизости.
+ E: So if I were you... I'd get down there\nand see if you can find out where your man went.
+ O: так что на твоём месте... я \n бы спустился туда и попытался узнать, куда делся твой человек.
+ N: так что на твоём месте... я бы сходил туда\nи попробовал узнать, куда делся твой человек.
+ W: «get down there» — сходить туда, а не «спуститься»
+ +1 Great. I'll go check it out now. | отлично. я пойду проверю прямо сейчас.
+14 r619#6 [калька; калька]
+ -1 See that time marker? It got posted only ten minutes ago.\nMeaning the poster might still be nearby. | видишь эту отметку времени? это было\nопубликовано всего десять минут назад. а значит, автор поста может быть всё ещё поблизости.
+ E: That way, you can head right over there.\nAsk them where Aragaki went, and follow the trail.
+ O: таким образом, ты можешь направиться прямо \n туда. спроси их, куда пошёл арагаки, и следуй по следу.
+ N: так ты сможешь сразу туда отправиться.\nспроси, куда пошёл арагаки, и иди по следу.
+ W: «that way» → не «таким образом»; «следуй по следу» — тавтология
+ +1 Really? Great, I'll go check it out. | правда? отлично, я пойду проверю.
+15 r621#4 [калька; калька]
+ -1 Great. I'll go check it out now. | отлично. я пойду проверю прямо сейчас.
+ E: I marked the spot on your map, Yagami-shi.\nHope it comes in handy. Good luck out there.
+ O: я отметил это место на твоей \n карте, ягами-сан. надеюсь, это пригодится. удачи там.
+ N: я отметил это место на твоей карте, ягами-сан.\nнадеюсь, пригодится. удачи.
+ W: «good luck out there» → не «удачи там»
+ +1 Appreciate it.\nOh, and try to get out more, okay? | ценю это. о, и постарайся больше\nбывать на улице, ладно?
+16 r621#6 [калька; калька]
+ -1 Really? Great, I'll go check it out. | правда? отлично, я пойду проверю.
+ E: Yagami-shi, you can reference your map app. I marked\ntheir location on it. Hope it comes in handy.
+ O: ягами-сан, ты можешь обратиться к своему \n приложению карты. я отметил их местоположение на нём. надеюсь, это пригодится.
+ N: ягами-сан, загляни в приложение с картой.\nя отметил там, где они. надеюсь, пригодится.
+ W: «you can reference your map app» — канцелярская калька
+ +1 Great. I appreciate it. Oh, and try to\nget out more, okay? | отлично. я ценю это. о, и\nпостарайся больше бывать на улице, ладно?
+17 r625#4 [калька; калька]
+ -1 Got a second? | есть секунда?
+ E: Sure, I can spare a few of those.\nWhat's up?
+ O: конечно, я могу уделить несколько. что \n случилось?
+ N: конечно, найдётся.\nчто такое?
+ W: «I can spare a few of those» → не «могу уделить несколько»
+ +1 I'm looking for the owner of a club\ncalled Amour. Any idea where he is? | я ищу владельца клуба под названием\namour. не знаешь, где он?
+18 r632#4 [калька; калька]
+ -1 Sushi? Really? Isn't that a little pricey\nfor a guy who just lost a buncha money? | суши? серьёзно? разве это не дороговато\nдля парня, который только что проиграл кучу денег?
+ E: You don't get it. You get sushi after\na big loss to cheer yourself up.
+ O: ты не понимаешь. ты ешь суши \n после крупного проигрыша, чтобы поднять себе настроение.
+ N: ты не понимаешь. суши едят как раз\nпосле крупного проигрыша, чтобы поднять себе настроение.
+ W: обобщённое «you» → не «ты ешь»
+ +1 What's ten more grand if you've\nalready lost fifty or a hundred? | что такое ещё десять тысяч, если\nты уже проиграл пятьдесят или сто?
+19 r632#6 [калька; калька]
+ -1 Huh? Sushi? After losing money in pachinko?\nThat's a pretty pricey meal... | а? суши? после проигрыша денег в\nпачинко? это довольно дорогая еда...
+ E: You don't get it! You get sushi after\na big loss to cheer yourself up.
+ O: ты не понимаешь! ты ешь суши \n после крупного проигрыша, чтобы поднять себе настроение.
+ N: ты не понимаешь! суши едят как раз\nпосле крупного проигрыша, чтобы поднять себе настроение.
+ W: то же, вариант #6
+ +1 If you've already lost fifty or a hundred,\nis ten more grand really gonna set you back? | если ты уже проиграл пятьдесят или\nсто, разве ещё десять тысяч что-то изменят?

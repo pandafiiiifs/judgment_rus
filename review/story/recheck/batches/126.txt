@@ -1,0 +1,170 @@
+## speech_list_judge_main_c09
+1 r799#6 [калька; калька]
+ -1 You forced your way into their apartment,\nand murdered Emi. | ты ворвался в их квартиру\nи убил эми.
+ E: The autopsy report said she was\nstabbed at least fifteen times.
+ O: согласно отчету о вскрытии,\nона была зарезана не менее пятнадцати раз.
+ N: согласно отчёту о вскрытии,\nей нанесли не менее пятнадцати ножевых ранений.
+ W: «она была зарезана не менее пятнадцати раз» — дословно
+ +1 I didn't... | я не...
+2 r802#4 [калька; калька]
+ -1 Did she tell you Okubo-kun had been\ntaking pills to help him sleep at night? | она рассказала тебе, что окубо-кун\nпринимал таблетки, чтобы спать по ночам?
+ E: Conveniently enough, he didn't wake up while\nyou were murdering his girlfriend.
+ O: как удобно, что он не проснулся, пока\nты убивал его девушку.
+ N: очень кстати он не проснулся,\nпока ты убивал его девушку.
+ W: «conveniently enough» → не «как удобно»
+ +1 Him smelling like booze was probably\nyour doing, too. | то, что от него пахло выпивкой, вероятно,\nтоже твоих рук дело.
+3 r805#4 [калька; калька]
+ -1 Lemme guess, you injected him with alcohol? | дай угадаю, ты вколол ему алкоголь?
+ E: That'd raise his BAC no problem.
+ O: это без проблем повысило бы его \n содержание алкоголя в крови.
+ N: так содержание алкоголя в крови\nлегко повысить.
+ W: «это без проблем повысило бы его содержание алкоголя в крови» — дословно
+ +1 And sure he could've died if you messed up,\nbut that wouldn't have mattered. | и конечно, он мог умереть, если бы ты напортачил,\nно это не имело бы значения.
+4 r805#6 [калька; калька]
+ -1 Lemme guess, you injected Okubo\nwith alcohol? | дай угадаю, ты вколол окубо\nалкоголь?
+ E: That'd raise his BAC no problem.
+ O: это без проблем повысило бы его \n содержание алкоголя в крови.
+ N: так содержание алкоголя в крови\nлегко повысить.
+ W: «это без проблем повысило бы его содержание алкоголя в крови» — дословно
+ +1 And sure, he could've died if you messed up,\nbut that wouldn't have mattered. | и конечно, он мог умереть, если бы ты напортачил,\nно это не имело бы значения.
+## speech_list_judge_main_c10
+5 r8#4 [калька; калька, имя/термин]
+ -1 And if he does, maybe he can prove that Ayabe-san\nand Okubo-kun are innocent. | если у него получится, он, возможно, докажет,\nчто аябе-сан и окубо-кун невиновны.
+ E: Clearing Shinpei Okubo's name this late on...\nYagami'd be a damn hero.
+ O: очистить имя шинпея окубо спустя столько времени...\nягами будет чертовым героем.
+ N: оправдать синпея окубо спустя столько лет...\nягами станет настоящим героем, чёрт возьми.
+ W: «clearing his name» → не «очистить имя»; «чертовым героем» — калька
+ +1 I think he might enjoy that. | думаю, ему это понравится.
+6 r8#6 [калька; калька, имя/термин]
+ -1 Ayabe-san and Okubo-kun got wrapped up in this...\nbut he can prove both of them innocent. | аябе-сан и окубо-кун в это вляпались...\nно он может доказать невиновность обоих.
+ E: Clearing Shinpei Okubo's name this late on...\nYagami'd be a damn hero.
+ O: очистить имя шинпея окубо спустя столько времени...\nягами будет чертовым героем.
+ N: оправдать синпея окубо спустя столько лет...\nягами станет настоящим героем, чёрт возьми.
+ W: «clearing his name» → не «очистить имя»; «чертовым героем» — калька
+ +1 There's no doubt. | в этом нет никаких сомнений.
+7 r25#6 [калька; калька]
+ -1 Can you at least put that shit out?\nThe air already sucks in here. | можешь хотя бы это потушить?\nздесь и так воздух не ахти.
+ E: My bad.
+ O: моя вина.
+ N: виноват.
+ W: «my bad» → не «моя вина»
+ +1 Yeah, bad habit. Sorry. | да, вредная привычка. извини.
+8 r28#4 [калька; калька]
+ -1 Sorry, but you're just\ngonna have to deal. | извини, но тебе просто\nпридется потерпеть.
+ E: Anyway. You're serious\nabout capturing Hamura, yeah?
+ O: в любом случае. ты серьезно\nнастроен поймать хамуру, да?
+ N: короче. ты всерьёз\nнастроен поймать хамуру, да?
+ W: «anyway» → не «в любом случае»
+ +1 Yeah. He's our only chance\nof finding the Mole. | да. он наш единственный шанс\nнайти крота.
+9 r31#6 [смысл; смысл]
+ -1 If we don't get Hamura, then our case is finished.\nAyabe and Okubo are done for. | если не поймаем хамуру, то наше дело провалено.\nаябе и окубо пропадут.
+ E: I hear you, but we're not gettin' anywhere\ncrammed in this damn car.
+ O: я тебя понимаю, но мы никуда не денемся,\nстиснувшись в этой чертовой машине.
+ N: я понимаю, но, сидя в этой тесной\nчёртовой машине, мы ничего не добьёмся.
+ W: «not gettin' anywhere» — ничего не добьёмся, а не «никуда не денемся»
+ +1 Well... I might have just the thing. | ну... кое-что у меня, пожалуй, есть.
+10 r32#6 [калька; калька]
+ -1 I hear you, but we're not gettin' anywhere\ncrammed in this damn car. | я понимаю, но, сидя в этой тесной\nчёртовой машине, мы ничего не добьёмся.
+ E: Well... I might have just the thing.
+ O: ну... у меня может быть кое-что.
+ N: ну... кое-что у меня, пожалуй, есть.
+ W: «I might have just the thing» → не «у меня может быть кое-что»
+ +1 We'll spy on the Matsugane\nfrom the sky. | мы будем следить за мацугане\nс неба.
+11 r34#4 [калька; калька]
+ -1 We'll spy on them from the sky. | мы будем следить за ними с\nнеба.
+ E: The hell're you going, man?\nWe're supposed to be scoutin' the office.
+ O: какого черта ты уходишь?\nмы должны разведывать офис.
+ N: какого чёрта ты уходишь?\nмы же должны следить за офисом.
+ W: «scoutin' the office» → не «разведывать офис»
+ +1 Is that Higashi? | это хигаси?
+12 r34#6 [калька; калька]
+ -1 We'll spy on the Matsugane\nfrom the sky. | мы будем следить за мацугане\nс неба.
+ E: Hey, the hell're you going?\nWe're supposed to be scoutin' the office.
+ O: эй, какого черта ты уходишь?\nмы должны разведывать офис.
+ N: эй, какого чёрта ты уходишь?\nмы же должны следить за офисом.
+ W: то же
+ +1 Is that Higashi? | это хигаси?
+13 r37#4 [калька; калька]
+ -1 Yup. Guy really thinks\nhe's hot shit, huh? | ага. парень реально думает,\nчто он крутой, да?
+ E: Heh, guess he's movin' up in the world.
+ O: хех, похоже, он поднимается в мире.
+ N: хех, похоже, он пошёл в гору.
+ W: «movin' up in the world» → не «поднимается в мире»
+ +1 Maybe with Hamura gone he's been\nable to relax a little. | может, без хамуры он смог\nнемного расслабиться.
+14 r37#6 [калька; калька]
+ -1 Looks like. Guy really thinks\nhe's hot shit, huh? | похоже на то. парень реально думает,\nчто он крутой, да?
+ E: Heh. He's movin' up in the world.
+ O: хех. он поднимается в мире.
+ N: хех. он пошёл в гору.
+ W: то же
+ +1 With Hamura gone,\ndoes he call the shots? | теперь, когда хамуры нет,\nон тут главный?
+15 r38#4 [калька; калька]
+ -1 Heh, guess he's movin' up in the world. | хех, похоже, он пошёл в гору.
+ E: Maybe with Hamura gone he's been\nable to relax a little.
+ O: может быть, с исчезновением хамуры он смог\nнемного расслабиться.
+ N: может, без хамуры он смог\nнемного расслабиться.
+ W: «с исчезновением хамуры» — канцелярит
+ +1 Hm? He's leaving. | хм? он уходит.
+16 r41#4 [калька; калька]
+ -1 I'm gonna follow him. Better to split up\nthan all sit around in one place. | я пойду за ним. лучше разделиться,\nчем всем сидеть в одном месте.
+ E: I'll come with.\nMy legs're getting sore as shit in here.
+ O: я пойду с тобой.\nмои ноги тут чертовски затекли.
+ N: я пойду с тобой.\nу меня тут ноги чертовски затекли.
+ W: «мои ноги» — притяжательное местоимение по-английски
+ +1 So what, I'm stuck here by myself? | что, я тут один застрял?
+17 r41#6 [калька; калька]
+ -1 I'm gonna follow Higashi.\nBetter to split up than all sit around in one place. | я пойду за хигаси.\nлучше разделиться, чем сидеть всем вместе.
+ E: I'll come with.\nMy legs're getting sore as shit in here.
+ O: я пойду с тобой.\nмои ноги тут чертовски затекли.
+ N: я пойду с тобой.\nу меня тут ноги чертовски затекли.
+ W: «мои ноги» — притяжательное местоимение по-английски
+ +1 What? So I'm stuck here by myself? | что? я тут один застрял?
+18 r55#6 [калька; калька]
+ -1 You know what? He's alone now.\nWe could just walk up to him and ask. | знаешь что? он сейчас один.\nмы могли бы просто подойти к нему и спросить.
+ E: You really think he's gonna listen to us?\nHaven't talked to him since our fight.
+ O: думаешь, он нас послушает?\nмы с ним не разговаривали с нашей драки.
+ N: думаешь, он станет нас слушать?\nмы не разговаривали с ним после той драки.
+ W: «с нашей драки» — дословно
+ +1 Worst thing that happens is he says no. | в худшем случае он скажет "нет".
+19 r70#4 [калька; калька]
+ -1 He's not gonna run anymore.\nJust, take it easy, Kaito-san. | он больше не убежит.\nпросто успокойся, кайто-сан.
+ E: Okay, look... Captain Hamura's throwing everything\nhe's got into catching the two of you.
+ O: ладно, смотри... капитан хамура бросил все силы\nна то, чтобы поймать вас двоих.
+ N: ладно, слушай... капитан хамура бросил все силы\nна то, чтобы поймать вас двоих.
+ W: «okay, look» → не «ладно, смотри»
+ +1 Whole family's got orders to let him\nknow if you ever cross our path. | всем в семье велено сообщить ему,\nесли мы вас где-нибудь увидим.
+20 r71#4 [калька; калька]
+ -1 Okay, look... Captain Hamura's throwing everything\nhe's got into catching the two of you. | ладно, слушай... капитан хамура бросил все силы\nна то, чтобы поймать вас двоих.
+ E: Whole family's got orders to let him\nknow if you ever cross our path.
+ O: всем в семье приказано докладывать ему,\nесли вы вдруг пересечёте наш путь.
+ N: всем в семье велено сообщить ему,\nесли мы вас где-нибудь увидим.
+ W: «if you ever cross our path» → не «если вы вдруг пересечёте наш путь»
+ +1 Meaning if you called him now,\nhe'd come straight to us. | то есть, если ты позвонишь ему сейчас,\nон сразу же приедет к нам.
+21 r78#4 [калька; калька]
+ -1 Listen. I'm not gonna rat\nabout seeing you here. | слушай. я не собираюсь доносить\nо том, что видел тебя здесь.
+ E: But if I were you, I'd consider\ngetting outta town. Real fast.
+ O: но на твоём месте я бы подумал\nо том, чтобы уехать из города. очень быстро.
+ N: но на твоём месте я бы подумал\nо том, чтобы уехать из города. и поскорее.
+ W: «real fast» → не «очень быстро»
+ +1 Bet Matsugane-san would\nagree with me, too. | готов поспорить, мацугане-сан\nтоже со мной согласился бы.
+22 r84#4 [калька; калька]
+ -1 Don't be ridiculous. | не смеши меня.
+ E: Heh, just joking.
+ O: хех, просто шучу.
+ N: хех, да шучу я.
+ W: «just joking» → не «просто шучу»
+ +1 Anyway, sounds like Hamura's got men\nlooking for us. And they're out for blood. | короче, похоже, хамура отправил людей\nна наши поиски. и они жаждут крови.
+23 r84#6 [калька; калька]
+ -1 Don't be an idiot. | не будь идиотом.
+ E: Heh, just joking.
+ O: хех, просто шучу.
+ N: хех, да шучу я.
+ W: «just joking» → не «просто шучу»
+ +1 Anyway, sounds like Hamura's got men looking for us.\nAnd they're out for blood. | короче, похоже, хамура отправил людей на наши поиски.\nи они жаждут крови.
+24 r85#4 [калька; калька]
+ -1 Heh, just joking. | хех, да шучу я.
+ E: Anyway, sounds like Hamura's got men\nlooking for us. And they're out for blood.
+ O: в любом случае, похоже, хамура послал людей\nискать нас. и они жаждут крови.
+ N: короче, похоже, хамура отправил людей\nна наши поиски. и они жаждут крови.
+ W: «anyway» → не «в любом случае»
+ +1 So what? | и что?

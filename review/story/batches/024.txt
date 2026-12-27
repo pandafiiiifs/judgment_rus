@@ -1,0 +1,336 @@
+## speech_list_judge_main_c01
+1 r1421#4
+ E: Hehe. Let's start with the\nsame keywords from before.
+ R: хе-хе. начнем с тех же\nключевых слов, что и раньше.
+2 r1421#6
+ E: Well, we'll start with the same keywords.\nLet's just get those entered in here...
+ R: ну, мы начнём с тех же ключевых слов.\nдавай просто введём их сюда...
+3 r1422#4
+ E: See that? A new hit! The landscape\nof social media changes every second.
+ R: видишь? новое совпадение! ландшафт\nсоциальных сетей меняется каждую секунду.
+4 r1422#6
+ E: There! A new post just a minute ago!\nI'm sending it to you, Yagami-shi.
+ R: вот! новый пост всего минуту назад!\nя отправляю его тебе, ягами-сан.
+5 r1423#4
+ E: Apparently they posted it only a minute ago.\nIf that's not a hot lead, I don't know what is!
+ R: похоже, они опубликовали это всего минуту назад.\nесли это не горячий след, то я не знаю, что это такое!
+6 r1423#6
+ E: If this post is only a minute old,\nI'd say that's a pretty hot lead!
+ R: если этому посту всего минута,\nя бы сказал, что это довольно горячий след!
+7 r1424
+ E: All right, I'll check it out.\nThanks for everything, Tsukumo.
+ R: ладно, я проверю.\nспасибо за всё, цукумо.
+8 r1425
+ E: Hehe! Not a problem!
+ R: хе-хе! не за что!
+9 r1426#4 [кальк]
+ E: Excuse me, ma'am.
+ R: извините, мэм.
+10 r1426#6
+ E: Do you have a sec?
+ R: у вас есть секунда?
+11 r1427#4
+ E: What?
+ R: что?
+12 r1427#6
+ E: ...What?
+ R: ...что?
+13 r1428#4
+ E: I'm looking for a host named Seiya.\nWorks at Stardust.
+ R: я ищу хоста по имени сейя.\nработает в "стардаст".
+14 r1428#6
+ E: I'm looking for a host named Seiya,\nwho works at Stardust...?
+ R: я ищу хоста по имени сейя, он работает\nв "стардаст"...
+15 r1429#4
+ E: Huh? What do you want with Seiya!?
+ R: а? что тебе нужно от сейи!?
+16 r1429#6
+ E: Huh? Seiya!?\nWhat do you want with him?
+ R: а? сейя!?\nчто тебе нужно от него?
+17 r1430
+ E: ...Uh, I need to ask him something.\nI heard he was on a date around here.
+ R: ...э-э, мне нужно кое-что у него спросить.\nя слышал, он был на свидании где-то здесь.
+18 r1431#4
+ E: Did you say date!? Who's the bitch\nhe's cheating on me with!?
+ R: ты сказал, на свидании!? с какой сукой\nон мне изменяет!?
+19 r1431#6
+ E: A date!? Who's the <font_kind=yakuza_italic>bitch</font_kind> he's\ncheating on me with!?
+ R: на свидании!? с какой сукой он мне\nизменяет!?
+20 r1432
+ E: Oh, uh. You know what, never mind.\nIt's fine.
+ R: о, э-э. знаешь что, забудь.\nвсё в порядке.
+21 r1433#4
+ E: It is not fine!\nWhat the hell is going on!?
+ R: ничего не в порядке!\nкакого чёрта здесь происходит!?
+22 r1433#6
+ E: It is <font_kind=yakuza_italic>not</font_kind> "fine"!\nWhat the hell is going on!?
+ R: ничего не "в порядке"!\nкакого чёрта здесь происходит!?
+23 r1434#4
+ E: Oh, look at the time.\nGotta run!
+ R: ой, посмотри на время.\nмне пора бежать!
+24 r1434#6
+ E: Wow, look at the time...!
+ R: ого, посмотри на время...!
+25 r1435
+ E: (Doesn't look like Seiya's here.\nI should try somewhere else.)
+ R: (не похоже, что сейя здесь.\nнадо попробовать в другом месте.)
+26 r1436
+ E: ...What is it?
+ R: ...что такое?
+27 r1437
+ E: Wait, you know Seiya-kun?\nIs he all right!?
+ R: подождите, вы знаете сейю-куна?\nс ним всё в порядке!?
+28 r1438#4
+ E: We were gonna go on a date tonight,\nbut he never showed. I'm kinda worried...
+ R: мы должны были пойти на свидание сегодня вечером,\nно он так и не появился. я немного волнуюсь...
+29 r1438#6
+ E: We were gonna go on a date tonight, but he never showed.\nI'm kinda worried...
+ R: мы должны были пойти на свидание сегодня вечером, но он так и не появился.\nя немного волнуюсь...
+30 r1439#4
+ E: Huh? I'd heard he was on a date around here too,\nbut I guess that means it wasn't with you...
+ R: а? я тоже слышал, что он был на свидании где-то здесь,\nно, полагаю, это значит, что не с тобой...
+31 r1439#6
+ E: Huh? From what I heard, he was already out on a date\nsomewhere around town right now...?
+ R: а? насколько я слышал, он был на свидании\nгде-то в городе прямо сейчас...?
+32 r1440#4
+ E: Uh... Better luck next time?
+ R: э-э... в следующий раз повезёт больше?
+33 r1440#6
+ E: Though... I guess not with you.
+ R: хотя... полагаю, не с тобой.
+34 r1441#4
+ E: Wait, what?\nSeiya-kun's out with another girl!?
+ R: подождите, что?\nсейя-кун встречается с другой девушкой!?
+35 r1441#6
+ E: Wait, what...?\nSeiya-kun's... with someone else?
+ R: подождите, что...?\nсейя-кун... с кем-то ещё?
+36 r1442#4
+ E: Sounds like it. But don't take it too hard,\nI'm sure you'll bounce back...
+ R: похоже на то. но не принимай это близко к сердцу,\nуверена, ты оправишься...
+37 r1442#6
+ E: Sounds like it... Well, still.\nDon't beat yourself up over it, okay?
+ R: похоже на то... ну, всё равно.\nне казни себя из-за этого, ладно?
+38 r1443#4
+ E: Oh, thank goodness he's safe! I thought he'd\ngotten into an accident or something!
+ R: о, слава богу, он в безопасности! я думала, он\nпопал в аварию или что-то в этом роде!
+39 r1443#6
+ E: Oh, thank goodness! I'm glad Seiya's safe!\nI thought he'd gotten in an accident!
+ R: о, слава богу! я рада, что сейя в безопасности!\nя думала, он попал в аварию!
+40 r1444#4
+ E: I wonder if he's having fun on his date...\nAs long as he's happy, I'm happy...
+ R: интересно, он весело проводит время на свидании...\nпока он счастлив, я счастлива...
+41 r1444#6
+ E: I wonder if Seiya's having fun on his date.\nIf my Seiya-kun is happy, I'm happy.
+ R: интересно, сейе весело на его свидании.\nесли мой сейя-кун счастлив, я счастлива.
+42 r1446 [кальк]
+ E: (Either way, it doesn't look like Seiya's here.\nI should try somewhere else.)
+ R: (в любом случае, не похоже, что сейя здесь.\nнадо попробовать в другом месте.)
+43 r1447
+ E: I hope Seiya-kun gets here soon...
+ R: надеюсь, сейя-кун скоро придёт...
+44 r1448#4
+ E: Wait a sec, You mean Seiya,\nthat host from Stardust?
+ R: погоди-ка, ты имеешь в виду сейю,\nтого хоста из "стардаст"?
+45 r1448#6
+ E: Hold on... Are you talking about Seiya,\nthe host from Stardust?
+ R: погоди-ка... ты говоришь о сейе,\nхосте из "стардаст"?
+46 r1449#4
+ E: Who are you?\nAre you from the club!?
+ R: кто ты?\nты из клуба!?
+47 r1449#6
+ E: ...Who are you?\nAre you from the club!?
+ R: ...кто ты?\nты из клуба!?
+48 r1450
+ E: Uh... No, sorry.\nI'm just looking for Seiya.
+ R: э-э... нет, извини.\nя просто ищу сейю.
+49 r1451#4
+ E: I'd ask where he is... But it looks like\nyou know as much as I do.
+ R: я бы спросил, где он... но, похоже,\nты знаешь столько же, сколько и я.
+50 r1451#6
+ E: I'd ask where he is...\nbut you're probably wondering too.
+ R: я бы спросил, где он...\nно ты, наверное, тоже задаёшься этим вопросом.
+51 r1452#4
+ E: Hey, are you implying\nmy Seiya-kun stood me up!?
+ R: эй, ты намекаешь, что\nмой сейя-кун меня продинамил!?
+52 r1452#6
+ E: Wh-What do you mean!? Are you implying\nmy Seiya-kun stood me up!?
+ R: ч-что ты имеешь в виду!? ты хочешь сказать, что\nмой сэйя-кун меня бросил!?
+53 r1453#4
+ E: I'm sure he's just taking his time\ngetting ready. He'll be here any minute!
+ R: я уверена, он просто не торопится \n со сборами. он будет здесь с минуты на минуту!
+54 r1453#6
+ E: I'm sure he's just taking his time getting ready.\nHe'll be here any minute!
+ R: я уверена, он просто не торопится со сборами.\nон будет здесь с минуты на минуту!
+55 r1454#4
+ E: Uh-huh... How long have you\nbeen waiting, anyway?
+ R: ага... и как долго ты\nуже ждёшь, кстати?
+56 r1454#6
+ E: Uh-huh... How long have you been\nwaiting, anyway?
+ R: ага... и как долго ты уже\nждёшь, кстати?
+57 r1455
+ E4: I... I...  
+ E6: I... I...
+ R: я... я...
+58 r1456#4
+ E: I shouldn't've asked.\nExcuse me.
+ R: не стоило мне спрашивать.\nизвини.
+59 r1456#6
+ E: Uh, sorry. Bye now.
+ R: эм, прости. пока.
+60 r1457
+ E: (Doesn't look like Seiya's here.\nI should try somewhere else.)
+ R: (не похоже, что сэйя здесь.\nмне стоит поискать в другом месте.)
+61 r1458
+ E: Hey. Seiya, right?\nFrom Stardust?
+ R: эй. сэйя, верно?\nиз "стардаст"?
+62 r1459
+ E: Huh?
+ R: а?
+63 r1460
+ E: Sorry to butt in. You have a sec?
+ R: извини, что вмешиваюсь. есть секунда?
+64 r1461#4
+ E: You'll have to excuse me,\nMai-chan. I won't be long.
+ R: прошу прощения,\nмай-тян. я ненадолго.
+65 r1461#6
+ E: Excuse me, Mai-chan.\nI won't be long.
+ R: прошу прощения, май-тян.\nя ненадолго.
+66 r1462#4
+ E: Hey, is everything okay?
+ R: эй, всё в порядке?
+67 r1462#6
+ E: Huh?\nIs everything okay?
+ R: а?\nвсё в порядке?
+68 r1463
+ E4: Don't worry, it'll all be fine.
+ E6: Don't worry, it'll be fine.
+ R: не волнуйся, всё будет хорошо.
+69 r1464#4
+ E: Mind stepping outside, Yagami-san?
+ R: не могли бы вы выйти, ягами-сан?
+70 r1464#6
+ E: Mind stepping outside... Yagami-san?
+ R: не могли бы вы выйти... ягами-сан?
+71 r1465 [кальк]
+ E: Wait, you know who I am?
+ R: подожди, ты знаешь, кто я?
+72 r1466
+ E: I do.
+ R: знаю.
+73 r1467#4
+ E: The owner over at Tender\ntold me about you.
+ R: владелец из "тендера"\nрассказал мне о вас.
+74 r1467#6
+ E: Masuda over at Tender\ntold me about you.
+ R: масуда из "тендера"\nрассказал мне о вас.
+75 r1468#4
+ E: Thought I'd ask you to do me a favor.
+ R: я подумал попросить вас об одолжении.
+76 r1468#6
+ E: So, I thought I'd ask you\nto do me a favor.
+ R: итак, я подумал попросить вас\nоб одолжении.
+77 r1469#4
+ E: You want to get back at\na yakuza who hit you, yeah?
+ R: вы хотите отомстить\nякудза, который вас ударил, да?
+78 r1469#6
+ E: You want to get back at\na yakuza who hit you?
+ R: вы хотите отомстить\nякудза, который вас ударил?
+79 r1470#4
+ E: Yes. He said you might\nbe able to manage something.
+ R: да. он сказал, что вы, возможно,\nсможете что-то сделать.
+80 r1470#6
+ E: ...Yes. He said you might be able to\nmanage something.
+ R: ...да. он сказал, что вы, возможно, сможете\nчто-то сделать.
+81 r1471
+ E4: A disgraced ex-lawyer who's not afraid\nto get his hands a little dirty.
+ E6: A disgraced ex-lawyer, who's not afraid to\nget his hands a little dirty.
+ R: опальный бывший адвокат, который не боится\nнемного испачкать руки.
+82 r1472#4
+ E: Sounds like you're pretty\nwell-known in Kamurocho.
+ R: похоже, вы довольно\nизвестны в камурочо.
+83 r1472#6
+ E: You're pretty well-known in Kamurocho,\nby Masuda's account.
+ R: по словам масуды,\nвы довольно известны в камурочо.
+84 r1473#4
+ E: So that's what people say about me?
+ R: так вот что обо мне говорят?
+85 r1473#6
+ E: Huh. So that's what people say.
+ R: хм. так вот что люди говорят.
+86 r1474#4
+ E: One more thing. This is just a rumor, but,\nuh, I hear you'll do anything for your clients.
+ R: и ещё кое-что. это просто слух, но,\nэм, я слышал, вы сделаете что угодно для своих клиентов.
+87 r1474#6
+ E: One more thing. This is just a rumor,\nbut I hear you'll do anything for your clients.
+ R: и ещё кое-что. это просто слух,\nно я слышал, вы сделаете что угодно для своих клиентов.
+88 r1475#4
+ E: You even got a murderer\noff the hook, right?
+ R: вы даже убийцу\nвытащили из-за решётки, верно?
+89 r1475#6
+ E: I mean, you even got a murderer\noff the hook, right?
+ R: в смысле, вы даже убийцу\nвытащили из-за решётки, верно?
+90 r1477#4
+ E: Oh, did I say something wrong?
+ R: о, я сказал что-то не то?
+91 r1477#6
+ E: Hm? Did I... say something wrong?
+ R: хм? я... сказал что-то не то?
+92 r1478#4 [кальк]
+ E: No, it's all right. Anyway.\nYou said Captain Hamura hit you?
+ R: нет, всё в порядке. в любом случае.\nвы сказали, что капитан хамура ударил вас?
+93 r1478#6 [кальк]
+ E: No, it's all right.\nAnyway. You said Captain Hamura hit you?
+ R: нет, всё в порядке.\nв любом случае. вы сказали, что капитан хамура ударил вас?
+94 r1479
+ E4: That's right.
+ E6: Right.
+ R: верно.
+95 r1480#4
+ E: When?
+ R: когда?
+96 r1480#6
+ E: When was this?
+ R: когда это было?
+97 r1481
+ E: The night of December 3rd.
+ R: вечером 3 декабря.
+98 r1482#6
+ E: Huh?
+ R: а?
+99 r1483#4
+ E: The day of the murder.
+ R: в день убийства.
+100 r1483#6
+ E: The day of that yakuza murder, right?
+ R: в день убийства того якудза, верно?
+101 r1484#4
+ E: You're sure?
+ R: вы уверены?
+102 r1484#6
+ E: You're sure, though?
+ R: но вы уверены?
+103 r1485
+ E4: Yes.
+ E6: Yeah.
+ R: да.
+104 r1486#4
+ E: Funny enough, I've been hired to look into Hamura's\ncase. This story of yours could be key evidence.
+ R: как ни странно, меня наняли, чтобы я разобрался с делом\nхамуры. ваша история может стать ключевым доказательством.
+105 r1486#6
+ E: Funny enough, I've been hired to look into Hamura's case.\nThis story of yours could be key evidence.
+ R: как ни странно, меня наняли, чтобы я разобрался с делом хамуры.\nваша история может стать ключевым доказательством.
+106 r1487#4
+ E: That so? Not sure I wanna be\nthe guy who sets him free.
+ R: вот как? не уверен, что хочу быть\nтем, кто его освободит.
+107 r1487#6
+ E: That so? Not sure I wanna be the guy\nwho sets him free.
+ R: вот как? не уверен, что хочу быть тем, кто\nего освободит.
+108 r1488
+ E: I know you two have a history,\nbut I need this. Please.
+ R: я знаю, что у вас двоих есть история,\nно мне это нужно. пожалуйста.
+109 r1489#4
+ E: How could I say no to a celebrity\nlike you? It's fine.
+ R: как я могу отказать такой знаменитости,\nкак вы? хорошо.
+110 r1489#6
+ E: How could I say no to a bowing celebrity?\nOkay... I'll talk for you, Yagami-san.
+ R: как я могу отказать кланяющейся знаменитости?\nхорошо... я поговорю за вас, ягами-сан.

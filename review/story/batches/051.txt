@@ -1,0 +1,312 @@
+## speech_list_judge_main_c05
+1 r262#6
+ E: Yeah, and the ADDC's run by\nthe Medical Device Development Institute.
+ R: да, и addc управляется\nинститутом разработки медицинских устройств.
+2 r263#6
+ E: They have all the land in the world to expand on.
+ R: у них полно земли для расширения.
+3 r264#4
+ E: Damn good deal they've got.
+ R: чертовски выгодная сделка у них.
+4 r264#6
+ E: Sounds like they're rolling in it.
+ R: похоже, они купаются в деньгах.
+5 r265#4
+ E: I'm still not gettin' it, though.\nWhy'd Shintani go and call them?
+ R: я всё ещё не понимаю.\nзачем шинтани звонил им?
+6 r265#6
+ E: Hold up. There's one thing I don't get.\nWhy'd Shintani call them, anyway?
+ R: подожди. есть одна вещь, которую я не понимаю.\nзачем вообще шинтани звонил им?
+7 r266#4 [кальк]
+ E: That's what we're about to find out.\nAnd there's only one way to do that.
+ R: это то, что мы собираемся выяснить.\nи есть только один способ сделать это.
+8 r266#6 [кальк]
+ E: That's what we're about to find out, right?\nAnd calling the center is how we'll do it.
+ R: это то, что мы собираемся выяснить, верно?\nи позвонить в центр - это то, как мы это сделаем.
+9 r267#4
+ E: C'mon, you can't just take a man's phone!
+ R: эй, ты не можешь просто взять \n чужой телефон!
+10 r267#6
+ E: Hey, what the!?\nThat's not your phone!
+ R: эй, что за!?\nэто не твой телефон!
+11 r268#4
+ E: First off, we'll need to figure out\nwho Shintani was calling.
+ R: во-первых, нам нужно выяснить,\nкому звонил шинтани.
+12 r268#6
+ E: Shintani must have called someone specific.\nWe gotta figure out who.
+ R: шинтани, должно быть, звонил кому-то конкретному.\nмы должны выяснить кому.
+13 r269
+ E: Yeah. But how are we gonna do that\nover the phone?
+ R: да. но как мы это сделаем\nпо телефону?
+14 r270#4
+ E: I suppose that all depends on your acting skills,\nDetective Yagami.
+ R: полагаю, всё зависит от ваших актерских навыков,\nдетектив ягами.
+15 r270#6
+ E: It's your job to figure that out,\nDetective Yagami.
+ R: это ваша работа, чтобы выяснить это,\nдетектив ягами.
+16 r272
+ E: <color=ｍonologue>(I just have to figure out who he called, and why.)</color>
+ R: <color=ｍonologue>(мне просто нужно выяснить, кому он \n звонил и почему.)</color>
+17 r273#4
+ E: ADDC, front desk speaking.
+ R: addc, у телефона регистратура.
+18 r273#6
+ E: Advanced Drug Development Center,\nfront desk speaking.
+ R: центр разработки передовых лекарств,\nу телефона регистратура.
+19 r274 [кальк]
+ E: Hi there, ma'am. This is...
+ R: здравствуйте, мэм. это...
+20 r275#4
+ E: This is Masamichi Shintani.\nI'm a lawyer from the Genda Law Office.
+ R: это масамичи шинтани.\nя адвокат из юридической фирмы "генда".
+21 r275#6
+ E: This is Masamichi Shintani,\na lawyer from the Genda Law Office.
+ R: это масамичи шинтани,\nадвокат из юридической фирмы "генда".
+22 r276
+ E: Oh, it's good to hear from you,\nShintani-sama.
+ R: о, рад вас слышать,\nшинтани-сама.
+23 r277#4
+ E: Could put me through to the same\nperson I spoke to yesterday?
+ R: не могли бы вы соединить меня с тем же\nчеловеком, с которым я говорил вчера?
+24 r277#6
+ E: I actually called to speak to someone yesterday.\nCould you put me through to the same person?
+ R: я звонил, чтобы поговорить с кем-то вчера.\nне могли бы вы соединить меня с тем же человеком?
+25 r278#4
+ E: Do you know the extension\nyou wish to reach?
+ R: вы знаете добавочный номер,\nпо которому хотите позвонить?
+26 r278#6
+ E: I can help you reach a staff member,\nbut do you have a name or extension?
+ R: я могу помочь вам связаться с сотрудником,\nно у вас есть имя или добавочный номер?
+27 r279#4
+ E: Oh, uh... It sorta slipped my mind, sorry.\nCan you maybe look into the transfer history?
+ R: о, э-э... я, типа, забыл, извините.\nможет быть, вы можете посмотреть историю переадресации?
+28 r279#6
+ E: ...It sorta slipped my mind, sorry.\nCan you maybe look into the transfer history?
+ R: ...я, типа, забыл, извините.\nможет быть, вы можете посмотреть историю переадресации?
+29 r280#4
+ E: Hm...
+ R: хм...
+30 r280#6
+ E: Hmm...
+ R: хмм...
+31 r281#4
+ E: Why don't you just tell me what the call was about,\nand I'll connect you to the proper department.
+ R: почему бы вам просто не сказать мне, о чем был звонок,\nи я соединю вас с нужным отделом.
+32 r281#6
+ E: Why don't you just tell me what the call was about?\nI'll connect you to the proper department.
+ R: почему бы вам просто не сказать мне, о чем был звонок?\nя соединю вас с нужным отделом.
+33 r282#4
+ E: Oh, in that case...
+ R: о, в таком случае...
+34 r282#6
+ E: That should be fine. Uh...
+ R: в таком случае...
+35 r283
+ E: It was about the Shinpei Okubo incident.
+ R: это было об инциденте с шинпеем \n окубо.
+36 r284
+ E: A patient of yours was murdered\non-site three years ago.
+ R: ваш пациент был убит\nна месте три года назад.
+37 r285#4
+ E: You're... not with the media, are you?
+ R: вы... не из сми, не так \n ли?
+38 r285#6
+ E: Um... You're not with the media, are you?
+ R: хм... вы не из сми, не \n так ли?
+39 r286#4
+ E: Nope, I'm most certainly a lawyer.
+ R: нет, я, безусловно, адвокат.
+40 r286#6
+ E: No, no. I'm a lawyer, like I said.
+ R: нет, нет. я адвокат, как я \n и сказал.
+41 r287#4
+ E: Why don't I connect you with our publicity department?\nThey'll know more about what you're looking for.
+ R: почему бы мне не соединить вас с нашим отделом по связям с общественностью?\nони будут знать больше о том, что вы ищете.
+42 r287#6
+ E: Of course. Our PR department might have more\ninformation. May I connect you?
+ R: конечно. наш отдел по связям с общественностью может иметь больше\nинформации. могу я вас соединить?
+43 r288#4
+ E: It was about AD-9. The drug that can\nsupposedly cure dementia.
+ R: речь шла об ad-9. препарате, который может\nякобы вылечить деменцию.
+44 r288#6
+ E: It was about a specialized drug?\nA new medication for dementia, I believe.
+ R: речь шла о специализированном препарате?\nновом лекарстве от деменции, я полагаю.
+45 r289#4
+ E: Sorry, but I'm not authorized to talk about that.\nWhy don't I connect you with our publicity department?
+ R: извините, но я не уполномочен говорить об этом.\nпочему бы мне не соединить вас с нашим отделом по связям с общественностью?
+46 r289#6
+ E: That's... Sorry, but I'm not authorized to discuss that.\nCan I connect you to our PR department?
+ R: это... извините, но я не уполномочен обсуждать это.\nмогу я вас соединить с нашим отделом по связям с общественностью?
+47 r290
+ E: Sure.
+ R: конечно.
+48 r291
+ E: Please hold, sir.
+ R: пожалуйста, подождите, сэр.
+49 r292#4
+ E: Doesn't sound like you're\nmaking much progress.
+ R: не похоже, что ты\nдобиваешься большого прогресса.
+50 r292#6
+ E: I dunno. Doesn't sound like you're\nmaking much progress.
+ R: не знаю. не похоже, что ты\nдобиваешься большого прогресса.
+51 r293
+ E: Thank you for waiting.
+ R: спасибо за ожидание.
+52 r294
+ E: Yes?
+ R: да?
+53 r295#4
+ E: It seems our publicity department never received\na call from a Shintani-sama.
+ R: похоже, наш отдел по связям с общественностью никогда не получал\nзвонка от шинтани-сама.
+54 r295#6
+ E: It seems our PR department never\nreceived a call from a Shintani-sama.
+ R: похоже, наш отдел по связям с общественностью никогда не\nполучал звонка от шинтани-сама.
+55 r296#4 [кальк]
+ E: ...I see.\nThank you anyway.
+ R: ...понятно.\nспасибо в любом случае.
+56 r296#6 [кальк]
+ E: I see...\nThanks anyway.
+ R: понятно...\nспасибо в любом случае.
+57 r297#4
+ E: It was about the murders in Kamurocho.
+ R: речь шла об убийствах в камурочо.
+58 r297#6
+ E: It was about the murders in Kamurocho,\nI believe.
+ R: речь шла об убийствах в камурочо,\nя полагаю.
+59 r298#4
+ E: Excuse me, sir?
+ R: простите, сэр?
+60 r298#6
+ E: Yes...? Ah, I'm sorry...
+ R: да...? ах, простите...
+61 r299#4
+ E: I'm not sure where to connect you for that.
+ R: я не уверен, куда вас соединить \n по этому вопросу.
+62 r299#6
+ E: In that case, I'm not sure what\ndepartment to connect you to.
+ R: в таком случае, я не уверен, с каким\nотделом вас соединить.
+63 r300#4
+ E: Right... Never mind, then.\nSorry.
+ R: хорошо... тогда неважно.\nизвините.
+64 r300#6
+ E: I see... Well, sorry about that.\n
+ R: понятно... ну, извините за это.\n
+65 r301
+ E: Well, who I am doesn't matter.
+ R: ну, неважно, кто я.
+66 r302#4
+ E: Huh?
+ R: а?
+67 r302#6
+ E: ...Huh?
+ R: ...а?
+68 r303#4 [кальк]
+ E: Anyway, uh... I think a lawyer named Shintani\ncalled your office yesterday.
+ R: в любом случае, э-э... я думаю, адвокат по имени шинтани\nзвонил в ваш офис вчера.
+69 r303#6 [кальк]
+ E: Anyway, uh... I think a lawyer\nnamed Shintani called your office yesterday.
+ R: в любом случае, э-э... я думаю, адвокат\nпо имени шинтани звонил в ваш офис вчера.
+70 r304
+ E: I was wondering if you could connect me\nwith whoever he spoke to.
+ R: мне интересно, не могли бы вы соединить меня\nс тем, с кем он говорил.
+71 r305
+ E: I'm sorry, but I can't do that.\nIt's in violation of our personal information policy.
+ R: извините, но я не могу этого сделать.\nэто нарушает нашу политику конфиденциальности.
+72 r306#4
+ E: Well the truth is...\nShintani-san passed away yesterday.
+ R: ну, правда в том, что...\nшинтани-сан скончался вчера.
+73 r306#6
+ E: The truth is... Shintani-sensei passed away\nyesterday, and I'm investigating.
+ R: правда в том, что... шинтани-сенсей скончался\nвчера, и я расследую это дело.
+74 r307
+ E4: This is the last number he dialed,\nso I'm calling to ask about him.
+ E6: This is the last number he had dialed,\nso I'm calling to ask about him.
+ R: это последний номер, который он набрал,\nпоэтому я звоню, чтобы спросить о нем.
+75 r308#4
+ E: Are you with the police?\nYou're not, are you?
+ R: вы из полиции?\nвы же не из полиции?
+76 r308#6
+ E: ...Are you with the police?\nYou're not, are you?
+ R: ...вы из полиции?\nвы же не из полиции?
+77 r309#4
+ E: Er, not exactly.\nYou know what... I'll try back later.
+ R: э-э, не совсем.\nзнаете что... я перезвоню позже.
+78 r309#6
+ E: Er, not exactly.\nAnyway... gotta run.
+ R: эм, не совсем.\nв общем... мне пора.
+79 r310
+ E: This is Takayuki Yagami,\nfrom the Yagami Detective Agency.
+ R: это такаюки ягами\nиз детективного агентства ягами.
+80 r311#4
+ E: Ah... Hello there, Yagami-san.
+ R: а... здравствуйте, ягами-сан.
+81 r311#6
+ E: Ah... yes?
+ R: а... да?
+82 r312#4
+ E: I'm calling about a lawyer named Shintani\nwho I believe contacted you yesterday.
+ R: я звоню по поводу адвоката по имени синтани,\nкоторый, как я полагаю, связывался с вами вчера.
+83 r312#6
+ E: Yesterday, I believe a lawyer named Shintani\ncontacted someone in your offices.
+ R: вчера, как я полагаю, адвокат по имени синтани\nсвязывался с кем-то из вашего офиса.
+84 r313
+ E4: I was wondering if you could connect me\nwith whomever he spoke to.
+ E6: I was wondering if you could connect me\nwith whoever he spoke to.
+ R: не могли бы вы соединить меня\nс тем, с кем он говорил?
+85 r314
+ E: I'm sorry, but that information is private.\nYou'll need a warrant if you want to know more.
+ R: извините, но эта информация конфиденциальна.\nвам понадобится ордер, если вы хотите узнать больше.
+86 r315
+ E: I really am sorry, sir.
+ R: мне очень жаль, сэр.
+87 r316#4 [кальк]
+ E: I see. Thank you anyway.
+ R: понятно. в любом случае, спасибо.
+88 r316#6 [кальк]
+ E: I see...\nThanks anyway.
+ R: понятно...\nспасибо в любом случае.
+89 r317#4
+ E: This is Takayuki Yagami.\nI'm a lawyer from the Genda Law Office.
+ R: это такаюки ягами.\nя адвокат из юридической фирмы "генда".
+90 r317#6
+ E: This is Takayuki Yagami,\na lawyer from the Genda Law Office.
+ R: это такаюки ягами,\nадвокат из юридической фирмы "генда".
+91 r318#4
+ E: I'm calling about a lawyer named Shintani\nwho I believe contacted you yesterday.
+ R: я звоню по поводу адвоката по имени синтани,\nкоторый, как я полагаю, связывался с вами вчера.
+92 r318#6
+ E: Yesterday, I believe a lawyer named Shintani\ncontacted someone in your offices.
+ R: вчера, как я полагаю, адвокат по имени синтани\nсвязывался с кем-то из вашего офиса.
+93 r319
+ E: I was wondering if you could connect me\nwith whoever he spoke to.
+ R: не могли бы вы соединить меня\nс тем, с кем он говорил?
+94 r320
+ E: Sorry, I don't.
+ R: извините, не знаю.
+95 r321
+ E: Oh, it was... uh...
+ R: о, это было... э...
+96 r322
+ E: No way this happens over the phone.
+ R: по телефону это не решить.
+97 r323#4
+ E: It'll be faster to just head over\nthere myself.
+ R: быстрее будет самому съездить\nтуда.
+98 r323#6
+ E: It'll be faster to just head over\nto the ADDC myself.
+ R: быстрее будет самому съездить\nв цзл.
+99 r324
+ E: You think that's gonna work?
+ R: думаешь, это сработает?
+100 r325#4
+ E: Not sure, but I know the director, remember?\nWorst-case scenario, I come back empty-handed.
+ R: не уверен, но я знаю директора, помнишь?\nв худшем случае я вернусь с пустыми руками.
+101 r325#6
+ E: Not sure, but I know the ADDC's director.\nWorst-case scenario, I come back empty-handed.
+ R: не уверен, но я знаю директора цзл.\nв худшем случае я вернусь с пустыми руками.
+102 r326
+ E: I'll come with you, Yagami-san.
+ R: я пойду с тобой, ягами-сан.
+103 r327#4
+ E: Kay, me and Higashi'll go check out what's going\non with the Matsugane Family.
+ R: ладно, я и хигаси пойдём проверим, что происходит\nс семьёй мацуганэ.

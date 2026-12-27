@@ -1,0 +1,349 @@
+## speech_list_judge_main_c03
+1 r288
+ E: (I need to figure out if Red Nose is still alive.\nMaybe the homeless people around town would know more...) 
+ R: (мне нужно выяснить, жив ли еще красный нос.\nможет быть, бездомные в городе знают больше...)
+2 r289#4
+ E: Sorry, can I ask you something?
+ R: извините, можно вас кое о чем \n спросить?
+3 r289#6
+ E: Do you have a sec?
+ R: есть секундочка?
+4 r290#4
+ E: Depends.\nWhaddya want?
+ R: смотря что.\nчего тебе надо?
+5 r290#6
+ E: Mm? Whaddaya want?
+ R: мм? чего тебе надо?
+6 r291
+ E: I'm looking for someone.\nMan by the name of Red Nose.
+ R: я ищу одного человека.\nчеловека по имени красный нос.
+7 r292
+ E: Red Nose?\nNever heard of him.
+ R: красный нос?\nникогда о нем не слышал.
+8 r293#4
+ E: Nothing, huh?
+ R: ничего, да?
+9 r293#6
+ E: Right.
+ R: понятно.
+10 r294
+ E: But, maybe my friends'd\nknow something.
+ R: но, может быть, мои друзья\nчто-нибудь знают.
+11 r295
+ E: Can you ask them?
+ R: можешь спросить у них?
+12 r296
+ E: You bet.\nMight take some time, though.
+ R: конечно.\nно это может занять некоторое время.
+13 r297
+ E: That's all right.\nI can wait.
+ R: все в порядке.\nя могу подождать.
+14 r298
+ E: If you say so.\nOh, and in return...
+ R: ну, если ты так говоришь.\nо, и взамен...
+15 r299#4
+ E: I've got this thing called a Play Pass.\nYou mind taking a shot at it?
+ R: у меня есть такая штука, называется игровой пропуск.\nне возражаешь попробовать его?
+16 r299#6
+ E: Say, buddy, you mind using\nthis Play Pass for a bit?
+ R: слушай, приятель, не мог бы ты немного\nпопользоваться этим игровым пропуском?
+17 r300
+ E: ...Come again?
+ R: ...что?
+18 r301#4
+ E: It's for a new game this bigshot committee just opened.\nThey call it Dice & Cube over at Paradise VR.
+ R: это для новой игры, которую только что открыл этот комитет шишек.\nони называют ее "кости и кубики" в paradise vr.
+19 r301#6
+ E: It's for a new game this bigshot Kamurocho committee\njust started. They call it VR Dice & Cube.
+ R: это для новой игры, которую только что запустил этот комитет шишек камурочо.\nони называют ее vr "кости и кубики".
+20 r302
+ E: Which is what?
+ R: и что это?
+21 r303#4
+ E: It's uh, some kinda fancy board game. You wear\nstupid glasses, you roll dice... Heck if I know.
+ R: это, э-э, какая-то крутая настольная игра. надеваешь\nдурацкие очки, бросаешь кости... черт возьми, понятия не имею.
+22 r303#6
+ E: It's, uh... some kinda interactive experience thing?\nY'know Suguroku, the board game? Like that, but life-size.
+ R: это, э-э... какая-то интерактивная штука?\nзнаешь сугуроку, настольную игру? типа того, но в натуральную величину.
+23 r304#4
+ E: It's over on Theater Alley, and you need\none of the Play Passes to get in.
+ R: это на театральной аллее, и тебе нужен\nодин из игровых пропусков, чтобы туда попасть.
+24 r304#6
+ E: They'll let ya give it a shot over on Theater Alley\nif you've got one o' them Play Passes.
+ R: тебя пустят на театральной аллее,\nесли у тебя есть один из этих игровых пропусков.
+25 r305#4
+ E: Huh, this town's crazy sometimes.
+ R: ха, этот город иногда сводит с \n ума.
+26 r305#6
+ E: Huh. Never knew that\nkinda thing existed.
+ R: ха. никогда не знал, что\nтакое существует.
+27 r306#4
+ E: I hear they got some pretty\nnice prizes if you win, too.
+ R: я слышал, что там есть довольно\nнеплохие призы, если выиграешь.
+28 r306#6 [смесь]
+ E: I hear you can rake in the prizes\nif you manage to win, too.
+ R: я слышал, что можно zgбрать кучу призов,\nесли удастся выиграть.
+29 r307#4
+ E: But my legs are shot to shit.\nNo VR for this hobo.
+ R: но мои ноги совсем ни к черту.\nникакого vr для этого бомжа.
+30 r307#6
+ E: My legs're kinda shot, though, as you can see.\nNo playtime for this hobo.
+ R: мои ноги немного ни к черту, как видишь.\nникаких игр для этого бомжа.
+31 r308#4
+ E: Yeah, I guess you'd still\nhave to move around.
+ R: да, наверное, тебе все равно\nпридется двигаться.
+32 r308#6
+ E: Right, it would be tough\nfor you to move around.
+ R: верно, тебе будет трудно\nпередвигаться.
+33 r309
+ E: I got a few friends who've tried,\nbut it sounds like they're all havin' trouble.
+ R: у меня есть несколько друзей, которые пробовали,\nно, похоже, у всех у них проблемы.
+34 r310#4
+ E: Sooo, I want you to get a prize for me.\nYoung guy like you can do it no problem. Whaddya say?
+ R: так что, я хочу, чтобы ты выиграл для меня приз.\nтакой молодой парень, как ты, справится без проблем. ну что скажешь?
+35 r310#6
+ E: You're a strapping young fella, so it'll be easy for you.\nGo win a little prize for me, huh? Whaddya say?
+ R: ты крепкий молодой парень, так что тебе будет легко.\nвыиграй для меня небольшой приз, а? ну что скажешь?
+36 r311#4
+ E: Sounds interesting... All right.\nYou wait here. I'll go win you that prize.
+ R: звучит интересно... хорошо.\nподожди здесь. я пойду выиграю тебе этот приз.
+37 r311#6
+ E: Sounds interesting... All right.\nYou wait here, and I'll go win you that prize.
+ R: звучит интересно... хорошо.\nподожди здесь, а я пойду выиграю тебе этот приз.
+38 r312#4
+ E: Thanks a million, buddy. I'll ask around\nabout your Red Nose in the meantime.
+ R: огромное спасибо, приятель. а я пока поспрашиваю\nнасчет твоего красного носа.
+39 r312#6
+ E: Great! In that case, I'll ask around\nand see if anyone knows your guy.
+ R: отлично! в таком случае, я поспрашиваю\nи узнаю, знает ли кто-нибудь твоего парня.
+40 r313#4
+ E: Hello, do you have a second?
+ R: привет, есть минутка?
+41 r313#6
+ E: Hey, do you have a second?
+ R: эй, есть минутка?
+42 r314#4
+ E: Hm?
+ R: хм?
+43 r314#6
+ E: Huh?
+ R: а?
+44 r315
+ E: I'm looking for a man\nnamed Red Nose.
+ R: я ищу человека\nпо имени красный нос.
+45 r316#4
+ E: Red Nose? \nThat homeless guy?
+ R: красный нос? \nэтот бомж?
+46 r316#6
+ E: And you're asking me?\nHe homeless, too?
+ R: а ты меня спрашиваешь?\nон тоже бездомный?
+47 r317#4
+ E: Yeah, I know him.\nAin't seen him in at least a year, though.
+ R: да, я его знаю.\nне видел его, правда, уже как минимум год.
+48 r317#6
+ E: ...Yeah, I know him.\nHaven't seen him for about a year, though.
+ R: ...да, я его знаю.\nне видел его уже около года.
+49 r318
+ E: Any idea where he went?
+ R: есть идеи, куда он мог деться?
+50 r319#4
+ E: Nope.
+ R: нет.
+51 r319#6
+ E: Don't think so.
+ R: не думаю.
+52 r320#4
+ E: ...Maybe a drink will\njog your memory?
+ R: ...может, выпивка\nосвежит твою память?
+53 r320#6
+ E: Maybe a drink will\njog your memory?
+ R: может, выпивка\nосвежит твою память?
+54 r321#4
+ E: Nah, I really don't know. \nGo bug someone else.
+ R: не, я правда не знаю. \nиди кого-нибудь другого доставай.
+55 r321#6
+ E: Nah, I seriously don't know.\nGo bug someone else.
+ R: не, я серьёзно не знаю.\nиди кого-нибудь другого доставай.
+56 r322
+ E: Sorry, mind if I ask you a question?
+ R: извините, не возражаете, если я задам \n вам вопрос?
+57 r323
+ E: Go on.
+ R: валяй.
+58 r324#4
+ E: Do you know a homeless guy named Red Nose?\nHear he lives around here.
+ R: вы знаете бездомного по имени красный нос?\nслышал, он здесь где-то живёт.
+59 r324#6
+ E: Do you know a guy by the name of Red Nose?\nHear he's a homeless guy based around here.
+ R: знаете парня по имени красный нос?\nслышал, он бомж, обитает где-то здесь.
+60 r325
+ E: Nope, not ringing a bell.\nI only just moved to this part o' town.
+ R: нет, не припоминаю.\nя только недавно переехал в эту часть города.
+61 r326
+ E: Oh, okay.\nSorry to bother you.
+ R: о, ладно.\nизвините, что побеспокоил.
+62 r327
+ E: Do you have a minute, sir?
+ R: у вас есть минутка, сэр?
+63 r328
+ E: Whaddya want?
+ R: чего тебе?
+64 r329
+ E: I'm looking for someone.\nMan by the name of Red Nose.
+ R: я ищу кого-то.\nчеловека по имени красный нос.
+65 r330#4
+ E: You call that a red nose?\nI sure as hell don't.
+ R: ты это называешь красным носом?\nя точно нет.
+66 r330#6
+ E: Red Nose?\nShit doesn't look red to me.
+ R: красный нос?\nчёт не особо красный, как по мне.
+67 r331#4
+ E: I thought the same thing. Guess that's\nwhat his friends call him, though.
+ R: я тоже так подумал. наверное, так его\nдрузья называют.
+68 r331#6
+ E: I know, right? Guess that's what his\nfriends call him, though.
+ R: я знаю, правда? наверное, так его\nдрузья называют.
+69 r332#4
+ E: Never seen him. Now fuck off, yeah?
+ R: никогда его не видел. а теперь \n отвали, ладно?
+70 r332#6
+ E: Never seen the guy.\nNow fuck off, yeah?
+ R: никогда его не видел.\nа теперь отвали, ладно?
+71 r333#4
+ E: Damn, guy.
+ R: черт, парень.
+72 r333#6
+ E: ...Right.
+ R: ...ладно.
+73 r334
+ E: Excuse me, can I ask you something?
+ R: извините, можно вас кое о чем \n спросить?
+74 r335
+ E: Not interested, sorry.
+ R: не интересует, извините.
+75 r336#4
+ E: It won't be long, please.\nDo you know a man named Red Nose?
+ R: это не займёт много времени, пожалуйста.\nвы знаете человека по имени красный нос?
+76 r336#6
+ E: Please, I swear I won't be long.\nDo you know a man that people call Red Nose?
+ R: пожалуйста, клянусь, это не займёт много времени.\nвы знаете человека, которого называют красный нос?
+77 r337#4
+ E: Oh... Suppose he looks familiar.
+ R: о... кажется, он мне знаком.
+78 r337#6
+ E: Hm... Looks familiar, yeah.
+ R: хм... кажется, знаком.
+79 r338#4
+ E: Any idea where he is?
+ R: есть идеи, где он?
+80 r338#6
+ E: So, any idea where he is?
+ R: итак, есть идеи, где он?
+81 r339#4
+ E: Haven't seen him in ages, man.\nI'd guess he skipped town, or worse.
+ R: давно его не видел, чувак.\nполагаю, он свалил из города, или хуже.
+82 r339#6
+ E: Not a one. Haven't seen him in ages.\nBet he skipped town or some shit.
+ R: никаких. давно его не видел.\nставлю, что он свалил из города или что-то типа того.
+83 r340#4
+ E: Oh. Thanks.
+ R: о. спасибо.
+84 r340#6
+ E: I see.
+ R: понятно.
+85 r341
+ E: (Great. Now to give this to the homeless guy\nand figure out where Red Nose is.)
+ R: (отлично. теперь нужно отдать это бездомному\nи выяснить, где красный нос.)
+86 r342
+ E: (Too bad. Guess I should report back\nto the homeless guy.) 
+ R: (жаль. пожалуй, стоит доложить\nбездомному.)
+87 r343#4
+ E: Hey pal, how'd it go?\nGet me one of those sweet VR prizes?
+ R: эй, приятель, как всё прошло?\nвыиграл мне один из тех классных vr-призов?
+88 r343#6
+ E: Hey, pal! How'd it go?\nYou win me that sweet VR prize?
+ R: эй, приятель! как всё прошло?\nвыиграл мне тот классный vr-приз?
+89 r344#4
+ E: Piece of cake.
+ R: раз плюнуть.
+90 r344#6
+ E: Sure did.
+ R: конечно.
+91 r345#4
+ E: Whoa, for real? I wasn't expectin'\nyou to actually win!
+ R: ого, правда? я не ожидал,\nчто ты действительно выиграешь!
+92 r345#6
+ E: Whoa, for real?\nI wasn't expectin' you to actually win!
+ R: ого, правда?\nя не ожидал, что ты действительно выиграешь!
+93 r346#4
+ E: You couldn't do it, huh?\nOh well, sorry for borrowing your legs.
+ R: ты не смог, да?\nну ладно, извини, что одолжил твои ноги.
+94 r346#6
+ E: What, you couldn't do it?\nMeh, fine. Sorry for borrowing your legs.
+ R: что, ты не смог?\nну ладно. извини, что одолжил твои ноги.
+95 r347#4 [кальк]
+ E: Anyways, I asked around\nabout your Red Nose fella.
+ R: в любом случае, я поспрашивал\nнасчёт твоего красного носа.
+96 r347#6 [кальк]
+ E: Anyways, I asked around for you,\ntrying to find out about your Red Nose fella.
+ R: в любом случае, я поспрашивал о \n твоём красном носе.
+97 r348#4
+ E: Still dunno where he is,\nbut I did find who might.
+ R: всё ещё не знаю, где он,\nно я нашёл того, кто может знать.
+98 r348#6
+ E: Didn't really have much luck.\nBut I did find someone who might have more clues.
+ R: не особо повезло.\nно я нашёл кого-то, у кого могут быть зацепки.
+99 r349
+ E: Least that's what they told me.\nOh, and speak of the devil.
+ R: по крайней мере, так они мне сказали.\nо, и легок на помине.
+100 r350#4
+ E: You're the one looking\nfor that homeless guy, yeah?
+ R: ты тот, кто ищет\nтого бездомного, да?
+101 r350#6
+ E: Hey. You're the one looking for\nthat homeless guy, yeah?
+ R: эй. ты тот, кто ищет\nтого бездомного, да?
+102 r351#4
+ E: Yeah?
+ R: да?
+103 r351#6
+ E: Huh?
+ R: а?
+104 r352
+ E: You find him?
+ R: ты его нашёл?
+105 r353
+ E: No, not yet.
+ R: нет, ещё нет.
+106 r354#4
+ E: Try headin' over to the Children's Park, then.\nSome volunteers're handing out free food.
+ R: тогда попробуй сходить в детский парк.\nтам волонтёры раздают бесплатную еду.
+107 r354#6
+ E: Okay... Try headin' over to the Children's Park, then.\nSome volunteers're handing out free food.
+ R: ладно... тогда попробуй сходить в детский парк.\nтам волонтёры раздают бесплатную еду.
+108 r355
+ E: All the hungry homeless\nof Kamurocho'll be there.
+ R: все голодные бездомные\nкамурочо будут там.
+109 r356#4
+ E: Thanks for the tip.
+ R: спасибо за наводку.
+110 r356#6
+ E: Really... Thanks for the tip.
+ R: в самом деле... спасибо за наводку.
+111 r357#4
+ E: Eh, don't mention it. Seeya.
+ R: да не за что. увидимся.
+112 r357#6
+ E: Eh, don't mention it.\nSeeya.
+ R: да не за что.\nувидимся.
+113 r358#4
+ E: Sorry, turns out I suck.
+ R: извини, похоже, я облажался.
+114 r358#6
+ E: No... sorry.
+ R: нет... извини.
+115 r359
+ E: Huh?
+ R: а?
+116 r360#4
+ E: Yo, it's Kaito.\nWhere are you?
+ R: йо, это кайто.\nгде ты?

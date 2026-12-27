@@ -1,0 +1,886 @@
+{
+  "source_sha256": "7040f4ebd1cc976a6d43626d7591c2224252f7e904f7a6d394ea18b3becfb74d",
+  "count": 80,
+  "textures": [
+    {
+      "entry": "en/texture/bc_eb_ayashii_man.dds",
+      "size": 80128,
+      "sha256": "5525aac6d145a7d21b1a63d40c69ad878e394e297ce4623e33eb15dc5a502429",
+      "bounds": [
+        37,
+        7,
+        786,
+        62
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_bomber.dds",
+      "size": 80128,
+      "sha256": "2af44279757ed0283f7c729b6541b0515629d998abe7da141d6ab92f15a0572a",
+      "bounds": [
+        355,
+        21,
+        786,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_chinpira.dds",
+      "size": 80128,
+      "sha256": "18af4170cee1b793010de576814c9061e901ca64de6b4eafe04eff8a1efa9541",
+      "bounds": [
+        97,
+        21,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_chinpira_solo.dds",
+      "size": 80128,
+      "sha256": "d5ce3ab005b455e0098fed6627ce583fad93a56607fbb25cd2e0b46274a8418d",
+      "bounds": [
+        149,
+        7,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_crow.dds",
+      "size": 80128,
+      "sha256": "355c0526c030a24dc037c126dfaddd0e8cac6c108381eebe3968d2209caff46c",
+      "bounds": [
+        555,
+        21,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_debagame.dds",
+      "size": 80128,
+      "sha256": "1eb1aac6223fa306258a27a468c80262bffe199c7214472724dd54a9e7a62748",
+      "bounds": [
+        28,
+        7,
+        785,
+        65
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_gamo.dds",
+      "size": 80128,
+      "sha256": "ae62555b44c738fce3a1ea84239bc02f112b67b7c187f75d6a6b9bf2343acde7",
+      "bounds": [
+        338,
+        21,
+        784,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_garawaru_man.dds",
+      "size": 80128,
+      "sha256": "d7ed49ee48a59322b2f3b2c8897af3b20a6c05c44611f6d708ab27f465e06b49",
+      "bounds": [
+        32,
+        7,
+        786,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_garawaru_men.dds",
+      "size": 80128,
+      "sha256": "a4ac881813881adda815c4fffc901e14154fdc7813598524e70d0d51ad69b4f9",
+      "bounds": [
+        29,
+        18,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_honda.dds",
+      "size": 80128,
+      "sha256": "7f5725b78317f1bee7c0e3fe00f6a775ba7474b309f5e1252a781fe4b7f89608",
+      "bounds": [
+        283,
+        21,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_ishikawa.dds",
+      "size": 80128,
+      "sha256": "9835cd162224e47d756a3aeb438f0694f94ae0e93079ddb1d7d80dae73f27846",
+      "bounds": [
+        37,
+        19,
+        786,
+        76
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_kaito.dds",
+      "size": 80128,
+      "sha256": "23ff0a90ae888c2748ddccf9c50aba21b57c6ab5a480e3dc766e42aac3ddf480",
+      "bounds": [
+        146,
+        7,
+        784,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_kamuro_people.dds",
+      "size": 80128,
+      "sha256": "a1afe0fff523a7c6e7aeeeac4e3866395e20c40c50df7365c967f633188001dc",
+      "bounds": [
+        141,
+        21,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_kasai.dds",
+      "size": 80128,
+      "sha256": "39ad133283393e93b9cec5a91c2c9a60d7168ffe21980987e1c899821c3f2dbc",
+      "bounds": [
+        298,
+        21,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_keihin_chinpira.dds",
+      "size": 80128,
+      "sha256": "0a25734f4572f8c10c990799c0d4f133e2bbc8eddf887d472a29de6917ec84d1",
+      "bounds": [
+        249,
+        7,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_koga.dds",
+      "size": 80128,
+      "sha256": "042ebf45b125f137d96bb051d7f588c74d401825e7c7ddb2a40ff57824a1a586",
+      "bounds": [
+        353,
+        21,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_kyourei.dds",
+      "size": 80128,
+      "sha256": "9d173b4f097a2a8ad2a047e5352344c5aa451d5c53ea0c00c15f270072b06352",
+      "bounds": [
+        364,
+        7,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_matsukane.dds",
+      "size": 80128,
+      "sha256": "298254f5016d2c2e7d0bb3b6a57f5a040a6085588c0f4554fc05e6b74b1bac67",
+      "bounds": [
+        149,
+        21,
+        784,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_nazo_men.dds",
+      "size": 80128,
+      "sha256": "9b0ead6f1d4bb9f4d39ea75440b699b8d4ef7971110a618f6a11ad9502472dee",
+      "bounds": [
+        31,
+        20,
+        785,
+        77
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_oshiri.dds",
+      "size": 80128,
+      "sha256": "a9a61d45a9778dc0881625b6bb60473a403fb3141f1f4fe0e956fb71032b0b2d",
+      "bounds": [
+        260,
+        21,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_panty.dds",
+      "size": 80128,
+      "sha256": "c03f4aa6ef24d8bdbce8110446d566ae7237dab5a1984f41b25dba8d83577504",
+      "bounds": [
+        33,
+        20,
+        783,
+        66
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_ryan.dds",
+      "size": 80128,
+      "sha256": "46349234745eee7306c1dc6afded09e44b9126166acbfee18f1a9bb62ee194c8",
+      "bounds": [
+        255,
+        7,
+        786,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_ryuzenji.dds",
+      "size": 80128,
+      "sha256": "031710548b8b28e14ecf6fab059fd60cef4b6b6d7eacd8133a1fc882729d0108",
+      "bounds": [
+        168,
+        21,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_sakakiba.dds",
+      "size": 80128,
+      "sha256": "404862d0a0b1d923fd8a4fc5e9b691a7cc5ff1620acb21dcaa514eb2a4afb86a",
+      "bounds": [
+        154,
+        21,
+        785,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_settodan.dds",
+      "size": 80128,
+      "sha256": "84eea9ca75f391e3f81b25b7a0068f6c21208f462c1f876e91bd78846be8a50d",
+      "bounds": [
+        393,
+        21,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_sugoroku01.dds",
+      "size": 80128,
+      "sha256": "e0a5825d029168cf4cc97d7da80a06d09f79d5e7f6c62b058929b1d4442541b2",
+      "bounds": [
+        205,
+        21,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_sugoroku02.dds",
+      "size": 80128,
+      "sha256": "4a0e525fdd16de6a23647a526682940ad5de1cda3cf5fe70ee058a53b8791e69",
+      "bounds": [
+        100,
+        21,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_sugoroku03.dds",
+      "size": 80128,
+      "sha256": "9c20aed38e47823eb67d5b0e3e5b7e82482de112a15e2da42fb484262df6da17",
+      "bounds": [
+        198,
+        21,
+        785,
+        69
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_tachiwaru_man.dds",
+      "size": 80128,
+      "sha256": "b4fc13eae2c044e1463a5d082721481926b8bd40eb449dcb24f1ab0abeef0e5b",
+      "bounds": [
+        27,
+        7,
+        786,
+        60
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_tachiwaru_men.dds",
+      "size": 80128,
+      "sha256": "3b818c26b51aaa5694f076dbcdcb46655b9bcf42d6bfd19ac034a76bc040b73e",
+      "bounds": [
+        38,
+        18,
+        785,
+        59
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_tanago.dds",
+      "size": 80128,
+      "sha256": "e4f1d3d4756c59fce9ab452176831103a2740137dd807f7b96128cc635098448",
+      "bounds": [
+        223,
+        21,
+        784,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_eb_yakuza.dds",
+      "size": 80128,
+      "sha256": "ba4bed7991660ae40fb6cf4bbb5fcd88334ea48743d1eb7821270d755b9aab65",
+      "bounds": [
+        516,
+        20,
+        779,
+        81
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_adtec9.dds",
+      "size": 200128,
+      "sha256": "02a049506a63714d90a24b60a210616bf0ade393e2f7934b7a2aecb240b7127f",
+      "bounds": [
+        78,
+        70,
+        921,
+        136
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_amon.dds",
+      "size": 200128,
+      "sha256": "71394ee81f0cec9b047bd03eafa9c91f29f75a10571f39a8d7cfa3c561dbc987",
+      "bounds": [
+        272,
+        71,
+        731,
+        128
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_chinpira.dds",
+      "size": 200128,
+      "sha256": "8f4ad73f664716366b30751faa21e7bc36d650f3999fa90e99d1e27f9962fd3f",
+      "bounds": [
+        96,
+        71,
+        895,
+        143
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_hamura.dds",
+      "size": 200128,
+      "sha256": "a78d2520ddcc2c6c605308395a7ff1411aa322053633ddd371060cb93e4b9654",
+      "bounds": [
+        205,
+        29,
+        797,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_higashi.dds",
+      "size": 200128,
+      "sha256": "0bec7fa46acab1fffc4e8d2033a2863afadd9f2bd00ef254888e8b6dd45ab299",
+      "bounds": [
+        180,
+        24,
+        821,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_homeless.dds",
+      "size": 200128,
+      "sha256": "a67c76257cf91ef2b6a6e00d81f5a2cb9a8efb1fe152dbd2a127e64a17c65737",
+      "bounds": [
+        254,
+        71,
+        743,
+        143
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_honda.dds",
+      "size": 200128,
+      "sha256": "ae05ab800dac2d3d368769746eec48bb5b7b3efa4a077c6cfa301bf67cf33334",
+      "bounds": [
+        215,
+        21,
+        786,
+        163
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_kasai.dds",
+      "size": 200128,
+      "sha256": "a481c596341ca294016557a2529022f5498f7badc99b4c0efe7e5494d84a5048",
+      "bounds": [
+        234,
+        21,
+        767,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_kido.dds",
+      "size": 200128,
+      "sha256": "c476f40a5b6234b60b772d8fa43fd9be64f1ea14b5cf7451e93da649f1676978",
+      "bounds": [
+        73,
+        29,
+        926,
+        163
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_koga.dds",
+      "size": 200128,
+      "sha256": "8dd833c4866a856a172f6da69465255043bd318a3c750f20670c304a8bac803e",
+      "bounds": [
+        170,
+        21,
+        831,
+        163
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_kousei.dds",
+      "size": 200128,
+      "sha256": "e3c8331164e44175dc8d9c8396035f29f51c83b4a60b50281b8f4a0212620b6e",
+      "bounds": [
+        80,
+        54,
+        921,
+        111
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_kuroiwa.dds",
+      "size": 200128,
+      "sha256": "511479b1c8eda40772a1f54d3179bd49ee96fd823dd6dc92da36b2e8d230e0e8",
+      "bounds": [
+        35,
+        20,
+        967,
+        163
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_kyourei.dds",
+      "size": 200128,
+      "sha256": "f74dbfd969469aef72a3b1537caf4adba94583252dd6d9610741bfe31b15759f",
+      "bounds": [
+        253,
+        55,
+        749,
+        128
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_mashiko.dds",
+      "size": 200128,
+      "sha256": "89d3b853fdfc279586eacbb4f0017a9dee1d31e0710a59d4568930490a3232f9",
+      "bounds": [
+        65,
+        29,
+        935,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_matsukane.dds",
+      "size": 200128,
+      "sha256": "2e22c03da68803417def154313252566d9761f8e6933b772493cb217e47ce9d2",
+      "bounds": [
+        128,
+        71,
+        861,
+        143
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_murase.dds",
+      "size": 200128,
+      "sha256": "e4b2cb8fcc47dfbb567ac45d9f4736ba2eba83432d91874ad2dd6ddf4209b449",
+      "bounds": [
+        206,
+        21,
+        793,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_nazo.dds",
+      "size": 200128,
+      "sha256": "8f1009065dc84ff945a355d13a8835e355f1df40a8b612f99b7c20f187ac2ce2",
+      "bounds": [
+        76,
+        54,
+        925,
+        112
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_nazos.dds",
+      "size": 200128,
+      "sha256": "8a17e30795473c5c246ffb656f353701a820d776ae2eecb464636a4aabf00403",
+      "bounds": [
+        82,
+        65,
+        919,
+        112
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_ozaki.dds",
+      "size": 200128,
+      "sha256": "ed65a1021e1431ffe3e7306cddb69950c91a166bd18b857ecee1e4b59902ab09",
+      "bounds": [
+        170,
+        21,
+        831,
+        163
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_police.dds",
+      "size": 200128,
+      "sha256": "e65fafa23ca9610002c1e7c6c300697ab1ea130c5c0aa11bc555bc32ba44d58a",
+      "bounds": [
+        303,
+        71,
+        695,
+        143
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_sakakiba.dds",
+      "size": 200128,
+      "sha256": "d8f2549f1b1b80c1879cf298ba8fd4c7b0e4fd0b42e776b0f1e90e22a5ccdf25",
+      "bounds": [
+        158,
+        21,
+        844,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_sharuru.dds",
+      "size": 200128,
+      "sha256": "5bba125c00b3eb3ddf4b8e62996f411240c9cedc06b2baf564145e00889b78e1",
+      "bounds": [
+        81,
+        69,
+        921,
+        133
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_shioya.dds",
+      "size": 200128,
+      "sha256": "92a7f41a371ae125d70c7b245af596be771c199337f7629dc7afc9f628571fb6",
+      "bounds": [
+        235,
+        21,
+        768,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_tashiro.dds",
+      "size": 200128,
+      "sha256": "d5874e85a3d429ab015359189185be791f888d7476bb1871326861ce13a93345",
+      "bounds": [
+        180,
+        24,
+        821,
+        150
+      ]
+    },
+    {
+      "entry": "en/texture/bc_sb_umazuki.dds",
+      "size": 200128,
+      "sha256": "2ef14198bf3bddf6bafcfe5d4099c239df6819a873d1d0a178d96b2583546e94",
+      "bounds": [
+        151,
+        71,
+        853,
+        143
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_ayabe.dds",
+      "size": 360128,
+      "sha256": "b9555054a2cce3c48b1609fe3ac8871ab422ec1b6052e0bf90cb32dd22779178",
+      "bounds": [
+        15,
+        29,
+        956,
+        283
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_genda.dds",
+      "size": 288128,
+      "sha256": "fb9997d2d0b104c45cd08776d825d7b05716b85d4992c3321bd0e73c577746fc",
+      "bounds": [
+        15,
+        29,
+        785,
+        291
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_hamura.dds",
+      "size": 360128,
+      "sha256": "9c3d2fe479a94c629fa57f8973e86c1bc47e3f7932dcec79e26c9612f1a5230e",
+      "bounds": [
+        15,
+        13,
+        905,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_hattori.dds",
+      "size": 288128,
+      "sha256": "494457f6bcd88ca02507decf9764a12fc16e0392e7dc7837593ebdcfc3e963b7",
+      "bounds": [
+        15,
+        29,
+        581,
+        287
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_higashi.dds",
+      "size": 360128,
+      "sha256": "3354d62f16c1b0bff0f102d5a2b30ab732e785513bf2ee048b170df5e2c53d8b",
+      "bounds": [
+        14,
+        29,
+        808,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_hoshino.dds",
+      "size": 288128,
+      "sha256": "17c66239db3a8847335944364cb49870a1d1f090017a94f1d83e2b67f8e199d4",
+      "bounds": [
+        15,
+        13,
+        613,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_ichinose.dds",
+      "size": 288128,
+      "sha256": "88483d4b640efd51b9f90c60db14ccd8398b9e268b90ed60f8aef5b119f4b359",
+      "bounds": [
+        16,
+        29,
+        786,
+        285
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_izumida.dds",
+      "size": 288128,
+      "sha256": "6ffd78d747d4e615902c7bf290cb445f6e25e819a813d70467734b972617571b",
+      "bounds": [
+        15,
+        13,
+        658,
+        287
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_kaitou.dds",
+      "size": 288128,
+      "sha256": "4439c40d35e0006a45bb317905366593942637587fe88b7dbd541e0be93efbbd",
+      "bounds": [
+        15,
+        13,
+        718,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_kajihira.dds",
+      "size": 288128,
+      "sha256": "6f733576973f6c41cb9b64f6d7546841497bac9d9a57db2741a6606f50ddc2c1",
+      "bounds": [
+        15,
+        27,
+        782,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_kido.dds",
+      "size": 288128,
+      "sha256": "ea6c43014d2687a7104e103aee6616a13c7747e97e9e6920b352e4a14317d484",
+      "bounds": [
+        15,
+        29,
+        783,
+        289
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_kuroiwa.dds",
+      "size": 360128,
+      "sha256": "7e01effa58278d70a06fd83000355b92aaf3d3f1618400f1f352c8608bcdfe02",
+      "bounds": [
+        15,
+        29,
+        956,
+        283
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_mafuyu.dds",
+      "size": 288128,
+      "sha256": "13c3a8a74e2528db28cdb19987af66056c4807623ebcc5d81f693d37cf630485",
+      "bounds": [
+        15,
+        29,
+        640,
+        287
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_matsukane.dds",
+      "size": 360128,
+      "sha256": "67a3290b03ba158a534f7f9107d80319a4211d7589dd6299b922d9ed45936df0",
+      "bounds": [
+        15,
+        29,
+        843,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_morita.dds",
+      "size": 288128,
+      "sha256": "430996db83cc85f9785c4e4950aba7828fe11d2f909d68720c9523fcd96046bf",
+      "bounds": [
+        15,
+        29,
+        778,
+        287
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_murase.dds",
+      "size": 288128,
+      "sha256": "5f365dafbaeec13eeb1152a7e344a35d6dcdd077db198ab541fbe5f4110272ab",
+      "bounds": [
+        15,
+        29,
+        584,
+        287
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_ookubo.dds",
+      "size": 288128,
+      "sha256": "f9205ba0b3955f29d10cba91e7a8a316c623e6d240e34d482502246f29ef7957",
+      "bounds": [
+        16,
+        13,
+        765,
+        285
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_saori.dds",
+      "size": 288128,
+      "sha256": "84cf4b3e0baf5f16c4c2ebb32eb388a75ed89021a51a17f14eec3761b09d2170",
+      "bounds": [
+        15,
+        29,
+        723,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_shintani.dds",
+      "size": 288128,
+      "sha256": "b218729eb334e5091293e26d1813e581a888522123415302271a28699c918e92",
+      "bounds": [
+        15,
+        26,
+        783,
+        295
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_shioya.dds",
+      "size": 288128,
+      "sha256": "a6200f1649abc311a3ab7aab81f1057f8041172e8a376cd7b49b9bf298af86a4",
+      "bounds": [
+        15,
+        29,
+        542,
+        287
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_shouno.dds",
+      "size": 288128,
+      "sha256": "7494b5b601f9028fa96e121aa0d3f064260ddd856b5cf34c93e020dc0852aa45",
+      "bounds": [
+        15,
+        17,
+        760,
+        283
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_sugiura.dds",
+      "size": 288128,
+      "sha256": "29572952d7fca1313510973890799b3f4af2992da644ec5efa161a39dc0a9c18",
+      "bounds": [
+        15,
+        29,
+        660,
+        287
+      ]
+    },
+    {
+      "entry": "en/texture/caption_character_yagami.dds",
+      "size": 288128,
+      "sha256": "dbb89bbc784f718770c599c13f07b6b3239b0582826f46e5736af2cb1d3c9005",
+      "bounds": [
+        15,
+        29,
+        685,
+        295
+      ]
+    }
+  ]
+}

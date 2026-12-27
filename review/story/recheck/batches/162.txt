@@ -1,0 +1,148 @@
+## speech_list_judge_main_c13
+1 r998#6 [единообразие; единообразие, имя/термин]
+ -1 Did you tell someone about Shono? | ты кому-нибудь рассказывал про сёно?
+ E: That lawyer, Shintani. Word has it\nhe just called the ADDC.
+ O: этот адвокат, синтани. по слухам, \n, он только что звонил в циан.
+ N: этот адвокат, синтани. по слухам,\nон только что звонил в addc.
+ W: то же
+ +1 Well, uh... I might've said something.\nBut Shintani's no threat. | ну, э-э... возможно, я кое-что и сказал.\nно синтани не представляет угрозы.
+2 r1003#4 [калька; калька]
+ -1 You must deal with this, Hamura-san.\nImmediately. | ты должен разобраться с этим, хамура-сан.\nнемедленно.
+ E: Do what needs to be done.\nHave Kuroiwa-san handle the dirty details.
+ O: делай, что нужно.\n пусть куроива-сан займётся грязными деталями.
+ N: делай, что нужно.\nпусть грязную работу сделает куроива-сан.
+ W: «займётся грязными деталями» — дословно
+ +1 It'll cost you another hundred mil. | это будет стоить тебе ещё сто\nмиллионов.
+3 r1003#6 [калька; калька]
+ -1 This is your mess to clean up. | это твоя проблема, тебе её и\nрешать.
+ E: Hamura-san. Do what needs to be done.\nHave Kuroiwa-san handle the dirty details.
+ O: хамура-сан. делай, что нужно.\n пусть куроива-сан займётся грязными деталями.
+ N: хамура-сан. делай, что нужно.\nпусть грязную работу сделает куроива-сан.
+ W: то же
+ +1 It'll cost you another hundred mil. | это будет стоить тебе ещё сто\nмиллионов.
+4 r1006#4 [калька; калька]
+ -1 This mistake was yours and yours alone.\nDon't anger me further. | это была только твоя ошибка.\nне зли меня ещё больше.
+ E: It's Yagami. I'm almost back in the city.\nAny idea where Kuroiwa is?
+ O: это ягами. я почти вернулся в город.\n есть идеи, где куроива?
+ N: это ягами. я почти вернулся в город.\nне знаешь, где куроива?
+ W: «any idea» → не «есть идеи»
+ +1 Not yet. We're having trouble\ngetting in touch with him. | пока нет. мы никак\nне можем с ним связаться.
+5 r1006#6 [калька; калька]
+ -1 This mistake was <font_kind=yakuza_italic>yours</font_kind> and yours alone.\nFix it, and don't anger me further. | это была только твоя ошибка.\nисправь её и не зли меня ещё больше.
+ E: It's me. I'm almost back in Kamurocho.\nMafuyu... any idea where Kuroiwa is?
+ O: это я. я почти вернулся в камуро-тё.\n мафую... есть идеи, где куроива?
+ N: это я. я почти вернулся в камуро-тё.\nмафую... не знаешь, где куроива?
+ W: то же
+ +1 Don't know yet.\nI can't reach him... | пока нет.\nя не могу с ним связаться...
+6 r1007#4 [калька; калька]
+ -1 It's Yagami. I'm almost back in the city.\nAny idea where Kuroiwa is? | это ягами. я почти вернулся в город.\nне знаешь, где куроива?
+ E: Not yet. We're having trouble\ngetting in touch with him.
+ O: пока нет. у нас проблемы\n со связью с ним.
+ N: пока нет. мы никак\nне можем с ним связаться.
+ W: «у нас проблемы со связью с ним» — дословно
+ +1 Oh, and... I'm not sure if this is related,\nbut there's been a shooting in Theater Square. | и ещё... не уверена, что это связано,\nно на театральной площади была стрельба.
+7 r1028#4 [калька; калька]
+ -1 <color=ｍonologue>(It's a police baton. I don't think I could\nget the gate down with this.)</color> | <color=ｍonologue>(это полицейская дубинка. не думаю, что\nсмогу пробить ею ворота.)</color>
+ E: <color=ｍonologue>(Must've been a quick death.\nKuroiwa, that bastard...)</color>
+ O: <color=ｍonologue>(должно быть, быстрая смерть.\n куроива, ублюдок...)</color>
+ N: <color=ｍonologue>(смерть, должно быть, была быстрой.\nкуроива, ублюдок...)</color>
+ W: «должно быть, быстрая смерть» — дословно
+ +1 <color=ｍonologue>(The cervical spine is broken.\nDeath had to have been instant.)</color> | <color=ｍonologue>(шейный отдел позвоночника сломан.\nсмерть, видимо, наступила мгновенно.)</color>
+8 r1028#6 [калька; калька]
+ -1 <color=ｍonologue>(It's a police baton. I don't think I could\nget the gate down with this.)</color> | <color=ｍonologue>(это полицейская дубинка. не думаю, что\nсмогу пробить ею ворота.)</color>
+ E: <color=ｍonologue>(Must've been a quick death.\nKuroiwa, that bastard...)</color>
+ O: <color=ｍonologue>(должно быть, быстрая смерть.\n куроива, ублюдок...)</color>
+ N: <color=ｍonologue>(смерть, должно быть, была быстрой.\nкуроива, ублюдок...)</color>
+ W: «должно быть, быстрая смерть» — дословно
+ +1 <color=ｍonologue>(The cervical spine is broken.\nDeath had to have been instant.)</color> | <color=ｍonologue>(шейный отдел позвоночника сломан.\nсмерть, видимо, наступила мгновенно.)</color>
+9 r1029#4 [калька; калька]
+ -1 <color=ｍonologue>(Must've been a quick death.\nKuroiwa, that bastard...)</color> | <color=ｍonologue>(смерть, должно быть, была быстрой.\nкуроива, ублюдок...)</color>
+ E: <color=ｍonologue>(The cervical spine is broken.\nDeath had to have been instant.)</color>
+ O: <color=ｍonologue>(шейный отдел позвоночника сломан.\n смерть должна была быть мгновенной.)</color>
+ N: <color=ｍonologue>(шейный отдел позвоночника сломан.\nсмерть, видимо, наступила мгновенно.)</color>
+ W: «смерть должна была быть мгновенной» — дословно
+ +1 <color=ｍonologue>(Hm...)</color> | <color=ｍonologue>(хм...)</color>
+10 r1029#6 [калька; калька]
+ -1 <color=ｍonologue>(Must've been a quick death.\nKuroiwa, that bastard...)</color> | <color=ｍonologue>(смерть, должно быть, была быстрой.\nкуроива, ублюдок...)</color>
+ E: <color=ｍonologue>(The cervical spine is broken.\nDeath had to have been instant.)</color>
+ O: <color=ｍonologue>(шейный отдел позвоночника сломан.\n смерть должна была быть мгновенной.)</color>
+ N: <color=ｍonologue>(шейный отдел позвоночника сломан.\nсмерть, видимо, наступила мгновенно.)</color>
+ W: «смерть должна была быть мгновенной» — дословно
+ +1 <color=ｍonologue>(Hm...)</color> | <color=ｍonologue>(хм...)</color>
+11 r1044#4 [калька; калька]
+ -1 You little shit! | ах ты мелкий...!
+ E: You again? Just keep drawing\nthe short straw, huh?
+ O: снова ты? тебе вечно\n достаётся самая короткая спичка, да?
+ N: снова ты? тебе вечно\nне везёт, да?
+ W: «drawing the short straw» → не «достаётся самая короткая спичка»
+ +1 Don't give me your snark, punk!\nYou're done for! | не груби мне, сопляк!\nтебе конец!
+12 r1044#6 [калька; калька]
+ -1 You little shit...! | ах ты мелкий...!
+ E: Man, you're goin' up against us again?\nYou just keep getting the short straw, huh?
+ O: опять ты?\n тебе вечно достаётся самая короткая спичка, да?
+ N: опять ты против нас?\nтебе вечно не везёт, да?
+ W: то же
+ +1 Don't give me your snark, punk!\nYou're done for! | не груби мне, сопляк!\nтебе конец!
+13 r1054#4 [смысл; смысл]
+ -1 Dunno. I'm not seeing the light at the end\nof the tunnel just yet, though. | не знаю. но я пока не вижу света в конце\nтуннеля.
+ E: Heh, maybe you're better than you look.\nC'mon, let's go.
+ O: хех, может, ты лучше, чем кажешься.\nпошли.
+ N: хех, а ты покрепче, чем кажешься.\nпошли.
+ W: «better than you look» — о состоянии раненого, а не «лучше, чем кажешься»
+ +1 Wh-What the...!? | ч-что за...!?
+14 r1054#6 [смысл; смысл]
+ -1 Dunno...\nBut I'm not going into the light yet. | не знаю...\nно я пока не собираюсь идти на свет.
+ E: Heh, maybe you're better than you look.\nC'mon, let's go.
+ O: хех, может, ты лучше, чем кажешься.\nпошли.
+ N: хех, а ты покрепче, чем кажешься.\nпошли.
+ W: «better than you look» — о состоянии раненого, а не «лучше, чем кажешься»
+ +1 G-Gah! What the...!? | ч-чёрт! что за...!?
+15 r1062#4 [калька; калька, имя/термин]
+ -1 You're, uh...\nnot looking so hot, man. | ты, эм...\nневажно выглядишь, чувак.
+ E: Hey, Yagami. You're never gonna last\nif you keep taking cases like this.
+ O: слушай, ягами. ты никогда не выживешь,\nесли будешь продолжать браться за такие дела.
+ N: слушай, ягами. ты долго не протянешь,\nесли будешь браться за такие дела.
+ W: «you're never gonna last» → не «ты никогда не выживешь»
+ +1 Criminal suits are a constant test\nof your conviction. Your sense of justice. | уголовные дела — это постоянное испытание\nтвоей стойкости. твоего чувства справедливости.
+16 r1062#6 [калька; калька, имя/термин]
+ -1 You're, uh...\nnot looking so hot, man. | ты, эм...\nневажно выглядишь, чувак.
+ E: Hey, Yagami. You're never gonna last\nif you keep taking cases like this.
+ O: слушай, ягами. ты никогда не выживешь,\nесли будешь продолжать браться за такие дела.
+ N: слушай, ягами. ты долго не протянешь,\nесли будешь браться за такие дела.
+ W: «you're never gonna last» → не «ты никогда не выживешь»
+ +1 Criminal suits are a constant test of your conviction.\nYour sense of justice. | уголовные дела — это постоянное испытание твоей стойкости.\nтвоего чувства справедливости.
+17 r1064#4 [калька; калька]
+ -1 Criminal suits are a constant test\nof your conviction. Your sense of justice. | уголовные дела — это постоянное испытание\nтвоей стойкости. твоего чувства справедливости.
+ E: They don't even pay that well.
+ O: они даже не так хорошо оплачиваются.
+ N: да и платят за них не так уж хорошо.
+ W: «they don't even pay that well» → не «они даже не так хорошо оплачиваются»
+ +1 Look, just chill out, okay? | слушай, просто расслабься, ладно?
+18 r1064#6 [калька; калька]
+ -1 Criminal suits are a constant test of your conviction.\nYour sense of justice. | уголовные дела — это постоянное испытание твоей стойкости.\nтвоего чувства справедливости.
+ E: They don't even pay that well.
+ O: они даже не так хорошо оплачиваются.
+ N: да и платят за них не так уж хорошо.
+ W: «they don't even pay that well» → не «они даже не так хорошо оплачиваются»
+ +1 Take it from me. | послушай меня.
+19 r1071#4 [калька; калька]
+ -1 If he's really not guilty,\nhe won't have to. I'll win. | если он действительно невиновен,\nему не придётся страдать. я выиграю.
+ E: But to be perfectly honest,\nthis is my first criminal case.
+ O: но если быть абсолютно честным,\nэто моё первое уголовное дело.
+ N: но, честно говоря,\nэто моё первое уголовное дело.
+ W: «to be perfectly honest» → не «если быть абсолютно честным»
+ +1 What? | что?
+20 r1075#4 [калька; калька]
+ -1 Is that so? | вот как?
+ E: Apparently a "smart" lawyer would never even consider\nan innocent plea in this case.
+ O: по-видимому, "умный" адвокат даже не стал бы рассматривать\nневиновность в этом деле.
+ N: по-видимому, "умный" адвокат в этом деле\nдаже не подумал бы заявлять о невиновности.
+ W: «рассматривать невиновность» — неграмотно
+ +1 Guess it's a good thing that I'm not so smart, then...\nBecause I honestly believe I can win. | наверное, хорошо, что я не такой умный...\nпотому что я искренне верю, что могу выиграть.
+21 r1075#6 [калька; калька]
+ -1 O-Oh, really? | п-правда?
+ E: For this case... I've been told a "smart" lawyer\nwouldn't even think of pleading innocent.
+ O: в этом деле... мне сказали, что "умный" адвокат\nдаже не подумал бы о невиновности.
+ N: в этом деле... мне сказали, что "умный" адвокат\nдаже не подумал бы заявлять о невиновности.
+ W: «не подумал бы о невиновности» — неточно
+ +1 Guess it's a good thing that I'm not so smart, then...\nbecause I honestly believe I can win. | наверное, хорошо, что я не такой умный...\nпотому что я искренне верю, что могу выиграть.

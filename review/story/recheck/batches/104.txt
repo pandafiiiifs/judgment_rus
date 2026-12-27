@@ -1,0 +1,127 @@
+## speech_list_judge_main_c08
+1 r254#6 [калька; калька]
+ -1 You just plug them in an outlet. They're pretty unobtrusive.\nAnd the signal range is 100 meters. Pretty powerful waves. | вы просто подключаете их к розетке. они довольно незаметны.\nи радиус действия сигнала 100 метров. довольно мощные волны.
+ E: It'll even go through metal plates or other obstacles.\nPerfect for listening from a rooftop, just for example.
+ O: они даже пройдут через металлические пластины или другие препятствия.\nидеально подходит для прослушивания с крыши, например.
+ N: сигнал проходит даже сквозь металл и другие преграды.\nидеально для прослушки, например, с крыши.
+ W: то же
+ +1 Very nice. That's just what we need. | очень хорошо. это именно то, что\nнам нужно.
+2 r256#4 [калька; калька]
+ -1 That's perfect.\nI think this is gonna work. | это идеально.\nдумаю, это сработает.
+ E: You can turn them off remotely, too, so you don't\nhave to listen constantly if you don't want to.
+ O: вы также можете отключить их удаленно, так что вам не\nпридется постоянно слушать, если вы не хотите.
+ N: их можно отключать удалённо, чтобы не\nслушать постоянно, если не хочется.
+ W: «вы также можете... если вы не хотите» — дословно
+ +1 I have to say, even a great detective like you\nwould have trouble finding these, Yagami-shi! | должен сказать, даже такому великому детективу, как вы,\nбыло бы трудно их найти, ягами-ши!
+3 r256#6 [калька; калька]
+ -1 Very nice. That's just what we need. | очень хорошо. это именно то, что\nнам нужно.
+ E: You can turn them off remotely, too.\nBetter to deactivate them when you're not listening.
+ O: вы также можете отключить их удаленно.\nлучше деактивировать их, когда вы не слушаете.
+ N: их можно отключать и удалённо.\nлучше выключайте их, когда не слушаете.
+ W: «деактивировать» — калька
+ +1 You're a great detective and all, Yagami-shi,\nbut even you'd have trouble tracing these! Hehe! | вы, конечно, отличный детектив, ягами-ши,\nно даже вы бы их не отследили! хе-хе!
+4 r257#4 [единообразие; единообразие]
+ -1 You can turn them off remotely, too, so you don't\nhave to listen constantly if you don't want to. | их можно отключать удалённо, чтобы не\nслушать постоянно, если не хочется.
+ E: I have to say, even a great detective like you\nwould have trouble finding these, Yagami-shi!
+ O: должен сказать, даже такому великому детективу, как вы,\nбыло бы трудно найти их, ягами-сан!
+ N: должен сказать, даже такому великому детективу, как вы,\nбыло бы трудно их найти, ягами-ши!
+ W: цукумо говорит «ягами-ши»
+ +1 I'm not sure that's entirely true...\nBut thanks anyway. You're a lifesaver, Tsukumo. | ну, это вряд ли...\nно всё равно спасибо. ты меня выручил, цукумо.
+5 r257#6 [единообразие; единообразие]
+ -1 You can turn them off remotely, too.\nBetter to deactivate them when you're not listening. | их можно отключать и удалённо.\nлучше выключайте их, когда не слушаете.
+ E: You're a great detective and all, Yagami-shi,\nbut even you'd have trouble tracing these! Hehe!
+ O: вы отличный детектив и все такое, ягами-сан,\nно даже вам было бы трудно отследить их! хе-хе!
+ N: вы, конечно, отличный детектив, ягами-ши,\nно даже вы бы их не отследили! хе-хе!
+ W: то же; «и все такое» — калька
+ +1 I'm not sure that's entirely true... but thank you.\nYou're a lifesaver. | ну, это вряд ли... но спасибо.\nты меня выручил.
+6 r258#4 [калька; калька]
+ -1 I have to say, even a great detective like you\nwould have trouble finding these, Yagami-shi! | должен сказать, даже такому великому детективу, как вы,\nбыло бы трудно их найти, ягами-ши!
+ E: I'm not sure that's entirely true...\nBut thanks anyway. You're a lifesaver, Tsukumo.
+ O: не уверен, что это полностью верно...\nно все равно спасибо. ты меня спас, цукумо.
+ N: ну, это вряд ли...\nно всё равно спасибо. ты меня выручил, цукумо.
+ W: «I'm not sure that's entirely true» → не «не уверен, что это полностью верно»
+ +1 Hehe, you're very welcome! | хе-хе, всегда пожалуйста!
+7 r258#6 [калька; калька]
+ -1 You're a great detective and all, Yagami-shi,\nbut even you'd have trouble tracing these! Hehe! | вы, конечно, отличный детектив, ягами-ши,\nно даже вы бы их не отследили! хе-хе!
+ E: I'm not sure that's entirely true... but thank you.\nYou're a lifesaver.
+ O: не уверен, что это полностью верно... но спасибо.\nты меня спас.
+ N: ну, это вряд ли... но спасибо.\nты меня выручил.
+ W: то же
+ +1 Hehe, you're very welcome! | хе-хе, всегда пожалуйста!
+8 r267#4 [калька; калька]
+ -1 Kaito-san told you, huh? | кайто-сан тебе сказал, да?
+ E: Yup. Now explain what\nyou told me, Sugiura-kun.
+ O: ага. теперь объясни, что\nты мне рассказал, сугиура-кун.
+ N: ага. а теперь повтори ему,\nчто рассказал мне, сугиура-кун.
+ W: «explain what you told me» — рассказ для ягами
+ +1 Well, uh... it's impossible. No way I can sneak in.\nThey've literally got guys on watch, man. | ну, э-э... это невозможно. я никак не проберусь внутрь.\nтам же реально охрана стоит, чувак.
+9 r268#4 [калька; калька]
+ -1 Yup. Now explain what\nyou told me, Sugiura-kun. | ага. а теперь повтори ему,\nчто рассказал мне, сугиура-кун.
+ E: Well, uh... it's impossible. No way I can sneak in.\nThey've literally got guys on watch, man.
+ O: ну, э-э... это невозможно. я никак не могу пробраться внутрь.\nтам буквально люди на страже, чувак.
+ N: ну, э-э... это невозможно. я никак не проберусь внутрь.\nтам же реально охрана стоит, чувак.
+ W: «literally got guys on watch» → не «там буквально люди на страже»
+ +1 The cameras'd see me going\nin and out, too. | камеры тоже увидят, как я вхожу\nи выхожу.
+10 r268#6 [калька; калька]
+ -1 Yup. Now, Sugiura-kun,\ntell him what you told me. | ага. теперь, сугиура-кун,\nрасскажи ему, что ты мне рассказал.
+ E: Well, uh... it's impossible. No way I can sneak in.\nThey've literally got guys on watch, y'know.
+ O: ну, э-э... это невозможно. я никак не могу пробраться.\nтам буквально люди на страже, понимаешь.
+ N: ну, э-э... это невозможно. я никак не проберусь.\nтам же реально охрана стоит, понимаешь.
+ W: то же
+ +1 And the cameras'd see me\ngoing in and out. | и камеры увидят, как я\nвхожу и выхожу.
+11 r270#4 [грамматика; ты/вы, род, склонение]
+ -1 The cameras'd see me going\nin and out, too. | камеры тоже увидят, как я вхожу\nи выхожу.
+ E: And think about what'd happen if I got caught.\nThey'd beat me to death.
+ O: и подумайте, что произойдет, если меня поймают.\nменя забьют до смерти.
+ N: и подумай, что будет, если меня поймают.\nменя забьют до смерти.
+ W: сугиура говорит ягами «ты»
+ +1 Guess we're screwed. | похоже, нам крышка.
+12 r270#6 [калька; калька]
+ -1 And the cameras'd see me\ngoing in and out. | и камеры увидят, как я\nвхожу и выхожу.
+ E: And you know how dead I'd be\nif they caught me? Super dead, man.
+ O: и знаешь, как я буду мертв,\nесли они меня поймают? очень мертв, чувак.
+ N: и знаешь, что со мной будет, если меня поймают?\nмне конец, чувак. полный конец.
+ W: «how dead I'd be... super dead» → не «как я буду мертв... очень мертв»
+ +1 Well, it is what it is. | ну, что есть, то есть.
+13 r274#6 [калька; калька]
+ -1 What are we gonna do, Kaito-san? | что нам делать, кайто-сан?
+ E: All right, all right, chill.\nI thought about it, and I've got a new plan.
+ O: ладно, ладно, успокойся.\nя подумал об этом, и у меня есть новый план.
+ N: ладно, ладно, успокойся.\nя тут подумал, и у меня есть новый план.
+ W: «I thought about it» → не «я подумал об этом»
+ +1 If he doesn't wanna sneak in...\nwe'll just find you a costume. | если он не хочет пробираться внутрь...\nмы просто найдем тебе костюм.
+14 r284#4 [калька; калька]
+ -1 Y'know, his height and build are awful close... | знаешь, его рост и телосложение очень\nпохожи...
+ E: You better not be thinking\nwhat I think you're thinking.
+ O: лучше бы тебе не думать то,\nчто я думаю, ты думаешь.
+ N: надеюсь, ты не о том,\nо чём я подумал.
+ W: «лучше бы тебе не думать то, что я думаю, ты думаешь» — неграмотно
+ +1 If Tashiro-kun was wearin' a facemask...\nNobody'd know he was actually a different person. | если бы тасиро-кун был в маске...\nникто бы не понял, что это кто-то другой.
+15 r285#4 [калька; калька]
+ -1 You better not be thinking\nwhat I think you're thinking. | надеюсь, ты не о том,\nо чём я подумал.
+ E: If Tashiro-kun was wearin' a facemask...\nNobody'd know he was actually a different person.
+ O: если бы тасиро-кун был в маске...\nникто бы не узнал, что он на самом деле другой человек.
+ N: если бы тасиро-кун был в маске...\nникто бы не понял, что это кто-то другой.
+ W: «he was actually a different person» → не «что он на самом деле другой человек»
+ +1 They wouldn't have a clue. | они бы и понятия не имели.
+16 r285#6 [калька; калька]
+ -1 Who cares what he's built like...?\nWait a sec... | какая разница, какое у него телосложение...?\nподожди-ка...
+ E: If "Tashiro-kun" wore a facemask,\nnobody'd know he was actually a different person. See?
+ O: если бы "тасиро-кун" был в маске,\nникто бы не узнал, что он на самом деле другой человек. понимаешь?
+ N: если бы "тасиро-кун" был в маске,\nникто бы не понял, что это кто-то другой. понимаешь?
+ W: то же; строка была слишком длинной
+ +1 They wouldn't have a clue. | они бы и понятия не имели.
+17 r294#4 [калька; калька]
+ -1 I've gotta say, Kaito-san.\nYou really thought this through. | должен сказать, кайто-сан.\nты всё продумал.
+ E: Y'know before today, I always thought I was\ngonna end up back in the family somehow.
+ O: знаешь, до сегодняшнего дня я всегда думал, что \nв конечном итоге вернусь в семью.
+ N: знаешь, до сегодняшнего дня я всё думал,\nчто рано или поздно вернусь в семью.
+ W: «end up» → не «в конечном итоге»
+ +1 What's that? | что такое?
+18 r294#6 [калька; калька]
+ -1 But I'll give you this...\nIt's crazy enough to work, Kaito-san. | но должен признать...\nэто настолько безумно, что может сработать, кайто-сан.
+ E: Y'know before today... I always thought I'd end up\nback in the family. Some way or another.
+ O: знаешь, до сегодняшнего дня... я всегда думал, что в конечном итоге \nвернусь в семью. так или иначе.
+ N: знаешь, до сегодняшнего дня... я всё думал, что рано или поздно\nвернусь в семью. так или иначе.
+ W: то же
+ +1 Hm? Where's this coming from? | хм? к чему это ты?

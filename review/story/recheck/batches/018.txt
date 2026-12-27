@@ -1,0 +1,141 @@
+## speech_list_judge_main_c01
+1 r1335#6 [калька; калька]
+ -1 More like what? | например, какой?
+ E: Like what Hamura and Kume did after\nleaving Amour. Eyewitness testimony.
+ O: вроде того, что хамура и куме сделали после того, как\nпокинули amour. свидетельские показания.
+ N: например, что делали хамура и куме после того,\nкак покинули amour. свидетельские показания.
+ W: «like what... did» → не «вроде того, что... сделали»
+ +1 We don't have time to scour\nthe city for leads, though. | но у нас нет времени прочёсывать\nвесь город в поисках зацепок.
+2 r1342#6 [калька; калька]
+ -1 Anything? | всё?
+ E: Guy's an informant. He's lifting the lid on police investigations\nleft and right. Maybe he's got the info you need.
+ O: парень — информатор. он приоткрывает завесу над полицейскими расследованиями\nналево и направо. может, у него есть информация, которая тебе нужна.
+ N: парень — информатор. он направо и налево сливает данные\nполицейских расследований. может, у него есть то, что тебе нужно.
+ W: «lifting the lid ... left and right» → не «приоткрывает завесу налево и направо»
+ +1 I see... A dirty cop, huh? | понятно... продажный коп, да?
+3 r1343#4 [калька; калька]
+ -1 Anything. Guy's an informant. You want the dirt\nonly cops have access to, he's the guy you hit up. | всё. парень — информатор. если тебе нужна грязь, к\nкоторой имеют доступ только копы, то он тот, кто тебе нужен.
+ E: So you're saying he's a dirty cop?
+ O: так ты говоришь, что он грязный \n коп?
+ N: так ты говоришь, он продажный\nкоп?
+ W: «dirty cop» → не «грязный коп»
+ +1 <color=ｍonologue>(That's an ex-yakuza for you.\nUnderground police info sounds useful.)</color> | <color=ｍonologue>(вот что значит бывший якудза.\nсведения из полиции — это пригодится.)</color>
+4 r1343#6 [калька; калька]
+ -1 Guy's an informant. He's lifting the lid on police investigations\nleft and right. Maybe he's got the info you need. | парень — информатор. он направо и налево сливает данные\nполицейских расследований. может, у него есть то, что тебе нужно.
+ E: I see... A dirty cop, huh?
+ O: понятно... грязный коп, да?
+ N: понятно... продажный коп, да?
+ W: то же, вариант #6
+ +1 <color=ｍonologue>(That's an ex-yakuza for you.\nUnderground police info sounds useful.)</color> | <color=ｍonologue>(вот что значит бывший якудза.\nсведения из полиции — это пригодится.)</color>
+5 r1344#4 [калька; калька]
+ -1 So you're saying he's a dirty cop? | так ты говоришь, он продажный\nкоп?
+ E: <color=ｍonologue>(That's an ex-yakuza for you.\nUnderground police info sounds useful.)</color>
+ O: <color=ｍonologue>(это тебе бывший якудза.\nподпольная полицейская информация звучит полезно.)</color>
+ N: <color=ｍonologue>(вот что значит бывший якудза.\nсведения из полиции — это пригодится.)</color>
+ W: «that's an ex-yakuza for you» → не «это тебе бывший якудза»; «звучит полезно» — калька
+ +1 Name's Ayabe.\nHe's a regular over at Tender. | зовут аябе.\nон завсегдатай в tender.
+6 r1344#6 [калька; калька]
+ -1 I see... A dirty cop, huh? | понятно... продажный коп, да?
+ E: <color=ｍonologue>(That's an ex-yakuza for you.\nUnderground police info sounds useful.)</color>
+ O: <color=ｍonologue>(это тебе бывший якудза.\nподпольная полицейская информация звучит полезно.)</color>
+ N: <color=ｍonologue>(вот что значит бывший якудза.\nсведения из полиции — это пригодится.)</color>
+ W: «that's an ex-yakuza for you» → не «это тебе бывший якудза»; «звучит полезно» — калька
+ +1 Name's Ayabe.\nHe's a regular over at Tender. | зовут аябе.\nон завсегдатай в tender.
+7 r1347#4 [калька; калька]
+ -1 Really. | правда.
+ E: Yeah, surprised you've never run into him there.\nIt's where everyone goes to meet him.
+ O: да, удивлён, что ты никогда с ним там не сталкивался.\nэто место, где все с ним встречаются.
+ N: да, удивлён, что ты ни разу с ним там не пересекался.\nвсе с ним там и встречаются.
+ W: «it's where everyone goes to meet him» → не «это место, где все с ним встречаются»
+ +1 Try asking your pal Masuda. | попробуй спросить своего приятеля масуду.
+8 r1353#6 [калька; калька]
+ -1 Sure do. He hasn't been by\nin a few days, though. You need Ayabe-san? | конечно, знаю. но он не заходил\nуже несколько дней. тебе нужен аябе-сан?
+ E: Ah, damn. Guess I've just got\nbad timing...
+ O: ах, чёрт. похоже, у меня просто\nотвратительное чутьё на время...
+ N: ах, чёрт. похоже, не повезло\nсо временем...
+ W: «bad timing» → не «отвратительное чутьё на время»
+ +1 <color=ｍonologue>(I'll have to come back later.\nSure hope this guy is worth the trouble...)</color> | <color=ｍonologue>(мне придётся вернуться позже.\nнадеюсь, этот парень стоит того...)</color>
+9 r1356#4 [калька; калька]
+ -1 It's okay. I'll let him know\nyou were looking for him. | всё в порядке. я сообщу ему, что\nты его искал.
+ E: Why don't you have a drink or two\nin the meantime? First one's on me.
+ O: почему бы тебе пока не выпить пару бокалов?\nпервый за мой счёт.
+ N: может, выпьешь пока пару бокалов?\nпервый за мой счёт.
+ W: «why don't you» → не «почему бы тебе не»
+ +1 What's all this? | что всё это значит?
+10 r1356#6 [калька; калька]
+ -1 It's okay. I'll let him know\nyou were looking for him. | всё в порядке. я сообщу ему, что\nты его искал.
+ E: In the meantime, why don't you sit and have a drink?\nJust one, even. It's on me.
+ O: а пока, почему бы тебе не присесть и не выпить?\nхотя бы один. за мой счёт.
+ N: а пока, может, присядешь и выпьешь?\nхотя бы один. за мой счёт.
+ W: то же, вариант #6
+ +1 Hm? Why? | хм? почему?
+11 r1363#4 [калька; калька]
+ -1 And he wanted me to do... what? | и он хотел, чтобы я... что\nсделал?
+ E: Not sure.\nDoesn't matter now anyway.
+ O: не знаю.\nв любом случае, теперь это не имеет значения.
+ N: не знаю.\nда и неважно уже.
+ W: «doesn't matter now anyway» → не «в любом случае, теперь это не имеет значения»
+ +1 Why, did he go all vigilante on him? | что, он решил устроить самосуд?
+12 r1363#6 [калька; калька]
+ -1 Yikes. What could I even do about that? | ого. и что я вообще мог\nс этим поделать?
+ E: Not sure.\nDoesn't matter now anyway.
+ O: не знаю.\nв любом случае, теперь это не имеет значения.
+ N: не знаю.\nда и неважно уже.
+ W: «doesn't matter now anyway» → не «в любом случае, теперь это не имеет значения»
+ +1 Did they hit the guy back?\nThat wouldn't turn out well. | они дали тому парню сдачи?\nничем хорошим это бы не кончилось.
+13 r1376#4 [калька; калька]
+ -1 <color=ｍonologue>(If the yakuza who punched the host by the sauna\nwas Hamura...)</color> | <color=ｍonologue>(если якудза, ударивший хоста у сауны, —\nэто хамура...)</color>
+ E: <color=ｍonologue>(Then that might help establish his alibi\nthat he went into Sauna Goten afterwards.)</color>
+ O: <color=ｍonologue>(тогда это может помочь установить его алиби, что\nон после этого отправился в сауну "готэн".)</color>
+ N: <color=ｍonologue>(тогда это поможет подтвердить его алиби:\nчто потом он пошёл в сауну "готэн".)</color>
+ W: «establish his alibi that» → не «установить его алиби, что»
+ +1 <color=ｍonologue>(I should ask the host.)</color> | <color=ｍonologue>(надо расспросить хоста.)</color>
+14 r1376#6 [калька; калька]
+ -1 <color=ｍonologue>(If the yakuza who punched the host by the sauna\nwas Hamura...)</color> | <color=ｍonologue>(если якудза, ударивший хоста у сауны, —\nэто хамура...)</color>
+ E: <color=ｍonologue>(Then that might help establish his alibi\nthat he went into Sauna Goten afterwards.)</color>
+ O: <color=ｍonologue>(тогда это может помочь установить его алиби, что\nон после этого отправился в сауну "готэн".)</color>
+ N: <color=ｍonologue>(тогда это поможет подтвердить его алиби:\nчто потом он пошёл в сауну "готэн".)</color>
+ W: «establish his alibi that» → не «установить его алиби, что»
+ +1 <color=ｍonologue>(I should ask the host.)</color> | <color=ｍonologue>(надо расспросить хоста.)</color>
+15 r1385#4 [калька; калька]
+ -1 Depends. Whaddya need? | смотря для чего. что тебе нужно?
+ E: I'm looking for someone who works here.\nThink I could talk to Seiya for a sec?
+ O: я ищу кое-кого, кто здесь работает.\nдумаю, я могу поговорить с сейей?
+ N: я ищу кое-кого, кто здесь работает.\nможно мне поговорить с сейей?
+ W: «think I could» → не «думаю, я могу»
+ +1 Seiya-san, huh? | сейя-сан, да?
+16 r1385#6 [калька; калька]
+ -1 Huh? Whaddya need? | а? что тебе нужно?
+ E: I'm looking for a host by the name of Seiya.\nCan you go get him for me?
+ O: я ищу хоста по имени сейя.\nможешь позвать его для меня?
+ N: я ищу хоста по имени сейя.\nможешь его позвать?
+ W: «for me» → лишнее «для меня»
+ +1 Seiya-san? | сейя-сан?
+17 r1391#4 [смысл; смысл]
+ -1 Damn, he could be practically\nanywhere, then. | чёрт, он может быть\nгде угодно.
+ E: Third day in a row, too.\nHe's got her wrapped around his finger!
+ O: уже третий день подряд.\nон полностью в её власти!
+ N: уже третий день подряд.\nона у него на крючке!
+ W: «he's got her wrapped around his finger» — это она в его власти, а не наоборот
+ +1 Yeah that's great.\nAny idea when he'll be back? | да, это здорово.\nесть идеи, когда он вернётся?
+18 r1392#6 [калька; калька]
+ -1 Third day in a row, too.\nSeiya's really on a roll this time! | уже третий день подряд.\nсейя в этот раз не промах!
+ E: I'm sure.\nAny idea when he'll be back?
+ O: конечно.\nесть идеи, когда он вернётся?
+ N: не сомневаюсь.\nесть идеи, когда он вернётся?
+ W: ироничное «I'm sure» → не «конечно»
+ +1 Well, hard to say... I doubt he went far,\nbut that's all I've got. | ну, сложно сказать... сомневаюсь, что он ушёл далеко,\nно это всё, что я знаю.
+19 r1394#4 [калька; калька]
+ -1 No clue.\nI doubt he went far, but that's all I've got. | понятия не имею.\nсомневаюсь, что он ушёл далеко, но это всё, что я знаю.
+ E: All right, cool.\nThanks anyway.
+ O: ладно, понял.\nв любом случае спасибо.
+ N: ладно, понял.\nвсё равно спасибо.
+ W: «thanks anyway» → не «в любом случае спасибо»
+ +1 (First the owner of Amour, now this guy.\nWhy can't people just stay at their clubs?) | (сначала владелец amour, теперь этот парень.\nпочему люди не могут просто сидеть в своих клубах?)
+20 r1396#4 [калька; калька]
+ -1 (First the owner of Amour, now this guy.\nWhy can't people just stay at their clubs?) | (сначала владелец amour, теперь этот парень.\nпочему люди не могут просто сидеть в своих клубах?)
+ E: (Wait, maybe I can find him the same way as before.\nIt's worth a shot.)
+ O: (подождите, может быть, я смогу найти \n его так же, как и раньше. стоит попробовать.)
+ N: (стоп, может, найду его\nтем же способом, что и раньше. стоит попробовать.)
+ W: «wait» в мыслях → не «подождите»
+ +1 Seiya works over at Club Stardust. | сэйя работает в клубе "стардаст".

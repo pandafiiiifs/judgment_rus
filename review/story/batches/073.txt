@@ -1,0 +1,322 @@
+## speech_list_judge_main_c07
+1 r235
+ E: An hour before that,\nhe was seen drinking at a cabaret.
+ R: за час до этого\nего видели пьющим в кабаре.
+2 r236#4
+ E: This one.\nPlace called the Queen Rouge.
+ R: в этом.\nзаведение называется "королева руж".
+3 r236#6
+ E: There. This club's the one.\nPlace called the Queen Rouge.
+ R: вот. этот клуб.\nзаведение называется "королева руж".
+4 r237
+ E4: They charge an arm and a leg,\nbut hell if they don't make bank off it.
+ E6: They charge an arm and a leg,\nbut they sure make bank off it.
+ R: они дерут три шкуры,\nно, чёрт возьми, гребут деньги лопатой.
+5 r238#4
+ E: Was Hashiki drinking alone\nwhile he was there?
+ R: хашики пил один,\nпока был там?
+6 r238#6
+ E: And Hashiki? He was drinking alone\nat the Queen Rouge?
+ R: а хашики? он пил один\nв "королеве руж"?
+7 r239
+ E: Naw, looks like one of his colleagues\nwas with him.
+ R: не-а, похоже, один из его коллег\nбыл с ним.
+8 r240#4
+ E: Wait...\nIt was that guy, Shono!
+ R: подожди...\nэто был тот парень, шоно!
+9 r240#6
+ E: Huh? Wait, it was that guy Shono!
+ R: а? подожди, это был тот парень, \n шоно!
+10 r241#4
+ E: So the two of them came all the way\nfrom the Center just to grab a few drinks.
+ R: так что эти двое приехали аж\nиз центра, чтобы просто выпить.
+11 r241#6
+ E: So Hashiki came all the way from the Center\njust to grab a few drinks.
+ R: так что хашики приехал аж из центра,\nчтобы просто выпить.
+12 r242
+ E: The question is, why?
+ R: вопрос в том, зачем?
+13 r243
+ E: Beats me.
+ R: без понятия.
+14 r244
+ E: <color=ｍonologue>(Shono's the lead researcher on AD-9.\nHe seems to report to Kido.)</color>
+ R: <color=ｍonologue>(шоно — ведущий исследователь ad-9.\nпохоже, он подчиняется кидо.)</color>
+15 r245#4
+ E: After they left the club,\nShono grabbed a cab by himself.
+ R: после того, как они вышли из клуба,\nшоно поймал такси один.
+16 r245#6
+ E: After they left the club, Shono parted ways\nwith Hashiki and grabbed a taxi by himself.
+ R: после того, как они вышли из клуба, шоно расстался\nс хашики и поймал такси один.
+17 r246#4
+ E: He claims he went back to the Center\nand had a chat with Kido.
+ R: он утверждает, что вернулся в центр\nи поговорил с кидо.
+18 r246#6
+ E: Apparently went back to the Center\nand had a chat with Kido.
+ R: видимо, вернулся в центр\nи поговорил с кидо.
+19 r247
+ E: The taxi company's records back that up.
+ R: записи таксомоторной компании это подтверждают.
+20 r248#4
+ E: Meaning Shono has an alibi.\nKido, too.
+ R: значит, у шоно есть алиби.\nу кидо тоже.
+21 r248#6
+ E: Meaning Shono has a solid alibi.\nAnd Kido's covered, too.
+ R: значит, у шоно железное алиби.\nи кидо прикрыт.
+22 r249#4
+ E: Yup. As for Hashiki, he had an argument\nwith a man in a black raincoat...
+ R: ага. что касается хашики, он поспорил\nс мужчиной в чёрном плаще...
+23 r249#6
+ E: Yup. As for Hashiki, he had an argument\noutside the taxi with a man in a black raincoat...
+ R: ага. что касается хашики, он поспорил\nу такси с мужчиной в чёрном плаще...
+24 r250#4
+ E: Then they found him on the ground,\nshit beat outta him.
+ R: потом его нашли на земле,\nизбитого до полусмерти.
+25 r250#6
+ E: Then they found him out cold and bleeding\nin an alleyway.
+ R: потом его нашли без сознания и в крови\nв переулке.
+26 r251
+ E: Three weeks later, he was dead.
+ R: три недели спустя он умер.
+27 r252
+ E: That's horrible.
+ R: это ужасно.
+28 r253
+ E4: Cause of death was a cerebral contusion\ndue to blunt trauma.
+ E6: Cause of death was cerebral contusion\ndue to blunt trauma.
+ R: причина смерти — ушиб головного мозга\nвследствие тупой травмы.
+29 r254
+ E4: The culprit hit him fourteen, maybe fifteen times.\n No fingerprints, so he must've been wearing gloves.
+ E6: The culprit hit him fourteen, maybe fifteen times.\nNo fingerprints, so he must've been wearing gloves.
+ R: преступник ударил его четырнадцать, может, пятнадцать раз.\nотпечатков пальцев нет, значит, он был в перчатках.
+30 r255#4
+ E: All right. I think we\nunderstand how it all went down.
+ R: хорошо. думаю, мы\nпонимаем, как всё произошло.
+31 r255#6
+ E: I think we understand how it all\nwent down, now.
+ R: думаю, теперь мы понимаем, как всё\nпроизошло.
+32 r256#4
+ E: So what's our next move?
+ R: так какой наш следующий шаг?
+33 r256#6
+ E: So? What's our next move?
+ R: итак? какой наш следующий шаг?
+34 r257
+ E: I wanna take a little field trip.\nSee for ourselves where they found Hashiki.
+ R: я хочу немного прогуляться.\nсамому посмотреть, где нашли хашики.
+35 r258#4
+ E: The Queen Rouge is right near there, too.
+ R: "королева руж" тоже где-то рядом.
+36 r258#6
+ E: The Queen Rouge is\nright near there, too.
+ R: "королева руж" тоже\nгде-то рядом.
+37 r259
+ E: Kaito-san.\nMind playing the part of Hashiki?
+ R: кайто-сан.\nне против сыграть роль хашики?
+38 r260#4
+ E: Guess not.\nHe was 'round here, yeah?
+ R: наверное, нет.\nон был где-то здесь, да?
+39 r260#6
+ E: Sure.\nHe was 'round here, yeah?
+ R: конечно.\nон был где-то здесь, да?
+40 r261
+ E: How's this?
+ R: как так?
+41 r262#4
+ E: Wow, you look so... lifeless.\nYou could get a job doing this.
+ R: вау, ты выглядишь таким... безжизненным.\nмог бы на этом деньги зарабатывать.
+42 r262#6
+ E: Very nice.\nI think you've found your calling.
+ R: отлично.\nдумаю, ты нашёл своё призвание.
+43 r263
+ E: Oh shut up.
+ R: заткнись.
+44 r264#4
+ E: Okay, so. Six months ago,\njust past 11 PM.
+ R: итак. шесть месяцев назад,\nчуть позже 11 вечера.
+45 r264#6
+ E: Okay, so.\nSix months ago, just past 11 PM.
+ R: итак.\nшесть месяцев назад, чуть позже 11 вечера.
+46 r265#4
+ E: Hashiki and Shono finish drinking. Shono gets in a cab,\nHashiki stays and argues with a man in a raincoat.
+ R: хашики и шоно заканчивают пить. шоно садится в такси,\nхашики остаётся и спорит с мужчиной в плаще.
+47 r265#6
+ E: When they finish drinking, Shono gets in a taxi,\nHashiki stays and argues with a man in a raincoat.
+ R: когда они заканчивают пить, шоно садится в такси,\nхашики остаётся и спорит с мужчиной в плаще.
+48 r266
+ E: After which he was found here,\nbeaten half to death.
+ R: после чего его нашли здесь,\nизбитого до полусмерти.
+49 r267#4
+ E: But Shono got in the cab on Showa Street.
+ R: но шоно сел в такси на \n улице шова.
+50 r267#6
+ E: But Shono got in the taxi\non Showa Street.
+ R: но шоно сел в такси\nна улице шова.
+51 r268#4
+ E: Meaning Hashiki and his friend went somewhere\nelse just so they could have their little scuffle.
+ R: значит, хашики и его друг пошли куда-то\nещё, чтобы устроить свою маленькую стычку.
+52 r268#6
+ E: Meaning Hashiki and his friend\ntook their beef all the way here.
+ R: значит, хашики и его друг\nпритащили свои разборки сюда.
+53 r269
+ E: It's definitely quieter here.
+ R: здесь определённо тише.
+54 r270#4
+ E: Maybe this is always where\nthe murderer planned to kill Hashiki.
+ R: может, убийца всегда планировал\nубить хашики здесь.
+55 r270#6
+ E: Maybe this is where the murderer\nplanned to kill Hashiki all along.
+ R: может, убийца с самого начала\nпланировал убить хашики здесь.
+56 r271
+ E: And what makes you say that?
+ R: и с чего ты это взял?
+57 r272#4
+ E: I dunno, just a hunch.
+ R: не знаю, просто предчувствие.
+58 r272#6
+ E: I dunno. Detective's intuition.
+ R: не знаю. детективная интуиция.
+59 r273#4
+ E: Big mister detective...
+ R: господин великий детектив...
+60 r273#6
+ E: Oh, big mister detective!
+ R: о, господин великий детектив!
+61 r274#4 [кальк]
+ E: Anyway, think we got all we can.\nNothing's gonna be left from six months ago.
+ R: в любом случае, думаю, мы узнали всё, что могли.\nот шести месяцев назад ничего не осталось.
+62 r274#6
+ E: I think that's all we got, Tak. It's been six months.\nWe're not gonna find much left here.
+ R: думаю, это всё, так. прошло шесть месяцев.\nмы здесь ничего не найдем.
+63 r275#4
+ E: Yeah, you're right.
+ R: да, ты прав.
+64 r275#6
+ E: Yeah. Fair enough.
+ R: да. согласен.
+65 r276
+ E: The Queen Rouge...
+ R: "королева руж"...
+66 r277
+ E: So even stuffy, honest scientists\ncome to places like this.
+ R: так что даже чопорные, честные учёные\nприходят в такие места.
+67 r278#4
+ E: Hashiki wasn't exactly honest.\nOr a scientist.
+ R: хашики не был особо честным.\nили учёным.
+68 r278#6
+ E: Shono aside, Hashiki wasn't\nexactly honest.
+ R: если не считать шоно, хашики не был\nособо честным.
+69 r279#4
+ E: Guy was on Kajihira's payroll, remember?
+ R: этот парень был на зарплате у \n каджихиры, помнишь?
+70 r279#6
+ E: He was was Kajihira's spy,\nremember?
+ R: он был шпионом каджихиры,\nпомнишь?
+71 r280#4
+ E: Looks like they're not open yet.\nHope someone's in there.
+ R: похоже, они ещё не открылись.\nнадеюсь, там кто-нибудь есть.
+72 r280#6
+ E: ...Looks like they're not open yet.\nHope someone's in there.
+ R: ...похоже, они ещё не открылись.\nнадеюсь, там кто-нибудь есть.
+73 r281#4
+ E: Where you going, Tak?
+ R: куда ты идёшь, так?
+74 r281#6
+ E: Hey, where you goin'?
+ R: эй, куда ты идёшь?
+75 r282
+ E: C'mon, we gotta check out the Queen Rouge.\nSee what Shono and Hashiki were talking about, y'know.
+ R: пошли, мы должны проверить "королеву руж".\nузнать, о чём говорили шоно и хашики, понимаешь.
+76 r283#4
+ E: Hello? Is anyone here?
+ R: здравствуйте? здесь есть кто-нибудь?
+77 r283#6
+ E: 'Scuse me?\nIs anyone here?
+ R: простите?\nздесь есть кто-нибудь?
+78 r284#4
+ E: We're not open yet, sir.\nMay I ask who you are?
+ R: мы ещё не открылись, сэр.\nмогу я узнать, кто вы?
+79 r284#6
+ E: We're not open yet, sir.\nMay I ask who you are?
+ R: мы ещё не открылись, сэр.\nмогу я спросить, кто вы?
+80 r285#4
+ E: I must also point out that this club\nis members only.
+ R: я также должен отметить, что этот клуб\nтолько для членов.
+81 r285#6
+ E: I must also point out that this club\nis for members only.
+ R: я также должен отметить, что этот клуб\nтолько для членов клуба.
+82 r286#4
+ E: Oh, uh... you know a Hashiki?\nFrom the ADDC?
+ R: о, э... вы знаете хашики?\nиз addc?
+83 r286#6
+ E: Oh, uh... you know a Hashiki-san,\nfrom the ADDC?
+ R: о, э... вы знаете хашики-сана,\nиз addc?
+84 r287
+ E: He told us to stop by.
+ R: он сказал нам зайти.
+85 r288
+ E: Hashiki-san?
+ R: хашики-сан?
+86 r289#4
+ E: Sorry, I've never heard of him. All recommendations\nmust come from a current member.
+ R: извините, я никогда о нём не слышал. все рекомендации\nдолжны исходить от действующего члена клуба.
+87 r289#6
+ E: Afraid not, sir. All recommendations\nmust come from a current member.
+ R: боюсь, что нет, сэр. все рекомендации\nдолжны исходить от действующего члена клуба.
+88 r290
+ E: <color=ｍonologue>(I'm not gonna let this guy\nplay dumb with me.)</color>
+ R: <color=ｍonologue>(я не позволю этому парню\nприкидываться дурачком.)</color>
+89 r291
+ E: You know Hashiki-san's dead, right?
+ R: вы знаете, что хашики-сан мёртв, верно?
+90 r292#4
+ E: He got beaten to death six months ago.\nRight after leaving your club.
+ R: его забили до смерти шесть месяцев назад.\nсразу после ухода из вашего клуба.
+91 r292#6
+ E: He got beaten to death six months ago,\nright after leaving your club.
+ R: его забили до смерти шесть месяцев назад,\nсразу после ухода из вашего клуба.
+92 r293
+ E: ...Who are you?\nYou're clearly not cops.
+ R: ...кто вы?\nвы явно не копы.
+93 r294#4
+ E: We're private investigators,\nYagami Detective Agency.
+ R: мы частные детективы,\nдетективное агентство ягами.
+94 r294#6
+ E: We're private investigators in Kamurocho.\nFrom the Yagami Detective Agency.
+ R: мы частные детективы в камурочо.\nиз детективного агентства ягами.
+95 r295#4
+ E: We wanna know what happened that night.
+ R: мы хотим знать, что случилось той \n ночью.
+96 r295#6
+ E: We wanna know what happened\nthat night.
+ R: мы хотим знать, что произошло\nтой ночью.
+97 r296#4
+ E: You think I'm a goddamn elephant, man?\nI can't remember something from that long ago.
+ R: ты думаешь, я чёртов слон, чувак?\nя не могу вспомнить что-то из того, что было так давно.
+98 r296#6
+ E: The hell do you want, man?\nI can't remember shit from that far back.
+ R: какого чёрта тебе надо, чувак?\nя не могу вспомнить эту хрень так давно.
+99 r297#4
+ E: We don't need you to tell us.
+ R: нам не нужно, чтобы ты нам \n рассказывал.
+100 r297#6
+ E: Well, it's not your story\nwe need to hear.
+ R: ну, нам не твоя история\nнужна.
+101 r298#4
+ E: You have girls working here, yeah?
+ R: у тебя здесь работают девушки, да?
+102 r298#6
+ E: You have lots of girls\nworking tables here, right?
+ R: у тебя много девушек\nработают здесь, верно?
+103 r299
+ E: If possible, I'd like to talk to the girl\nwho sat with Hashiki-san.
+ R: если возможно, я хотел бы поговорить с девушкой,\nкоторая сидела с хашики-саном.
+104 r300#4
+ E: Get out of my face.\nI have no obligation to help you.
+ R: убирайтесь с глаз моих.\nя не обязан вам помогать.
+105 r300#6
+ E: Go whine at someone else.\nI got no reason to help you.
+ R: иди поной кому-нибудь другому.\nу меня нет причин вам помогать.
+106 r301#4
+ E: How 'bout this. I'll talk to you once you're a member.\nIf you can get a recommendation, that is.
+ R: как насчёт этого. я поговорю с вами, когда вы станете членом клуба.\nесли вы сможете получить рекомендацию, конечно.

@@ -1,0 +1,280 @@
+## speech_list_judge_main_c13
+1 r810#4
+ E: You would've looked the other way\nno matter how many people had to die.
+ R: вы бы смотрели в другую сторону,\nнезависимо от того, сколько людей должно было умереть.
+2 r810#6
+ E: You would've looked the other way.\nNo matter how many people had to die.
+ R: вы бы смотрели в другую сторону.\nнезависимо от того, сколько людей должно было умереть.
+3 r811#4
+ E: I do feel guilt, I can't deny that.\nThat's the only reason I'm still here.
+ R: я чувствую вину, не могу этого отрицать.\nэто единственная причина, по которой я все еще здесь.
+4 r811#6
+ E: I don't deny my guilt in this.\nThat's the only reason I've let you carry on.
+ R: я не отрицаю свою вину в этом.\nэто единственная причина, по которой я позволил вам продолжать.
+5 r812#4
+ E: Shono has killed people to cover this up.\nEmi Terasawa died for it.
+ R: сёно убивал людей, чтобы скрыть это.\nэми терасава умерла за это.
+6 r812#6
+ E: Shono was so desperate to hide his experiments,\nhe murdered Emi Terasawa.
+ R: сёно был так отчаянно настроен скрыть свои эксперименты,\nчто убил эми терасаву.
+7 r813
+ E: What about her?\nDid she deserve that!?
+ R: а как насчет нее?\nона заслужила это!?
+8 r814#4
+ E: Meanwhile Shinpei Okubo was\nfalsely convicted, and sentenced to death.
+ R: тем временем синпей окубо был\nложно осужден и приговорен к смертной казни.
+9 r814#6
+ E: Under a false conviction, Shinpei Okubo\nwas sent to death row.
+ R: по ложному обвинению синпей окубо\nбыл отправлен в камеру смертников.
+10 r815#4
+ E: He wakes up every day\nnot knowing if it's his last.
+ R: он просыпается каждый день,\nне зная, последний ли он.
+11 r815#6
+ E: For three years, he's been prepared to die\nfor a crime he didn't commit.
+ R: в течение трех лет он был готов умереть\nза преступление, которого не совершал.
+12 r816#4
+ E: What did he do to deserve that?
+ R: что он сделал, чтобы заслужить это?
+13 r816#6
+ E: What did he do to deserve that!?
+ R: что он сделал, чтобы заслужить это!?
+14 r817#4
+ E: Hattori wrote this, huh?
+ R: хаттори написал это, да?
+15 r817#6
+ E: Crazy stuff.\nYou said Hattori wrote this?
+ R: безумные вещи.\nты сказал, что хаттори написал это?
+16 r818#4
+ E: Yeah. Said he tried to get it out\njust in time for today's trial.
+ R: да. сказал, что пытался опубликовать это\nкак раз к сегодняшнему суду.
+17 r818#6
+ E: Yup. Said he tried to get it out\nin time for the trial.
+ R: ага. сказал, что пытался опубликовать это\nкак раз к суду.
+18 r819#4
+ E: Illegal Human Experiments Discovered in Kamurocho...\n"Dementia Drug AD-9 the Focus".
+ R: незаконные эксперименты над людьми обнаружены в камурочо...\n"препарат от деменции ад-9 в центре внимания".
+19 r819#6
+ E: "Illegal Human Experiments Discovered in Kamurocho"...\n"Dementia Drug AD-9 the Focus".
+ R: "незаконные эксперименты над людьми обнаружены в камурочо"...\n"препарат от деменции ад-9 в центре внимания".
+20 r820
+ E: These pictures...
+ R: эти фотографии...
+21 r821#4
+ E: I took 'em when we broke\ninto Shono's lab.
+ R: я сделал их, когда мы ворвались\nв лабораторию сёно.
+22 r821#6
+ E: Yep, all mine. Took 'em when we\nbroke into Shono's lab.
+ R: ага, все мои. сделал их, когда мы\nворвались в лабораторию сёно.
+23 r822#4
+ E: Heh. Nice work.
+ R: хех. отличная работа.
+24 r822#6
+ E: Heh, good shit.
+ R: хех, ништяк.
+25 r823#4
+ E: Yeesh. Don't think I'm ever gonna\nget used to seein' you in a suit.
+ R: уф. не думаю, что когда-нибудь\nпривыкну видеть тебя в костюме.
+26 r823#6
+ E: Back in the suit, huh...?\nI'll never get used to this.
+ R: снова в костюме, а?\nникак к этому не привыкну.
+27 r824#4
+ E: That's all you have to say to me?\nThis is kinda a big deal, remember?
+ R: и это всё, что ты мне скажешь?\nэто же очень важное событие, не забыл?
+28 r824#6
+ E: That's all you got?\nThis is kinda a big deal, remember?
+ R: это всё, что ты можешь сказать?\nэто же очень важное событие, не забыл?
+29 r825#4
+ E: Are they gonna set Okubo free\nif you win this trial?
+ R: они освободят окубо,\nесли ты выиграешь это дело?
+30 r825#6
+ E: So if you win this trial,\nOkubo walks free, huh?
+ R: так значит, если ты выиграешь суд,\nокубо выйдет на свободу, да?
+31 r826#4
+ E: It's not guaranteed... but if not today, I'll make it\nhappen eventually. Even if it costs me my life.
+ R: это не точно... но если не сегодня, то я добьюсь этого\nрано или поздно. даже ценой собственной жизни.
+32 r826#6
+ E: If not today, I'll still make it happen somehow.\nEven if it costs me my life.
+ R: если не сегодня, то я всё равно добьюсь этого.\nдаже ценой собственной жизни.
+33 r827#4
+ E: It's time.\nGive 'em hell in there.
+ R: пора.\nзадай им там жару.
+34 r827#6
+ E: It's time. Give 'em hell in there.
+ R: пора. задай им там жару.
+35 r828#4
+ E: I will.\nMatsugane-san deserves justice.
+ R: задам.\nмацуганэ-сан заслуживает справедливости.
+36 r828#6
+ E: I will. For Matsugane-san.
+ R: задам. ради мацуганэ-сана.
+37 r829#4
+ E: Good luck today, Yagami-san.\nI'll be taking notes.
+ R: удачи сегодня, ягами-сан.\nя буду всё записывать.
+38 r829#6
+ E: Good luck in there today, Yagami-san.\nI'll be taking notes.
+ R: удачи сегодня, ягами-сан.\nя буду конспектировать.
+39 r830#4
+ E: I dunno, this trial might not be\nthe most textbook case.
+ R: не знаю, этот суд вряд ли можно назвать\nобразцово-показательным.
+40 r830#6
+ E: I dunno. This trial might not be\nthe most textbook case.
+ R: не знаю. этот суд вряд ли можно назвать\nобразцово-показательным.
+41 r831#4
+ E: That's exactly why it'll be\nan educational experience.
+ R: именно поэтому он станет\nпознавательным опытом.
+42 r831#6
+ E: Well... that's exactly why\nit'll be educational.
+ R: что ж... именно поэтому он и станет\nпознавательным.
+43 r832#4
+ E: Defendant. Please state your name\nand date of birth for the record.
+ R: подсудимый. назовите своё имя\nи дату рождения для протокола.
+44 r832#6
+ E: Please state your name\nand date of birth for the record.
+ R: назовите своё имя\nи дату рождения для протокола.
+45 r833#4
+ E: Kazuya Ayabe.\nBorn on July 2nd, 1983.
+ R: казуя аябе.\nродился 2 июля 1983 года.
+46 r833#6
+ E: Kazuya Ayabe.\nDate of birth... July 2nd, 1983.
+ R: казуя аябе.\nдата рождения... 2 июля 1983 года.
+47 r834
+ E: And where are you currently residing?
+ R: и где вы сейчас проживаете?
+48 r835#4
+ E: This is the first trial\nfor the murder of Masamichi Shintani.
+ R: это первое слушание\nпо делу об убийстве масамити синтани.
+49 r835#6
+ E: It's the first day of proceedings\nin the murder case of a Kamurocho lawyer.
+ R: это первый день слушаний\nпо делу об убийстве адвоката из камурочо.
+50 r836#4
+ E: The defendant... A crooked cop\nby the name of Kazuya Ayabe.
+ R: подсудимый... продажный коп\nпо имени казуя аябе.
+51 r836#6
+ E: Masamichi Shintani's supposed killer...\nA crooked cop by the name of Kazuya Ayabe.
+ R: предполагаемый убийца масамити синтани...\nпродажный коп по имени казуя аябе.
+52 r837#4
+ E: The bullet found in Shintani's body bore\nthe rifling marks from Ayabe's gun.
+ R: пуля, найденная в теле синтани, имеет\nследы нарезов от оружия аябе.
+53 r837#6
+ E: The bullet found in Shintani's body\nbore the rifling marks from Ayabe's gun.
+ R: пуля, найденная в теле синтани,\nимеет следы нарезов от оружия аябе.
+54 r838#4
+ E: That's the most significant piece\nof evidence they have against him.
+ R: это самая важная улика,\nкоторая у них есть против него.
+55 r838#6
+ E: That's the core of their case\nagainst him.
+ R: это главная улика,\nкоторая у них есть против него.
+56 r839#4
+ E: But that was all a cover-up\nperpetrated by the Mole. Kuroiwa.
+ R: но всё это было подстроено\nкротом. куроивой.
+57 r839#6
+ E: But I know... the Mole did this.\nKuroiwa framed him for the whole thing.
+ R: но я знаю... это сделал крот.\nкуроива подставил его.
+58 r840
+ E: Ayabe is innocent.
+ R: аябе невиновен.
+59 r841#4
+ E: In other words,\nthis trial is little more than a farce.
+ R: другими словами,\nэтот суд — не более чем фарс.
+60 r841#6
+ E: In other words, this trial is basically a farce.\nWe're up against powers we can't fight.
+ R: другими словами, этот суд — просто фарс.\nмы боремся с силами, которые нам не одолеть.
+61 r842#4
+ E: At least, until this very moment.
+ R: по крайней мере, до этого момента.
+62 r842#6
+ E: At least, not until now.
+ R: по крайней мере, не до сих \n пор.
+63 r843
+ E4: The prosecution moves to call a witness to the stand.\nSomeone who can deny this case's link to the ADDC.
+ E6: The prosecution calls a witness to the stand.\nSomeone who can refute this case's link to the ADDC.
+ R: обвинение вызывает свидетеля.\nтого, кто может опровергнуть связь этого дела с циан.
+64 r844#4
+ E: The Vice Minister of\nthe Ministry of Health, Kaoru Ichinose.
+ R: вице-министра здравоохранения,\nкаору ичиносэ.
+65 r844#6
+ E: The Vice Minister of the Ministry of Health,\nKaoru Ichinose-san.
+ R: вице-министра здравоохранения,\nкаору ичиносэ-сан.
+66 r845
+ E: The ADDC bears most of the responsibilities\ncarried out by the Medical Institute.
+ R: циан несёт большую часть обязанностей,\nвыполняемых медицинским институтом.
+67 r846
+ E4: Most notably, the development of AD-9,\nwhich was announced to the world last year.
+ E6: Most notably the development of AD-9,\nannounced to the world last year.
+ R: в первую очередь, это разработка ад-9,\nо котором было объявлено всему миру в прошлом году.
+68 r847
+ E4: Director Kido has done a fine job overseeing\nits evolution into a matter of national import.
+ E6: Director Kido has done a fine job overseeing its evolution\ninto a matter of national import.
+ R: директор кидо проделал прекрасную работу, контролируя его превращение\nв дело государственной важности.
+69 r848#4
+ E: Can you tell the Court\nwhat exactly AD-9 is? 
+ R: не могли бы вы рассказать суду,\nчто именно представляет собой ад-9?
+70 r848#6
+ E: Can you tell the Court what exactly AD-9 is? 
+ R: не могли бы вы рассказать суду, \n что именно представляет собой ад-9?
+71 r849
+ E: It is a revolutionary drug meant to be\na complete cure for Alzheimer's disease.
+ R: это революционный препарат,\nкоторый должен стать полным лекарством от болезни альцгеймера.
+72 r850#4
+ E: Given how pressing the drastic increase in dementia\npatients is, we've placed great faith and hope into AD-9.
+ R: учитывая остроту проблемы резкого роста числа\nпациентов с деменцией, мы возлагаем большие надежды на ад-9.
+73 r850#6
+ E: Given how pressing the drastic increase in dementia patients is,\nwe've placed great faith in AD-9.
+ R: учитывая остроту проблемы резкого роста числа пациентов с деменцией,\nмы возлагаем большие надежды на ад-9.
+74 r851#4
+ E: Thank you.
+ R: спасибо.
+75 r851#6
+ E: Thank you very much.
+ R: большое спасибо.
+76 r852#4
+ E: I have no further questions.
+ R: у меня больше нет вопросов.
+77 r852#6
+ E: The ADDC's irrelevance is clear.
+ R: непричастность циан очевидна.
+78 r853#4
+ E: Members of the jury. Despite the defense's claims\nthat the ADDC is somehow related to this case...
+ R: уважаемые присяжные. несмотря на заявления защиты\nо том, что циан каким-то образом связан с этим делом...
+79 r853#6
+ E: Despite the defense's claims that the ADDC\nis somehow related to this case...
+ R: несмотря на заявления защиты о том, что циан\nкаким-то образом связан с этим делом...
+80 r854#4
+ E: The prosecution holds that it is an absurdity to link such a reputable\ninstitution to the horrible murder that took place not long ago.
+ R: обвинение утверждает, что абсурдно связывать столь уважаемое\nучреждение с ужасным убийством, произошедшим не так давно.
+81 r854#6
+ E: The prosecution holds that such a link is absurd.\nThis grisly murder has no connection to such a reputable institution.
+ R: обвинение утверждает, что такая связь абсурдна.\nэто жестокое убийство не имеет никакого отношения к столь уважаемому учреждению.
+82 r855
+ E: That is all.
+ R: это всё.
+83 r856#4
+ E: You may begin the cross-examination, counsel.
+ R: вы можете приступать\nк перекрёстному допросу, адвокат.
+84 r856#6
+ E: You may begin the\ncross-examination, counsel.
+ R: вы можете приступать к\nперекрёстному допросу, адвокат.
+85 r857
+ E: <color=ｍonologue>(Here we go.)</color>
+ R: <color=ｍonologue>(ну, поехали.)</color>
+86 r858#4
+ E: You're the Vice Minister of the Ministry of Health,\ncorrect? Pretty high rank.
+ R: вы вице-министр здравоохранения,\nверно? довольно высокий ранг.
+87 r858#6
+ E: The witness's title was the Vice Minister, correct?\nEven in the Ministry of Health, that's near the top.
+ R: свидетель занимает должность вице-министра, верно?\nдаже в министерстве здравоохранения это почти самая вершина.
+88 r859
+ E: That is what the title implies, yes.
+ R: да, это подразумевает моя должность.
+89 r860
+ E: You must have really stood out\nto attain that position.
+ R: вы, должно быть, действительно выделились,\nчтобы получить эту должность.
+90 r861#4
+ E: Maybe you did something extra special\nthat got you noticed?
+ R: может быть, вы сделали что-то особенное,\nчто помогло вам выделиться?
+91 r861#6
+ E: Maybe... you did something extra special\nthat got you noticed?
+ R: может быть... вы сделали что-то особенное,\nчто помогло вам выделиться?
+92 r862
+ E: I'm not sure how this is relevant\nto the case at hand.
+ R: я не уверен, что это имеет отношение\nк рассматриваемому делу.

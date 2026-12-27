@@ -1,0 +1,183 @@
+## speech_list_judge_main_c13
+1 r476#4 [калька; калька]
+ -1 I hear you're returning to the courtroom, Yagami-san.\nLet me know if I can help in any way. | я слышал, ты возвращаешься в зал суда, ягами-сан.\nдай мне знать, если я могу чем-то помочь.
+ E: Well look who it is.
+ O: ну, смотрите, кто это.
+ N: надо же, кто пришёл.
+ W: «well look who it is» → не «ну, смотрите, кто это»
+ +1 Hey, Genda-sensei?\nAbout Ayabe's trial... | эй, генда-сенсей?\nнасчет суда над аябэ...
+2 r476#6 [калька; калька]
+ -1 Yagami-san... I hear you're returning to the courtroom.\nIf there's any way I can help, just say so. | ягами-сан... я слышал, ты возвращаешься в зал суда.\nесли я могу чем-то помочь, только скажи.
+ E: Well, look who it is.
+ O: ну, смотрите, кто это.
+ N: надо же, кто пришёл.
+ W: «well look who it is» → не «ну, смотрите, кто это»
+ +1 Yeah. Uh... About Ayabe's trial\ncoming up... | да. э-э... о предстоящем суде\nнад аябэ...
+3 r484#6 [калька; калька]
+ -1 For Matsugane-san, too. | и за мацугане-сана тоже.
+ E: Yeah... Damn right.
+ O: да... чёрт возьми, это точно.
+ N: да... ещё бы.
+ W: «damn right» → не «чёрт возьми, это точно»
+ +1 This damn drug's taken too many lives.\nThis AD-9... | этот чёртов препарат унёс слишком много жизней.\nэтот ад-9...
+4 r490#4 [единообразие; единообразие]
+ -1 Sure you don't wanna\nbring Kaito-san along? | ты уверен, что не хочешь\nвзять с собой кайто-сана?
+ E: He got expelled, remember?\nThey wouldn't even let him through the door.
+ O: его исключили, помнишь?\nего бы даже на порог не пустили.
+ N: его же изгнали, помнишь?\nего бы даже на порог не пустили.
+ W: «expelled» из семьи — изгнали, как в главе 8
+ +1 Right... | точно...
+5 r490#6 [единообразие; единообразие]
+ -1 Sure you don't wanna bring\nKaito-san along? | ты уверен, что не хочешь взять\nс собой кайто-сана?
+ E: He got expelled, remember?\nThey wouldn't even let him through the door.
+ O: его исключили, помнишь?\nего бы даже на порог не пустили.
+ N: его же изгнали, помнишь?\nего бы даже на порог не пустили.
+ W: «expelled» из семьи — изгнали, как в главе 8
+ +1 Right... | точно...
+6 r492#4 [калька; калька]
+ -1 Right... | точно...
+ E: Anyway, let's go.\nDoubt I can stop 'em all on my own.
+ O: в любом случае, пошли.\nсомневаюсь, что смогу остановить их всех в одиночку.
+ N: короче, пошли.\nсомневаюсь, что смогу остановить их всех в одиночку.
+ W: «anyway» → не «в любом случае»
+ +1 Stop them?\nWhat do you mean? | остановить их?\nв смысле?
+7 r492#6 [калька; калька]
+ -1 Right... | точно...
+ E: Anyway, let's go. Don't think I can\nstop 'em on my own.
+ O: в любом случае, пошли. не думаю, что смогу\nостановить их в одиночку.
+ N: короче, пошли. не думаю, что смогу\nостановить их в одиночку.
+ W: то же
+ +1 ...Stop them?\nWhat do you mean? | ...остановить их?\nв смысле?
+8 r493#4 [калька; калька]
+ -1 Anyway, let's go.\nDoubt I can stop 'em all on my own. | короче, пошли.\nсомневаюсь, что смогу остановить их всех в одиночку.
+ E: Stop them?\nWhat do you mean?
+ O: остановить их?\nчто ты имеешь в виду?
+ N: остановить их?\nв смысле?
+ W: «what do you mean» → не «что ты имеешь в виду»
+ +1 Just c'mon. | просто пошли.
+9 r493#6 [калька; калька]
+ -1 Anyway, let's go. Don't think I can\nstop 'em on my own. | короче, пошли. не думаю, что смогу\nостановить их в одиночку.
+ E: ...Stop them?\nWhat do you mean?
+ O: ...остановить их?\nчто ты имеешь в виду?
+ N: ...остановить их?\nв смысле?
+ W: то же
+ +1 Just c'mon. | просто пошли.
+10 r496#6 [калька; калька]
+ -1 Yo, Kengo. | йо, кенго.
+ E: Higashi-aniki. Finally got me the man himself, huh?\nYagami-san.
+ O: хигаси-аники. наконец-то привел ко мне самого человека, а?\nягами-сан.
+ N: хигаси-аники. наконец-то привёл\nсамого ягами-сана, а?
+ W: «привел ко мне самого человека» — дословно
+ +1 Huh? | а?
+11 r501#4 [калька; калька]
+ -1 Our patriarch is dead. And I hear you've\ngot the scoop on who did it. | наш патриарх мёртв. и я слышал, что ты\nзнаешь, кто это сделал.
+ E: You know who the Mole is.\nAnd I want you to tell us.
+ O: ты знаешь, кто такой крот.\nи я хочу, чтобы ты нам рассказал.
+ N: ты знаешь, кто такой крот.\nвот и расскажи нам.
+ W: «и я хочу, чтобы ты нам рассказал» — дословно
+ +1 So you want revenge. | так вы хотите отомстить.
+12 r501#6 [калька; калька]
+ -1 Our patriarch's dead. And I hear\nyou know who did it. | наш патриарх мёртв. и я слышал,\nчто ты знаешь, кто это сделал.
+ E: How 'bout it? You know who the Mole is.\nSo I want you to tell us.
+ O: как насчёт этого? ты знаешь, кто такой крот.\nтак что я хочу, чтобы ты нам рассказал.
+ N: ну так что? ты знаешь, кто такой крот.\nвот и расскажи нам.
+ W: «как насчёт этого?» — калька
+ +1 You want your revenge? | вы хотите отомстить?
+13 r503#4 [калька; калька]
+ -1 So you want revenge. | так вы хотите отомстить.
+ E: We don't just want it. We need to get it.\nAll part of bein' a yakuza.
+ O: мы не просто хотим этого. нам нужно это сделать.\nэто часть жизни якудза.
+ N: мы не просто хотим. мы обязаны.\nтакова жизнь якудза.
+ W: «нам нужно это сделать. это часть жизни якудза» — дословно
+ +1 We're gonna massacre\nthe son of a bitch! | мы прикончим\nэтого сукина сына!
+14 r503#6 [калька; калька]
+ -1 You want your revenge? | вы хотите отомстить?
+ E: Nah, we don't want it. We <font_kind=yakuza_italic>need</font_kind> it.\nJust part of bein' a yakuza.
+ O: не, мы не хотим. нам нужно это сделать.\nэто просто часть жизни якудза.
+ N: не, мы не хотим. мы обязаны.\nтакова жизнь якудза.
+ W: то же
+ +1 We'll massacre the son of a bitch! | мы прикончим этого сукина сына!
+15 r508#6 [калька; калька]
+ -1 It's in one ear, out the next here. | у них в одно ухо влетает,\nа из другого вылетает.
+ E: And you want me\nto do what, exactly?
+ O: и что ты хочешь,\nчтобы я сделал, конкретно?
+ N: и что именно\nты хочешь, чтобы я сделал?
+ W: «конкретно» в конце — порядок слов английского
+ +1 A lawyer persuades, right?\nSo persuade 'em. | адвокат убеждает, верно?\nтак убеди их.
+16 r511#4 [калька; калька]
+ -1 You can't worm your way outta this.\nTell us who the Mole is. | тебе не отвертеться.\nскажи нам, кто крот.
+ E: Or do you need a little encouragement?
+ O: или тебе нужно небольшое поощрение?
+ N: или тебя надо немного подбодрить?
+ W: «encouragement» здесь — угроза; «поощрение» — мимо
+ +1 Kengo! | кенго!
+17 r511#6 [калька; калька]
+ -1 You can't worm your way outta this.\nWe want the Mole, so start talking. | тебе не отвертеться.\nнам нужен крот, так что начинай говорить.
+ E: Or do you need a little encouragement?
+ O: или тебе нужно небольшое поощрение?
+ N: или тебя надо немного подбодрить?
+ W: «encouragement» здесь — угроза; «поощрение» — мимо
+ +1 Kengo! | кенго!
+18 r513#6 [смысл; смысл]
+ -1 Kengo! | кенго!
+ E: Matsugane's gone... but I'm saving this family.\nNow stand the fuck down, Aniki!
+ O: мацугане ушёл... но я спасу эту семью.\nа теперь отойди на хрен, аники!
+ N: мацугане больше нет... но я спасу эту семью.\nа теперь отойди на хрен, аники!
+ W: «Matsugane's gone» — его больше нет (убит), а не «ушёл»
+ +1 You... goddamn... | ты... чёрт...
+19 r523#4 [калька; калька]
+ -1 Oh shut up. | да заткнись ты.
+ E: That's why I'm gonna\nbeat them myself, in court.
+ O: поэтому я сам разберусь с ними \n в суде.
+ N: поэтому я сам одолею их\nв суде.
+ W: «побью их в суде» — дословно
+ +1 You? You seriously think you can do that? | ты? ты серьёзно думаешь, что сможешь?
+20 r523#6 [калька; калька]
+ -1 The fuck!? | какого хрена!?
+ E: That's why I'm gonna beat them\nmyself, in court.
+ O: поэтому я сам побью их\nв суде.
+ N: поэтому я сам одолею их\nв суде.
+ W: то же
+ +1 You? You think... you're gonna take...\nthis Kuroiwa guy...? | ты? ты думаешь... ты собираешься...\nосилить этого куроиву?..
+21 r541#6 [единообразие; единообразие]
+ -1 Ha, you got me there. | ха, тут ты меня подловил.
+ E: Now that Matsugane-san's gone, the family's driftin'.\nLike a kite with its string cut.
+ O: теперь, когда мацуганэ-сана нет, клан болтается.\nкак воздушный змей с обрезанной нитью.
+ N: теперь, когда мацуганэ-сана нет, семья болтается,\nкак воздушный змей с обрезанной нитью.
+ W: «family» — семья, а не «клан»; точка посреди фразы
+ +1 From the looks of that mess upstairs, though,\nyou brought 'em back down. | судя по тому бардаку наверху,\nты вернул их на землю.
+22 r545#4 [смысл; смысл]
+ -1 You hit your head or something? | ты головой ударился, что ли?
+ E: Yeah, yeah, make your jokes.\nJust don't say I never said it.
+ O: да-да, шути себе.\nтолько не говори, что я тебя не предупреждал.
+ N: да-да, шути себе.\nтолько не говори потом, что я тебя не благодарил.
+ W: «don't say I never said it» — о сказанном «спасибо», а не «не предупреждал»
+ +1 Right. | ладно.
+23 r545#6 [смысл; смысл]
+ -1 Hey, how hard did they hit you? | слушай, как сильно они тебя приложили?
+ E: Sure, make your jokes.\nJust don't say I never said it.
+ O: конечно, шути себе.\nтолько не говори, что я тебя не предупреждал.
+ N: конечно, шути себе.\nтолько не говори потом, что я тебя не благодарил.
+ W: то же
+ +1 Right. | ладно.
+24 r546#4 [калька; калька]
+ -1 Yeah, yeah, make your jokes.\nJust don't say I never said it. | да-да, шути себе.\nтолько не говори потом, что я тебя не благодарил.
+ E: Right.
+ O: так.
+ N: ладно.
+ W: «Right.» → «ладно»; «так.» путается с обращением «так»
+ +1 We'll need to take a taxi\nto the ADDC, right? | нам нужно взять такси\nдо центра, верно?
+25 r546#6 [калька; калька]
+ -1 Sure, make your jokes.\nJust don't say I never said it. | конечно, шути себе.\nтолько не говори потом, что я тебя не благодарил.
+ E: Right.
+ O: так.
+ N: ладно.
+ W: «Right.» → «ладно»; «так.» путается с обращением «так»
+ +1 We'll need a taxi to take us\nto the ADDC. | нам нужно взять такси, чтобы добраться\nдо центра.
+26 r549#4 [калька; калька]
+ -1 I knew it would all work out. | я знал, что всё получится.
+ E: What do you mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «what do you mean» → не «что ты имеешь в виду»
+ +1 Seeing Kido without an appointment.\nThat video has some serious power. | увидеть кидо без записи.\nэто видео творит чудеса.

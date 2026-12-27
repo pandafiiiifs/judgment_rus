@@ -1,0 +1,366 @@
+## speech_list_judge_main_c12
+1 r324#4
+ E: Please. Can I at least see\nKido-san and ask him myself?
+ R: пожалуйста. могу ли я хотя бы увидеть \nкидо-сана и спросить его лично?
+2 r324#6
+ E: Please. Can I at least see Kido-san\nand ask him myself?
+ R: пожалуйста. могу ли я хотя бы увидеть кидо-сана \nи спросить его лично?
+3 r325#4 [кальк]
+ E: I'm sorry, ma'am. We decline all\nrequests without a prior appointment.
+ R: прошу прощения, мэм. мы отклоняем все \nзапросы без предварительной записи.
+4 r325#6
+ E: I'm afraid you need a prior appointment.\nI'm sorry, but those are the rules.
+ R: боюсь, вам нужна предварительная запись. \nизвините, но таковы правила.
+5 r326#4
+ E: Oh, I think I could make an exception\nfor such a pretty girl.
+ R: о, думаю, я мог бы сделать исключение \nдля такой милой девушки.
+6 r326#6
+ E: Well... There are exceptions\nfor the fairer sex.
+ R: что ж... для представительниц прекрасного пола \nесть исключения.
+7 r327
+ E: Huh...?
+ R: а...?
+8 r328#4
+ E: I'm Kido, the director of this center.\nI hear you want to interview me?
+ R: я кидо, директор этого центра. \nя слышал, вы хотите взять у меня интервью?
+9 r328#6
+ E: I'm Director Kido. I hear you\nwant to interview me?
+ R: я директор кидо. я слышал, вы \nхотите взять у меня интервью?
+10 r329
+ E: <color=ｍonologue>(So, this is Kido.)</color>
+ R: <color=ｍonologue>(так это и есть кидо.)</color>
+11 r330#4
+ E: Ah, yes.\nMy name is Shirosaki.
+ R: ах, да. \nменя зовут сиросаки.
+12 r330#6
+ E: Oh, yes. My name is Shirosaki.
+ R: о, да. меня зовут сиросаки.
+13 r331#4
+ E: Shirosaki-san, hm?
+ R: сиросаки-сан, хм?
+14 r331#6
+ E: Ah, Shirosaki-san...
+ R: а, сиросаки-сан...
+15 r332#4
+ E: Come, I'll show you to my office. A beautiful woman\nlike yourself deserves VIP treatment.
+ R: пойдёмте, я провожу вас в свой кабинет. такая красивая женщина, \nкак вы, заслуживает vip-приёма.
+16 r332#6
+ E: Well, aren't you a pretty one?\nHere, let me show you to my office.
+ R: а вы довольно миловидны. \nпозвольте, я провожу вас в свой кабинет.
+17 r333#4
+ E: Are you sure, sir?\nThank you very much.
+ R: вы уверены, сэр? \nбольшое спасибо.
+18 r333#6
+ E: You'd do that? Thank you so much!
+ R: вы так любезны? большое спасибо!
+19 r334#4
+ E: Ugh, Kido-san...
+ R: тьфу, кидо-сан...
+20 r334#6
+ E: Please, Director...
+ R: пожалуйста, директор...
+21 r335
+ E: So he's not even trying to hide it.\nNot that I'm complaining.
+ R: так он даже не пытается это скрывать. \nне то чтобы я жалуюсь.
+22 r336#4
+ E: Please, come in.
+ R: пожалуйста, проходите.
+23 r336#6
+ E: Come in.
+ R: проходите.
+24 r337#4
+ E: Wow, this is your office?\nIt's breathtaking. I love how spacious it is.
+ R: вау, это ваш кабинет? \nон великолепен. мне нравится, какой он просторный.
+25 r337#6
+ E: Wow, it's gorgeous... This is your office?\nIt's breathtaking.
+ R: вау, как роскошно... это ваш кабинет? \nон великолепен.
+26 r338#4
+ E: Oh, no need to flatter me. Though I do get\nquite a few compliments. Please, take a seat.
+ R: о, не нужно мне льстить. хотя мне и делают \nдовольно много комплиментов. пожалуйста, присаживайтесь.
+27 r338#6
+ E: No need to flatter me... though I get that a lot.\nPlease, take a seat.
+ R: не нужно мне льстить... хотя мне часто это говорят. \nпожалуйста, присаживайтесь.
+28 r339#4
+ E: Saori-san.\nPut the camera on the table.
+ R: саори-сан. \nположи камеру на стол.
+29 r339#6
+ E: Saori-san. Put the camera\non the table.
+ R: саори-сан. положи камеру \nна стол.
+30 r340#4
+ E: You really must excuse me. I should have made an\nappointment instead of just showing up on your doorstep.
+ R: вы действительно должны извинить меня. мне следовало \nназначить встречу, а не просто появляться у вас на пороге.
+31 r340#6
+ E: You really must excuse me\nfor showing up unannounced...
+ R: вы действительно должны извинить меня \nза то, что я появилась без предупреждения...
+32 r341
+ E: Move it a little to the right.\nAbout fifteen degrees.
+ R: сдвинь её немного вправо. \nпримерно на пятнадцать градусов.
+33 r342#4
+ E: Perfect.
+ R: идеально.
+34 r342#6
+ E: There, perfect.
+ R: вот, идеально.
+35 r343
+ E: Would you care for a drink,\nShirosaki-san?
+ R: не желаете ли выпить, \nсиросаки-сан?
+36 r344
+ E4: Maybe a glass of brandy? There's one I found\nrecently that's truly top-shelf.
+ E6: Maybe a glass of brandy? There's one\nI found recently that's truly top-shelf.
+ R: может быть, бокал бренди? у меня есть один, который я нашёл \nнедавно, он действительно высшего класса.
+37 r345#4
+ E: Well... sure, I'll have some.\nIt's a special occasion, after all.
+ R: ну... конечно, я выпью немного. \nв конце концов, это особый случай.
+38 r345#6
+ E: Sure, if you're offering.\nOne glass sounds fine.
+ R: конечно, раз уж вы предлагаете. \nодин бокал - это нормально.
+39 r346#4
+ E: Here you are. I think I'm going\nto enjoy this interview.
+ R: вот, пожалуйста. думаю, я получу \nудовольствие от этого интервью.
+40 r346#6
+ E: Excellent... I think I'm going to\nenjoy this interview.
+ R: превосходно... думаю, я получу \nудовольствие от этого интервью.
+41 r347
+ E: Good job, Saori-san.\nKeep it up.
+ R: молодец, саори-сан. \nпродолжай в том же духе.
+42 r348#4
+ E: But it's the middle of the day.\nI can't have alcohol affecting my interview.
+ R: но сейчас середина дня. \nя не могу допустить, чтобы алкоголь повлиял на моё интервью.
+43 r348#6
+ E: Ah, well... I don't know.\nIn the middle of the day?
+ R: а, ну... я не знаю. \nв середине дня?
+44 r349#4
+ E: Come now.\nYou don't need to be so stiff.
+ R: ну же. \nвам не нужно быть такой чопорной.
+45 r349#6
+ E: Oh, no need to be so stiff.
+ R: о, не нужно быть такой чопорной.
+46 r350#4
+ E: I'm sorry, but no.
+ R: извините, но нет.
+47 r350#6
+ E: Um... I'm sorry, but...
+ R: эм... извините, но...
+48 r351#4
+ E: Take him up on it, Saori-san.\nWe need him to let his guard down.
+ R: соглашайся, саори-сан. \nнам нужно, чтобы он потерял бдительность.
+49 r351#6
+ E: Saori-san, go ahead. We need him\nto let his guard down.
+ R: саори-сан, давай. нам нужно, \nчтобы он потерял бдительность.
+50 r352#4
+ E: Are you sure?\nJust one small glass.
+ R: ты уверена? \nвсего один маленький бокал.
+51 r352#6
+ E: One glass couldn't hurt...?
+ R: один бокал не повредит...?
+52 r353#4
+ E: I dunno... Why do you want\nto get me drunk so bad?
+ R: не знаю... почему вы так хотите, \nчтобы я напилась?
+53 r353#6
+ E: Well... I have to wonder, sir.\nWhy do you want to get me drunk so bad?
+ R: ну... мне любопытно, сэр. \nпочему вы так хотите, чтобы я напилась?
+54 r354#4
+ E: Hmmm, I wonder.
+ R: хммм, интересно.
+55 r354#6
+ E: Hmmm... Why indeed?
+ R: хммм... почему же?
+56 r355#4
+ E: I'm just here for my job, y'know.
+ R: я просто пришла сюда по работе, \n понимаете?
+57 r355#6
+ E: Because, you know...\nI have a job to do here.
+ R: потому что, знаете ли... \nу меня здесь работа.
+58 r356#4
+ E: Oh, yes. Of course.
+ R: о, да. конечно.
+59 r356#6
+ E: O-Of course! I know that...
+ R: о-конечно! я знаю это...
+60 r357#4
+ E: Who knows what would happen\nif I got drunk...
+ R: кто знает, что случилось бы, \nесли бы я напилась...
+61 r357#6
+ E: If I got drunk, well...\nwho knows what would happen.
+ R: если бы я напилась, ну... \nкто знает, что бы случилось.
+62 r358#4
+ E: Heh, I think I'm going\nto enjoy this interview.
+ R: хех, думаю, я получу \nудовольствие от этого интервью.
+63 r358#6
+ E: I think I'm going to enjoy\nthis interview...
+ R: думаю, я получу удовольствие \nот этого интервью...
+64 r359
+ E: But I don't wannaaa.
+ R: но я не хочуууу.
+65 r360#4
+ E: Uh... Saori-san?
+ R: э... саори-сан?
+66 r360#6
+ E: Uh... Hold on, Saori-san...
+ R: э... погодите, саори-сан...
+67 r361#4
+ E: That's cute. But...\nYou came to interview me, didn't you?
+ R: это мило. но... \nвы пришли брать у меня интервью, не так ли?
+68 r361#6
+ E: That's certainly cute. But...\nyou came to interview me, didn't you?
+ R: это, конечно, мило. но... \nвы пришли брать у меня интервью, не так ли?
+69 r362
+ E: Huh?
+ R: а?
+70 r363#4
+ E: You understand what that means,\nyes? You're not a child.
+ R: вы понимаете, что это значит, \nда? вы же не ребёнок.
+71 r363#6
+ E: You understand what that means, yes?\nYou're not a child.
+ R: вы понимаете, что это значит, да? \nвы же не ребёнок.
+72 r364#4
+ E: Ah... Yes.
+ R: а... да.
+73 r364#6
+ E: ...Right.
+ R: ...верно.
+74 r365
+ E: Well then, let's have a glass.
+ R: что ж, тогда давайте выпьем.
+75 r366#4
+ E: Good job, Saori-san.\nKido's a real piece of shit...
+ R: молодец, саори-сан. \nкидо - настоящий кусок дерьма...
+76 r366#6
+ E: Good job.\nKido's a real piece of shit...
+ R: молодец. \nкидо - настоящий кусок дерьма...
+77 r367#4
+ E: Keep it up.
+ R: продолжай в том же духе.
+78 r367#6
+ E: Okay, keep it up.
+ R: так, продолжай в том же духе.
+79 r368#4
+ E: To a wonderful interview.
+ R: за прекрасное интервью.
+80 r368#6
+ E: To a fruitful interview.
+ R: за плодотворное интервью.
+81 r369
+ E: Yes, to the interview.
+ R: да, за интервью.
+82 r370
+ E: Mm, it's incredible.
+ R: ммм, это невероятно.
+83 r371#4
+ E: Really warms you up,\ndeep in your core, right?
+ R: согревает \nдо глубины души, верно?
+84 r371#6
+ E: Good brandy warms you up\ndown to your core, right?
+ R: хороший бренди согревает \nдо глубины души, верно?
+85 r372
+ E: Yes.
+ R: да.
+86 r373#4
+ E: Undo another button, Saori-san.
+ R: расстегни ещё одну пуговицу, саори-сан.
+87 r373#6
+ E: Saori-san. Time to undo a button\non your blouse.
+ R: саори-сан. пора расстегнуть пуговицу \nна твоей блузке.
+88 r374#4
+ E: Huh!?
+ R: а!?
+89 r374#6
+ E: Already!?
+ R: уже!?
+90 r375#4
+ E: Is something the matter?
+ R: что-то не так?
+91 r375#6
+ E: Mm? What's wrong?
+ R: ммм? что случилось?
+92 r376
+ E: Oh, um... No. It's just...\ngetting a little toasty in here.
+ R: о, эм... нет. просто... \nздесь становится немного жарковато.
+93 r377
+ E: Well, er, yes...\nI am feeling warmer.
+ R: ну, э, да... \nмне становится теплее.
+94 r378#4
+ E: Good going.\nHe's taking the bait.
+ R: отлично. \nон клюёт на наживку.
+95 r378#6
+ E: Good going. He's taking the bait.
+ R: отлично. он клюёт на наживку.
+96 r379
+ E4: Now then, er...\nWhat is this interview about?
+ E6: Now then, er...\nwhat is this interview regarding?
+ R: итак, э... \nо чём это интервью?
+97 r380#4
+ E: I want to know...\nevery little detail about you.
+ R: я хочу знать... \nкаждую твою маленькую деталь.
+98 r380#6
+ E: I want to know about you...\nTell me all about the real Kido-san.
+ R: я хочу знать о вас... \nрасскажите мне всё о настоящем кидо-сане.
+99 r381
+ E: You're not here to discuss AD-9?
+ R: вы здесь не для того, чтобы \n обсуждать ad-9?
+100 r382#4
+ E: You're more interesting\nthan some stuffy old drug.
+ R: вы интереснее, \nчем какое-то душное старое лекарство.
+101 r382#6
+ E: Right. After all... The man is more\ninteresting than his creation.
+ R: верно. в конце концов... человек интереснее, \nчем его творение.
+102 r383#4
+ E: I see.\nThis is better than I was expecting.
+ R: ясно. \nэто лучше, чем я ожидала.
+103 r383#6
+ E: I see. This is better than\nI was expecting.
+ R: ясно. это лучше, чем \nя ожидала.
+104 r384#4
+ E: So will you tell me, big boy?
+ R: так ты расскажешь мне, большой мальчик?
+105 r384#6
+ E: What can you tell me, then?
+ R: что вы можете мне рассказать?
+106 r385#4
+ E: Well, there's a lot I could say, heh.\nI'm just not sure I should say it here.
+ R: ну, я мог бы многое рассказать, хех. \nя просто не уверен, что должен говорить это здесь.
+107 r385#6
+ E: Well, eheh, there's a lot I could say...\nI'm just not sure I should.
+ R: ну, эхехе, я мог бы многое рассказать... \nя просто не уверен, что должен.
+108 r386#4
+ E: Huh? But it's just the two of us...\nYou can do whatever you want.
+ R: а? но здесь только мы вдвоём... \nты можешь делать всё, что хочешь.
+109 r386#6
+ E: Hmm? But it's just the two of us...\nWhy ever not?
+ R: хммм? но здесь только мы вдвоём... \nпочему бы и нет?
+110 r387#4
+ E: You're even more aggressive\nthan I expected.
+ R: ты ещё агрессивнее, \nчем я ожидал.
+111 r387#6
+ E: Well, it <font_kind=yakuza_italic>is</font_kind> just us...\nYou <font_kind=yakuza_italic>are</font_kind> aggressive!
+ R: ну, здесь только мы... \nвы агрессивны!
+112 r388#4
+ E: Not yet.\nWork comes first.
+ R: пока нет. \nсначала работа.
+113 r388#6
+ E: Work before play, good sir.\nPatience is a virtue.
+ R: сначала работа, любезный. \nтерпение - это добродетель.
+114 r389#4 *
+ E: Heh. Yes, I suppose the real\nfun can wait until later.
+ R: хех. да, полагаю, настоящее \nвеселье может подождать до поры до времени.
+115 r389#6 *
+ E: Heh. Yes, I suppose the real fun\ncan wait until later.
+ R: хех. да, полагаю, настоящее веселье \nможет подождать до поры до времени.
+116 r390#4
+ E: Well played, Saori-san.
+ R: отличная игра, саори-сан.
+117 r390#6
+ E: Nice going. Well played, Saori-san.
+ R: молодец. отличная игра, саори-сан.
+118 r391
+ E: I'd like to hear how AD-9 is progressing.
+ R: я хотела бы услышать, как продвигается \n ad-9.
+119 r392#4
+ E: Oh, that.\nI should have known...
+ R: а, это. \nя должен был знать...
+120 r392#6
+ E: Oh... I should have known.
+ R: а... я должен был знать.
+121 r393
+ E: Is something wrong?
+ R: что-то не так?

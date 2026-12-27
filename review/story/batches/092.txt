@@ -1,0 +1,333 @@
+## speech_list_judge_main_c08
+1 r254#4
+ E: It'll even go through metal plates or other obstacles,\nmeaning you can listen from, say... the roof of a building?
+ R: они даже пройдут через металлические пластины или другие препятствия,\nа это значит, что вы можете слушать, скажем... с крыши здания?
+2 r254#6
+ E: It'll even go through metal plates or other obstacles.\nPerfect for listening from a rooftop, just for example.
+ R: они даже пройдут через металлические пластины или другие препятствия.\nидеально подходит для прослушивания с крыши, например.
+3 r255#4
+ E: That's perfect.\nI think this is gonna work.
+ R: это идеально.\nдумаю, это сработает.
+4 r255#6
+ E: Very nice. That's just what we need.
+ R: очень хорошо. это именно то, что \n нам нужно.
+5 r256#4
+ E: You can turn them off remotely, too, so you don't\nhave to listen constantly if you don't want to.
+ R: вы также можете отключить их удаленно, так что вам не\nпридется постоянно слушать, если вы не хотите.
+6 r256#6
+ E: You can turn them off remotely, too.\nBetter to deactivate them when you're not listening.
+ R: вы также можете отключить их удаленно.\nлучше деактивировать их, когда вы не слушаете.
+7 r257#4
+ E: I have to say, even a great detective like you\nwould have trouble finding these, Yagami-shi!
+ R: должен сказать, даже такому великому детективу, как вы,\nбыло бы трудно найти их, ягами-сан!
+8 r257#6
+ E: You're a great detective and all, Yagami-shi,\nbut even you'd have trouble tracing these! Hehe!
+ R: вы отличный детектив и все такое, ягами-сан,\nно даже вам было бы трудно отследить их! хе-хе!
+9 r258#4
+ E: I'm not sure that's entirely true...\nBut thanks anyway. You're a lifesaver, Tsukumo.
+ R: не уверен, что это полностью верно...\nно все равно спасибо. ты меня спас, цукумо.
+10 r258#6
+ E: I'm not sure that's entirely true... but thank you.\nYou're a lifesaver.
+ R: не уверен, что это полностью верно... но спасибо.\nты меня спас.
+11 r259
+ E: Hehe, you're very welcome!
+ R: хе-хе, всегда пожалуйста!
+12 r260#4
+ E: Hey, just stopping by for a bit.
+ R: эй, просто заскочил ненадолго.
+13 r260#6
+ E: Hey. Just stopping by for a bit.
+ R: эй. просто заскочил ненадолго.
+14 r261#4
+ E: ...More like I got dragged\nhere against my will.
+ R: ...скорее меня сюда притащили\nпротив моей воли.
+15 r261#6
+ E: More accurately, he dragged me here.
+ R: точнее, он меня сюда притащил.
+16 r262#4
+ E: You get the bugs, Tak?
+ R: ты достал жучков, так?
+17 r262#6
+ E: So, the bugs? You get 'em?
+ R: ну что, жучки? достал?
+18 r263
+ E: Sure did.
+ R: конечно.
+19 r264
+ E: Good. Take a seat.
+ R: хорошо. садитесь.
+20 r265
+ E4: So, you wanna tap\nthe Matsugane office?
+ E6: So you wanna tap the\nMatsugane office?
+ R: итак, ты хочешь прослушать\nофис мацуганэ?
+21 r266#4
+ E: Kaito-san told you, huh?
+ R: кайто-сан тебе сказал, да?
+22 r266#6
+ E: You've already heard, huh?
+ R: ты уже слышал, да?
+23 r267#4
+ E: Yup. Now explain what\nyou told me, Sugiura-kun.
+ R: ага. теперь объясни, что\nты мне рассказал, сугиура-кун.
+24 r267#6
+ E: Yup. Now, Sugiura-kun,\ntell him what you told me.
+ R: ага. теперь, сугиура-кун,\nрасскажи ему, что ты мне рассказал.
+25 r268#4
+ E: Well, uh... it's impossible. No way I can sneak in.\nThey've literally got guys on watch, man.
+ R: ну, э-э... это невозможно. я никак не могу пробраться внутрь.\nтам буквально люди на страже, чувак.
+26 r268#6
+ E: Well, uh... it's impossible. No way I can sneak in.\nThey've literally got guys on watch, y'know.
+ R: ну, э-э... это невозможно. я никак не могу пробраться.\nтам буквально люди на страже, понимаешь.
+27 r269#4
+ E: The cameras'd see me going\nin and out, too.
+ R: камеры тоже увидят, как я вхожу\nи выхожу.
+28 r269#6
+ E: And the cameras'd see me\ngoing in and out.
+ R: и камеры увидят, как я\nвхожу и выхожу.
+29 r270#4
+ E: And think about what'd happen if I got caught.\nThey'd beat me to death.
+ R: и подумайте, что произойдет, если меня поймают.\nменя забьют до смерти.
+30 r270#6
+ E: And you know how dead I'd be\nif they caught me? Super dead, man.
+ R: и знаешь, как я буду мертв,\nесли они меня поймают? очень мертв, чувак.
+31 r271#4
+ E: Guess we're screwed.
+ R: похоже, нам крышка.
+32 r271#6
+ E: Well, it is what it is.
+ R: ну, что есть, то есть.
+33 r272#4
+ E: This isn't a joke, Kaito-san!
+ R: это не шутка, кайто-сан!
+34 r272#6
+ E: "Is what it is" my ass!
+ R: какое, к черту, "что есть, то \n есть"!
+35 r273#4
+ E: What are we gonna do?
+ R: что нам делать?
+36 r273#6
+ E: What are we gonna do, Kaito-san?
+ R: что нам делать, кайто-сан?
+37 r274#4
+ E: All right, all right.\nChill. I thought up somethin' else.
+ R: ладно, ладно.\nуспокойся. я кое-что придумал.
+38 r274#6
+ E: All right, all right, chill.\nI thought about it, and I've got a new plan.
+ R: ладно, ладно, успокойся.\nя подумал об этом, и у меня есть новый план.
+39 r275#4
+ E: If Sugiura doesn't wanna sneak in...\nWe'll just find you a disguise.
+ R: если сугиура не хочет пробираться внутрь...\nмы просто найдем тебе маскировку.
+40 r275#6
+ E: If he doesn't wanna sneak in...\nwe'll just find you a costume.
+ R: если он не хочет пробираться внутрь...\nмы просто найдем тебе костюм.
+41 r276#4
+ E: Huh?
+ R: а?
+42 r276#6
+ E: Hm?
+ R: хм?
+43 r277#4
+ E: Just hear me out.\nYou know this guy, Tak?
+ R: просто выслушай меня.\nты знаешь этого парня, так?
+44 r277#6
+ E: Just hear me out.\nTak, you know this guy?
+ R: просто выслушай меня.\nтак, ты знаешь этого парня?
+45 r278
+ E: Who's that?\nGuy's got a killer jacket.
+ R: кто это?\nу парня крутая куртка.
+46 r279
+ E: <color=ｍonologue>(I feel like I've seen him before...)</color>
+ R: <color=ｍonologue>(кажется, я его где-то видел...)</color>
+47 r280#4
+ E: One of the Matsugane goons, yeah?
+ R: один из головорезов мацуганэ, да?
+48 r280#6
+ E: Some Matsugane goon?
+ R: какой-то головорез мацуганэ?
+49 r281#4
+ E: Yup, name's Tashiro-kun.\nThe snazziest fucking yakuza in town.
+ R: ага, его зовут тасиро-кун.\nсамый стильный гребаный якудза в городе.
+50 r281#6
+ E: Yup, the snazziest fucking yakuza\nin town. Tashiro-kun.
+ R: ага, самый стильный гребаный якудза\nв городе. тасиро-кун.
+51 r282#4
+ E: Guy never takes his shades off,\neven at night.
+ R: этот парень никогда не снимает свои очки,\nдаже ночью.
+52 r282#6
+ E: Even rocks his sunglasses at night.
+ R: даже ночью носит солнцезащитные очки.
+53 r283#4
+ E: Y'know, his height and build are awful close...
+ R: знаешь, его рост и телосложение очень \n похожи...
+54 r283#6
+ E: Y'know, he's actually built kinda\nlike you, Tak.
+ R: знаешь, он на самом деле сложен примерно\nкак ты, так.
+55 r284#4
+ E: You better not be thinking\nwhat I think you're thinking.
+ R: лучше бы тебе не думать то,\nчто я думаю, ты думаешь.
+56 r284#6
+ E: Who cares what he's built like...?\nWait a sec...
+ R: какая разница, какое у него телосложение...?\nподожди-ка...
+57 r285#4
+ E: If Tashiro-kun was wearin' a facemask...\nNobody'd know he was actually a different person.
+ R: если бы тасиро-кун был в маске...\nникто бы не узнал, что он на самом деле другой человек.
+58 r285#6
+ E: If "Tashiro-kun" wore a facemask,\nnobody'd know he was actually a different person. See?
+ R: если бы "тасиро-кун" был в маске,\nникто бы не узнал, что он на самом деле другой человек. понимаешь?
+59 r286
+ E: They wouldn't have a clue.
+ R: они бы и понятия не имели.
+60 r287
+ E: Good idea.
+ R: хорошая идея.
+61 r288#4
+ E: So what, you want me to dress up like Tashiro-kun\nand infiltrate the Matsugane office?
+ R: так что, ты хочешь, чтобы я переоделся как тасиро-кун\nи проник в офис мацуганэ?
+62 r288#6
+ E: So you want me to dress up like Tashiro-kun\nand infiltrate the Matsugane office?
+ R: так ты хочешь, чтобы я переоделся как тасиро-кун\nи проник в офис мацуганэ?
+63 r289#4
+ E: Bingo. First thing's first, we gotta find him\nand grab his clothes and shades.
+ R: бинго. прежде всего, нам нужно найти его\nи забрать его одежду и очки.
+64 r289#6
+ E: Yep. First thing's first, we gotta find him\nand grab his clothes and shades.
+ R: ага. прежде всего, нам нужно найти его\nи забрать его одежду и очки.
+65 r290
+ E4: The rest'll be simple.\nJust walk in there and plant the bugs.
+ E6: The rest'll be simple.\nJust stroll right in there, and plant the bugs.
+ R: остальное будет просто.\nпросто зайди туда и установи жучки.
+66 r291#4
+ E: And here I thought I was gonna\nbe able to sit this part out...
+ R: а я думал, что смогу\nотсидеться в сторонке...
+67 r291#6
+ E: How do I always end up\nwith the hard part?
+ R: почему мне всегда достается\nсамая сложная работа?
+68 r292
+ E: It's all in your capable hands now.
+ R: теперь всё в твоих умелых руках.
+69 r293#4
+ E: I've gotta say, Kaito-san.\nYou really thought this through.
+ R: должен сказать, кайто-сан. \nты всё продумал.
+70 r293#6
+ E: But I'll give you this...\nIt's crazy enough to work, Kaito-san.
+ R: но должен признать... \nэто настолько безумно, что может сработать, кайто-сан.
+71 r294#4
+ E: Y'know before today, I always thought I was\ngonna end up back in the family somehow.
+ R: знаешь, до сегодняшнего дня я всегда думал, что \nв конечном итоге вернусь в семью.
+72 r294#6
+ E: Y'know before today... I always thought I'd end up\nback in the family. Some way or another.
+ R: знаешь, до сегодняшнего дня... я всегда думал, что в конечном итоге \nвернусь в семью. так или иначе.
+73 r295#4
+ E: What's that?
+ R: что такое?
+74 r295#6
+ E: Hm? Where's this coming from?
+ R: хм? к чему это ты?
+75 r296#4
+ E: But there's no way.\nNot now that I defied the boss.
+ R: но теперь это невозможно. \nне после того, как я бросил вызов боссу.
+76 r296#6
+ E: Just, you know. Now I defied the boss,\nI got no chance.
+ R: просто, знаешь. теперь, когда я бросил вызов боссу, \nу меня нет шансов.
+77 r297#4
+ E: Guess there's no turning back, though.\nMight as well see this through to the end.
+ R: думаю, пути назад нет. \nстоит довести это до конца.
+78 r297#6
+ E: Guess there's no turning back, though.\nMight as well see this through to the end. Right?
+ R: думаю, пути назад нет. \nстоит довести это до конца. правда?
+79 r298#4
+ E: Gotcha.
+ R: понял.
+80 r298#6
+ E: ...Right.
+ R: ...правда.
+81 r299#4
+ E: Now let's go get Tashiro-kun's clothes!
+ R: а теперь пойдём за одеждой таширо-куна!
+82 r299#6
+ E: Okay... Time to find this Tashiro-kun,\nand strip him down.
+ R: ладно... пора найти этого таширо-куна \nи раздеть его.
+83 r300#4
+ E: Kaito-san.
+ R: кайто-сан.
+84 r300#6
+ E: Oh, Kaito-san.
+ R: о, кайто-сан.
+85 r301#4
+ E: Sup?
+ R: что?
+86 r301#6
+ E: Huh?
+ R: а?
+87 r302#4
+ E: Do you, uh, have any idea\nwhere Tashiro-kun is?
+ R: у тебя есть идеи, \nгде может быть таширо-кун?
+88 r302#6
+ E: Where do I find this Tashiro-kun?\nAny clues?
+ R: где мне найти этого таширо-куна? \nесть зацепки?
+89 r303
+ E: Lemme think...
+ R: дайте подумать...
+90 r304
+ E: Last I heard he was working at a cabaret.\nLookin' there might be our best bet.
+ R: последнее, что я слышал, он работал в кабаре. \nпоискать там — наш лучший вариант.
+91 r305#4
+ E: Which club?
+ R: в каком клубе?
+92 r305#6
+ E: A cabaret club? Which?
+ R: в кабаре? в каком?
+93 r306
+ E: Think it was called Emerald Hills.\nOver on Shichifuku Street.
+ R: кажется, он назывался "изумрудные холмы". \nна улице шичифуку.
+94 r307#4
+ E: Sounds like we have our next stop, then.
+ R: похоже, у нас есть следующая остановка.
+95 r307#6
+ E: Okay, sounds like we have\nour next stop.
+ R: хорошо, похоже, у нас есть \nследующая остановка.
+96 r308#4
+ E: I mean, I'm no judge of fashion or anything...\nBut this dude really never takes off his shades?
+ R: я, конечно, не знаток моды... \nно этот чувак вообще снимает свои очки?
+97 r308#6
+ E: I don't want to sound all judgey...\nBut he <font_kind=yakuza_italic>never</font_kind> takes the shades off?
+ R: я не хочу показаться занудой... \nно он вообще снимает очки?
+98 r309#4
+ E: Hey, do you have a second?
+ R: эй, у вас есть минутка?
+99 r309#6
+ E: Excuse me, do you have a second?
+ R: извините, у вас есть минутка?
+100 r310#4
+ E: Welcome, sirs! Table for two?
+ R: добро пожаловать, господа! столик на двоих?
+101 r310#6
+ E: Welcome, sirs!\nTable for two?
+ R: добро пожаловать, господа! \nстолик на двоих?
+102 r311#4
+ E: Actually, we want to ask you a question.
+ R: вообще-то, мы хотим задать вам вопрос.
+103 r311#6
+ E: Actually, we want to\nask you a question.
+ R: вообще-то, мы хотим \nзадать вам вопрос.
+104 r312
+ E: This place is a Matsugane joint, yeah?
+ R: это заведение принадлежит мацугане, да?
+105 r313#4
+ E: Hm? Yes, sir.\nWhy do you ask?
+ R: хм? да, сэр. \nпочему вы спрашиваете?
+106 r313#6
+ E: Ah— yes, sir.\nWhy do you ask?
+ R: ах... да, сэр. \nпочему вы спрашиваете?
+107 r314#4
+ E: We're looking for somebody.\nYou know a guy named Tashiro?
+ R: мы ищем одного человека. \nвы знаете парня по имени таширо?
+108 r314#6
+ E: We're looking for somebody.\nEver hear of a Tashiro?
+ R: мы ищем одного человека. \nслышали о таком, таширо?
+109 r315
+ E: Tashiro?
+ R: таширо?
+110 r316#4
+ E: Flashy jacket, always wears his sunglasses.\nYou've gotta know the guy.
+ R: яркая куртка, всегда в солнцезащитных очках. \nвы должны знать этого парня.

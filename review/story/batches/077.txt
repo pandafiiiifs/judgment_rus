@@ -1,0 +1,336 @@
+## speech_list_judge_main_c07
+1 r497#4
+ E: What do you see when you\nlook at Saori-san? Huh!?
+ R: что ты видишь, когда\nсмотришь на саори-сан? а!?
+2 r497#6
+ E: Look at her! What do you see\nwhen you look at Saori-san?
+ R: посмотри на нее! что ты видишь,\nкогда смотришь на саори-сан?
+3 r498#4
+ E: No, it's not that, she's just...\nclearly not into the idea.
+ R: нет, дело не в этом, она просто...\nявно не в восторге от этой идеи.
+4 r498#6
+ E: But, uh...\nSaori-san doesn't seem too into it.
+ R: но, э-э...\nсаори-сан, похоже, не очень-то в восторге.
+5 r499#4
+ E: Why would she be with the way\nyou're approaching it!?
+ R: с чего бы ей быть в восторге от того, как\nвы к ней подходите!?
+6 r499#6
+ E: That's because you two\ncouldn't be ruder about it!
+ R: это потому, что вы двое\nне могли быть грубее!
+7 r500
+ E: Huh?
+ R: а?
+8 r501#4
+ E: Talking about how she doesn't have to be\nthe number one girl or giving her a makeover...
+ R: говорить о том, что ей не обязательно быть\nдевушкой номер один или делать ей макияж...
+9 r501#6
+ E: Saying she doesn't have to be number one,\nor that she has to look younger?
+ R: говорить, что ей не обязательно быть номер один,\nили что ей нужно выглядеть моложе?
+10 r502#4
+ E: If you'd look a little closer,\nmaybe you'd understand!
+ R: если бы вы посмотрели немного внимательнее,\nможет быть, вы бы поняли!
+11 r502#6
+ E: Try looking closer\nand maybe you'll understand!
+ R: попробуйте посмотреть внимательнее,\nи может быть, вы поймете!
+12 r503#4
+ E: Saori-san could be the best hostess in this\nwhole damn town if she wanted to!
+ R: саори-сан могла бы быть лучшей хозяйкой во всем\nэтом чертовом городе, если бы захотела!
+13 r503#6
+ E: Saori-san could be the number one hostess in\nall Kamurocho if she wanted to!
+ R: саори-сан могла бы быть хозяйкой номер один во всем\nкамурочо, если бы захотела!
+14 r504
+ E: Isn't that right, Saori-san?
+ R: разве не так, саори-сан?
+15 r505#4
+ E: ...If you really believe that,\nI guess I could give it a try.
+ R: ...если ты действительно так считаешь,\nя думаю, я могла бы попробовать.
+16 r505#6
+ E: ...If you really believe that,\nI could try it.
+ R: ...если ты действительно так считаешь,\nя могла бы попробовать.
+17 r506#4
+ E: Wait, what!?
+ R: подожди, что!?
+18 r506#6
+ E: Huh!?
+ R: а!?
+19 r507#6
+ E: Huh!?
+ R: а!?
+20 r508
+ E: I'll do it.\nI'll be Kamurocho's number one hostess.
+ R: я сделаю это.\nя буду хозяйкой номер один в камурочо.
+21 r509#4
+ E: That's what I'm talking about!
+ R: вот о чем я говорю!
+22 r509#6 [кальк]
+ E: See what I mean!?
+ R: видишь, что я имею в виду!?
+23 r510#4
+ E: Okay, uh, you can pick out a dress, Yagami-san.\nA-And she'll need a haircut and makeup, too.
+ R: хорошо, э-э, ты можешь выбрать платье, ягами-сан.\nи ей нужна будет стрижка и макияж.
+24 r510#6
+ E: You can pick out a dress, Yagami-san.\nShe'll need a haircut and makeup, too.
+ R: ты можешь выбрать платье, ягами-сан.\nей также понадобятся стрижка и макияж.
+25 r511
+ E: You don't mind shelling out\nfor this, do you?
+ R: ты не против раскошелиться\nна это, не так ли?
+26 r512#4
+ E: Hm? No, it's fine.\nBut... I have to pick the dress?
+ R: хм? нет, все в порядке.\nно... я должен выбирать платье?
+27 r512#6
+ E: Hm? No, but...\ndo I have to pick the dress?
+ R: хм? нет, но...\nя должен выбирать платье?
+28 r513#4
+ E: Don't worry, there's a shop around here that caters\nexclusively to hostesses looking for outfits.
+ R: не волнуйся, здесь есть магазин, который обслуживает\nисключительно хозяек, ищущих наряды.
+29 r513#6
+ E: Don't worry, this is Kamurocho! There's a shop here\nwith clothes especially for hostesses.
+ R: не волнуйся, это камурочо! здесь есть магазин\nс одеждой специально для хозяек.
+30 r514
+ E4: You can't go wrong at a place like that.
+ E6: You can't go wrong\nat a place like that.
+ R: в таком месте ты не ошибешься.
+31 r515#4
+ E: But how's she gonna be the best if she goes\nto the same store as all the other girls?
+ R: но как она станет лучшей, если пойдет\nв тот же магазин, что и все остальные девушки?
+32 r515#6
+ E: But... would the "number one"\nwear the usual stuff...?
+ R: но... стала бы "номер один"\nносить обычные вещи...?
+33 r516#4
+ E: The primary goal here is finding out what Hashiki\nand Shono were talking about, right?
+ R: главная цель - узнать, о чем говорили хашики\nи шоно, верно?
+34 r516#6
+ E: The primary goal here is finding out\nwhat Hashiki and Shono were talking about, right?
+ R: главная цель - узнать,\nо чем говорили хашики и шоно, верно?
+35 r517#4
+ E: ...Yeah.
+ R: ...да.
+36 r517#6
+ E: W-Well, yeah...
+ R: н-ну, да...
+37 r518
+ E: Then stop complaining.
+ R: тогда прекрати жаловаться.
+38 r519#4
+ E: Becoming the best will\njust happen naturally.
+ R: стать лучшей\nпроизойдет само собой.
+39 r519#6
+ E: Becoming number one will\njust happen naturally.
+ R: стать номер один\nпроизойдет само собой.
+40 r520#4
+ E: Let's go, Yagami-san.\nWe have a dress to buy.
+ R: пойдем, ягами-сан.\nнам нужно купить платье.
+41 r520#6
+ E: Well? Let's go.
+ R: ну? пойдем.
+42 r521#4
+ E: See, I knew you had it in you.
+ R: видишь, я знал, что ты на \n это способна.
+43 r521#6
+ E: See!? This is great.
+ R: видишь!? отлично же.
+44 r522#4
+ E: Huh. That worked out just fine.
+ R: хм. все прошло как по маслу.
+45 r522#6
+ E: Well, that worked out.
+ R: ну, все получилось.
+46 r523#4
+ E: Yeah. But I'm kinda afraid of what'll happen\nif things don't go well at the club.
+ R: ага. но я немного боюсь, что будет,\nесли в клубе все пойдет не так.
+47 r523#6
+ E: Yeah. But if things don't go well over there...\nWhat's she gonna do...?
+ R: да. но если там все пойдет не так...\nчто она будет делать...?
+48 r524#4
+ E: I'm sure it'll go great.\nKnowing Saori-san, how could it not?
+ R: уверен, все будет отлично.\nзная саори-сан, как может быть иначе?
+49 r524#6
+ E: It'll be fine. Knowing her,\nshe's got this!
+ R: все будет хорошо. зная ее,\nона справится!
+50 r525
+ E: Genda-sensei wants to speak to you.
+ R: учитель генда хочет поговорить с тобой.
+51 r526#4
+ E: Hey there, Yagami-san.\nTake a seat.
+ R: привет, ягами-сан.\nприсаживайся.
+52 r526#6
+ E: Hey there, Yagami-san.\nYou should go sit.
+ R: привет, ягами-сан.\nсадись.
+53 r527
+ E: Sit down.\nI've got business with you.
+ R: сядь.\nу меня к тебе дело.
+54 r528#4
+ E: Yagami-san!
+ R: ягами-сан!
+55 r528#6
+ E: Yagami-san.
+ R: ягами-сан.
+56 r529#4
+ E: The go-to place for Saori-san's dress\nis Le Marche, over on Showa Street.
+ R: за платьем для саори-сан\nнужно идти в le marche на улице шова.
+57 r529#6
+ E: For Saori-san's dress, you'll want to go to\nLe Marche, over on Showa Street.
+ R: за платьем для саори-сан нужно идти\nв le marche на улице шова.
+58 r530#4
+ E: That's where all the hostesses\nin Kamurocho buy their clothes.
+ R: там все хостес\nв камурочо покупают одежду.
+59 r530#6
+ E: They outfit most hostesses\nin Kamurocho.
+ R: они одевают большинство хостес\nв камурочо.
+60 r531#4
+ E: And... why do you know that, exactly?
+ R: и... откуда ты это знаешь?
+61 r531#6
+ E: ...Hoshino-kun, why do <font_kind=yakuza_italic>you</font_kind>\nknow that, exactly?
+ R: ...хошино-кун, откуда ты\nэто знаешь?
+62 r532
+ E: A good number of our clients\nhappen to be cabaret girls.
+ R: довольно много наших клиентов\nслучаются девушками из кабаре.
+63 r533#4
+ E: Anyway, send me a picture of Saori-san\nonce you've picked a dress out.
+ R: в общем, пришли мне фотографию саори-сан,\nкак только выберешь платье.
+64 r533#6
+ E: Anyway, once you've picked a dress,\nsend me a picture of Saori-san.
+ R: в общем, как только выберешь платье,\nпришли мне фотографию саори-сан.
+65 r534#4
+ E: I'll recommend a good stylist\nbased on what you go with.
+ R: я порекомендую хорошего стилиста\nв зависимости от того, что вы выберете.
+66 r534#6
+ E: Based on the cut, I'll recommend\na good stylist.
+ R: в зависимости от фасона я порекомендую\nхорошего стилиста.
+67 r535#4
+ E: It feels like this really\noughta be you doing this...
+ R: мне кажется, этим действительно\nдолжен заниматься ты...
+68 r535#6
+ E: I really gotta say, you should be\nthe one going...
+ R: я правда должен сказать, тебе стоит\nсамому этим заняться...
+69 r536#4
+ E: I'm ready, Yagami-san.
+ R: я готова, ягами-сан.
+70 r536#6
+ E: Yagami-san, I'm ready.
+ R: ягами-сан, я готова.
+71 r537#4
+ E: Yup, let's do it.\nWe should start with the dress.
+ R: ага, давай сделаем это.\nначнем с платья.
+72 r537#6
+ E: Got it. Okay, let's go...\nWe should start with the dress.
+ R: понял. хорошо, пойдем...\nначнем с платья.
+73 r538
+ E: Good afternoon, sir.\nWelcome to Le Marche.
+ R: добрый день, сэр.\nдобро пожаловать в le marche.
+74 r539#4
+ E: Hey, we're looking for a dress.
+ R: привет, мы ищем платье.
+75 r539#6
+ E: We're here to get a dress\nfor her.
+ R: мы здесь, чтобы купить платье\nдля нее.
+76 r540#4
+ E: Specifically one for a club called Queen Rouge.\nAny recommendations?
+ R: в частности, для клуба queen rouge.\nчто-нибудь посоветуете?
+77 r540#6
+ E: Anything you'd recommend for\na club called the Queen Rouge?
+ R: что-нибудь посоветуете для\nклуба queen rouge?
+78 r541
+ E: But of course, sir.
+ R: конечно, сэр.
+79 r542#6
+ E: Great.
+ R: отлично.
+80 r543#6
+ E: Very well, sir.\nI'll defer the payment until then.
+ R: очень хорошо, сэр.\nя отложу оплату до этого момента.
+81 r544#6
+ E: Appreciated.
+ R: благодарю.
+82 r545#4
+ E: Now then,\nour dresses are right this way.
+ R: теперь,\nнаши платья находятся здесь.
+83 r545#6
+ E: Our dresses are right this way.
+ R: наши платья находятся здесь.
+84 r546#4
+ E: How's it going in there, Saori-san?\nAlmost done?
+ R: как дела, саори-сан?\nуже почти готово?
+85 r546#6
+ E: So, Saori-san?\nAlmost done?
+ R: итак, саори-сан?\nуже почти готово?
+86 r547#4
+ E: Hold on a second.\nI don't usually dress like this.
+ R: подожди секунду.\nя обычно так не одеваюсь.
+87 r547#6
+ E: Hold on a second.\nI'm not really used to this.
+ R: подожди секунду.\nя не очень привыкла к этому.
+88 r548#4
+ E: Y'know, it almost feels\nlike we're on a date.
+ R: знаешь, почти как будто\nмы на свидании.
+89 r548#6
+ E: Y'know... it almost feels like\nwe're a couple on a date.
+ R: знаешь... почти как будто\nмы на свидании.
+90 r549
+ E4: Mafuyu won't be happy about that.
+ E6: Mafuyu's not going to like that.
+ R: мафую это не понравится.
+91 r550#4
+ E: Saori-san. You've known Mafuyu\nsince you were a kid, right?
+ R: саори-сан. ты знаешь мафую\nс детства, верно?
+92 r550#6
+ E: Saori-san... You two have been friends\nsince you were a kid, right?
+ R: саори-сан... вы дружите\nс детства, верно?
+93 r551
+ E: Yes, we were close in our early teens. But then we\ngrew distant and didn't reconnect until law school.
+ R: да, мы были близки в раннем подростковом возрасте. но потом мы\nотдалились и не общались до юридического факультета.
+94 r552#4
+ E: Right, I remember now.
+ R: точно, я вспомнил.
+95 r552#6
+ E: I remember now.
+ R: вспомнил.
+96 r553
+ E: Mafuyu's family was wealthy,\nso she knew how to socialize.
+ R: семья мафую была богатой,\nпоэтому она знала, как общаться.
+97 r554#4
+ E: Whereas I preferred to keep to myself.\nMy classmates often bullied me.
+ R: а я предпочитала быть одна.\nодноклассники часто издевались надо мной.
+98 r554#6
+ E: Whereas all I did was keep to myself.\nMy classmates often bullied me.
+ R: а я только и делала, что держалась особняком.\nодноклассники часто издевались надо мной.
+99 r556#4
+ E: But whenever anything got too bad,\nMafuyu was always there to protect me.
+ R: но всякий раз, когда что-то становилось слишком плохо,\nмафую всегда была рядом, чтобы защитить меня.
+100 r556#6
+ E: But Mafuyu was always there to protect me\nwhenever anything bad happened.
+ R: но мафую всегда была рядом, чтобы защитить меня,\nкогда случалось что-то плохое.
+101 r557#4
+ E: Even then,\nshe wanted to be a prosecutor.
+ R: даже тогда\nона хотела стать прокурором.
+102 r557#6
+ E: Even then, she wanted to be\na prosecutor.
+ R: даже тогда она хотела стать\nпрокурором.
+103 r558#4
+ E: She didn't know it at the time,\nbut I really respected her.
+ R: она не знала этого тогда,\nно я очень уважала ее.
+104 r558#6
+ E: And I, well... I really respected her.\nThough she had no idea.
+ R: а я, ну... я очень уважала ее.\nхотя она и не подозревала.
+105 r559#4
+ E: Is that why you decided\nto go into law?
+ R: вот почему ты решила\nизучать право?
+106 r559#6
+ E: So... is that why you decided\nto go into law?
+ R: так... вот почему ты решила\nизучать право?
+107 r560#4
+ E: Yes. At first,\nI wanted to be a prosecutor, too.
+ R: да. сначала\nя тоже хотела стать прокурором.
+108 r560#6
+ E: Yes. At first, I wanted to\nbe a prosecutor, too.
+ R: да. сначала я тоже хотела\nстать прокурором.
+109 r561#4
+ E: But ultimately, protecting the weak fits my\npersonality better than punishing evil.
+ R: но в конечном счете, защита слабых подходит моей\nличности больше, чем наказание зла.
+110 r561#6
+ E: But ultimately, protecting the weak fits my personality\nbetter than punishing evil.
+ R: но в конечном счете, защита слабых больше подходит моей личности,\nчем наказание зла.
+111 r563#4
+ E: Sorry, Yagami-san.\nI'm not normally this talkative.
+ R: извини, ягами-сан.\nя обычно не такая болтливая.

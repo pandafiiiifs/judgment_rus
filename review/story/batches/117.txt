@@ -1,0 +1,292 @@
+## speech_list_judge_main_c11
+1 r114#6
+ E: Probably. Though I hadn't met the man myself.\nHe did his work through a contact.
+ R: возможно. хотя я сам не встречался с этим человеком.\nон работал через контакт.
+2 r115
+ E: <color=ｍonologue>(I see. So there was a middleman that connected\nthe Kamurocho yakuza to the ADDC.)</color>
+ R: <color=ｍonologue>(понятно. значит, был посредник, который связывал\nякудза камурочо с addc.)</color>
+3 r116#6
+ E: Someone else? Who?
+ R: кто-то ещё? кто?
+4 r117#4
+ E: Guy by the name of Ishimatsu.
+ R: парень по имени исимацу.
+5 r117#6
+ E: Strange guy. Went by Ishimatsu.
+ R: странный парень. звали исимацу.
+6 r118#4
+ E: Short little guy. Always had this creepy\nfuckin' smile on his face.
+ R: невысокий парень. всегда с этой жуткой\nухмылкой на лице.
+7 r118#6
+ E: He was short, and always wearing\nthis creepy fuckin' smile.
+ R: он был невысоким и всегда носил\nэту жуткую, блядь, ухмылку.
+8 r119#4
+ E: At the time, we all thought this was gonna be\na one-off.\nDidn't do much prying, y'know.
+ R: в то время мы все думали, что это будет\nразовое дело.\nне особо любопытствовали, знаешь ли.
+9 r119#6
+ E: At the time, we all thought this was gonna be a one-off.\nDidn't do much prying, y'know?
+ R: в то время мы все думали, что это будет разовое дело.\nне особо любопытствовали, знаешь ли.
+10 r120#4
+ E: Never even knew why they wanted the guy dead.\nWe just took the 10 mil and did what we were asked.
+ R: даже не знали, почему они хотели смерти этого парня.\nмы просто взяли 10 миллионов и сделали то, что нас попросили.
+11 r120#6
+ E: Never even knew why they wanted Hashiki dead.\nJust took the ten mil and did our job.
+ R: даже не знал, почему они хотели смерти хасики.\nпросто взяли десять миллионов и сделали свою работу.
+12 r121#4
+ E: They wanted him to die\ndiscreetly, though... right?
+ R: но они хотели, чтобы он умер\nскрытно... верно?
+13 r121#6
+ E: They wanted him to die discreetly,\nthough, right?
+ R: но они хотели, чтобы он умер скрытно,\nверно?
+14 r122
+ E: Pretty much... so he did.\nIshimatsu took a real shine to us after that.
+ R: типа того... так он и умер.\nисимацу после этого к нам проникся.
+15 r123#4
+ E: Few months later,\nhe was back with another job.
+ R: несколько месяцев спустя\nон вернулся с другим делом.
+16 r123#6
+ E: Few months later, he was back\nwith another job for us.
+ R: несколько месяцев спустя он вернулся\nс другим делом для нас.
+17 r124#4
+ E: And that was?
+ R: и каким же?
+18 r124#6
+ E: Another job?
+ R: с другим делом?
+19 r125#4
+ E: Well... Gathering test subjects for their AD-9\nexperiments. And disposing of the bodies.
+ R: ну... собирать испытуемых для\nэкспериментов с ad-9. и избавляться от тел.
+20 r125#6
+ E: Yeah... Gathering test subjects for AD-9 experiments.\nAnd disposing of the bodies.
+ R: ага... собирать испытуемых для экспериментов с ad-9.\nи избавляться от тел.
+21 r126#4
+ E: Ichinose...
+ R: итиносэ...
+22 r126#6
+ E: Ichinose.
+ R: итиносэ.
+23 r127#4
+ E: So the Ministry of Health is in on this,\ntoo... It goes all the way up...
+ R: так министерство здравоохранения тоже в этом замешано?\nэто тянется до самых верхов...
+24 r127#6
+ E: The guy from the Ministry of Health?\nThey're in on this too?
+ R: парень из министерства здравоохранения?\nони тоже в этом замешаны?
+25 r128#4
+ E: Maybe it does.\nYou familiar with the Medical Institute?
+ R: может быть, и так.\nты знаком с медицинским институтом?
+26 r128#6
+ E: Seems like it. How about the Medical Institute?\nYou familiar?
+ R: похоже, что так. как насчёт медицинского института?\nзнаком с ним?
+27 r129
+ E: <color=ｍonologue>(The Medical Institute... That's the organization\nthat runs the ADDC.)</color>
+ R: <color=ｍonologue>(медицинский институт... это организация,\nкоторая управляет центром разработки лекарств от деменции.)</color>
+28 r130#4
+ E: Yeah.
+ R: да.
+29 r130#6
+ E: Mhm.
+ R: м-м.
+30 r131#4
+ E: It's home to the ADDC, and it makes a comfy place\nfor all the Health Ministry execs to go retire.
+ R: он заведует центром разработки лекарств от деменции, и это уютное местечко,\nкуда уходят на пенсию все чиновники министерства здравоохранения.
+31 r131#6
+ E: It's home to the ADDC, and its where\nHealth Ministry execs go to retire.
+ R: он заведует центром разработки лекарств от деменции, и туда уходят\nна пенсию чиновники министерства здравоохранения.
+32 r132
+ E4: Well, it just so happens that the guy who founded\nit twenty years ago... was none other than Ichinose.
+ E6: Well, just so happens that the guy who founded\nit twenty years ago... was none other than Ichinose.
+ R: так вот, так уж вышло, что парень, который основал\nего двадцать лет назад... был не кто иной, как итиносэ.
+33 r133#4
+ E: He rode that success\nall the way up to vice minister.
+ R: на этом успехе он дослужился\nдо вице-министра.
+34 r133#6
+ E: Then he rode that success\nall the way up to vice minister.
+ R: затем на этом успехе он дослужился\nдо вице-министра.
+35 r134
+ E: In other words, his whole legacy's\nriding on the ADDC.
+ R: другими словами, всё его наследие\nдержится на центре разработки лекарств от деменции.
+36 r135#4
+ E: AD-9's gotta come out on top\nfor him to stay on top.
+ R: ad-9 должен выстрелить,\nчтобы он остался на плаву.
+37 r135#6
+ E: And if he wants to stay on top,\nAD-9's gotta be a winner.
+ R: и если он хочет остаться на плаву,\nad-9 должен стать хитом.
+38 r136#4
+ E: And he's willing to murder\nto make sure that happens?
+ R: и ради этого он готов убивать?
+39 r136#6
+ E: And to ensure that...\nhe'd stoop to murder?
+ R: и чтобы гарантировать это...\nон готов пойти на убийство?
+40 r137
+ E: Yup.
+ R: ага.
+41 r138#4
+ E: Ichinose's not the only\none profiting, either.
+ R: итиносэ не единственный,\nкто получает прибыль.
+42 r138#6
+ E: AD-9's got a lot of backers...
+ R: у ad-9 много сторонников...
+43 r139#4
+ E: There are tons of parties involved.\nAll being promised this much cash or that favor.
+ R: там задействовано много сторон.\nвсем обещают кучу денег или те или иные услуги.
+44 r139#6
+ E: Ichinose's not the only one profiting.\nOthers are being promised big cash, favors...
+ R: итиносэ не единственный, кто получает прибыль.\nдругим обещают большие деньги, услуги...
+45 r140#4
+ E: If people have to die for AD-9\nto succeed... so be it.
+ R: если ради успеха ad-9 должны умирать люди...\nтак тому и быть.
+46 r140#6
+ E: Doesn't matter how many have to die.\nThey can't afford to fail now.
+ R: неважно, сколько людей должно умереть.\nтеперь они не могут позволить себе провал.
+47 r142#4
+ E: This shit got real serious\nreal quick, didn't it?
+ R: это дерьмо стало очень серьёзным\nочень быстро, не так ли?
+48 r142#6
+ E: This is turnin' into some\nserious shit, huh?
+ R: это превращается в какое-то\nсерьёзное дерьмо, а?
+49 r143#4
+ E: We in over our heads?
+ R: мы не вляпались?
+50 r143#6
+ E: You sure we'll be okay here?
+ R: ты уверен, что с нами всё \n будет в порядке?
+51 r144#4
+ E: In the end, maybe it was my own incompetence\nthat led Hamura down this path...
+ R: в конце концов, возможно, именно моя некомпетентность\nпривела хамуру на этот путь...
+52 r144#6
+ E: In the end, maybe this is all my fault.\nMy incompetence led Hamura down this path...
+ R: в конце концов, возможно, это всё моя вина.\nмоя некомпетентность привела хамуру на этот путь...
+53 r145#4
+ E: Here's a question. Why'd you go after\nKyorei guys for the experiments?
+ R: вот вопрос. почему вы выбрали\nпарней из кёрэй для экспериментов?
+54 r145#6
+ E: Here's a question.\nWhy'd you go after Kyorei guys for the experiments?
+ R: вот вопрос.\nпочему вы выбрали парней из кёрэй для экспериментов?
+55 r146
+ E: Just following Shono's orders.
+ R: просто выполняли приказы сёно.
+56 r147#4
+ E: ...Shono told you to?
+ R: ...сёно велел вам?
+57 r147#6
+ E: ...Shono asked for them?
+ R: ...сёно попросил их?
+58 r148#4
+ E: Yup. He said there was a chance of the subject\ndyin' when we gave 'em the AD-9.
+ R: ага. он сказал, что есть шанс, что испытуемый\nумрёт, когда мы дадим ему ad-9.
+59 r148#6
+ E: Yup. AD-9 was potentially lethal as it was,\naccording to him.
+ R: ага. по его словам, ad-9 в \n его нынешнем виде был потенциально смертелен.
+60 r149
+ E: Now if regular old civilians started disappearing,\nthat'd make the news in no time.
+ R: если бы начали пропадать обычные гражданские,\nэто бы сразу попало в новости.
+61 r151#4
+ E: But nobody'd notice a few missing\nyakuza during a turf war.
+ R: но никто бы не заметил пропажи нескольких\nякудза во время войны за территорию.
+62 r151#6
+ E: But... nobody'd notice a few missing yakuza\nduring a turf war.
+ R: но... никто бы не заметил пропажи нескольких якудза\nво время войны за территорию.
+63 r152#4
+ E: Only natural there'd be\nsome casualties, yeah?
+ R: вполне естественно, что будут\nкакие-то потери, да?
+64 r152#6
+ E: After all, only natural there'd be\nsome casualties.
+ R: в конце концов, вполне естественно, что будут\nкакие-то потери.
+65 r153#4
+ E: I guess so.
+ R: наверное.
+66 r153#6
+ E: ...I guess.
+ R: ...наверное.
+67 r154#4
+ E: That wasn't the only reason, though.
+ R: но это была не единственная причина.
+68 r154#6
+ E: He had one more reason.
+ R: у него была ещё одна причина.
+69 r155#4
+ E: Shono said he didn't wanna perform\ndangerous experiments on innocent civilians.
+ R: сёно сказал, что не хочет проводить\nопасные эксперименты на невинных гражданских.
+70 r155#6
+ E: See, Shono... He didn't wanna perform\ndangerous experiments on innocent civilians.
+ R: понимаешь, сёно... он не хотел проводить\nопасные эксперименты на невинных гражданских.
+71 r156#4
+ E: And what, these yakuza\ndeserved this somehow?
+ R: и что, эти якудза\nкак-то заслужили это?
+72 r156#6
+ E: So because they're yakuza,\nthey're disposable?
+ R: так значит, раз они якудза,\nони расходный материал?
+73 r157
+ E4: The Kajihira Group was the one trying\nto shut down the ADDC to begin with.
+ E6: The Kajihira Group was the one trying to\nshut down the ADDC to begin with.
+ R: группировка кадзихира изначально пыталась\nзакрыть центр разработки лекарств от деменции.
+74 r158#4
+ E: And the Kyorei were Kajihira's lapdogs.
+ R: а кёрэй были цепными псами кадзихиры.
+75 r158#6
+ E: Plus, he figured the Kyorei were\njust his lapdogs.
+ R: к тому же, он считал кёрэй\nвсего лишь его цепными псами.
+76 r159#4
+ E: A couple of dead thugs\ndidn't weigh on him too much.
+ R: пара мёртвых головорезов\nего не сильно тяготила.
+77 r159#6
+ E: So a couple dead thugs?\nIt didn't weigh on him too much.
+ R: так что пара мёртвых головорезов?\nэто не сильно его тяготило.
+78 r160#4
+ E: But don't shoot the messenger.\nShono's the one who said it.
+ R: но не убивайте гонца.\nэто сёно так сказал.
+79 r160#6
+ E: Don't shoot the messenger here.\nShono's the one who said it.
+ R: не убивайте гонца.\nэто сёно так сказал.
+80 r161#4
+ E: You'll keep talking if you know what's good for you.\nUnless you wanna go back to the hard way. I'm all for it.
+ R: лучше продолжай говорить, если хочешь жить.\nили хочешь вернуться к жёсткому методу? я не против.
+81 r161#6
+ E: Just keep talkin' for us, buddy.\nOnce you're done, I can get to the fun part.
+ R: просто продолжай говорить, приятель.\nкак закончишь, я смогу перейти к самому интересному.
+82 r162#4
+ E: What else could you\npossibly wanna know?
+ R: что ещё вы\nмогли бы хотеть узнать?
+83 r162#6
+ E: Tsk... Haven't I told you\neverything already?
+ R: тц... разве я тебе\nуже всё не рассказал?
+84 r163#4
+ E: Actually, I've got one more thing.
+ R: вообще-то, у меня есть ещё кое-что.
+85 r163#6
+ E: Nope. I've got something.
+ R: не-а. у меня кое-что есть.
+86 r164
+ E: Oh yeah?
+ R: да неужели?
+87 r165#4
+ E: You made it sound earlier like you weren't that involved\nin the killings. But that's not the whole truth, is it?
+ R: ранее ты говорил, что не был так уж замешан\nв убийствах. но это не вся правда, не так ли?
+88 r165#6
+ E: When I asked, it sounded like you weren't that involved\nin the Mole's killings. But that's not the whole truth, is it?
+ R: когда я спросил, ты говорил, что не был так уж замешан\nв убийствах крота. но это не вся правда, не так ли?
+89 r167#4
+ E: In fact, I have something that shows you actively\nhelped carry out the Kyorei killings.
+ R: на самом деле, у меня есть доказательство, что ты активно\nучаствовал в убийствах кёрэй.
+90 r167#6
+ E: In fact, I have proof that shows you\nactively helped carry out the Kyorei killings. Here...
+ R: на самом деле, у меня есть доказательство, что ты\nактивно участвовал в убийствах кёрэй. вот...
+91 r168
+ E: <color=ｍonologue>(The proof that Hamura took part in\nattacking the Kyorei Clan is...)</color>
+ R: <color=ｍonologue>(доказательство того, что хамура принимал участие в\nнападении на клан кёрэй, это...)</color>
+92 r169#4
+ E: Take a look at this.
+ R: взгляни на это.
+93 r169#6
+ E: Take a look.
+ R: взгляни.
+94 r170#4
+ E: The security camera behind Amour, where the third\nvictim, Toshiro Kume, was abducted.
+ R: камера наблюдения за "амуром", где была похищена третья\nжертва, тосиро кумэ.
+95 r170#6
+ E: When the third victim, Toshiro Kume, was abducted,\nthere was a security camera behind Amour.
+ R: когда была похищена третья жертва, тосиро кумэ,\nза "амуром" была камера наблюдения.
+96 r171
+ E4: It was broken at the time of the murder.
+ E6: At the time of the murder,\nit was broken.
+ R: во время убийства\nона была сломана.

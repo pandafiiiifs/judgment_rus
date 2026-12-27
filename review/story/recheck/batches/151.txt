@@ -1,0 +1,162 @@
+## speech_list_judge_main_c13
+1 r305#4 [калька; калька]
+ -1 Haha, real funny. | ха-ха, очень смешно.
+ E: This isn't a joke.\nWe're dead serious.
+ O: это не шутка. \nмы абсолютно серьёзны.
+ N: это не шутка.\nмы совершенно серьёзно.
+ W: «мы абсолютно серьёзны» — дословно
+ +1 Please, Yagami-san. We're going up against\nthe people who murdered Emi-san. | пожалуйста, ягами-сан. мы идём против\nтех, кто убил эми-сан.
+2 r308#4 [грамматика; ты/вы, род, склонение]
+ -1 Please, Yagami-san. We're going up against\nthe people who murdered Emi-san. | пожалуйста, ягами-сан. мы идём против\nтех, кто убил эми-сан.
+ E: Do it for her.\nFor Okubo-san.
+ O: сделайте это ради неё. \nради окубо-сан.
+ N: сделайте это ради неё.\nради окубо-сана.
+ W: «окубо-сан» не склонено
+ +1 And for Shintani-sensei. | и ради шинтани-сенсея.
+3 r311#4 [калька; калька]
+ -1 It's time for you to show the world\nwhat you think is right. | пришло время показать миру,\nчто вы считаете правильным.
+ E: No more running.
+ O: больше не нужно бежать.
+ N: хватит убегать.
+ W: «no more running» → не «больше не нужно бежать»
+ +1 Yeah... I guess so. | да... наверное, так.
+4 r311#6 [калька; калька]
+ -1 Like you said. If you want to show the world\nyour ideals, now's the time. | как вы и сказали. если вы хотите показать миру\nсвои идеалы, сейчас самое время.
+ E: No more running.
+ O: больше не нужно бежать.
+ N: хватит убегать.
+ W: «no more running» → не «больше не нужно бежать»
+ +1 ...I guess not. | ...пожалуй, так.
+5 r312#6 [смысл; смысл]
+ -1 No more running. | хватит убегать.
+ E: ...I guess not.
+ O: ...наверное, нет.
+ N: ...пожалуй, так.
+ W: «I guess not» — согласие («святых нет»), а «наверное, нет» звучит как возражение (тот же текст и оригинал, что у speech_list_judge_main_c04:table/#289:#6)
+ +1 I'll let Genda-sensei and Ayabe-san know\nright away. | я немедленно сообщу генде-сенсею и аябэ-сану.
+6 r313#4 [грамматика; ты/вы, род, склонение]
+ -1 Yeah... I guess so. | да... наверное, так.
+ E: I'll let Genda-sensei and Ayabe-san\nknow right away.
+ O: я немедленно сообщу генде-сенсею и аябэ-сан.
+ N: я немедленно сообщу генде-сенсею и аябэ-сану.
+ W: «аябэ-сан» не склонено
+ +1 This is bound to make headlines.\nI can see it now... | это точно попадёт в заголовки.\nя уже вижу...
+7 r313#6 [грамматика; ты/вы, род, склонение]
+ -1 ...I guess not. | ...пожалуй, так.
+ E: I'll let Genda-sensei and Ayabe-san know\nright away.
+ O: я немедленно сообщу генде-сенсею и аябэ-сан.
+ N: я немедленно сообщу генде-сенсею и аябэ-сану.
+ W: «аябэ-сан» не склонено
+ +1 Just imagine! This might even\nmake headlines, right? | только представь! это может даже\nпопасть в заголовки, верно?
+8 r330#4 [калька; калька]
+ -1 Huh? One second. | а? секунду.
+ E: It's Izumida. Now that I think about it,\nhe left a message earlier, too.
+ O: это изумида. теперь, когда я вспоминаю, \nон и раньше оставлял сообщение.
+ N: это изумида. кстати,\nон и раньше оставлял сообщение.
+ W: «now that I think about it» → не «теперь, когда я вспоминаю»
+ +1 Did you listen to it? | ты его слушал?
+9 r330#6 [калька; калька]
+ -1 Huh? One second. | а? секунду.
+ E: It's Izumida. Now that I think about it,\nhe left a message earlier, too.
+ O: это изумида. теперь, когда я вспоминаю, \nон и раньше оставлял сообщение.
+ N: это изумида. кстати,\nон и раньше оставлял сообщение.
+ W: «now that I think about it» → не «теперь, когда я вспоминаю»
+ +1 Did you listen to it? | ты его слушал?
+10 r349#4 [калька; калька]
+ -1 It has nothing to do with you. | тебя это не касается.
+ E: Then how about I guess?
+ O: тогда как насчёт того, чтобы я \n угадал?
+ N: тогда давай я\nугадаю?
+ W: «как насчёт того, чтобы я угадал» — дословно
+ +1 Huh? | а?
+11 r349#6 [калька; калька]
+ -1 It has nothing to do with you. | тебя это не касается.
+ E: How 'bout I guess?
+ O: как насчёт того, чтобы я угадал?
+ N: давай я угадаю?
+ W: то же
+ +1 Huh? | а?
+12 r362#6 [калька; калька]
+ -1 What, badmouthing your boss? | что, наговариваешь на своего босса?
+ E: You wouldn't have some comments\non Morita's behavior... right?
+ O: у тебя не найдётся комментариев\nо поведении мориты?.. верно?
+ N: тебе ведь есть что сказать\nо поведении мориты... верно?
+ W: «у тебя не найдётся комментариев» — дословно
+ +1 ...I see what you're getting at. | ...я понимаю, к чему ты ведёшь.
+13 r364#6 [смысл; смысл]
+ -1 ...I see what you're getting at. | ...я понимаю, к чему ты ведёшь.
+ E: Before... What happened with the chief prosecutor\nand that Ministry bureaucrat... It wasn't normal.
+ O: раньше... то, что случилось с главным прокурором\nи тем бюрократом из министерства... это было ненормально.
+ N: сегодня... то, что произошло между главным прокурором\nи тем бюрократом из министерства... это было ненормально.
+ W: «before...» — раньше сегодня, а не «раньше...» в начале фразы
+ +1 Not normal? That's a bit of\nan understatement.  | ненормально? это ещё\nмягко сказано.
+14 r369#4 [калька; калька]
+ -1 What are you implying? | на что ты намекаешь?
+ E: Chief Prosecutor Morita is part of a conspiracy\nto push AD-9 through, no matter the cost.
+ O: главный прокурор морита является частью заговора\nпо продвижению ад-9 любой ценой.
+ N: главный прокурор морита замешан в заговоре,\nцель которого — любой ценой протолкнуть ад-9.
+ W: «является частью заговора по продвижению» — канцелярит
+ +1 Do you have proof of that? | у тебя есть доказательства?
+15 r371#4 [калька; калька]
+ -1 Do you have proof of that? | у тебя есть доказательства?
+ E: This. I got it from Mafuyu.
+ O: вот. я получил это от мафую.
+ N: вот. мне это дала мафую.
+ W: «я получил это от мафую» — дословно
+ +1 It's a case file detailing a domestic murder\nwithin Morita's family. Sound familiar? | это дело об убийстве на бытовой почве\nв семье мориты. знакомо звучит?
+16 r378#4 [калька; калька]
+ -1 How far will you go, Izumida? | как далеко ты зайдёшь, изумида?
+ E: Would you be willing to bring\nyour own boss to justice?
+ O: готов ли ты привлечь\nк ответственности своего собственного босса?
+ N: готов ли ты привлечь к ответственности\nсобственного начальника?
+ W: «своего собственного босса» — дословно
+ +1 Of course. Ask a hundred prosecutors,\nand they'd answer the same way. | конечно. спроси сотню прокуроров,\nи они ответят так же.
+17 r381#4 [калька; калька]
+ -1 Huh. Maybe you're not\nas bad as I thought. | хм. может, ты и не\nтак плох, как я думал.
+ E: This incident is what gave Morita motivation\nto support AD-9. That's how I see it, at least.
+ O: этот инцидент и дал морите мотивацию\nподдерживать ад-9. по крайней мере, я так это вижу.
+ N: этот случай и стал для мориты причиной\nподдерживать ад-9. по крайней мере, я так считаю.
+ W: «дал морите мотивацию» — дословно
+ +1 <color=ｍonologue>(Heh, glad Izumida's loyalty lies with the law.)</color> | <color=ｍonologue>(хех, хорошо, что изумида\nверен закону.)</color>
+18 r381#6 [калька; калька]
+ -1 ...Maybe you're not so bad. | ...может, ты и не так плох.
+ E: This incident is what gave Morita motivation\nto support AD-9. That's how I see it, at least.
+ O: этот инцидент и дал морите мотивацию\nподдерживать ад-9. по крайней мере, я так это вижу.
+ N: этот случай и стал для мориты причиной\nподдерживать ад-9. по крайней мере, я так считаю.
+ W: «дал морите мотивацию» — дословно
+ +1 <color=ｍonologue>(Heh, glad Izumida's loyalty lies with the law.)</color> | <color=ｍonologue>(хех, хорошо, что изумида\nверен закону.)</color>
+19 r382#4 [калька; калька]
+ -1 This incident is what gave Morita motivation\nto support AD-9. That's how I see it, at least. | этот случай и стал для мориты причиной\nподдерживать ад-9. по крайней мере, я так считаю.
+ E: <color=ｍonologue>(Heh, glad Izumida's loyalty lies with the law.)</color>
+ O: <color=ｍonologue>(хех, рад, что преданность изумиды на \n стороне закона.)</color>
+ N: <color=ｍonologue>(хех, хорошо, что изумида\nверен закону.)</color>
+ W: «преданность изумиды на стороне закона» — дословно
+ +1 This is tragic... | это трагично...
+20 r382#6 [калька; калька]
+ -1 This incident is what gave Morita motivation\nto support AD-9. That's how I see it, at least. | этот случай и стал для мориты причиной\nподдерживать ад-9. по крайней мере, я так считаю.
+ E: <color=ｍonologue>(Heh, glad Izumida's loyalty lies with the law.)</color>
+ O: <color=ｍonologue>(хех, рад, что преданность изумиды на \n стороне закона.)</color>
+ N: <color=ｍonologue>(хех, хорошо, что изумида\nверен закону.)</color>
+ W: «преданность изумиды на стороне закона» — дословно
+ +1 This is horrible... | это ужасно...
+21 r384#6 [единообразие; единообразие]
+ -1 This is horrible... | это ужасно...
+ E: Homicide in his own family.\nA caretaker murder.
+ O: убийство в его собственной семье.\nубийство при опеке.
+ N: убийство в его собственной семье.\nубийство из-за ухода за больной.
+ W: «caretaker murder» — как в предыдущей сцене; «при опеке» — калька
+ +1 Morita's doing what he thinks is right in all this.\nLike earlier... He'll even suppress evidence for it. | морита делает то, что считает правильным.\nкак сегодня... ради этого он даже скроет улики.
+22 r386#4 [калька; калька]
+ -1 Yeah. His sick mom,\nstrangled to death by his own brother... | да. его больная мать,\nзадушенная его собственным братом...
+ E: Morita's doing what he thinks is right in all this.\nThat's why he suppressed evidence earlier.
+ O: морита делает то, что считает правильным во всём этом.\nвот почему он скрыл улики ранее.
+ N: морита делает то, что считает правильным.\nпоэтому он и скрыл улики.
+ W: «во всём этом», «ранее» — дословно
+ +1 Back at Shono's lab, I mean. | в смысле, тогда в\nлаборатории сёно.
+23 r386#6 [калька; калька]
+ -1 Homicide in his own family.\nA caretaker murder. | убийство в его собственной семье.\nубийство из-за ухода за больной.
+ E: Morita's doing what he thinks is right in all this.\nLike earlier... He'll even suppress evidence for it.
+ O: морита делает то, что считает правильным во всём этом.\nкак и раньше... он даже скроет улики ради этого.
+ N: морита делает то, что считает правильным.\nкак сегодня... ради этого он даже скроет улики.
+ W: то же
+ +1 What you saw at Shono's lab. | то, что ты видел в лаборатории\nсёно.

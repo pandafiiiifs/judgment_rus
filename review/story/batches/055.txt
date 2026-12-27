@@ -1,0 +1,303 @@
+## speech_list_judge_main_c05
+1 r530#6
+ E: See? The story's airtight, Yagami.
+ R: видишь? все сходится, ягами.
+2 r531
+ E: I know you're getting into this,\nbut come on.
+ R: я знаю, что ты втягиваешься в это,\nно давай же.
+3 r532
+ E: Just give it up already.\nYou don't have a chance.
+ R: просто сдавайся уже.\nу тебя нет шансов.
+4 r533
+ E: Even though Okubo says he's innocent?
+ R: даже если окубо говорит, что он \n невиновен?
+5 r534
+ E: I promised him we'd do\neverything we could.
+ R: я обещал ему, что мы сделаем\nвсе возможное.
+6 r535#4
+ E: Not my problem.\nYou shouldn't make promises you can't keep.
+ R: не моя проблема.\nне стоит давать обещания, которые ты не можешь сдержать.
+7 r535#6
+ E: Not my problem.\nDon't make promises you can't keep.
+ R: не моя проблема.\nне давай обещания, которые ты не можешь сдержать.
+8 r536#4
+ E: ...Fine, then I'll do it alone.\nYou don't have to be involved.
+ R: ...ладно, тогда я сделаю это сам.\nтебе не обязательно участвовать.
+9 r536#6
+ E: Fine, then I'll do it alone!\nYou can sit this one out, Shintani-sensei.
+ R: ладно, тогда я сделаю это сам!\nможешь оставаться в стороне, синтани-сенсей.
+10 r537#4
+ E: Even if I'm not...\nThe loss'll hurt Genda-sensei's reputation.
+ R: даже если я не буду...\nпоражение повредит репутации гэнды-сенсея.
+11 r537#6
+ E: Even if I did...\nYour loss'll hurt Genda-sensei's reputation.
+ R: даже если я и буду...\nтвое поражение повредит репутации гэнды-сенсея.
+12 r538#4
+ E: I'm sorry, but our client says he's innocent.\nI can't back down from this.
+ R: прости, но наш клиент говорит, что он невиновен.\nя не могу отступить.
+13 r538#6
+ E: I'm sorry? Our client says he's innocent.\nI can't back down from this.
+ R: прости? наш клиент говорит, что он невиновен.\nя не могу отступить.
+14 r540#4
+ E: ...Fine.\nI'll be in the lobby.
+ R: ...ладно.\nя буду в вестибюле.
+15 r540#6
+ E: ...Do what you want.\nI'll be in the lobby.
+ R: ...делай, что хочешь.\nя буду в вестибюле.
+16 r542#4
+ E: Um, if you like... I could take you\nto see Waku-san's room again.
+ R: эм, если хотите... я могу отвести вас\nснова посмотреть комнату ваку-сана.
+17 r542#6
+ E: Um, if you'd like...\nI could take you to see Waku-san's room again.
+ R: эм, если хотите...\nя могу отвести вас снова посмотреть комнату ваку-сана.
+18 r543
+ E4: You don't mind?\nThat would be great.
+ E6: You don't mind?\nThat'd be great.
+ R: вы не возражаете?\nбыло бы здорово.
+19 r544
+ E: <color=ｍonologue>(Here I am again. Don't really see\nanything out of the ordinary, though.)</color>
+ R: <color=ｍonologue>(я снова здесь. не вижу ничего\nнеобычного, правда.)</color>
+20 r545
+ E: Um... Are you finished?
+ R: эм... вы закончили?
+21 r546#4
+ E: Not yet.\nJust a little longer.
+ R: еще нет.\nеще немного.
+22 r546#6
+ E: Not yet.\nI'm still looking around.
+ R: еще нет.\nя еще осматриваюсь.
+23 r547#4
+ E: Yeah, I've seen what I need.\nAnything else you can share?
+ R: да, я увидел все, что нужно.\nможете еще что-нибудь рассказать?
+24 r547#6
+ E: All right, I've seen all I need to see.\nAnything else?
+ R: хорошо, я все увидел.\nчто-нибудь еще?
+25 r548
+ E: How long will Okubo-san's sentence be?
+ R: какой срок будет у окубо-сана?
+26 r549
+ E: Huh?
+ R: а?
+27 r550
+ E: If he's found guilty, that is.
+ R: если его признают виновным, конечно.
+28 r551#4
+ E: Probably 10 years, maybe more.\nIt's hard to say for sure.
+ R: наверное, 10 лет, может больше.\nтрудно сказать наверняка.
+29 r551#6
+ E: Ten years...? Maybe more.\nIt's hard to say for sure.
+ R: десять лет...? может больше.\nтрудно сказать наверняка.
+30 r552#4
+ E: And what if he confesses?\nWould they shorten his sentence?
+ R: а если он признается?\nсократят ли ему срок?
+31 r552#6
+ E: And what if he confesses?\nWould they shorten Okubo-san's sentence?
+ R: а если он признается?\nсократят ли окубо-сану срок?
+32 r553#4
+ E: At the very least, it'd make a better impression\nthan insisting he didn't do it.
+ R: по крайней мере, это произведет лучшее впечатление,\nчем настаивать на своей невиновности.
+33 r553#6
+ E: I'm sure the prosecution would appreciate it.\nMore than pleading innocence, at least.
+ R: уверен, обвинение это оценит.\nпо крайней мере, больше, чем отрицание.
+34 r554
+ E4: But you're still going to push an innocent plea?\nEven though Okubo-san is the one who'll suffer for it?
+ E6: But that's the plea you'll enter, right?\nEven though Okubo-san is the one who'll suffer for it?
+ R: но вы все равно будете настаивать на невиновности?\nдаже если из-за этого пострадает окубо-сан?
+35 r555#4
+ E: If he's really not guilty,\nhe won't have to. I'll win.
+ R: если он действительно не виновен,\nему не придется страдать. я выиграю.
+36 r555#6
+ E: If he's really innocent, he won't suffer.\nI'll win.
+ R: если он действительно невиновен, он не пострадает.\nя выиграю.
+37 r557#4
+ E: But to be perfectly honest,\nthis is my first criminal case.
+ R: но если честно,\nэто мое первое уголовное дело.
+38 r557#6
+ E: If I'm being honest, though...\nThis is my first criminal case.
+ R: если честно...\nэто мое первое уголовное дело.
+39 r558#4
+ E: ...What?
+ R: ...что?
+40 r558#6
+ E: What?
+ R: что?
+41 r559#4
+ E: Civil cases have been a mixed bag for me,\ntoo. I've actually lost more than I've won.
+ R: с гражданскими делами у меня тоже все сложно,\nпроигрывал я чаще, чем выигрывал.
+42 r559#6
+ E: Civil cases have been a mixed bag for me, too.\nI've actually lost more than I've won.
+ R: с гражданскими делами у меня тоже все сложно.\nпроигрывал я чаще, чем выигрывал.
+43 r560#4
+ E: Is that so?
+ R: вот как?
+44 r560#6
+ E: Oh, really?
+ R: серьезно?
+45 r561#4
+ E: Apparently a "smart" lawyer would never even\nconsider an innocent plea in this case.
+ R: видимо, "умный" адвокат никогда бы даже\nне рассматривал заявление о невиновности в этом деле.
+46 r561#6
+ E: For this case... I've been told a "smart" lawyer\nwouldn't even think of pleading innocent.
+ R: в этом деле... мне сказали, что "умный" адвокат\nи думать не стал бы о заявлении о невиновности.
+47 r562
+ E: Guess it's a good thing that I'm not so smart, then...\nBecause I honestly believe I can win.
+ R: что ж, хорошо, что я не такой умный...\nпотому что я искренне верю, что могу выиграть.
+48 r564
+ E: Terasawa-san.\nWere you close to Okubo-kun?
+ R: терасава-сан.\nвы были близки с окубо-куном?
+49 r565
+ E4: I spoke to him pretty often, yes.\nI would see him around the ward all the time.
+ E6: I spoke to him fairly often, yes.\nI would see him around the ward all the time.
+ R: я довольно часто с ним разговаривал, да.\nя постоянно видел его в отделении.
+50 r566#4
+ E: And what did you think of him? Did he seem like\nthe kinda guy who'd do something like this?
+ R: а что вы о нем думаете? он похож на\nчеловека, способного на такое?
+51 r566#6
+ E: So, do you think Okubo's the kind of guy\nwho could do this?
+ R: как вы думаете, окубо тот человек,\nкоторый мог бы это сделать?
+52 r567
+ E: ...I'm sorry.\nThe director told us not to say too much.
+ R: ...извините.\nдиректор велел нам не говорить слишком много.
+53 r568
+ E: Wait.
+ R: подождите.
+54 r569#4
+ E: If you know anything that can help...\nJust get in touch, okay?
+ R: если вы знаете что-нибудь, что может помочь...\nпросто свяжитесь со мной, хорошо?
+55 r569#6
+ E: If you know anything that can help...\nJust call me.
+ R: если вы знаете что-нибудь, что может помочь...\nпросто позвоните мне.
+56 r570#4
+ E: I'll do whatever it takes\nto set Okubo-kun free.
+ R: я сделаю все возможное,\nчтобы освободить окубо-куна.
+57 r570#6
+ E: I'll do whatever it takes to set Okubo-kun free.
+ R: я сделаю все возможное, чтобы освободить \n окубо-куна.
+58 r571#4
+ E: But I can't do it alone. Just...\ngive it some thought, Terasawa-san.
+ R: но я не могу сделать это один. просто...\nподумайте об этом, терасава-сан.
+59 r571#6
+ E: But I don't think I can do it alone.\nJust... think about it, Terasawa-san.
+ R: но я не думаю, что смогу сделать это один.\nпросто... подумайте об этом, терасава-сан.
+60 r573
+ E: On the day of the crime,\nyou were in the general ward of the ADDC, yes?
+ R: в день преступления\nвы были в общем отделении ддц, верно?
+61 r574#4
+ E: Starting at 8 AM, you went around\nto each room and gathered the linens.
+ R: начиная с 8 утра, вы обходили\nкаждую палату и собирали белье.
+62 r574#6
+ E: Starting at 8 AM, you went to each room\nand gathered the linens.
+ R: начиная с 8 утра, вы обходили каждую палату\nи собирали белье.
+63 r575#4
+ E: Yes, nobody would dispute that.
+ R: да, никто не будет с этим \n спорить.
+64 r575#6
+ E: Yes, of course...\nNobody would dispute that.
+ R: да, конечно...\nникто не будет с этим спорить.
+65 r576#4
+ E: And after that, you covered Waku-san's nose and mouth,\nsuffocated him, and then carted him out in a laundry bin.
+ R: а после этого вы закрыли ваку-сану нос и рот,\nзадушили его, а затем вывезли в корзине для белья.
+66 r576#6
+ E: And after that, you covered Waku-san's nose and mouth,\nsuffocated him, and wheeled him out in a laundry cart.
+ R: а после этого вы закрыли ваку-сану нос и рот,\nзадушили его, а затем вывезли в тележке для белья.
+67 r577
+ E4: That's not true. Waku-san wasn't\nthere when I went into his room.
+ E6: That's not true. Waku-san wasn't there\nwhen I went into his room.
+ R: это неправда. ваку-сана не было\nв палате, когда я зашел.
+68 r578#4
+ E: I didn't see him at all that day.\nYou have to believe me...!
+ R: я вообще его не видел в тот день.\nвы должны мне поверить...!
+69 r578#6
+ E: I swear, I didn't see Waku-san\nat all that day!
+ R: клянусь, я не видел ваку-сана\nвообще в тот день!
+70 r579#6
+ E: I understand.
+ R: я понимаю.
+71 r580#6
+ E: Now, you left the hospital\nin your truck around 10 AM.
+ R: итак, вы покинули больницу\nна своем грузовике около 10 утра.
+72 r581#6
+ E: But when you went to unload\nthe linens from the flatbed...
+ R: итак, когда вы собирались выгрузить\nбелье из кузова...
+73 r582#6
+ E: You realized there was a body\nhidden among them.
+ R: вы поняли, что среди белья\nспрятано тело.
+74 r583#4
+ E: And I do.
+ R: и я вам верю.
+75 r583#6
+ E: I understand.
+ R: я понимаю.
+76 r584#4
+ E: So when you went down to leave the center\nat 10 AM after gathering the linens...
+ R: итак, когда вы спустились, чтобы покинуть центр\nв 10 утра после сбора белья...
+77 r584#6
+ E: So you finished collecting the sheets at around 10 AM,\nbut when you went to leave the hospital...
+ R: итак, вы закончили собирать простыни около 10 утра,\nно когда вы собрались уехать из больницы...
+78 r585#4
+ E: You realized there was a body\nhidden in the truck.
+ R: вы поняли, что в грузовике\nспрятано тело.
+79 r585#6
+ E: ...You found the body of the victim\nstashed in the flatbed of your truck.
+ R: ...вы обнаружили тело жертвы\nспрятанным в кузове вашего грузовика.
+80 r586#4
+ E: Yes, that's what happened.
+ R: да, именно так все и было.
+81 r586#6
+ E: That's... what happened, yes.
+ R: именно так... все и было, да.
+82 r587
+ E: Then after debating whether or not to report the body,\nyou chose to hide it in the mountains.
+ R: затем, после раздумий, сообщать ли о теле,\nвы решили спрятать его в горах.
+83 r588
+ E: <color=ｍonologue>(That's gonna be a huge hurdle to climb in the trial...)</color>
+ R: <color=ｍonologue>(это будет серьезным препятствием на суде...)</color>
+84 r589#4
+ E: I had a criminal assault on my record. I knew\nthe police would've suspected me if I went to them.
+ R: у меня была судимость за нападение. я знал,\nчто полиция заподозрит меня, если я к ним обращусь.
+85 r589#6
+ E: I had a criminal assault on my record.\nThe police would've suspected me if I went to them. So...
+ R: у меня была судимость за нападение.\nполиция заподозрила бы меня, если бы я к ним обратился. так что...
+86 r590#4
+ E: Aren't you forgetting the bad blood\nyou had with Waku-san?
+ R: вы забываете о вашей вражде\nс ваку-саном?
+87 r590#6
+ E: If I recall, there was some kind of trouble between\nyou and Waku-san, wasn't there?
+ R: если я правильно помню, между вами\nи ваку-саном были какие-то проблемы, не так ли?
+88 r591#4
+ E: Huh?
+ R: а?
+89 r591#6
+ E: What?
+ R: что?
+90 r592#4
+ E: Bad blood?\nWhat are you talking about?
+ R: вражда?\nо чем вы говорите?
+91 r592#6
+ E: Trouble? What are you talking about?
+ R: проблемы? о чем вы говорите?
+92 r593
+ E4: Three days before the murder, Waku-san claimed\nOkubo-kun here punched him and stole his wallet.
+ E6: Three days before the murder, Waku-san claimed\nOkubo-kun punched him and stole his wallet.
+ R: за три дня до убийства ваку-сан заявил,\nчто окубо-кун ударил его и украл его кошелек.
+93 r594
+ E: They told me all about it at the Center.
+ R: мне все рассказали в центре.
+94 r595#4
+ E: When did you even ask?
+ R: когда ты вообще успел спросить?
+95 r595#6
+ E: When did you have the time to ask that?
+ R: когда ты успел спросить об этом?
+96 r596
+ E: While you were busy chatting up\nTerasawa-chan.
+ R: пока ты болтал\nс терасавой-чан.
+97 r598#4
+ E: Even if I bitch about it,\nI'm still damn good at my job.
+ R: даже если я ворчу,\nя все равно чертовски хорош в своей работе.
+98 r598#6
+ E: Heh. I might complain the whole way,\nbut I still do my job.
+ R: хех. я могу ворчать всю дорогу,\nно я все равно делаю свою работу.
+99 r599#4
+ E: Well, Okubo-kun?\nDid you take his wallet, or...
+ R: ну, окубо-кун?\nты взял его кошелек, или...?

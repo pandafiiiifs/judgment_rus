@@ -1,0 +1,141 @@
+## speech_list_judge_main_c01
+1 r1133#6 [калька; калька]
+ -1 That's right. I was never comfortable in my own skin.\nI saved up for years to make this happen. | всё верно. мне всегда было некомфортно в своём теле.\nя копил годами, чтобы сделать это.
+ E: And how do you explain\nyour voice changin'?
+ O: и как ты объяснишь\nизменение своего голоса?
+ N: а голос у тебя\nпочему другой?
+ W: то же, вариант #6
+ +1 ...Uh... my voice? | ...э-э... мой голос?
+2 r1137#4 [калька; калька]
+ -1 (Dammit, he talked to the guy on the phone!\nI should've come up with something better!) | (чёрт, он говорил с парнем по телефону!\nмне следовало придумать что-нибудь получше!)
+ E: (Phew, made it out. I should get moving\nbefore the whole building catches onto me.)
+ O: (фух, выбрался. нужно двигаться дальше,\nпока всё здание не поймало меня.)
+ N: (фух, выбрался. надо двигаться дальше,\nпока всё здание меня не раскусило.)
+ W: «catches onto me» → не «поймало меня»
+ +1 (Doesn't look like this door'll open.) | (не похоже, что эта дверь откроется.)
+3 r1137#6 [калька; калька]
+ -1 (Dammit, he talked to the guy on the phone!\nI should've come up with something better!) | (чёрт, он говорил с парнем по телефону!\nмне следовало придумать что-нибудь получше!)
+ E: (Phew, made it out. I should get moving\nbefore the whole building catches onto me.)
+ O: (фух, выбрался. нужно двигаться дальше,\nпока всё здание не поймало меня.)
+ N: (фух, выбрался. надо двигаться дальше,\nпока всё здание меня не раскусило.)
+ W: «catches onto me» → не «поймало меня»
+ +1 (Doesn't look like this door'll open.) | (не похоже, что эта дверь откроется.)
+4 r1140#4 [калька; калька]
+ -1 (Looks like it's locked...) | (похоже, она заперта...)
+ E: (Wait, what about the "third floor" key I found\nin the security office?)
+ O: (подождите, а как насчёт ключа от "третьего этажа", который я нашёл\nв комнате охраны?)
+ N: (стоп, а ключ от "третьего этажа", который я нашёл\nв комнате охраны?)
+ W: «wait, what about» → не «подождите, а как насчёт»
+ +1 (That just might do the trick.) | (это как раз может сработать.)
+5 r1140#6 [калька; калька]
+ -1 (Looks like it's locked...) | (похоже, она заперта...)
+ E: (Wait, what about the "third floor" key I found\nin the security office?)
+ O: (подождите, а как насчёт ключа от "третьего этажа", который я нашёл\nв комнате охраны?)
+ N: (стоп, а ключ от "третьего этажа", который я нашёл\nв комнате охраны?)
+ W: «wait, what about» → не «подождите, а как насчёт»
+ +1 (That just might do the trick.) | (это как раз может сработать.)
+6 r1143#4 [калька; калька]
+ -1 (Hm? This door wasn't on the map...\nWhy are yakuza offices always so confusing?) | (хм? этой двери не было на карте...\nпочему офисы якудза всегда такие запутанные?)
+ E: (Either way, the key from before\nwon't work up here.)
+ O: (в любом случае, ключ, который был раньше,\nздесь не сработает.)
+ N: (так или иначе, прежний ключ\nздесь не подойдёт.)
+ W: «either way» → не «в любом случае»
+ +1 (Guess I'll just have to pick the lock.) | (похоже, мне просто придётся взломать замок.)
+7 r1143#6 [калька; калька]
+ -1 (Hm? This door wasn't on the map...\nWhy are yakuza offices always so confusing?) | (хм? этой двери не было на карте...\nпочему офисы якудза всегда такие запутанные?)
+ E: (Either way, the key from before\nwon't work up here.)
+ O: (в любом случае, ключ, который был раньше,\nздесь не сработает.)
+ N: (так или иначе, прежний ключ\nздесь не подойдёт.)
+ W: «either way» → не «в любом случае»
+ +1 (Guess I'll just have to pick the lock.) | (похоже, мне просто придётся взломать замок.)
+8 r1160#4 [калька; калька]
+ -1 (The fire escape's just over there.\nMy way down to the fifth floor.) | (пожарная лестница прямо там.\nмой путь вниз на пятый этаж.)
+ E: (Not sure what's going on, but those guys look busy.\nI should try and sneak around them if I can.)
+ O: (не уверен, что происходит, но эти парни выглядят занятыми.\nя должен попытаться прокрасться мимо них, если смогу.)
+ N: (не знаю, что там происходит, но эти парни заняты.\nнадо попробовать прокрасться мимо них.)
+ W: «I should try and sneak around them if I can» → не «я должен попытаться..., если смогу»
+ +1 The fuck were you thinkin', dumbass!? | какого хрена ты вытворяешь, придурок!?
+9 r1160#6 [калька; калька]
+ -1 (The fire escape's just over there.\nMy way down to the fifth floor.) | (пожарная лестница прямо там.\nмой путь вниз на пятый этаж.)
+ E: (Not sure what's going on, but those guys look busy.\nI should try and sneak around them if I can.)
+ O: (не уверен, что происходит, но эти парни выглядят занятыми.\nя должен попытаться прокрасться мимо них, если смогу.)
+ N: (не знаю, что там происходит, но эти парни заняты.\nнадо попробовать прокрасться мимо них.)
+ W: «I should try and sneak around them if I can» → не «я должен попытаться..., если смогу»
+ +1 You dumbass!\nThe fuck were you thinkin'!? | ты придурок!\nкакого хрена ты вытворяешь!?
+10 r1170#4 [калька; калька]
+ -1 I told you, we figured it out!\nAll fixed, nothing to see here! | я же сказал, мы разобрались!\nвсе исправлено, не на что тут смотреть!
+ E: Can I at least check to make sure everything's okay?\nOh, and I'll need you to sign this, too.
+ O: могу я хотя бы проверить, чтобы убедиться, что все в порядке?\nо, и еще мне нужно, чтобы вы подписали вот это.
+ N: можно я хотя бы проверю, всё ли в порядке?\nда, и ещё распишитесь вот здесь.
+ W: «check to make sure everything's okay» → не «проверить, чтобы убедиться»
+ +1 I'm not signing shit. You didn't even fix anything!\nNow get the hell outta here! | я ни хрена не буду подписывать. ты даже ничего не починил!\nа теперь проваливай отсюда!
+11 r1170#6 [калька; калька]
+ -1 I told you, we figured it out!\nNo thanks to you! | я же сказал, мы разобрались!\nи без твоей помощи!
+ E: Can I at least check to make sure everything's okay?\nOh, and I'll need you to sign this, too.
+ O: могу я хотя бы проверить, чтобы убедиться, что все в порядке?\nо, и еще мне нужно, чтобы вы подписали вот это.
+ N: можно я хотя бы проверю, всё ли в порядке?\nда, и ещё распишитесь вот здесь.
+ W: «check to make sure everything's okay» → не «проверить, чтобы убедиться»
+ +1 I'm not signing shit, so get outta here!\nYou didn't even fix anything! | я ни хрена не буду подписывать, так что проваливай!\nты даже ничего не починил!
+12 r1181#6 [калька; калька]
+ -1 I'm a Kamurocho detective. I'm looking into Kume's murder,\non behalf of Hamura's lawyer. | я детектив из камурочо. я расследую убийство кумэ,\nпо поручению адвоката хамуры.
+ E: Lemme get this straight...\nYou're defending that asshole, Hamura?
+ O: дай-ка я проясню...\nты защищаешь этого ублюдка, хамуру?
+ N: так, погоди...\nты защищаешь этого ублюдка, хамуру?
+ W: «lemme get this straight» → не «дай-ка я проясню»
+ +1 Go to hell!\nWhy should I tell you shit!? | пошел к черту!\nс какой стати я должен тебе что-то говорить!?
+13 r1187#6 [калька; калька]
+ -1 'Course I do.\nWho else could've done it? | конечно, думаю.\nкто же еще мог это сделать?
+ E: That's what I'm trying to find out. If I can find\nthe right clues, I'll know for sure.
+ O: вот что я пытаюсь выяснить. если я найду\nправильные улики, я буду знать наверняка.
+ N: вот это я и пытаюсь выяснить. если я найду\nнужные улики, буду знать наверняка.
+ W: «the right clues» → не «правильные улики»
+ +1 Hmph, it's as clear as day.\nHamura gouged Kume's eyes out, end of story! | хм, и так все ясно.\nхамура выколол кумэ глаза, вот и вся история!
+14 r1192#4 [калька; калька]
+ -1 Actually, the murder happened somewhere else.\nAnd I have the evidence to prove it. | вообще-то, убийство произошло в другом месте.\nи у меня есть доказательства.
+ E: <color=ｍonologue>(What do I have that can\nprove that...?)</color>
+ O: <color=ｍonologue>(что у меня есть, что может\nэто доказать...?)</color>
+ N: <color=ｍonologue>(чем бы\nэто доказать...?)</color>
+ W: «what do I have that can prove» → не «что у меня есть, что может»
+ +1 Take a look at this. | взгляни на это.
+15 r1192#6 [калька; калька]
+ -1 Actually, the murder happened somewhere else.\nAnd I have the evidence to prove it. | вообще-то, убийство произошло в другом месте.\nи у меня есть доказательства.
+ E: <color=ｍonologue>(What do I have that can\nprove that...?)</color>
+ O: <color=ｍonologue>(что у меня есть, что может\nэто доказать...?)</color>
+ N: <color=ｍonologue>(чем бы\nэто доказать...?)</color>
+ W: «what do I have that can prove» → не «что у меня есть, что может»
+ +1 Take a look at this. | взгляни на это.
+16 r1198#4 [калька; калька]
+ -1 <color=ｍonologue>(Kume's body was found behind Amour,\nbut the murder happened somewhere else.)</color> | <color=ｍonologue>(тело кумэ было найдено за "амуром",\nно убийство произошло в другом месте.)</color>
+ E: <color=ｍonologue>(What do I have that can prove that...?)</color>
+ O: <color=ｍonologue>(что у меня есть, что может \n это доказать...?)</color>
+ N: <color=ｍonologue>(чем бы это доказать...?)</color>
+ W: то же
+ +1 As you can see here,\nthe security camera behind Amour is broken. | как ты можешь видеть,\nкамера наблюдения за "амуром" сломана.
+17 r1198#6 [калька; калька]
+ -1 <color=ｍonologue>(Kume's body was found behind Amour,\nbut the murder happened somewhere else.)</color> | <color=ｍonologue>(тело кумэ было найдено за "амуром",\nно убийство произошло в другом месте.)</color>
+ E: <color=ｍonologue>(What do I have that can prove that...?)</color>
+ O: <color=ｍonologue>(что у меня есть, что может \n это доказать...?)</color>
+ N: <color=ｍonologue>(чем бы это доказать...?)</color>
+ W: то же
+ +1 There's a security camera behind Amour.\nBut take a close look: it's broken. | камера наблюдения за "амуром"...\nно приглядись: она сломана.
+18 r1212#4 [калька; калька]
+ -1 What the hell?\nThat's... Kume! | что за чёрт?\nэто же... кумэ!
+ E: Sorry, I'm sure this\nis tough to look at.
+ O: прости, я уверен, что\nна это тяжело смотреть.
+ N: прости, понимаю, на это\nтяжело смотреть.
+ W: «I'm sure this is tough to look at» → не «я уверен, что на это тяжело смотреть»
+ +1 But as you can see, there's almost\nno blood around his body. | но, как видишь, вокруг его тела почти\nнет крови.
+19 r1214#4 [смысл; смысл]
+ -1 But as you can see, there's almost\nno blood around his body. | но, как видишь, вокруг его тела почти\nнет крови.
+ E: That means he was killed somewhere else,\nthen transported to the alleyway.
+ O: это значит, что его убили в другом месте,\nа затем перенесли на аллею.
+ N: это значит, что его убили в другом месте,\nа затем перенесли в переулок.
+ W: «alleyway» — переулок, а не аллея
+ +1 Oh... I guess so, huh?\nIt doesn't add up, does it? | ох... наверное, так и есть, а?\nчто-то не сходится, да?
+20 r1214#6 [смысл; смысл]
+ -1 But... it's pretty clear from the picture\nthat there's barely any blood around the body. | но... по фото хорошо видно,\nчто вокруг тела почти нет крови.
+ E: That means he was killed somewhere else,\nthen transported to the alleyway.
+ O: это значит, что его убили в другом месте,\nа затем перенесли на аллею.
+ N: это значит, что его убили в другом месте,\nа затем перенесли в переулок.
+ W: «alleyway» — переулок, а не аллея
+ +1 Huh, guess so...\nWell, I see what you mean... | а, ну да...\nпонятно, что ты имеешь в виду...

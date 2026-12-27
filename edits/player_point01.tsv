@@ -1,0 +1,19 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+непереведённое	en/player_point.bin	money:title	Money	Money	деньги	видимое название или формат счётчика
+непереведённое	en/player_point.bin	stomach:title	Hunger	Hunger	сытость	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ten_mahjong:title	Mahjong Points	Mahjong Points	очки маджонга	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ten_mahjong:format	${value} point(s)	${value} point(s)	${value} очк.	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_hit_point:title	Health	Health	здоровье	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_attack:title	Attack	Attack	атака	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_defense:title	Defense	Defense	защита	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_agility:title	Evasion	Evasion	уклонение	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_heat_gauge:title	EX Gauge	EX Gauge	шкала ex	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_resist_sword:title	Blade Resist	Blade Resist	защита от клинков	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_resist_gun:title	Gun Resist	Gun Resist	защита от пуль	видимое название или формат счётчика
+непереведённое	en/player_point.bin	ability_stamina:title	Stamina	Stamina	выносливость	видимое название или формат счётчика
+непереведённое	en/player_point.bin	toba_kifuda:format	${value} pts.	${value} pts.	${value} очк.	видимое название или формат счётчика
+непереведённое	en/player_point.bin	toba_kifuda:have_title	Your Points	Your Points	ваши очки	видимое название или формат счётчика
+непереведённое	en/player_point.bin	toba_kifuda:bet_title	Wager	Wager	ставка	видимое название или формат счётчика
+непереведённое	en/player_point.bin	casino_chip:have_title	Chips Left:	Chips Left:	фишек осталось:	видимое название или формат счётчика
+непереведённое	en/player_point.bin	casino_chip:bet_title	Chips Wagered:	Chips Wagered:	фишек поставлено:	видимое название или формат счётчика
+непереведённое	en/player_point.bin	exp_sp:title	SP	SP	sp	видимое название или формат счётчика

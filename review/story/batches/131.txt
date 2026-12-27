@@ -1,0 +1,328 @@
+## speech_list_judge_main_c12
+1 r668#6
+ E: So that's where all the killings happen.\nWhere those Kyorei guys were slaughtered.
+ R: так что это место, где происходят все убийства. \n, где были убиты эти парни из кёрэй.
+2 r669#4
+ E: If anywhere's gonna have evidence...\nit's there.
+ R: если где-то и есть улики... \n, то именно там.
+3 r669#6
+ E: If we want evidence, that's where\nwe're gonna find it.
+ R: если мы хотим найти улики, то именно там \n, мы их и найдём.
+4 r670#4
+ E: You sure you don't know where it is?
+ R: ты уверен, что не знаешь, где \n она находится?
+5 r670#6
+ E: Hey. You sure you don't know\nwhere it is?
+ R: эй. ты уверен, что не знаешь, \n, где она находится?
+6 r671#4
+ E: Detective Kuroiwa would,\nof course.
+ R: детектив куроива знает, \n, конечно.
+7 r671#6
+ E: Detective Kuroiwa would.\nWithout a doubt.
+ R: детектив куроива знает. \n, без сомнения.
+8 r672#4
+ E: He's not as talkative as you, though.
+ R: но он не такой разговорчивый, как \n ты.
+9 r672#6
+ E: Slight hitch there.\nHe's not as talkative as you.
+ R: небольшая загвоздка. \n, он не такой разговорчивый, как ты.
+10 r673
+ E: In that case...
+ R: в таком случае...
+11 r674#4
+ E: There was another person involved\nin setting up the lab.
+ R: был ещё один человек, причастный \n, к созданию лаборатории.
+12 r674#6
+ E: There was another person\ninvolved in setting up the lab.
+ R: был ещё один человек, \n, причастный к созданию лаборатории.
+13 r675
+ E: Who?
+ R: кто?
+14 r676
+ E: A subordinate of Ichinose-san.\nI believe his name was... Ishimatsu.
+ R: подчинённый ичиносэ-сана. \n, я полагаю, его звали... ишимацу.
+15 r677#4
+ E: I've heard that name before.\nHe was the middle-man between Hamura and Shono.
+ R: я уже слышал это имя. \n, он был посредником между хамурой и сёно.
+16 r677#6
+ E: I've heard that name. Hamura mentioned him...\nHe was the middleman.
+ R: я уже слышал это имя. хамура упоминал его... \n, он был посредником.
+17 r678
+ E: Where's this Ishimatsu guy?
+ R: где этот ишимацу?
+18 r679#4
+ E: In Kamurocho. There's a Ministry of Health\noffice up in the Millennium Tower.
+ R: в камурочо. в миллениум тауэр есть \n, офис министерства здравоохранения.
+19 r679#6
+ E: In Kamurocho. At the Millennium Tower...\nThere's a Ministry of Health office.
+ R: в камурочо. в миллениум тауэр... \n, там есть офис министерства здравоохранения.
+20 r680
+ E: Apparently he'll be in tonight.
+ R: говорят, он будет там сегодня вечером.
+21 r681#4
+ E: Wait, the Millennium Tower?
+ R: подожди, в миллениум тауэр?
+22 r681#6
+ E: What? Like a branch office?
+ R: что? типа филиал?
+23 r682
+ E: That's where they oversee Shono's secret lab.\nNobody knows the office is there.
+ R: там они наблюдают за секретной лабораторией сёно. \n, никто не знает, что там есть офис.
+24 r683
+ E4: The sign out front even\nhas a different name.
+ E6: The sign out front even has\na different name.
+ R: на вывеске снаружи даже \n, другое название.
+25 r684#4
+ E: They really got a place like that...?
+ R: у них правда есть такое место...?
+26 r684#6
+ E: That's Kamurocho for you...
+ R: это же камурочо...
+27 r685#4
+ E: Well, Ishimatsu knows where the lab is,\nyeah? This'll be easy.
+ R: что ж, ишимацу знает, где находится лаборатория, \n, верно? это будет легко.
+28 r685#6
+ E: Well, that works out. Ishimatsu knows where\nthe lab is, yeah? This'll be easy.
+ R: что ж, всё складывается удачно. ишимацу знает, где \n, находится лаборатория, верно? это будет легко.
+29 r686#4
+ E: Mhm. Just gotta strip him down\nand force him to talk.
+ R: угу. просто разденем его \n, и заставим говорить.
+30 r686#6
+ E: Yep.\nStrip him and grill him, right?
+ R: ага. \n, разденем и допросим, верно?
+31 r687
+ E: Hold up. I've got a better idea.
+ R: погоди. у меня есть идея получше.
+32 r688
+ E: Hm?
+ R: хм?
+33 r689#4
+ E: First, we give this Ishimatsu guy some\nkinda reason to go to the lab.
+ R: сначала мы дадим этому ишимацу какую-то \n, причину пойти в лабораторию.
+34 r689#6
+ E: First, we give this Ishimatsu guy some kinda reason\nto go to the lab.
+ R: сначала мы дадим этому ишимацу какую-то причину \n, пойти в лабораторию.
+35 r690
+ E4: Then we just, follow him\nfrom the Millennium Tower.
+ E6: Then, we just follow him\nfrom the Millennium Tower.
+ R: потом мы просто проследим за ним \n, от миллениум тауэр.
+36 r691#4
+ E: Not bad. Ishimatsu himself'll\nlead us straight there.
+ R: неплохо. сам ишимацу \n, приведёт нас прямо туда.
+37 r691#6
+ E: Not bad. Ishimatsu himself can\nlead us straight there.
+ R: неплохо. сам ишимацу может \n, привести нас прямо туда.
+38 r692#4
+ E: But how're we gonna get him to go?
+ R: но как мы заставим его пойти?
+39 r692#6
+ E: Yeah, but... How're we gonna\nget him to go?
+ R: да, но... как мы \n, заставим его пойти?
+40 r693
+ E: Well, we'll... uh...
+ R: ну, мы... э-э...
+41 r694#4
+ E: We'll get our buddy Kido\nhere to give him a call.
+ R: мы попросим нашего приятеля кидо \n, позвонить ему.
+42 r694#6
+ E: It's fine. We'll have our buddy Kido\ngive him a call.
+ R: всё в порядке. мы попросим нашего приятеля кидо \n, позвонить ему.
+43 r695
+ E: Huh...?
+ R: а...?
+44 r696#4
+ E: Say something about how we're\nclosing in on the lab.
+ R: скажи что-нибудь о том, что мы \n, приближаемся к лаборатории.
+45 r696#6
+ E: Say something about how we're\nclosing in on Shono's hideout.
+ R: скажи что-нибудь о том, что мы \n, приближаемся к убежищу сёно.
+46 r697#4
+ E: Tell him you need him over\nthere to stand guard.
+ R: скажи ему, что он нужен там \n, для охраны.
+47 r697#6
+ E: Then, tell him you need a guy\nover there to stand guard.
+ R: потом скажи ему, что там нужен человек \n, для охраны.
+48 r698#4
+ E: Y'know, that might just work.
+ R: знаешь, это может сработать.
+49 r698#6
+ E: Nice, that's good.
+ R: отлично, это хорошо.
+50 r699#4
+ E: And what, you think I'll just agree to this?
+ R: и что, ты думаешь, я просто \n соглашусь на это?
+51 r699#6
+ E: You... You want me to call Ishimatsu!?
+ R: ты... ты хочешь, чтобы я позвонил \n ишимацу!?
+52 r700#4
+ E: You better. If you don't want us\nspreadin' your little video, that is.
+ R: лучше позвони. если не хочешь, чтобы мы\nраспространили твоё маленькое видео.
+53 r700#6
+ E: Better do it right. If you don't want us\nspreadin' your little video, that is.
+ R: лучше сделай это как надо. если не хочешь, чтобы мы\nраспространили твоё маленькое видео.
+54 r702
+ E: That settles it, then.\nWhat does Ishimatsu look like?
+ R: тогда решено.\nкак выглядит ишимацу?
+55 r703#4
+ E: ...He's in his fifties, always wears a gray suit.\nA short man. Not that much over five feet.
+ R: ...ему за пятьдесят, всегда носит серый костюм.\nневысокий мужчина. чуть выше пяти футов.
+56 r703#6
+ E: ...He's in his fifties. Always wears a gray suit.\nA short man. Not much over five feet.
+ R: ...ему за пятьдесят. всегда носит серый костюм.\nневысокий мужчина. чуть выше пяти футов.
+57 r704
+ E: Ah, and he always wears gloves!
+ R: а, и он всегда носит перчатки!
+58 r705#4
+ E: That could be any regular-ass\nold dude in this town.
+ R: да это может быть любой\nстарый хрен в этом городе.
+59 r705#6
+ E: Sounds like any regular-ass old dude.
+ R: звучит как любой старый хрен.
+60 r706
+ E: Anything else?
+ R: что-нибудь ещё?
+61 r707#4
+ E: There may be photos of him\non the internet.
+ R: в интернете могут быть его\nфотографии.
+62 r707#6
+ E: Well, there might be photos of him\non the internet...
+ R: ну, в интернете могут быть его\nфотографии...
+63 r708#4
+ E: You seriously telling\nus to just... search him?
+ R: ты серьёзно говоришь\nнам просто... поискать его?
+64 r708#6
+ E: So what, you want us to just\nsearch his name?
+ R: то есть, ты хочешь, чтобы мы просто\nвбили его имя в поиск?
+65 r709#4
+ E: Yes. Er, well, not exactly.\nTry looking up Vice Minister Ichinose.
+ R: да. э-э, ну, не совсем.\nпопробуйте поискать вице-министра ичиносэ.
+66 r709#6
+ E: Er, well, not exactly.\nTry looking up Vice Minister Ichinose.
+ R: э-э, ну, не совсем.\nпопробуйте поискать вице-министра ичиносэ.
+67 r710#4
+ E: Ishimatsu might have ended up\nin a photo of his at some point.
+ R: ишимацу мог попасть\nна его фотографию в какой-то момент.
+68 r710#6
+ E: You see, Ishimatsu's often seen with him.\nThey might be in a photo together...
+ R: видите ли, ишимацу часто видят с ним.\nони могут быть на фотографии вместе...
+69 r711#4
+ E: Mm, gotcha. Could take a while,\nbut I should be able to find somethin'.
+ R: м-м, понятно. это может занять некоторое время,\nно я должен что-нибудь найти.
+70 r711#6
+ E: Gotcha. I can handle that,\nbut who knows how deep we'll have to dig.
+ R: понятно. я могу с этим справиться,\nно кто знает, как глубоко нам придётся копать.
+71 r712#4
+ E: Kaito. Higashi.\nMind hanging back here with Kido?
+ R: кайто. хигаши.\nне против остаться здесь с кидо?
+72 r712#6
+ E: In that case, Kaito, Higashi.\nMind hanging back here with Kido?
+ R: в таком случае, кайто, хигаши.\nне против остаться здесь с кидо?
+73 r713
+ E: Sure.
+ R: конечно.
+74 r714#4
+ E: What about me then?
+ R: а что насчёт меня?
+75 r714#6
+ E: What do I do?
+ R: а я что делаю?
+76 r715
+ E: You get to tail Ishimatsu with me.\nYou're good at that kinda stuff, right?
+ R: ты пойдёшь за ишимацу со мной.\nу тебя хорошо получается такое, верно?
+77 r716#4
+ E: Guess so, yeah.\nWell, let's head to the Millennium Tower.
+ R: пожалуй, да.\nну, пойдём к башне тысячелетия.
+78 r716#6
+ E: Guess so... Well, we better get moving.\nTo the Millennium Tower!
+ R: пожалуй, да... ну, нам лучше поторопиться.\nк башне тысячелетия!
+79 r717#4
+ E: Be safe, you two. I'll send you a shot\nof Ishimatsu once I've got one.
+ R: будьте осторожны, вы двое. я пришлю вам\nснимок ишимацу, как только он у меня будет.
+80 r717#6
+ E: I'll send you a shot of Ishimatsu once I find one.\nCareful out there, you two.
+ R: я пришлю вам снимок ишимацу, как только найду.\nосторожнее там, вы двое.
+81 r718
+ E: Great. Let's move out.
+ R: отлично. пошли.
+82 r719
+ E: Hello?
+ R: алло?
+83 r720#4
+ E: Yo, it's Kaito.\nI just sent you the photo. Later.
+ R: йо, это кайто.\nя только что отправил тебе фото. пока.
+84 r720#6
+ E: It's Kaito. Check your messages.\nJust sent you Ishimatsu's creepy mug. Later.
+ R: это кайто. проверь сообщения.\nтолько что отправил тебе стрёмную рожу ишимацу. пока.
+85 r721#4
+ E: So this is Ishimatsu, huh?\nGray suit, gloves...
+ R: так это ишимацу, да?\nсерый костюм, перчатки...
+86 r721#6
+ E: So that's our guy, huh?\nGray suit, gloves...
+ R: так вот наш парень, да?\nсерый костюм, перчатки...
+87 r722#4
+ E: We should be able to tell when\nhe's leaving from here.
+ R: мы сможем понять, когда\nон уйдёт отсюда.
+88 r722#6
+ E: We'll see him leaving from\nup here no problem.
+ R: мы без проблем увидим его, уходящего\nотсюда.
+89 r723#4
+ E: Once he takes us there, we'll be ready\nto raid the lab. You good to go?
+ R: как только он приведёт нас туда, мы будем готовы\nк штурму лаборатории. ты готов?
+90 r723#6
+ E: ...There's no turning back once we start\ntailin' Ishimatsu to the lab. You ready?
+ R: ...как только мы начнём\nследить за ишимацу до лаборатории, пути назад не будет. ты готов?
+91 r724
+ E: Not just yet.\nWe can't afford to fail now.
+ R: ещё нет.\nмы не можем позволить себе провалиться сейчас.
+92 r725#4
+ E: Right. I'll be on standby here in case\nhe comes out in the meantime.
+ R: верно. я буду ждать здесь на случай,\nесли он выйдет тем временем.
+93 r725#6
+ E: Guess not. Let me know—\nI'll be here on standby.
+ R: пожалуй, нет. дай мне знать —\nя буду здесь в режиме ожидания.
+94 r726
+ E: Yeah, let's do it.
+ R: да, давай сделаем это.
+95 r727#4
+ E: We're in position, Kaito-san.\nTell Kido to make the call.
+ R: мы на позиции, кайто-сан.\nскажи кидо, чтобы звонил.
+96 r727#6
+ E: Kaito-san. We're in position.\nTell Kido to make the call.
+ R: кайто-сан. мы на позиции.\nскажи кидо, чтобы звонил.
+97 r728
+ E: Gotcha!
+ R: понял!
+98 r729#4
+ E: It's time for your big\nacting debut, buddy.
+ R: пришло время твоего\nбольшого актёрского дебюта, приятель.
+99 r729#6
+ E: Well, time for your big\nacting debut, buddy.
+ R: ну, время твоего большого\nактёрского дебюта, приятель.
+100 r730#4
+ E: You there, Tak? Kido's call went off\nwithout a hitch. Ishimatsu's on the move.
+ R: ты здесь, так? звонок кидо прошёл\nбез сучка и задоринки. ишимацу в пути.
+101 r730#6
+ E: You there, Tak? Kido's call went off without a hitch.\nIshimatsu's on the move.
+ R: ты здесь, так? звонок кидо прошёл без сучка и задоринки.\nишимацу в пути.
+102 r731#4
+ E: Great. Now we just have\nto find him and follow him.
+ R: отлично. теперь нам просто нужно\nнайти его и следовать за ним.
+103 r731#6
+ E: Great. Now we just spot him\nand follow him.
+ R: отлично. теперь нам просто нужно заметить его\nи следовать за ним.
+104 r732
+ E4: Don't fuck this up, man.
+ E6: Don't fuck it up, man.
+ R: не облажайся, мужик.
+105 r733#4
+ E: Don't worry.\nMe and Sugiura got it covered. 
+ R: не волнуйся.\nмы с сугиурой всё уладим.
+106 r733#6
+ E: We've got this. Don't worry.
+ R: мы справимся. не волнуйся.
+107 r734#4
+ E: Plan's good to go.\nJust gotta nail the execution...
+ R: план готов к исполнению.\nосталось только реализовать...
+108 r734#6
+ E: Plan's good to go...
+ R: план готов к исполнению...

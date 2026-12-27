@@ -1,0 +1,155 @@
+## speech_list_judge_main_c07
+1 r1047#6 [калька; калька]
+ -1 The man in the black raincoat... | человек в черном плаще...
+ E: If he was an assassin,\nsomeone must have hired him.
+ O: если он был убийцей,\nкто-то должен был его нанять.
+ N: если он был убийцей,\nзначит, его кто-то нанял.
+ W: «someone must have hired him» → не «кто-то должен был его нанять»
+ +1 Yeah. Someone who wanted to protect\nAD-9 and the ADDC. | да. кто-то, кто хотел защитить\nad-9 и addc.
+2 r1053#4 [единообразие; единообразие]
+ -1 Guy might even be\ninvolved with the yakuza. | этот парень может быть даже\nсвязан с якудза.
+ E: You're really suspicious\nof him, Yagami-san.
+ O: вы очень подозрительно относитесь\nк нему, ягами-сан.
+ N: ты его явно подозреваешь,\nягами-сан.
+ W: хошино обращается к ягами на «ты»; «очень подозрительно относитесь» — калька
+ +1 Well, if it looks like a rat... | ну, если что-то выглядит как крыса\nи пищит как крыса...
+3 r1053#6 [единообразие; единообразие]
+ -1 The guy might even be\nin with the yakuza. | этот парень может быть даже\nсвязан с якудза.
+ E: You're really suspicious of him,\nYagami-san.
+ O: вы очень подозрительно относитесь к нему,\nягами-сан.
+ N: ты его явно подозреваешь,\nягами-сан.
+ W: то же, вариант #6
+ +1 Where there's dust, there's dirt. | нет дыма без огня.
+4 r1054#4 [калька; калька]
+ -1 You're really suspicious\nof him, Yagami-san. | ты его явно подозреваешь,\nягами-сан.
+ E: Well, if it looks like a rat...
+ O: ну, если он выглядит как крыса...
+ N: ну, если что-то выглядит как крыса\nи пищит как крыса...
+ W: «if it looks like a rat...» — оборванная идиома
+ +1 Maybe Shintani got too close to the truth...\nand Kido offed him for it. | может быть, синтани подобрался слишком близко к правде...\nи кидо убрал его за это.
+5 r1054#6 [калька; калька]
+ -1 You're really suspicious of him,\nYagami-san. | ты его явно подозреваешь,\nягами-сан.
+ E: Where there's dust, there's dirt.
+ O: где пыль, там и грязь.
+ N: нет дыма без огня.
+ W: «where there's dust, there's dirt» → русская пословица
+ +1 Maybe it was the same for Shintani. He got too close\nto the truth... and Kido killed him for it. | может быть, то же самое было и с синтани. он подобрался слишком близко\nк правде... и кидо убил его за это.
+6 r1058#4 [калька; калька]
+ -1 The thought has crossed my mind. | эта мысль приходила мне в голову.
+ E: Don't think we can say that for sure without\nlooking more into Kido, though.
+ O: не думаю, что мы можем сказать это наверняка, не\nразобравшись с кидо.
+ N: не думаю, что мы можем сказать это наверняка,\nпока не копнём под кидо поглубже.
+ W: «without looking more into Kido» → не «не разобравшись с кидо»
+ +1 But... judging from our last visit,\nthat won't be as easy as you make it sound. | но... судя по нашему последнему визиту,\nэто будет не так просто, как ты говоришь.
+7 r1058#6 [калька; калька]
+ -1 The thought has crossed my mind. | эта мысль приходила мне в голову.
+ E: Still, we can't say that for sure.\nNot without looking deeper into Kido.
+ O: тем не менее, мы не можем сказать это наверняка.\nне разобравшись с кидо.
+ N: и всё же наверняка мы этого не скажем.\nпока не копнём под кидо поглубже.
+ W: то же, вариант #6
+ +1 But... judging from our last visit,\nthat won't be as easy as you make it sound. | но... судя по нашему последнему визиту,\nэто будет не так просто, как ты говоришь.
+8 r1059#4 [единообразие; единообразие]
+ -1 Don't think we can say that for sure without\nlooking more into Kido, though. | не думаю, что мы можем сказать это наверняка,\nпока не копнём под кидо поглубже.
+ E: But... judging from our last visit,\nthat won't be as easy as you make it sound.
+ O: но... судя по нашему последнему визиту,\nэто будет не так просто, как вы говорите.
+ N: но... судя по нашему последнему визиту,\nэто будет не так просто, как ты говоришь.
+ W: хошино говорит с ягами на «ты»
+ +1 He's practically a celebrity at this point. | он сейчас практически знаменитость.
+9 r1059#6 [единообразие; единообразие]
+ -1 Still, we can't say that for sure.\nNot without looking deeper into Kido. | и всё же наверняка мы этого не скажем.\nпока не копнём под кидо поглубже.
+ E: But... judging from our last visit,\nthat won't be as easy as you make it sound.
+ O: но... судя по нашему последнему визиту,\nэто будет не так просто, как вы говорите.
+ N: но... судя по нашему последнему визиту,\nэто будет не так просто, как ты говоришь.
+ W: хошино говорит с ягами на «ты»
+ +1 At this point, he's practically\na celebrity. | сейчас он практически\nзнаменитость.
+10 r1062#4 [калька; калька]
+ -1 Well... maybe if we can't get him to talk,\nthe prosecutor's office can. | ну... может быть, если мы не сможем заставить его говорить,\nпрокуратура сможет.
+ E: Huh? What do you mean?
+ O: а? что ты имеешь в виду?
+ N: а? в смысле?
+ W: «what do you mean?» → не «что ты имеешь в виду?»
+ +1 I've got a meeting with Izumida tomorrow.\nThey're calling me in. | у меня завтра встреча с изумидой.\nони вызывают меня.
+11 r1062#6 [калька; калька]
+ -1 Yeah. Well... if <font_kind=yakuza_italic>we</font_kind> can't get him to talk,\nmaybe the prosecutor's office can. | да. ну... если мы не сможем заставить его говорить,\nможет быть, прокуратура сможет.
+ E: Huh? What do you mean?
+ O: а? что ты имеешь в виду?
+ N: а? в смысле?
+ W: «what do you mean?» → не «что ты имеешь в виду?»
+ +1 Tomorrow, I've got a meeting\nlined up with Izumida. | завтра у меня встреча\nс изумидой.
+12 r1071#4 [калька; калька]
+ -1 Yo. Everything's really fallin' into place. | йоу. все действительно встает на свои\nместа.
+ E: Guess it's good we let Saori-san\nhandle the cabaret, huh?
+ O: наверное, хорошо, что мы позволили саори-сан\nзаниматься кабаре, а?
+ N: хорошо, что мы доверили\nкабаре саори-сан, а?
+ W: «let Saori-san handle» → не «позволили заниматься»
+ +1 You can talk to Izumida tomorrow,\nbut you better not get arrested over there! | ты можешь поговорить с изумидой завтра,\nно смотри, чтобы тебя там не арестовали!
+13 r1071#6 [калька; калька]
+ -1 Yo. Everything's really fallin'\ninto place. | йоу. все действительно встает\nна свои места.
+ E: Guess it's good we let Saori-san\nhandle the cabaret, huh?
+ O: наверное, хорошо, что мы позволили саори-сан\nзаниматься кабаре, а?
+ N: хорошо, что мы доверили\nкабаре саори-сан, а?
+ W: «let Saori-san handle» → не «позволили заниматься»
+ +1 You can talk to Izumida tomorrow,\nbut you better not get arrested over there! | ты можешь поговорить с изумидой завтра,\nно смотри, чтобы тебя там не арестовали!
+14 r1072#4 [смысл; смысл]
+ -1 Guess it's good we let Saori-san\nhandle the cabaret, huh? | хорошо, что мы доверили\nкабаре саори-сан, а?
+ E: You can talk to Izumida tomorrow,\nbut you better not get arrested over there!
+ O: ты можешь поговорить с изумидой завтра,\nно лучше тебе не попасться там!
+ N: ты можешь поговорить с изумидой завтра,\nно смотри, чтобы тебя там не арестовали!
+ W: «better not get arrested» — не дать себя арестовать, а не «не попасться»
+ +1 Promise me! | обещай мне!
+15 r1072#6 [смысл; смысл]
+ -1 Guess it's good we let Saori-san\nhandle the cabaret, huh? | хорошо, что мы доверили\nкабаре саори-сан, а?
+ E: You can talk to Izumida tomorrow,\nbut you better not get arrested over there!
+ O: ты можешь поговорить с изумидой завтра,\nно лучше тебе не попасться там!
+ N: ты можешь поговорить с изумидой завтра,\nно смотри, чтобы тебя там не арестовали!
+ W: «better not get arrested» — не дать себя арестовать, а не «не попасться»
+ +1 Promise me! | обещай мне!
+16 r1074#4 [калька; калька]
+ -1 Promise me! | обещай мне!
+ E: I feel like we did good work today.
+ O: я чувствую, что мы хорошо поработали \n сегодня.
+ N: по-моему, мы сегодня\nхорошо поработали.
+ W: «I feel like we did good work» → не «я чувствую, что мы хорошо поработали»
+ +1 Go home and relax, Yagami-san.\nYou have a big day tomorrow. | иди домой и отдохни, ягами-сан.\nу тебя завтра важный день.
+17 r1074#6 [калька; калька]
+ -1 Promise me! | обещай мне!
+ E: Nice work out there today.
+ O: хорошая работа сегодня.
+ N: сегодня вы отлично поработали.
+ W: «nice work out there today» → не «хорошая работа сегодня»
+ +1 Go home and relax, Yagami-san. | иди домой и отдохни, ягами-сан.
+18 r1076#4 [калька; калька]
+ -1 Go home and relax, Yagami-san.\nYou have a big day tomorrow. | иди домой и отдохни, ягами-сан.\nу тебя завтра важный день.
+ E: Dunno if I should be saying this, but it's been\na while since I've felt this alive.
+ O: не знаю, стоит ли мне это говорить, но прошло\nуже много времени с тех пор, как я чувствовал себя таким живым.
+ N: не знаю, стоит ли мне это говорить, но я\nдавно не чувствовал себя таким живым.
+ W: «it's been a while since I've felt this alive» → не «прошло уже много времени с тех пор»
+ +1 This case is just about reaching its tipping point.\nI'd be out there too if my knees weren't so damn creaky. | это дело вот-вот достигнет переломного момента.\nя бы тоже был там, если бы не мои чёртовы колени.
+19 r1076#6 [калька; калька]
+ -1 Go home and relax, Yagami-san. | иди домой и отдохни, ягами-сан.
+ E: Dunno if I should be saying this, but all the same...\nit's been a while since I've felt this alive.
+ O: не знаю, стоит ли мне это говорить, но все же...\nпрошло уже много времени с тех пор, как я чувствовал себя таким живым.
+ N: не знаю, стоит ли мне это говорить, но все же...\nя давно не чувствовал себя таким живым.
+ W: то же, вариант #6
+ +1 This case is just about reaching its tipping point.\nI'd be out there too, if my knees weren't so damn creaky. | это дело вот-вот достигнет переломного момента.\nя бы тоже был там, если бы не мои чёртовы колени.
+20 r1077#4 [калька; калька]
+ -1 Dunno if I should be saying this, but it's been\na while since I've felt this alive. | не знаю, стоит ли мне это говорить, но я\nдавно не чувствовал себя таким живым.
+ E: This case is just about reaching its tipping point.\nI'd be out there too if my knees weren't so damn creaky.
+ O: это дело вот-вот достигнет переломного момента.\nя бы тоже был там, если бы мои колени не были такими чертовски скрипучими.
+ N: это дело вот-вот достигнет переломного момента.\nя бы тоже был там, если бы не мои чёртовы колени.
+ W: «if my knees weren't so damn creaky» → не «если бы мои колени не были такими чертовски скрипучими»
+ +1 Yo. | йоу.
+21 r1077#6 [калька; калька]
+ -1 Dunno if I should be saying this, but all the same...\nit's been a while since I've felt this alive. | не знаю, стоит ли мне это говорить, но все же...\nя давно не чувствовал себя таким живым.
+ E: This case is just about reaching its tipping point.\nI'd be out there too, if my knees weren't so damn creaky.
+ O: это дело вот-вот достигнет переломного момента.\nя бы тоже был там, если бы мои колени не были такими чертовски скрипучими.
+ N: это дело вот-вот достигнет переломного момента.\nя бы тоже был там, если бы не мои чёртовы колени.
+ W: «if my knees weren't so damn creaky» → не «если бы мои колени не были такими чертовски скрипучими»
+ +1 Yo. | йоу.
+22 r1082#6 [калька; калька]
+ -1 Says to drop by the Tokyo Public Prosecutor's Office.\nIzumida's waiting for you. | говорит, зайди в токийскую прокуратуру.\nизумида тебя ждет.
+ E: You had to sneak in here to tell me that?\nThat's why we have phones.
+ O: ты должен был прокрасться сюда, чтобы сказать мне это?\nдля этого есть телефоны.
+ N: тебе обязательно было сюда пробираться, чтобы сказать это?\nдля этого есть телефоны.
+ W: «you had to sneak in» → не «ты должен был прокрасться»
+ +1 ...I got a bad feeling about all this. | ...у меня плохое предчувствие по поводу\nвсего этого.

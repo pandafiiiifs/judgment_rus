@@ -1,0 +1,176 @@
+## speech_list_judge_main_c12
+1 r465#6 [калька; калька]
+ -1 Anyway. You think Kido's actually\ngonna come? | короче. как думаешь, кидо правда\nпридёт?
+ E: He'll have to, since I just sent him\nthe footage under Saori-san's name.
+ O: он должен, раз я только что отправил ему\nвидео под именем саори-сан.
+ N: придёт, куда денется: я только что отправил ему\nвидео от имени саори-сан.
+ W: «он должен, раз» — неграмотно
+ +1 Said we'd put it online\nif he didn't show. | мы сказали, что выложим это в сеть,\nесли он не придёт.
+2 r470#4 [калька; калька]
+ -1 What's gotten into you, man?\nI dunno if I've ever seen you this organized. | что на тебя нашло, чувак?\nне знаю, видел ли я тебя когда-нибудь таким организованным.
+ E: I can't afford to take my time with this.\nOkubo-kun's execution date is coming up fast.
+ O: я не могу позволить себе не торопиться с этим. \n. дата казни окубо-куна быстро приближается.
+ N: мне нельзя медлить.\nдата казни окубо-куна стремительно приближается.
+ W: «не могу позволить себе не торопиться» — дословно; точка после переноса
+ +1 Yeah, good point. | да, верно.
+3 r484#4 [калька; калька]
+ -1 What, Higashi's arcade? | что, игровой зал хигаси?
+ E: It's not like we had a lot of time\nto think about it.
+ O: у нас не было много времени, \n. чтобы подумать об этом.
+ N: у нас не было времени\nкак следует подумать.
+ W: «у нас не было много времени» — неграмотно; точка после переноса
+ +1 We'll interrogate him once we get there.\nRight, Yagami-san? | мы допросим его, как только доберёмся туда.\nверно, ягами-сан?
+4 r485#6 [калька; калька]
+ -1 Not like we had time\nto give it much thought. | не то чтобы у нас было время,\nчтобы все обдумать.
+ E: We'll interrogate Kido over there.\nSound good, Yagami-san?
+ O: мы допросим кидо там. \n. звучит неплохо, ягами-сан?
+ N: мы допросим кидо там.\nидёт, ягами-сан?
+ W: «sound good» → не «звучит неплохо»
+ +1 Yup. And speak of the devil. | ага. а вот и он, лёгок на помине.
+5 r486#4 [калька; калька]
+ -1 We'll interrogate him once we get there.\nRight, Yagami-san? | мы допросим его, как только доберёмся туда.\nверно, ягами-сан?
+ E: Yup. And speak of the devil.
+ O: ага. кстати, лёгок на помине.
+ N: ага. а вот и он, лёгок на помине.
+ W: «кстати, лёгок на помине» — «кстати» лишнее
+ +1 Surprised he actually showed. | удивлен, что он действительно пришёл.
+6 r486#6 [калька; калька]
+ -1 We'll interrogate Kido over there.\nSound good, Yagami-san? | мы допросим кидо там.\nидёт, ягами-сан?
+ E: Yup. And speak of the devil.
+ O: ага. кстати, лёгок на помине.
+ N: ага. а вот и он, лёгок на помине.
+ W: «кстати, лёгок на помине» — «кстати» лишнее
+ +1 Surprised he actually showed. | удивлен, что он действительно пришёл.
+7 r488#6 [калька; калька]
+ -1 Surprised he actually showed. | удивлен, что он действительно пришёл.
+ E: All right, show time.
+ O: ладно, время шоу.
+ N: ладно, начинаем.
+ W: «show time» → не «время шоу»
+ +1 Wh... What are you doing here!? | чт... что вы здесь делаете!?
+8 r490#4 [грамматика; ты/вы, род, склонение]
+ -1 What are you doing here!? | что вы здесь делаете!?
+ E: Not sure what you mean.\nMy agency's just a couple blocks away.
+ O: не совсем понимаю, что ты имеешь в виду. \n. мое агентство всего в паре кварталов отсюда.
+ N: не понимаю, о чём вы.\nмоё агентство всего в паре кварталов отсюда.
+ W: ягами говорит кидо «вы» (дальше «странно видеть вас»); точка после переноса
+ +1 It's strange to see you here, though.\nWhat brings you out to Kamurocho? | странно видеть вас здесь.\nчто привело вас в камурочо?
+9 r493#6 [грамматика; ты/вы, род, склонение]
+ -1 Er, well... | э-э, ну...
+ E: Let me take a guess.\nMaybe meeting a seductive journalist?
+ O: дай угадаю. \n. может, встреча с соблазнительной журналисткой?
+ N: дайте угадаю.\nможет, встреча с соблазнительной журналисткой?
+ W: к кидо — на «вы»; точка после переноса
+ +1 I understand now. You're the ones behind all this.\nWhat'll you do with that video? | теперь я понял. это вы стоите за всем этим.\nчто вы будете делать с этим видео?
+10 r496#4 [калька; калька]
+ -1 Nothing...\nIf you give us what we want. | ничего...\nесли вы дадите нам то, что мы хотим.
+ E: What is it? Money?
+ O: что это? деньги?
+ N: чего вы хотите? денег?
+ W: «what is it? money?» → не «что это? деньги?»
+ +1 No, we're after something else entirely. | нет, мы ищем совсем другое.
+11 r499#4 [калька; калька]
+ -1 What are you going to do to me? | что вы собираетесь со мной делать?
+ E: We're just taking you\nfor a little trip.
+ O: мы просто берем тебя \n. в небольшое путешествие.
+ N: мы просто прокатим тебя\nкое-куда.
+ W: «taking you for a little trip» → не «берем тебя в небольшое путешествие»
+ +1 No. No, I'm afraid you're not. | нет. нет, боюсь, никуда\nвы меня не повезёте.
+12 r499#6 [калька; калька]
+ -1 ...What are you going to do to me? | ...что вы собираетесь со мной делать?
+ E: Not much.\nJust taking you on a trip.
+ O: не особо много. \n. просто берём тебя в поездку.
+ N: да ничего особенного.\nпросто прокатим тебя кое-куда.
+ W: то же
+ +1 No. I'm afraid you're not. | нет. боюсь, никуда\nвы меня не повезёте.
+13 r500#4 [смысл; смысл]
+ -1 We're just taking you\nfor a little trip. | мы просто прокатим тебя\nкое-куда.
+ E: No. No, I'm afraid you're not.
+ O: нет. нет, боюсь, что нет.
+ N: нет. нет, боюсь, никуда\nвы меня не повезёте.
+ W: «I'm afraid you're not» — не повезёте, а не «боюсь, что нет»
+ +1 Hm? | хм?
+14 r500#6 [смысл; смысл]
+ -1 Not much.\nJust taking you on a trip. | да ничего особенного.\nпросто прокатим тебя кое-куда.
+ E: No. I'm afraid you're not.
+ O: нет. боюсь, что нет.
+ N: нет. боюсь, никуда\nвы меня не повезёте.
+ W: то же
+ +1 Oh? | а?
+15 r504#4 [калька; калька]
+ -1 Hmph. Who are these assholes? | хм. кто эти мудаки?
+ E: Health Ministry thugs,\nif I had to guess.
+ O: головорезы из министерства здравоохранения, \n. если мне нужно угадывать.
+ N: надо полагать, головорезы\nиз министерства здравоохранения.
+ W: «if I had to guess» → не «если мне нужно угадывать»
+ +1 Ugh. Do they have 'em all\nover the city or something...? | тьфу. у них что, такие\nпо всему городу...?
+16 r504#6 [калька; калька]
+ -1 Hmph. Who are these assholes? | хм. кто эти мудаки?
+ E: A mob of Health Ministry thugs,\nif I had to guess.
+ O: толпа головорезов из министерства здравоохранения, \n. если мне нужно угадывать.
+ N: надо полагать, целая толпа головорезов\nиз министерства здравоохранения.
+ W: то же
+ +1 The Ministry been tapping\ninto the city gutters? | министерство что, набирает\nкадры по подворотням?
+17 r505#4 [грамматика; ты/вы, род, склонение]
+ -1 Health Ministry thugs,\nif I had to guess. | надо полагать, головорезы\nиз министерства здравоохранения.
+ E: Ugh. Do they have 'em all\nover the city or something...?
+ O: тьфу. они что, по всему \n. городу что ли...?
+ N: тьфу. у них что, такие\nпо всему городу...?
+ W: «они что, по всему городу что ли» — неграмотно
+ +1 Delete that video, Yagami! | удали это видео, ягами!
+18 r505#6 [смысл; смысл]
+ -1 A mob of Health Ministry thugs,\nif I had to guess. | надо полагать, целая толпа головорезов\nиз министерства здравоохранения.
+ E: The Ministry been tapping\ninto the city gutters?
+ O: министерство пронюхало \n. о городских стоках?
+ N: министерство что, набирает\nкадры по подворотням?
+ W: «tapping into the city gutters» — вербует отбросы, а не «пронюхало о стоках»
+ +1 Delete that video, Yagami! | удали это видео, ягами!
+19 r509#4 [единообразие; единообразие, имя/термин]
+ -1 Look where all that power got you. | посмотри, к чему тебя привела вся\nэта власть.
+ E: Nobody's running to help now.\nNot the ADDC, not the Ministry of Health...
+ O: никто не бежит на помощь. \n. ни ацдз, ни министерство здравоохранения...
+ N: никто не спешит на помощь.\nни addc, ни министерство здравоохранения...
+ W: «ацдз» — ошибочная аббревиатура; addc — по словарю
+ +1 I've been waiting a long time for this moment. | я долго ждал этого момента.
+20 r509#6 [единообразие; единообразие, имя/термин]
+ -1 Look where all that power got you. | посмотри, к чему тебя привела вся\nэта власть.
+ E: You're beyond the reach of the ADDC\nand the Ministry of Health...
+ O: ты вне досягаемости ацдз \n. и министерства здравоохранения...
+ N: тут тебя не достанут\nни addc, ни министерство здравоохранения...
+ W: то же; «вне досягаемости» — калька
+ +1 I've been waiting a long time for this. | я долго ждал этого момента.
+21 r513#4 [калька; калька]
+ -1 If you kill me... think what will happen to AD-9!\nTheir research will come to a screeching halt! | если вы убьете меня... подумайте, что будет с ад-9!\nих исследования зайдут в тупик!
+ E: Don't worry.\nNobody's killing anybody.
+ O: не волнуйся. \n. никто никого не убивает.
+ N: не волнуйся.\nникто никого не собирается убивать.
+ W: «nobody's killing anybody» → не «никто никого не убивает»
+ +1 But I suggest you learn a little humility.\nI never said I wouldn't hurt you. | но советую поубавить спеси.\nя не говорил, что не причиню тебе боли.
+22 r514#4 [калька; калька]
+ -1 Don't worry.\nNobody's killing anybody. | не волнуйся.\nникто никого не собирается убивать.
+ E: But I suggest you learn a little humility.\nI never said I wouldn't hurt you.
+ O: но я предлагаю тебе научиться смирению. \n. я не говорил, что не причиню тебе боль.
+ N: но советую поубавить спеси.\nя не говорил, что не причиню тебе боли.
+ W: «learn a little humility» → не «научиться смирению»
+ +1 C'mon, we're outta here. | пойдем, мы уходим отсюда.
+23 r514#6 [калька; калька]
+ -1 Lucky for you, nobody's dying today. | к счастью для тебя, сегодня никто\nне умрет.
+ E: But still... I suggest you learn a little humility.\nI never said I wouldn't hurt you.
+ O: но все же... я предлагаю тебе научиться смирению. \n. я не говорил, что не причиню тебе боль.
+ N: но всё же... советую поубавить спеси.\nя не говорил, что не причиню тебе боли.
+ W: то же
+ +1 C'mon, we're outta here. | пойдем, мы уходим отсюда.
+24 r521#6 [калька; калька]
+ -1 Well yeah. Everyone's the same\nunderneath all the bullshit. | ну да. все одинаковы\nпод всей этой чушью.
+ E: Whether you're a scientist\nor some fancy director.
+ O: будь ты учёным \n. или каким-нибудь модным директором.
+ N: будь ты учёным\nили каким-нибудь важным директором.
+ W: «fancy director» → не «модным директором»
+ +1 Listen, it's not too late for you.\nBut if you don't release me... | послушай, для тебя ещё не поздно.\nно если ты меня не отпустишь...
+25 r532#4 [калька; калька]
+ -1 Guess we can take turns headin'\nout to grab food. | думаю, мы можем по очереди\nвыходить за едой.
+ E: I'm ready when you are, man.
+ O: я готов, когда ты будешь готов, \n чувак.
+ N: я готов, как скажешь,\nчувак.
+ W: «я готов, когда ты будешь готов» — дословно
+ +1 Or you wanna rough him up\nsome more first? | или ты хочешь сначала\nещё помучить его?

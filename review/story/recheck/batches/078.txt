@@ -1,0 +1,197 @@
+## speech_list_judge_main_c06
+1 r443#4 [калька; калька]
+ -1 Don't worry about me, okay?\nI'll stay far away from Kamurocho for a while. | не волнуйся за меня, ладно?\nя на время останусь подальше от камурочо.
+ E: In fact, maybe you should come with me,\nYagami-kun. Lay low for a while.
+ O: на самом деле, может быть, тебе стоит поехать со мной,\nягами-кун. залечь на дно на некоторое время.
+ N: знаешь, может, тебе стоит поехать со мной,\nягами-кун. переждать где-нибудь.
+ W: «in fact» → не «на самом деле»; оборванное «залечь на дно на некоторое время»
+ +1 Your carriage awaits.\nYou gonna be okay? | карета подана.\nты справишься?
+2 r445#4 [калька; калька]
+ -1 In fact, maybe you should come with me,\nYagami-kun. Lay low for a while. | знаешь, может, тебе стоит поехать со мной,\nягами-кун. переждать где-нибудь.
+ E: Your carriage awaits.\nYou gonna be okay?
+ O: карета ждёт.\nты будешь в порядке?
+ N: карета подана.\nты справишься?
+ W: «your carriage awaits» → не «карета ждёт»; «you gonna be okay?» → не «ты будешь в порядке?»
+ +1 I'm sorry, but I can't leave now.\nNot yet. | извини, но я не могу уехать сейчас.\nещё нет.
+3 r445#6 [калька; калька]
+ -1 Honestly, Yagami-kun, maybe it'd be better\nif you came with me. | честно говоря, ягами-кун, может быть, будет лучше,\nесли ты поедешь со мной.
+ E: Looks like your friends are here.\nYou gonna be okay?
+ O: похоже, твои друзья здесь.\nты будешь в порядке?
+ N: похоже, твои друзья здесь.\nты справишься?
+ W: то же, вариант #6
+ +1 Sorry, but I can't leave Kamurocho\nright now. | извини, но я не могу покинуть камурочо\nпрямо сейчас.
+4 r451#6 [смысл; смысл]
+ -1 Yeah. Right before the Mole got him,\nShintani tried to contact a "Shono" at the ADDC. | да. прямо перед тем, как крот добрался до него,\nсинтани пытался связаться с "шоно" в addc.
+ E: The same Shono who testified against\nOkubo back in the day.
+ O: тот самый шоно, который дал показания против\nокубо в тот день.
+ N: тот самый шоно, который давал показания\nпротив окубо тогда, три года назад.
+ W: «back in the day» — в те времена, а не «в тот день»
+ +1 ...That's it? | ...это всё?
+5 r455#4 [грамматика; ты/вы, род, склонение]
+ -1 But I have to keep going until\nthis puzzle is solved. | но я должен продолжать, пока\nэта головоломка не будет решена.
+ E: You know, it's been three years\nsince I've seen you this worked up.
+ O: знаешь, прошло три года\nс тех пор, как я видел тебя таким увлечённым.
+ N: знаешь, я уже три года\nне видела тебя таким воодушевлённым.
+ W: говорит мафую — женский род; «прошло три года с тех пор, как» — калька
+ +1 Hm? | хм?
+6 r457#4 [калька; калька]
+ -1 Hm? | хм?
+ E: It's kinda refreshing, actually.
+ O: это даже освежает.
+ N: даже приятно на тебя посмотреть.
+ W: «kinda refreshing» → не «это даже освежает»
+ +1 Eh? | а?
+7 r457#6 [калька; калька]
+ -1 Hm? | хм?
+ E: It's kinda refreshing, actually.
+ O: это даже освежает.
+ N: даже приятно на тебя посмотреть.
+ W: «kinda refreshing» → не «это даже освежает»
+ +1 Huh? | а?
+8 r462#4 [калька; калька]
+ -1 Hello? | алло?
+ E: Hey, it's Yagami. I'm free now.\nWhere are you?
+ O: привет, это ягами. я свободен сейчас.\nгде ты?
+ N: привет, это ягами. я освободился.\nгде ты?
+ W: «I'm free now» → не «я свободен сейчас»
+ +1 Turns out the van never even left Kamurocho.\nThey all got out at some sketchy cabaret. | оказывается, фургон даже не покидал камурочо.\nони все вышли в каком-то сомнительном кабаре.
+9 r476#6 [смысл; смысл]
+ -1 Think this is another Kyorei hideout? | думаешь, это еще одно убежище кёрей?
+ E: Yeah, safe bet. Who knows how many\nare gonna be in there.
+ O: да, можно поспорить. кто знает, сколько их\nтам окажется.
+ N: наверняка. кто знает, сколько их\nтам окажется.
+ W: «safe bet» — «наверняка», а не «можно поспорить»
+ +1 You ready to find out? | ты готов это выяснить?
+10 r478#6 [калька; калька]
+ -1 You ready to find out? | ты готов это выяснить?
+ E: Yeah. Let's do it.
+ O: да. давай сделаем это.
+ N: да. давай.
+ W: «let's do it» → не «давай сделаем это»
+ +1 No... Give me a minute. | нет... дайте мне минутку.
+11 r479#4 [калька; калька]
+ -1 Yeah, let's roll. | да, погнали.
+ E: Actually... give me a few more minutes.
+ O: на самом деле... дайте мне еще \n пару минут.
+ N: хотя... дайте мне еще\nпару минут.
+ W: «actually» → не «на самом деле»
+ +1 Better make it quick. | давай побыстрее.
+12 r481#4 [калька; калька]
+ -1 Better make it quick. | давай побыстрее.
+ E: You ready to move, Tak?
+ O: ты готов двигаться, так?
+ N: ну что, идём, так?
+ W: «you ready to move» → не «ты готов двигаться»
+ +1 Huh? Hey, do you guys even have a plan!? | а? эй, у вас вообще есть\nплан!?
+13 r481#6 [калька; калька]
+ -1 We'll wait. | мы подождем.
+ E: Tak. You ready to move?
+ O: так. ты готов двигаться?
+ N: так. ну что, идём?
+ W: то же, вариант #6
+ +1 Uh, hey... you guys have a plan? | э, эй... у вас есть план?
+14 r486#4 [калька; калька]
+ -1 Doesn't matter how many there are. | неважно, сколько их там.
+ E: Yeah, I don't really care.\nBesides, I'm not in the mood for strategizing.
+ O: да, мне все равно.\nкроме того, я не в настроении для стратегий.
+ N: да, мне все равно.\nда и не до стратегий мне сейчас.
+ W: «not in the mood for strategizing» → не «я не в настроении для стратегий»
+ +1 Why not!? | почему!?
+15 r486#6 [калька; калька]
+ -1 Doesn't matter how many there are. | неважно, сколько их там.
+ E: Agreed.\nI'm not in the mood for strategizing.
+ O: согласен.\nя не в настроении для стратегий.
+ N: согласен.\nмне сейчас не до стратегий.
+ W: то же, вариант #6
+ +1 Why not!? | почему!?
+16 r488#6 [калька; калька]
+ -1 Why not!? | почему!?
+ E: Can't you tell?\nThey were dumb enough to hurt Mafuyu-chan.
+ O: ты разве не понимаешь?\nони были достаточно глупы, чтобы причинить боль мафую-тян.
+ N: ты разве не понимаешь?\nэти идиоты посмели тронуть мафую-тян.
+ W: «dumb enough to hurt» → не «были достаточно глупы, чтобы причинить боль»
+ +1 Ugh... Dude... | уф... чувак...
+17 r491#4 [калька; калька]
+ -1 You guys are freakin' nuts... | вы, ребята, совсем чокнутые...
+ E: Alright, it's all you Tak.\nYou get to take point on this one.
+ O: ладно, все на тебя, так.\nты идешь первым.
+ N: ладно, так, тебе и карты в руки.\nты идешь первым.
+ W: «it's all you» → не «все на тебя»
+ +1 Club's rented out, asshole.\nCan't you fuckin' read? | клуб арендован, мудак.\nчитать не умеешь?
+18 r491#6 [смысл; смысл]
+ -1 Ugh... Dude... | уф... чувак...
+ E: All right, go ahead, Tak.\nI'll let you take the first swing.
+ O: ладно, давай, так.\nя позволю тебе сделать первый шаг.
+ N: ладно, давай, так.\nпервый удар за тобой.
+ W: «take the first swing» — первый удар, а не «первый шаг»
+ +1 Hey, store's rented out, asshole.\nOr did you miss the sign? | эй, заведение арендовано, мудак.\nили ты табличку не заметил?
+19 r493#4 [калька; калька]
+ -1 Club's rented out, asshole.\nCan't you fuckin' read? | клуб арендован, мудак.\nчитать не умеешь?
+ E: Wait, aren't you...\nIt's Yagami!
+ O: подождите, вы разве не...\nэто ягами!
+ N: погоди, ты же...\nэто ягами!
+ W: «aren't you...» → не «вы разве не...»
+ +1 Stop where you are! | стой, где стоишь!
+20 r493#6 [калька; калька]
+ -1 Hey, store's rented out, asshole.\nOr did you miss the sign? | эй, заведение арендовано, мудак.\nили ты табличку не заметил?
+ E: Mm? Wait, you're... Yagami!
+ O: мм? подождите, вы... ягами!
+ N: мм? погоди, ты... ягами!
+ W: то же, вариант #6
+ +1 Not another step! | ни шагу дальше!
+21 r495#4 [калька; калька]
+ -1 Stop where you are! | стой, где стоишь!
+ E: So. This is where you were gonna\ndrag Mafuyu-chan, huh?
+ O: итак. это сюда вы собирались\nпритащить мафую-тян?
+ N: так. это сюда вы собирались\nпритащить мафую-тян?
+ W: «so.» → не «итак.»
+ +1 Hm? | хм?
+22 r499#4 [калька; калька]
+ -1 What's it matter? | какая разница?
+ E: We wanna talk to the big boys.
+ O: мы хотим поговорить с боссами.
+ N: нам нужны ваши боссы.
+ W: «we wanna talk to the big boys» → не «мы хотим поговорить с боссами»
+ +1 Yeah, what he said. | да, вот-вот.
+23 r499#6 [калька; калька]
+ -1 What's it to you? | какое тебе дело?
+ E: We want the boss,\nnot the trash.
+ O: мы хотим босса,\nа не мелкую сошку.
+ N: нам нужен босс,\nа не мелкая сошка.
+ W: «we want» → не «мы хотим»
+ +1 What he said. | вот-вот.
+24 r500#4 [калька; калька]
+ -1 We wanna talk to the big boys. | нам нужны ваши боссы.
+ E: Yeah, what he said.
+ O: да, то, что он сказал.
+ N: да, вот-вот.
+ W: «what he said» → не «то, что он сказал»
+ +1 Shut it! But fine. If you wanna fight...\nBring it on, asshole! | заткнись! но ладно. если хотите драться...\nдавайте, мудаки!
+25 r500#6 [калька; калька]
+ -1 We want the boss,\nnot the trash. | нам нужен босс,\nа не мелкая сошка.
+ E: What he said.
+ O: то, что он сказал.
+ N: вот-вот.
+ W: то же, вариант #6
+ +1 Shut the fuck up! Fine, then.\nIf you wanna fight, bring it on! | заткнись! ладно.\nесли хотите драться, давайте!
+26 r510#4 [калька; калька]
+ -1 Huh!? | а!?
+ E: Heh, we've got him right where we want him.\nBoys! Don't let him leave here alive!
+ O: хех, он попался прямо в наши руки.\nребята! не дайте ему уйти отсюда живым!
+ N: хех, сам к нам пришёл.\nребята! не дайте ему уйти отсюда живым!
+ W: «right where we want him» → не «попался прямо в наши руки»
+ +1 Yes sir! | так точно!
+27 r512#6 [калька; калька]
+ -1 Yes sir! | так точно!
+ E: Oh, come on...\nYou know we've got gun laws, right!?
+ O: да ладно...\nвы знаете, что у нас есть законы об оружии!?
+ N: да ладно...\nу нас вообще-то оружие запрещено!
+ W: «you know we've got gun laws» → не «вы знаете, что у нас есть законы об оружии»
+ +1 Who are you!? | кто ты!?
+28 r517#6 [калька; калька]
+ -1 Kaito-san. Sugiura, too!\nYou're safe. | кайто-сан. сугиура тоже!\nвы в безопасности.
+ E: 'Course we are!
+ O: конечно, мы в безопасности!
+ N: а то!
+ W: «'course we are!» → не повтор «конечно, мы в безопасности!»
+ +1 Didn't I tell you it'd be fine? | разве я не говорил, что все\nбудет хорошо?

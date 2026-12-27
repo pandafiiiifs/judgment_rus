@@ -1,0 +1,291 @@
+## speech_list_judge_main_c01
+1 r310#4
+ E: I'm Shintani, from the Genda Law Office.\nThe Matsugane Family asked us to represent you.
+ R: я синтани, из адвокатской конторы "генда".\nсемья мацугане попросила нас представлять вас.
+2 r310#6
+ E: I, ah... My name's Shintani, from the Genda Law Office.\nThe Matsugane Family asked me to represent you.
+ R: я, а... меня зовут синтани, я из адвокатской конторы "генда".\nсемья мацугане попросила меня представлять вас.
+3 r311#4
+ E: Then I'm glad you said yes, Shintani-sensei.
+ R: тогда я рад, что вы согласились, \n синтани-сэнсэй.
+4 r311#6
+ E: Huh. Lucky for me you said yes,\nShintani-sensei.
+ R: ха. мне повезло, что вы согласились,\nсинтани-сэнсэй.
+5 r312
+ E: We're gonna get along real good.\nJust like my boss and Genda-sensei.
+ R: мы отлично поладим.\nпрямо как мой босс и генда-сэнсэй.
+6 r313#4
+ E: Uhh, right.
+ R: э-э, ну да.
+7 r313#6
+ E: Ah... Right.
+ R: а... ну да.
+8 r314#4
+ E: Well, let's get started. I'll be taking point, while Yagami\nhere'll be doing the legwork to try and back up your claims.
+ R: что ж, приступим. я буду руководить процессом, а ягами\nзаймётся сбором улик, чтобы подкрепить ваши заявления.
+9 r314#6
+ E: Well, let's get right into the facts of the case...\nI'll lead your defense, and Yagami here'll be doing the legwork.
+ R: что ж, давайте сразу перейдём к делу...\nя буду вести вашу защиту, а ягами займётся сбором улик.
+10 r315
+ E: No better guy to do it.
+ R: лучше него не найти.
+11 r316#4
+ E: I'll do what I can.
+ R: я сделаю всё, что смогу.
+12 r316#6
+ E: I'll do everything I can.
+ R: я сделаю всё возможное.
+13 r317#4
+ E: Sooo, they brought you in under suspicion of murder.\nCan you tell me more about that? 
+ R: итак, вас задержали по подозрению в убийстве.\nне могли бы вы рассказать мне об этом подробнее?
+14 r317#6
+ E: Now, uh, they hauled you in under suspicion of murder...\nSo... can you tell me more about that? 
+ R: итак, э-э, вас задержали по подозрению в убийстве...\nитак... не могли бы вы рассказать мне об этом подробнее?
+15 r318#4
+ E: Huh? What do you wanna know?
+ R: а? что ты хочешь знать?
+16 r318#6
+ E: Yeah. What do you wanna know?
+ R: да. что ты хочешь знать?
+17 r319#4
+ E: Whether or not you killed the guy.
+ R: вы убили того парня или нет?
+18 r319#6
+ E: I'd like to know whether or not you did kill the guy.\nAnything to say?
+ R: я бы хотел знать, убивали ли вы того парня или нет.\nесть что сказать?
+19 r320#4
+ E: Does it really matter? Your job's getting me\noutta this mess regardless of the "truth".
+ R: разве это имеет значение? ваша работа - вытащить меня\nиз этой передряги независимо от "правды".
+20 r320#6
+ E: Does it really matter? You got one job here:\nsaving my ass regardless of the truth. Right?
+ R: разве это имеет значение? у вас тут одна работа:\nспасти мою задницу независимо от правды. верно?
+21 r321#4
+ E: No. Because if I find out\nyou actually did it...
+ R: нет. потому что если я узнаю,\nчто вы действительно сделали это...
+22 r321#6
+ E: Hm... I wouldn't say that.\nIf I find out you actually did it...
+ R: хм... я бы так не сказал.\nесли я узнаю, что вы действительно сделали это...
+23 r322#4
+ E: You'll drop me?
+ R: вы бросите меня?
+24 r322#6
+ E: You'll drop the case?
+ R: вы бросите дело?
+25 r323#4
+ E: Better. I'll make sure the prosecution\nputs you away for life.
+ R: лучше. я позабочусь о том, чтобы обвинение\nупекло вас за решётку пожизненно.
+26 r323#6
+ E: No. I'll make sure the prosecution wins.\nThey'll put you away for life.
+ R: нет. я позабочусь о том, чтобы обвинение выиграло.\nони упекут вас за решётку пожизненно.
+27 r324#4
+ E: This is bullshit!\nJust like you did that serial killer, huh!?
+ R: что за бред!\nтак же, как с тем серийным убийцей, да!?
+28 r324#6
+ E: That's bullshit! You bent over backwards\nto free a fucking serial killer!
+ R: это полная чушь! ты из кожи вон лез, \n, чтобы освободить чертового серийного убийцу!
+29 r325
+ E: Uh, Yagami?
+ R: а, ягами?
+30 r326#4
+ E: All evidence at the time pointed\nto Shinpei Okubo being innocent.
+ R: все улики в то время указывали \n, что симпэй окубо невиновен.
+31 r326#6
+ E: That was three years ago. All evidence at the time\npointed to Shinpei Okubo being innocent.
+ R: это было три года назад. все улики в то время \n, указывали на то, что симпэй окубо невиновен.
+32 r327
+ E: That's why I chose to trust him.
+ R: вот почему я решил довериться ему.
+33 r328#4
+ E: But then that Okubo guy...
+ R: но потом этот парень окубо...
+34 r328#6
+ E: But Okubo still, ah...
+ R: но окубо все же, а...
+35 r329#4
+ E: Well, he proved us all wrong.\nMurdered his girlfriend in cold blood. 
+ R: ну, он доказал, что мы все ошибались. \n. хладнокровно убил свою девушку.
+36 r329#6
+ E: ...Murdered his girlfriend.\nEven burned her apartment down.
+ R: ...убил свою девушку. \n. даже сжёг её квартиру.
+37 r331#4
+ E: C'mon, Tak. Let's be honest about what you\nwere really focused on at the time.
+ R: да ладно, так. давай начистоту, на чём ты \n, на самом деле был сосредоточен в то время.
+38 r331#6
+ E: Tak... All you wanted back then was a "not guilty"\nverdict. Didn't matter how you got it.
+ R: так... всё, чего ты тогда хотел, это вердикт "невиновен". \n. неважно, как ты его получишь.
+39 r332#4
+ E: You wanted that precious acquittal so bad, you didn't even\nstop to think you were setting a murderer loose. Right?
+ R: ты так сильно хотел этого драгоценного оправдания, что даже \n, не удосужился подумать, что выпускаешь на свободу убийцу. верно?
+40 r332#6
+ E: You didn't even consider that he might actually\nbe a bad guy. A killer. Right? Let's be honest here.
+ R: ты даже не рассматривал, что он на самом деле \n, может быть плохим парнем. убийцей. верно? давай будем честны.
+41 r333
+ E: What happened to\n"innocent until proven guilty"?
+ R: как насчёт \n, "невиновен, пока не доказано обратное"?
+42 r334
+ E: Try saying that to\nEmi Terasawa's parents.
+ R: попробуй сказать это \n, родителям эми терасавы.
+43 r335#4
+ E: That's why you quit, right?\nYou couldn't face them.
+ R: вот почему ты ушёл, верно? \n. ты не смог посмотреть им в глаза.
+44 r335#6
+ E: Then again, if you had the balls to face them...\nMaybe you'd still be a lawyer.
+ R: опять же, если бы у тебя хватило духу посмотреть им в глаза... \n. может, ты бы всё ещё был адвокатом.
+45 r337#4
+ E: Think we could maybe\nget back to the case?
+ R: думаю, может, мы могли бы \n, вернуться к делу?
+46 r337#6
+ E: Uh... I'd really rather get back to this case.\nIs that okay?
+ R: э-э... я бы очень хотел вернуться к этому делу. \n. это нормально?
+47 r338#4
+ E: Sure, why not.
+ R: конечно, почему нет.
+48 r338#6
+ E: ...Yeah, sure.
+ R: ...да, конечно.
+49 r339
+ E4: You good to go?
+ E6: You okay?
+ R: ты в порядке?
+50 r340
+ E: <color=ｍonologue>(Dammit. Guess this is just\npart of the job.)</color>
+ R: <color=ｍonologue>(чёрт. похоже, это просто \n, часть работы.)</color>
+51 r341
+ E: I'm fine. Keep going.
+ R: я в порядке. продолжай.
+52 r342#4
+ E: My apologies.
+ R: мои извинения.
+53 r342#6
+ E: My humble apologies...
+ R: мои смиренные извинения...
+54 r343#4
+ E: Now, let's start with the victim. Toshiro Kume,\n34 at his time of death. A member of the Kansai-based Kyorei Clan.
+ R: итак, начнём с жертвы. тосиро кумэ, \n, 34 года на момент смерти. член клана кёрэй из кансая.
+55 r343#6
+ E: Anyway... The victim was a Kyorei Clan yakuza.\nToshiro Kume, age 34.
+ R: в общем... жертва была якудза из клана кёрэй. \n. тосиро кумэ, 34 года.
+56 r344#4
+ E: Around 6AM on the 4th of December, the police got a 110 call\nfrom someone who found his corpse in a pile of garbage.
+ R: около 6 утра 4 декабря в полицию поступил звонок по номеру 110 \n, от человека, который нашёл его труп в куче мусора.
+57 r344#6
+ E: Around 6 AM on the 4th of December, the police got a 110 call.\nSomeone found his corpse in a pile of garbage.
+ R: около 6 утра 4 декабря в полицию поступил звонок по номеру 110. \n. кто-то нашёл его труп в куче мусора.
+58 r345
+ E: I hear you and this Kume had\nsome kinda argument before he died.
+ R: я слышал, у тебя и этого кумэ \n, был какой-то спор перед его смертью.
+59 r346#4
+ E: Yup.
+ R: ага.
+60 r346#6
+ E: Sure.
+ R: конечно.
+61 r347#6
+ E: What about other evidence? Anything definitively\nmark you as the killer?
+ R: что насчёт других улик? есть что-нибудь, что определённо \n, указывает на тебя как на убийцу?
+62 r348#4
+ E: Did the police say what evidence points to you\nbeing the killer? Do they have anything substantial?
+ R: сказала ли полиция, какие улики указывают на то, что \n, ты убийца? у них есть что-нибудь существенное?
+63 r348#6
+ E: Did the police give you any clues to work on?\nAny evidence that points to you being the killer?
+ R: полиция дала тебе какие-нибудь зацепки? \n. есть какие-нибудь улики, указывающие на то, что ты убийца?
+64 r349
+ E4: Nope, bastards are keeping their lips sealed.\nAin't that right, Shintani-sensei?
+ E6: Nope, bastards are keeping their lips sealed.\nRight, Shintani-sensei?
+ R: не-а, ублюдки держат рот на замке. \n. верно, синтани-сэнсэй?
+65 r350#4
+ E: Yes. At this point in the investigation,\nthe cops won't tell me what they've got against you.
+ R: да. на данном этапе расследования \n, копы не скажут мне, что у них есть против тебя.
+66 r350#6
+ E: Yes... I'm afraid at this point in the investigation,\nthe cops won't tell me what they've got against you.
+ R: да... боюсь, что на данном этапе расследования \n, копы не скажут мне, что у них есть против тебя.
+67 r351#4
+ E: Your words are the only thing\nwe'll have 'til the trial.
+ R: твои слова — единственное, что \n, у нас будет до суда.
+68 r351#6
+ E: Until the trial, Hamura-san's testimony\nmight be all we have.
+ R: до суда показания хамуры-сана \n, могут быть всем, что у нас есть.
+69 r352#4
+ E: Tch. Is what it is.
+ R: тц. что есть, то есть.
+70 r352#6
+ E: Hmph. That right?
+ R: хм. верно?
+71 r353#4
+ E: Anything else you wanna ask, Yagami?
+ R: хочешь спросить что-нибудь ещё, ягами?
+72 r353#6
+ E: Well, Yagami... Since we have Hamura here,\nanything else you want to ask?
+ R: что ж, ягами... раз уж хамура здесь,\nесть ли ещё что-нибудь, что ты хочешь спросить?
+73 r354#6
+ E: Where did they record your fight with Kume?
+ R: где была записана ваша драка с \n кумэ?
+74 r355#4
+ E: Where did you and Kume have your fight?
+ R: где вы с кумэ подрались?
+75 r355#6
+ E: Your fight with Kume...\nWhere was that?
+ R: твоя драка с кумэ...\nгде это было?
+76 r356#4
+ E: Out in front of a club.\nAmour, over on Suppon Street.
+ R: перед клубом.\n"амур", на улице суппон.
+77 r356#6
+ E: On Suppon Street. A club called Amour.\nWe were out front.
+ R: на улице суппон. клуб под названием "амур".\nмы были перед входом.
+78 r357#4
+ E: Me and a few Matsugane boys\nhad a little run in with a Kyorei guy.
+ R: у меня и нескольких ребят мацуганэ\nпроизошла стычка с парнем из кёрэй.
+79 r357#6
+ E: Me and a few Matsugane boys were out on the town.\nHad a little run in with this Kyorei guy.
+ R: я и несколько ребят мацуганэ тусовались в городе.\nслучилась небольшая стычка с этим парнем из кёрэй.
+80 r358#4
+ E: Turns out that was your boy, Kume.
+ R: оказалось, что это был твой парень, \n кумэ.
+81 r358#6
+ E: Pissed me off.\nThat was Kume, all right.
+ R: взбесил меня.\nэто был кумэ, все верно.
+82 r359#4
+ E: And who started the fight?
+ R: и кто начал драку?
+83 r359#6
+ E: I assume you're the one who started it?
+ R: я полагаю, это ты начал?
+84 r360#4
+ E: Who do you think? I'm not gonna let some\nKansai punk strut around like he owns the place.
+ R: а ты как думаешь? я не позволю какому-то\nотморозку из кансая расхаживать тут, как будто он хозяин.
+85 r360#6
+ E: 'Course. I'm not gonna let some Kansai punk\nstrut around like he owns the place. Besides...
+ R: конечно. я не позволю какому-то отморозку из кансая\nрасхаживать тут, как будто он хозяин. кроме того...
+86 r361#4
+ E: I'd already thrown a few drinks\nback at that point, too.
+ R: я уже успел пропустить пару стаканчиков\nк тому моменту.
+87 r361#6
+ E: I might have been drinking a little.
+ R: я, возможно, немного выпил.
+88 r362
+ E: What time did all this go down?
+ R: во сколько все это произошло?
+89 r363
+ E: Just past 9.
+ R: сразу после 9.
+90 r364#6
+ E: I wanna see that footage if possible.\nWon't be easy to get our hands on it, though.
+ R: я хочу увидеть эту запись, если возможно.\nно её будет нелегко достать.
+91 r365#6
+ E: Like I already said, the prosecution won't show us their evidence.\nNot 'til they actually press charges.
+ R: как я уже говорил, прокуратура не покажет нам свои доказательства.\nпока они не предъявят обвинения.
+92 r366#4
+ E: So what happened after you and Kume\nhad your standoff? Went your separate ways?
+ R: так что случилось после того, как ты и кумэ\nразошлись? разошлись каждый своей дорогой?
+93 r366#6
+ E: So you and Kume fought, and then what?\nYou both went your separate ways?
+ R: так ты и кумэ подрались, а потом что?\nвы оба разошлись по своим делам?
+94 r367#4
+ E: Nah. He tried to split, but I had my boys\ngrab him. Dragged him into Amour.
+ R: не-а. он пытался сбежать, но мои ребята\nсхватили его. затащили в "амур".
+95 r367#6
+ E: Nah. He tried to split, but I had my boys grab him.\nDragged him into Amour.
+ R: не-а. он пытался сбежать, но мои ребята схватили его.\nзатащили в "амур".
+96 r368#4
+ E: What!?
+ R: что!?

@@ -1,0 +1,329 @@
+## speech_list_judge_main_c11
+1 r249#6
+ E: Next up... is Shintani's murder.
+ R: следующее... это убийство синтани.
+2 r251#4
+ E: He had nothing to do with the Kyorei Clan,\nbut you guys still used him as an AD-9 test subject.
+ R: он не имел никакого отношения к клану кёрэй,\nно вы все равно использовали его как подопытного для ad-9.
+3 r251#6
+ E: Shintani had nothing to do with the Kyorei,\nbut you guys still used him as a test subject for AD-9.
+ R: синтани не имел никакого отношения к кёрэй,\nно вы все равно использовали его как подопытного для ad-9.
+4 r252#4
+ E: Or was there some other reason\nyou had him killed?
+ R: или была какая-то другая причина,\nпо которой вы его убили?
+5 r252#6
+ E: Or maybe... was there some other reason\nyou had him killed?
+ R: или, может... была какая-то другая причина,\nпо которой вы его убили?
+6 r253#4
+ E: Shintani's death...\nThat was my fault.
+ R: смерть синтани...\nэто моя вина.
+7 r253#6
+ E: That particular death...\nThat was my fault.
+ R: именно та смерть...\nэто моя вина.
+8 r254
+ E: Huh?
+ R: а?
+9 r255#4
+ E: What's next on the list?\nKeep the fuckin' pressure on this shithead.
+ R: что там дальше по списку?\nпродолжай давить на этого мудака.
+10 r255#6
+ E: What's next on Hamura here?\nKeep the pressure on.
+ R: что там дальше по хамуре?\nпродолжай давить на него.
+11 r256
+ E: When we took care of Kume,\nI was the one on the hook for it.
+ R: когда мы разобрались с кумэ,\nя был на крючке.
+12 r257#6
+ E: But...
+ R: но...
+13 r258#4
+ E: Lemme tell you, endin' up in the slammer\nfor a murder you didn't do is scary shit.
+ R: знаешь, угодить в тюрягу\nза убийство, которого ты не совершал, — то ещё дерьмо.
+14 r258#6
+ E: Goin' to jail for a hit\nyou didn't do is scary shit.
+ R: сесть в тюрьму за грохнутого тобой,\nкоторого ты не грохал, — то ещё дерьмо.
+15 r259#4
+ E: Made me think,\nwouldn't hurt to have some insurance.
+ R: заставило меня задуматься:\nне помешала бы страховка.
+16 r259#6
+ E: Made me think... wouldn't hurt\nto have some insurance.
+ R: заставило меня задуматься... не помешала бы\nстраховка.
+17 r260#4
+ E: Insurance?
+ R: страховка?
+18 r260#6
+ E: Insurance...?
+ R: страховка...?
+19 r261#4
+ E: Talked to Shintani before the trial.\nAnd told him this.
+ R: я поговорил с синтани перед судом.\nи сказал ему вот что.
+20 r261#6
+ E: Before the trial, I sat down with Shintani.\nTold him this:
+ R: перед судом я сел с синтани.\nсказал ему вот что:
+21 r262#4
+ E: If the pieces fall into place and I hang for this...\nLook into Shono at the ADDC.
+ R: если всё сложится и меня повесят за это...\nкопни под сёно из ациз.
+22 r262#6
+ E: "If the pieces fall into place, and I hang for this...\nlook into Shono at the ADDC."
+ R: "если всё сложится, и меня повесят за это...\nкопни под сёно из ациз".
+23 r263#4
+ E: So you told him about the deal\nyou made with Ichinose.
+ R: так ты рассказал ему о сделке,\nкоторую заключил с ичиносэ.
+24 r263#6
+ E: So he knew everything? You told Shintani\nabout your deal with Ichinose?
+ R: так он знал всё? ты рассказал синтани\nо своей сделке с ичиносэ?
+25 r264#4
+ E: Not exactly.\nShono was the only name I mentioned.
+ R: не совсем.\nсёно — единственное имя, которое я назвал.
+26 r264#6
+ E: I didn't exactly get into the shit with Ichinose.\nI only mentioned Shono.
+ R: не совсем так. я упомянул только сёно.\nв дерьмо с ичиносэ я его не посвящал.
+27 r265#4
+ E: But if anyone found out I spilled the beans to Shintani,\nwell... I'd be betrayin' the cause.
+ R: но если бы кто-то узнал, что я слил инфу синтани,\nну... я бы предал дело.
+28 r265#6
+ E: All the same... if anyone found out I told Shintani...\nI'd be marked a snitch.
+ R: и всё же... если бы кто-то узнал, что я рассказал синтани...\nменя бы пометили как стукача.
+29 r266#4
+ E: So I told the bastard.\nOnly go digging if shit really hits the fan.
+ R: поэтому я сказал этому ублюдку:\nкопать, только если дерьмо действительно польётся на вентилятор.
+30 r266#6
+ E: That's why I told him, only go digging\nif shit really hits the fan. Otherwise, stay away.
+ R: поэтому я сказал ему, копать, только если дерьмо\nдействительно польётся на вентилятор. иначе, держаться подальше.
+31 r267#4
+ E: Why did he call Shono if he knew it was that important\nto you? Why'd he start digging it up?
+ R: зачем он позвонил сёно, если знал, что это так важно\nдля тебя? зачем он начал копать?
+32 r267#6
+ E: If he knew it was that big a deal for you...\nthen why did he call Shono directly?
+ R: если он знал, что это так важно для тебя...\nтогда зачем он позвонил сёно напрямую?
+33 r268#4
+ E: Beats me.\nGot a pretty good theory, though.
+ R: понятия не имею.\nно у меня есть неплохая теория.
+34 r268#6
+ E: Beats me.\nBut... I've got my own theory.
+ R: понятия не имею.\nно... у меня есть своя теория.
+35 r269
+ E: You wanna hear?
+ R: хочешь послушать?
+36 r270
+ E: <color=ｍonologue>(Why did Shintani go out of his way\nto call Shono?)</color>
+ R: <color=ｍonologue>(почему синтани так старался\nпозвонить сёно?)</color>
+37 r271#4
+ E: Yeah, do tell.
+ R: да, рассказывай.
+38 r271#6
+ E: Sure. Let's hear it.
+ R: конечно. давай послушаем.
+39 r272#4
+ E: My guess? He didn't wanna\nlet you hog all the glory.
+ R: моя догадка? он не хотел,\nчтобы ты забрал себе всю славу.
+40 r272#6
+ E: You know Shintani. He didn't wanna let you\nhog all the glory.
+ R: знаешь синтани. он не хотел, чтобы ты\nзабрал себе всю славу.
+41 r273
+ E: Huh?
+ R: а?
+42 r274#4
+ E: He might've won my trial,\nbut you're the one who found the key evidence.
+ R: он, может, и выиграл мой суд,\nно ты нашёл ключевые доказательства.
+43 r274#6
+ E: He might've won my trial, but you're the one\nwho found the key evidence.
+ R: он, может, и выиграл мой суд, но ты\nнашёл ключевые доказательства.
+44 r275#4
+ E: Shintani got recognition, sure.\nBut it was only by association.
+ R: синтани получил признание, конечно.\nно лишь благодаря тебе.
+45 r275#6
+ E: Shintani got recognition...\nbut it was only by association.
+ R: синтани получил признание...\nно лишь благодаря тебе.
+46 r276#4
+ E: Nobody said it, but they all knew.\nYou did the real work.
+ R: никто не говорил этого, но все знали.\nты проделал настоящую работу.
+47 r276#6
+ E: Nobody said it. Not to his face.\nBut everyone knew.
+ R: никто не говорил этого. не в лицо ему.\nно все знали.
+48 r278#4
+ E: But even then, you didn't stop\ntrying to show up the poor guy.
+ R: но даже тогда ты не прекращал\nпытаться заткнуть беднягу за пояс.
+49 r278#6
+ E: But that didn't stop you.\nYou just kept one-upping the guy.
+ R: но это тебя не остановило.\nты продолжал его затыкать за пояс.
+50 r279
+ E4: Right when the trial came to a close,\nthere you were hunting the real killer down.
+ E6: Soon as the trial came to a close,\nyou started hunting the real killer down.
+ R: как только суд закончился,\nты начал охоту на настоящего убийцу.
+51 r281#4
+ E: How do you think Shintani felt, sitting around\nwaiting for you to stumble onto the truth?
+ R: как, думаешь, чувствовал себя синтани, сидя и\nожидая, пока ты наткнёшься на правду?
+52 r281#6
+ E: So, how do you think that must have felt for Shintani?\nSitting around, waiting for you to stumble onto the truth?
+ R: как, думаешь, каково было синтани?\nсидеть и ждать, пока ты наткнёшься на правду?
+53 r282#4
+ E: Can't imagine he was sleeping well.
+ R: не думаю, что он спал спокойно.
+54 r282#6
+ E: Can't imagine he felt great.
+ R: не думаю, что ему было хорошо.
+55 r283#4
+ E: Shintani wanted to find the truth before\nyou did. Wanted to earn his time in the sun.
+ R: синтани хотел найти правду раньше\nтебя. хотел заслужить свой звёздный час.
+56 r283#6
+ E: Shintani wanted to find the truth before you did.\nIf he solved it, he'd finally get his time in the sun.
+ R: синтани хотел найти правду раньше тебя.\nесли бы он раскрыл дело, то наконец-то получил бы свой звёздный час.
+57 r284#4
+ E: Heh. You might as well let\nthis Mole shit go.
+ R: хех. ты бы ещё бросил\nэто дело крота.
+58 r284#6
+ E: You're never gonna find the Mole.
+ R: можешь забыть про этого крота.
+59 r285#4
+ E: Think this is some kind of yakuza pissing contest, do you?\nCome on! The Mole is way bigger than you know!
+ R: думаешь, это какие-то разборки якудза?\nда ладно! крот намного крупнее, чем ты думаешь!
+60 r285#6
+ E: You think this is just some yakuza dispute?\nThe Mole is bigger than any of that shit!
+ R: думаешь, это просто какие-то разборки якудза?\nкрот намного крупнее, чем всё это дерьмо!
+61 r286#4
+ E: And that's why he called the ADDC?\nTo investigate the killings himself?
+ R: и поэтому он позвонил в ациз?\nчтобы самому расследовать убийства?
+62 r286#6
+ E: So, Shintani... was trying to investigate the killings himself?\nThat's why he called the ADDC?
+ R: так синтани... пытался сам расследовать убийства?\nпоэтому он позвонил в ациз?
+63 r287#4 [кальк]
+ E: That's my theory. Can't back it up, though.\nEither way, the end result was the same.
+ R: это моя теория. не могу её доказать.\nв любом случае, результат один.
+64 r287#6 [кальк]
+ E: Sounds pretty fuckin' logical to me.\nEither way, we know how it ended.
+ R: звучит чертовски логично.\nв любом случае, мы знаем, чем всё закончилось.
+65 r288#4
+ E: Ichinose found out Shintani was trying to get\nin touch with Shono. Signed his own death sentence.
+ R: ичиносэ узнал, что синтани пытался связаться\nс сёно. подписал себе смертный приговор.
+66 r288#6
+ E: Shintani definitely tried to get in touch with Shono.\nAnd Ichinose sniffed that out.
+ R: синтани определённо пытался связаться с сёно.\nи ичиносэ это просёк.
+67 r289#4
+ E: I'm sure it was plain as day that I was the guy\nwho put him on the right trail.
+ R: уверен, было как дважды два, что это я\nнавёл его на правильный след.
+68 r289#6
+ E: He probably knew right off\nthe bat I'd slipped him that info.
+ R: он, наверное, сразу понял,\nчто это я слил ему инфу.
+69 r290
+ E: <color=ｍonologue>(So, Ichinose's the one who\ngave the order...)</color>
+ R: <color=ｍonologue>(значит, ичиносэ — тот, кто\nотдал приказ...)</color>
+70 r291#4
+ E: So... I had no choice but to silence Shintani.\nI even paid for the job outta my own pocket.
+ R: так что... у меня не было выбора, кроме как убрать синтани.\nя даже заплатил за работу из своего кармана.
+71 r291#6
+ E: So it fell to me. I had no choice but to silence Shintani.\nCalled the Mole... paid for the job outta my own pocket.
+ R: так что это выпало мне. у меня не было выбора, кроме как убрать синтани.\nпозвонил кроту... заплатил за работу из своего кармана.
+72 r292#4
+ E: And when it came to setting up\na fall guy... we picked Ayabe.
+ R: а когда дело дошло до подставы...\nмы выбрали аябэ.
+73 r292#6
+ E: And when we needed a fall guy...\nwe picked Ayabe.
+ R: а когда нам понадобилась подстава...\nмы выбрали аябэ.
+74 r293#4
+ E: Stay outta this, boss!
+ R: не лезь, босс!
+75 r293#6
+ E: Boss! Stay out of our way!
+ R: босс! прочь с дороги!
+76 r294
+ E: Let the captain go!
+ R: отпустите капитана!
+77 r295
+ E: Tak! Get these guys off of me!
+ R: так! убери этих парней от меня!
+78 r296#4
+ E: Come on, do something!
+ R: давай, сделай что-нибудь!
+79 r296#6
+ E: Dammit! Come on, do something!
+ R: чёрт! давай, сделай что-нибудь!
+80 r297
+ E: Hot!
+ R: горячо!
+81 r298#4
+ E: You okay, Tak?
+ R: ты в порядке, так?
+82 r298#6
+ E: Tak, you okay?
+ R: так, ты в порядке?
+83 r299
+ E: There's no time to lose!
+ R: нельзя терять ни минуты!
+84 r300#4
+ E: All right!
+ R: отлично!
+85 r300#6
+ E: Good!
+ R: хорошо!
+86 r301
+ E: You're playing with fire.
+ R: ты играешь с огнём.
+87 r302#4
+ E: We done here!?
+ R: мы закончили!?
+88 r302#6
+ E: What, not done yet?
+ R: что, ещё не всё?
+89 r303
+ E: Fucking finally.
+ R: наконец-то, блин.
+90 r304#4
+ E: And Patriarch Matsugane?
+ R: а патриарх мацуганэ?
+91 r304#6
+ E: ...And Patriarch Matsugane?
+ R: ...а патриарх мацуганэ?
+92 r305#4
+ E: He... didn't make it.
+ R: он... не выжил.
+93 r305#6
+ E: Didn't make it.
+ R: не выжил.
+94 r306#4
+ E: Oh no...
+ R: о нет...
+95 r306#6
+ E: No...
+ R: нет...
+96 r307#4
+ E: Kuroiwa...
+ R: куроива...
+97 r307#6
+ E: It was Kuroiwa...
+ R: это был куроива...
+98 r308
+ E: Hm? Did you say something?
+ R: хм? ты что-то сказал?
+99 r309#4
+ E: Kuroiwa...
+ R: куроива...
+100 r309#6
+ E: Kuroiwa.
+ R: куроива.
+101 r310#4
+ E: Back at the center of\nthe crime scene, eh, Yagami?
+ R: снова в центре\nместа преступления, а, ягами?
+102 r310#6
+ E: Getting yourself into trouble\nagain, Yagami?
+ R: снова влип в неприятности,\nягами?
+103 r311#4
+ E: What the hell are you doing here!?
+ R: какого чёрта ты здесь делаешь!?
+104 r311#6
+ E: What the hell...? You son of a—
+ R: какого чёрта...? ах ты сукин—
+105 r312#4
+ E: Yagami-kun?\nWhat's going on?
+ R: ягами-кун?\nчто происходит?
+106 r312#6
+ E: Wait! What's going on?
+ R: стой! что происходит?
+107 r313#4
+ E: Don't fret, Fujii-san. We just need to have\na little chat at the station.
+ R: не волнуйтесь, фуджии-сан. нам просто нужно\nнемного поболтать в участке.
+108 r313#6
+ E: No need to worry, Prosecutor. We just need to\nhave a little chat at the station.
+ R: не волнуйтесь, прокурор. нам просто нужно\nнемного поболтать в участке.
+109 r314#4
+ E: No, he needs to get to a hospital.
+ R: нет, ему нужно в больницу.

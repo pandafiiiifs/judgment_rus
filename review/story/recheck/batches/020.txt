@@ -1,0 +1,162 @@
+## speech_list_judge_main_c01
+1 r1442#4 [грамматика; ты/вы, род, склонение]
+ -1 Wait, what?\nSeiya-kun's out with another girl!? | подождите, что?\nсейя-кун встречается с другой девушкой!?
+ E: Sounds like it. But don't take it too hard,\nI'm sure you'll bounce back...
+ O: похоже на то. но не принимай это близко к сердцу,\nуверена, ты оправишься...
+ N: похоже на то. но не принимай это близко к сердцу,\nуверен, ты оправишься...
+ W: говорит ягами — «уверен», а не «уверена»
+ +1 Oh, thank goodness he's safe! I thought he'd\ngotten into an accident or something! | о, слава богу, он в безопасности! я думала, он\nпопал в аварию или что-то в этом роде!
+2 r1446#4 [калька; калька]
+ -1 I wonder if he's having fun on his date...\nAs long as he's happy, I'm happy... | интересно, он весело проводит время на свидании...\nпока он счастлив, я счастлива...
+ E: (Either way, it doesn't look like Seiya's here.\nI should try somewhere else.)
+ O: (в любом случае, не похоже, что сейя здесь.\nнадо попробовать в другом месте.)
+ N: (так или иначе, сейи здесь, похоже, нет.\nнадо поискать в другом месте.)
+ W: «either way» → не «в любом случае»
+ +1 I hope Seiya-kun gets here soon... | надеюсь, сейя-кун скоро придёт...
+3 r1446#6 [калька; калька]
+ -1 I wonder if Seiya's having fun on his date.\nIf my Seiya-kun is happy, I'm happy. | интересно, сейе весело на его свидании.\nесли мой сейя-кун счастлив, я счастлива.
+ E: (Either way, it doesn't look like Seiya's here.\nI should try somewhere else.)
+ O: (в любом случае, не похоже, что сейя здесь.\nнадо попробовать в другом месте.)
+ N: (так или иначе, сейи здесь, похоже, нет.\nнадо поискать в другом месте.)
+ W: «either way» → не «в любом случае»
+ +1 I hope Seiya-kun gets here soon... | надеюсь, сейя-кун скоро придёт...
+4 r1448#4 [калька; калька]
+ -1 I hope Seiya-kun gets here soon... | надеюсь, сейя-кун скоро придёт...
+ E: Wait a sec, You mean Seiya,\nthat host from Stardust?
+ O: погоди-ка, ты имеешь в виду сейю,\nтого хоста из "стардаст"?
+ N: погоди-ка, ты про сейю,\nтого хоста из "стардаст"?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 Who are you?\nAre you from the club!? | кто ты?\nты из клуба!?
+5 r1451#6 [калька; калька]
+ -1 Uh... No, sorry.\nI'm just looking for Seiya. | э-э... нет, извини.\nя просто ищу сейю.
+ E: I'd ask where he is...\nbut you're probably wondering too.
+ O: я бы спросил, где он...\nно ты, наверное, тоже задаёшься этим вопросом.
+ N: я бы спросил, где он...\nно ты, похоже, и сама не знаешь.
+ W: «you're probably wondering too» → не «тоже задаёшься этим вопросом»
+ +1 Wh-What do you mean!? Are you implying\nmy Seiya-kun stood me up!? | ч-что ты имеешь в виду!? ты хочешь сказать, что\nмой сэйя-кун меня бросил!?
+6 r1468#4 [калька; калька]
+ -1 The owner over at Tender\ntold me about you. | владелец из "тендера"\nрассказал мне о вас.
+ E: Thought I'd ask you to do me a favor.
+ O: я подумал попросить вас об одолжении.
+ N: хотел попросить вас об одолжении.
+ W: «thought I'd ask» → не «я подумал попросить»
+ +1 You want to get back at\na yakuza who hit you, yeah? | вы хотите отомстить\nякудза, который вас ударил, да?
+7 r1468#6 [калька; калька]
+ -1 Masuda over at Tender\ntold me about you. | масуда из "тендера"\nрассказал мне о вас.
+ E: So, I thought I'd ask you\nto do me a favor.
+ O: итак, я подумал попросить вас\nоб одолжении.
+ N: вот я и хотел попросить вас\nоб одолжении.
+ W: то же, вариант #6
+ +1 You want to get back at\na yakuza who hit you? | вы хотите отомстить\nякудза, который вас ударил?
+8 r1475#4 [смысл; смысл]
+ -1 One more thing. This is just a rumor, but,\nuh, I hear you'll do anything for your clients. | и ещё кое-что. это просто слух, но,\nэм, я слышал, вы сделаете что угодно для своих клиентов.
+ E: You even got a murderer\noff the hook, right?
+ O: вы даже убийцу\nвытащили из-за решётки, верно?
+ N: вы даже добились оправдания\nдля убийцы, верно?
+ W: «got a murderer off the hook» — оправдание в суде, а не «вытащили из-за решётки»
+ +1 Oh, did I say something wrong? | о, я сказал что-то не то?
+9 r1475#6 [смысл; смысл]
+ -1 One more thing. This is just a rumor,\nbut I hear you'll do anything for your clients. | и ещё кое-что. это просто слух,\nно я слышал, вы сделаете что угодно для своих клиентов.
+ E: I mean, you even got a murderer\noff the hook, right?
+ O: в смысле, вы даже убийцу\nвытащили из-за решётки, верно?
+ N: в смысле, вы даже добились оправдания\nдля убийцы, верно?
+ W: то же, вариант #6
+ +1 Hm? Did I... say something wrong? | хм? я... сказал что-то не то?
+10 r1478#4 [калька; калька]
+ -1 Oh, did I say something wrong? | о, я сказал что-то не то?
+ E: No, it's all right. Anyway.\nYou said Captain Hamura hit you?
+ O: нет, всё в порядке. в любом случае.\nвы сказали, что капитан хамура ударил вас?
+ N: нет, всё в порядке. так вот.\nвы сказали, что капитан хамура ударил вас?
+ W: «anyway» → не «в любом случае»
+ +1 That's right. | верно.
+11 r1478#6 [калька; калька]
+ -1 Hm? Did I... say something wrong? | хм? я... сказал что-то не то?
+ E: No, it's all right.\nAnyway. You said Captain Hamura hit you?
+ O: нет, всё в порядке.\nв любом случае. вы сказали, что капитан хамура ударил вас?
+ N: нет, всё в порядке.\nтак вот. вы сказали, что капитан хамура ударил вас?
+ W: то же, вариант #6
+ +1 Right. | верно.
+12 r1486#4 [калька; калька]
+ -1 Yes. | да.
+ E: Funny enough, I've been hired to look into Hamura's\ncase. This story of yours could be key evidence.
+ O: как ни странно, меня наняли, чтобы я разобрался с делом\nхамуры. ваша история может стать ключевым доказательством.
+ N: забавно, но меня как раз наняли разбираться с делом\nхамуры. ваша история может стать ключевым доказательством.
+ W: «funny enough» → не «как ни странно»
+ +1 That so? Not sure I wanna be\nthe guy who sets him free. | вот как? не уверен, что хочу быть\nтем, кто его освободит.
+13 r1486#6 [калька; калька]
+ -1 Yeah. | да.
+ E: Funny enough, I've been hired to look into Hamura's case.\nThis story of yours could be key evidence.
+ O: как ни странно, меня наняли, чтобы я разобрался с делом хамуры.\nваша история может стать ключевым доказательством.
+ N: забавно, но меня как раз наняли разбираться с делом хамуры.\nваша история может стать ключевым доказательством.
+ W: то же, вариант #6
+ +1 That so? Not sure I wanna be the guy\nwho sets him free. | вот как? не уверен, что хочу быть тем, кто\nего освободит.
+14 r1488#4 [калька; калька]
+ -1 That so? Not sure I wanna be\nthe guy who sets him free. | вот как? не уверен, что хочу быть\nтем, кто его освободит.
+ E: I know you two have a history,\nbut I need this. Please.
+ O: я знаю, что у вас двоих есть история,\nно мне это нужно. пожалуйста.
+ N: знаю, у вас с ним свои счёты,\nно мне это нужно. пожалуйста.
+ W: «you two have a history» → не «у вас двоих есть история»
+ +1 How could I say no to a celebrity\nlike you? It's fine. | как я могу отказать такой знаменитости,\nкак вы? хорошо.
+15 r1488#6 [калька; калька]
+ -1 That so? Not sure I wanna be the guy\nwho sets him free. | вот как? не уверен, что хочу быть тем, кто\nего освободит.
+ E: I know you two have a history,\nbut I need this. Please.
+ O: я знаю, что у вас двоих есть история,\nно мне это нужно. пожалуйста.
+ N: знаю, у вас с ним свои счёты,\nно мне это нужно. пожалуйста.
+ W: «you two have a history» → не «у вас двоих есть история»
+ +1 How could I say no to a bowing celebrity?\nOkay... I'll talk for you, Yagami-san. | как я могу отказать знаменитости, которая мне кланяется?\nхорошо... я дам показания в вашу пользу, ягами-сан.
+16 r1489#6 [смысл; смысл]
+ -1 I know you two have a history,\nbut I need this. Please. | знаю, у вас с ним свои счёты,\nно мне это нужно. пожалуйста.
+ E: How could I say no to a bowing celebrity?\nOkay... I'll talk for you, Yagami-san.
+ O: как я могу отказать кланяющейся знаменитости?\nхорошо... я поговорю за вас, ягами-сан.
+ N: как я могу отказать знаменитости, которая мне кланяется?\nхорошо... я дам показания в вашу пользу, ягами-сан.
+ W: «I'll talk for you» — дать показания, а не «поговорю за вас»
+ +1 <color=ｍonologue>(Yes! I might be able to prove Hamura's alibi now.)</color> | <color=ｍonologue>(да! возможно, теперь у меня получится\nдоказать алиби хамуры.)</color>
+17 r1517#4 [калька; калька]
+ -1 It'd be nice to have the great Yagami-san owe me a favor.\nMaybe Masuda could give me a few freebies, too. | было бы неплохо, если бы великий ягами-сан был моим должником.\nможет, масуда тоже подкинет мне пару плюшек.
+ E: Sure, I'll ask him.
+ O: конечно, я спрошу его.
+ N: конечно, попрошу его.
+ W: «I'll ask him» (о бесплатном угощении) — «попрошу», а не «спрошу»
+ +1 Hey, one more thing. | эй, ещё кое-что.
+18 r1517#6 [калька; калька]
+ -1 It'd be nice having you owe me a favor.\nMaybe Masuda could give me a few freebies, too. | будет неплохо, если вы будете моим должником.\nможет, масуда тоже подкинет мне пару плюшек.
+ E: Sure, I'll ask him.
+ O: конечно, я спрошу его.
+ N: конечно, попрошу его.
+ W: «I'll ask him» (о бесплатном угощении) — «попрошу», а не «спрошу»
+ +1 Wait! One more thing. | погоди! ещё кое-что.
+19 r1522#4 [калька; калька]
+ -1 Hm, couldn't say.\nI don't usually look for that stuff. | хм, не могу сказать.\nя обычно не обращаю на такое внимания.
+ E: Right. Well, thanks anyway.\nI'll be in touch.
+ O: ясно. ну, всё равно спасибо.\nя буду на связи.
+ N: ясно. ну, всё равно спасибо.\nя с вами свяжусь.
+ W: «I'll be in touch» → не «я буду на связи»
+ +1 Of course. See ya. | конечно. увидимся.
+20 r1522#6 [калька; калька]
+ -1 Hm... couldn't really say.\nI don't usually look for that stuff. | хм... не могу сказать.\nя обычно не обращаю на такое внимания.
+ E: Right... Thanks anyway.\nI'll be in touch.
+ O: ясно... всё равно спасибо.\nя буду на связи.
+ N: ясно... всё равно спасибо.\nя с вами свяжусь.
+ W: то же, вариант #6
+ +1 Sure. Later. | конечно. до скорого.
+21 r1528#4 [калька; калька]
+ -1 Yo, it's me.\nYou find Ayabe yet? | это я.\nты уже нашёл аябэ?
+ E: Negative. But I did track down someone\nwho had a run-in with Hamura.
+ O: отрицательно. но я нашёл того, кто\nстолкнулся с хамурой.
+ N: нет. но я нашёл того, кто\nстолкнулся с хамурой.
+ W: «negative» → не «отрицательно»
+ +1 Yeah? Is it good news? | да? хорошие новости?
+22 r1528#6 [калька; калька]
+ -1 Yo, it's Kaito.\nYou find Ayabe yet? | это кайто.\nты уже нашёл аябэ?
+ E: Negative. But I did track down a host\nwho had a run-in with Hamura.
+ O: отрицательно. но я нашёл хоста,\nкоторый столкнулся с хамурой.
+ N: нет. но я нашёл хоста,\nкоторый столкнулся с хамурой.
+ W: то же, вариант #6
+ +1 Huh? For what? | а? для чего?
+23 r1529#4 [смысл; смысл]
+ -1 Negative. But I did track down someone\nwho had a run-in with Hamura. | нет. но я нашёл того, кто\nстолкнулся с хамурой.
+ E: Yeah? Is it good news?
+ O: да? и что хорошего?
+ N: да? хорошие новости?
+ W: «is it good news?» — «хорошие новости?», а не «и что хорошего?»
+ +1 His alibi might be more\nairtight than we thought. | его алиби может быть более\nжелезным, чем мы думали.

@@ -1,0 +1,162 @@
+## speech_list_judge_main_c06
+1 r268#6 [калька; калька]
+ -1 They're not even trying to hide it. | они даже не пытаются это скрывать.
+ E: Yup. Still, I guess it just\nwasn't meant to be.
+ O: ага. тем не менее, полагаю, этому просто\nне суждено было сбыться.
+ N: ага. но, видимо,\nне судьба.
+ W: «still, I guess» → не «тем не менее, полагаю»
+ +1 One day, Kajihira's redevelopment project\nsuddenly went down the drain. | однажды проект реконструкции кадзихиры\nвнезапно накрылся медным тазом.
+2 r270#4 [единообразие; единообразие, имя/термин]
+ -1 One day, Kajihira's redevelopment project\nsuddenly got flushed down the drain. | однажды проект реконструкции кадзихиры\nвнезапно провалился.
+ E: Something happened preventing\nthe ADDC from closing.
+ O: что-то помешало\nзакрытию цлб.
+ N: что-то помешало\nзакрытию addc.
+ W: «цлб» — ошибочная аббревиатура; в сценах «addc», как в словаре
+ +1 And it's all thanks to this guy. | и всё это благодаря этому парню.
+3 r270#6 [единообразие; единообразие, имя/термин]
+ -1 One day, Kajihira's redevelopment project\nsuddenly went down the drain. | однажды проект реконструкции кадзихиры\nвнезапно накрылся медным тазом.
+ E: The ADDC was suddenly\ntoo big to shut down.
+ O: цлб внезапно\nстал слишком важным, чтобы его закрывать.
+ N: addc внезапно\nстал слишком важным, чтобы его закрывать.
+ W: то же
+ +1 All thanks to this. | всё благодаря этому.
+4 r274#4 [калька; калька]
+ -1 Yup, you don't just shut down a dementia drug\nthat could change the world. | ага, нельзя просто так закрыть лекарство от деменции,\nкоторое может изменить мир.
+ E: So, Kazami started singing AD-9's praises to anyone\nwho'd listen. And you know how it ends.
+ O: итак, казами начал расхваливать ad-9 всем,\nкто готов был слушать. и ты знаешь, чем это закончилось.
+ N: и вот казами начал расхваливать ad-9 всем,\nкто готов был слушать. и ты знаешь, чем это закончилось.
+ W: «so,» → не «итак,»
+ +1 The ADDC stayed in business, the money kept flowing,\nthe research kept going. | addc продолжил работать, деньги продолжали поступать,\nисследования продолжались.
+5 r274#6 [калька; калька]
+ -1 Yeah. Can't shut down a dementia drug\nthat might change the world. | да. нельзя просто так взять и закрыть лекарство от деменции,\nкоторое может изменить мир.
+ E: So Kazami started singing AD-9's praises\nto anyone who'd listen.
+ O: итак, казами начал расхваливать ad-9 всем,\nкто был готов его слушать.
+ N: и вот казами начал расхваливать ad-9 всем,\nкто был готов его слушать.
+ W: то же, вариант #6
+ +1 Naturally, they decided to keep\nthe ADDC up and running. | естественно, они решили продолжить\nработу addc.
+6 r275#4 [единообразие; единообразие, имя/термин]
+ -1 So, Kazami started singing AD-9's praises to anyone\nwho'd listen. And you know how it ends. | и вот казами начал расхваливать ad-9 всем,\nкто готов был слушать. и ты знаешь, чем это закончилось.
+ E: The ADDC stayed in business, the money kept flowing,\nthe research kept going.
+ O: цлб продолжил работать, деньги продолжали поступать,\nисследования продолжались.
+ N: addc продолжил работать, деньги продолжали поступать,\nисследования продолжались.
+ W: «цлб» → «addc», как в словаре
+ +1 Kazami brushed the whole deal under the rug. | казами замял всю эту сделку.
+7 r275#6 [единообразие; единообразие, имя/термин]
+ -1 So Kazami started singing AD-9's praises\nto anyone who'd listen. | и вот казами начал расхваливать ad-9 всем,\nкто был готов его слушать.
+ E: Naturally, they decided to keep\nthe ADDC up and running.
+ O: естественно, они решили продолжить\nработу цлб.
+ N: естественно, они решили продолжить\nработу addc.
+ W: то же
+ +1 They pretended the deal with Kajihira\nnever even happened. | они сделали вид, что сделки с кадзихирой\nникогда и не было.
+8 r278#4 [калька; калька]
+ -1 And pulled it right out from under Kajihira. | и выдернул её прямо из-под носа\nу кадзихиры.
+ E: Yup. Guy must've lost billions in the process.\nWonder what that feels like?
+ O: ага. парень, должно быть, потерял миллиарды в процессе.\nинтересно, каково это?
+ N: ага. парень, должно быть, потерял на этом миллиарды.\nинтересно, каково это?
+ W: «in the process» → не «в процессе»
+ +1 I'd guess he's not too happy with this AD-9 business. | думаю, он не слишком доволен этим\nad-9.
+9 r279#4 [калька; калька]
+ -1 Yup. Guy must've lost billions in the process.\nWonder what that feels like? | ага. парень, должно быть, потерял на этом миллиарды.\nинтересно, каково это?
+ E: I'd guess he's not too happy with this AD-9 business.
+ O: полагаю, он не слишком доволен этим \n ad-9.
+ N: думаю, он не слишком доволен этим\nad-9.
+ W: «I'd guess» → не «полагаю»
+ +1 Right. How'd you get all this, anyway? | верно. как ты вообще всё это\nузнал?
+10 r279#6 [калька; калька]
+ -1 Yup. He must have invested billions.\nSo much for mutual benefit, right? | ага. он, должно быть, вложил миллиарды.\nвот тебе и взаимная выгода, да?
+ E: I'd guess he's not too happy\nwith this AD-9 stuff.
+ O: полагаю, он не слишком доволен\nэтой штукой с ad-9.
+ N: думаю, он не слишком доволен\nэтой историей с ad-9.
+ W: то же, вариант #6
+ +1 Guess not.\nBy the way, how'd you dig all this up? | ещё бы.\nкстати, как ты всё это раскопал?
+11 r280#6 [смысл; смысл]
+ -1 I'd guess he's not too happy\nwith this AD-9 stuff. | думаю, он не слишком доволен\nэтой историей с ad-9.
+ E: Guess not.\nBy the way, how'd you dig all this up?
+ O: наверное, нет.\nкстати, как ты всё это раскопал?
+ N: ещё бы.\nкстати, как ты всё это раскопал?
+ W: «guess not» — согласие («уж точно не доволен»), а «наверное, нет» звучит как возражение
+ +1 I only just asked you today. | я только сегодня тебя спросил.
+12 r286#4 [калька; калька]
+ -1 It was a pretty gripping article,\nbut they couldn't substantiate their claims. | это была довольно захватывающая статья,\nно они не смогли обосновать свои утверждения.
+ E: Everyone wrote it off as tabloid nonsense.
+ O: все списали это на таблоидный бред.
+ N: все списали это на бред жёлтой прессы.
+ W: «tabloid nonsense» → не «таблоидный бред»
+ +1 I think they might've been right. | думаю, они могли быть правы.
+13 r293#4 [калька; калька]
+ -1 Yeah, we go back. And apparently he stormed\nGenda's office today looking for an interview. | да, мы давно знакомы. и, видимо, он сегодня ворвался\nв кабинет генды, чтобы взять интервью.
+ E: Huh!? Doesn't that mean\nyou can ask him yourself?
+ O: ха!? значит, ты можешь\nсам его спросить?
+ N: что!? значит, ты можешь\nсам его спросить?
+ W: «huh!?» → не «ха!?»
+ +1 You better get a move on! | тебе лучше поторопиться!
+14 r294#6 [калька; калька]
+ -1 Huh...? Hey, so you can go ask him yourself! | ха...? эй, так ты можешь сам\nего спросить!
+ E: You'd better get going.
+ O: тебе лучше пойти.
+ N: тогда иди скорее.
+ W: «you'd better get going» → не «тебе лучше пойти»
+ +1 ...Eh, fine.\nDon't have much choice. | ...эх, ладно.\nособого выбора нет.
+15 r296#4 [единообразие; единообразие, имя/термин]
+ -1 Guess I'll have to. | пожалуй, придётся.
+ E: <color=ｍonologue>(Kajihira has lost a ton of money\nbecause of this ADDC business.)</color>
+ O: <color=ｍonologue>(кадзихира потерял кучу денег\nиз-за этой истории с цлб.)</color>
+ N: <color=ｍonologue>(кадзихира потерял кучу денег\nиз-за этой истории с addc.)</color>
+ W: «цлб» → «addc», как в словаре
+ +1 <color=ｍonologue>(Does that have anything to do with\nwhy Shintani and those Kyorei guys got murdered?)</color> | <color=ｍonologue>(есть ли связь между этим и\nубийством синтани и этих парней из кёрей?)</color>
+16 r296#6 [единообразие; единообразие, имя/термин]
+ -1 ...Eh, fine.\nDon't have much choice. | ...эх, ладно.\nособого выбора нет.
+ E: <color=ｍonologue>(Kajihira has lost a ton of money\nbecause of this ADDC business.)</color>
+ O: <color=ｍonologue>(кадзихира потерял кучу денег\nиз-за этой истории с цлб.)</color>
+ N: <color=ｍonologue>(кадзихира потерял кучу денег\nиз-за этой истории с addc.)</color>
+ W: «цлб» → «addc», как в словаре
+ +1 <color=ｍonologue>(Does that have anything to do with\nwhy Shintani and those Kyorei guys got murdered?)</color> | <color=ｍonologue>(есть ли связь между этим и\nубийством синтани и этих парней из кёрей?)</color>
+17 r301#6 [калька; калька]
+ -1 He already left some time ago. | он ушёл некоторое время назад.
+ E: Really. Guess you really did\nscare him off, huh?
+ O: в самом деле. похоже, ты действительно\nего спугнул, да?
+ N: вот как. похоже, ты и правда\nего спугнул?
+ W: «really.» → не «в самом деле.»
+ +1 Not exactly... He couldn't handle\nSaori-san staring into his soul. | не совсем... он не выдержал\nвзгляда саори-сан, проникающего в его душу.
+18 r308#6 [калька; калька]
+ -1 I came to offer my condolences for\nShintani-sensei. | я пришла выразить свои соболезнования\nпо поводу синтани-сенсея.
+ E: That's not the only reason you're here, is it?\nYou should just tell Yagami-san directly.
+ O: это не единственная причина, по которой ты здесь, не так ли?\nты должна просто сказать ягами-сану напрямую.
+ N: ты ведь не только за этим пришла?\nскажи ягами-сану прямо.
+ W: «is it?» → не «не так ли?»; «ты должна просто сказать напрямую» — калька
+ +1 Okay. | ладно.
+19 r310#4 [единообразие; единообразие]
+ -1 Right... | хорошо...
+ E: Something you needed to say?
+ O: хотели что-то сказать?
+ N: ты хотела что-то сказать?
+ W: ягами и мафую на «ты»
+ +1 Yes, well... | да, ну...
+20 r310#6 [единообразие; единообразие]
+ -1 Okay. | ладно.
+ E: You wanted to say something?
+ O: вы хотели что-то сказать?
+ N: ты хотела что-то сказать?
+ W: то же, вариант #6
+ +1 Yes, well... | да, ну...
+21 r313#4 [калька; калька]
+ -1 Izumida wants to take you in, Yagami-kun.\nFor Shintani-sensei's murder. | изумида хочет тебя арестовать, ягами-кун.\nза убийство синтани-сенсея.
+ E: Does he? A detective by the name of Kuroiwa\nsaid I was a material witness, too.
+ O: в самом деле? детектив по имени куроива\nтоже сказал, что я важный свидетель.
+ N: вот как? детектив по имени куроива\nтоже сказал, что я важный свидетель.
+ W: «does he?» → не «в самом деле?»
+ +1 What is going on, Yagami-kun? | что происходит, ягами-кун?
+22 r319#6 [калька; калька]
+ -1 Yes. | да.
+ E: Of course I didn't.\nI'm offended you'd even ask.
+ O: конечно, нет.\nя оскорблён тем, что ты вообще спрашиваешь.
+ N: конечно, нет.\nдаже обидно, что ты спрашиваешь.
+ W: «I'm offended you'd even ask» → не «я оскорблён тем, что ты вообще спрашиваешь»
+ +1 I can't help it—I'm a prosecutor.\nIt's my job to doubt people. | ничего не могу поделать — я прокурор.\nмоя работа — сомневаться в людях.
+23 r321#4 [калька; калька]
+ -1 I'm a prosecutor, remember?\nDoubting people is my job. | я прокурор, помнишь?\nсомневаться в людях — моя работа.
+ E: So. Why's Izumida suspect me?\nDoes he even have anything to go on?
+ O: итак. почему изумида подозревает меня?\nу него вообще есть хоть что-то?
+ N: так. почему изумида подозревает меня?\nу него вообще есть хоть что-то?
+ W: «so.» → не «итак.»
+ +1 I'm not sure. They're leaving me out of the loop\non purpose I think. But even Morita-san suspects you. | я не уверена. по-моему, меня нарочно не посвящают в детали.\nно даже морита-сан тебя подозревает.

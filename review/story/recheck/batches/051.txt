@@ -1,0 +1,162 @@
+## speech_list_judge_main_c05
+1 r24#6 [калька; калька]
+ -1 <color=ｍonologue>(It was going off when I called him earlier,\nso it's definitely on his body.)</color> | <color=ｍonologue>(когда я звонил ему раньше, телефон звонил,\nзначит, он точно при нём.)</color>
+ E: <color=ｍonologue>(Quickest way to find it would be calling it again.)</color>
+ O: <color=ｍonologue>(самый быстрый способ найти его - \n это позвонить ему еще раз.)</color>
+ N: <color=ｍonologue>(быстрее всего найти его —\nпозвонить ещё раз.)</color>
+ W: «quickest way to find it would be» → не «самый быстрый способ найти его - это»
+ +1 <color=ｍonologue>(The ringtone'll lead me straight to it.)</color> | <color=ｍonologue>(мелодия звонка приведет меня прямо к\nнему.)</color>
+2 r51#4 [калька; калька]
+ -1 His name has been coming up a lot lately.\nHe's the reason Hamura walked, after all. | его имя в последнее время часто всплывает.\nв конце концов, из-за него хамура вышел на свободу.
+ E: Perhaps... you couldn't stand his newfound fame,\nso you offed him?
+ O: возможно... вы не смогли вынести его новообретённую славу,\nпоэтому и прикончили его?
+ N: возможно... вы не вынесли его внезапной славы\nи прикончили его?
+ W: «couldn't stand his newfound fame» → не «не смогли вынести его новообретённую славу»
+ +1 Huh? | а?
+3 r55#4 [калька; калька]
+ -1 Do you greet everyone by\naccusing them of murder? | вы всех приветствуете,\nобвиняя в убийстве?
+ E: Guess that's just how cops like you operate.
+ O: полагаю, так работают такие копы, как \n вы.
+ N: видимо, такие копы, как вы,\nпо-другому не работают.
+ W: «guess that's just how cops like you operate» → не «полагаю, так работают»
+ +1 Forensics will be here soon. | криминалисты скоро будут здесь.
+4 r55#6 [калька; калька]
+ -1 Nice. Jump to murder accusations\nbefore you even say hello. | здорово. сразу к обвинениям в убийстве,\nдаже не поздоровавшись.
+ E: Guess that's just how cops like you operate.
+ O: полагаю, так работают такие копы, как \n вы.
+ N: видимо, такие копы, как вы,\nпо-другому не работают.
+ W: «guess that's just how cops like you operate» → не «полагаю, так работают»
+ +1 ...Forensics will be here soon. | ...криминалисты скоро будут здесь.
+5 r61#4 [калька; калька]
+ -1 I don't have money for that... | у меня нет на это денег...
+ E: Yet you can afford bribing a cop?
+ O: и всё же вы можете позволить \n себе подкупить копа?
+ N: а на подкуп копа\nденьги у вас есть?
+ W: «yet you can afford bribing a cop?» → не «и всё же вы можете позволить себе»
+ +1 Ayabe's sources aren't even that reliable. | источники аябе не так уж надёжны.
+6 r61#6 [калька; калька]
+ -1 I don't have the money for that... | у меня нет на это денег...
+ E: Yet you have the cash\nto spare on bribing a cop?
+ O: и всё же у вас есть деньги,\nчтобы подкупить копа?
+ N: а на подкуп копа\nденьги у вас находятся?
+ W: то же, вариант #6
+ +1 Ayabe's intel isn't always accurate. | информация аябе не всегда точна.
+7 r64#4 [калька; калька]
+ -1 Don't know what you mean. | не знаю, о чём вы.
+ E: Oh, I'm sure you do.
+ O: о, я уверен, что знаете.
+ N: о, ещё как знаете.
+ W: «oh, I'm sure you do» → не «я уверен, что знаете»
+ +1 Yeah, sorry. I had to wait around\nfor the cops to get here. | да, извините. мне пришлось ждать,\nпока сюда приедет полиция.
+8 r74#6 [грамматика; ты/вы, род, склонение]
+ -1 ...Shintani-sensei wasn't answering any calls. | ...синтани-сенсей не отвечал на звонки.
+ E: At least, not from Saori-san.\nSo I thought I'd give him a call myself.
+ O: по крайней мере, от саори-сан.\nпоэтому я решил сам ему позвонить.
+ N: по крайней мере, на звонки саори-сан.\nпоэтому я решил сам ему позвонить.
+ W: «по крайней мере, от саори-сан» — продолжение реплики об ответах на звонки
+ +1 But when I dialed him up...\nI heard the phone ringing in my closet. | но когда я набрал его номер...\nя услышал звонок телефона в своём шкафу.
+9 r78#4 [калька; калька]
+ -1 Shintani was killed the same way\nas all the others. | синтани был убит так же,\nкак и все остальные.
+ E: The others?\nDo you mean his eyes were...
+ O: остальные?\nты имеешь в виду, что его глаза были...
+ N: как остальных?\nто есть его глаза были...
+ W: «do you mean» → не «ты имеешь в виду»
+ +1 Gouged out, yeah. | выколоты, да.
+10 r78#6 [калька; калька]
+ -1 I found Shintani.\nJust like the Mole's other victims. | я нашёл синтани.\nв том же виде, что и других жертв крота.
+ E: It looked like the Mole's work?\nYou mean Shintani-sensei's eyes were...?
+ O: похоже на дело рук крота?\nты имеешь в виду, что глаза синтани-сенсея были...?
+ N: похоже на дело рук крота?\nто есть глаза синтани-сенсея были...?
+ W: то же, вариант #6
+ +1 Yeah. Gouged out. | да. выколоты.
+11 r81#4 [калька; калька]
+ -1 Gouged out, yeah. | выколоты, да.
+ E: But Shintani's beef was with the Kyorei Clan.\nWhy would the Mole target him?
+ O: но у синтани были проблемы с кланом кёрей.\nзачем кроту преследовать его?
+ N: но у синтани были проблемы с кланом кёрей.\nс чего бы кроту выбирать его целью?
+ W: «why would the Mole target him» → не «зачем кроту преследовать его»
+ +1 I'm not so sure... It sounded like he knew\nsomething when you talked earlier. | я не совсем уверен... похоже, он что-то знал,\nкогда вы разговаривали раньше.
+12 r85#4 [калька; калька]
+ -1 Think this is some kind of yakuza pissing contest, do you?\nCome on! The Mole is way bigger than you know! | думаешь, это какие-то якудзовские разборки?\nда ладно! крот куда опаснее, чем ты думаешь!
+ E: He probably knew more about the Mole than I did.\nAnd his source had to have been Hamura.
+ O: он, вероятно, знал о кроте больше, чем я.\nи его источником должен был быть хамура.
+ N: он, вероятно, знал о кроте больше, чем я.\nи узнать это он мог только от хамуры.
+ W: «his source had to have been» → не «его источником должен был быть»
+ +1 Maybe they killed him to keep their secret safe. | может, его убили, чтобы\nсохранить тайну.
+13 r85#6 [калька; калька]
+ -1 You think this is just some yakuza dispute?\nThe Mole is bigger than any of that shit! | думаешь, это просто разборки якудза?\nкрот куда серьёзнее всей этой херни!
+ E: So he knew something about the Mole that I didn't.\nI'd guess... he heard something from Hamura.
+ O: значит, он знал о кроте то, чего не знал я.\nполагаю... он что-то услышал от хамуры.
+ N: значит, он знал о кроте то, чего не знал я.\nдумаю... он что-то услышал от хамуры.
+ W: «I'd guess» → не «полагаю»
+ +1 Maybe they killed him to keep their secret safe. | может, его убили, чтобы\nсохранить тайну.
+14 r86#4 [калька; калька]
+ -1 He probably knew more about the Mole than I did.\nAnd his source had to have been Hamura. | он, вероятно, знал о кроте больше, чем я.\nи узнать это он мог только от хамуры.
+ E: Maybe they killed him to keep their secret safe.
+ O: может быть, они убили его, чтобы \n сохранить свой секрет в тайне.
+ N: может, его убили, чтобы\nсохранить тайну.
+ W: «to keep their secret safe» → не «сохранить свой секрет в тайне»
+ +1 But... why did he have to put\nShintani-sensei's body in your office? | но... зачем ему было класть\nтело синтани-сенсея в твой офис?
+15 r86#6 [калька; калька]
+ -1 So he knew something about the Mole that I didn't.\nI'd guess... he heard something from Hamura. | значит, он знал о кроте то, чего не знал я.\nдумаю... он что-то услышал от хамуры.
+ E: Maybe they killed him to keep their secret safe.
+ O: может быть, они убили его, чтобы \n сохранить свой секрет в тайне.
+ N: может, его убили, чтобы\nсохранить тайну.
+ W: «to keep their secret safe» → не «сохранить свой секрет в тайне»
+ +1 But, um... Why would the Mole have put Shintani-sensei...\nThat is, put his body in your office? | но, эм... зачем кроту было класть синтани-сенсея...\nто есть, класть его тело в твой офис?
+16 r93#4 [калька; калька]
+ -1 You might wanna lay low for a bit.\nIt's not safe for you here. | тебе лучше залечь на дно на некоторое время.\nтебе здесь небезопасно.
+ E: Get outta town, go somewhere quiet.
+ O: уезжай из города, отправляйся куда-нибудь в \n тихое место.
+ N: уезжай из города, туда, где\nпоспокойнее.
+ W: «go somewhere quiet» → не «отправляйся в тихое место»
+ +1 If the Mole comes after you next... | если крот придёт за тобой следующим...
+17 r93#6 [калька; калька]
+ -1 You might wanna lay low for a bit.\nIt's not safe for you here. | тебе лучше залечь на дно на некоторое время.\nтебе здесь небезопасно.
+ E: Get outta town, go somewhere quiet.
+ O: уезжай из города, отправляйся куда-нибудь в \n тихое место.
+ N: уезжай из города, туда, где\nпоспокойнее.
+ W: «go somewhere quiet» → не «отправляйся в тихое место»
+ +1 If the Mole comes after you next... | если крот придёт за тобой следующим...
+18 r95#6 [калька; калька]
+ -1 If the Mole comes after you next... | если крот придёт за тобой следующим...
+ E: Makes sense.\nI'll do just that, Genda-sensei.
+ O: есть смысл.\nя так и сделаю, генда-сенсей.
+ N: разумно.\nя так и сделаю, генда-сенсей.
+ W: «makes sense» → не «есть смысл»
+ +1 ...I've been watching over Shintani\nsince his first day. | ...я присматривал за синтани\nс его первого дня.
+19 r97#4 [калька; калька]
+ -1 Right. I'll do just that, Genda-sensei. | хорошо. я так и сделаю, генда-сенсей.
+ E: Y'know, I watched over Shintani\nsince his first day as a lawyer.
+ O: знаешь, я присматривал за синтани\nс его первого дня в качестве адвоката.
+ N: знаешь, я присматривал за синтани\nс первого дня его адвокатской работы.
+ W: «as a lawyer» → не «в качестве адвоката»
+ +1 Kid had a good head on his shoulders.\nAnd a knack for the job I could never compete with. | у парня была хорошая голова на плечах.\nи талант к работе, с которым я никогда не мог соперничать.
+20 r99#4 [калька; калька]
+ -1 Kid had a good head on his shoulders.\nAnd a knack for the job I could never compete with. | у парня была хорошая голова на плечах.\nи талант к работе, с которым я никогда не мог соперничать.
+ E: But he didn't have the guts to succeed when push came\nto shove. Not the most persistent lawyer I've seen.
+ O: но у него не хватало смелости, чтобы добиться успеха, когда дело доходило\nдо сути. не самый упорный адвокат, которого я видел.
+ N: но ему не хватало смелости, когда доходило\nдо дела. не самый упорный адвокат из тех, что я видел.
+ W: «when push came to shove» → не «когда дело доходило до сути»
+ +1 Even so, he looked up to me. | и всё же он на меня\nравнялся.
+21 r99#6 [калька; калька]
+ -1 Kid had a good head on his shoulders.\nAnd a knack for the job I could never compete with. | у парня была хорошая голова на плечах.\nи талант к работе, с которым я никогда не мог соперничать.
+ E: But... he didn't have the guts when push came to shove.\nNot the most persistent lawyer I've seen.
+ O: но... у него не хватало смелости, когда дело доходило до сути.\nне самый упорный адвокат, которого я видел.
+ N: но... ему не хватало смелости, когда доходило до дела.\nне самый упорный адвокат из тех, что я видел.
+ W: то же, вариант #6
+ +1 Even so, he looked up to me. | и всё же он на меня\nравнялся.
+22 r100#4 [калька; калька]
+ -1 But he didn't have the guts to succeed when push came\nto shove. Not the most persistent lawyer I've seen. | но ему не хватало смелости, когда доходило\nдо дела. не самый упорный адвокат из тех, что я видел.
+ E: Even so, he looked up to me.
+ O: и всё же он смотрел на \n меня с уважением.
+ N: и всё же он на меня\nравнялся.
+ W: «he looked up to me» → не «смотрел на меня с уважением»
+ +1 Guess I took it for granted.\nThought he'd always be part of the team. | наверное, я принимал это как должное.\nдумал, он всегда будет частью команды.
+23 r100#6 [калька; калька]
+ -1 But... he didn't have the guts when push came to shove.\nNot the most persistent lawyer I've seen. | но... ему не хватало смелости, когда доходило до дела.\nне самый упорный адвокат из тех, что я видел.
+ E: Even so, he looked up to me.
+ O: и всё же он смотрел на \n меня с уважением.
+ N: и всё же он на меня\nравнялся.
+ W: «he looked up to me» → не «смотрел на меня с уважением»
+ +1 Figured he'd always be part of the team here.\nTook him for granted. | думал, он всегда будет частью команды.\nпринимал его как должное.

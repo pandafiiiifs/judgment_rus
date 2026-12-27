@@ -1,0 +1,155 @@
+## speech_list_judge_main_c01
+1 r47#6 [калька; калька]
+ -1 A bookie? So instead of payin' his debts off,\nhe's doin' <font_kind=yakuza_italic>more</font_kind> gambling? Real model citizen. | букмекер? то есть вместо того, чтобы расплачиваться\nпо долгам, он делает ещё больше ставок? образцовый гражданин.
+ E: But if they came all the way\nout here just to meet...
+ O: но если они проделали весь\nэтот путь сюда, чтобы встретиться...
+ N: но раз уж они забрались в такую\nдаль, чтобы встретиться...
+ W: то же, вариант #6
+ +1 ...He must have the cash on him. | ...у него должны быть при себе\nналичные.
+2 r55#6 [калька; калька]
+ -1 Sit back and watch.\nLet me do my thing, okay? | просто расслабься и смотри.\nдай мне сделать своё дело, ладно?
+ E: Then go get 'em, Tak.\nDon't fuck this up!
+ O: тогда иди и возьми их, так.\nне облажайся!
+ N: тогда вперёд, так.\nне облажайся!
+ W: «go get 'em» → не «иди и возьми их»
+ +1 Evening! How's it going, detective? | добрый вечер! как дела, детектив?
+3 r65#4 [калька; калька]
+ -1 Before you lose it on another horse. | прежде чем ты проиграешь их на\nочередной лошади.
+ E: So they hired a thug to collect.\nShould I be impressed you found me?
+ O: значит, они наняли головореза, чтобы забрать долг.\nя должен быть впечатлён, что ты нашёл меня?
+ N: значит, они наняли головореза, чтобы забрать долг.\nи мне впечатлиться, что ты меня нашёл?
+ W: «should I be impressed» → не «я должен быть впечатлён»
+ +1 A thug? Well that's not very nice.\nYou and I are in the same business. | головореза? ну, это не очень-то вежливо.\nмы с тобой занимаемся одним и тем же делом.
+4 r65#6 [калька; калька]
+ -1 Before you lose it on another horse. | прежде чем ты проиграешь их на\nочередной лошади.
+ E: So they hired a thug to collect?\nShould I be impressed you found me?
+ O: значит, они наняли головореза, чтобы забрать долг?\nя должен быть впечатлён, что ты нашёл меня?
+ N: значит, они наняли головореза, чтобы забрать долг?\nи мне впечатлиться, что ты меня нашёл?
+ W: то же, вариант #6
+ +1 I don't know if I'd call myself a thug.\nYou and I are in the same business. | не думаю, что я бы назвал себя головорезом.\nмы с тобой занимаемся одним и тем же делом.
+5 r87#4 [калька; калька]
+ -1 Gotcha. | понял.
+ E: Anyway. I'm gonna swing by Genda-sensei's\nplace, see if he's got any work.
+ O: в любом случае, я собираюсь заглянуть к генде-сенсею,\nпосмотреть, нет ли у него какой-нибудь работы.
+ N: ладно. загляну к генде-сенсею,\nузнаю, нет ли у него какой-нибудь работы.
+ W: «anyway, I'm gonna» → не «в любом случае, я собираюсь»
+ +1 Don't hold your breath. | не питай надежд.
+6 r87#6 [калька; калька]
+ -1 Gotcha. | понял.
+ E: Anyway, I'm gonna swing by Genda-sensei's\nplace. See if he's got any work.
+ O: в любом случае, я собираюсь заглянуть \n к генде-сенсею. посмотреть, нет ли у него какой-нибудь работы.
+ N: ладно, загляну к генде-сенсею.\nузнаю, нет ли у него какой-нибудь работы.
+ W: то же, вариант #6
+ +1 I mean, you're free to go...\nbut don't get your hopes up. | не хочу тебя расстраивать, но...\nне надейся на многое.
+7 r89#4 [смысл; смысл]
+ -1 Don't hold your breath. | не питай надежд.
+ E: For a lawyer's office,\nthings are slow as shit over there.
+ O: для адвокатской конторы\nтам у них всё очень хреново.
+ N: для адвокатской конторы\nу них там чертовски мало работы.
+ W: «slow as shit» — мало дел, а не «всё хреново»
+ +1 You're aware they're one\nof our best clients, right? | ты в курсе, что они — одни\nиз наших лучших клиентов, да?
+8 r89#6 [смысл; смысл]
+ -1 I mean, you're free to go...\nbut don't get your hopes up. | не хочу тебя расстраивать, но...\nне надейся на многое.
+ E: For a lawyer's office,\nthey're slow as shit, y'know?
+ O: для адвокатской конторы\nу них всё очень хреново, знаешь ли.
+ N: для адвокатской конторы\nу них чертовски мало работы, знаешь ли.
+ W: то же, вариант #6
+ +1 You're aware they're one of our\nbest clients, right? | ты в курсе, что они — одни из наших\nлучших клиентов, да?
+9 r107#4 [смысл; смысл]
+ -1 Not if we can help it. | не бывать этому.
+ E: Who the hell are you?
+ O: какого чёрта ты творишь?
+ N: ты ещё кто такой, чёрт возьми?
+ W: «who the hell are you?» переведено как «какого чёрта ты творишь?»
+ +1 Finally caught him, huh?\nGood work. | наконец-то поймали его, да?\nхорошая работа.
+10 r121#4 [смысл; смысл]
+ -1 Heh. All this over a girl, huh?\nDoesn't reflect too well on you. | хех. и всё это из-за девушки, да?\nне очень-то хорошо о тебе говорит.
+ E: Though in this case it looks like that\nreflection's actually kinda accurate.
+ O: хотя в этом случае похоже, что\nэта мысль на самом деле довольно точна.
+ N: хотя в этом случае, похоже, это\nо тебе говорит довольно точно.
+ W: продолжение игры слов «doesn't reflect well on you» из предыдущей реплики
+ +1 Mind your fuckin' business!\nWho do you think you are!? | не лезь не в своё дело!\nда ты кто вообще такой!?
+11 r141#4 [смысл; смысл]
+ -1 I'm so sorry about this, Yagami-san.\nI never meant to drag you into my mess. | мне очень жаль, ягами-сан.\nя не хотела втягивать вас в свои проблемы.
+ E: That guy mentioned the Keihin Gang.\nWhat's their deal?
+ O: этот парень упомянул банду кейхин.\nчто с ними не так?
+ N: этот парень упомянул банду кейхин.\nчто это за банда такая?
+ W: «what's their deal?» — «кто они такие», а не «что с ними не так»
+ +1 It's a group of thugs that have been running wild\nrecently. They have the whole town in a tizzy. | это группа головорезов, которые в последнее время совсем распоясались.\nони держат в страхе весь город.
+12 r141#6 [смысл; смысл]
+ -1 Yagami-san, I'm sorry about this. Honestly,\nI never meant to drag you into my mess. | ягами-сан, мне очень жаль. честно,\nя не хотела втягивать вас в свои проблемы.
+ E: That guy mentioned the Keihin Gang.\nWhat's their deal?
+ O: тот парень упомянул банду кейхин.\nчто с ними не так?
+ N: тот парень упомянул банду кейхин.\nчто это за банда такая?
+ W: то же, вариант #6
+ +1 They're thugs. They've been running all over\nKamurocho lately. | это головорезы. в последнее время они бесчинствуют по всему\nкамуротё.
+13 r145#4 [калька; калька]
+ -1 Huh. Must really be something, then. | ха. должно быть, это и правда\nнечто.
+ E: You've got that right.\nThey're a thorn in this city's side.
+ O: ты прав.\nони как заноза для этого города.
+ N: ты прав.\nони для этого города как кость в горле.
+ W: «thorn in this city's side» → не «заноза для этого города»
+ +1 One of their leaders, that punk Kasai, won't stop coming for one\nof my employees. I don't want to think about what he wants with her... | один из их главарей, этот панк касай, не оставляет в покое одну\nиз моих сотрудниц. боюсь представить, что ему от неё нужно...
+14 r145#6 [калька; калька]
+ -1 That bad, huh.\nMust really be something, then. | настолько плохо, да?\nдолжно быть, это и правда нечто.
+ E: Yes! They're a thorn in this city's side!
+ O: да! они как заноза для этого \n города!
+ N: да! они для этого города\nкак кость в горле!
+ W: то же, вариант #6
+ +1 And one of their leaders is after my waitress!\nThat awful Kasai... I don't want to think of what they'd do! | а один из их главарей охотится за моей официанткой!\nэтот ужасный касай... боюсь представить, что они могут сделать!
+15 r165#4 [смысл; смысл]
+ -1 The boss paid his way through law school back\nin the day. Made him into a damn good attorney. | босс оплатил ему юрфак в своё\nвремя. сделал из него чертовски хорошего адвоката.
+ E: Guy even managed to get a bonafide\nserial killer off the hook.
+ O: этот парень даже умудрился вытащить из тюрьмы\nнастоящего серийного убийцу.
+ N: этот парень даже умудрился добиться оправдания\nдля настоящего серийного убийцы.
+ W: «get off the hook» — оправдание в суде, а не «вытащить из тюрьмы»
+ +1 Seriously!? Wow, that's incredible! | серьёзно!? ух ты, невероятно!
+16 r165#6 [смысл; смысл]
+ -1 Back in the day, the boss paid for law school to\nmake him into a damn good attorney. | в своё время босс оплатил ему юрфак,\nчтобы сделать из него чертовски хорошего адвоката.
+ E: Guy even managed to get a bonafide\nserial killer off the hook.
+ O: этот парень даже умудрился вытащить из тюрьмы\nнастоящего серийного убийцу.
+ N: этот парень даже умудрился добиться оправдания\nдля настоящего серийного убийцы.
+ W: «get off the hook» — оправдание в суде, а не «вытащить из тюрьмы»
+ +1 Seriously!? That's incredible! | серьёзно!? ух ты, невероятно!
+17 r169#4 [калька; калька]
+ -1 Totally! | абсолютно!
+ E: Get this, though. The first thing\nthat killer did when he got loose?
+ O: прикинь, однако. первое, что сделал\nтот убийца, когда вышел на свободу?
+ N: но прикинь. первое, что сделал\nтот убийца, когда вышел на свободу?
+ W: «get this, though» → не «прикинь, однако»
+ +1 Stabbed his girlfriend to death!\nCan you believe that? | зарезал свою девушку!\nможешь в это поверить?
+18 r169#6 [калька; калька]
+ -1 Totally! | абсолютно!
+ E: Get this, though. Once he was free,\nknow what that killer did?
+ O: прикинь, однако. знаешь, что сделал\nтот убийца, как только освободился?
+ N: но прикинь. знаешь, что сделал\nтот убийца, как только освободился?
+ W: то же, вариант #6
+ +1 Stabbed his girlfriend to death\nlike the killer he is! | зарезал свою девушку!\nубийца — он и есть убийца!
+19 r170#6 [калька; калька]
+ -1 Get this, though. Once he was free,\nknow what that killer did? | но прикинь. знаешь, что сделал\nтот убийца, как только освободился?
+ E: Stabbed his girlfriend to death\nlike the killer he is!
+ O: зарезал свою девушку \n как убийца, которым он и является!
+ N: зарезал свою девушку!\nубийца — он и есть убийца!
+ W: «like the killer he is» → не «как убийца, которым он и является»
+ +1 That's heavy shit... | это жесть...
+20 r172#4 [калька; калька]
+ -1 Oh... Damn. | ох... чёрт.
+ E: Yup. Guy got the death penalty and everything.\nThey get around to hanging his ass, Tak?
+ O: ага. парню дали смертную казнь и всё такое. \n они уже повесили его задницу, так?
+ N: ага. парню дали смертную казнь и всё такое.\nего уже вздёрнули, так?
+ W: «hanging his ass» → не «повесили его задницу»
+ +1 Not yet, no. | ещё нет.
+21 r172#6 [калька; калька]
+ -1 That's heavy shit... | это жесть...
+ E: And now, he's on death row.\nJust curious—they get around to hangin' his ass?
+ O: и теперь он в камере смертников. \n просто любопытно — они уже повесили его задницу?
+ N: и теперь он в камере смертников.\nпросто любопытно — его уже вздёрнули?
+ W: то же, вариант #6
+ +1 ...Not yet, no. | ...ещё нет.
+22 r174#6 [калька; калька]
+ -1 ...Not yet, no. | ...ещё нет.
+ E: Would've been done years ago\nif I were in charge. Right?
+ O: если бы я был главным, это было бы сделано много лет назад. \n верно?
+ N: будь я главным, его бы давно уже вздёрнули.\nверно?
+ W: «would've been done years ago» — о казни; «это было бы сделано» — канцелярит
+ +1 Oh, here. This is the money\nfrom that detective. | о, вот. это деньги\nот того детектива.

@@ -1,0 +1,169 @@
+## speech_list_judge_main_c01
+1 r1089#6 [калька; калька]
+ -1 Whoa, just the guy I was lookin' for! | ого, как раз тот, кого я\nискал!
+ E: Hey, chief. You're here to fix the heat, yeah?\nGot somethin' I need you to check out.
+ O: эй, шеф. ты здесь, чтобы починить отопление, да?\n у меня есть кое-что, что тебе нужно проверить.
+ N: эй, шеф. ты ведь отопление чинить пришёл, да?\nнадо тут кое-что глянуть.
+ W: то же, вариант #6
+ +1 Uh, yes! Of course, sir! | э-э, да! конечно, сэр!
+2 r1100#4 [калька; калька]
+ -1 (I can't believe I'm doing this...) | (не могу поверить, что я это\nделаю...)
+ E: Yuuuup, this thing's\nseen better days.
+ O: дааа уж, эта штука\n повидала лучшие дни.
+ N: дааа уж, эта штука\nсвоё отжила.
+ W: «seen better days» → не «повидала лучшие дни»
+ +1 Thanks, Sherlock.\nCan ya fix it? | спасибо, шерлок.\nпочинишь?
+3 r1103#6 [калька; калька]
+ -1 (Man, I have no idea how to fix\na goddamn air conditioner.) | (блин, я понятия не имею, как чинить\nчёртов кондиционер.)
+ E: Wait, you're gonna fix it like that?\nDon't you gotta take the panel off?
+ O: погоди, ты собираешься чинить его вот так?\nразве не нужно снять панель?
+ N: погоди, ты что, будешь чинить его прямо так?\nразве не нужно снять панель?
+ W: «you're gonna fix it like that?» → не «ты собираешься чинить»
+ +1 (No choice now but to go all in!) | (остаётся только\nидти ва-банк!)
+4 r1104#4 [калька; калька]
+ -1 Hey genius, if you're gonna fix it,\ndon't you need to take the panel off first? | эй, гений, если ты собираешься его чинить,\nразве не нужно сначала снять панель?
+ E: (No choice now but to go all in!)
+ O: (теперь нет другого выбора, кроме как \n идти ва-банк!)
+ N: (остаётся только\nидти ва-банк!)
+ W: «no choice now but to» → не «теперь нет другого выбора, кроме как»
+ +1 (I can't give up now. One more try!) | (я не могу сдаться сейчас. ещё\nодна попытка!)
+5 r1104#6 [калька; калька]
+ -1 Wait, you're gonna fix it like that?\nDon't you gotta take the panel off? | погоди, ты что, будешь чинить его прямо так?\nразве не нужно снять панель?
+ E: (No choice now but to go all in!)
+ O: (теперь нет другого выбора, кроме как \n идти ва-банк!)
+ N: (остаётся только\nидти ва-банк!)
+ W: «no choice now but to» → не «теперь нет другого выбора, кроме как»
+ +1 (I can't give up now. One more try!) | (я не могу сдаться сейчас. ещё\nодна попытка!)
+6 r1106#4 [калька; калька]
+ -1 (I can't give up now. One more try!) | (я не могу сдаться сейчас. ещё\nодна попытка!)
+ E: Well ain't that something!\nNever realized it was that simple!
+ O: ну разве не здорово?\nникогда не думал, что это так просто!
+ N: вот это да!\nникогда не думал, что это так просто!
+ W: «ain't that something!» → не «ну разве не здорово?»
+ +1 Glad I could be of service. Now if you'll excuse me,\nI have other repairs to make. | рад, что смог помочь. а теперь прошу прощения,\nменя ждут другие заказы.
+7 r1106#6 [калька; калька]
+ -1 (I can't give up now. One more try!) | (я не могу сдаться сейчас. ещё\nодна попытка!)
+ E: Whoa, ain't that something!\nNever realized it was that simple.
+ O: ух ты, разве не здорово?\nникогда не думал, что это так просто.
+ N: ух ты, вот это да!\nникогда не думал, что это так просто.
+ W: то же, вариант #6
+ +1 Oh, it's fine. Just glad I could be of service.\nNow, I'd better get going... | о, всё в порядке. просто рад, что смог помочь.\nтеперь мне лучше идти...
+8 r1107#4 [калька; калька]
+ -1 Well ain't that something!\nNever realized it was that simple! | вот это да!\nникогда не думал, что это так просто!
+ E: Glad I could be of service. Now if you'll excuse me,\nI have other repairs to make.
+ O: рад, что смог помочь. а теперь, прошу прощения,\nу меня есть и другие дела по ремонту.
+ N: рад, что смог помочь. а теперь прошу прощения,\nменя ждут другие заказы.
+ W: «I have other repairs to make» → не «у меня есть и другие дела по ремонту»
+ +1 (Phew. That was a close one.) | (фух. чуть не попался.)
+9 r1108#4 [калька; калька]
+ -1 Glad I could be of service. Now if you'll excuse me,\nI have other repairs to make. | рад, что смог помочь. а теперь прошу прощения,\nменя ждут другие заказы.
+ E: (Phew. That was a close one.)
+ O: (фух. это было близко.)
+ N: (фух. чуть не попался.)
+ W: «that was a close one» → не «это было близко»
+ +1 Huh? Who're you? | а? ты кто?
+10 r1108#6 [калька; калька]
+ -1 Oh, it's fine. Just glad I could be of service.\nNow, I'd better get going... | о, всё в порядке. просто рад, что смог помочь.\nтеперь мне лучше идти...
+ E: (Phew. That was a close one.)
+ O: (фух. это было близко.)
+ N: (фух. чуть не попался.)
+ W: «that was a close one» → не «это было близко»
+ +1 Huh? Who's this? | а? кто это?
+11 r1110#4 [калька; калька]
+ -1 Huh? Who're you? | а? ты кто?
+ E: Oh, I'm... here to repair the heater, sir.
+ O: о, я... здесь, чтобы починить обогреватель, \n сэр.
+ N: о, я... пришёл чинить обогреватель,\nсэр.
+ W: «I'm here to repair» → не «я здесь, чтобы починить»
+ +1 Weird. You ain't the usual guy. | странно. ты не похож на нашего\nобычного мастера.
+12 r1110#6 [калька; калька]
+ -1 Huh? Who's this? | а? кто это?
+ E: Uh... I'm here to repair the heater, sir.
+ O: э-э... я здесь, чтобы починить обогреватель, \n сэр.
+ N: э-э... я пришёл чинить обогреватель,\nсэр.
+ W: то же, вариант #6
+ +1 Weird. You ain't the usual guy. | странно. ты не похож на нашего\nобычного мастера.
+13 r1117#6 [калька; калька]
+ -1 (So he's the one who put the call in.\nHow can I get myself out of this?) | (так это он звонил.\nкак мне выкрутиться из этой ситуации?)
+ E: Oh, the usual guy is sick today.\nI'm handling things in his place.
+ O: о, обычный парень сегодня болен.\nя занимаюсь делами вместо него.
+ N: о, наш постоянный мастер сегодня заболел.\nя его подменяю.
+ W: «the usual guy is sick» → не «обычный парень сегодня болен»
+ +1 What? I just got off the phone with him.\nFrom the way I heard it, he was already on his way. | что? я только что говорил с ним по телефону.\nсудя по разговору, он уже был в пути.
+14 r1118#6 [калька; калька]
+ -1 Oh, the usual guy is sick today.\nI'm handling things in his place. | о, наш постоянный мастер сегодня заболел.\nя его подменяю.
+ E: What? I just got off the phone with him.\nFrom the way I heard it, he was already on his way.
+ O: что? я только что говорил с ним по телефону.\nиз того, что я услышал, он уже был в пути.
+ N: что? я только что говорил с ним по телефону.\nсудя по разговору, он уже был в пути.
+ W: «from the way I heard it» → не «из того, что я услышал»
+ +1 Huh? That's odd...\nHe must have gotten better, I guess... | а? странно...\nвидимо, выздоровел...
+15 r1119#4 [калька; калька]
+ -1 Funny, I just got off the phone with him.\nSounded an awful lot like he was on his way over. | странно, я только что говорил с ним по телефону.\nпохоже, он уже был в пути.
+ E: That's odd. He must have...\ngotten better, I guess.
+ O: это странно. должно быть, он...\nвыздоровел, я полагаю.
+ N: странно. должно быть, он...\nвыздоровел.
+ W: «I guess» → лишнее «я полагаю»
+ +1 (Dammit, he talked to the guy on the phone!\nI should've come up with something better!) | (чёрт, он говорил с парнем по телефону!\nмне нужно было придумать что-то получше!)
+16 r1119#6 [калька; калька]
+ -1 What? I just got off the phone with him.\nFrom the way I heard it, he was already on his way. | что? я только что говорил с ним по телефону.\nсудя по разговору, он уже был в пути.
+ E: Huh? That's odd...\nHe must have gotten better, I guess...
+ O: а? это странно...\nдолжно быть, он выздоровел, я полагаю...
+ N: а? странно...\nвидимо, выздоровел...
+ W: то же, вариант #6
+ +1 (Dammit, he talked to the guy on the phone!\nI should've come up with something better!) | (чёрт, он говорил с парнем по телефону!\nмне нужно было придумать что-то получше!)
+17 r1121#4 [калька; калька]
+ -1 (Dammit, he talked to the guy on the phone!\nI should've come up with something better!) | (чёрт, он говорил с парнем по телефону!\nмне нужно было придумать что-то получше!)
+ E: This guy's suspicious as shit!\nI bet he's a Tojo spy!
+ O: этот парень подозрительный, как дерьмо!\nготов поспорить, он шпион тодзё!
+ N: этот тип чертовски подозрительный!\nготов поспорить, он шпион тодзё!
+ W: «suspicious as shit» → не «подозрительный, как дерьмо»
+ +1 Oh shit, you're right!\nCome on, boys. Let's take him down! | о чёрт, ты прав!\nдавайте, парни. схватим его!
+18 r1121#6 [калька; калька]
+ -1 (Dammit, he talked to the guy on the phone!\nI should've come up with something better!) | (чёрт, он говорил с парнем по телефону!\nмне нужно было придумать что-то получше!)
+ E: This guy's suspicious as shit!\nI bet he's a Tojo spy!
+ O: этот парень подозрительный, как дерьмо!\nготов поспорить, он шпион тодзё!
+ N: этот тип чертовски подозрительный!\nготов поспорить, он шпион тодзё!
+ W: «suspicious as shit» → не «подозрительный, как дерьмо»
+ +1 Oh shit! Come on, boys!\nLet's take him down! | о чёрт! давайте, парни!\nсхватим его!
+19 r1124#4 [калька; калька]
+ -1 I'm actually from Kamuro Maintenance, Sir.\nHave you heard of us? We're small, but uh... growing? | вообще-то я из "камуро мэйнтенанс", сэр.\nвы слышали о нас? мы маленькие, но, э-э... растём?
+ E: ...Can't say that I have.\nMust be new in town.
+ O: ...не могу сказать, что слышал.\nдолжно быть, вы новенькие в городе.
+ N: ...не слышал о таких.\nвидно, вы новенькие в городе.
+ W: «can't say that I have» → не «не могу сказать, что слышал»
+ +1 I guess someone else put the call in, then.\nSorry, Sir. I didn't mean to startle you. | видимо, вызов был от кого-то другого.\nизвините, сэр. я не хотел вас пугать.
+20 r1124#6 [калька; калька]
+ -1 I'm not sure. Maybe you called two repairmen?\nI'm with a company called Kamuro Maintenance. | я не уверен. может, вы вызвали двух мастеров?\nя из компании под названием "камуро мэйнтенанс".
+ E: Kamuro Maintenance...?\nCan't say I know 'em.
+ O: "камуро мэйнтенанс"...?\nне могу сказать, что знаю их.
+ N: камуро мэйнтенанс...?\nне знаю таких.
+ W: «can't say I know 'em» → не «не могу сказать, что знаю их»
+ +1 Well then, I'm terribly sorry about this.\nI suppose someone else called me in. | что ж, тогда мне ужасно жаль.\nполагаю, кто-то другой вызвал меня.
+21 r1125#4 [калька; калька]
+ -1 ...Can't say that I have.\nMust be new in town. | ...не слышал о таких.\nвидно, вы новенькие в городе.
+ E: I guess someone else put the call in, then.\nSorry, Sir. I didn't mean to startle you.
+ O: полагаю, тогда кто-то другой сделал вызов.\nизвините, сэр. я не хотел вас пугать.
+ N: видимо, вызов был от кого-то другого.\nизвините, сэр. я не хотел вас пугать.
+ W: «I guess someone else put the call in» — громоздкая калька
+ +1 Nah, it's all right.\nMakes sense why I wouldn't recognize you. | не, всё в порядке.\nтеперь понятно, почему я тебя не узнал.
+22 r1127#6 [калька; калька]
+ -1 Nah, s'okay. Makes sense I wouldn't recognize you.\nNo wonder, right? | не, всё окей. теперь понятно, почему я тебя не узнал.\nнеудивительно, верно?
+ E: Thank you, sir.\nFeel free to call us again!
+ O: спасибо, сэр.\nне стесняйтесь, звоните нам ещё!
+ N: спасибо, сэр.\nобращайтесь ещё!
+ W: «feel free to call us again» → не «не стесняйтесь, звоните»
+ +1 (Phew, tricked him.) | (фух, одурачил его.)
+23 r1130#4 [калька; калька]
+ -1 (I can't keep hanging around here, though.\nGotta get moving.) | (но я не могу здесь больше торчать.\nнужно двигаться дальше.)
+ E: The truth is...\nI got plastic surgery.
+ O: правда в том, что...\nя сделал пластическую операцию.
+ N: дело в том, что...\nя сделал пластическую операцию.
+ W: «the truth is» → не «правда в том, что»
+ +1 ...What? | ...что?
+24 r1133#4 [калька; калька]
+ -1 That's right. I wasn't comfortable in my own skin,\nso I saved up for years to finally go through with it. | всё верно. мне было некомфортно в своём теле,\nпоэтому я копил годами, чтобы наконец решиться на это.
+ E: And how do you explain your voice changin'?
+ O: и как ты объяснишь изменение своего \n голоса?
+ N: а голос у тебя\nпочему другой?
+ W: «how do you explain your voice changin'» → не «как ты объяснишь изменение своего голоса»
+ +1 My voice? | мой голос?

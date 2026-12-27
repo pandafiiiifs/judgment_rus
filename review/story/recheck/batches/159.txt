@@ -1,0 +1,141 @@
+## speech_list_judge_main_c13
+1 r853#6 [единообразие; единообразие, имя/термин]
+ -1 The ADDC's irrelevance is clear. | непричастность addc очевидна.
+ E: Despite the defense's claims that the ADDC\nis somehow related to this case...
+ O: несмотря на заявления защиты о том, что циан\nкаким-то образом связан с этим делом...
+ N: несмотря на заявления защиты о том, что addc\nкаким-то образом связан с этим делом...
+ W: то же
+ +1 The prosecution holds that such a link is absurd.\nThis grisly murder has no connection to such a reputable institution. | обвинение считает такую связь абсурдной.\nжестокое убийство никак не связано со столь уважаемым учреждением.
+2 r854#4 [калька; калька]
+ -1 Members of the jury. Despite the defense's claims\nthat the ADDC is somehow related to this case... | уважаемые присяжные. несмотря на заявления защиты\nо том, что addc каким-то образом связан с этим делом...
+ E: The prosecution holds that it is an absurdity to link such a reputable\ninstitution to the horrible murder that took place not long ago.
+ O: обвинение утверждает, что абсурдно связывать столь уважаемое\nучреждение с ужасным убийством, произошедшим не так давно.
+ N: обвинение считает абсурдом связывать столь уважаемое\nучреждение с ужасным убийством, произошедшим недавно.
+ W: «обвинение утверждает, что абсурдно» — канцелярит
+ +1 That is all. | это всё.
+3 r859#4 [калька; калька]
+ -1 You're the Vice Minister of the Ministry of Health,\ncorrect? Pretty high rank. | вы вице-министр здравоохранения,\nверно? довольно высокий ранг.
+ E: That is what the title implies, yes.
+ O: да, это подразумевает моя должность.
+ N: да, так и называется моя должность.
+ W: «это подразумевает моя должность» — дословно
+ +1 You must have really stood out\nto attain that position. | вы, должно быть, действительно выделились,\nчтобы получить эту должность.
+4 r859#6 [калька; калька]
+ -1 The witness's title was the Vice Minister, correct?\nEven in the Ministry of Health, that's near the top. | свидетель занимает должность вице-министра, верно?\nдаже в министерстве здравоохранения это почти самая вершина.
+ E: That is what the title implies, yes.
+ O: да, это подразумевает моя должность.
+ N: да, так и называется моя должность.
+ W: «это подразумевает моя должность» — дословно
+ +1 You must have really stood out\nto attain that position. | вы, должно быть, действительно выделились,\nчтобы получить эту должность.
+5 r865#6 [грамматика; ты/вы, род, склонение]
+ -1 What...? | что...?
+ E: Think back to 2002. The year that the\nMedical Institute was founded.
+ O: вспомни 2002 год. год, когда был основан\nмедицинский институт.
+ N: вспомните 2002 год. год, когда был основан\nмедицинский институт.
+ W: в суде ягами обращается к свидетелю на «вы» (как в #4)
+ +1 I hear you spearheaded\nthat whole operation. | я слышал, вы стояли во главе\nвсего этого.
+6 r867#4 [формат; имя/термин]
+ -1 I hear you spearheaded that whole operation. | я слышал, вы стояли во главе\nвсего этого.
+ E: As a result, many new organizations\ncame into being. The ADDC included.
+ O: в результате появилось много новых организаций,\nвключая центр по разработке лекарств от деменции.
+ N: в результате появилось много новых организаций.\nв том числе addc.
+ W: вторая строка была слишком длинной; addc — по словарю
+ +1 Naturally, many Ministry of Health officials\nwelcomed this move because... | естественно, многие чиновники министерства здравоохранения\nприветствовали этот шаг, потому что...
+7 r867#6 [формат; имя/термин]
+ -1 I hear you spearheaded\nthat whole operation. | я слышал, вы стояли во главе\nвсего этого.
+ E: As a result, the ADDC came into being,\nalong with quite a few other organizations.
+ O: в результате появился центр по разработке лекарств от деменции,\nа также несколько других организаций.
+ N: в результате появился addc,\nа также немало других организаций.
+ W: то же
+ +1 Naturally, many Ministry of Health officials\nwelcomed this move. Because... | естественно, многие чиновники министерства здравоохранения\nприветствовали этот шаг. потому что...
+8 r869#4 [грамматика; ты/вы, род, склонение]
+ -1 Naturally, many Ministry of Health officials\nwelcomed this move because... | естественно, многие чиновники министерства здравоохранения\nприветствовали этот шаг, потому что...
+ E: You gave the Ministry more presence in the public mindshare.\nIt's no wonder they thought highly of you, Ichinose-san.
+ O: ты повысил авторитет министерства в глазах общественности.\nнеудивительно, что они были о тебе высокого мнения, ичиносэ-сан.
+ N: вы повысили авторитет министерства в глазах общественности.\nнеудивительно, что о вас были высокого мнения, ичиносэ-сан.
+ W: к свидетелю — на «вы»
+ +1 You gave hope to a nation of aspiring doctors and researchers.\nIt's truly incredible how you shot up the ranks. | вы дали надежду целому поколению начинающих врачей и исследователей.\nпоистине удивительно, как быстро вы поднялись по карьерной лестнице.
+9 r871#4 [калька; калька]
+ -1 You gave hope to a nation of aspiring doctors and researchers.\nIt's truly incredible how you shot up the ranks. | вы дали надежду целому поколению начинающих врачей и исследователей.\nпоистине удивительно, как быстро вы поднялись по карьерной лестнице.
+ E: Hm? You have a point there, but...
+ O: хм? в этом есть смысл, но...
+ N: хм? в чём-то вы правы, но...
+ W: «you have a point» → не «в этом есть смысл»
+ +1 What are you getting at? | к чему ты клонишь?
+10 r871#6 [калька; калька]
+ -1 You gave hope to a nation of aspiring doctors and researchers.\nIt's no wonder you shot up the ranks, Ichinose-san. | вы дали надежду целому поколению начинающих врачей и исследователей.\nнеудивительно, что вы так быстро поднялись по службе, ичиносэ-сан.
+ E: Hm? You have a point there, but...
+ O: хм? в этом есть смысл, но...
+ N: хм? в чём-то вы правы, но...
+ W: «you have a point» → не «в этом есть смысл»
+ +1 Hrm? What are you getting at? | хм? к чему ты клонишь?
+11 r876#4 [грамматика; ты/вы, род, склонение]
+ -1 Um, this is no time\nto be stroking his ego. | эм, сейчас не время\nгладить его эго.
+ E: You made numerous new positions\nfor senior executives to retire into.
+ O: ты создал множество новых должностей,\nна которые могли уйти на покой высокопоставленные чиновники.
+ N: вы создали множество новых должностей,\nкуда могли уйти на покой высокопоставленные чиновники.
+ W: к свидетелю — на «вы»
+ +1 Thanks to you, they'd have a stable\nincome well into old age. | благодаря вам у них был стабильный\nдоход до самой старости.
+12 r878#4 [калька; калька]
+ -1 Thanks to you, they'd have a stable\nincome well into old age. | благодаря вам у них был стабильный\nдоход до самой старости.
+ E: Is this really the place\nto be discussing such accusations?
+ O: неужели это действительно то место,\nгде стоит обсуждать подобные обвинения?
+ N: разве здесь место\nдля подобных обвинений?
+ W: «неужели это действительно то место, где стоит» — дословно
+ +1 This center, that lab,\nwho-cares-what hospital. | этот центр, та лаборатория,\nда любая больница.
+13 r878#6 [калька; калька]
+ -1 Thanks to you, they'd have a stable income,\nwell into old age. | благодаря вам у них был стабильный доход\nдо самой старости.
+ E: Now, is this really the place\nto make such accusations?
+ O: неужели это действительно то место,\nгде стоит выдвигать подобные обвинения?
+ N: разве здесь место\nдля подобных обвинений?
+ W: то же
+ +1 This center, that lab,\nany random hospital would do. | этот центр, та лаборатория,\nда любая больница сгодится.
+14 r881#6 [грамматика; ты/вы, род, склонение]
+ -1 "Consultancy" positions sprung up\nfor those facilities left and right. | "консультационные" должности\nпоявлялись в этих учреждениях направо и налево.
+ E: Because of you, the Ministry of Health execs had security.\nTheir futures were guaranteed.
+ O: благодаря тебе у чиновников минздрава была безопасность,\nих будущее было гарантировано.
+ N: благодаря вам чиновники минздрава были обеспечены.\nих будущее было гарантировано.
+ W: к свидетелю — на «вы»; «у чиновников была безопасность» — калька
+ +1 It was a crafty move, Ichinose-san. | это был хитрый ход, ичиносэ-сан.
+15 r883#4 [грамматика; ты/вы, род, склонение]
+ -1 It was a crafty move, Ichinose-san. | это был хитрый ход, ичиносэ-сан.
+ E: One I'm sure the Ministry leadership loved you for.\nI can see why you ended up vice minister.
+ O: уверен, что руководство министерства тебя за это полюбило.\nпонятно, почему ты в итоге стал вице-министром.
+ N: уверен, руководство министерства вас за это полюбило.\nпонятно, почему вы в итоге стали вице-министром.
+ W: к свидетелю — на «вы»
+ +1 However...\nThe good times didn't last forever. | однако...\nхорошие времена не длились вечно.
+16 r883#6 [грамматика; ты/вы, род, склонение]
+ -1 It was a crafty move, Ichinose-san. | это был хитрый ход, ичиносэ-сан.
+ E: One I'm sure the Ministry leadership loved you for.\nI can see why you ended up vice minister.
+ O: уверен, что руководство министерства тебя за это полюбило.\nпонятно, почему ты в итоге стал вице-министром.
+ N: уверен, руководство министерства вас за это полюбило.\nпонятно, почему вы в итоге стали вице-министром.
+ W: к свидетелю — на «вы»
+ +1 However... nothing lasts forever. | однако... ничто не длится вечно.
+17 r896#6 [калька; калька]
+ -1 This is tabloid sensationalism. | всё это бульварная желтуха.
+ E: AD-9's pretty far along now.\nThey're about to enter the clinical trial phase.
+ O: ад-9 уже довольно далеко продвинулся.\nони собираются вступить в фазу клинических испытаний.
+ N: разработка ад-9 продвинулась далеко.\nвот-вот начнутся клинические испытания.
+ W: «ад-9 далеко продвинулся. они собираются вступить в фазу» — дословно
+ +1 However, ADDC researchers... | однако исследователи addc...
+18 r897#4 [единообразие; единообразие, имя/термин]
+ -1 Members of the jury. AD-9's development is about\nto enter the clinical trial phase. | господа присяжные. разработка ад-9\nвступает в фазу клинических испытаний.
+ E: However, ADDC researchers...
+ O: однако исследователи црлд...
+ N: однако исследователи addc...
+ W: «црлд» — ошибочная аббревиатура; addc — по словарю
+ +1 ...Have already carried out clinical trials behind\nclosed doors. Several people have died as a result. | ...уже проводили клинические испытания втайне.\nв результате несколько человек погибли.
+19 r897#6 [единообразие; единообразие, имя/термин]
+ -1 AD-9's pretty far along now.\nThey're about to enter the clinical trial phase. | разработка ад-9 продвинулась далеко.\nвот-вот начнутся клинические испытания.
+ E: However, ADDC researchers...
+ O: однако исследователи црлд...
+ N: однако исследователи addc...
+ W: «црлд» — ошибочная аббревиатура; addc — по словарю
+ +1 ...have already carried out closed door clinical trials.\nAs a result, several have died. | ...уже проводили тайные клинические испытания.\nв результате несколько человек погибли.
+20 r902#4 [единообразие; единообразие, имя/термин]
+ -1 And I have the evidence to prove it. | и у меня есть доказательства.
+ E: <color=ｍonologue>(The ADDC's secrets were leaked to an outsider.\nWhat evidence shows that?)</color>
+ O: <color=ｍonologue>(секреты црлд просочились наружу.\nкакие есть доказательства?)</color>
+ N: <color=ｍonologue>(секреты addc просочились наружу.\nкакие доказательства это подтверждают?)</color>
+ W: то же
+ +1 Take a look at this. | взгляните сюда.

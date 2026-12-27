@@ -1,0 +1,155 @@
+## speech_list_judge_main_c09
+1 r732#4 [калька; калька]
+ -1 With all he had to lose...\nDon't you think Shono had a motive? | учитывая всё, что он мог потерять...\nне думаешь, что у шоно был мотив?
+ E: I guess, but... Wait no, you're right.\nEmi-chan would have been a threat.
+ O: наверное, но... подожди, нет, ты прав.\nэми-тян была бы угрозой.
+ N: наверное, но... подожди, нет, ты прав.\nэми-тян была для него угрозой.
+ W: «would have been a threat» — дословно
+ +1 But could he really do it? | но мог ли он действительно это\nсделать?
+2 r735#4 [калька; калька]
+ -1 But could he really do it? | но мог ли он действительно это\nсделать?
+ E: How long have you been thinking this?
+ O: как долго ты об этом думаешь?
+ N: давно ты так думаешь?
+ W: «how long have you been thinking this» → не «как долго ты об этом думаешь»
+ +1 Since you told me what a mess\nOkubo is now. It was just a feeling. | с тех пор, как ты рассказал мне, в каком состоянии\nсейчас окубо. просто предчувствие.
+3 r736#4 [калька; калька]
+ -1 How long have you been thinking this? | давно ты так думаешь?
+ E: Since you told me what a mess\nOkubo is now. It was just a feeling.
+ O: с тех пор, как ты рассказал мне, в каком состоянии\nсейчас окубо. это было просто чувство.
+ N: с тех пор, как ты рассказал мне, в каком состоянии\nсейчас окубо. просто предчувствие.
+ W: «it was just a feeling» → не «это было просто чувство»
+ +1 Honestly, I wanted to believe\nhe didn't kill her. | честно говоря, я хотел поверить,\nчто он её не убивал.
+4 r736#6 [калька; калька]
+ -1 When did you figure that out? | когда ты это понял?
+ E: Since we've been talking about what a mess\nOkubo is now. It was just a feeling.
+ O: с тех пор, как мы говорили о том, в каком состоянии\nсейчас окубо. это было просто чувство.
+ N: с тех пор, как мы заговорили о том, в каком состоянии\nсейчас окубо. просто предчувствие.
+ W: то же
+ +1 Honestly, I <font_kind=yakuza_italic>wanted</font_kind> to believe him.\nTo believe he didn't kill her. | честно говоря, я хотел ему поверить.\nповерить, что он её не убивал.
+5 r742#4 [калька; калька]
+ -1 I wasn't gonna let it slide.\nNot after what Okubo-kun did to her. | я не собирался это так оставлять.\nне после того, что окубо-кун с ней сделал.
+ E: But after all this time, it turns out...\nShono is the real killer?
+ O: но после всего этого времени оказывается...\nшоно настоящий убийца?
+ N: но спустя столько времени оказывается...\nчто настоящий убийца — шоно?
+ W: «после всего этого времени» — дословно
+ +1 Nothing's for sure without evidence.\nThis is all just unfounded speculation. | без доказательств ничего не известно наверняка.\nвсё это лишь беспочвенные домыслы.
+6 r744#4 [калька; калька]
+ -1 Nothing's for sure without evidence.\nThis is all just unfounded speculation. | без доказательств ничего не известно наверняка.\nвсё это лишь беспочвенные домыслы.
+ E: But doesn't it make you wanna\ntalk to Shono even more?
+ O: но разве это не вызывает у тебя ещё большее желание\nпоговорить с шоно?
+ N: но разве тебе не хочется теперь\nпоговорить с шоно ещё сильнее?
+ W: «не вызывает у тебя ещё большее желание» — дословно
+ +1 Yeah. I've never been\nthis ready for morning. | ага. никогда ещё я так\nне ждал утра.
+7 r745#4 [калька; калька]
+ -1 But doesn't it make you wanna\ntalk to Shono even more? | но разве тебе не хочется теперь\nпоговорить с шоно ещё сильнее?
+ E: Yeah. I've never been\nthis ready for morning.
+ O: ага. я никогда ещё не был\nтак готов к утру.
+ N: ага. никогда ещё я так\nне ждал утра.
+ W: «never been this ready for morning» → не «так готов к утру»
+ +1 Open up! Hey!\nDo you hear me!?  | открывай! эй!\nты меня слышишь!?
+8 r745#6 [калька; калька]
+ -1 But doesn't it make this\nchat with Shono all the better? | но разве это не делает этот\nразговор с шоно ещё интереснее?
+ E: Yeah. I've never been this ready for morning...\nIt's about time I got answers.
+ O: ага. я никогда ещё не был так готов к утру...\nпора получить ответы.
+ N: ага. никогда ещё я так не ждал утра...\nпора получить ответы.
+ W: то же
+ +1 Open up! Hey!\nDo you hear me!?  | открывай! эй!\nты меня слышишь!?
+9 r750#4 [калька; калька]
+ -1 Funny that we'd end up\nhere of all places. | забавно, что мы оказались\nименно здесь.
+ E: This is the room, right?\nWhere Waku-san was staying.
+ O: это та самая комната, верно?\nгде останавливался ваку-сан.
+ N: это та самая комната, верно?\nгде жил ваку-сан.
+ W: «where Waku-san was staying» — в палате жил, а не «останавливался»
+ +1 The man who died after you used him\nas a test subject for AD-9. | человек, который умер после того,\nкак ты испытал на нём ad-9.
+10 r751#4 [калька; калька]
+ -1 This is the room, right?\nWhere Waku-san was staying. | это та самая комната, верно?\nгде жил ваку-сан.
+ E: The man who died after you used him\nas a test subject for AD-9.
+ O: человек, который умер после того, как ты использовал его\nв качестве подопытного для ad-9.
+ N: человек, который умер после того,\nкак ты испытал на нём ad-9.
+ W: «использовал его в качестве подопытного для» — дословно
+ +1 Why'd you do it, Shono? For the glory?\nThought nobody'd notice one missing dementia patient? | зачем ты это сделал, шоно? ради славы?\nдумал, никто не заметит пропажу одного пациента с деменцией?
+11 r755#6 [калька; калька]
+ -1 This is trespassing! | это вторжение в частную собственность!
+ E: Hmph. Are you sure that's\nwhat you want?
+ O: хмф. ты уверен, что это\nто, чего ты хочешь?
+ N: хмф. ты точно\nэтого хочешь?
+ W: «ты уверен, что это то, чего ты хочешь» — дословно
+ +1 ...What? | ...что?
+12 r757#4 [калька; калька]
+ -1 Huh? | а?
+ E: I thought you'd be a little more curious\nabout how much of your secret I really know.
+ O: я думал, тебе будет немного любопытнее\nузнать, сколько я на самом деле знаю о твоём секрете.
+ N: я думал, тебе будет интересно,\nсколько я на самом деле знаю о твоём секрете.
+ W: «немного любопытнее узнать» — дословно
+ +1 I don't know what\nyou're talking about. | я не знаю, о чём\nты говоришь.
+13 r766#4 [калька; калька]
+ -1 You've been working nonstop\non this new drug, right? | ты без остановки работал\nнад этим новым препаратом, верно?
+ E: No way the street slang about a murderer\nwould have reached your ears.
+ O: уличный жаргон об убийце\nникак не мог дойти до твоих ушей.
+ N: уличные прозвища убийц\nдо тебя вряд ли доходят.
+ W: «уличный жаргон... дойти до твоих ушей» — дословно
+ +1 You were supposed to ask\nwhat the Mole is. | ты должен был спросить,\nкто такой крот.
+14 r766#6 [смысл; смысл]
+ -1 You've been working round the clock\non this new drug, right? | ты работал круглые сутки\nнад этим новым препаратом, верно?
+ E: A guy like you... wouldn't be\nup on the latest Kamurocho slang.
+ O: такой парень, как ты... вряд ли в курсе\nпоследних сплетен камурочо.
+ N: такой, как ты... вряд ли знает\nсвежие словечки камурочо.
+ W: «slang» — словечки, а не «сплетни»
+ +1 Shouldn't the question\nhave been, "What is the Mole"? | вопрос должен был звучать: "кто такой\nкрот?"
+15 r771#6 [калька; калька]
+ -1 The serial killer in Kamurocho who's been\ngouging people's eyes out. We call him the Mole. | серийный убийца в камурочо, который\nвыкалывает людям глаза. мы зовём его кротом.
+ E: And I'll bet you can guess when the Mole\nfirst appeared. About three years ago.
+ O: и держу пари, ты догадываешься, когда\nвпервые появился крот. около трёх лет назад.
+ N: и ты, наверное, догадываешься, когда\nвпервые появился крот. около трёх лет назад.
+ W: «I'll bet» → не «держу пари»
+ +1 Back then... while Waku-san was asleep,\nyou gave him a dose of AD-9. | тогда... пока ваку-сан спал,\nты дал ему дозу ad-9.
+16 r774#6 [калька; калька]
+ -1 Back then... while Waku-san was asleep,\nyou gave him a dose of AD-9. | тогда... пока ваку-сан спал,\nты дал ему дозу ad-9.
+ E: Late at night, if I had to guess.
+ O: поздно ночью, если уж говорить.
+ N: поздно ночью, насколько я понимаю.
+ W: «if I had to guess» → не «если уж говорить»
+ +1 But when he died, you panicked and tried to\nsneak him out. | но когда он умер, ты запаниковал и попытался\nвынести его тайком.
+17 r777#4 [смысл; смысл]
+ -1 And when he died, you did the only\nthing you could. Snuck him out. | и когда он умер, ты сделал единственное,\nчто мог. вынес его тайком.
+ E: You were probably thrilled with Okubo.
+ O: ты, наверное, был в восторге от \n окубо.
+ N: окубо тебе, наверное, очень\nкстати подвернулся.
+ W: «thrilled with Okubo» — обрадовался подвернувшемуся окубо, а не «был в восторге от окубо»
+ +1 I mean, it's practically a miracle someone else\nstepped up and took the blame for you. Wouldn't you say? | это же почти чудо, что кто-то другой\nвзял вину на себя. согласись?
+18 r777#6 [смысл; смысл]
+ -1 But when he died, you panicked and tried to\nsneak him out. | но когда он умер, ты запаниковал и попытался\nвынести его тайком.
+ E: You were probably thrilled\nwith Okubo.
+ O: ты, наверное, был в восторге\nот окубо.
+ N: окубо тебе, наверное,\nочень кстати подвернулся.
+ W: то же
+ +1 I mean, it's practically a miracle someone else stepped up\nand took the blame for you. Wouldn't you say? | это же почти чудо, что кто-то другой\nвзял вину на себя. согласись?
+19 r778#4 [калька; калька]
+ -1 You were probably thrilled with Okubo. | окубо тебе, наверное, очень\nкстати подвернулся.
+ E: I mean, it's practically a miracle someone else\nstepped up and took the blame for you. Wouldn't you say?
+ O: в смысле, это практически чудо, что кто-то другой\nвзял вину на себя. не так ли?
+ N: это же почти чудо, что кто-то другой\nвзял вину на себя. согласись?
+ W: «wouldn't you say?» → не «не так ли?»
+ +1 I don't know what\nyou're talking about. | я не знаю, о чём\nты говоришь.
+20 r778#6 [калька; калька]
+ -1 You were probably thrilled\nwith Okubo. | окубо тебе, наверное,\nочень кстати подвернулся.
+ E: I mean, it's practically a miracle someone else stepped up\nand took the blame for you. Wouldn't you say?
+ O: в смысле, это практически чудо, что кто-то другой\nвзял вину на себя. не так ли?
+ N: это же почти чудо, что кто-то другой\nвзял вину на себя. согласись?
+ W: «wouldn't you say?» → не «не так ли?»
+ +1 I don't know what you're\ntalking about. | я не знаю, о чём ты\nговоришь.
+21 r788#6 [калька; калька]
+ -1 In order to set Okubo up, you made your choice.\nYou murdered somebody in cold blood. | чтобы подставить окубо, ты сделал свой выбор.\nты хладнокровно убил кого-то.
+ E: Murder...? Who would I have killed?
+ O: убийство...? кого бы я убил?
+ N: убийство...? кого же я, по-твоему, убил?
+ W: «кого бы я убил?» — дословно
+ +1 <color=ｍonologue>(The person Shono killed to frame Okubo was...)</color> | <color=ｍonologue>(человек, которого шоно убил, чтобы подставить\nокубо, был...)</color>
+22 r799#4 [калька; калька]
+ -1 You forced your way into their\napartment, and murdered Emi. | ты ворвался в их\nквартиру и убил эми.
+ E: According to the autopsy report,\nshe was stabbed at least fifteen times.
+ O: согласно отчету о вскрытии,\nона была зарезана не менее пятнадцати раз.
+ N: согласно отчёту о вскрытии,\nей нанесли не менее пятнадцати ножевых ранений.
+ W: «она была зарезана не менее пятнадцати раз» — дословно
+ +1 I didn't... | я не...

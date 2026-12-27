@@ -1,0 +1,350 @@
+## speech_list_judge_main_c06
+1 r268#4
+ E: Yup, But as luck would have it...\nIt just wasn't meant to be.
+ R: ага, но, как назло...\nэтому не суждено было сбыться.
+2 r268#6
+ E: Yup. Still, I guess it just\nwasn't meant to be.
+ R: ага. тем не менее, полагаю, этому просто\nне суждено было сбыться.
+3 r269#4
+ E: One day, Kajihira's redevelopment project\nsuddenly got flushed down the drain.
+ R: однажды проект реконструкции кадзихиры\nвнезапно провалился.
+4 r269#6
+ E: One day, Kajihira's redevelopment project\nsuddenly went down the drain.
+ R: однажды проект реконструкции кадзихиры\nвнезапно накрылся медным тазом.
+5 r270#4
+ E: Something happened preventing\nthe ADDC from closing.
+ R: что-то помешало\nзакрытию цлб.
+6 r270#6
+ E: The ADDC was suddenly\ntoo big to shut down.
+ R: цлб внезапно\nстал слишком важным, чтобы его закрывать.
+7 r271#4
+ E: And it's all thanks to this guy.
+ R: и всё это благодаря этому парню.
+8 r271#6
+ E: All thanks to this.
+ R: всё благодаря этому.
+9 r272#4
+ E: Kido and his AD-9 research.
+ R: кидо и его исследования ad-9.
+10 r272#6
+ E: They announced AD-9's development.
+ R: они объявили о разработке ad-9.
+11 r273#4
+ E: Yup, you don't just shut down a dementia drug\nthat could change the world.
+ R: ага, нельзя просто так закрыть лекарство от деменции,\nкоторое может изменить мир.
+12 r273#6
+ E: Yeah. Can't shut down a dementia drug\nthat might change the world.
+ R: да. нельзя просто так взять и закрыть лекарство от деменции,\nкоторое может изменить мир.
+13 r274#4 [кальк]
+ E: So, Kazami started singing AD-9's praises to anyone\nwho'd listen. And you know how it ends.
+ R: итак, казами начал расхваливать ad-9 всем,\nкто готов был слушать. и ты знаешь, чем это закончилось.
+14 r274#6
+ E: So Kazami started singing AD-9's praises\nto anyone who'd listen.
+ R: итак, казами начал расхваливать ad-9 всем,\nкто был готов его слушать.
+15 r275#4
+ E: The ADDC stayed in business, the money kept flowing,\nthe research kept going.
+ R: цлб продолжил работать, деньги продолжали поступать,\nисследования продолжались.
+16 r275#6
+ E: Naturally, they decided to keep\nthe ADDC up and running.
+ R: естественно, они решили продолжить\nработу цлб.
+17 r276#4
+ E: Kazami brushed the whole deal under the rug.
+ R: казами замял всю эту сделку.
+18 r276#6
+ E: They pretended the deal with Kajihira\nnever even happened.
+ R: они сделали вид, что сделки с кадзихирой\nникогда и не было.
+19 r277#4
+ E: And pulled it right out from under Kajihira.
+ R: и вытащил его прямо из-под носа \n у кадзихиры.
+20 r277#6
+ E: Kajihira...\nMinister Kazami really screwed him, huh.
+ R: кадзихира...\nминистр казами здорово его подставил, да?
+21 r278#4
+ E: Yup. Guy must've lost billions in the process.\nWonder what that feels like?
+ R: ага. парень, должно быть, потерял миллиарды в процессе.\nинтересно, каково это?
+22 r278#6
+ E: Yup. He must have invested billions.\nSo much for mutual benefit, right?
+ R: ага. он, должно быть, вложил миллиарды.\nвот тебе и взаимная выгода, да?
+23 r279#4
+ E: I'd guess he's not too happy with this AD-9 business.
+ R: полагаю, он не слишком доволен этим \n ad-9.
+24 r279#6
+ E: I'd guess he's not too happy\nwith this AD-9 stuff.
+ R: полагаю, он не слишком доволен\nэтой штукой с ad-9.
+25 r280#4
+ E: Right. How'd you get all this, anyway?
+ R: верно. как ты вообще всё это \n узнал?
+26 r280#6
+ E: Guess not.\nBy the way, how'd you dig all this up?
+ R: наверное, нет.\nкстати, как ты всё это раскопал?
+27 r281#4
+ E: I literally asked you today.
+ R: я буквально сегодня тебя спросил.
+28 r281#6
+ E: I only just asked you today.
+ R: я только сегодня тебя спросил.
+29 r282#4
+ E: Ah, you wanna look behind the curtain, huh?
+ R: ах, хочешь заглянуть за кулисы, да?
+30 r282#6
+ E: Ah...\nGuess I should tell you, huh?
+ R: ах...\nнаверное, мне стоит тебе рассказать, да?
+31 r283#4
+ E: What?
+ R: что?
+32 r283#6
+ E: Hm?
+ R: хм?
+33 r284#4
+ E: It's not that impressive.\nIt was all published online last year.
+ R: ничего особенного.\nвсё это было опубликовано в интернете в прошлом году.
+34 r284#6
+ E: All that stuff I just told you was actually published\nin an article online, last year.
+ R: всё, что я тебе только что рассказал, на самом деле было опубликовано\nв статье в интернете в прошлом году.
+35 r285#4
+ E: It was a pretty gripping article,\nbut they couldn't substantiate their claims.
+ R: это была довольно захватывающая статья,\nно они не смогли обосновать свои утверждения.
+36 r285#6
+ E: It made some pretty hefty claims,\nbut nothing it could substantiate, of course.
+ R: там были довольно серьёзные заявления,\nно, конечно, ничего из этого не было подтверждено.
+37 r286#4
+ E: Everyone wrote it off as tabloid nonsense.
+ R: все списали это на таблоидный бред.
+38 r286#6
+ E: Everyone just wrote it off as gossip.
+ R: все просто списали это на сплетни.
+39 r287#4
+ E: I think they might've been right.
+ R: думаю, они могли быть правы.
+40 r287#6
+ E: If you ask me...\nthey might've been right.
+ R: если хочешь знать моё мнение...\nони могли быть правы.
+41 r288#4
+ E: What, why?
+ R: что, почему?
+42 r288#6
+ E: Why?
+ R: почему?
+43 r289#4
+ E: The piece is by Ko Hattori.
+ R: автор статьи — ко хаттори.
+44 r289#6
+ E: This was written by a journalist\nnamed Hattori.
+ R: эту статью написал журналист\nпо имени хаттори.
+45 r290#4
+ E: And he's an asshole.
+ R: а он мудак.
+46 r290#6
+ E: Not exactly reputable.
+ R: не самый надёжный источник.
+47 r291#4
+ E: What, you know him?
+ R: что, ты его знаешь?
+48 r291#6
+ E: You know him?
+ R: ты его знаешь?
+49 r292#4
+ E: Yeah, we go back. And apparently he stormed\nGenda's office today looking for an interview.
+ R: да, мы давно знакомы. и, видимо, он сегодня ворвался\nв кабинет генды, чтобы взять интервью.
+50 r292#6
+ E: Yeah. Apparently he stormed into\nGenda's office earlier, too.
+ R: да. видимо, он сегодня ворвался\nв кабинет генды.
+51 r293#4
+ E: Huh!? Doesn't that mean\nyou can ask him yourself?
+ R: ха!? значит, ты можешь\nсам его спросить?
+52 r293#6
+ E: Huh...? Hey, so you can go ask him yourself!
+ R: ха...? эй, так ты можешь сам \n его спросить!
+53 r294#4
+ E: You better get a move on!
+ R: тебе лучше поторопиться!
+54 r294#6
+ E: You'd better get going.
+ R: тебе лучше пойти.
+55 r295#4
+ E: Guess I'll have to.
+ R: пожалуй, придётся.
+56 r295#6
+ E: ...Eh, fine.\nDon't have much choice.
+ R: ...эх, ладно.\nособого выбора нет.
+57 r296
+ E: <color=ｍonologue>(Kajihira has lost a ton of money\nbecause of this ADDC business.)</color>
+ R: <color=ｍonologue>(кадзихира потерял кучу денег\nиз-за этой истории с цлб.)</color>
+58 r297
+ E: <color=ｍonologue>(Does that have anything to do with\nwhy Shintani and those Kyorei guys got murdered?)</color>
+ R: <color=ｍonologue>(есть ли связь между этим и\nубийством синтани и этих парней из кёрей?)</color>
+59 r298
+ E4: Oh hey, Yagami-san.
+ E6: Oh, Yagami-san.
+ R: о, ягами-сан.
+60 r299#4
+ E: Is Hattori still here?
+ R: хаттори ещё здесь?
+61 r299#6
+ E: Where's Hattori?
+ R: где хаттори?
+62 r300#4
+ E: No, he actually left a while ago.
+ R: нет, он уже ушёл.
+63 r300#6
+ E: He already left some time ago.
+ R: он ушёл некоторое время назад.
+64 r301#4
+ E: Oh yeah? You really did scare\nhim off then, huh?
+ R: правда? ты действительно его\nспугнул, да?
+65 r301#6
+ E: Really. Guess you really did\nscare him off, huh?
+ R: в самом деле. похоже, ты действительно\nего спугнул, да?
+66 r302#4
+ E: More like he couldn't handle Saori-san\nstaring into his soul.
+ R: скорее, он не выдержал взгляда\nсаори-сан, проникающего в его душу.
+67 r302#6
+ E: Not exactly... He couldn't handle\nSaori-san staring into his soul.
+ R: не совсем... он не выдержал\nвзгляда саори-сан, проникающего в его душу.
+68 r303#4
+ E: Who can?
+ R: кто бы смог?
+69 r303#6
+ E: Makes sense... Who could?
+ R: логично... кто бы смог?
+70 r304
+ E: By the way, um...
+ R: кстати, э-э...
+71 r305
+ E: Hm?
+ R: хм?
+72 r306#4
+ E: Mafuyu?
+ R: мафую?
+73 r306#6
+ E: Mafuyu!
+ R: мафую!
+74 r307#4
+ E: I came to offer condolences\nfor Shintani-sensei.
+ R: я пришла выразить соболезнования\nпо поводу синтани-сенсея.
+75 r307#6
+ E: I came to offer my condolences for\nShintani-sensei.
+ R: я пришла выразить свои соболезнования\nпо поводу синтани-сенсея.
+76 r308#4
+ E: That's not the only reason.\nTell Yagami-san straight.
+ R: это не единственная причина.\nскажи ягами-сану прямо.
+77 r308#6
+ E: That's not the only reason you're here, is it?\nYou should just tell Yagami-san directly.
+ R: это не единственная причина, по которой ты здесь, не так ли?\nты должна просто сказать ягами-сану напрямую.
+78 r309#4
+ E: Right...
+ R: хорошо...
+79 r309#6
+ E: Okay.
+ R: ладно.
+80 r310#4
+ E: Something you needed to say?
+ R: хотели что-то сказать?
+81 r310#6
+ E: You wanted to say something?
+ R: вы хотели что-то сказать?
+82 r311
+ E: Yes, well...
+ R: да, ну...
+83 r312
+ E: Izumida wants to take you in, Yagami-kun.\nFor Shintani-sensei's murder.
+ R: изумида хочет тебя арестовать, ягами-кун.\nза убийство синтани-сенсея.
+84 r313#4
+ E: Does he? A detective by the name of Kuroiwa\nsaid I was a material witness, too.
+ R: в самом деле? детектив по имени куроива\nтоже сказал, что я важный свидетель.
+85 r313#6
+ E: Aha. A detective by the name of Kuroiwa\nwas trying to say I'm a material witness, too.
+ R: ага. детектив по имени куроива\nтоже пытался сказать, что я важный свидетель.
+86 r314#4
+ E: What is going on, Yagami-kun?
+ R: что происходит, ягами-кун?
+87 r314#6
+ E: What's going on here?
+ R: что здесь происходит?
+88 r315#4
+ E: Hey, I could ask you the same thing.
+ R: эй, я мог бы спросить тебя \n о том же.
+89 r315#6
+ E: You're asking me?\nI'd like to know the same thing.
+ R: ты меня спрашиваешь?\nя хотел бы знать то же самое.
+90 r316#4
+ E: Just to be sure...\nYou didn't do it, did you?
+ R: просто чтобы убедиться...\nты же этого не делал, верно?
+91 r316#6
+ E: Just to be sure, Yagami-kun...\nYou didn't do it, did you?
+ R: просто чтобы убедиться, ягами-кун...\nты же этого не делал, верно?
+92 r317#4
+ E: Me, kill Shintani?
+ R: я, убить синтани?
+93 r317#6
+ E: Me, kill Shintani!?
+ R: я, убить синтани!?
+94 r318
+ E: Yes.
+ R: да.
+95 r319#4
+ E: Of course I didn't.\nHow could you even ask?
+ R: конечно, нет.\nкак ты вообще можешь спрашивать?
+96 r319#6
+ E: Of course I didn't.\nI'm offended you'd even ask.
+ R: конечно, нет.\nя оскорблён тем, что ты вообще спрашиваешь.
+97 r320#4
+ E: I'm a prosecutor, remember?\nDoubting people is my job.
+ R: я прокурор, помнишь?\nсомневаться в людях — моя работа.
+98 r320#6
+ E: I can't help it—I'm a prosecutor.\nIt's my job to doubt people.
+ R: ничего не могу поделать — я прокурор.\nмоя работа — сомневаться в людях.
+99 r321#4
+ E: So. Why's Izumida suspect me?\nDoes he even have anything to go on?
+ R: итак. почему изумида подозревает меня?\nу него вообще есть хоть что-то?
+100 r321#6
+ E: So. Why does Izumida suspect me?\nDoes he have any evidence?
+ R: итак. почему изумида подозревает меня?\nу него есть какие-либо доказательства?
+101 r322#4
+ E: I'm not sure. They're leaving me out of the loop\non purpose I think. But even Morita-san suspects you.
+ R: я не уверена. они намеренно не посвящают меня в детали,\nя думаю. но даже морита-сан тебя подозревает.
+102 r322#6
+ E: I'm not sure. They kind of left me out of the loop.\nBut from the sounds of it, even Morita-san suspects you.
+ R: я не уверена. они как бы не посвящают меня в детали.\nно, судя по всему, даже морита-сан тебя подозревает.
+103 r323
+ E: They really don't like me, huh?
+ R: они меня действительно не любят, да?
+104 r324#4
+ E: I don't think they can charge you with a murder\non the grounds of "not liking you", Yagami-kun.
+ R: не думаю, что они могут обвинить тебя в убийстве\nна основании "неприязни", ягами-кун.
+105 r324#6
+ E: I don't think they would suspect you of murder\nbecause of something so simple as "not liking you".
+ R: не думаю, что они заподозрят тебя в убийстве\nиз-за такой простой вещи, как "неприязнь".
+106 r325#4 [кальк]
+ E: Well, either way,\nI'm glad you didn't kill anyone.
+ R: в любом случае,\nя рад, что ты никого не убил.
+107 r325#6 [кальк]
+ E: Either way,\nI'm glad you didn't do it, Yagami-kun.
+ R: в любом случае,\nя рад, что ты этого не сделал, ягами-кун.
+108 r326
+ E: But if anything comes up...\nfeel free to get in touch.
+ R: но если что-то случится...\nне стесняйся обращаться.
+109 r327#4
+ E: If it's within my power,\nI'll do what I can to help.
+ R: если это в моих силах,\nя сделаю все, что смогу, чтобы помочь.
+110 r327#6
+ E: I would be happy to help if I can.
+ R: я буду рад помочь, если смогу.
+111 r328#4
+ E: Thanks, Mafuyu.
+ R: спасибо, мафую.
+112 r328#6
+ E: Thanks.
+ R: спасибо.
+113 r329#4
+ E: See you later. Say goodbye\nto Genda-sensei for me.
+ R: увидимся позже. передай привет\nгенде-сенсею от меня.
+114 r329#6
+ E: Time to go.\nSay hi to Genda-sensei for me.
+ R: пора идти.\nпередай привет генде-сенсею от меня.
+115 r330#4
+ E: I guess Genda-sensei\ntook the day off today.
+ R: похоже, генда-сенсей\nсегодня взял выходной.
+116 r330#6
+ E: Well... It seems Genda-sensei\ntook the day off today.
+ R: ну... похоже, генда-сенсей\nсегодня взял выходной.

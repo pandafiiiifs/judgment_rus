@@ -1,0 +1,176 @@
+## speech_list_judge_main_c07
+1 r1090#6 [калька; калька]
+ -1 Yup. If you rat me out, I might have to\nsend someone to bump you off in prison. | ага. если ты меня сдашь, мне, возможно, придется\nпослать кого-нибудь убрать тебя в тюрьме.
+ E: Sure, like you could pull that off.\nYou're just Kuroiwa's errand boy these days.
+ O: конечно, как будто ты сможешь это сделать.\nты всего лишь мальчик на побегушках у куроивы в эти дни.
+ N: конечно, как будто ты сможешь это сделать.\nты теперь всего лишь мальчик на побегушках у куроивы.
+ W: «these days» → не «в эти дни»
+ +1 I'm laying low, that's all. | я просто не высовываюсь,\nвот и все.
+2 r1091#4 [калька; калька]
+ -1 Like you could pull that off.\nAren't you busy dusting off Kuroiwa's boots? | как будто ты сможешь это сделать.\nразве ты не занят чисткой ботинок куроивы?
+ E: I'm laying low, that's all.
+ O: я залегаю на дно, вот и \n все.
+ N: я просто не высовываюсь,\nвот и все.
+ W: «I'm laying low» → не «я залегаю на дно»
+ +1 Speaking of. I have a question for you\nnow that you're off your leash. | кстати. у меня есть к тебе вопрос\nтеперь, когда ты не на поводке.
+3 r1091#6 [калька; калька]
+ -1 Sure, like you could pull that off.\nYou're just Kuroiwa's errand boy these days. | конечно, как будто ты сможешь это сделать.\nты теперь всего лишь мальчик на побегушках у куроивы.
+ E: I'm laying low, that's all.
+ O: я залегаю на дно, вот и \n все.
+ N: я просто не высовываюсь,\nвот и все.
+ W: «I'm laying low» → не «я залегаю на дно»
+ +1 While you're off Kuroiwa's leash,\nmaybe you can answer something. | пока ты не на поводке у куроивы,\nможет, ответишь на один вопрос.
+4 r1092#6 [калька; калька]
+ -1 I'm laying low, that's all. | я просто не высовываюсь,\nвот и все.
+ E: While you're off Kuroiwa's leash,\nmaybe you can answer something.
+ O: пока ты не на поводке у куроивы,\nможет быть, ты сможешь на что-то ответить.
+ N: пока ты не на поводке у куроивы,\nможет, ответишь на один вопрос.
+ W: «maybe you can answer something» → не «может быть, ты сможешь на что-то ответить»
+ +1 Why do they think I killed Shintani?\nThey have to have a reason, don't they? | почему они думают, что я убил синтани?\nдолжна же у них быть причина?
+5 r1093#6 [калька; калька]
+ -1 While you're off Kuroiwa's leash,\nmaybe you can answer something. | пока ты не на поводке у куроивы,\nможет, ответишь на один вопрос.
+ E: Why do they think I killed Shintani?\nThey have to have a reason, don't they?
+ O: почему они думают, что я убил синтани?\nу них должна быть причина, не так ли?
+ N: почему они думают, что я убил синтани?\nдолжна же у них быть причина?
+ W: «don't they?» → не «не так ли?»
+ +1 You've gotta know something, right? | ты должен что-то знать, верно?
+6 r1097#6 [калька; калька]
+ -1 Nope. Funny enough, I don't. | нет. как ни странно, я не\nзнаю.
+ E: Truth is, Kuroiwa won't share a shred of info with anyone\nbut his closest partners. Not sure why.
+ O: правда в том, что куроива не делится информацией ни с кем,\nкроме своих ближайших партнеров. не знаю почему.
+ N: дело в том, что куроива не делится информацией ни с кем,\nкроме своих ближайших партнеров. не знаю почему.
+ W: «truth is» → не «правда в том, что»
+ +1 Figures. | так и думал.
+7 r1098#6 [смысл; смысл]
+ -1 Truth is, Kuroiwa won't share a shred of info with anyone\nbut his closest partners. Not sure why. | дело в том, что куроива не делится информацией ни с кем,\nкроме своих ближайших партнеров. не знаю почему.
+ E: Figures.
+ O: вот как.
+ N: так и думал.
+ W: «figures» — «так и знал», а не «вот как»
+ +1 Now get over to the prosecutor's office.\nSorry, but we can't pay your cab fare. | а теперь давай в прокуратуру.\nизвини, но за такси мы тебе не заплатим.
+8 r1099#6 [единообразие; единообразие]
+ -1 Figures. | так и думал.
+ E: Now get over to the prosecutor's office.\nSorry, but we can't pay your cab fare.
+ O: отправляйтесь в прокуратуру.\nизвините, но мы не можем оплатить вам такси.
+ N: а теперь давай в прокуратуру.\nизвини, но за такси мы тебе не заплатим.
+ W: аябе говорит с ягами на «ты», как в варианте #4
+ +1 Wasn't expecting you to... | я и не рассчитывал...
+9 r1100#6 [единообразие; единообразие]
+ -1 Now get over to the prosecutor's office.\nSorry, but we can't pay your cab fare. | а теперь давай в прокуратуру.\nизвини, но за такси мы тебе не заплатим.
+ E: Wasn't expecting you to...
+ O: не ожидал, что вы...
+ N: я и не рассчитывал...
+ W: то же; «не ожидал, что вы...» — оборвано
+ +1 I've been waiting for you, Yagami-san. | я ждал вас, ягами-сан.
+10 r1104#4 [калька; калька]
+ -1 Izumida was hoping you'd lower your guard\nif I was the first person you saw here. | изумида надеялся, что вы потеряете бдительность,\nесли первым, кого вы здесь увидите, буду я.
+ E: The man never changes.\nHe loves his mind games.
+ O: этот человек никогда не меняется.\nон любит свои игры разума.
+ N: этот человек никогда не меняется.\nобожает психологические игры.
+ W: «mind games» → не «игры разума»
+ +1 This way. | сюда.
+11 r1104#6 [калька; калька]
+ -1 Seeing me might make you lower your guard.\nOr so Izumida hoped. | изумида надеялся, что при виде меня\nвы потеряете бдительность.
+ E: That guy and his mind games.\nHe never changes.
+ O: этот парень и его игры разума.\nон никогда не меняется.
+ N: он и его психологические игры.\nничуть не меняется.
+ W: то же, вариант #6
+ +1 This way. | сюда.
+12 r1107#4 [единообразие; единообразие]
+ -1 Y'know, I've never been allowed up\nhere before. | знаете, меня никогда раньше не пускали\nсюда.
+ E: Yagami-kun.\nHow did they convince you to come?
+ O: ягами-кун.\nкак они убедили вас прийти?
+ N: ягами-кун.\nкак тебя уговорили прийти?
+ W: мафую обращается к ягами на «ты»
+ +1 I heard your pal, Izumida, wants to chat. | я слышал, твой приятель изумида хочет\nпоболтать.
+13 r1107#6 [единообразие; единообразие]
+ -1 Y'know, I've never been allowed up\nhere before. | знаете, меня никогда раньше не пускали\nсюда.
+ E: Yagami-kun, how did they\nconvince you to come?
+ O: ягами-кун, как они\nубедили вас прийти?
+ N: ягами-кун, как тебя\nуговорили прийти?
+ W: то же
+ +1 Oh, your pal Izumida\njust wants to chat, apparently. | о, твой приятель изумида\nпросто хочет поболтать, вроде как.
+14 r1108#4 [единообразие; единообразие]
+ -1 Yagami-kun.\nHow did they convince you to come? | ягами-кун.\nкак тебя уговорили прийти?
+ E: I heard your pal, Izumida, wants to chat.
+ O: я слышал, ваш приятель, изумида, хочет \n поболтать.
+ N: я слышал, твой приятель изумида хочет\nпоболтать.
+ W: то же
+ +1 And depending on what I say,\nhe may or may not try to arrest me. | и в зависимости от того, что я скажу,\nон может попытаться меня арестовать, а может и нет.
+15 r1108#6 [единообразие; единообразие]
+ -1 Yagami-kun, how did they\nconvince you to come? | ягами-кун, как тебя\nуговорили прийти?
+ E: Oh, your pal Izumida\njust wants to chat, apparently.
+ O: о, ваш приятель изумида\nпросто хочет поболтать, вроде как.
+ N: о, твой приятель изумида\nпросто хочет поболтать, вроде как.
+ W: то же
+ +1 And depending on what I say,\nhe may or may not arrest me. | и в зависимости от того, что я скажу,\nон может попытаться меня арестовать, а может и нет.
+16 r1110#4 [грамматика; ты/вы, род, склонение]
+ -1 And depending on what I say,\nhe may or may not try to arrest me. | и в зависимости от того, что я скажу,\nон может попытаться меня арестовать, а может и нет.
+ E: Hm... I'm not sure it'll\nbe quite like that.
+ O: хм... не уверен, что все будет\nименно так.
+ N: хм... не уверена, что все будет\nименно так.
+ W: говорит мафую — женский род
+ +1 Huh? Then what's it gonna be!? | а? тогда что будет!?
+17 r1112#4 [единообразие; единообразие]
+ -1 Huh? Then what's it gonna be!? | а? тогда что будет!?
+ E: Well... you're about to get\nthrown to the wolves.
+ O: ну... вас сейчас бросят\nволкам.
+ N: ну... тебя сейчас бросят\nна растерзание волкам.
+ W: мафую на «ты»; «бросят волкам» — калька
+ +1 Hey, Mafuyu! | эй, мафую!
+18 r1112#6 [единообразие; единообразие]
+ -1 No? Then what's it gonna be? | нет? тогда что будет?
+ E: Well... you're about to get\nthrown to the wolves.
+ O: ну... вас сейчас бросят\nволкам.
+ N: ну... тебя сейчас бросят\nна растерзание волкам.
+ W: мафую на «ты»; «бросят волкам» — калька
+ +1 Hey, come on... | эй, ну же...
+19 r1120#4 [калька; калька]
+ -1 So these are the wolves. | так вот они, волки.
+ E: A room full of prosecutors, huh?
+ O: комната, полная прокуроров, да?
+ N: целая комната прокуроров, да?
+ W: «a room full of prosecutors» → не «комната, полная прокуроров»
+ +1 Yagami-sensei. | ягами-сенсей.
+20 r1124#6 [калька; калька]
+ -1 However, this is not a courtroom. | однако это не зал суда.
+ E: And we're not strangers. Or wolves.\nWe're just here for a little chat.
+ O: и мы не чужие. и не волки.\nмы просто здесь, чтобы немного поболтать.
+ N: и мы не чужие. и не волки.\nмы просто хотим немного поговорить.
+ W: «we're just here for a little chat» → не «мы просто здесь, чтобы немного поболтать»
+ +1 Some "little chat." | ничего себе "немного поговорить".
+21 r1129#6 [калька; калька]
+ -1 And we're not strangers. Or wolves.\nWe're just here for a little chat. | и мы не чужие. и не волки.\nмы просто хотим немного поговорить.
+ E: Some "little chat."
+ O: "немного поболтать".
+ N: ничего себе "немного поговорить".
+ W: «some "little chat"» — ирония потеряна; согласовано с #96
+ +1 Just so you know,\nI'm not giving you anything good today. | просто чтобы вы знали,\nя ничего хорошего вам сегодня не скажу.
+22 r1133#4 [калька; калька]
+ -1 You want me to say I killed Shintani, right?\nSorry. Not happening. | вы хотите, чтобы я сказал, что я убил синтани, да?\nизвините. этого не будет.
+ E: The burden of proof's on you, anyway.
+ O: в любом случае, бремя доказательства лежит \n на вас.
+ N: к тому же бремя доказывания лежит\nна вас.
+ W: «anyway» → не «в любом случае»; термин — «бремя доказывания»
+ +1 So why don't we start there?\nWhy do you think I did it? | так давайте с этого и начнём.\nпочему вы думаете, что это сделал я?
+23 r1133#6 [калька; калька]
+ -1 You want me to tell you I killed Shintani,\nbut that's not happening. | вы хотите, чтобы я сказал, что убил синтани,\nно этого не будет.
+ E: The burden of proof's on you, anyway.
+ O: в любом случае, бремя доказательства лежит \n на вас.
+ N: к тому же бремя доказывания лежит\nна вас.
+ W: «anyway» → не «в любом случае»; термин — «бремя доказывания»
+ +1 So why do you think I killed Shintani?\nWhy don't we start with some logic? | так почему вы думаете, что я убил синтани?\nдавайте начнём с логики.
+24 r1134#4 [калька; калька]
+ -1 The burden of proof's on you, anyway. | к тому же бремя доказывания лежит\nна вас.
+ E: So why don't we start there?\nWhy do you think I did it?
+ O: так почему бы нам не начать с этого?\nпочему вы думаете, что это сделал я?
+ N: так давайте с этого и начнём.\nпочему вы думаете, что это сделал я?
+ W: «why don't we start there?» → не «почему бы нам не начать с этого?»
+ +1 ...Yagami-sensei. Where were you on the night\nof Shintani-sensei's murder? | ...ягами-сенсей. где вы были в ночь\nубийства синтани-сенсея?
+25 r1134#6 [калька; калька]
+ -1 The burden of proof's on you, anyway. | к тому же бремя доказывания лежит\nна вас.
+ E: So why do you think I killed Shintani?\nWhy don't we start with some logic?
+ O: так почему вы думаете, что я убил синтани?\nпочему бы нам не начать с логики?
+ N: так почему вы думаете, что я убил синтани?\nдавайте начнём с логики.
+ W: то же, вариант #6
+ +1 Where were you on the night of Shintani-sensei's murder?\nWhat were you doing, Yagami-sensei? | где вы были в ночь убийства синтани-сенсея?\nчто вы делали, ягами-сенсей?

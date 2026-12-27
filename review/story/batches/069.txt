@@ -1,0 +1,379 @@
+## speech_list_judge_main_c06
+1 r473#6
+ E: Look.\nThe van from before.
+ R: смотри.\nфургон, который мы видели раньше.
+2 r474
+ E: Right.
+ R: точно.
+3 r475#4
+ E: Does that mean this is another Kyorei hideout?
+ R: значит, это еще одно убежище кёрей?
+4 r475#6
+ E: Think this is another Kyorei hideout?
+ R: думаешь, это еще одно убежище кёрей?
+5 r476#4
+ E: Wouldn't be surprised. Who knows how many\nof the bastards are gonna be in there.
+ R: не удивлюсь. кто знает, сколько\nэтих ублюдков там окажется.
+6 r476#6
+ E: Yeah, safe bet. Who knows how many\nare gonna be in there.
+ R: да, можно поспорить. кто знает, сколько их\nтам окажется.
+7 r477#4
+ E: But are you ready to find out?
+ R: но ты готов это выяснить?
+8 r477#6
+ E: You ready to find out?
+ R: ты готов это выяснить?
+9 r478#4
+ E: Yeah, let's roll.
+ R: да, погнали.
+10 r478#6
+ E: Yeah. Let's do it.
+ R: да. давай сделаем это.
+11 r479#4
+ E: Actually... give me a few more minutes.
+ R: на самом деле... дайте мне еще \n пару минут.
+12 r479#6
+ E: No... Give me a minute.
+ R: нет... дайте мне минутку.
+13 r480#4
+ E: Better make it quick.
+ R: давай побыстрее.
+14 r480#6
+ E: We'll wait.
+ R: мы подождем.
+15 r481#4
+ E: You ready to move, Tak?
+ R: ты готов двигаться, так?
+16 r481#6
+ E: Tak. You ready to move?
+ R: так. ты готов двигаться?
+17 r482#4
+ E: Huh? Hey, do you guys even have a plan!?
+ R: а? эй, у вас вообще есть \n план!?
+18 r482#6
+ E: Uh, hey... you guys have a plan?
+ R: э, эй... у вас есть план?
+19 r483
+ E: Don't need one.
+ R: не нужен.
+20 r484
+ E4: What!? But there could be\na freaking army in there!
+ E6: Huh!? But there could be\na freaking army in there!
+ R: что!? но там может быть\nцелая армия!
+21 r485
+ E: Doesn't matter how many there are.
+ R: неважно, сколько их там.
+22 r486#4
+ E: Yeah, I don't really care.\nBesides, I'm not in the mood for strategizing.
+ R: да, мне все равно.\nкроме того, я не в настроении для стратегий.
+23 r486#6
+ E: Agreed.\nI'm not in the mood for strategizing.
+ R: согласен.\nя не в настроении для стратегий.
+24 r487
+ E: Why not!?
+ R: почему!?
+25 r488#4
+ E: C'mon man. You think he's gonna let 'em\nslide after they hit his girl?
+ R: да ладно тебе. думаешь, он их так просто\nотпустит после того, как они тронули его девушку?
+26 r488#6
+ E: Can't you tell?\nThey were dumb enough to hurt Mafuyu-chan.
+ R: ты разве не понимаешь?\nони были достаточно глупы, чтобы причинить боль мафую-тян.
+27 r489#4
+ E: You guys are freakin' nuts...
+ R: вы, ребята, совсем чокнутые...
+28 r489#6
+ E: Ugh... Dude...
+ R: уф... чувак...
+29 r491#4
+ E: Alright, it's all you Tak.\nYou get to take point on this one.
+ R: ладно, все на тебя, так.\nты идешь первым.
+30 r491#6
+ E: All right, go ahead, Tak.\nI'll let you take the first swing.
+ R: ладно, давай, так.\nя позволю тебе сделать первый шаг.
+31 r492#4
+ E: Club's rented out, asshole.\nCan't you fuckin' read?
+ R: клуб арендован, мудак.\nчитать не умеешь?
+32 r492#6
+ E: Hey, store's rented out, asshole.\nOr did you miss the sign?
+ R: эй, заведение арендовано, мудак.\nили ты табличку не заметил?
+33 r493#4
+ E: Wait, aren't you...\nIt's Yagami!
+ R: подождите, вы разве не...\nэто ягами!
+34 r493#6
+ E: Mm? Wait, you're... Yagami!
+ R: мм? подождите, вы... ягами!
+35 r494#4
+ E: Stop where you are!
+ R: стой, где стоишь!
+36 r494#6
+ E: Not another step!
+ R: ни шагу дальше!
+37 r495#4
+ E: So. This is where you were gonna\ndrag Mafuyu-chan, huh?
+ R: итак. это сюда вы собирались\nпритащить мафую-тян?
+38 r495#6
+ E: Hey, guys. So this is where\nyou were gonna bring Mafuyu?
+ R: эй, ребята. так это сюда\nвы собирались привести мафую?
+39 r496#4
+ E: Hm?
+ R: хм?
+40 r496#6
+ E: Huh?
+ R: а?
+41 r497#4
+ E: Who gave the order!? Was it Murase?\nOr maybe it was Shioya.
+ R: кто отдал приказ!? это был мурасэ?\nили, может быть, шиоя.
+42 r497#6
+ E: Who gave the order?\nWas it Murase? Or maybe Shioya?
+ R: кто отдал приказ?\nэто был мурасэ? или, может быть, шиоя.
+43 r498#4
+ E: What's it matter?
+ R: какая разница?
+44 r498#6
+ E: What's it to you?
+ R: какое тебе дело?
+45 r499#4
+ E: We wanna talk to the big boys.
+ R: мы хотим поговорить с боссами.
+46 r499#6
+ E: We want the boss,\nnot the trash.
+ R: мы хотим босса,\nа не мелкую сошку.
+47 r500#4
+ E: Yeah, what he said.
+ R: да, то, что он сказал.
+48 r500#6
+ E: What he said.
+ R: то, что он сказал.
+49 r501#4
+ E: Shut it! But fine. If you wanna fight...\nBring it on, asshole!
+ R: заткнись! но ладно. если хотите драться...\nдавайте, мудаки!
+50 r501#6
+ E: Shut the fuck up! Fine, then.\nIf you wanna fight, bring it on!
+ R: заткнись! ладно.\nесли хотите драться, давайте!
+51 r502#4
+ E: What the...?
+ R: что за...?
+52 r502#6
+ E: Huh?
+ R: а?
+53 r503#4
+ E: Hey, you're outta step, dumbass!
+ R: эй, ты не в ногу, тупица!
+54 r503#6
+ E: You! You're out of step, dumbass!
+ R: ты! ты не в ногу, тупица!
+55 r504#4
+ E: You're never gonna get any laughs with moves\nlike that! Gimme some fire, chuckleheads!
+ R: с такими движениями вы никогда\nне рассмешите публику! давайте огня, болваны!
+56 r504#6 [кальк]
+ E: How're you gonna get laughs with moves like that!?\nGive this your fucking all!
+ R: как вы собираетесь рассмешить людей с такими движениями!?\nвыкладывайтесь на полную!
+57 r505
+ E: Now...\nUn! Deux! Trois! Un! Deux! Trois!
+ R: а теперь...\nраз! два! три! раз! два! три!
+58 r506
+ E: What the shit is this?
+ R: что за хрень?
+59 r507
+ E: Whatever it is,\nit's killing the mood...
+ R: что бы это ни было,\nэто портит все настроение...
+60 r508
+ E: Aniki! It's Yagami!
+ R: аники! это ягами!
+61 r509
+ E: Huh!?
+ R: а!?
+62 r510#4
+ E: Heh, we've got him right where we want him.\nBoys! Don't let him leave here alive!
+ R: хех, он попался прямо в наши руки.\nребята! не дайте ему уйти отсюда живым!
+63 r510#6
+ E: Heh, like a fuckin' moth to the fire.\nGet him, boys! He won't leave alive!
+ R: хех, как мотылёк на огонь.\nвзять его, ребята! он отсюда живым не уйдет!
+64 r511
+ E: Yes sir!
+ R: так точно!
+65 r512#4
+ E: Another gun!?\nYou know those are illegal, right!?
+ R: еще один пистолет!?\nвы знаете, что это незаконно!?
+66 r512#6
+ E: Oh, come on...\nYou know we've got gun laws, right!?
+ R: да ладно...\nвы знаете, что у нас есть законы об оружии!?
+67 r513
+ E: Who are you!?
+ R: кто ты!?
+68 r514#4
+ E: It's Yagami! Get him!
+ R: это ягами! хватайте его!
+69 r514#6
+ E: Hey, that's Yagami!\nFuckin' take him out!
+ R: эй, это ягами!\nуберите его!
+70 r515
+ E: Tak!
+ R: так!
+71 r516#4
+ E: Kaito-san. Sugiura.\nYou made it.
+ R: кайто-сан. сугиура.\nвы добрались.
+72 r516#6
+ E: Kaito-san. Sugiura, too!\nYou're safe.
+ R: кайто-сан. сугиура тоже!\nвы в безопасности.
+73 r517#4
+ E: Told ya!
+ R: говорил же!
+74 r517#6
+ E: 'Course we are!
+ R: конечно, мы в безопасности!
+75 r518#4
+ E: Trust us next time, man.
+ R: доверяй нам в следующий раз, чувак.
+76 r518#6
+ E: Didn't I tell you it'd be fine?
+ R: разве я не говорил, что все \n будет хорошо?
+77 r519#4
+ E: Right. Let's get going!
+ R: верно. пошли!
+78 r519#6
+ E: Heh... Then let's go!
+ R: хех... тогда пошли!
+## speech_list_judge_main_c07
+79 r0#4
+ E: That old man is the person responsible for\nall 10,000 employees in the Kajihira Group.
+ R: этот старик отвечает за\nвсех 10 000 сотрудников kajihira group.
+80 r0#6
+ E: That old man is... the head of all 10,000 employees\nof the Kajihira Group.
+ R: этот старик... глава всех 10 000 сотрудников\nkajihira group.
+81 r1#4
+ E: Shigeru Kajihira.
+ R: шигеру каджихира.
+82 r1#6
+ E: Chairman Shigeru Kajihira.
+ R: председатель шигеру каджихира.
+83 r2#4
+ E: So he's the guy...
+ R: так это он...
+84 r2#6
+ E: For real?
+ R: серьезно?
+85 r4
+ E: You're familiar with Hattori-san here, yes?
+ R: вы знакомы с хаттори-саном, не так \n ли?
+86 r5#4
+ E: He's told me a great deal about you, Yagami-san.
+ R: он много рассказывал мне о вас, \n ягами-сан.
+87 r5#6
+ E: He's shared a great deal, Yagami-san.\nI've learned quite a lot about you.
+ R: он много чего рассказал, ягами-сан.\nя многое о вас узнал.
+88 r6
+ E4: Me?
+ E6: About me?
+ R: обо мне?
+89 r7#4
+ E: He even clued me in on the perfect\nway to get inside your head.
+ R: он даже подсказал мне идеальный\nспособ добраться до вас.
+90 r7#6
+ E: And when I needed to know your weakness...\nHattori-san had just the thing.
+ R: и когда мне нужно было узнать вашу слабость...\nхаттори-сан подсказал мне кое-что.
+91 r8#4
+ E: You better not be talking\nabout Mafuyu-chan.
+ R: лучше бы тебе не говорить\nо мафую-тян.
+92 r8#6
+ E: Hey. You saying this\n"weakness" of his... is Mafuyu-chan?
+ R: эй. ты хочешь сказать, что эта\n"слабость"... это мафую-тян?
+93 r9#4
+ E: As I understand it, you two are practically family.\nThe young lady is quite fond of you, you know.
+ R: насколько я понимаю, вы двое практически семья.\nэта девушка очень к вам привязана, знаете ли.
+94 r9#6
+ E: She sees Yagami-san as\nfondly as family, wouldn't you say?
+ R: она относится к ягами-сану\nкак к члену семьи, не так ли?
+95 r10#4
+ E: I take it you're the one who gave Shioya\nthe order to kidnap her then?
+ R: я полагаю, это вы отдали шиое\nприказ похитить ее?
+96 r10#6
+ E: So Shioya only went after Mafuyu...\nbecause you ordered him to?
+ R: значит, шиоя пошел за мафую...\nтолько потому, что ты ему приказал?
+97 r11
+ E: I wanted to see what\nyou were capable of.
+ R: я хотел увидеть, на что\nвы способны.
+98 r12#4
+ E: Huh?
+ R: а?
+99 r12#6
+ E: What?
+ R: что?
+100 r13#4
+ E: Now that I know, the Kyorei Clan will\nleave you alone. I can guarantee that.
+ R: теперь, когда я знаю, клан кёрей\nоставит вас в покое. я могу это гарантировать.
+101 r13#6
+ E: Now that I know, the Kyorei will\nleave you alone. I can guarantee that.
+ R: теперь, когда я знаю, кёрей\nоставит вас в покое. я могу это гарантировать.
+102 r14#4
+ E: And lemme guess,\nthere's a condition?
+ R: и дай угадаю,\nесть условие?
+103 r14#6
+ E: But lemme guess...\nthere's a condition?
+ R: но дай угадаю...\nесть условие?
+104 r15#4
+ E: There's something I'd like you to do.\nA job only a detective can handle.
+ R: есть кое-что, что я хотел бы, чтобы вы сделали.\nработа, с которой справится только детектив.
+105 r15#6
+ E: There's something I'd like you to do.\nA job for a Kamurocho detective.
+ R: есть кое-что, что я хотел бы, чтобы вы сделали.\nработа для детектива из камурочо.
+106 r16
+ E: Here we go.
+ R: началось.
+107 r17
+ E: A year ago, I set in motion a plan to redevelop\na massive plot of land owned by the Ministry of Health.
+ R: год назад я запустил план по реконструкции\nогромного участка земли, принадлежащего министерству здравоохранения.
+108 r18#4
+ E: Yeah, I know.\nHattori-san's article told me as much.
+ R: да, я знаю.\nстатья хаттори-сана рассказала мне об этом.
+109 r18#6
+ E: Yeah. Hattori-san's article\ntold me as much.
+ R: да. статья хаттори-сана\nрассказала мне об этом.
+110 r19
+ E: Sharp.
+ R: сообразительный.
+111 r20#4
+ E: Our plan was to take over\nthe entire Medical Institute.
+ R: наш план состоял в том, чтобы захватить\nвесь медицинский институт.
+112 r20#6
+ E: Our plan was to take over\nthe entire grounds of the Medical Institute.
+ R: наш план состоял в том, чтобы захватить\nвсю территорию медицинского института.
+113 r21#4
+ E: That's enough land there\nfor three or four Kamurochos.
+ R: там достаточно земли\nдля трех или четырех камурочо.
+114 r21#6
+ E: That's enough land for\nthree or four Kamurochos.
+ R: там достаточно земли для\nтрех или четырех камурочо.
+115 r22#4
+ E: So, I struck a deal with Minister Kazami, and bought up\nthe surrounding properties for next to nothing.
+ R: итак, я заключил сделку с министром казами и скупил\nокрестные участки практически за бесценок.
+116 r22#6
+ E: So I struck a deal with Minister Kazami,\nand bought up the surrounding properties at a discount.
+ R: итак, я заключил сделку с министром казами\nи скупил окрестные участки с большой скидкой.
+117 r23#4
+ E: All that remained was closing down the ADDC\nand the other arms of the Institute.
+ R: оставалось только закрыть addc\nи другие отделения института.
+118 r23#6
+ E: All that remained was closing down the ADDC\nand the other arms of the Institute.
+ R: всё, что оставалось — это закрыть addc\nи другие подразделения института.
+119 r24
+ E: But I don't have enough time on this planet\nto wait for that to just happen naturally.
+ R: но у меня нет столько времени на этой планете,\nчтобы ждать, пока это произойдет естественным путем.
+120 r25#4
+ E: So I turned to a man named Hashiki.
+ R: поэтому я обратился к человеку по \n имени хашики.
+121 r25#6
+ E: So I turned to a man\nnamed Hashiki.
+ R: поэтому я обратился к человеку\nпо имени хашики.
+122 r27#4
+ E: Here's a shot of the man.
+ R: вот фотография этого человека.
+123 r27#6
+ E: Check the photo I just sent you.\nThat's a shot of him.
+ R: взгляните на фото, которое я вам только что отправил.\nэто он.
+124 r28
+ E: <color=ｍonologue>(I've never seen this guy before...)</color>
+ R: <color=ｍonologue>(никогда раньше не видел этого парня...)</color>
+125 r29#4
+ E: At the time, Hashiki was the\nvice director of the ADDC.
+ R: в то время хашики был\nзаместителем директора addc.

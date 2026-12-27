@@ -1,0 +1,169 @@
+## speech_list_judge_main_c08
+1 r63#4 [калька; калька]
+ -1 Maybe if we look at the bullet\nfrom Shintani's body... | может, если мы посмотрим на пулю\nиз тела синтани...
+ E: Not gonna happen.\nNothing spectacular about a single bullet.
+ O: не получится.\nнет ничего особенного в одной пуле.
+ N: не получится.\nодна пуля сама по себе ничего не покажет.
+ W: «nothing spectacular about a single bullet» → не «нет ничего особенного в одной пуле»
+ +1 <color=ｍonologue>(So we can't prove the murderer\nstole the gun...)</color> | <color=ｍonologue>(значит, мы не можем доказать, что убийца\nукрал пистолет...)</color>
+2 r72#4 [калька; калька]
+ -1 They went after you specifically 'cause\nthey knew you wouldn't make a big deal out of it. | они напали именно на тебя, потому что\nзнали, что ты не станешь поднимать шум.
+ E: So it was all planned...
+ O: так что всё было спланировано...
+ N: значит, всё было спланировано...
+ W: «so» → «значит», не «так что»
+ +1 Planned or not, the bullet that killed Shintani\nended up with your gun's rifling marks on it. | спланировано или нет, но на пуле, которая убила синтани,\nостались следы от нарезов твоего пистолета.
+3 r72#6 [калька; калька]
+ -1 They went after you specifically 'cause\nthey knew you wouldn't make a big deal out of it. | они напали именно на тебя, потому что\nзнали, что ты не станешь поднимать шум.
+ E: So it was all planned...
+ O: так что всё было спланировано...
+ N: значит, всё было спланировано...
+ W: «so» → «значит», не «так что»
+ +1 So, we know the bullet that killed Shintani\nended up with your gun's rifling marks on it. | итак, мы знаем, что на пуле, которая убила синтани,\nостались следы от нарезов твоего пистолета.
+4 r74#4 [смысл; смысл]
+ -1 Planned or not, the bullet that killed Shintani\nended up with your gun's rifling marks on it. | спланировано или нет, но на пуле, которая убила синтани,\nостались следы от нарезов твоего пистолета.
+ E: There's no denying that.
+ O: этого не отнять.
+ N: это неоспоримо.
+ W: «there's no denying that» — «этого не отнять» говорят о достоинствах
+ +1 Yup. I only found out when\nthey hauled me in, though. | ага. только узнал я об этом,\nкогда меня забрали в участок.
+5 r74#6 [смысл; смысл]
+ -1 So, we know the bullet that killed Shintani\nended up with your gun's rifling marks on it. | итак, мы знаем, что на пуле, которая убила синтани,\nостались следы от нарезов твоего пистолета.
+ E: There's no denying that.
+ O: этого не отнять.
+ N: это неоспоримо.
+ W: «there's no denying that» — «этого не отнять» говорят о достоинствах
+ +1 I only found out when\nthey hauled me in. | я узнал об этом, только когда\nменя забрали в участок.
+6 r75#4 [смысл; смысл]
+ -1 There's no denying that. | это неоспоримо.
+ E: Yup. I only found out when\nthey hauled me in, though.
+ O: ага. я узнал об этом только тогда,\nкогда меня привели.
+ N: ага. только узнал я об этом,\nкогда меня забрали в участок.
+ W: «hauled me in» — забрали в участок, а не «привели»
+ +1 ...No surprise they'd suspect me.\nThere's no reason not to at this point. | ...неудивительно, что меня подозревают.\nсейчас у них нет причин этого не делать.
+7 r75#6 [смысл; смысл]
+ -1 There's no denying that. | это неоспоримо.
+ E: I only found out when\nthey hauled me in.
+ O: я узнал об этом только тогда,\nкогда меня привели.
+ N: я узнал об этом, только когда\nменя забрали в участок.
+ W: то же
+ +1 No surprise they'd suspect me.\nThere's no reason <font_kind=yakuza_italic>not</font_kind> to at this point. | неудивительно, что меня подозревают.\nсейчас у них нет причин этого не делать.
+8 r76#4 [калька; калька]
+ -1 Yup. I only found out when\nthey hauled me in, though. | ага. только узнал я об этом,\nкогда меня забрали в участок.
+ E: ...No surprise they'd suspect me.\nThere's no reason not to at this point.
+ O: ...неудивительно, что они меня подозревают.\nна данный момент нет причин не делать этого.
+ N: ...неудивительно, что меня подозревают.\nсейчас у них нет причин этого не делать.
+ W: «there's no reason not to at this point» → не «на данный момент нет причин не делать этого»
+ +1 But none of my coworkers\nsaid a damn word. | но никто из моих коллег\nни слова не сказал.
+9 r76#6 [калька; калька]
+ -1 I only found out when\nthey hauled me in. | я узнал об этом, только когда\nменя забрали в участок.
+ E: No surprise they'd suspect me.\nThere's no reason <font_kind=yakuza_italic>not</font_kind> to at this point.
+ O: неудивительно, что они меня подозревают.\nна данный момент нет причин не делать этого.
+ N: неудивительно, что меня подозревают.\nсейчас у них нет причин этого не делать.
+ W: то же
+ +1 Thing is, none of my coworkers\nsaid a damn word. | дело в том, что никто из моих коллег\nни слова не сказал.
+10 r78#4 [калька; калька]
+ -1 But none of my coworkers\nsaid a damn word. | но никто из моих коллег\nни слова не сказал.
+ E: Hey, y'know how Kuroiwa's been\ndragging me all over town with him?
+ O: эй, знаешь, как куроива\nтаскает меня с собой по всему городу?
+ N: эй, помнишь, куроива таскал\nменя с собой по всему городу?
+ W: «y'know how» → «помнишь», не «знаешь, как»
+ +1 He prob'ly just wanted to make sure I didn't\nskip town. Only just realized that now. | наверное, он просто хотел убедиться, что я не\nсбегу из города. только сейчас это понял.
+11 r78#6 [калька; калька]
+ -1 Thing is, none of my coworkers\nsaid a damn word. | дело в том, что никто из моих коллег\nни слова не сказал.
+ E: Y'know how Kuroiwa's been\ndragging me all over town with him?
+ O: знаешь, как куроива\nтаскает меня с собой по всему городу?
+ N: помнишь, куроива таскал\nменя с собой по всему городу?
+ W: то же
+ +1 Prob'ly wanted to make sure I didn't skip town.\nWell, in hindsight, anyway. | наверное, хотел убедиться, что я не сбегу из города.\nтеперь-то я это понимаю.
+12 r79#6 [калька; калька]
+ -1 Y'know how Kuroiwa's been\ndragging me all over town with him? | помнишь, куроива таскал\nменя с собой по всему городу?
+ E: Prob'ly wanted to make sure I didn't skip town.\nWell, in hindsight, anyway.
+ O: наверное, хотел убедиться, что я не сбегу из города.\nну, оглядываясь назад, во всяком случае.
+ N: наверное, хотел убедиться, что я не сбегу из города.\nтеперь-то я это понимаю.
+ W: «in hindsight, anyway» → не «ну, оглядываясь назад, во всяком случае»
+ +1 What did you say as your alibi?\nThat you were knocked out in the park? | что ты сказал в качестве алиби?\nчто ты был без сознания в парке?
+13 r87#6 [калька; калька]
+ -1 Nah... that was a dumb question. | да... это был глупый вопрос.
+ E: What're you s'posed to say?\n"Your head's on the chopping block"?
+ O: что ты должен сказать?\n"твоя голова на плахе"?
+ N: а что тут скажешь?\n"твоя голова на плахе"?
+ W: «what're you s'posed to say?» → не «что ты должен сказать?»
+ +1 Listen up, Hoshino-kun. | слушай, хошино-кун.
+14 r96#4 [калька; калька]
+ -1 That's the most obvious suspect. | это самый очевидный подозреваемый.
+ E: Let's start by talking to someone close\nto the case. I've got a guy in mind.
+ O: давай начнем с разговора с кем-то,\nблизким к делу. у меня есть один человек на примете.
+ N: для начала поговорим с кем-нибудь,\nкто близок к делу. у меня есть один человек на примете.
+ W: «let's start by talking» → не «давай начнем с разговора с кем-то»
+ +1 Which would be...\nOh. Captain Hamura. | и кто же это...\nа, капитан хамура.
+15 r97#4 [калька; калька]
+ -1 Let's start by talking to someone close\nto the case. I've got a guy in mind. | для начала поговорим с кем-нибудь,\nкто близок к делу. у меня есть один человек на примете.
+ E: Which would be...\nOh. Captain Hamura.
+ O: который был бы...\nо. капитан хамура.
+ N: и кто же это...\nа, капитан хамура.
+ W: «which would be...» → не «который был бы...»
+ +1 Mmhm. | мгм.
+16 r101#6 [смысл; смысл]
+ -1 Maybe not. | может быть, и нет.
+ E: But something hit me.\nMatsugane-san's been pretty quiet.
+ O: но меня кое-что осенило.\nмацугане-сан был довольно тихим.
+ N: но меня кое-что осенило.\nот мацугане-сана давно ничего не слышно.
+ W: «has been pretty quiet» — давно не давал о себе знать, а не «был довольно тихим»
+ +1 Maybe he'll have some clues. | может, у него есть какие-то зацепки.
+17 r114#4 [калька; калька]
+ -1 Still hiding.\nNot a clue where. | все еще прячется.\nпонятия не имею, где.
+ E: What about Matsugane-san?\nIs he back at the office?
+ O: а как насчет мацугане-сана?\nон вернулся в офис?
+ N: а мацугане-сан?\nон вернулся в офис?
+ W: «what about» → не «а как насчет»
+ +1 Use your head, Tak.\nNo way he's gonna stick around there. | включи мозги, так.\nон ни за что не останется там.
+18 r120#6 [калька; калька]
+ -1 Exactly. Wherever they are now,\nthey're safe. | именно. где бы они сейчас ни были,\nони в безопасности.
+ E: Still, no idea where that'd be.
+ O: тем не менее, понятия не имею, \n где это может быть.
+ N: но понятия не имею,\nгде это может быть.
+ W: «still» → не «тем не менее»
+ +1 Can't you at least get\nin touch with 'em? | ты можешь хотя бы связаться\nс ними?
+19 r126#6 [смысл; смысл]
+ -1 Yeah. Thanks. | да. спасибо.
+ E: About Ayabe... Hoshino-kun told me his story.\nSaid the Mole framed him.
+ O: насчет аябе... хошино-кун рассказал мне свою историю.\nсказал, что крот его подставил.
+ N: насчёт аябе... хошино-кун пересказал мне его историю.\nсказал, что крот его подставил.
+ W: «told me his story» — историю аябе, а не «свою»
+ +1 After all that, guess it's no surprise\nthe Mole's behind all of this. | после всего, что было, неудивительно,\nчто за этим стоит крот.
+20 r128#4 [калька; калька]
+ -1 Guess he's really behind all of this. | похоже, он действительно стоит за всем\nэтим.
+ E: Yup. Which brings us right\nback to Hamura.
+ O: ага. что возвращает нас\nобратно к хамуре.
+ N: ага. и это снова приводит нас\nк хамуре.
+ W: «which brings us right back» → не «что возвращает нас обратно» (плеоназм)
+ +1 We'll start from him and go\nfrom there. Plain and simple. | мы начнем с него и будем двигаться\nдальше. все просто.
+21 r128#6 [калька; калька]
+ -1 After all that, guess it's no surprise\nthe Mole's behind all of this. | после всего, что было, неудивительно,\nчто за этим стоит крот.
+ E: Yup. Which brings us right back to\nthe Mole's contact. Captain Hamura.
+ O: ага. что возвращает нас обратно\nк контакту крота. капитану хамуре.
+ N: ага. и это снова приводит нас\nк связному крота. капитану хамуре.
+ W: то же; «contact» здесь — связной, а не «контакт»
+ +1 We'll start there.\nPlain and simple. | мы начнем отсюда.\nвсе просто.
+22 r131#6 [калька; калька]
+ -1 Let's just hope the\ncaptain's on a short leash. | будем надеяться, что капитан\nна коротком поводке.
+ E: Well, guess we wait\nfor word from Higashi-san.
+ O: ну, полагаю, мы ждем\nвестей от хигаши-сана.
+ N: что ж, остаётся ждать\nвестей от хигаши-сана.
+ W: «guess we wait» → не «полагаю, мы ждем»
+ +1 Hello? | алло?
+23 r135#4 [смысл; смысл]
+ -1 Hey, any word from Matsugane-san?\nWhat'd he say? | привет, есть новости от мацугане-сана?\nчто он сказал?
+ E: Meet at a restaurant called Kamuro Kikunoya.\nLittle ways outta the city.
+ O: встретимся в ресторане под названием камуро кикуноя.\nнемного за городом.
+ N: встреча в ресторане под названием камуро кикуноя.\nнемного за городом.
+ W: хигаши не идёт на встречу — «встретимся» неверно
+ +1 Take a cab.\nThe boss is already there. | возьмите такси.\nбосс уже там.
+24 r135#6 [смысл; смысл]
+ -1 Hey. Any word from Matsugane-san?\nWhat's he say? | привет. есть новости от мацугане-сана?\nчто он сказал?
+ E: Meet at a restaurant called Kamuro Kikunoya.\nLittle ways off the main drag.
+ O: встретимся в ресторане под названием камуро кикуноя.\nнемного в стороне от главной улицы.
+ N: встреча в ресторане под названием камуро кикуноя.\nнемного в стороне от главной улицы.
+ W: то же
+ +1 Better grab a taxi.\nThe boss is already there. | лучше возьмите такси.\nбосс уже там.

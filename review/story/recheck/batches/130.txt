@@ -1,0 +1,177 @@
+## speech_list_judge_main_c10
+1 r334#4 [калька; калька]
+ -1 Most likely.\nEmbarrassing as that is to admit. | скорее всего.\nкак ни стыдно это признавать.
+ E: Well, guess we've gotta figure out\nhow to make you talk.
+ O: ну, думаю, нам придется выяснить,\nкак заставить тебя говорить.
+ N: ну, значит, придётся придумать,\nкак развязать тебе язык.
+ W: «выяснить, как заставить тебя говорить» — дословно
+ +1 Huh? | а?
+2 r334#6 [калька; калька]
+ -1 Most likely, yes. Though as the patriarch,\nit's embarrassing to admit. | скорее всего, да. хотя, как патриарху,\nмне стыдно это признавать.
+ E: ...Guess we've gotta figure out\nhow to make you talk.
+ O: ...думаю, нам придется выяснить,\nкак заставить тебя говорить.
+ N: ...значит, придётся придумать,\nкак развязать тебе язык.
+ W: то же
+ +1 Huh? | а?
+3 r342#4 [калька; калька]
+ -1 If they can't break you, I don't know what can.\nI doubt you'll last, though. | если уж они тебя не расколют, то никто не расколет.\nхотя вряд ли ты продержишься.
+ E: It'll be damn interesting\neither way.
+ O: в любом случае будет чертовски интересно.
+ N: так или иначе, будет чертовски интересно.
+ W: «either way» → не «в любом случае»
+ +1 Now c'mon. Let's go. | ну всё, пошли.
+4 r342#6 [калька; калька]
+ -1 If they can't break you, I don't know what can.\nI doubt you'll last, though. | если уж они тебя не расколют, то никто не расколет.\nхотя вряд ли ты продержишься.
+ E: It'll be damn interesting\neither way.
+ O: в любом случае будет чертовски интересно.
+ N: так или иначе, будет чертовски интересно.
+ W: «either way» → не «в любом случае»
+ +1 Now. Let's go! | всё! поехали!
+5 r343#4 [калька; калька]
+ -1 It'll be damn interesting\neither way. | так или иначе, будет чертовски интересно.
+ E: Now c'mon. Let's go.
+ O: а теперь пошли. поехали.
+ N: ну всё, пошли.
+ W: «а теперь пошли. поехали» — повтор
+ +1 Here he is, the man of the hour.\nGlad you could make it, Hamura. | вот он, виновник торжества.\nрад, что ты смог прийти, хамура.
+6 r343#6 [калька; калька]
+ -1 It'll be damn interesting\neither way. | так или иначе, будет чертовски интересно.
+ E: Now. Let's go!
+ O: а теперь! поехали!
+ N: всё! поехали!
+ W: «а теперь!» — оборванная фраза
+ +1 Glad you could make it, Hamura!\nYou're the man of the hour, y'know? | рад, что ты смог прийти, хамура!\nты же у нас виновник торжества, знаешь ли.
+7 r344#4 [калька; калька]
+ -1 Now c'mon. Let's go. | ну всё, пошли.
+ E: Here he is, the man of the hour.\nGlad you could make it, Hamura.
+ O: вот он, герой часа.\nрад, что ты смог прийти, хамура.
+ N: вот он, виновник торжества.\nрад, что ты смог прийти, хамура.
+ W: «man of the hour» → не «герой часа»
+ +1 And you must be Patriarch Matsugane?\nIt's a pleasure to meet you. | а вы, должно быть, патриарх мацугане?\nприятно познакомиться.
+8 r344#6 [калька; калька]
+ -1 Now. Let's go! | всё! поехали!
+ E: Glad you could make it, Hamura!\nYou're the man of the hour, y'know?
+ O: рад, что ты смог прийти, хамура!\nты же герой часа, знаешь ли?
+ N: рад, что ты смог прийти, хамура!\nты же у нас виновник торжества, знаешь ли.
+ W: то же
+ +1 And you must be Patriarch Matsugane?\nIt's a real pleasure. | а вы, должно быть, патриарх мацугане?\nочень приятно.
+9 r346#6 [калька; калька]
+ -1 And you must be Patriarch Matsugane?\nIt's a real pleasure. | а вы, должно быть, патриарх мацугане?\nочень приятно.
+ E: Though if you ask me, the Tojo Clan\noughta keep its dogs on tighter leashes.
+ O: хотя, если хотите знать мое мнение, клан тодзё\nдолжен держать своих собак на более коротких поводках.
+ N: хотя, по-моему, клану тодзё\nстоило бы держать своих псов на коротком поводке.
+ W: «должен держать... на более коротких поводках» — дословно
+ +1 Agreed.\nI make no excuses. | согласен.\nя не оправдываюсь.
+10 r347#4 [калька; калька]
+ -1 Though if you ask me, Tojo leadership should be\nbetter at keeping their dogs chained up. | хотя, по-моему, руководству тодзё стоило бы\nпокрепче держать своих псов на цепи.
+ E: Agreed. There is no excuse\nfor how I acted.
+ O: согласен. нет оправдания\nтому, как я себя вел.
+ N: согласен. моему поведению\nнет оправдания.
+ W: «нет оправдания тому, как я себя вел» — дословно
+ +1 Shioya-san. | шиоя-сан.
+11 r353#6 [калька; калька]
+ -1 Let me remind you, this is what\nChairman Kajihira wants. | напомню, это то, чего хочет\nпредседатель кадзихира.
+ E: You're not gonna go rogue, are you?
+ O: ты же не собираешься действовать по \n своему усмотрению, верно?
+ N: ты же не собираешься\nсвоевольничать, верно?
+ W: «go rogue» → не «действовать по своему усмотрению»
+ +1 Now that's just rude, Yagami. | это просто грубо, ягами.
+12 r357#4 [калька; калька]
+ -1 For what <font_kind=yakuza_italic>I</font_kind> did?\nYou're the one who kidnapped Mafuyu. | за то, что я сделал?\nэто ты похитил мафую.
+ E: If you ask me,\nyou got what was coming to you.
+ O: если хочешь знать мое мнение,\nты получил по заслугам.
+ N: по-моему,\nты получил по заслугам.
+ W: «if you ask me» → не «если хочешь знать мое мнение»
+ +1 Grr, fine! | грр, ладно!
+13 r357#6 [калька; калька]
+ -1 For what <font_kind=yakuza_italic>I</font_kind> did?\nYou're the one who tried to kidnap Mafuyu. | за то, что я сделал?\nэто ты пытался похитить мафую.
+ E: If you ask me,\nyou got what was coming to you.
+ O: если хочешь знать мое мнение,\nты получил по заслугам.
+ N: по-моему,\nты получил по заслугам.
+ W: «if you ask me» → не «если хочешь знать мое мнение»
+ +1 Grr, fine! | грр, ладно!
+## speech_list_judge_main_c11
+14 r3#4 [калька; калька]
+ -1 Hopefully it doesn't come to that. | надеюсь, до этого не дойдёт.
+ E: Now, I think it's about time we got some answers.
+ O: что ж, думаю, пора получить ответы \n на кое-какие вопросы.
+ N: что ж, думаю, пора тебе\nкое-что нам рассказать.
+ W: «получить ответы на кое-какие вопросы» — дословно
+ +1 And you're gonna give them to us. | и ты нам их дашь.
+15 r3#6 [калька; калька]
+ -1 Hopefully it doesn't come to that. | надеюсь, до этого не дойдёт.
+ E: I've been waiting a long time\nto hear some answers from you.
+ O: я очень долго ждал, чтобы услышать\nот тебя ответы на кое-какие вопросы.
+ N: я долго ждал, когда ты\nнам кое-что расскажешь.
+ W: «я очень долго ждал, чтобы услышать от тебя ответы» — дословно
+ +1 You're gonna tell me all you know. | и ты мне всё расскажешь.
+16 r13#6 [грамматика; ты/вы, род, склонение]
+ -1 The first time you used the Mole was... | впервые ты использовал крота...
+ E: For the Kyorei killings.
+ O: в убийствах кёрэй.
+ N: когда убивали людей кёрэй.
+ W: «в убийствах кёрэй.» — не продолжает фразу «впервые ты использовал крота...»
+ +1 Murdering members of the Kyorei Clan.\nHunting them down in Kamurocho. | чтобы убивать членов клана кёрэй.\nвыслеживать их в камуротё.
+17 r14#4 [калька; калька]
+ -1 The Kyorei Clan guys\nwho turned up dead. | когда убили тех парней из клана\nкёрэй.
+ E: Their eyes were gouged out\nand the bodies dumped in the alleyways.
+ O: их глаза были выколоты, а тела\nброшены в переулках.
+ N: им выкалывали глаза, а тела\nбросали в переулках.
+ W: «их глаза были выколоты» — страдательный оборот по-английски
+ +1 Yeah? Real solid detective work there. | да? ну ты и сыщик.
+18 r14#6 [грамматика; ты/вы, род, склонение]
+ -1 For the Kyorei killings. | когда убивали людей кёрэй.
+ E: Murdering members of the Kyorei Clan.\nHunting them down in Kamurocho.
+ O: убивая членов клана кёрэй.\nвыслеживая их в камуротё.
+ N: чтобы убивать членов клана кёрэй.\nвыслеживать их в камуротё.
+ W: деепричастия «убивая... выслеживая» не продолжают фразу «впервые ты использовал крота...»
+ +1 Sure. Let's go with that. | ну да. пусть будет так.
+19 r15#4 [калька; калька]
+ -1 Their eyes were gouged out\nand the bodies dumped in the alleyways. | им выкалывали глаза, а тела\nбросали в переулках.
+ E: Yeah? Real solid detective work there.
+ O: да? отличная детективная работа.
+ N: да? ну ты и сыщик.
+ W: сарказм «real solid detective work» → не «отличная детективная работа»
+ +1 Yo, Yagami. That doesn't feel right.\nI mean, look at that shit-eating grin. | эй, ягами. что-то тут не так.\nты только посмотри на его самодовольную ухмылку.
+20 r23#6 [калька; калька]
+ -1 Hey, hold up. You were investigatin' the Mole\nway before that happened. | эй, погоди. ты ведь расследовал\nдела крота задолго до этого.
+ E: I think you're veerin' off track.
+ O: кажется, ты сбился с пути.
+ N: кажется, тебя занесло.
+ W: «veerin' off track» → не «ты сбился с пути»
+ +1 I know what I'm doing! Don't break my flow here.\nIt's all part of the plan. | я знаю, что делаю! не сбивай меня.\nэто всё часть плана.
+21 r26#4 [калька; калька]
+ -1 Like hell it is. | чёрта с два.
+ E: Anyway, the first time\nyou used the Mole was...
+ O: в любом случае, впервые\nты использовал крота...
+ N: короче, впервые\nты использовал крота...
+ W: «anyway» → не «в любом случае»
+ +1 When you murdered Waku-san\nat the ADDC. | когда убил ваку-сана в\nцентре разработки лекарств.
+22 r26#6 [калька; калька]
+ -1 Like hell it is. | чёрта с два.
+ E: Anyway, the first time you\nused the Mole was...
+ O: в любом случае, впервые\nты использовал крота...
+ N: короче, впервые\nты использовал крота...
+ W: «anyway» → не «в любом случае»
+ +1 When you murdered Waku-san\nat the ADDC. | когда убил ваку-сана в\nцентре разработки лекарств.
+23 r38#4 [грамматика; ты/вы, род, склонение]
+ -1 Head in the game, Yagami. | соберись, ягами.
+ E: For Hashiki, the vice director of the ADDC.
+ O: для хасики, вице-директора центра разработки лекарств.
+ N: когда убили хасики, вице-директора\nцентра разработки лекарств.
+ W: «для хасики» — не продолжает фразу «впервые ты использовал крота...»; строка была слишком длинной
+ +1 He got beat to death six months ago,\nas you well know. | его забили до смерти полгода назад,\nкак тебе хорошо известно.
+24 r44#4 [калька; калька]
+ -1 Together they were gonna poke holes in this AD-9\nbusiness and bring the ADDC to its knees. | вместе они хотели найти слабые места в ад-9\nи поставить центр разработки лекарств на колени.
+ E: But Shono, the researcher in charge of the drug,\nhad a big secret he needed to keep hidden.
+ O: но у сёно, исследователя, отвечающего за препарат,\nбыл большой секрет, который он должен был сохранить.
+ N: но у сёно, исследователя, отвечающего за препарат,\nбыл большой секрет, который нужно было скрыть.
+ W: «needed to keep hidden» → не «должен был сохранить»
+ +1 Hashiki's little investigation\nposed a big problem... | расследование хасики создавало\nбольшую проблему...
+25 r44#6 [калька; калька]
+ -1 They'd poison the ADDC from the inside,\nand shut down AD-9 for good. | они собирались отравить центр изнутри\nи навсегда покончить с ад-9.
+ E: But... Shono, the researcher in charge of the drug,\nhad a secret he needed to keep hidden.
+ O: но... у сёно, исследователя, отвечающего за препарат,\nбыл большой секрет, который он должен был сохранить.
+ N: но... у сёно, исследователя, отвечающего за препарат,\nбыл секрет, который нужно было скрыть.
+ W: то же; в оригинале нет «big»
+ +1 Hashiki's little investigation\nposed a big problem for Shono... | расследование хасики создавало\nбольшую проблему для сёно...

@@ -1,0 +1,169 @@
+## speech_list_judge_main_c08
+1 r579#6 [смысл; смысл]
+ -1 Sure, deal. | договорились.
+ E: Ain't that just the finest ass you've ever seen?\nGet me in there, man!
+ O: не самая ли это прекрасная задница,\nкоторую ты когда-либо видел? заведи меня туда!
+ N: ну разве это не лучшая задница, какую ты видел в жизни?\nпристрой меня к ней, чувак!
+ W: «get me in there» — познакомь, а не «заведи меня туда»
+ +1 Well? Are you ready? | ну что? готов?
+2 r584#4 [калька; калька]
+ -1 Yeah, let's do it. | да, давай.
+ E: Oh, this should be good.
+ O: о, это должно быть интересно.
+ N: о, будет интересно.
+ W: «this should be good» → не «это должно быть интересно»
+ +1 Hold on a sec. | подожди секунду.
+3 r589#6 [калька; калька]
+ -1 Eh, I got lucky. | мне просто повезло.
+ E: Yes, poker is a game of chance, after all.\nI guess luck wasn't on my side.
+ O: да, покер - игра случая, в конце концов.\nпохоже, удача была не на моей стороне.
+ N: да, покер — всё-таки игра случая.\nпохоже, удача была не на моей стороне.
+ W: «after all» → не «в конце концов»; дефис вместо тире
+ +1 I'll gladly keep my word, though. | но я с радостью сдержу свое\nслово.
+4 r590#4 [калька; калька]
+ -1 Yes, lady luck seems to prefer her men, \nand I suppose I can't blame her. | да, похоже, фортуна предпочитает мужчин,\nи я, пожалуй, не могу её в этом винить.
+ E: And I'm a woman of my word.
+ O: а я женщина слова.
+ N: а я своё слово держу.
+ W: «I'm a woman of my word» → не «я женщина слова»
+ +1 Then drinks are on me. | тогда выпивка за мой счёт.
+5 r595#4 [смысл; смысл]
+ -1 That's life.\nYou win some, you lose some. | такова жизнь.\nиногда выигрываешь, иногда проигрываешь.
+ E: Well, what a good sport.
+ O: ну и молодец.
+ N: надо же, как достойно ты проигрываешь.
+ W: «what a good sport» — о том, кто достойно проиграл; «ну и молодец» — мимо
+ +1 You know the game pretty well.\nBet you never lose too big, huh? | ты неплохо играешь.\nнаверняка никогда по-крупному не проигрываешь, да?
+6 r595#6 [смысл; смысл]
+ -1 Seems so.\nI guess it wasn't in the cards. | похоже на то.\nвидимо, не судьба.
+ E: Well, aren't you a good sport.
+ O: ну и молодец.
+ N: надо же, как достойно ты проигрываешь.
+ W: «what a good sport» — о том, кто достойно проиграл; «ну и молодец» — мимо
+ +1 You know the game pretty well.\nBet you never lose too big, huh? | ты неплохо играешь.\nнаверняка никогда по-крупному не проигрываешь, да?
+7 r596#4 [калька; калька]
+ -1 Well, what a good sport. | надо же, как достойно ты проигрываешь.
+ E: You know the game pretty well.\nBet you never lose too big, huh?
+ O: ты неплохо играешь.\nдержу пари, ты никогда много не проигрываешь, да?
+ N: ты неплохо играешь.\nнаверняка никогда по-крупному не проигрываешь, да?
+ W: «bet» → не «держу пари»
+ +1 There is something of an art to it, isn't there?\nWhat a team you and I would make. | в этом есть какое-то искусство, не так ли?\nмы бы с тобой составили отличную команду.
+8 r596#6 [калька; калька]
+ -1 Well, aren't you a good sport. | надо же, как достойно ты проигрываешь.
+ E: You know the game pretty well.\nBet you never lose too big, huh?
+ O: ты неплохо играешь.\nдержу пари, ты никогда много не проигрываешь, да?
+ N: ты неплохо играешь.\nнаверняка никогда по-крупному не проигрываешь, да?
+ W: «bet» → не «держу пари»
+ +1 Heh, now that's the real trick to it.\nWe could make quite a duo, you and I. | хех, вот в чём настоящий секрет.\nмы бы с тобой стали отличным дуэтом.
+9 r599#4 [калька; калька]
+ -1 All right. I'll join you for this drink. | хорошо. я выпью с тобой.
+ E: Really? Great, lemme grab my friend.
+ O: правда? отлично, дай мне позвать друга.
+ N: правда? отлично, сейчас позову друга.
+ W: «lemme grab my friend» → не «дай мне позвать друга»
+ +1 Hey, why're you the one\nhaving all the fun!? | эй, почему ты один\nвеселишься!?
+10 r599#6 [калька; калька]
+ -1 Lovely, though.\nI'll give you that drink. | прекрасно.\nя угощу тебя выпивкой.
+ E: Really? Great, lemme grab\nmy friend.
+ O: правда? отлично, дай мне позвать\nдруга.
+ N: правда? отлично, сейчас позову\nдруга.
+ W: то же
+ +1 Hey, why're <font_kind=yakuza_italic>you</font_kind> having all the fun!? | эй, почему ты один веселишься!?
+11 r601#4 [грамматика; ты/вы, род, склонение]
+ -1 Hey, why're you the one\nhaving all the fun!? | эй, почему ты один\nвеселишься!?
+ E: She agreed to drink with us after a game.\nNow go grab some seats.
+ O: она согласилась выпить с нами после игры.\nа теперь займите места.
+ N: она согласилась выпить с нами после игры.\nа теперь иди займи места.
+ W: ягами говорит кайто «ты»
+ +1 Wait, seriously!?\nI owe you for this, man! | подожди, серьёзно!?\nя твой должник!
+12 r606#4 [смысл; смысл]
+ -1 A bar with no sign. | бар без вывески.
+ E: Knock on the shutter three times,\nand they'll ask you what you want.
+ O: постучи по ставне три раза,\nи тебя спросят, что тебе нужно.
+ N: постучи три раза в рольставню,\nи тебя спросят, что тебе нужно.
+ W: «shutter» — рольставня магазина, а не «ставня»
+ +1 You respond with the password:\n"Can I talk to Moon?" | ответь паролем:\n"можно поговорить с луной?"
+13 r606#6 [смысл; смысл]
+ -1 A bar with no sign... | бар без вывески...
+ E: So... knock on the shutter three times,\nand they'll ask you what you want.
+ O: так... постучи по ставне три раза,\nи тебя спросят, что тебе нужно.
+ N: так... постучи три раза в рольставню,\nи тебя спросят, что тебе нужно.
+ W: то же
+ +1 You respond with the password:\n"Can I talk to Moon?" | ответь паролем:\n"можно поговорить с луной?"
+14 r614#4 [калька; калька]
+ -1 Actually, I think I'm gonna have to pass.\nI need to go. | вообще-то, я, пожалуй, пас.\nмне нужно идти.
+ E: Your loss, pal! An ass like that\nis a once-in-a-lifetime deal!
+ O: твоя потеря, приятель! такая задница\n–  раз в жизни увидишь!
+ N: тебе же хуже, приятель! такую задницу\nраз в жизни увидишь!
+ W: «your loss» → не «твоя потеря»; лишнее тире с двойным пробелом
+ +1 Oh yeah. She likes vodka martinis.\nOrder it shaken, not stirred! | ах да. она любит водку-мартини.\nзакажи "взболтать, но не смешивать"!
+15 r614#6 [калька; калька]
+ -1 Actually, I'm gonna have to pass.\nI need to go. | вообще-то, я пас.\nмне нужно идти.
+ E: Your loss, pal!\nThat's a once-in-a-lifetime ass!
+ O: твоя потеря, приятель!\nтакую задницу раз в жизни увидишь!
+ N: тебе же хуже, приятель!\nтакую задницу раз в жизни увидишь!
+ W: «your loss» → не «твоя потеря»
+ +1 Oh yeah. She likes vodka martinis.\nOrder it shaken, not stirred! | ах да. она любит водку-мартини.\nзакажи "взболтать, но не смешивать"!
+16 r623#4 [смысл; смысл]
+ -1 Really? Where at? | правда? где именно?
+ E: Apparently the only store without a sign.\nThey've got the club set up underground.
+ O: похоже, единственный магазин без вывески.\nу них клуб в подвале.
+ N: говорят, это единственный магазин без вывески.\nклуб у них в подвале.
+ W: «apparently» — со слов другого, а не «похоже»
+ +1 Huh, fancy. | хм, интересно.
+17 r623#6 [смысл; смысл]
+ -1 Really? Where in the Champion District? | правда? где в районе чемпиона?
+ E: Apparently the only store without a sign.\nThey've got the club set up underground.
+ O: похоже, единственный магазин без вывески.\nу них клуб в подвале.
+ N: говорят, это единственный магазин без вывески.\nклуб у них в подвале.
+ W: «apparently» — со слов другого, а не «похоже»
+ +1 Huh, fancy. | хм, интересно.
+18 r628#4 [калька; калька]
+ -1 After everything he's done,\nhe deserves it. | после всего, что он сделал,\nон это заслужил.
+ E: If I'm honest, I'd take more joy in seeing him\nsquirm than finding the Mole right about now.
+ O: если честно, я бы получил больше удовольствия, видя, как он\nизвивается, чем найдя сейчас крота.
+ N: если честно, сейчас мне куда приятнее посмотреть,\nкак он корчится, чем найти крота.
+ W: «I'd take more joy in seeing him squirm» → не «получил бы больше удовольствия, видя, как он извивается»
+ +1 Glad we're on the same page. | рад, что мы на одной волне.
+19 r633#6 [калька; калька]
+ -1 Huh? | а?
+ E: I don't see a sign anywhere.\nIs this it? The way to the gambling hall, I mean?
+ O: нигде не вижу вывески.\nэто оно? вход в игорный зал, я имею в виду?
+ N: нигде не вижу вывески.\nэто оно? в смысле, вход в игорный зал?
+ W: «I mean» → не «я имею в виду»
+ +1 What're we stickin' around here for?\nLet's get to the Champion District, man. | чего мы тут стоим?\nпошли в район чемпиона, чувак.
+20 r635#4 [калька; калька]
+ -1 What're we stickin' around here for?\nLet's get to the Champion District, man. | чего мы тут стоим?\nпошли в район чемпиона, чувак.
+ E: (Gotta knock on the door first.\nHow many times should I do it?)
+ O: (надо сначала постучать в дверь.\nсколько раз мне это сделать?)
+ N: (надо сначала постучать в дверь.\nсколько раз там надо было?)
+ W: «how many times should I do it» → не «сколько раз мне это сделать»
+ +1 Huh? I don't hear anything.\nYou sure we got the right place? | а? я ничего не слышу.\nты уверен, что мы в нужном месте?
+21 r635#6 [калька; калька]
+ -1 What're we stickin' around here for?\nLet's get to the Champion District, man. | чего мы тут стоим?\nпошли в район чемпиона, чувак.
+ E: (Gotta knock on the door first.\nHow many times should I do it?)
+ O: (надо сначала постучать в дверь.\nсколько раз мне это сделать?)
+ N: (надо сначала постучать в дверь.\nсколько раз там надо было?)
+ W: «how many times should I do it» → не «сколько раз мне это сделать»
+ +1 What's up? I don't hear anything.\nYou sure we got the right place? | что такое? я ничего не слышу.\nты уверен, что мы в нужном месте?
+22 r638#4 [калька; калька]
+ -1 Huh? I don't hear anything.\nYou sure we got the right place? | а? я ничего не слышу.\nты уверен, что мы в нужном месте?
+ E: Weird. Maybe that was the wrong\nnumber of knocks...
+ O: странно. может быть, это было неверное\nколичество стуков...
+ N: странно. может, я постучал\nне столько раз...
+ W: «the wrong number of knocks» → не «неверное количество стуков»
+ +1 Dude, you sure that guy wasn't pulling\nyour leg? You just look like a moron. | чувак, ты уверен, что тот парень не разыгрывал\nтебя? ты просто выглядишь как идиот.
+23 r638#6 [калька; калька]
+ -1 What's up? I don't hear anything.\nYou sure we got the right place? | что такое? я ничего не слышу.\nты уверен, что мы в нужном месте?
+ E: Huh? That's weird. Maybe it was\nthe wrong number of knocks...
+ O: а? странно. может быть, это было\nневерное количество стуков...
+ N: а? странно. может, я постучал\nне столько раз...
+ W: то же
+ +1 Hey, uh, you sure that guy wasn't pulling your leg?\nLooks like you're just doing shit at random. | слушай, ты уверен, что тот парень не разыгрывал тебя?\nпохоже, ты просто делаешь что попало.
+24 r645#6 [калька; калька]
+ -1 Hey... Why isn't he saying anything? | эй... почему он ничего не говорит?
+ E: Guess I gave him the wrong password.\nWhat was it again?
+ O: наверное, я дал ему неверный пароль.\nкакой он был?
+ N: наверное, я назвал не тот пароль.\nкакой же он был?
+ W: «gave him the wrong password» → не «дал ему неверный пароль»
+ +1 Don't tell me you forgot\nthe password. | только не говори, что ты забыл\nпароль.

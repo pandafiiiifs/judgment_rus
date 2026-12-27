@@ -1,0 +1,176 @@
+## speech_list_judge_main_c07
+1 r220#4 [калька; калька]
+ -1 Who was that?\nShe was smoking. | кто это был?\nвот это красотка.
+ E: That was Ayabe's replacement.
+ O: это была замена аябе.
+ N: это вместо аябе.
+ W: «Ayabe's replacement» → не «это была замена аябе»
+ +1 Huh? What do we got here? | а? что у нас тут?
+2 r220#6 [калька; калька]
+ -1 Who was that?\nGirl was fine. | кто это был?\nдевушка была огонь.
+ E: Ayabe's replacement.
+ O: замена аябе.
+ N: вместо аябе.
+ W: то же, вариант #6
+ +1 Huh?\nWhat do we got here? | а?\nчто у нас тут?
+3 r224#6 [калька; калька]
+ -1 Mafuyu stole it from the\nprosecutor's office. | мафую украла его из\nпрокуратуры.
+ E: Mafuyu-chan? Wait, you mean...\nThen that girl was...
+ O: мафую-тян? подожди, ты имеешь в виду...\nтогда эта девушка была...
+ N: мафую-тян? погоди, так это...\nта девушка была...
+ W: «you mean» → не «ты имеешь в виду»
+ +1 I just made the same mistake... | я только что совершил ту же\nошибку...
+4 r228#6 [единообразие; единообразие]
+ -1 This is Hashiki's resume.\nLooks like he was pretty well-educated. | это резюме хашики.\nпохоже, он был довольно хорошо образован.
+ E: They made him the ADDC's vice director\nfour years ago.
+ O: они сделали его замом директора addc\nчетыре года назад.
+ N: его сделали замом директора addc\nчетыре года назад.
+ W: безличное «they»
+ +1 Meaning he was already with the ADDC\nwhen you were busting your ass defending Okubo. | то есть он уже работал в addc,\nкогда ты рвал задницу, защищая окубо.
+5 r230#6 [калька; калька]
+ -1 Meaning he was already with the ADDC\nwhen you were busting your ass defending Okubo. | то есть он уже работал в addc,\nкогда ты рвал задницу, защищая окубо.
+ E: So he and Kido handled funding allocation\nfor each project.
+ O: итак, он и кидо занимались распределением финансирования\nдля каждого проекта.
+ N: значит, он и кидо распределяли\nфинансирование между проектами.
+ W: «so» → не «итак»
+ +1 Looks like Hashiki had more influence\nat the ADDC than I realized. | похоже, влияние хашики в addc было больше,\nчем я думал.
+6 r238#4 [калька; калька]
+ -1 They charge an arm and a leg,\nbut hell if they don't make bank off it. | они дерут три шкуры,\nно, чёрт возьми, гребут деньги лопатой.
+ E: Was Hashiki drinking alone\nwhile he was there?
+ O: хашики пил один,\nпока был там?
+ N: хашики пил там один?
+ W: «drinking alone while he was there» → не «пил один, пока был там»
+ +1 Naw, looks like one of his colleagues\nwas with him. | не, похоже, с ним\nбыл коллега.
+7 r239#4 [калька; калька]
+ -1 Was Hashiki drinking alone\nwhile he was there? | хашики пил там один?
+ E: Naw, looks like one of his colleagues\nwas with him.
+ O: не-а, похоже, один из его коллег\nбыл с ним.
+ N: не, похоже, с ним\nбыл коллега.
+ W: «one of his colleagues was with him» → не «один из его коллег был с ним»
+ +1 Wait...\nIt was that guy, Shono! | подожди...\nэто был тот парень, шоно!
+8 r239#6 [калька; калька]
+ -1 And Hashiki? He was drinking alone\nat the Queen Rouge? | а хашики? он пил один\nв "королеве руж"?
+ E: Naw, looks like one of his colleagues\nwas with him.
+ O: не-а, похоже, один из его коллег\nбыл с ним.
+ N: не, похоже, с ним\nбыл коллега.
+ W: «one of his colleagues was with him» → не «один из его коллег был с ним»
+ +1 Huh? Wait, it was that guy Shono! | а? подожди, это был тот парень,\nшоно!
+9 r241#4 [калька; калька]
+ -1 Wait...\nIt was that guy, Shono! | подожди...\nэто был тот парень, шоно!
+ E: So the two of them came all the way\nfrom the Center just to grab a few drinks.
+ O: так что эти двое приехали аж\nиз центра, чтобы просто выпить.
+ N: значит, эти двое приехали аж\nиз центра, просто чтобы выпить.
+ W: «so» → не «так что»
+ +1 The question is, why? | вопрос в том, зачем?
+10 r241#6 [калька; калька]
+ -1 Huh? Wait, it was that guy Shono! | а? подожди, это был тот парень,\nшоно!
+ E: So Hashiki came all the way from the Center\njust to grab a few drinks.
+ O: так что хашики приехал аж из центра,\nчтобы просто выпить.
+ N: значит, хашики приехал аж из центра,\nпросто чтобы выпить.
+ W: то же, вариант #6
+ +1 The question is, why? | вопрос в том, зачем?
+11 r249#4 [калька; калька]
+ -1 Meaning Shono has an alibi.\nKido, too. | значит, у шоно есть алиби.\nу кидо тоже.
+ E: Yup. As for Hashiki, he had an argument\nwith a man in a black raincoat...
+ O: ага. что касается хашики, он поспорил\nс мужчиной в чёрном плаще...
+ N: ага. а хашики поругался\nс мужчиной в чёрном плаще...
+ W: «as for Hashiki» → не «что касается хашики»
+ +1 Then they found him on the ground,\nshit beat outta him. | потом его нашли на земле,\nизбитого до полусмерти.
+12 r249#6 [калька; калька]
+ -1 Meaning Shono has a solid alibi.\nAnd Kido's covered, too. | значит, у шоно железное алиби.\nи кидо прикрыт.
+ E: Yup. As for Hashiki, he had an argument\noutside the taxi with a man in a black raincoat...
+ O: ага. что касается хашики, он поспорил\nу такси с мужчиной в чёрном плаще...
+ N: ага. а хашики поругался\nу такси с мужчиной в чёрном плаще...
+ W: то же, вариант #6
+ +1 Then they found him out cold and bleeding\nin an alleyway. | потом его нашли без сознания и в крови\nв переулке.
+13 r256#4 [калька; калька]
+ -1 All right. I think we\nunderstand how it all went down. | хорошо. думаю, мы\nпонимаем, как всё произошло.
+ E: So what's our next move?
+ O: так какой наш следующий шаг?
+ N: и что дальше?
+ W: «what's our next move?» → не «какой наш следующий шаг?»
+ +1 I wanna take a little field trip.\nSee for ourselves where they found Hashiki. | хочу устроить небольшую вылазку.\nпосмотреть своими глазами, где нашли хашики.
+14 r256#6 [калька; калька]
+ -1 I think we understand how it all\nwent down, now. | думаю, теперь мы понимаем, как всё\nпроизошло.
+ E: So? What's our next move?
+ O: итак? какой наш следующий шаг?
+ N: ну? что дальше?
+ W: то же, вариант #6
+ +1 I wanna take a little field trip.\nSee for ourselves where they found Hashiki. | хочу устроить небольшую вылазку.\nпосмотреть своими глазами, где нашли хашики.
+15 r257#4 [калька; калька]
+ -1 So what's our next move? | и что дальше?
+ E: I wanna take a little field trip.\nSee for ourselves where they found Hashiki.
+ O: я хочу немного прогуляться.\nсамому посмотреть, где нашли хашики.
+ N: хочу устроить небольшую вылазку.\nпосмотреть своими глазами, где нашли хашики.
+ W: «take a little field trip» → не «немного прогуляться»; «самому посмотреть» — несогласование
+ +1 The Queen Rouge is right near there, too. | "королева руж" тоже где-то рядом.
+16 r257#6 [калька; калька]
+ -1 So? What's our next move? | ну? что дальше?
+ E: I wanna take a little field trip.\nSee for ourselves where they found Hashiki.
+ O: я хочу немного прогуляться.\nсамому посмотреть, где нашли хашики.
+ N: хочу устроить небольшую вылазку.\nпосмотреть своими глазами, где нашли хашики.
+ W: «take a little field trip» → не «немного прогуляться»; «самому посмотреть» — несогласование
+ +1 The Queen Rouge is\nright near there, too. | "королева руж" тоже\nгде-то рядом.
+17 r260#4 [смысл; смысл]
+ -1 Kaito-san.\nMind playing the part of Hashiki? | кайто-сан.\nне против сыграть роль хашики?
+ E: Guess not.\nHe was 'round here, yeah?
+ O: наверное, нет.\nон был где-то здесь, да?
+ N: да не вопрос.\nон был где-то здесь, да?
+ W: «guess not» — ответ на «не против?», т. е. согласие
+ +1 How's this? | ну как?
+18 r261#4 [смысл; смысл]
+ -1 Guess not.\nHe was 'round here, yeah? | да не вопрос.\nон был где-то здесь, да?
+ E: How's this?
+ O: как так?
+ N: ну как?
+ W: «how's this?» — «ну как?», а не «как так?»
+ +1 Wow, you look so... lifeless.\nYou could get a job doing this. | вау, ты выглядишь таким... безжизненным.\nмог бы на этом деньги зарабатывать.
+19 r261#6 [смысл; смысл]
+ -1 Sure.\nHe was 'round here, yeah? | конечно.\nон был где-то здесь, да?
+ E: How's this?
+ O: как так?
+ N: ну как?
+ W: «how's this?» — «ну как?», а не «как так?»
+ +1 Very nice.\nI think you've found your calling. | отлично.\nдумаю, ты нашёл своё призвание.
+20 r270#4 [калька; калька]
+ -1 It's definitely quieter here. | здесь определённо тише.
+ E: Maybe this is always where\nthe murderer planned to kill Hashiki.
+ O: может, убийца всегда планировал\nубить хашики здесь.
+ N: может, убийца изначально собирался\nубить хашики именно здесь.
+ W: «maybe this is always where» → не «убийца всегда планировал»
+ +1 And what makes you say that? | и с чего ты это взял?
+21 r277#4 [калька; калька]
+ -1 The Queen Rouge... | "королева руж"...
+ E: So even stuffy, honest scientists\ncome to places like this.
+ O: так что даже чопорные, честные учёные\nприходят в такие места.
+ N: значит, даже чопорные и честные учёные\nходят в такие места.
+ W: «so even» → не «так что даже»
+ +1 Hashiki wasn't exactly honest.\nOr a scientist. | хашики не был особо честным.\nили учёным.
+22 r277#6 [калька; калька]
+ -1 The Queen Rouge... | "королева руж"...
+ E: So even stuffy, honest scientists\ncome to places like this.
+ O: так что даже чопорные, честные учёные\nприходят в такие места.
+ N: значит, даже чопорные и честные учёные\nходят в такие места.
+ W: «so even» → не «так что даже»
+ +1 Shono aside, Hashiki wasn't\nexactly honest. | если не считать шоно, хашики не был\nособо честным.
+23 r282#4 [калька; калька]
+ -1 Where you going, Tak? | куда ты идёшь, так?
+ E: C'mon, we gotta check out the Queen Rouge.\nSee what Shono and Hashiki were talking about, y'know.
+ O: пошли, мы должны проверить "королеву руж".\nузнать, о чём говорили шоно и хашики, понимаешь.
+ N: пошли, надо проверить "королеву руж".\nузнать, о чём говорили шоно и хашики, понимаешь.
+ W: «we gotta» → не «мы должны»
+ +1 Hello? Is anyone here? | здравствуйте? здесь есть кто-нибудь?
+24 r282#6 [калька; калька]
+ -1 Hey, where you goin'? | эй, куда ты идёшь?
+ E: C'mon, we gotta check out the Queen Rouge.\nSee what Shono and Hashiki were talking about, y'know.
+ O: пошли, мы должны проверить "королеву руж".\nузнать, о чём говорили шоно и хашики, понимаешь.
+ N: пошли, надо проверить "королеву руж".\nузнать, о чём говорили шоно и хашики, понимаешь.
+ W: «we gotta» → не «мы должны»
+ +1 'Scuse me?\nIs anyone here? | простите?\nздесь есть кто-нибудь?
+25 r286#6 [единообразие; единообразие]
+ -1 I must also point out that this club\nis for members only. | я также должен отметить, что этот клуб\nтолько для членов клуба.
+ E: Oh, uh... you know a Hashiki-san,\nfrom the ADDC?
+ O: о, э... вы знаете хашики-сана,\nиз addc?
+ N: о, э... вы знаете хашики-сана\nиз addc?
+ W: то же; лишняя запятая
+ +1 He told us to stop by. | он сказал нам зайти.

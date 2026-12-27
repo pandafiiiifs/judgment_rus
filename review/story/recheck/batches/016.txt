@@ -1,0 +1,183 @@
+## speech_list_judge_main_c01
+1 r1218#4 [калька; калька]
+ -1 Hmph. | хм.
+ E: <color=ｍonologue>(I think I can finally get to\nthe main topic now.)</color>
+ O: <color=ｍonologue>(думаю, теперь я наконец-то могу перейти\nк главной теме.)</color>
+ N: <color=ｍonologue>(кажется, теперь можно\nперейти к главному.)</color>
+ W: «the main topic» → не «главная тема»
+ +1 Okay, let's take it from the top. | ладно, давай начнём сначала.
+2 r1218#6 [калька; калька]
+ -1 Hmph. | хм.
+ E: <color=ｍonologue>(I think I can finally get to\nthe main topic now.)</color>
+ O: <color=ｍonologue>(думаю, теперь я наконец-то могу перейти\nк главной теме.)</color>
+ N: <color=ｍonologue>(кажется, теперь можно\nперейти к главному.)</color>
+ W: «the main topic» → не «главная тема»
+ +1 Okay, let's take it from the top. | ладно, давай начнём сначала.
+3 r1221#4 [калька; калька]
+ -1 Now. After you ran away from Amour,\nwhere exactly did you go? | итак. после того, как ты сбежал из амура,\nкуда именно ты направился?
+ E: You couldn't just let them\ntake Kume, could you?
+ O: ты ведь не мог просто позволить им\nзабрать кумэ, не так ли?
+ N: ты ведь не мог просто дать им\nувести кумэ, так?
+ W: «couldn't just let them take Kume, could you?» → не «позволить им забрать..., не так ли?»
+ +1 Yeah. I had to do something. | да. я должен был что-то сделать.
+4 r1227#4 [калька; калька]
+ -1 But I thought nobody else\nwent in or out of Amour. | но я думал, что никто больше\nне входил и не выходил из амура.
+ E: What, you mean 'cause the camera\ndidn't see anyone?
+ O: что, ты имеешь в виду, потому что камера\nникого не зафиксировала?
+ N: что, ты про то, что камера\nникого не засекла?
+ W: «you mean 'cause» → не «ты имеешь в виду, потому что»
+ +1 Heh. Funny thing, that. Turns out you can't\nget seen if the camera's broken. | хех. забавно, да. оказывается, тебя не видно,\nесли камера сломана.
+5 r1229#4 [калька; калька]
+ -1 Heh. Funny thing, that. Turns out you can't\nget seen if the camera's broken. | хех. забавно, да. оказывается, тебя не видно,\nесли камера сломана.
+ E: The back alley was our ticket in.
+ O: чёрный ход был нашим билетом внутрь.
+ N: через чёрный ход мы и попали внутрь.
+ W: «was our ticket in» → не «был нашим билетом внутрь»
+ +1 So you really went inside? | то есть вы действительно заходили внутрь?
+6 r1229#6 [калька; калька]
+ -1 See, we didn't go in the front way. We went round\nthe back where the camera was broken. | слушай, мы не пошли через парадный вход. мы обошли\nс тыла, где камера была сломана.
+ E: That was our ticket into Amour.
+ O: это и был наш билет в \n амур.
+ N: так мы и попали в\nамур.
+ W: «that was our ticket into Amour» → не «наш билет в амур»
+ +1 Through the back alley?\nYou were in Amour? | через чёрный ход?\nвы были в амуре?
+7 r1249#4 [калька; калька]
+ -1 Not sure. Our next step is finding\nproof he was at that sauna. | не уверен. наш следующий шаг — найти\nдоказательства того, что он был в той сауне.
+ E: Guess that's that. Well, I'm pooped.\nHow 'bout we call it here for tonight?
+ O: полагаю, на этом всё. я вымотан.\nкак насчёт того, чтобы закончить на сегодня?
+ N: ну, вот и всё. я выдохся.\nможет, на сегодня хватит?
+ W: «how 'bout we call it here» → не «как насчёт того, чтобы закончить»
+ +1 Good call. | хорошая мысль.
+8 r1249#6 [калька; калька]
+ -1 Can't say until we have proof\nthat he was at the sauna. | не могу сказать, пока у нас нет доказательств\nтого, что он был в сауне.
+ E: Well, guess that's it for tonight, then.\nI think we better call it here. More tomorrow?
+ O: что ж, полагаю, на сегодня всё.\nдумаю, нам лучше закончить. продолжим завтра?
+ N: что ж, на сегодня, видимо, всё.\nдавай закончим. продолжим завтра?
+ W: «I think we better call it here» — громоздкая калька
+ +1 Sounds good. | давай.
+9 r1250#6 [калька; калька]
+ -1 Well, guess that's it for tonight, then.\nI think we better call it here. More tomorrow? | что ж, на сегодня, видимо, всё.\nдавай закончим. продолжим завтра?
+ E: Sounds good.
+ O: звучит неплохо.
+ N: давай.
+ W: «sounds good» → не «звучит неплохо»
+ +1 Okay...\nI'll see you tomorrow, Kaito-san. | ладно...\nдо завтра, кайто-сан.
+10 r1255#6 [калька; калька]
+ -1 Hey. You find anything? | эй. ты что-нибудь нашёл?
+ E: Managed to find Murase at the Kyorei's hideout.\nIt's in the KJ Art building, on the upper floors.
+ O: смог найти мурасэ в убежище кёрэй.\nоно в здании "кей джей арт", на верхних этажах.
+ N: я нашёл мурасэ в убежище кёрэй.\nоно в здании "кей джей арт", на верхних этажах.
+ W: «managed to find» → не «смог найти» без подлежащего
+ +1 And you made it out of there in one piece?\nYou sure you're okay? | и ты выбрался оттуда целым и невредимым?\nты точно в порядке?
+11 r1263#4 [калька; калька]
+ -1 ...It never is. | ...никогда не бывает просто.
+ E: Either way, Murase's telling the truth.\nI found something that backs his story up.
+ O: в любом случае, мурасэ говорит правду.\nя нашёл кое-что, что подтверждает его слова.
+ N: так или иначе, мурасэ говорит правду.\nя нашёл кое-что, что подтверждает его слова.
+ W: «either way» → не «в любом случае»
+ +1 Hm? | хм?
+12 r1268#4 [смысл; смысл]
+ -1 <color=ｍonologue>(So they saw the camera,\nthen headed to the back door.)</color> | <color=monologue>(итак, они увидели камеру,\nа затем направились к чёрному ходу.)</color>
+ E: You don't see any of 'em go inside,\nso I thought nothing of it.
+ O: ты не видел, чтобы кто-то из них заходил внутрь,\nпоэтому я не придал этому значения.
+ N: на записи не видно, чтобы кто-то из них заходил внутрь,\nпоэтому я не придал этому значения.
+ W: «you don't see any of 'em» — обобщённое «на записи не видно», а не «ты не видел»
+ +1 But the stories match up. Murase and his guys\nwent to Amour to take Kume back. | но истории совпадают. мурасэ и его люди\nотправились в "амур", чтобы забрать кумэ.
+13 r1272#4 [калька; калька]
+ -1 Sounds like we need to talk to Captain Hamura.\nThere are too many unanswered questions. | похоже, нам нужно поговорить с капитаном хамурой.\nслишком много вопросов без ответов.
+ E: Agreed.\nI'll set up another visit.
+ O: согласен.\nя договорюсь о ещё одном визите.
+ N: согласен.\nдоговорюсь о новом свидании.
+ W: свидание с подзащитным в изоляторе — «свидание», а не «ещё один визит»
+ +1 Give me a call once you do. | как договоришься, позвони.
+14 r1272#6 [калька; калька]
+ -1 Sounds like we need to talk to Captain Hamura.\nIt's about time we got some answers. | похоже, нам нужно поговорить с капитаном хамурой.\nнам давно пора получить ответы.
+ E: Agreed.\nI'll set up another visit.
+ O: согласен.\nя договорюсь о ещё одном визите.
+ N: согласен.\nдоговорюсь о новом свидании.
+ W: свидание с подзащитным в изоляторе — «свидание», а не «ещё один визит»
+ +1 Give me a call once you do. | как договоришься, позвони.
+15 r1273#4 [калька; калька]
+ -1 Agreed.\nI'll set up another visit. | согласен.\nдоговорюсь о новом свидании.
+ E: Give me a call once you do.
+ O: позвони мне, как только сделаешь это.
+ N: как договоришься, позвони.
+ W: «give me a call once you do» → не «позвони мне, как только сделаешь это»
+ +1 Yagami-san.\nYou spoke to Mafuyu, yes? | ягами-сан.\nвы говорили с мафую, да?
+16 r1273#6 [калька; калька]
+ -1 Agreed.\nI'll set up another visit. | согласен.\nдоговорюсь о новом свидании.
+ E: Give me a call once you do.
+ O: позвони мне, как только сделаешь это.
+ N: как договоришься, позвони.
+ W: «give me a call once you do» → не «позвони мне, как только сделаешь это»
+ +1 Yagami-san.\nYou spoke to Mafuyu, yes? | ягами-сан.\nвы говорили с мафую, да?
+17 r1276#4 [калька; калька]
+ -1 Huh? Yeah, why do you ask? | а? да, а почему ты спрашиваешь?
+ E: She seemed happy.\nIt had been a while since she last saw you.
+ O: она казалась счастливой.\nона давно вас не видела.
+ N: она была рада.\nона давно вас не видела.
+ W: «she seemed happy» → не «она казалась счастливой»
+ +1 Oh. Cool? | о. круто?
+18 r1276#6 [калька; калька]
+ -1 Hm...? Yeah, why? | хм...? да, а почему?
+ E: Mafuyu... seemed happy.\nIt's been a while since she saw you.
+ O: мафую... казалась счастливой.\nона давно тебя не видела.
+ N: мафую... была рада.\nона давно тебя не видела.
+ W: то же, вариант #6
+ +1 Guess so. | наверное.
+19 r1278#4 [калька; калька]
+ -1 Oh. Cool? | о. круто?
+ E: But she looked sad, too.
+ O: но она также выглядела грустной.
+ N: но и грустной тоже.
+ W: «but she looked sad, too» → не «но она также выглядела грустной»
+ +1 Sad? Wonder why. | грустной? интересно, почему.
+20 r1278#6 [калька; калька]
+ -1 Guess so. | наверное.
+ E: But she looked sad, too.
+ O: но она также выглядела грустной.
+ N: но и грустной тоже.
+ W: «but she looked sad, too» → не «но она также выглядела грустной»
+ +1 Huh? Why? | а? почему?
+21 r1280#4 [смысл; смысл]
+ -1 Sad? Wonder why. | грустной? интересно, почему.
+ E: As do I.\nSee you later.
+ O: мне тоже.\nдо встречи.
+ N: я бы тоже хотел знать.\nдо встречи.
+ W: «as do I» — ответ на «интересно, почему»; «мне тоже» не по смыслу
+ +1 Hey, Hamura's ready for us.\nTake a cab over to the Kamurocho Police Station. | эй, хамура готов нас принять.\nпоезжай на такси в полицейский участок камурочо.
+22 r1282#4 [калька; калька]
+ -1 Hey, Hamura's ready for us.\nTake a cab over to the Kamurocho Police Station. | эй, хамура готов нас принять.\nпоезжай на такси в полицейский участок камурочо.
+ E: Will do. Thanks.
+ O: сделаю. спасибо.
+ N: постараюсь. спасибо.
+ W: «will do» → не «сделаю» (тот же текст и оригинал, что у speech_list_judge_main_c07:table/#217:#4)
+ +1 When the fuck am I\ngetting outta here, Tak? | когда, блядь, я\nвыберусь отсюда, так?
+23 r1282#6 [калька; калька]
+ -1 It's Shintani. Hamura's ready for us.\nTake a cab over to the Kamurocho Police Station. | это синтани. хамура готов нас принять.\nпоезжай на такси в полицейский участок камурочо.
+ E: Will do. Thanks.
+ O: сделаю. спасибо.
+ N: постараюсь. спасибо.
+ W: «will do» → не «сделаю» (тот же текст и оригинал, что у speech_list_judge_main_c07:table/#217:#4)
+ +1 When the fuck am I\ngetting outta here, Tak? | когда, блядь, я\nвыберусь отсюда, так?
+24 r1285#4 [калька; калька]
+ -1 Don't ask me.\nShintani-sensei's your lawyer, remember? | не спрашивай меня.\nсинтани-сэнсэй твой адвокат, помнишь?
+ E: Hamura-san.\nI've got something to show you.
+ O: хамура-сан.\nу меня есть кое-что, что я хочу вам показать.
+ N: хамура-сан.\nхочу вам кое-что показать.
+ W: «I've got something to show you» → не «у меня есть кое-что, что я хочу вам показать»
+ +1 December 3rd. 11:55 PM. | 3 декабря. 23:55.
+25 r1285#6 [калька; калька]
+ -1 Don't ask me.\nShintani-sensei's your lawyer, remember? | не спрашивай меня.\nсинтани-сэнсэй твой адвокат, помнишь?
+ E: Hamura-san.\nI've got something to show you.
+ O: хамура-сан.\nу меня есть кое-что, что я хочу вам показать.
+ N: хамура-сан.\nхочу вам кое-что показать.
+ W: «I've got something to show you» → не «у меня есть кое-что, что я хочу вам показать»
+ +1 December 3rd. 11:55 PM. | 3 декабря. 23:55.
+26 r1291#6 [калька; калька]
+ -1 Murase said there wasn't\na soul in sight. | мурасэ сказал, что там не было\nни души.
+ E: Well, yeah.\nI hopped over to the sauna for a quick steam.
+ O: ну да.\nя смотался в сауну погреться.
+ N: ну да.\nя смотался в сауну попариться.
+ W: «a quick steam» — попариться, а не «погреться»
+ +1 And what did you do with Kume? | и что ты сделал с кумэ?

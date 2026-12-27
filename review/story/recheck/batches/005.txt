@@ -1,0 +1,169 @@
+## speech_list_judge_main_c01
+1 r351#6 [калька; калька]
+ -1 Yes... I'm afraid at this point in the investigation,\nthe cops won't tell me what they've got against you. | да... боюсь, что на данном этапе расследования,\nкопы не скажут мне, что у них есть против тебя.
+ E: Until the trial, Hamura-san's testimony\nmight be all we have.
+ O: до суда показания хамуры-сана \n, могут быть всем, что у нас есть.
+ N: до суда показания хамуры-сана —\nвозможно, всё, что у нас есть.
+ W: «might be all we have» → не «могут быть всем, что у нас есть»
+ +1 Hmph. That right? | хм. вот как?
+2 r352#6 [смысл; смысл]
+ -1 Until the trial, Hamura-san's testimony\nmight be all we have. | до суда показания хамуры-сана —\nвозможно, всё, что у нас есть.
+ E: Hmph. That right?
+ O: хм. верно?
+ N: хм. вот как?
+ W: «that right?» — «вот как?», а не «верно?»
+ +1 Well, Yagami... Since we have Hamura here,\nanything else you want to ask? | что ж, ягами... раз уж хамура здесь,\nесть ли ещё что-нибудь, что ты хочешь спросить?
+3 r358#4 [смысл; смысл]
+ -1 Me and a few Matsugane boys\nhad a little run in with a Kyorei guy. | у меня и нескольких ребят мацуганэ\nпроизошла стычка с парнем из кёрэй.
+ E: Turns out that was your boy, Kume.
+ O: оказалось, что это был твой парень, \n кумэ.
+ N: оказалось, это и был\nваш кумэ.
+ W: «your boy» — «тот, о ком вы говорите», а не «твой парень»
+ +1 And who started the fight? | и кто начал драку?
+4 r358#6 [калька; калька]
+ -1 Me and a few Matsugane boys were out on the town.\nHad a little run in with this Kyorei guy. | я и несколько ребят мацуганэ тусовались в городе.\nслучилась небольшая стычка с этим парнем из кёрэй.
+ E: Pissed me off.\nThat was Kume, all right.
+ O: взбесил меня.\nэто был кумэ, все верно.
+ N: взбесил меня.\nэто и был кумэ.
+ W: «that was Kume, all right» → не «все верно»
+ +1 I assume you're the one who started it? | я полагаю, это ты начал?
+5 r366#4 [смысл; смысл]
+ -1 Just past 9. | сразу после 9.
+ E: So what happened after you and Kume\nhad your standoff? Went your separate ways?
+ O: так что случилось после того, как ты и кумэ\nразошлись? разошлись каждый своей дорогой?
+ N: так что было после вашей\nстычки с кумэ? разошлись?
+ W: в переводе «разошлись? разошлись» — потеряна «стычка» (standoff)
+ +1 Nah. He tried to split, but I had my boys\ngrab him. Dragged him into Amour. | не-а. он пытался сбежать, но мои ребята\nсхватили его. затащили в "амур".
+6 r370#4 [калька; калька]
+ -1 I thought it was just a little scuffle, though.\nYou're saying you abducted Kume on a crowded public street? | но я думал, что это была просто небольшая потасовка...\nты говоришь, что похитил кумэ на людной улице?
+ E: Yup. Amour's one of the family businesses.
+ O: ага. "амур" — один из семейных \n бизнесов.
+ N: ага. "амур" — одно из\nзаведений семьи.
+ W: «one of the family businesses» → не «один из семейных бизнесов»
+ +1 So I went in, kicked the customers out...\nand kicked the crap outta Kume. | так что я вошел, выгнал всех клиентов...\nи выбил из кумэ всё дерьмо.
+7 r370#6 [калька; калька]
+ -1 But I thought it was just a little scuffle, right...?\nThen, you abducted him? On a crowded public street? | но я думал, что это была просто небольшая потасовка, верно...?\nтогда ты похитил его? на людной улице?
+ E: Yup. Amour's one of the\nfamily businesses.
+ O: ага. "амур" — один из\nсемейных бизнесов.
+ N: ага. "амур" — одно из\nзаведений семьи.
+ W: то же, вариант #6
+ +1 So I went in, kicked the customers out...\nand kicked the crap outta Kume. | так что я вошел, выгнал всех клиентов...\nи выбил из кумэ всё дерьмо.
+8 r386#6 [смысл; смысл]
+ -1 So two Kyorei Clan members against...? | то есть двое из клана кёрэй\nпротив...?
+ E: Including me, five from the Matsugane.
+ O: включая меня, пятеро из клана мацуганэ.
+ N: включая меня, пятеро из семьи мацуганэ.
+ W: matsugane — семья, а не клан
+ +1 Why didn't you guys pull Kume's friend\ninto Amour, too? | почему вы не затащили друга кумэ\nв "амур" тоже?
+9 r388#4 [калька; калька]
+ -1 Why didn't you guys take\nKume's friend in, too? | почему вы не схватили\nи друга кумэ тоже?
+ E: We tried. Bastard ran like\nthe goddamn wind, though.
+ O: мы пытались. но этот ублюдок бегал как\nчёртов ветер.
+ N: мы пытались. но этот ублюдок\nудрал быстрее ветра.
+ W: «ran like the goddamn wind» → не «бегал как чёртов ветер»
+ +1 Who's the detective in charge of the case? | кто тот детектив, который ведёт это\nдело?
+10 r402#4 [калька; калька]
+ -1 We'll get going then. | тогда мы пойдём.
+ E: Yagami. Head over to Sauna Goten for me.
+ O: ягами. сходи в "сауну готэн" за \n меня.
+ N: ягами. сходи-ка в "сауну готэн".
+ W: «for me» → не «за меня»
+ +1 See if Hamura's alibi holds water. | проверь, не дырявое ли алиби у хамуры.
+11 r403#4 [калька; калька]
+ -1 Yagami. Head over to Sauna Goten for me. | ягами. сходи-ка в "сауну готэн".
+ E: See if Hamura's alibi holds water.
+ O: посмотри, выдерживает ли алиби хамуры воду.
+ N: проверь, не дырявое ли алиби у хамуры.
+ W: «holds water» — дословно «выдерживает воду»
+ +1 All right. | хорошо.
+12 r406#4 [калька; калька]
+ -1 If we can prove he was there,\nwe won't even have to go to trial. | если мы сможем доказать, что он был там,\nнам даже не придётся идти в суд.
+ E: I'll give you a ring tomorrow\nfor the report. Later.
+ O: я позвоню тебе завтра\nдля отчёта. до встречи.
+ N: завтра позвоню, расскажешь,\nчто узнал. до встречи.
+ W: «give you a ring for the report» → не «позвоню для отчёта»
+ +1 (Sauna Goten... This is where Hamura says he was\non the night of the crime.) | ("сауна готэн"... это место, где, по словам хамуры, он был\nв ночь преступления.)
+13 r416#6 [калька; калька]
+ -1 And you are...? A reporter? | а вы...? репортер?
+ E: Something like that, yeah. Anyway...
+ O: что-то вроде того, да. и всё \n же...
+ N: что-то вроде того, да. так вот...
+ W: «anyway» → не «и всё же»
+ +1 This is Hamura, captain of the Matsugane Family.\nOn the night of the crime, did he drop by this sauna? | это хамура, капитан семьи мацугане.\nв ночь преступления он заходил в эту сауну?
+14 r419#6 [калька; калька]
+ -1 The cops were asking me that too.\nI'll tell you what I told them. | копы тоже меня об этом спрашивали.\nскажу вам то же, что и им.
+ E: I don't remember who comes and goes\non <font_kind=yakuza_italic>any</font_kind> given night.
+ O: я не запоминаю, кто приходит и уходит \n в любой из дней.
+ N: я не запоминаю, кто приходит и уходит\nпо ночам.
+ W: «on any given night» → не «в любой из дней»
+ +1 <color=ｍonologue>(I see. If this old man had remembered Hamura's face,\nthen he would have had an alibi.)</color> | <color=ｍonologue>(понятно. если бы этот старик запомнил лицо хамуры,\nто у него было бы алиби.)</color>
+15 r429#4 [калька; калька]
+ -1 <color=ｍonologue>(If I can prove that Hamura was here on the night\nof the crime, then that will solve everything.)</color> | <color=ｍonologue>(если я смогу доказать, что хамура был здесь в ночь\nпреступления, то это всё решит.)</color>
+ E: <color=ｍonologue>(But there supposedly wasn't any promising evidence\nto point to an alibi.)</color>
+ O: <color=ｍonologue>(но, предположительно, не было никаких многообещающих улик, \n указывающих на алиби.)</color>
+ N: <color=ｍonologue>(но никаких толковых улик, подтверждающих\nалиби, вроде бы не было.)</color>
+ W: «promising evidence» → не «многообещающие улики»
+ +1 You guys don't have a security camera?\nSomething we could check, see who was here. | у вас нет камеры наблюдения?\nчто-нибудь, что мы могли бы проверить, посмотреть, кто здесь был.
+16 r429#6 [калька; калька]
+ -1 <color=ｍonologue>(If I can prove that Hamura was here on the night\nof the crime, then that will solve everything.)</color> | <color=ｍonologue>(если я смогу доказать, что хамура был здесь в ночь\nпреступления, то это всё решит.)</color>
+ E: <color=ｍonologue>(But there supposedly wasn't any promising evidence\nto point to an alibi.)</color>
+ O: <color=ｍonologue>(но, предположительно, не было никаких многообещающих улик, \n указывающих на алиби.)</color>
+ N: <color=ｍonologue>(но никаких толковых улик, подтверждающих\nалиби, вроде бы не было.)</color>
+ W: «promising evidence» → не «многообещающие улики»
+ +1 You guys don't have a security camera?\nSomething we could check? | у вас нет камеры наблюдения?\nчто-нибудь, что мы могли бы проверить?
+17 r432#4 [калька; калька]
+ -1 We do, but it deletes all its footage\nevery three days. Privacy and all. | есть, но она удаляет все свои записи\nкаждые три дня. конфиденциальность и всё такое.
+ E: It was already long gone\nby the time the cops came 'round.
+ O: они уже давно исчезли, \n когда пришли копы.
+ N: к приходу копов\nих уже давно не было.
+ W: «long gone by the time» → не «давно исчезли, когда»
+ +1 Got it, thanks.\nSorry to bother you. | понял, спасибо.\nизвините, что побеспокоил.
+18 r432#6 [калька; калька]
+ -1 We do, but it automatically deletes all its footage\nevery three days, for privacy. | есть, но она автоматически удаляет все свои записи\nкаждые три дня, для конфиденциальности.
+ E: It was already long gone when\nthe cops came 'round.
+ O: они уже давно исчезли, когда \n пришли копы.
+ N: к приходу копов их\nуже давно не было.
+ W: то же, вариант #6
+ +1 That's a shame... Well, thanks.\nSorry to bother you. | жаль... ну, спасибо.\nизвините, что побеспокоил.
+19 r455#4 [смысл; смысл]
+ -1 You again?\nI already told you what I know. | ты опять?\nя уже рассказал тебе всё, что знаю.
+ E: Some host got hit by a yakuza night of the 3rd. You wanna\nknow more, you're gonna have to find someone else.
+ O: какой-то хост получил от якудза в ночь на 3-е число. хочешь\nузнать больше, придётся найти кого-то другого.
+ N: какой-то хост получил от якудза ночью 3-го. хочешь\nузнать больше, придётся найти кого-то другого.
+ W: «night of the 3rd» — ночью 3-го, а «в ночь на 3-е» — это ночь перед третьим
+ +1 Hey, you have a sec? I'm looking for info on a yakuza\nwho went to Sauna Goten on the night of December 3rd. | эй, у тебя есть минутка? я ищу информацию о якудза,\nкоторый ходил в "сауну готэн" ночью 3 декабря.
+20 r455#6 [смысл; смысл]
+ -1 What, you again?\nI already told you what I know. | что, ты опять?\nя уже рассказал тебе всё, что знаю.
+ E: Some host got hit by a yakuza night of the 3rd.\nBut that's all I've got.
+ O: какой-то хост получил от якудза в ночь на 3-е число.\nно это всё, что у меня есть.
+ N: какой-то хост получил от якудза ночью 3-го.\nно это всё, что у меня есть.
+ W: то же, вариант #6
+ +1 Hey, you have a sec? I'm looking for info on a yakuza.\nHe went to Sauna Goten on the night of December 3rd. | эй, у тебя есть минутка? я ищу информацию о якудза.\nон ходил в "сауну готэн" ночью 3 декабря.
+21 r468#4 [калька; калька]
+ -1 I was gonna, but I realized all I'd do at home\nis pass out. Did go for a drink, though. | я собирался, но понял, что дома я просто\nотключусь. хотя я все же сходил выпить.
+ E: And now you're having another?\nYou know that bottle's mine?
+ O: и теперь ты пьешь еще?\nты знаешь, что это моя бутылка?
+ N: и теперь ты пьёшь ещё?\nмежду прочим, это моя бутылка.
+ W: «you know that bottle's mine?» → не «ты знаешь, что это моя бутылка?»
+ +1 Heh. Well?\nGenda-sensei give you any work? | хех. ну?\nгенда-сенсей дал тебе какую-нибудь работу?
+22 r473#4 [смысл; смысл]
+ -1 You got this from Genda? | ты получил это от генды?
+ E: I thought he was all about civil suits now.\nCriminals don't pay the bills, right?
+ O: я думал, что сейчас он занимается только гражданскими исками.\nпреступники не платят по счетам, верно?
+ N: я думал, что сейчас он занимается только гражданскими исками.\nуголовные дела ведь денег не приносят.
+ W: «criminals don't pay the bills» — уголовные дела не приносят денег, а не «преступники не платят по счетам»
+ +1 Well, this one comes straight from Matsugane-san.\nTurns out Hamura went and got himself arrested. | ну, это дело исходит непосредственно от мацугане-сана.\nоказывается, хамуру арестовали.
+23 r476#4 [смысл; смысл]
+ -1 What the hell? | какого черта?
+ E: For one of those Kyorei Clan murders.
+ O: за одно из тех убийств клана \n кёрэй.
+ N: за одно из тех убийств\nчленов клана кёрэй.
+ W: «Kyorei Clan murders» — убийства членов клана, а не убийства, совершённые кланом
+ +1 You mean that eye gouging shit? | ты имеешь в виду ту хрень\nс выкалыванием глаз?
+24 r476#6 [смысл; смысл]
+ -1 What? | что?
+ E: For one of those Kyorei murders.
+ O: за одно из тех убийств кёрэй.
+ N: за одно из тех убийств членов кёрэй.
+ W: то же, вариант #6
+ +1 Uh... The ones with the gouged eyes? | э-э... те, что с выколотыми глазами?

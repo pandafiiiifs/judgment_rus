@@ -1,0 +1,162 @@
+## speech_list_judge_main_c13
+1 r387#4 [калька; калька]
+ -1 Morita's doing what he thinks is right in all this.\nThat's why he suppressed evidence earlier. | морита делает то, что считает правильным.\nпоэтому он и скрыл улики.
+ E: Back at Shono's lab, I mean.
+ O: я имею в виду, тогда в \n лаборатории сёно.
+ N: в смысле, тогда в\nлаборатории сёно.
+ W: «I mean» → не «я имею в виду»
+ +1 The Mole killed countless people there.\nIt's only natural there'd be traces left behind. | крот убил там бесчисленное количество людей.\nестественно, что там остались следы.
+2 r391#4 [калька; калька]
+ -1 Our case would be practically\nbulletproof if we found them. | наше дело было бы практически\nжелезобетонным, если бы мы их нашли.
+ E: It's just...\nI can't believe he would do this...
+ O: просто...\nя не могу поверить, что он бы сделал такое...
+ N: просто...\nне могу поверить, что он на такое способен...
+ W: «что он бы сделал такое» — дословно
+ +1 The way he acted at the lab, we have to believe\nhe's wrapped up in this. Wouldn't you agree? | судя по тому, как он вёл себя в лаборатории,\nон явно в этом замешан. согласен?
+3 r394#4 [формат; имя/термин]
+ -1 It's just...\nI can't believe he would do this... | просто...\nне могу поверить, что он на такое способен...
+ E: The way he acted at the lab, we have to believe\nhe's wrapped up in this. Wouldn't you agree?
+ O: судя по тому, как он вёл себя в лаборатории, мы должны поверить,\nчто он в это втянут. ты не согласен?
+ N: судя по тому, как он вёл себя в лаборатории,\nон явно в этом замешан. согласен?
+ W: первая строка была слишком длинной; «мы должны поверить» — калька
+ +1 Izumida! | изумида!
+4 r394#6 [калька; калька]
+ -1 I just... He would go that far?\nThat's... | просто... неужели он зашёл так далеко?\nэто...
+ E: You saw him at the lab. He's at the center of this.\nDon't you think?
+ O: ты видел его в лаборатории. он в центре всего этого.\nразве ты не согласен?
+ N: ты видел его в лаборатории. он в самой гуще всего этого.\nразве нет?
+ W: «разве ты не согласен?» — калька
+ +1 Well? | ну?
+5 r403#4 [калька; калька]
+ -1 That's why I chased Hamura down.\nWhy I needed to find Shono's lab. | вот почему я преследовал хамуру.\nвот почему мне нужно было найти лабораторию сёно.
+ E: But Ichinose and Morita crushed those leads\nbefore they really even took off.
+ O: но ичиносэ и морита раздавили эти зацепки,\nещё до того, как они действительно начали работать.
+ N: но ичиносэ и морита оборвали эти ниточки\nещё до того, как они к чему-то привели.
+ W: «раздавили эти зацепки» — дословно; лишняя запятая
+ +1 And you don't have\nthe ammo to stop them. | и у тебя нет\nсил, чтобы их остановить.
+6 r403#6 [калька; калька]
+ -1 That's why I did all of this. Chasing Hamura down,\nsearching for Shono's lab... | вот почему я всё это делал. преследовал хамуру,\nискал лабораторию сёно...
+ E: But Ichinose and Morita just\ncrushed those leads.
+ O: но ичиносэ и морита просто\nраздавили эти зацепки.
+ N: но ичиносэ и морита просто\nоборвали эти ниточки.
+ W: то же
+ +1 And on your own, you don't have\nthe ammo to stop them. | и у тебя самого нет\nсил, чтобы их остановить.
+7 r412#4 [калька; калька]
+ -1 Hm? | хм?
+ E: I was wondering... you think we could get Ichinose\nto testify? Get him called to the stand?
+ O: я вот думаю... как ты считаешь, мы могли бы заставить ичиносэ\nдать показания? вызвать его на трибуну?
+ N: я вот думаю... как ты считаешь, мы могли бы заставить ичиносэ\nдать показания? вызвать его свидетелем?
+ W: «вызвать на трибуну» — калька
+ +1 Under what pretense? | под каким предлогом?
+8 r412#6 [калька; калька]
+ -1 Hm? | хм?
+ E: I was wondering... you think we could get\nIchinose to testify? Call him to the stand.
+ O: я вот думаю... как ты считаешь, мы могли бы заставить\nичиносэ дать показания? вызвать его на трибуну?
+ N: я вот думаю... как ты считаешь, мы могли бы заставить\nичиносэ дать показания? вызвать его свидетелем?
+ W: то же
+ +1 Under what pretense? | под каким предлогом?
+9 r426#4 [калька; калька]
+ -1 Before we get too far... | прежде чем мы продолжим...
+ E: Genda-sensei and Ayabe are both on board\nwith Yagami-san representing the defense.
+ O: генда-сенсей и аябэ согласны с тем, \n чтобы ягами-сан представлял защиту.
+ N: генда-сенсей и аябэ согласны,\nчтобы защиту вёл ягами-сан.
+ W: «представлял защиту» — дословно
+ +1 The lousiest lawyer ever,\nback in the court. | самый паршивый адвокат на свете возвращается\nв зал суда.
+10 r433#4 [калька; калька]
+ -1 Fair enough. | справедливо.
+ E: Um... speaking of next steps.
+ O: кхм... говоря о следующих шагах.
+ N: кхм... кстати, о следующих шагах.
+ W: «speaking of» → не «говоря о»
+ +1 I'd like to try putting\nsome pressure on Kido again. | я бы хотел снова попробовать надавить\nна кидо.
+11 r433#6 [калька; калька]
+ -1 Fair enough. | справедливо.
+ E: Um... speaking of our next steps...
+ O: кхм... говоря о наших следующих шагах...
+ N: кхм... кстати, о наших следующих шагах...
+ W: то же
+ +1 I'd like to try pressing Kido again. | я бы хотел снова попробовать надавить\nна кидо.
+12 r439#4 [калька; калька]
+ -1 This doesn't have anything to do with the case,\nbut some shit's goin' down in the Matsugane Family. | это не имеет отношения к делу,\nно в семье мацуганэ творится какая-то хрень.
+ E: We can talk about it right\nafter this, Yagami.
+ O: мы можем поговорить об этом сразу \n после этого, ягами.
+ N: давай поговорим об этом потом,\nягами.
+ W: «сразу после этого» — неуклюже
+ +1 Roger that. | понял.
+13 r441#4 [калька; калька]
+ -1 Roger that. | понял.
+ E: What's up?
+ O: что случилось?
+ N: как жизнь?
+ W: приветствие «what's up?» → не «что случилось?» (тот же текст и оригинал, что у speech_list_judge_main_c03:table/#166:#4)
+ +1 Just so you know...\nI'm gonna go talk to Okubo soon. | просто чтобы ты знал... я скоро\nпойду к окубо.
+14 r443#4 [единообразие; единообразие, имя/термин]
+ -1 Just so you know...\nI'm gonna go talk to Okubo soon. | просто чтобы ты знал... я скоро\nпойду к окубо.
+ E: He still thinks Emi-chan's family\nhates him for what happened.
+ O: он всё ещё думает, что семья \n эми-чан ненавидит его за то, что случилось.
+ N: он всё ещё думает, что семья\nэми-тян ненавидит его за то, что случилось.
+ W: суффикс «-тян», как в словаре
+ +1 I need him to know that's not true.\nIf that's okay with you. | я должен донести до него, что\nэто не так. если ты не против.
+15 r443#6 [единообразие; единообразие, имя/термин]
+ -1 Just something you should know...\nI'm going to see Okubo-kun. | просто чтобы ты знал... я собираюсь\nнавестить окубо-куна.
+ E: In his mind, Emi-chan's family still\nhates him for what happened.
+ O: в его голове семья эми-чан всё \n ещё ненавидит его за то, что случилось.
+ N: в его голове семья эми-тян всё\nещё ненавидит его за то, что случилось.
+ W: то же
+ +1 But that's not true, and\nI need him to know that. | но это не так, и я\nдолжен донести до него это.
+16 r451#4 [калька; калька]
+ -1 Guy named Kengo, yeah. You beat the stuffing\noutta him once or twice, remember? | парень по имени кенго, да. ты\nему разок-другой морду бил, помнишь?
+ E: He was one of Captain Hamura's golden boys.
+ O: он был одним из золотых мальчиков \n капитана хамуры.
+ N: он был одним из любимчиков\nкапитана хамуры.
+ W: «golden boys» → не «золотых мальчиков»
+ +1 There's kinda somethin' up with him, though. | но с ним что-то не так.
+17 r451#6 [калька; калька]
+ -1 Guy named Kengo, yeah. He's doin' his best.\nYou kicked his ass once or twice. | парень по имени кенго, да. он\nделает всё, что может. ты ему разок-другой морду бил.
+ E: He was one of Captain Hamura's\ngolden boys.
+ O: он был одним из золотых мальчиков \n капитана хамуры.
+ N: он был одним из любимчиков\nкапитана хамуры.
+ W: «golden boys» → не «золотых мальчиков»
+ +1 But... he's changed.\nSomething's up with him. | но... он изменился. с ним что-то\nне так.
+18 r453#6 [калька; калька]
+ -1 But... he's changed.\nSomething's up with him. | но... он изменился. с ним что-то\nне так.
+ E: What do you mean?
+ O: что ты имеешь в виду?
+ N: в смысле?
+ W: «what do you mean» → не «что ты имеешь в виду»
+ +1 You'll see when we get there.\nWanna tag along? | сам увидишь, когда мы туда доберёмся.\nхочешь пойти со мной?
+19 r464#4 [единообразие; единообразие, имя/термин]
+ -1 He won't be able to turn us away\nonce we remind him of that. | он не сможет нам отказать, как\nтолько мы ему об этом напомним.
+ E: Yagami-san.\nAre you ready to go to the ADDC?
+ O: ягами-сан.\nты готов пойти в цисс?
+ N: ягами-сан.\nты готов пойти в addc?
+ W: «цисс» — ошибочная аббревиатура; addc — по словарю
+ +1 (I told Higashi I'd go check out the Matsugane with him.\nBut maybe I should do this first?) | (я сказал хигаси, что пойду проведать мацугане вместе с ним.\nно, может, мне стоит сделать это сначала?)
+20 r464#6 [единообразие; единообразие, имя/термин]
+ -1 Once we remind him about that,\nKido can't just turn us away. | как только мы ему об этом\nнапомним, кидо не сможет просто так нам отказать.
+ E: Yagami-san? Are you ready to\ngo to the ADDC?
+ O: ягами-сан? ты готов пойти в\nцисс?
+ N: ягами-сан? ты готов пойти в\naddc?
+ W: то же
+ +1 (I told Higashi I'd go check out the Matsugane with him.\nBut maybe I should do this first?) | (я сказал хигаси, что пойду проведать мацугане вместе с ним.\nно, может, мне стоит сделать это сначала?)
+21 r469#4 [калька; калька]
+ -1 You wanna go see Okubo, Yagami-san? | хочешь навестить окубо, ягами-сан?
+ E: Yeah. I wish you could come too,\nbut civilians can't get that kind of clearance.
+ O: да. жаль, что ты не можешь пойти со мной,\nно гражданским туда не попасть.
+ N: да. жаль, что ты не можешь пойти со мной,\nно посторонних туда не пускают.
+ W: «civilians» → не «гражданские»
+ +1 It's okay. It is how it is. | всё в порядке. ничего не поделаешь.
+22 r473#4 [единообразие; единообразие, имя/термин]
+ -1 (I told Higashi I'd go check out the Matsugane with him.\nBut maybe I should do this first?) | (я сказал хигаси, что пойду проведать мацугане вместе с ним.\nно, может, мне стоит сделать это сначала?)
+ E: (I told Hoshino-kun I'd go to the ADDC with him.\nBut maybe I should do this first?)
+ O: (я сказал хосино-куну, что пойду в цисс вместе с ним.\nно, может, мне стоит сделать это сначала?)
+ N: (я сказал хосино-куну, что пойду в addc вместе с ним.\nно, может, мне стоит сделать это сначала?)
+ W: «цисс» — ошибочная аббревиатура; addc — по словарю
+ +1 Yeah, it's time to clear the air. | да, пора прояснить ситуацию.
+23 r473#6 [единообразие; единообразие, имя/термин]
+ -1 (I told Higashi I'd go check out the Matsugane with him.\nBut maybe I should do this first?) | (я сказал хигаси, что пойду проведать мацугане вместе с ним.\nно, может, мне стоит сделать это сначала?)
+ E: (I told Hoshino-kun I'd go to the ADDC with him.\nBut maybe I should do this first?)
+ O: (я сказал хосино-куну, что пойду в цисс вместе с ним.\nно, может, мне стоит сделать это сначала?)
+ N: (я сказал хосино-куну, что пойду в addc вместе с ним.\nно, может, мне стоит сделать это сначала?)
+ W: «цисс» — ошибочная аббревиатура; addc — по словарю
+ +1 Yeah. I'm heading out. | да. я выдвигаюсь.

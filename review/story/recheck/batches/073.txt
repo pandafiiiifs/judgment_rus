@@ -1,0 +1,141 @@
+## speech_list_judge_main_c06
+1 r202#4 [калька; калька]
+ -1 Huh... | хм...
+ E: You'd think he'd go to the Ministry of Land, though.\nHis project has nothing to do with health.
+ O: хотя можно было бы подумать, что он обратится в министерство земельных ресурсов.\nего проект не имеет никакого отношения к здравоохранению.
+ N: хотя логичнее было бы обратиться в министерство земельных ресурсов.\nего проект никак не связан со здравоохранением.
+ W: «you'd think» → не «можно было бы подумать»
+ +1 What would he gain from meeting Kazami? | что ему даст встреча\nс казами?
+2 r202#6 [калька; калька]
+ -1 And one of the people he met with...\nwas Naohisa Kazami from the Ministry of Health. | и среди тех, с кем он встречался...\nбыл наохиса казами из министерства здравоохранения.
+ E: Though... you'd think he'd go to the Ministry of Land.\nHis project has nothing to do with health.
+ O: хотя... можно было бы подумать, что он обратится в министерство земельных ресурсов.\nего проект не имеет никакого отношения к здравоохранению.
+ N: хотя... логичнее было бы обратиться в министерство земельных ресурсов.\nего проект никак не связан со здравоохранением.
+ W: то же, вариант #6
+ +1 What would he gain from Kazami? | что ему мог дать казами?
+3 r203#4 [смысл; смысл]
+ -1 You'd think he'd go to the Ministry of Land, though.\nHis project has nothing to do with health. | хотя логичнее было бы обратиться в министерство земельных ресурсов.\nего проект никак не связан со здравоохранением.
+ E: What would he gain from meeting Kazami?
+ O: что он мог получить от встречи \n с казамой?
+ N: что ему даст встреча\nс казами?
+ W: «казама» → «казами»; «что он мог получить» — калька
+ +1 That's true. Do you think it has\nto do with our case somehow? | и то верно. думаешь, это как-то\nсвязано с нашим делом?
+4 r203#6 [смысл; смысл]
+ -1 Though... you'd think he'd go to the Ministry of Land.\nHis project has nothing to do with health. | хотя... логичнее было бы обратиться в министерство земельных ресурсов.\nего проект никак не связан со здравоохранением.
+ E: What would he gain from Kazami?
+ O: что он мог получить от казамы?
+ N: что ему мог дать казами?
+ W: то же, вариант #6
+ +1 It does seem a little strange.\nDo you think it has to do with our case? | это действительно немного странно.\nдумаешь, это как-то связано с нашим делом?
+5 r204#4 [калька; калька]
+ -1 What would he gain from meeting Kazami? | что ему даст встреча\nс казами?
+ E: That's true. Do you think it has\nto do with our case somehow?
+ O: это правда. думаешь, это как-то\nсвязано с нашим делом?
+ N: и то верно. думаешь, это как-то\nсвязано с нашим делом?
+ W: «that's true» → не «это правда»
+ +1 <color=ｍonologue>(Minister Kazami's name won't stop coming up.\nIs that just coincidence, or something more...?)</color> | <color=ｍonologue>(имя министра казами постоянно всплывает.\nэто просто совпадение или что-то большее...?)</color>
+6 r205#4 [смысл; смысл]
+ -1 That's true. Do you think it has\nto do with our case somehow? | и то верно. думаешь, это как-то\nсвязано с нашим делом?
+ E: <color=ｍonologue>(Minister Kazami's name won't stop coming up.\nIs that just coincidence, or something more...?)</color>
+ O: <color=ｍonologue>(имя министра казамы постоянно всплывает.\nэто просто совпадение или что-то большее...?)</color>
+ N: <color=ｍonologue>(имя министра казами постоянно всплывает.\nэто просто совпадение или что-то большее...?)</color>
+ W: «казама» → «казами»
+ +1 I don't know. Depends on what\nthe two of them were talking about. | не знаю. зависит от того,\nо чем они вдвоем говорили.
+7 r205#6 [смысл; смысл]
+ -1 It does seem a little strange.\nDo you think it has to do with our case? | это действительно немного странно.\nдумаешь, это как-то связано с нашим делом?
+ E: <color=ｍonologue>(Minister Kazami's name won't stop coming up.\nIs that just coincidence, or something more...?)</color>
+ O: <color=ｍonologue>(имя министра казамы все время всплывает.\nэто просто совпадение или что-то большее...?)</color>
+ N: <color=ｍonologue>(имя министра казами все время всплывает.\nэто просто совпадение или что-то большее...?)</color>
+ W: то же, вариант #6
+ +1 Not sure. Depends on what Kajihira and Kazami\nwere talking about. | не уверен. зависит от того, о чем кадзихира и казами\nговорили.
+8 r206#6 [смысл; смысл]
+ -1 <color=ｍonologue>(Minister Kazami's name won't stop coming up.\nIs that just coincidence, or something more...?)</color> | <color=ｍonologue>(имя министра казами все время всплывает.\nэто просто совпадение или что-то большее...?)</color>
+ E: Not sure. Depends on what Kajihira and Kazami\nwere talking about.
+ O: не уверен. зависит от того, о чем кадзихира и казама\nговорили.
+ N: не уверен. зависит от того, о чем кадзихира и казами\nговорили.
+ W: «казама» → «казами»
+ +1 In that case... maybe our Kajihira expert\ncan help us out with that. | в таком случае... может быть, наш эксперт по кадзихире\nпоможет нам разобраться.
+9 r211#4 [калька; калька]
+ -1 Oh yeah! | точно!
+ E: So you wanna know how\nKajihira and Kazami are connected?
+ O: итак, ты хочешь знать, как\nкадзихира и казама связаны?
+ N: значит, ты хочешь узнать,\nчто связывает кадзихиру и казами?
+ W: «so you wanna know how... are connected» → не «итак, ты хочешь знать, как... связаны»; «казама» → «казами»
+ +1 Yeah. Any way you can find that out? | ага. есть какой-нибудь способ это выяснить?
+10 r211#6 [калька; калька]
+ -1 There we go. | вот оно.
+ E: I get the picture. So, you wanna know\nhow Kajihira and Kazami are connected?
+ O: понял. значит, ты хочешь знать,\nкак кадзихира и казама связаны?
+ N: понял. значит, ты хочешь узнать,\nчто связывает кадзихиру и казами?
+ W: то же, вариант #6
+ +1 Yup. Any way you can\nfind that out? | да. есть какой-нибудь способ\nэто выяснить?
+11 r215#4 [единообразие; единообразие, имя/термин]
+ -1 Thanks. | спасибо.
+ E: You're still at the ADDC, yeah?\nJust gimme some time. I'll call you if I find anything.
+ O: ты все еще в црму, да?\nдай мне немного времени. я позвоню, если что-нибудь найду.
+ N: ты все еще в addc, да?\nдай мне немного времени. я позвоню, если что-нибудь найду.
+ W: «црму» — ошибочная аббревиатура; в сценах «addc», как в словаре
+ +1 Oh, Yagami-san. | о, ягами-сан.
+12 r215#6 [единообразие; единообразие, имя/термин]
+ -1 Thanks. | спасибо.
+ E: You're still at the ADDC, yeah?\nJust gimme some time. I'll call you if I find anything.
+ O: ты все еще в црму, да?\nдай мне немного времени. я позвоню, если что-нибудь найду.
+ N: ты все еще в addc, да?\nдай мне немного времени. я позвоню, если что-нибудь найду.
+ W: «црму» — ошибочная аббревиатура; в сценах «addc», как в словаре
+ +1 Um... Yagami-san? | эм... ягами-сан?
+13 r222#4 [калька; калька]
+ -1 At least that's what Saori-san said. | по крайней мере, так сказала саори-сан.
+ E: Anyway, I'll go ahead and drive him off.
+ O: в любом случае, я пойду и \n прогоню его.
+ N: ладно, пойду\nпрогоню его.
+ W: «anyway» → не «в любом случае»
+ +1 You'll be Genda-sensei's ace attorney\nbefore you know it. | ты станешь звездным адвокатом генды-сенсея\nраньше, чем ты думаешь.
+14 r222#6 [калька; калька]
+ -1 At least that's what Saori-san said. | по крайней мере, так сказала саори-сан.
+ E: Anyway, I'll go ahead and drive him off.
+ O: в любом случае, я пойду и \n прогоню его.
+ N: ладно, пойду\nпрогоню его.
+ W: «anyway» → не «в любом случае»
+ +1 You'll be Genda-sensei's ace attorney\nbefore you know it, Hoshino-kun. | ты станешь звездным адвокатом генды-сенсея\nраньше, чем ты думаешь, хошино-кун.
+15 r227#4 [калька; калька]
+ -1 Too much responsibility\nfor a guy my age, you know? | слишком большая ответственность\nдля парня моего возраста, понимаешь?
+ E: I think I make a much better\nsidekick for now.
+ O: я думаю, что пока что я гораздо лучший\nнапарник.
+ N: думаю, пока что из меня выйдет\nкуда лучший помощник.
+ W: «I make a much better sidekick» → не «я гораздо лучший напарник»
+ +1 Okay, but when that gets old? | ладно, а когда это надоест?
+16 r227#6 [калька; калька]
+ -1 I mean, it's too much responsibility\nfor a guy like me. | в смысле, это слишком большая ответственность\nдля такого парня, как я.
+ E: I think I make a much\nbetter sidekick for now.
+ O: я думаю, что пока что я гораздо\nлучший напарник.
+ N: думаю, пока что из меня выйдет\nкуда лучший помощник.
+ W: то же, вариант #6
+ +1 Okay, but when that gets old? | ладно, а когда это надоест?
+17 r232#4 [калька; калька]
+ -1 I'll see you later! | увидимся позже!
+ E: <color=ｍonologue>(Guess I'm on standby 'til\nSugiura gets in touch with me.)</color>
+ O: <color=ｍonologue>(полагаю, я в режиме ожидания, пока\nсугиура не свяжется со мной.)</color>
+ N: <color=ｍonologue>(похоже, придётся ждать, пока\nсугиура не свяжется со мной.)</color>
+ W: «I'm on standby» → не «полагаю, я в режиме ожидания»
+ +1 Yagami-san? It's Sugiura. | ягами-сан? это сугиура.
+18 r232#6 [калька; калька]
+ -1 I should be going. | мне пора идти.
+ E: <color=ｍonologue>(Guess I'm on standby 'til\nSugiura gets in touch with me.)</color>
+ O: <color=ｍonologue>(полагаю, я в режиме ожидания, пока\nсугиура не свяжется со мной.)</color>
+ N: <color=ｍonologue>(похоже, придётся ждать, пока\nсугиура не свяжется со мной.)</color>
+ W: «I'm on standby» → не «полагаю, я в режиме ожидания»
+ +1 Hello? It's Sugiura. | алло? это сугиура.
+19 r236#4 [калька; калька]
+ -1 Unfortunately, yeah.\nHow do you all know this place? | к сожалению, да.\nоткуда вы все знаете это место?
+ E: Just gotta have connections?\nAnyway, I'll see you there.
+ O: просто нужны связи?\nв любом случае, увидимся там.
+ N: надо просто иметь связи.\nладно, увидимся там.
+ W: «anyway» → не «в любом случае»
+ +1 You got here faster than I thought\nyou would, Yagami-san. | ты добрался сюда быстрее, чем я думал,\nягами-сан.
+20 r236#6 [калька; калька]
+ -1 Unfortunately, yeah.\nIs it really that famous? | к сожалению, да.\nэто действительно настолько известное место?
+ E: Only if you've got the connections.\nAnyways, I'll see you there.
+ O: только если у тебя есть связи.\nв любом случае, увидимся там.
+ N: только если у тебя есть связи.\nладно, увидимся там.
+ W: то же, вариант #6
+ +1 You're faster than I thought, Yagami-san. | ты быстрее, чем я думал, ягами-сан.

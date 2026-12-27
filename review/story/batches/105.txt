@@ -1,0 +1,302 @@
+## speech_list_judge_main_c09
+1 r434
+ E: But I didn't ask him about any of that.\nDidn't really care, either.
+ R: но я не спрашивал его ни о чем из этого.\nмне тоже было все равно.
+2 r435#4
+ E: Until one day, Okubo gave up his years of sobriety,\nstarted drinking... and stabbed his girlfriend to death.
+ R: пока однажды окубо не отказался от своих лет трезвости,\nначал пить... и зарезал свою девушку.
+3 r435#6
+ E: Until one day... it happened. After years of\nsobriety, he relapsed and stabbed his girlfriend.
+ R: пока однажды... это случилось. после многих лет\nтрезвости он сорвался и зарезал свою девушку.
+4 r436
+ E: And what, you think that's your fault?
+ R: и что, ты думаешь, что это \n твоя вина?
+5 r437
+ E: <color=ｍonologue>(Why did Shinpei Okubo kill Emi Terasawa?\nIf it's anyone's fault...)</color>
+ R: <color=ｍonologue>(почему шинпей окубо убил эми терасаву?\nесли это чья-то вина...)</color>
+6 r438#4
+ E: Even so, I don't think your old man\ndid anything wrong.
+ R: тем не менее, я не думаю, что твой старик\nсделал что-то не так.
+7 r438#6
+ E: Your old man did nothing wrong. He did what\na defense lawyer's supposed to do.
+ R: твой старик ничего не сделал неправильно. он сделал то,\nчто должен делать адвокат защиты.
+8 r439#4
+ E: Our job's showing that the prosecution doesn't\nhave enough evidence. Not finding the truth.
+ R: наша работа — показать, что у обвинения нет\nдостаточно доказательств. не найти правду.
+9 r439#6
+ E: We question the prosecution, find holes in their story,\nand doubt their evidence. We don't go hunt down the truth!
+ R: мы ставим под сомнение обвинение, находим дыры в их истории\nи сомневаемся в их доказательствах. мы не ищем правду!
+10 r441#4
+ E: And when you defended Okubo the first time around,\nthat's exactly what you did.
+ R: и когда ты защищал окубо в первый раз,\nты сделал именно это.
+11 r441#6
+ E: And you... Back when you defended Okubo,\nyou did the defense's job perfectly.
+ R: и ты... тогда, когда ты защищал окубо,\nты прекрасно справился с работой защиты.
+12 r442#4
+ E: Listen to me, Yagami.\nYou didn't do anything wrong.
+ R: послушай меня, ягами.\nты не сделал ничего плохого.
+13 r442#6
+ E: Listen to me.\nYou didn't do anything wrong.
+ R: послушай меня.\nты не сделал ничего плохого.
+14 r443#4
+ E: Sure, I get what you're saying.
+ R: конечно, я понимаю, что ты говоришь.
+15 r443#6
+ E: I hear what you're saying, sensei.
+ R: я слышу, что ты говоришь, сенсей.
+16 r444#4
+ E: But a girl burned to death because I was good\nat my job. Ever think about how that feels?
+ R: но девушка сгорела заживо, потому что я был хорош\nв своей работе.  ты когда-нибудь думал о том, каково это?
+17 r444#6
+ E: But... thanks to my defense, an innocent girl\nburned to death. How am I <font_kind=yakuza_italic>supposed</font_kind> to feel?
+ R: но... благодаря моей защите невинная девушка\nсгорела заживо. что я должен чувствовать?
+18 r445
+ E: What?
+ R: что?
+19 r446#4
+ E: It's easy to sit back and tell me I did nothing\nwrong, but put yourself in my shoes.
+ R: легко сидеть сложа руки и говорить мне, что я ничего\nне сделал неправильно, но поставь себя на мое место.
+20 r446#6
+ E: It's easy to sit back and tell me how to feel now,\nbut what if this happened to you!?
+ R: легко сидеть сложа руки и говорить мне, что я должен чувствовать,\nно что если бы это случилось с тобой!?
+21 r447#4
+ E: Could you say you did the right thing?
+ R: мог бы ты сказать, что поступил \n правильно?
+22 r447#6
+ E: You'd just <font_kind=yakuza_italic>get over</font_kind> it?
+ R: ты бы просто смирился с этим?
+23 r448#4
+ E: That's enough! How long are you gonna\nlet this dominate your life!?
+ R: довольно! как долго ты будешь\nпозволять этому управлять твоей жизнью!?
+24 r448#6
+ E: That's enough! Dammit...\nHow long are you gonna let this dominate your life!?
+ R: довольно! черт возьми...\nкак долго ты будешь позволять этому управлять твоей жизнью!?
+25 r449
+ E: ...For as long as I live.
+ R: ...до конца моей жизни.
+26 r451#4
+ E: Yagami speaking.
+ R: ягами слушает.
+27 r451#6
+ E: It's Yagami.
+ R: это ягами.
+28 r452#4
+ E: Hey, it's Hoshino.\nI've arranged our chat with Okubo.
+ R: привет, это хошино.\nя договорился о нашей беседе с окубо.
+29 r452#6
+ E: It's Hoshino.\nI've arranged our chat with Okubo.
+ R: это хошино.\nя договорился о нашей беседе с окубо.
+30 r453
+ E: Meet me at the taxi stand on West Shichifuku Street.\nI'm on my way there now.
+ R: встретимся на стоянке такси на западной улице шичифуку.\nя сейчас еду туда.
+31 r454#4
+ E: Got it, thanks.
+ R: понял, спасибо.
+32 r454#6
+ E: Got it. Thanks.
+ R: понял. спасибо.
+33 r455
+ E: I appreciate the concern.
+ R: я ценю заботу.
+34 r456#4
+ E: I've said all I wanted to say.\nIt's fine.
+ R: я сказал все, что хотел сказать.\nвсе в порядке.
+35 r456#6
+ E: I said my piece.\nNothing more to say.
+ R: я высказался.\nбольше нечего сказать.
+36 r457#4
+ E: I half knew you weren't\ngonna listen anyway.
+ R: я наполовину знал, что ты все равно не\nбудешь слушать.
+37 r457#6
+ E: Knew you weren't gonna\nlisten anyway.
+ R: знал, что ты все равно не\nбудешь слушать.
+38 r458
+ E: Genda-sensei.
+ R: генда-сенсей.
+39 r459
+ E: Hm?
+ R: хм?
+40 r460#4
+ E: You and I both saw what happens when you don't\npursue the truth. I can't let that go. I won't.
+ R: мы оба видели, что происходит, когда не\nищешь правду. я не могу с этим смириться. не буду.
+41 r460#6
+ E: You and I both saw what happens when you don't\npursue the truth. I can't... I'll never let that go.
+ R: мы оба видели, что происходит, когда не\nищешь правду. я не могу... я никогда с этим не смирюсь.
+42 r461#4
+ E: Over here, Yagami-san!
+ R: здесь, ягами-сан!
+43 r461#6
+ E: Oh, Yagami-san! Over here!
+ R: о, ягами-сан! здесь!
+44 r462#4
+ E: We're finally going to see Okubo...\nGo ahead and get in, Yagami-san.
+ R: мы наконец-то увидим окубо...\nсадитесь, ягами-сан.
+45 r462#6
+ E: We're finally going to see Okubo...\nGo ahead and get in.
+ R: мы наконец-то увидим окубо...\nсадитесь.
+46 r463#4
+ E: The prosecution had more than enough evidence\nto convict you for Emi's murder.
+ R: у обвинения было более чем достаточно доказательств,\nчтобы осудить тебя за убийство эми.
+47 r463#6
+ E: Everything pointed to you killing Emi-chan.\nThey had all the proof they needed.
+ R: все указывало на то, что ты убил эми-чан.\nу них были все необходимые доказательства.
+48 r464#4
+ E: It was an open and shut case.\nThere was nothing we could do.
+ R: это было очевидное дело.\nмы ничего не могли сделать.
+49 r464#6
+ E: We couldn't do anything against\nthat kind of evidence.
+ R: мы ничего не могли поделать против\nтаких улик.
+50 r465#4
+ E: Of course not. How am I gonna win when my own\nlawyer doesn't believe I'm innocent?
+ R: конечно, нет. как я могу выиграть, когда мой собственный\nадвокат не верит в мою невиновность?
+51 r465#6
+ E: Of course we couldn't. Even you...\nYou had already condemned me.
+ R: конечно, не могли. даже ты...\nты уже осудил меня.
+52 r467#4
+ E: Don't think I couldn't tell.
+ R: не думай, что я не мог \n сказать.
+53 r467#6
+ E: Don't think I didn't notice.
+ R: не думай, что я не заметил.
+54 r468#4
+ E: Every time you went up there and tried to clear my\nname... you looked like you were gonna puke.
+ R: каждый раз, когда ты поднимался туда и пытался очистить мое\nимя... ты выглядел так, будто тебя сейчас стошнит.
+55 r468#6
+ E: Whenever you were up there defending me...\nI saw it in your face. You looked ready to puke.
+ R: всякий раз, когда ты был там, защищая меня...\nя видел это по твоему лицу. ты выглядел так, будто тебя сейчас стошнит.
+56 r470#4
+ E: So, um... Okubo-san.\nYou really didn't do it either time?
+ R: итак, эм... окубо-сан.\nвы действительно не делали этого ни в один из раз?
+57 r470#6
+ E: Um... so... in both cases,\nyou were truly innocent?
+ R: эм... так... в обоих случаях\nвы были действительно невиновны?
+58 r471#4
+ E: That's what I've been saying all along.
+ R: это то, что я говорил все \n это время.
+59 r471#6
+ E: I've been saying that\nall along.
+ R: я твердил это\nс самого начала.
+60 r472
+ E: My name is Hoshino,\nfrom the Genda Law office.
+ R: меня зовут хошино,\nя из юридической фирмы "генда".
+61 r473#4
+ E: If you don't mind, we have a theory about\nthe ADDC incident you were on trial for.
+ R: если не возражаете, у нас есть теория о\nтом инциденте в addc, по которому вас судили.
+62 r473#6
+ E: Yagami-san and I... We're working on a theory.\nOne that concerns the case at the ADDC.
+ R: мы с ягами-сан… работаем над одной теорией.\nона касается дела в addc.
+63 r474#4
+ E: I do mind.\nIt doesn't have anything to do with me.
+ R: возражаю.\nэто не имеет ко мне никакого отношения.
+64 r474#6
+ E: And?\nIt doesn't have anything to do with me.
+ R: и?\nэто не имеет ко мне никакого отношения.
+65 r475#4
+ E: But don't you want to know\nwho really killed Waku-san?
+ R: но разве вы не хотите знать,\nкто на самом деле убил ваку-сана?
+66 r475#6
+ E: But... don't you want to know\nwho the real killer is?
+ R: но… разве вы не хотите знать,\nкто настоящий убийца?
+67 r477#4
+ E: It was an ADDC researcher\nby the name of Yoji Shono.
+ R: это был исследователь addc\nпо имени йоджи шоно.
+68 r477#6
+ E: It was an ADDC researcher.\nYoji Shono.
+ R: это был исследователь addc.\nйоджи шоно.
+69 r478
+ E: I remember him.
+ R: я его помню.
+70 r479#4
+ E: But... You're saying... he did it?\nWhy though?
+ R: но… вы говорите… он это сделал?\nно зачем?
+71 r479#6
+ E: Huh...? But he's the killer? Why?
+ R: а…? но он убийца? зачем?
+72 r480
+ E: Here, let me explain.
+ R: позвольте мне объяснить.
+73 r482#4
+ E: Waku-san's death was an AD-9 related accident.\nThat's our theory, at least.
+ R: смерть ваку-сана была несчастным случаем, связанным с ad-9.\nпо крайней мере, такова наша теория.
+74 r482#6
+ E: We did some digging. Waku-san's death was an\n AD-9-related accident... At least, that's our theory.
+ R: мы немного покопались. смерть ваку-сана была несчастным случаем, связанным с ad-9…\nпо крайней мере, такова наша теория.
+75 r483#4
+ E: The drug must have killed him on the spot.\nShono panicked, searching for a place to hide the body.
+ R: препарат, должно быть, убил его на месте.\nшоно запаниковал, ища место, чтобы спрятать тело.
+76 r483#6
+ E: Shono was testing some drugs, but when they killed\nthe patient, he panicked and tried to hide the body. So...
+ R: шоно тестировал какие-то препараты, но когда они убили\nпациента, он запаниковал и попытался спрятать тело. так что...
+77 r484#4
+ E: Which led him to my truck, huh?
+ R: что привело его к моему грузовику?
+78 r484#6
+ E: So he went to my truck?\nThat's why this happened?
+ R: значит, он пошел к моему грузовику?\nвот почему это случилось?
+79 r485#4
+ E: Yeah. It must've been the only option\nhe could think of.
+ R: да. должно быть, это был единственный вариант,\nкоторый он мог придумать.
+80 r485#6
+ E: Yup. It must've been the only option\nShono could think of.
+ R: ага. должно быть, это был единственный вариант,\nкоторый мог придумать шоно.
+81 r486#4
+ E: Things may have turned out differently\nhad you actually reported finding Waku-san's body.
+ R: все могло бы сложиться иначе,\nесли бы вы сообщили о находке тела ваку-сана.
+82 r486#6
+ E: Makes me think. If you'd reported finding the body,\nthings might have turned out pretty differently.
+ R: заставляет задуматься. если бы вы сообщили о находке тела,\nвсе могло бы сложиться совсем иначе.
+83 r487
+ E: <color=ｍonologue>(Maybe the police would have actually\nsuspected Shono instead.)</color>
+ R: <color=ｍonologue>(может быть, полиция бы тогда\nзаподозрила шоно.)</color>
+84 r488#4 [кальк]
+ E: But as we both know,\nthat's not what happened.
+ R: но, как мы оба знаем,\nэто не то, что произошло.
+85 r488#6
+ E: But... we both know that's\nnot what happened.
+ R: но… мы оба знаем, что это\nне то, что произошло.
+86 r489#4
+ E: So all this...\nwas because I buried the body?
+ R: так что все это…\nиз-за того, что я закопал тело?
+87 r489#6
+ E: So all this... was because\nI buried the body?
+ R: так что все это… из-за того, что\nя закопал тело?
+88 r490
+ E4: It was a better stroke of luck\nthan Shono could have ever asked for.
+ E6: It was a better stroke of luck\nthan Shono could ever have asked for.
+ R: это была большая удача,\nчем шоно мог когда-либо просить.
+89 r491#4
+ E: After all,\nthe cops never even suspected him.
+ R: в конце концов,\nполиция даже не подозревала его.
+90 r491#6
+ E: After all, the cops never\neven suspected him.
+ R: в конце концов, полиция даже\nне подозревала его.
+91 r492
+ E: Yagami-san.
+ R: ягами-сан.
+92 r493#4
+ E: What's up?
+ R: что такое?
+93 r493#6
+ E: Mm?
+ R: мм?
+94 r494#4
+ E: I think I'm going to head back to Genda's.\nWhat are you up to tonight?
+ R: думаю, я вернусь в "генду".\nчто ты будешь делать сегодня вечером?
+95 r494#6
+ E: I think I'm going to head back to work.\nWhat are you up to tonight?
+ R: думаю, я вернусь на работу.\nчто ты будешь делать сегодня вечером?
+96 r495
+ E: Not sure yet.
+ R: пока не знаю.
+97 r496#4
+ E: I think maybe I'll swing by Tender.
+ R: думаю, может, загляну в "тендер".
+98 r496#6
+ E: Maybe... I'll swing by Tender.
+ R: может быть… загляну в "тендер".
+99 r497#4
+ E: ...I could use a drink.
+ R: …не помешал бы выпить.
+100 r497#6
+ E: That was... I could use a drink.
+ R: это было… не помешал бы выпить.

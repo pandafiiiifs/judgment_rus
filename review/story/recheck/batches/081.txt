@@ -1,0 +1,162 @@
+## speech_list_judge_main_c07
+1 r98#6 [калька; калька]
+ -1 Sure. Lemme know if\nyou need any more help. | конечно. дай знать, если\nтебе понадобится ещё помощь.
+ E: (A full night's sleep sounds pretty good\nright about now.)
+ O: (полный ночной сон сейчас бы очень \n пригодился.)
+ N: (хорошенько выспаться сейчас\nбыло бы очень кстати.)
+ W: «a full night's sleep sounds pretty good» → не «полный ночной сон сейчас бы пригодился»
+ +1 (I've gotta get over to Genda's office.\nI hope Hoshino-kun found some info...) | (мне нужно попасть в офис генды.\nнадеюсь, хошино-кун нашел какую-нибудь информацию...)
+2 r102#4 [смысл; смысл]
+ -1 Kaito-san. You're here early. | кайто-сан. ты рано.
+ E: Early bird nabs the murderer, yeah?\nHoshino-kun dug up some dirt on Hashiki.
+ O: кто рано встает, того и убийца ждет, да?\nхошино-кун накопал кое-какой компромат на хашики.
+ N: кто рано встаёт, тот убийцу ловит, да?\nхошино-кун накопал кое-какой компромат на хашики.
+ W: «early bird nabs the murderer» — ранняя пташка ловит убийцу, а не «того и убийца ждет»
+ +1 I heard the Kyorei Clan\nattacked Mafuyu last night. | я слышал, клан кёрей\nнапал на мафую прошлой ночью.
+3 r105#6 [калька; калька]
+ -1 Ah. You already talked to her? | а. ты уже говорил с ней?
+ E: Yeah. But... she seemed a little happy.\nMaybe because you're the one who rescued her.
+ O: да. но... она казалась немного счастливой.\nможет быть, потому что ты ее спас.
+ N: да. но... она выглядела даже довольной.\nможет быть, потому что спас её именно ты.
+ W: «she seemed a little happy» → не «казалась немного счастливой»
+ +1 Yagami-san. | ягами-сан.
+4 r107#4 [калька; калька]
+ -1 Yagami-san! | ягами-сан!
+ E: Is Genda-sensei still out of commission?
+ O: генда-сенсей всё ещё вне игры?
+ N: генда-сенсей всё ещё не в строю?
+ W: «out of commission» → не «вне игры»
+ +1 No, he'll be here this afternoon. He didn't sound\nvery energetic when we spoke, though. | нет, он будет здесь сегодня днем. правда, он говорил не очень\nбодро, когда мы разговаривали.
+5 r107#6 [калька; калька]
+ -1 Yagami-san. | ягами-сан.
+ E: Is Genda-sensei still out of commission?
+ O: генда-сенсей всё ещё вне игры?
+ N: генда-сенсей всё ещё не в строю?
+ W: «out of commission» → не «вне игры»
+ +1 No, he'll be here this afternoon.\nThough he didn't sound very energetic. | нет, он будет здесь сегодня днем.\nхотя говорил он не очень бодро.
+6 r118#4 [калька; калька]
+ -1 Yes. Apparently he was\ncomatose the entire time. | да. видимо, он\nвсё это время был в коме.
+ E: <color=ｍonologue>(Doesn't sound quite as premeditated\nas Kajihira was making it seem.)</color>
+ O: <color=ｍonologue>(звучит не так преднамеренно,\nкак представлял каджихира.)</color>
+ N: <color=ｍonologue>(не очень-то похоже на спланированное убийство,\nкак его описывал каджихира.)</color>
+ W: «doesn't sound as premeditated» → не «звучит не так преднамеренно»
+ +1 Were there any witnesses? | свидетели были?
+7 r118#6 [калька; калька]
+ -1 Yes. It seems he was comatose\nthe entire time. | да. кажется, он был в коме\nвсё это время.
+ E: <color=ｍonologue>(Doesn't sound quite as premeditated\nas Kajihira was making it seem.)</color>
+ O: <color=ｍonologue>(звучит не так преднамеренно,\nкак представлял каджихира.)</color>
+ N: <color=ｍonologue>(не очень-то похоже на спланированное убийство,\nкак его описывал каджихира.)</color>
+ W: «doesn't sound as premeditated» → не «звучит не так преднамеренно»
+ +1 Were there any witnesses? | свидетели были?
+8 r119#4 [калька; калька]
+ -1 <color=ｍonologue>(Doesn't sound quite as premeditated\nas Kajihira was making it seem.)</color> | <color=ｍonologue>(не очень-то похоже на спланированное убийство,\nкак его описывал каджихира.)</color>
+ E: Were there any witnesses?
+ O: были ли свидетели?
+ N: свидетели были?
+ W: «were there any witnesses?» → не «были ли свидетели?»
+ +1 Not to the crime itself, no. | нет, самого преступления никто не видел.
+9 r119#6 [калька; калька]
+ -1 <color=ｍonologue>(Doesn't sound quite as premeditated\nas Kajihira was making it seem.)</color> | <color=ｍonologue>(не очень-то похоже на спланированное убийство,\nкак его описывал каджихира.)</color>
+ E: Were there any witnesses?
+ O: были ли свидетели?
+ N: свидетели были?
+ W: «were there any witnesses?» → не «были ли свидетели?»
+ +1 Nobody actually witnessed\nthe crime itself. | никто не видел\nсамого преступления.
+10 r126#4 [калька; калька]
+ -1 As far as I can tell, the police never found him.\nBut who knows how hard they looked, right? | насколько я могу судить, полиция так и не нашла его.\nно кто знает, как усердно они искали, верно?
+ E: And... that's all I could find.\nLittle more than a general overview.
+ O: и... это всё, что я смог найти.\nнемного больше, чем общий обзор.
+ N: и... это всё, что я смог найти.\nпо сути, лишь общая картина.
+ W: «little more than a general overview» → не «немного больше, чем общий обзор»
+ +1 Thanks, Hoshino-kun.\nThis is great for now. | спасибо, хошино-кун.\nэтого пока достаточно.
+11 r126#6 [калька; калька]
+ -1 As far as I can tell, the police never\ngot anywhere searching for him. | насколько я могу судить, полиция так и не\nсмогла его найти.
+ E: And... that about sums up all I could find.\nJust a general overview, really.
+ O: и... это всё, что я смог найти.\nпросто общий обзор, на самом деле.
+ N: и... это всё, что я смог найти.\nв общем-то, лишь общая картина.
+ W: то же, вариант #6
+ +1 Nah. This is great for now. | да брось. этого пока достаточно.
+12 r127#6 [смысл; смысл]
+ -1 And... that about sums up all I could find.\nJust a general overview, really. | и... это всё, что я смог найти.\nв общем-то, лишь общая картина.
+ E: Nah. This is great for now.
+ O: не за что. этого пока достаточно.
+ N: да брось. этого пока достаточно.
+ W: «nah» — ответ на скромность хошино, а не «не за что»
+ +1 According to Kajihira, Hashiki's murder\nwas premeditated? | по словам каджихиры, убийство хашики\nбыло преднамеренным?
+13 r132#4 [калька; калька]
+ -1 Yeah, I was thinking the same thing. | да, я думал о том же.
+ E: If the culprit intended to kill Hashiki, wouldn't\nhe have finished the job? Seems kind of sloppy.
+ O: если бы преступник намеревался убить хашики, разве он\nне закончил бы дело? кажется немного небрежным.
+ N: если бы преступник намеревался убить хашики, разве он\nне закончил бы дело? как-то небрежно.
+ W: «seems kind of sloppy» → не «кажется немного небрежным»
+ +1 On the other hand, if it was just an unfortunate run-in,\nthe circumstances would make more sense. | с другой стороны, если это была просто неудачная стычка,\nвсё выглядело бы логичнее.
+14 r133#4 [калька; калька]
+ -1 If the culprit intended to kill Hashiki, wouldn't\nhe have finished the job? Seems kind of sloppy. | если бы преступник намеревался убить хашики, разве он\nне закончил бы дело? как-то небрежно.
+ E: On the other hand, if it was just an unfortunate run-in,\nthe circumstances would make more sense.
+ O: с другой стороны, если это была просто неудачная стычка,\nобстоятельства имели бы больше смысла.
+ N: с другой стороны, если это была просто неудачная стычка,\nвсё выглядело бы логичнее.
+ W: «the circumstances would make more sense» → не «обстоятельства имели бы больше смысла»
+ +1 I dunno,\nI think it's the other way around. | не знаю,\nдумаю, всё наоборот.
+15 r140#4 [калька; калька]
+ -1 Yes, do tell. | да, расскажи.
+ E: Just look at the end result. Hashiki died,\nand whoever's responsible got away with it.
+ O: просто посмотри на конечный результат. хашики умер,\nа виновный ушел от ответственности.
+ N: посмотри, чем всё кончилось. хашики умер,\nа виновный ушел от ответственности.
+ W: «just look at the end result» → не «просто посмотри на конечный результат»
+ +1 Now imagine if the cops found him dead in that alley.\nThat alone'd be cause for investigation. | а теперь представь, что копы нашли его мертвым в том переулке.\nодин этот факт стал бы поводом для расследования.
+16 r140#6 [калька; калька]
+ -1 Yeah. What do you mean? | да. что ты имеешь в виду?
+ E: Just take a look at the end result.\nHashiki died, and whoever's responsible got away scot-free.
+ O: просто посмотри на конечный результат.\nхашики умер, а виновный остался безнаказанным.
+ N: посмотри, чем всё кончилось.\nхашики умер, а виновный остался безнаказанным.
+ W: то же, вариант #6
+ +1 If the cops found him dead in that alley,\nthey'd be all over that investigation. | если бы копы нашли его мертвым в том переулке,\nони бы развернули целое расследование.
+17 r143#6 [калька; калька]
+ -1 But, if they just find him out cold,\nthey peg it as just another street brawl. | но, если они просто найдут его без сознания,\nони спишут это на очередную уличную драку.
+ E: They recognize that shit.\nHappens in Kamurocho every day.
+ O: они знают такое.\nв камурочо это случается каждый день.
+ N: у них на такое глаз намётан.\nв камурочо это случается каждый день.
+ W: «they recognize that shit» → не «они знают такое»
+ +1 True. | верно.
+18 r144#4 [калька; калька]
+ -1 I mean, that's just another day\nin Kamurocho, right? | в смысле, это обычное дело\nв камурочо, верно?
+ E: True enough.
+ O: вполне верно.
+ N: и то верно.
+ W: «true enough» → не «вполне верно»
+ +1 I suppose the incident never made the news\nbecause his death didn't come until so much later. | думаю, в новости этот случай не попал,\nпотому что умер он гораздо позже.
+19 r145#4 [калька; калька]
+ -1 True enough. | и то верно.
+ E: I suppose the incident never made the news\nbecause his death didn't come until so much later.
+ O: полагаю, инцидент не попал в новости\nпотому, что его смерть наступила гораздо позже.
+ N: думаю, в новости этот случай не попал,\nпотому что умер он гораздо позже.
+ W: «I suppose the incident never made the news» → не «полагаю, инцидент не попал»
+ +1 Despite how well-known he was in the\nscientific community, that is. | хотя в научном\nсообществе он был довольно известен.
+20 r152#4 [калька; калька]
+ -1 <color=ｍonologue>(Not sure I do, actually.)</color> | <color=ｍonologue>(если честно, не совсем.)</color>
+ E: I admit it would make sense.
+ O: должен признать, это имело бы смысл.
+ N: должен признать, это было бы логично.
+ W: «it would make sense» → не «это имело бы смысл»
+ +1 But we can't say for sure\nwithout evidence. | но без доказательств\nнаверняка не скажешь.
+21 r152#6 [калька; калька]
+ -1 <color=ｍonologue>(Not sure I do, actually.)</color> | <color=ｍonologue>(если честно, не совсем.)</color>
+ E: Well... it <font_kind=yakuza_italic>would</font_kind> make sense.
+ O: ну... это имело бы смысл.
+ N: ну... это было бы логично.
+ W: то же, вариант #6
+ +1 Still, we can't say for sure\nwithout evidence. | и всё же без доказательств\nнаверняка не скажешь.
+22 r153#4 [калька; калька]
+ -1 I admit it would make sense. | должен признать, это было бы логично.
+ E: But we can't say for sure\nwithout evidence.
+ O: но без доказательств мы не можем \n быть уверены.
+ N: но без доказательств\nнаверняка не скажешь.
+ W: «we can't say for sure» → не «мы не можем быть уверены»
+ +1 ...More or less. | ...ну, в общем, да.
+23 r153#6 [калька; калька]
+ -1 Well... it <font_kind=yakuza_italic>would</font_kind> make sense. | ну... это было бы логично.
+ E: Still, we can't say for sure\nwithout evidence.
+ O: тем не менее, без доказательств мы \n не можем быть уверены.
+ N: и всё же без доказательств\nнаверняка не скажешь.
+ W: то же; «тем не менее» — калька
+ +1 Guess not. | пожалуй.

@@ -1,0 +1,162 @@
+## speech_list_judge_main_c07
+1 r388#4 [калька; калька]
+ -1 I mean, she can't have had a dessert\nfrom a store that just opened. | в смысле, она не могла попробовать десерт\nиз магазина, который только что открылся.
+ E: Heh, that's my Yagami-shi.\nShould be easy to keep going from here.
+ O: хех, это мой ягами-ши.\nдальше должно быть легко.
+ N: хех, вот это мой ягами-ши.\nдальше должно быть легко.
+ W: «that's my Yagami-shi» → не «это мой ягами-ши»
+ +1 Yeah. Let's toss "Kamurocho" into the mix. | ага. давай добавим ещё "камурочо".
+2 r388#6 [калька; калька]
+ -1 Yeah. I figure if the shop only just opened,\nshe probably hasn't tried any of their stuff. | да. я подумал, что если магазин только что открылся,\nона, вероятно, ещё ничего там не пробовала.
+ E: That's my Yagami-shi. Should be easy\nto keep going from here.
+ O: это мой ягами-ши. дальше должно быть\nлегко.
+ N: вот это мой ягами-ши. дальше должно быть\nлегко.
+ W: то же, вариант #6
+ +1 Yup. Let's toss "Kamurocho"\ninto the mix. | ага. давай добавим\nещё "камурочо".
+3 r389#4 [калька; калька]
+ -1 Heh, that's my Yagami-shi.\nShould be easy to keep going from here. | хех, вот это мой ягами-ши.\nдальше должно быть легко.
+ E: Yeah. Let's toss "Kamurocho" into the mix.
+ O: ага. давай добавим "камурочо" в смесь.
+ N: ага. давай добавим ещё "камурочо".
+ W: «toss into the mix» → не «добавим в смесь»
+ +1 That did it! | вот оно!
+4 r389#6 [калька; калька]
+ -1 That's my Yagami-shi. Should be easy\nto keep going from here. | вот это мой ягами-ши. дальше должно быть\nлегко.
+ E: Yup. Let's toss "Kamurocho"\ninto the mix.
+ O: ага. давай добавим "камурочо"\nв смесь.
+ N: ага. давай добавим\nещё "камурочо".
+ W: то же, вариант #6
+ +1 Nice! That did it! | отлично! вот оно!
+5 r394#6 [калька; калька]
+ -1 Hold on, Yagami-shi, aren't those limited stock?\nAre there even any left? | погоди, ягами-ши, разве их количество не ограничено?\nостались ли они вообще?
+ E: Guess I'd better go find out, right?
+ O: тогда, пожалуй, мне лучше пойти и \n узнать, верно?
+ N: вот и проверю.
+ W: «guess I'd better go find out, right?» → не «мне лучше пойти и узнать, верно?»
+ +1 If this is for your sweetheart or some other\nplan you're cooking, I hope she loves it! | если это для твоей возлюбленной или для какого-то другого\nтвоего плана, надеюсь, ей понравится!
+6 r395#4 [калька; калька]
+ -1 Guess I should get moving, then. | тогда, пожалуй, мне стоит поторопиться.
+ E: Heh. I don't know who you're going through all this trouble for...\nbut she's a lucky girl. Good luck, Yagami-shi.
+ O: хех. я не знаю, ради кого ты идёшь на все эти трудности...\nно ей повезло. удачи, ягами-ши.
+ N: хех. не знаю, ради кого ты так стараешься...\nно ей повезло. удачи, ягами-ши.
+ W: «going through all this trouble» → не «идёшь на все эти трудности»
+ +1 Gotta run, Tsukumo.\nThanks again! | мне пора, цукумо.\nещё раз спасибо!
+7 r414#4 [калька; калька]
+ -1 Somebody might see you shaking this poor guy down\nand call the cops. Heck, I'll do it myself. | кто-нибудь может увидеть, как вы трясете этого беднягу,\nи вызвать копов. да я сам это сделаю.
+ E: Hmph. You think you're safe 'cause\nyou're a civilian, huh? Well think again.
+ O: хмф. думаешь, ты в безопасности, потому что\nты гражданский, а? ну, подумай еще раз.
+ N: хмф. думаешь, раз ты гражданский,\nтебя не тронут? ошибаешься.
+ W: «think again» → не «подумай еще раз»
+ +1 C'mon, let's wreck this shithead and show\nthese Kyoto fucks how things work 'round here! | давайте разберемся с этим мудаком и покажем этим киотским хмырям,\nкак здесь все устроено!
+8 r414#6 [калька; калька]
+ -1 Somebody might see you shaking this poor guy down\nand call the cops. Heck, I'll do it myself. | кто-нибудь может увидеть, как вы трясете этого беднягу,\nи вызвать копов. черт, да я сам это сделаю.
+ E: Hmph. You think you're safe 'cause you're a civilian, huh?\nWell, think again.
+ O: хмф. думаешь, ты в безопасности, потому что ты гражданский, а?\nну, подумай еще раз.
+ N: хмф. думаешь, раз ты гражданский, тебя не тронут?\nошибаешься.
+ W: то же, вариант #6
+ +1 C'mon, let's wreck this shithead\nand show these Kyoto fucks how things work 'round here! | давайте разберемся с этим мудаком\nи покажем этим киотским хмырям, как здесь все устроено!
+9 r431#4 [калька; калька]
+ -1 There still should be some of those left. | там еще должно что-то остаться.
+ E: Wow, you guys are the real deal.\nThink I could buy one?
+ O: вот это да, вы настоящие профи.\nдумаю, я мог бы купить один?
+ N: вот это да, вот это сервис.\nа можно мне купить один?
+ W: «think I could buy one?» → не «думаю, я мог бы купить один?»
+ +1 You can have one for free after what you did today.\nI insist. | можете взять один бесплатно после того, что вы сегодня сделали.\nя настаиваю.
+10 r431#6 [калька; калька]
+ -1 There should still be\nsome of those left. | там еще должно\nчто-то остаться.
+ E: Wow, you guys are the real deal.\nSo... think I could buy one?
+ O: вот это да, вы настоящие профи.\nтак... думаю, я мог бы купить один?
+ N: вот это да, вот это сервис.\nтак... а можно мне купить один?
+ W: то же, вариант #6
+ +1 You can have one for free after what you did today!\nI insist. | можете взять один бесплатно после того, что вы сегодня сделали!\nя настаиваю.
+11 r442#4 [калька; калька]
+ -1 Sorry, do you mind if I talk\nto Saori-san real quick? | извините, можно мне поговорить\nс саори-сан?
+ E: This comes first.\nWe've got business.
+ O: это важнее.\nу нас есть дело.
+ N: сначала дело.\nнам нужно поговорить.
+ W: «this comes first. we've got business» → не «это важнее. у нас есть дело»
+ +1 Huh? | а?
+12 r442#6 [калька; калька]
+ -1 Ah, sorry. You mind if I\ntalk to Saori-san real quick? | ах, извините. можно мне\nпоговорить с саори-сан?
+ E: This comes first.\nWe've got business.
+ O: это важнее.\nу нас дело.
+ N: сначала дело.\nнам нужно поговорить.
+ W: то же, вариант #6
+ +1 Huh? | а?
+13 r451#6 [калька; калька]
+ -1 I've told you before. All these years,\nShintani was practically a son to me. | я уже говорил тебе. все эти годы\nсинтани был мне как сын.
+ E: Knowing he's gone...\nI've barely been able to function.
+ O: зная, что его больше нет...\nя едва могу функционировать.
+ N: зная, что его больше нет...\nя сам не свой.
+ W: «I've barely been able to function» → не «я едва могу функционировать»
+ +1 I couldn't even eat until yesterday. | я до вчерашнего дня вообще ничего\nне ел.
+14 r465#4 [калька; калька]
+ -1 You've gotta keep fighting.\nEven if you have to fake it. | ты должен продолжать бороться.\nдаже если приходится притворяться.
+ E: If I can't fight after what happened to Shintani,\nI might as well just close up shop.
+ O: если я не могу драться после того, что случилось с синтани,\nя могу просто закрыть лавочку.
+ N: если я не смогу бороться после того, что случилось с синтани,\nмне останется только закрыть лавочку.
+ W: «I might as well just close up shop» → не «я могу просто закрыть лавочку»; «драться» — не о том
+ +1 Yagami. You're serious about this, aren't you?\nYou really wanna avenge Shintani? | ягами. ты ведь настроен серьёзно?\nты действительно хочешь отомстить за синтани?
+15 r465#6 [калька; калька]
+ -1 You've still gotta fight back,\neven if you're faking it. I know this, and now... | ты должен дать отпор,\nдаже если притворяешься. я это знаю, и теперь...
+ E: If I can't fight after what happened to Shintani,\nI may as well close up shop. Am I wrong?
+ O: если я не могу драться после того, что случилось с синтани,\nя могу просто закрыть лавочку. разве я не прав?
+ N: если я не смогу бороться после того, что случилось с синтани,\nмне останется только закрыть лавочку. разве я не прав?
+ W: то же, вариант #6
+ +1 Yagami. You're serious about this, aren't you?\nYou're really out for vengeance?  | ягами. ты ведь настроен серьёзно?\nты действительно жаждешь мести?
+16 r467#4 [калька; калька]
+ -1 If I can't fight after what happened to Shintani,\nI might as well just close up shop. | если я не смогу бороться после того, что случилось с синтани,\nмне останется только закрыть лавочку.
+ E: Yagami. You're serious about this, aren't you?\nYou really wanna avenge Shintani?
+ O: ягами. ты серьезно к этому относишься, не так ли?\nты действительно хочешь отомстить за синтани?
+ N: ягами. ты ведь настроен серьёзно?\nты действительно хочешь отомстить за синтани?
+ W: «you're serious about this, aren't you?» → не «ты серьезно к этому относишься, не так ли?»
+ +1 Yes. | да.
+17 r467#6 [калька; калька]
+ -1 If I can't fight after what happened to Shintani,\nI may as well close up shop. Am I wrong? | если я не смогу бороться после того, что случилось с синтани,\nмне останется только закрыть лавочку. разве я не прав?
+ E: Yagami. You're serious about this, aren't you?\nYou're really out for vengeance? 
+ O: ягами. ты серьезно к этому относишься, не так ли?\nты действительно жаждешь мести?
+ N: ягами. ты ведь настроен серьёзно?\nты действительно жаждешь мести?
+ W: то же, вариант #6
+ +1 Yes. | да.
+18 r472#4 [калька; калька]
+ -1 I'll eat the costs 'til this murder is solved.\nWe're gonna find Shintani's killer, no matter what. | я возьму на себя расходы, пока это убийство не будет раскрыто.\nмы найдем убийцу синтани, чего бы это ни стоило.
+ E: And until we do, I'll pitch in however I can.\nYou just say the word.
+ O: и пока мы этого не сделаем, я буду помогать, чем смогу.\nпросто скажи слово.
+ N: и пока мы этого не сделаем, я буду помогать, чем смогу.\nтолько скажи.
+ W: «just say the word» → не «просто скажи слово»
+ +1 Thank you, Genda-sensei. | спасибо, генда-сенсей.
+19 r472#6 [калька; калька]
+ -1 I'll eat the costs 'til this murder is solved.\nWe're gonna find Shintani's killer, no matter what. | я возьму на себя расходы, пока это убийство не будет раскрыто.\nмы найдем убийцу синтани, чего бы это ни стоило.
+ E: Of course, I'll pitch in however I can.\nAll you've gotta do is say the word.
+ O: конечно, я помогу, чем смогу.\nвсе, что тебе нужно сделать, это сказать слово.
+ N: конечно, я помогу, чем смогу.\nтебе нужно только сказать.
+ W: то же, вариант #6
+ +1 Thank you, Genda-sensei. | спасибо, генда-сенсей.
+20 r474#4 [калька; калька]
+ -1 Thank you, Genda-sensei. | спасибо, генда-сенсей.
+ E: One condition, though.\nNo more victims.
+ O: одно условие, однако.\nбольше никаких жертв.
+ N: но с одним условием.\nбольше никаких жертв.
+ W: «one condition, though» → не «одно условие, однако»
+ +1 After everything that's already happened,\nI can't afford to lose anyone else. | после всего, что уже произошло,\nя не могу позволить себе потерять кого-то еще.
+21 r477#4 [калька; калька]
+ -1 We'll be careful. | мы будем осторожны.
+ E: As for the next step in our investigation...
+ O: что касается следующего шага в нашем \n расследовании...
+ N: а для следующего шага\nв расследовании...
+ W: «as for» → не «что касается»
+ +1 I'm gonna need a little help.\nFrom Saori-san. | мне понадобится небольшая помощь.\nот саори-сан.
+22 r477#6 [калька; калька]
+ -1 We'll be careful. | мы будем осторожны.
+ E: But, as for the next step\nin our investigation...
+ O: что же касается следующего шага\nв нашем расследовании...
+ N: но для следующего шага\nв расследовании...
+ W: то же, вариант #6
+ +1 I'm gonna need a little help.\nFrom Saori-san. | мне понадобится небольшая помощь.\nот саори-сан.
+23 r482#4 [калька; калька]
+ -1 Good, aren't they? By the way...\nThere's something I need to ask you. | хороши, не правда ли? кстати...\nмне нужно кое-что у тебя спросить.
+ E: Absolutely not.
+ O: абсолютно нет.
+ N: ни за что.
+ W: «absolutely not» → не «абсолютно нет»
+ +1 Come on, Saori-san.\nYou ate all that mochi, didn't you? | ну же, саори-сан.\nты же съела все эти моти?

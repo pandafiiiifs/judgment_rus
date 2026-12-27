@@ -1,0 +1,322 @@
+## speech_list_judge_main_c07
+1 r29#6
+ E: Hashiki was the ADDC's vice director\nat the time.
+ R: в то время хашики был заместителем директора\naddc.
+2 r30
+ E4: But tempting him to join me was easy enough, and soon\nwe were working together to sabotage the Center.
+ E6: But tempting him was easy enough, and soon\nwe were working together to sabotage the Center.
+ R: но склонить его на мою сторону было довольно легко, и вскоре\nмы вместе работали над саботажем центра.
+3 r31
+ E: Sabotage?
+ R: саботажем?
+4 r32
+ E4: Yes. He drove out the ADDC's most promising talent,\nand sold their cutting-edge research to rival labs.
+ E6: Yes. He drove out the ADDC's most promising talent,\nand sold its cutting-edge research to rival labs.
+ R: да. он выжил самых перспективных сотрудников addc\nи продал их передовые исследования конкурирующим лабораториям.
+5 r33#4
+ E: He performed his part admirably.
+ R: он превосходно справился со своей задачей.
+6 r33#6
+ E: He truly did a fine job.
+ R: он действительно отлично поработал.
+7 r34#4
+ E: Sounds like a real douchebag,\nif you ask me.
+ R: звучит как настоящий мудак,\nесли хотите знать мое мнение.
+8 r34#6
+ E: Fine job of bein' a douchebag.
+ R: отлично поработал мудаком.
+9 r35#4
+ E: So you're saying you bought off\na government official.
+ R: то есть вы подкупили\nгосударственного чиновника.
+10 r35#6
+ E: So Hashiki was your spy\nin the system?
+ R: значит, хашики был вашим шпионом\nв системе?
+11 r36#4
+ E: Yes, and it was easy.
+ R: да, и это было легко.
+12 r36#6
+ E: Yes... that's right.
+ R: да... это так.
+13 r37
+ E: But then, just as the ADDC was on its last legs...\nsomething breathed life back into it.
+ R: но затем, когда addc уже был на последнем издыхании...\nчто-то вдохнуло в него новую жизнь.
+14 r38
+ E: Which was?
+ R: и что же это было?
+15 r39
+ E: AD-9.
+ R: ad-9.
+16 r40#4
+ E: Minister Kazami did a complete 180.\nHe took Kido's side, and vowed to keep the Center open.
+ R: министр казама полностью изменил свою позицию.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+17 r40#6
+ E: From that day forward, Kazami's stance changed completely.\nHe took Kido's side, and vowed to keep the Center open.
+ R: с того дня позиция казамы полностью изменилась.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+18 r41#4
+ E: That drug ruined\nthe whole damn operation.
+ R: этот препарат разрушил\nвсю чертову операцию.
+19 r41#6
+ E: That damn drug ruined\nthe whole damn operation.
+ R: этот чертов препарат разрушил\nвсю чертову операцию.
+20 r42
+ E: And where's Hashiki now?
+ R: а где сейчас хашики?
+21 r43
+ E: Dead.
+ R: мертв.
+22 r44
+ E: What?
+ R: что?
+23 r45#4
+ E: He was beaten to death\nsome six months ago.
+ R: его забили до смерти\nоколо шести месяцев назад.
+24 r45#6
+ E: Six months ago, he was\nbeaten to death in Kamurocho.
+ R: шесть месяцев назад его\nзабили до смерти в камурочо.
+25 r46#4
+ E: Somebody murdered the\nvice director of the ADDC?
+ R: кто-то убил\nзаместителя директора addc?
+26 r46#6
+ E: The vice director of the ADDC\nwas murdered...?
+ R: заместителя директора addc\nубили...?
+27 r47#4
+ E: They're still not sure who was responsible.
+ R: они до сих пор не знают, \n кто это сделал.
+28 r47#6
+ E: They never found the one responsible.
+ R: они так и не нашли виновного.
+29 r48
+ E: The cops wrote it off as a drunken brawl,\nand that was the end of it.
+ R: полиция списала это на пьяную драку,\nи на этом все закончилось.
+30 r50
+ E: Yagami-san.\nI want you to investigate Hashiki's death.
+ R: ягами-сан.\nя хочу, чтобы вы расследовали смерть хашики.
+31 r51
+ E: I have reason to believe\nit was premeditated.
+ R: у меня есть основания полагать,\nчто это было преднамеренное убийство.
+32 r52#4
+ E: And what makes you think that?\nYou sound pretty sure.
+ R: и почему вы так думаете?\nвы говорите довольно уверенно.
+33 r52#6
+ E: You're sure he was murdered?\nWhat makes you think that?
+ R: вы уверены, что его убили?\nпочему вы так думаете?
+34 r53#4
+ E: He was suspicious of AD-9.\nThought it was all a hoax.
+ R: он с подозрением относился к ad-9.\nсчитал, что это все обман.
+35 r53#6
+ E: Because... he was convinced\nAD-9 was some kind of hoax.
+ R: потому что... он был убежден,\nчто ad-9 — какая-то афера.
+36 r54
+ E: A hoax? But why?
+ R: афера? но почему?
+37 r55
+ E4: Just when we started talking about closing the Center,\nalong came this revolutionary new drug to save the day.
+ E6: Right when we started talking about closing the Center,\nalong came this revolutionary new drug to save the day.
+ R: как только мы заговорили о закрытии центра,\nпоявился этот революционный новый препарат, чтобы спасти положение.
+38 r56
+ E4: The timing was too convenient.
+ E6: The timing was all too convenient.
+ R: слишком удобное совпадение.
+39 r57#4
+ E: That's what Hashiki thought, at least. He was sure\nthat there was more to AD-9 than met the eye.
+ R: по крайней мере, так думал хашики. он был уверен,\nчто с ad-9 все не так просто.
+40 r57#6
+ E: Hashiki was sure there was\nmore to AD-9 than met the eye.
+ R: хашики был уверен, что с\nad-9 все не так просто.
+41 r58#4
+ E: So, he did some digging...\nand not long after, he was murdered.
+ R: итак, он начал копать...\nи вскоре после этого был убит.
+42 r58#6
+ E: So, he did some digging for answers...\nand turned up dead in Kamurocho.
+ R: итак, он начал копать в поисках ответов...\nи оказался мертвым в камурочо.
+43 r59#4
+ E: Are you saying Director Kido bumped him off?\nThat's a pretty serious accusation.
+ R: вы хотите сказать, что директор кидо убрал его?\nэто довольно серьезное обвинение.
+44 r59#6
+ E: So, what you're saying is Kido\nbumped the guy off?
+ R: то есть, вы хотите сказать, что кидо\nубрал его?
+45 r60
+ E: If that were the case,\nI'd still be able to shutter the Center.
+ R: если бы это было так,\nя бы все еще мог закрыть центр.
+46 r61
+ E4: The redevelopment project would begin anew,\nand all of my investments would finally turn a profit.
+ E6: The redevelopment project would begin anew,\nand all of my investment would finally see some profit.
+ R: проект реконструкции начался бы заново,\nи все мои инвестиции наконец-то принесли бы прибыль.
+47 r62#4
+ E: But as of right now...\nI'm 100 billion in the red!
+ R: но на данный момент...\nя в минусе на 100 миллиардов!
+48 r62#6
+ E: But now, after all this...\nI'm 100 billion in the red!
+ R: но сейчас, после всего этого...\nя в минусе на 100 миллиардов!
+49 r63#4
+ E: That's a lot of money!
+ R: это большие деньги!
+50 r63#6
+ E: Huh!? A hundred billion!?
+ R: что!? сто миллиардов!?
+51 r64#4
+ E: I can't leave that large\nan investment on the table.
+ R: я не могу оставить такие большие\nинвестиции без внимания.
+52 r64#6
+ E: I can't leave that large an investment\non the table.
+ R: я не могу оставить такие большие инвестиции\nбез внимания.
+53 r65#4
+ E: No wonder you're so hung up.
+ R: неудивительно, что вы так зациклены.
+54 r65#6
+ E: No wonder you've\ngot an axe to grind.
+ R: неудивительно, что у вас\nесть зуб на это дело.
+55 r66
+ E: <color=ｍonologue>(Whoever killed Hashiki probably did it to spite Kajihira.\nMost likely someone working to protect AD-9.)</color>
+ R: <color=ｍonologue>(кто бы ни убил хашики, вероятно, сделал это назло каджихире.\nскорее всего, кто-то, кто защищает ad-9.)</color>
+56 r67#4
+ E: The ADDC is hiding something, I'm sure of it.
+ R: addc что-то скрывает, я уверен в \n этом.
+57 r67#6
+ E: The ADDC is hiding something,\nI'm sure of it.
+ R: addc что-то скрывает,\nя уверен в этом.
+58 r68#4
+ E: And that lawyer Shintani was close to figuring out what.\nAt least, until he got his eyes gouged out.
+ R: и этот адвокат синтани был близок к тому, чтобы выяснить что.\nпо крайней мере, пока ему не выкололи глаза.
+59 r68#6
+ E: And that lawyer Shintani was close to figuring out what.\nUntil he got his eyes gouged out.
+ R: и этот адвокат синтани был близок к тому, чтобы выяснить что.\nпока ему не выкололи глаза.
+60 r69
+ E4: Things are not all they seem\nto be at the ADDC.
+ E6: Things are not all they seem to be\nat the ADDC.
+ R: в addc все не так, как \n кажется.
+61 r70#4
+ E: And if that's the case, you must want\nto know the truth, too... Yagami-san.
+ R: и если это так, вы тоже должны хотеть\nзнать правду... ягами-сан.
+62 r70#6
+ E: And if that's the case,\nyou must want to know the truth, too... Yagami-san.
+ R: и если это так,\nвы тоже должны хотеть знать правду... ягами-сан.
+63 r72#4
+ E: That's why I came to you.
+ R: вот почему я пришел к вам.
+64 r72#6
+ E: That's why I came to you specifically.
+ R: вот почему я пришел именно к \n вам.
+65 r73#4
+ E: There's nobody else\nI could ask to do this.
+ R: больше не к кому\nмне было обратиться с этой просьбой.
+66 r73#6
+ E: For this job...\nI would choose no-one else.
+ R: для этой работы...\nя бы не выбрал никого другого.
+67 r75#4
+ E: Hattori-san.
+ R: хаттори-сан.
+68 r75#6
+ E: ...Hattori-san.
+ R: ...хаттори-сан.
+69 r76
+ E: Mafuyu almost got kidnapped\nthanks to you.
+ R: мафую чуть не похитили\nиз-за вас.
+70 r77
+ E: Anything you wanna say?
+ R: хотите что-нибудь сказать?
+71 r78#4
+ E: Chairman Kajihira pretty much\nkidnapped me, too.
+ R: председатель каджихира практически\nтоже меня похитил.
+72 r78#6
+ E: The only reason I'm here is because\nChairman Kajihira kidnapped me, too.
+ R: я здесь только потому, что\nпредседатель каджихира тоже меня похитил.
+73 r79#4
+ E: Going after your girl wasn't my idea.\nI was just looking out for myself.
+ R: преследование вашей девушки было не моей идеей.\nя просто заботился о себе.
+74 r79#6
+ E: It's not like I enjoyed being\ninterrogated for dirt on you.
+ R: не то чтобы мне нравилось, что меня\nдопрашивали, чтобы найти на вас компромат.
+75 r80#4
+ E: Still feels like you owe us an apology.
+ R: все равно кажется, что вы должны \n нам извинения.
+76 r80#6
+ E: Still feels like you owe us\nan apology.
+ R: все равно кажется, что вы должны нам\nизвинения.
+77 r82
+ E: That guy's the fucking worst.
+ R: этот парень — худший из худших.
+78 r83#4
+ E: Hey, shouldn't we roll outta here?\nOur friend's just about waking up.
+ R: эй, не пора ли нам сматываться?\nнаш друг скоро проснется.
+79 r83#6
+ E: Hey, shouldn't we roll outta here?\nLook. Nap time's almost over.
+ R: эй, не пора ли нам сматываться?\nсмотри. время сна почти закончилось.
+80 r84#4
+ E: Good point. Let's go.
+ R: хорошая мысль. пойдем.
+81 r84#6
+ E: Good point.\nLet's go.
+ R: хорошая мысль.\nпойдем.
+82 r85#4
+ E: Yeah, the name's Hashiki.\nUsed to be vice director of the ADDC.
+ R: да, меня зовут хашики.\nбыл заместителем директора addc.
+83 r85#6
+ E: Yeah, Hashiki was vice director\nof the ADDC.
+ R: да, хашики был заместителем директора\naddc.
+84 r86#4
+ E: Mmhm. Murdered in Kamurocho six months ago.
+ R: ммм. убит в камурочо шесть месяцев \n назад.
+85 r86#6
+ E: Yeah.\nMurdered in Kamurocho six months ago.
+ R: да.\nубит в камурочо полгода назад.
+86 r87#4
+ E: Sorry to spring this on you, Hoshino.\nThink you could get all that for me by tomorrow?
+ R: извини, что так внезапно, хошино.\nдумаешь, сможешь всё это найти к завтрашнему дню?
+87 r87#6
+ E: Sorry to spring this on you, Hoshino-kun, but could\nyou do some research? I'll check in tomorrow.
+ R: прости, что нагружаю тебя, хошино-кун, но не мог бы\nты кое-что разузнать? завтра проверю.
+88 r88#4
+ E: Okay, thanks.
+ R: хорошо, спасибо.
+89 r88#6
+ E: Thanks.
+ R: спасибо.
+90 r89#4
+ E: Well, looks like that's it for today.\nSee ya at Genda's tomorrow?
+ R: ну, похоже, на сегодня всё.\nувидимся завтра у генды?
+91 r89#6
+ E: There we go. That's a wrap for today.\nSee ya at Genda's tomorrow?
+ R: вот и всё. на сегодня закончили.\nувидимся завтра у генды?
+92 r90#4
+ E: Sounds good.
+ R: звучит неплохо.
+93 r90#6
+ E: Yeah.
+ R: ага.
+94 r91
+ E: Night, boys.
+ R: спокойной ночи, ребята.
+95 r92
+ E: Yagami-san.
+ R: ягами-сан.
+96 r93#4
+ E: What's up, Sugiura?
+ R: что такое, сугиура?
+97 r93#6
+ E: Mm?
+ R: мм?
+98 r94#4
+ E: I was just thinking,\nteaming up with you was the right call.
+ R: я просто подумал,\nчто объединиться с тобой было правильным решением.
+99 r94#6
+ E: I think... teaming up with you\nwas the right call.
+ R: я думаю... объединиться с тобой\nбыло правильным решением.
+100 r95#4
+ E: Should make some progress on my investigation\nnow that Kajihira himself is out in the open.
+ R: теперь, когда каджихира сам вышел на свет,\nя должен продвинуться в своем расследовании.
+101 r95#6
+ E: Now that Kajihira himself is out in the open,\ndigging up the rest of this shouldn't be too hard.
+ R: теперь, когда сам каджихира появился,\nраскопать остальное не составит труда.
+102 r96#4
+ E: I wouldn't have saved Mafuyu without you,\neither. Thanks again.
+ R: без тебя я бы не спас мафую.\nещё раз спасибо.
+103 r96#6
+ E: I wouldn't have saved Mafuyu without you,\neither. Thanks again.
+ R: я бы не спас мафую без тебя.\nещё раз спасибо.
+104 r97#4
+ E: No prob. Lemme know\nif anything else comes up.
+ R: не за что. дай знать,\nесли что-нибудь ещё появится.
+105 r97#6
+ E: Sure. Lemme know if\nyou need any more help.
+ R: конечно. дай знать, если\nтебе понадобится ещё помощь.

@@ -1,0 +1,176 @@
+## speech_list_judge_main_c13
+1 r613#6 [калька; калька]
+ -1 Er... even if Fumiya specifically\nasked for that, I'm not sure... | эм... даже если фумия специально\nпопросил об этом, я не уверен...
+ E: Is that really what he wanted to say?
+ O: это действительно то, что он хотел \n сказать?
+ N: он правда так и сказал?
+ W: то же
+ +1 Well, not exactly. He really said... | ну, не совсем. на самом деле\nон сказал...
+2 r617#4 [калька; калька]
+ -1 Um, what?\nWas he really that casual about it? | эм, что?\nон действительно так небрежно сказал об этом?
+ E: I mean, you two were almost\nbrothers-in-law.
+ O: я имею в виду, вы двое были почти\nкак зять и шурин.
+ N: ну, вы же с ним почти\nпородниться успели.
+ W: «I mean» → не «я имею в виду»; «почти как зять и шурин» — дословно
+ +1 I barely ever talked to him, though... | но я почти не разговаривал с\nним...
+3 r617#6 [калька; калька]
+ -1 Um, what? Really...?\nWas he actually that casual about it? | эм, что? правда...?\nон действительно так небрежно сказал об этом?
+ E: I mean... you two were\nalmost brothers-in-law, right?
+ O: я имею в виду... вы двое были\nпочти как зять и шурин, верно?
+ N: ну... вы же с ним почти\nпородниться успели, верно?
+ W: то же
+ +1 I barely ever talked to Fumiya-kun, though. | но я почти не разговаривал с\nфумией-куном.
+4 r618#4 [грамматика; ты/вы, род, склонение]
+ -1 I mean, you two were almost\nbrothers-in-law. | ну, вы же с ним почти\nпородниться успели.
+ E: I barely ever talked to him, though...
+ O: но я почти не разговаривала с \n ним...
+ N: но я почти не разговаривал с\nним...
+ W: говорит окубо — «разговаривал»
+ +1 Is that really what he wanted to say? | он правда так и сказал?
+5 r619#4 [калька; калька]
+ -1 I barely ever talked to him, though... | но я почти не разговаривал с\nним...
+ E: Is that really what he wanted to say?
+ O: это действительно то, что он хотел \n сказать?
+ N: он правда так и сказал?
+ W: то же (тот же текст и оригинал, что у speech_list_judge_main_c13:table/#613:#6)
+ +1 He wants to visit Emi's grave with you. | он хочет навестить могилу эми вместе\nс тобой.
+6 r619#6 [калька; калька]
+ -1 I barely ever talked to Fumiya-kun, though. | но я почти не разговаривал с\nфумией-куном.
+ E: Is that really what he wanted to say?
+ O: это действительно то, что он хотел \n сказать?
+ N: он правда так и сказал?
+ W: то же (тот же текст и оригинал, что у speech_list_judge_main_c13:table/#613:#6)
+ +1 He wants to visit Emi's grave with you. | он хочет навестить могилу эми вместе\nс тобой.
+7 r623#4 [грамматика; ты/вы, род, склонение]
+ -1 Yeah. | да.
+ E: I'd like to take him up on that...
+ O: я бы хотела принять его предложение...
+ N: я бы хотел принять его предложение...
+ W: говорит окубо — «хотел»
+ +1 Ayabe's trial is coming up. | скоро суд над аябе.
+8 r625#4 [калька; калька]
+ -1 Ayabe's trial is coming up. | скоро суд над аябе.
+ E: We're gonna snare the guy behind AD-9. A man from\nthe Ministry of Health by the name of Ichinose.
+ O: мы собираемся поймать парня, стоящего за ад-9. человека из\nминистерства здравоохранения по имени ичиносе.
+ N: мы прижмём того, кто стоит за ад-9. человека из\nминистерства здравоохранения по имени ичиносе.
+ W: «мы собираемся поймать парня» — дословно
+ +1 Can you do it, though? For real? | но ты сможешь это сделать? в\nсамом деле?
+9 r625#6 [калька; калька]
+ -1 Ayabe's trial is coming up. | скоро суд над аябе.
+ E: We're gonna snare the guy behind AD-9.\nA man from the Ministry of Health by the name of Ichinose.
+ O: мы собираемся поймать парня, стоящего за ад-9.\nчеловека из министерства здравоохранения по имени ичиносе.
+ N: мы прижмём того, кто стоит за ад-9.\nчеловека из министерства здравоохранения по имени ичиносе.
+ W: то же
+ +1 Can you really do that?\nOn your own? | но ты действительно сможешь это сделать?\nв одиночку?
+10 r627#6 [калька; калька]
+ -1 Can you really do that?\nOn your own? | но ты действительно сможешь это сделать?\nв одиночку?
+ E: Not on my own. The prosecutor's on my side, too.\nThis trial... is going to expose AD-9 for what it is.
+ O: не своими силами. прокурор тоже на моей стороне. \nэтот процесс... разоблачит ad-9 во всей красе.
+ N: не в одиночку. прокурор тоже на моей стороне.\nэтот процесс... разоблачит ad-9 во всей красе.
+ W: «not on my own» → не «не своими силами»
+ +1 I'll prove that you're innocent, too. | я докажу, что ты тоже невиновен.
+11 r630#4 [смысл; смысл]
+ -1 I'll tell them you're innocent, too. | я скажу им, что ты тоже\nневиновен.
+ E: I gave up on that a long time ago...
+ O: я уже давно сдался...
+ N: я давно перестал на это надеяться...
+ W: «gave up on that» — перестал надеяться, а не «сдался»
+ +1 I thought no one would hear me, no matter how loud\nI screamed. Thought I'd die branded a murderer. | я думал, что меня никто не услышит, как бы громко\nя ни кричал. думал, что умру с клеймом убийцы.
+12 r630#6 [смысл; смысл]
+ -1 I'll prove that you're innocent, too. | я докажу, что ты тоже невиновен.
+ E: I'd already... given up on that.
+ O: я уже... сдался.
+ N: я уже... перестал на это надеяться.
+ W: то же
+ +1 I thought nobody would hear me, no matter how loud I screamed.\nI thought I'd die in here, branded a murderer. | я думал, никто меня не услышит, как бы громко я ни кричал.\nдумал, что умру здесь с клеймом убийцы.
+13 r634#6 [калька; калька]
+ -1 But... if Fumiya-kun believes in me,\nmaybe there's still hope. | но... если фумия-кун верит в меня,\nвозможно, ещё есть надежда.
+ E: If someone who could hate me so much\nforgives me... Maybe everyone else can too.
+ O: если кто-то, кто мог так сильно меня ненавидеть, \nпрощает меня... может быть, и все остальные смогут.
+ N: если даже тот, кто так меня ненавидел,\nпрощает меня... может, и все остальные смогут.
+ W: «если кто-то, кто мог так сильно меня ненавидеть» — дословно
+ +1 I'll get you out of here.\nNot much longer now. | я вытащу тебя отсюда.\nосталось недолго.
+14 r641#6 [калька; калька]
+ -1 Hm? Well, not bad. I've gone everywhere\nin Kamurocho I needed to go, at least. | хм? ну, неплохо. я побывал везде,\nгде нужно, в камуро-тё, по крайней мере.
+ E: So, you think you're ready now?
+ O: итак, ты думаешь, что готов?
+ N: ну что, теперь ты готов?
+ W: «итак, ты думаешь, что готов» — дословно
+ +1 When you put it like that... | ну, если ты так ставишь вопрос...
+15 r642#4 [смысл; смысл]
+ -1 So, you're ready to do this then?\nThere's no going back after this. | значит, ты готов к этому?\nпосле этого пути назад не будет.
+ E: Well when you put it like that...
+ O: ну, если ты так говоришь...
+ N: ну, если так ставить вопрос...
+ W: «when you put it like that» → не «если ты так говоришь»
+ +1 So? You ready to get this rolling? | ну? ты готов начать?
+16 r643#4 [калька; калька]
+ -1 Well when you put it like that... | ну, если так ставить вопрос...
+ E: So? You ready to get this rolling?
+ O: что? ты готов начать?
+ N: ну? ты готов начать?
+ W: «So?» → не «что?»
+ +1 Yeah. | да.
+17 r650#4 [калька; калька]
+ -1 Gotcha. | понял.
+ E: By the way, uh... I just got a call from Hoshino-kun.\nSounded gloomy as hell.
+ O: кстати, э-э... мне только что звонил хосино-кун. \nон звучал чертовски мрачно.
+ N: кстати, э-э... мне только что звонил хосино-кун.\nголос у него был чертовски мрачный.
+ W: «he sounded gloomy» → не «он звучал мрачно»
+ +1 Apparently he wants you to talk to Genda-sensei\nover at the office when you got a minute. | видимо, он хочет, чтобы ты поговорил с гендой-сенсеем\nв офисе, когда у тебя будет минутка.
+18 r650#6 [калька; калька]
+ -1 Gotcha. | понял.
+ E: Oh, by the way, Hoshino-kun just called,\nand he sounded kinda down...
+ O: о, кстати, хосино-кун только что звонил, \nи он звучал как-то подавленно...
+ N: о, кстати, хосино-кун только что звонил,\nи голос у него был какой-то подавленный...
+ W: то же
+ +1 Apparently, he wants you at Genda-sensei's office.\nSaid you and Genda-sensei need to talk. | видимо, он хочет, чтобы ты был в офисе генды-сенсея.\nсказал, что вам с гендой-сенсеем нужно поговорить.
+19 r654#4 [калька; калька]
+ -1 He didn't say what about, though. | правда, он не сказал, о чём.
+ E: Anyway, I'm just the messenger.\nCatch ya later.
+ O: в любом случае, я просто передаю сообщение. \nувидимся позже.
+ N: короче, я просто передаю сообщение.\nувидимся.
+ W: «anyway» → не «в любом случае»
+ +1 Hoshino-kun said you should go talk\nto Genda-sensei at the office. | хосино-кун сказал, что тебе стоит поговорить\nс гендой-сенсеем в офисе.
+20 r654#6 [калька; калька]
+ -1 He didn't say what about, though. | правда, он не сказал, о чём.
+ E: ...Anyways, there's your message.\nLater.
+ O: ...в общем, вот твоё сообщение. \nпозже.
+ N: ...в общем, вот твоё сообщение.\nпока.
+ W: «later» → не «позже»
+ +1 Hoshino-kun said you should go talk to\nGenda-sensei at the office. Go drop by. | хосино-кун сказал, что тебе стоит поговорить\nс гендой-сенсеем в офисе. загляни к нему.
+21 r663#4 [калька; калька]
+ -1 Over here, Yagami. | сюда, ягами.
+ E: Something you wanted\nto discuss, Genda-sensei?
+ O: что-то, что вы хотели \nобсудить, генда-сенсей?
+ N: вы что-то хотели\nобсудить, генда-сенсей?
+ W: «что-то, что вы хотели обсудить» — дословно
+ +1 No, not me. Him. | нет, не я. он.
+22 r663#6 [калька; калька]
+ -1 Over here, Yagami. | сюда, ягами.
+ E: Hey, Genda-sensei.\nThere's something you wanted to talk to me about?
+ O: эй, генда-сенсей. \nесть что-то, о чём вы хотели со мной поговорить?
+ N: эй, генда-сенсей.\nвы хотели о чём-то со мной поговорить?
+ W: то же
+ +1 Well... it's him, not me. | ну... это он, не я.
+23 r670#6 [калька; калька]
+ -1 More bad news? | ещё плохие новости?
+ E: Must you be so high-strung?\nAnd no... it's good news.
+ O: обязательно ли быть таким напряжённым? \nи нет... это хорошие новости.
+ N: обязательно так нервничать?\nи нет... это хорошие новости.
+ W: «обязательно ли быть таким напряжённым» — дословно
+ +1 Guess it can't <font_kind=yakuza_italic>all</font_kind> be bad. | ну, хоть что-то хорошее.
+24 r671#4 [калька; калька]
+ -1 Is that how you treat a guest?\nAnd no, it's good news. | так ты обращаешься с гостем?\nи нет, это хорошие новости.
+ E: Guess it can't be all bad.
+ O: полагаю, не всё может быть плохо.
+ N: ну, хоть что-то хорошее.
+ W: «полагаю, не всё может быть плохо» — дословно
+ +1 Ichinose will testify at the trial. | ичиносэ будет давать показания на суде.
+25 r671#6 [калька; калька]
+ -1 Must you be so high-strung?\nAnd no... it's good news. | обязательно так нервничать?\nи нет... это хорошие новости.
+ E: Guess it can't <font_kind=yakuza_italic>all</font_kind> be bad.
+ O: полагаю, не всё может быть плохо.
+ N: ну, хоть что-то хорошее.
+ W: «полагаю, не всё может быть плохо» — дословно
+ +1 ...Ichinose will testify at the trial. | ...ичиносэ будет давать показания на суде.

@@ -1,0 +1,176 @@
+## speech_list_judge_main_c03
+1 r150#4 [калька; калька]
+ -1 Sounds like Ayabe has a lot to tell us. | похоже, аябе может нам многое рассказать.
+ E: It'll cost you.\nBet you can find him at Tender 'round now.
+ O: это будет стоить денег.\nдержу пари, ты найдешь его сейчас в "тендере".
+ N: это будет стоить денег.\nсейчас он, скорее всего, в "тендере".
+ W: «bet you can find him» → не «держу пари, ты найдешь его»
+ +1 Kaito-san... How long's it been\nsince you saw Higashi? | кайто-сан... когда ты в последний раз\nвидел хигаси?
+2 r150#6 [калька; калька]
+ -1 Sounds like Ayabe's got a lot\nmore information for us. | похоже, аябе знает\nгораздо больше.
+ E: It'll cost you.\nBet you can find him at Tender 'round now.
+ O: это будет стоить денег.\nдержу пари, ты найдешь его сейчас в "тендере".
+ N: это будет стоить денег.\nсейчас он, скорее всего, в "тендере".
+ W: «bet you can find him» → не «держу пари, ты найдешь его»
+ +1 Kaito-san... Was this your first time\nseeing Higashi again? | кайто-сан... ты сегодня впервые\nвидел хигаши после всего этого?
+3 r151#4 [калька; калька, имя/термин]
+ -1 It'll cost you.\nBet you can find him at Tender 'round now. | это будет стоить денег.\nсейчас он, скорее всего, в "тендере".
+ E: Kaito-san... How long's it been\nsince you saw Higashi?
+ O: кайто-сан... как давно ты\nвидел хигаши?
+ N: кайто-сан... когда ты в последний раз\nвидел хигаси?
+ W: «how long's it been since you saw» → не «как давно ты видел»
+ +1 Today was the first time\nsince getting the boot. | сегодня впервые\nс тех пор, как меня выгнали.
+4 r152#4 [смысл; смысл]
+ -1 Kaito-san... How long's it been\nsince you saw Higashi? | кайто-сан... когда ты в последний раз\nвидел хигаси?
+ E: Today was the first time\nsince getting the boot.
+ O: сегодня впервые\nпосле увольнения.
+ N: сегодня впервые\nс тех пор, как меня выгнали.
+ W: «getting the boot» — изгнание из семьи, а не «увольнение»
+ +1 Hamura would've been all over him\nif we kept in touch. | хамура бы на него насел,\nесли бы мы поддерживали связь.
+5 r152#6 [смысл; смысл]
+ -1 Kaito-san... Was this your first time\nseeing Higashi again? | кайто-сан... ты сегодня впервые\nвидел хигаши после всего этого?
+ E: Yeah. At least, since I got the boot.
+ O: ага. по крайней мере, после увольнения.
+ N: ага. по крайней мере, с тех пор, как меня выгнали.
+ W: «got the boot» — изгнание из семьи, а не «увольнение»
+ +1 Hamura would've been all over him\nif we kept in touch. | хамура бы на него насел,\nесли бы мы поддерживали связь.
+6 r153#4 [калька; калька]
+ -1 Today was the first time\nsince getting the boot. | сегодня впервые\nс тех пор, как меня выгнали.
+ E: Hamura would've been all over him\nif we kept in touch.
+ O: хамура бы следил за ним,\nесли бы мы поддерживали связь.
+ N: хамура бы на него насел,\nесли бы мы поддерживали связь.
+ W: «would've been all over him» → не «бы следил за ним»
+ +1 I didn't wanna weigh him\ndown, y'know? | я не хотел обременять его,\nпонимаешь?
+7 r153#6 [калька; калька]
+ -1 Yeah. At least, since I got the boot. | ага. по крайней мере, с тех пор, как меня выгнали.
+ E: Hamura would've been all over him\nif we kept in touch.
+ O: хамура бы следил за ним,\nесли бы мы поддерживали связь.
+ N: хамура бы на него насел,\nесли бы мы поддерживали связь.
+ W: «would've been all over him» → не «бы следил за ним»
+ +1 I didn't wanna weigh him down, y'know? | я не хотел обременять его, понимаешь?
+8 r157#4 [смысл; смысл]
+ -1 I wonder what Hamura'll do next... | интересно, что хамура будет делать дальше...
+ E: He'll be back here soon enough.\nIt's just a matter of time.
+ O: он скоро вернется сюда.\nэто всего лишь вопрос времени.
+ N: он скоро снова объявится.\nэто лишь вопрос времени.
+ W: «he'll be back» — снова возьмётся за нас, а не «вернется сюда»
+ +1 Wouldn't even be surprised\nif he tried to off us. | даже не удивлюсь,\nесли он попытается нас убрать.
+9 r157#6 [смысл; смысл]
+ -1 Wonder what Hamura's gonna try next... | интересно, что хамура задумал дальше...
+ E: He'll be back here soon enough.\nIt's just a matter of time.
+ O: он скоро вернется сюда.\nэто всего лишь вопрос времени.
+ N: он скоро снова объявится.\nэто лишь вопрос времени.
+ W: «he'll be back» — снова возьмётся за нас, а не «вернется сюда»
+ +1 Hell, wouldn't even be surprised\nif he tried to off us. | черт, даже не удивлюсь,\nесли он попытается нас убрать.
+10 r161#4 [калька; калька]
+ -1 Well he doesn't want us catching\nthe Mole, that's for sure. | ну, он точно не хочет, чтобы мы поймали\n"крота".
+ E: Other than that,\nI think he just hates our guts. 
+ O: кроме того,\nя думаю, он просто ненавидит нас.
+ N: а кроме того,\nон нас просто на дух не переносит.
+ W: «hates our guts» → не «я думаю, он просто ненавидит нас»
+ +1 Damn, even though we're the\nreason he's a free man? | чёрт, и это при том, что он\nна свободе благодаря нам?
+11 r161#6 [калька; калька]
+ -1 Whatever it takes to keep us from\ncatching the Mole. | он сделает все, чтобы мы не поймали\n"крота".
+ E: Of course, it doesn't help that\nhe just hates our guts. 
+ O: конечно, не помогает то, что\nон просто ненавидит нас.
+ N: ну и, конечно, он нас\nпросто на дух не переносит.
+ W: «it doesn't help that» → не «не помогает то, что»
+ +1 Seriously. Even though we're the reason\nhe's a free man? | серьёзно. и это при том, что он\nна свободе благодаря нам?
+12 r162#4 [калька; калька]
+ -1 Other than that,\nI think he just hates our guts.  | а кроме того,\nон нас просто на дух не переносит.
+ E: Damn, even though we're the\nreason he's a free man?
+ O: черт, даже несмотря на то, что мы\nпричина того, что он на свободе?
+ N: чёрт, и это при том, что он\nна свободе благодаря нам?
+ W: «even though we're the reason» → не «мы причина того, что»
+ +1 Guess we just can't catch a break. | похоже, нам просто не везет.
+13 r162#6 [калька; калька]
+ -1 Of course, it doesn't help that\nhe just hates our guts.  | ну и, конечно, он нас\nпросто на дух не переносит.
+ E: Seriously. Even though we're the reason\nhe's a free man?
+ O: серьезно. даже несмотря на то, что мы причина\nтого, что он на свободе?
+ N: серьёзно. и это при том, что он\nна свободе благодаря нам?
+ W: то же, вариант #6
+ +1 Guess we just can't catch a break. | похоже, нам просто не везет.
+14 r164#4 [калька; калька]
+ -1 Guess we just can't catch a break. | похоже, нам просто не везет.
+ E: You heading to Tender? Whatever info\nAyabe's got is gonna cost you, y'know.
+ O: идешь в "тендер"? какая бы информация\nни была у аябе, она будет стоить тебе денег, знаешь ли.
+ N: идёшь в "тендер"? учти, за информацию\nаябе придётся заплатить.
+ W: «whatever info... is gonna cost you, y'know» — громоздкая калька
+ +1 Hope I have enough, then.\nI'll figure something out if not. | надеюсь, у меня достаточно.\nесли нет, что-нибудь придумаю.
+15 r164#6 [калька; калька]
+ -1 Guess we just can't catch a break. | похоже, нам просто не везет.
+ E: You heading to Tender? Whatever info\nAyabe's got is gonna cost you, y'know.
+ O: идешь в "тендер"? какая бы информация\nни была у аябе, она будет стоить тебе денег, знаешь ли.
+ N: идёшь в "тендер"? учти, за информацию\nаябе придётся заплатить.
+ W: «whatever info... is gonna cost you, y'know» — громоздкая калька
+ +1 Hope I have enough, then.\nI'll figure something out if not. | надеюсь, у меня достаточно.\nесли нет, что-нибудь придумаю.
+16 r166#4 [калька; калька]
+ -1 Hope I have enough, then.\nI'll figure something out if not. | надеюсь, у меня достаточно.\nесли нет, что-нибудь придумаю.
+ E: What's up?
+ O: что случилось?
+ N: как жизнь?
+ W: приветствие «what's up?» → не «что случилось?»
+ +1 Welcome back, Tak. | с возвращением, так.
+17 r166#6 [калька; калька]
+ -1 Hope I have enough, then.\nI'll figure something out if not. | надеюсь, у меня достаточно.\nесли нет, что-нибудь придумаю.
+ E: Yo. What's up?
+ O: эй. что случилось?
+ N: привет. как жизнь?
+ W: то же, вариант #6
+ +1 Hey.\nCome right in. | привет.\nпроходи.
+18 r168#4 [калька; калька]
+ -1 Welcome back, Tak. | с возвращением, так.
+ E: So, rumor has it you've been\nserving drinks to a dirty cop?
+ O: итак, ходят слухи, что ты подавал напитки\nгрязному копу?
+ N: говорят, ты наливаешь\nпродажному копу?
+ W: «rumor has it» → не «итак, ходят слухи»; «dirty cop» → «продажный коп»
+ +1 In my bar?\nI take offense to that. | в моём баре?\nобижаешь.
+19 r168#6 [калька; калька]
+ -1 Hey.\nCome right in. | привет.\nпроходи.
+ E: Word is, you've been keeping a dirty cop\n'round here.
+ O: говорят, ты привечал у себя грязного \n копа.
+ N: говорят, ты привечаешь у себя продажного\nкопа.
+ W: то же, вариант #6
+ +1 Really now... A corrupt official, in my bar?\nI take offense to that. | в самом деле... коррумпированный чиновник в моём баре?\nобижаешь.
+20 r169#4 [калька; калька]
+ -1 So, rumor has it you've been\nserving drinks to a dirty cop? | говорят, ты наливаешь\nпродажному копу?
+ E: In my bar?\nI take offense to that.
+ O: в моем баре?\nя оскорблен.
+ N: в моём баре?\nобижаешь.
+ W: «I take offense to that» → не «я оскорблен»
+ +1 Heh. Ayabe here yet? | хех. аябе здесь?
+21 r169#6 [калька; калька]
+ -1 Word is, you've been keeping a dirty cop\n'round here. | говорят, ты привечаешь у себя продажного\nкопа.
+ E: Really now... A corrupt official, in my bar?\nI take offense to that.
+ O: в самом деле... коррумпированный чиновник в моем баре?\nя оскорблен.
+ N: в самом деле... коррумпированный чиновник в моём баре?\nобижаешь.
+ W: то же, вариант #6
+ +1 Ayabe here yet? | аябе здесь?
+22 r172#6 [калька; калька]
+ -1 Soon. He said he's heading over. | скоро. он сказал, что скоро будет.
+ E: Before that though, Tak. You've got good timing—\nthere's something I need you to do.
+ O: но прежде, так. ты как раз вовремя —\nесть кое-что, что мне нужно от тебя.
+ N: но сначала, так. ты как раз вовремя —\nмне нужно, чтобы ты кое-что сделал.
+ W: «there's something I need you to do» → не «есть кое-что, что мне нужно от тебя»
+ +1 A job? | работенка?
+23 r175#4 [калька; калька]
+ -1 Only the best detective in Kamurocho\ncan handle this case. | только лучший детектив в камурочо\nможет справиться с этим делом.
+ E: Oh yeah?\nWell then how can I refuse?
+ O: о да?\nну тогда как я могу отказаться?
+ N: вот как?\nну, тогда как тут откажешься?
+ W: «oh yeah? well then how can I refuse?» → не «о да? ну тогда как я могу»
+ +1 Aw, you're blushing.\nI mean it, though. | о, ты краснеешь.\nно я серьезно.
+24 r175#6 [калька; калька]
+ -1 A job for only the best detective\nin Kamurocho. | работа только для лучшего детектива\nв камурочо.
+ E: Huh... Well, I can't exactly say no\nafter that.
+ O: хм... ну, я не могу сказать "нет"\nпосле такого.
+ N: хм... ну, после такого\nотказаться я уже не могу.
+ W: «can't exactly say no» → не «не могу сказать "нет"»
+ +1 Aw, you're blushing.\nI mean it, though. | о, ты краснеешь.\nно я серьезно.
+25 r178#6 [калька; калька]
+ -1 <color=ｍonologue>(Masuda always has had a way with words...)</color>  | <color=ｍonologue>(масуда всегда умел подбирать слова...)</color>
+ E: So what's the job?
+ O: так в чем заключается работа?
+ N: так что за работа?
+ W: «so what's the job?» → не «в чем заключается работа»
+ +1 No idea. | понятия не имею.

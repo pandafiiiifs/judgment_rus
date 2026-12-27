@@ -1,0 +1,176 @@
+## speech_list_judge_main_c06
+1 r107#6 [калька; калька]
+ -1 Many over 60 are stuck looking after their\ndementia-struck parents in their own homes. | многие люди старше 60 лет вынуждены ухаживать\nза своими родителями, страдающими деменцией, у себя дома.
+ E: As for the worldwide number, by the year 2050,\nthere will be an estimated 135 million patients.
+ O: что касается мирового числа, то к 2050 году,\nпо оценкам, будет 135 миллионов пациентов.
+ N: а во всём мире к 2050 году,\nпо оценкам, их будет 135 миллионов.
+ W: «as for the worldwide number» → не «что касается мирового числа»
+ +1 Simply put, the goal of AD-9 is to save our future.\nThe very world's future. | проще говоря, цель ad-9 — спасти наше будущее.\nбудущее всего мира.
+2 r114#4 [калька; калька]
+ -1 Dr. Shono is right over there. | доктор шоно прямо вон там.
+ E: Well, if you'll excuse me.
+ O: ну, извините меня.
+ N: что ж, не буду мешать.
+ W: «if you'll excuse me» → не «ну, извините меня»
+ +1 Shono-san. | шоно-сан.
+3 r118#4 [калька; калька]
+ -1 Calm down. I just want to talk. | успокойтесь. я просто хочу поговорить.
+ E: I can't do that. Kido-san doesn't know\nyou're here, does he!?
+ O: я не могу этого сделать. кидо-сан не знает,\nчто вы здесь, не так ли!?
+ N: я не могу этого сделать. кидо-сан ведь не знает,\nчто вы здесь!?
+ W: «does he!?» → не «не так ли!?»
+ +1 Is there a problem? | что-то случилось?
+4 r119#4 [калька; калька]
+ -1 I can't do that. Kido-san doesn't know\nyou're here, does he!? | я не могу этого сделать. кидо-сан ведь не знает,\nчто вы здесь!?
+ E: Is there a problem?
+ O: есть проблема?
+ N: что-то случилось?
+ W: «is there a problem?» → не «есть проблема?»
+ +1 Ah, Ichinose-san. Well, um... | ах, ичиносе-сан. ну, эм...
+5 r119#6 [калька; калька]
+ -1 No, I can't do that!\nDoes the Director know you're here!? | нет, я не могу этого сделать!\nдиректор знает, что вы здесь!?
+ E: Is there a problem?
+ O: есть проблема?
+ N: что-то случилось?
+ W: «is there a problem?» → не «есть проблема?»
+ +1 Ichinose-san?\nWell, um... | ичиносе-сан?\nну, эм...
+6 r123#6 [калька; калька]
+ -1 I don't think I've ever heard you\nshout like that, Shono-san. | не думаю, что я когда-либо слышал, чтобы вы\nкричали вот так, шоно-сан.
+ E: You're... I recognize you\nfrom the lobby.
+ O: вы... я узнал вас\nиз вестибюля.
+ N: вы... я видел вас\nв вестибюле.
+ W: «I recognize you from the lobby» → не «я узнал вас из вестибюля»
+ +1 My name is Ichinose. | меня зовут ичиносе.
+7 r125#4 [калька; калька]
+ -1 My name is Ichinose. | меня зовут ичиносе.
+ E: I'm here from the Ministry of Health,\noffering political support to AD-9's development.
+ O: я здесь из министерства здравоохранения,\nпредлагаю политическую поддержку разработке ad-9.
+ N: я из министерства здравоохранения,\nоказываю политическую поддержку разработке ad-9.
+ W: «I'm here from... offering» → не «я здесь из..., предлагаю»
+ +1 Kido-san called you "Vice Minister". | кидо-сан назвал вас "заместителем министра".
+8 r125#6 [калька; калька]
+ -1 My name is Ichinose. | меня зовут ичиносе.
+ E: I'm here from the Ministry of Health,\noffering political support to AD-9's development.
+ O: я здесь из министерства здравоохранения,\nпредлагаю политическую поддержку разработке ad-9.
+ N: я из министерства здравоохранения,\nоказываю политическую поддержку разработке ad-9.
+ W: «I'm here from... offering» → не «я здесь из..., предлагаю»
+ +1 Kido-san called you "Vice Minister." | кидо-сан назвал вас "заместителем министра".
+9 r129#4 [калька; калька]
+ -1 Pretty lofty for a Vice Minister. | довольно высокомерно для заместителя министра.
+ E: You can boss scientists around,\nbut I'm not biting.
+ O: вы можете командовать учеными,\nно я не куплюсь.
+ N: вы можете командовать учеными,\nно со мной этот номер не пройдёт.
+ W: «I'm not biting» → не «я не куплюсь»
+ +1 So I see. | ясно.
+10 r131#4 [калька; калька]
+ -1 So I see. | ясно.
+ E: Shono-san, please.\nI just need a few minutes to talk.
+ O: шоно-сан, пожалуйста.\nмне нужно всего несколько минут, чтобы поговорить.
+ N: шоно-сан, пожалуйста.\nмне нужно всего несколько минут.
+ W: лишнее «чтобы поговорить»
+ +1 We'll leave right after we're done, promise. | мы уйдем сразу после того, как\nзакончим, обещаю.
+11 r134#4 [калька; калька]
+ -1 I already told you, I can't.\nNot without Kido-san here... | я уже говорил вам, я не могу.\nне в отсутствие кидо-сана...
+ E: I need you to tell me.\nWhy did Shintani call you?
+ O: мне нужно, чтобы вы мне сказали.\nпочему синтани позвонил вам?
+ N: мне нужно, чтобы вы мне сказали.\nзачем синтани вам звонил?
+ W: «why did he call you» → «зачем», а не «почему... позвонил»
+ +1 Shintani? I've never heard\nthat name in my life. | синтани? я впервые\nслышу это имя.
+12 r134#6 [калька; калька]
+ -1 I told you, I can't\nwithout the Director here... | я говорил вам, без директора\nя не могу...
+ E: I need to know why Shintani\ncalled you.
+ O: мне нужно знать, почему синтани\nпозвонил вам.
+ N: мне нужно знать, зачем синтани\nвам звонил.
+ W: то же, вариант #6
+ +1 But I... I've never even heard\nof a Shintani! | но я... я даже никогда не слышал\nо синтани!
+13 r135#4 [калька; калька]
+ -1 I need you to tell me.\nWhy did Shintani call you? | мне нужно, чтобы вы мне сказали.\nзачем синтани вам звонил?
+ E: Shintani? I've never heard\nthat name in my life.
+ O: синтани? я никогда не слышал\nэтого имени в своей жизни.
+ N: синтани? я впервые\nслышу это имя.
+ W: «never heard that name in my life» → не «никогда не слышал этого имени в своей жизни»
+ +1 This is important, Shono.\nYou have to have some idea. | это важно, шоно.\nвы должны что-то знать.
+14 r141#4 [калька; калька]
+ -1 I'm calling Director Kido. | я звоню директору кидо.
+ E: Do what you want.\nJust let me ask you one thing first.
+ O: делайте, что хотите.\nтолько позвольте мне сначала спросить вас кое-что.
+ N: делайте, что хотите.\nтолько сначала ответьте на один вопрос.
+ W: «just let me ask you one thing first» → не «позвольте мне сначала спросить вас кое-что»
+ +1 After Shintani was murdered,\nthe killer gouged out both of his eyes. | после того, как синтани был убит,\nубийца выколол ему оба глаза.
+15 r144#4 [калька; калька]
+ -1 After Shintani was murdered,\nthe killer gouged out both of his eyes. | после того, как синтани был убит,\nубийца выколол ему оба глаза.
+ E: Three other near-identical murders\nhave taken place in Kamurocho recently.
+ O: три других почти идентичных убийства\nпроизошли недавно в камурочо.
+ N: недавно в камурочо произошли ещё три\nпочти таких же убийства.
+ W: «three other near-identical murders have taken place» — порядок слов калькирован
+ +1 Are you aware of that, Shono-san? | вам известно об этом, шоно-сан?
+16 r144#6 [калька; калька]
+ -1 After Shintani was murdered,\nthe killer gouged out both of his eyes. | после того, как синтани был убит,\nубийца выколол ему оба глаза.
+ E: Three other near-identical murders\nhave taken place in Kamurocho recently.
+ O: три других почти идентичных убийства\nпроизошли недавно в камурочо.
+ N: недавно в камурочо произошли ещё три\nпочти таких же убийства.
+ W: «three other near-identical murders have taken place» — порядок слов калькирован
+ +1 Are you aware of that, Shono-san? | вы в курсе этого, шоно-сан?
+17 r148#4 [калька; калька]
+ -1 And you still have no idea\nwhy Shintani called you? Nothing at all? | и вы до сих пор не знаете,\nзачем шинтани вам звонил? совсем ничего?
+ E: No, I don't!\nNow please let me get back to work.
+ O: нет, не знаю!\nа теперь, пожалуйста, дайте мне вернуться к работе.
+ N: нет, не знаю!\nа теперь, пожалуйста, дайте мне работать.
+ W: «let me get back to work» → не «дайте мне вернуться к работе»
+ +1 You seem awfully deferent towards Kido-san. | вы очень уж почтительны к кидо-сану.
+18 r148#6 [калька; калька]
+ -1 And you still have no idea why Shintani called you?\nNothing at all? | и вы до сих пор не знаете, зачем шинтани вам звонил?\nсовсем ничего?
+ E: I really don't know. Now please\nlet me get back to work.
+ O: я правда не знаю. пожалуйста,\nдайте мне вернуться к работе.
+ N: я правда не знаю. пожалуйста,\nдайте мне работать.
+ W: то же, вариант #6
+ +1 You seem almost overly\nreliant on Kido-san. | вы слишком полагаетесь\nна кидо-сана.
+19 r149#4 [грамматика; ты/вы, род, склонение]
+ -1 No, I don't!\nNow please let me get back to work. | нет, не знаю!\nа теперь, пожалуйста, дайте мне работать.
+ E: You seem awfully deferent towards Kido-san.
+ O: вы слишком почтительно относитесь к кидо-сан.
+ N: вы очень уж почтительны к кидо-сану.
+ W: «к кидо-сан» — не склонено
+ +1 I mean, you won't even talk to me if the guy's not here. | вы ведь даже говорить со мной\nне хотите без него.
+20 r150#4 [калька; калька]
+ -1 You seem awfully deferent towards Kido-san. | вы очень уж почтительны к кидо-сану.
+ E: I mean, you won't even talk to me if the guy's not here.
+ O: то есть, вы даже не станете \n говорить со мной, если его здесь нет.
+ N: вы ведь даже говорить со мной\nне хотите без него.
+ W: «I mean, you won't even talk» → не «то есть, вы даже не станете»
+ +1 So... why are you so afraid of him? | так... почему вы его так боитесь?
+21 r151#4 [калька; калька]
+ -1 I mean, you won't even talk to me if the guy's not here. | вы ведь даже говорить со мной\nне хотите без него.
+ E: So... why are you so afraid of him?
+ O: итак... почему вы его так боитесь?
+ N: так... почему вы его так боитесь?
+ W: «so...» → не «итак...»
+ +1 Well, given how much tax money is going into the development of AD-9... | ну, учитывая, сколько налоговых денег уходит\nна разработку ad-9...
+22 r153#4 [калька; калька]
+ -1 Well, given how much tax money is going into the development of AD-9... | ну, учитывая, сколько налоговых денег уходит\nна разработку ad-9...
+ E: ...it's become quite a political matter.
+ O: ...это стало довольно политическим вопросом.
+ N: ...дело приобрело политический характер.
+ W: «it's become quite a political matter» → не «это стало довольно политическим вопросом»
+ +1 As such, the director is being extremely cautious about leaks. | поэтому директор крайне осторожен в отношении\nутечек.
+23 r153#6 [калька; калька]
+ -1 AD-9's development requires resources.\nPeople's taxes are paying for it. | разработка ad-9 требует ресурсов.\nлюди платят за это своими налогами.
+ E: It's become quite a political matter.
+ O: это стало довольно политическим вопросом.
+ N: дело приобрело политический характер.
+ W: то же, вариант #6
+ +1 So we can't afford a leak. The director\nhas to control the information. | поэтому мы не можем допустить утечки. директор\nдолжен контролировать информацию.
+24 r156#4 [калька; калька]
+ -1 But I'm not here to talk about AD-9. | но я здесь не для того,\nчтобы говорить об ad-9.
+ E: I need to know why Shintani called you.
+ O: мне нужно знать, почему шинтани вам \n звонил.
+ N: мне нужно знать, зачем шинтани вам\nзвонил.
+ W: «why» о цели звонка → «зачем»
+ +1 And I already told you, I don't know.\nNow please let me get back to work. | а я уже сказал вам, я не знаю.\nа теперь, пожалуйста, дайте мне работать.
+25 r156#6 [калька; калька]
+ -1 But that's not what I'm here for.\nI'm not asking anything about AD-9. | но я здесь не для этого.\nя не спрашиваю ничего об ad-9.
+ E: What I need to know is why\nShintani called you.
+ O: мне нужно знать, почему\nшинтани вам звонил.
+ N: мне нужно знать, зачем\nшинтани вам звонил.
+ W: то же, вариант #6
+ +1 I already told you, I don't know.\nNow please let me get back to work. | я уже сказал вам, я не знаю.\nа теперь, пожалуйста, дайте мне работать.

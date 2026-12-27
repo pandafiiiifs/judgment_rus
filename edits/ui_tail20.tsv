@@ -1,0 +1,22 @@
+category	file	id	en	current_raw	proposed_ru	explanation
+непереведённый интерфейс	en/continue_info_root.bin	judge_retry:name	Retry	Retry	повторить	короткая игровая подпись
+непереведённый интерфейс	en/continue_info_root.bin	judge_return_to_title:name	Return to Title Screen	Return to Title Screen	вернуться в главное меню	короткая игровая подпись
+непереведённый интерфейс	en/dialog_info.bin	title_info:context	New info has been added to your Case File.	New info has been added to your Case File.	в файл дела добавлены новые сведения.	короткая игровая подпись
+непереведённый интерфейс	en/dialog_info.bin	evidence:context	 <symbol=case_file_right_arrow> Evidence Updated	 <symbol=case_file_right_arrow> Evidence Updated	 <symbol=case_file_right_arrow> улики обновлены	короткая игровая подпись
+непереведённый интерфейс	en/dialog_info.bin	person:context	 <symbol=case_file_right_arrow> Persons of Interest Updated	 <symbol=case_file_right_arrow> Persons of Interest Updated	 <symbol=case_file_right_arrow> действующие лица обновлены	короткая игровая подпись
+непереведённый интерфейс	en/dialog_info.bin	explanation:context	 <symbol=case_file_right_arrow> Case Synopsis Updated	 <symbol=case_file_right_arrow> Case Synopsis Updated	 <symbol=case_file_right_arrow> описание дела обновлено	короткая игровая подпись
+непереведённый интерфейс	en/drone_enemy_etc.bin	enemy_sugoroku:text	Battle Drone	Battle Drone	боевой дрон	короткая игровая подпись
+непереведённый интерфейс	en/drone_enemy_etc.bin	enemy_side44:text	Black Drone	Black Drone	чёрный дрон	короткая игровая подпись
+непереведённый интерфейс	en/drone_enemy_etc.bin	enemy_side_panty:text	Judge Creep 'n Peep	Judge Creep 'n Peep	подглядывающий судья	короткая игровая подпись
+непереведённый интерфейс	en/msg_unit.bin	peoples:message	${value} People	${value} People	${value} чел.	короткая игровая подпись
+непереведённый интерфейс	en/msg_unit.bin	rank:message	Rank: ${value}	Rank: ${value}	ранг: ${value}	короткая игровая подпись
+непереведённый интерфейс	en/pause_trial_root.bin	controller:message	View Controls	View Controls	управление	короткая игровая подпись
+непереведённый интерфейс	en/pause_trial_root.bin	mission:message	Check Missions	Check Missions	задания	короткая игровая подпись
+непереведённый интерфейс	en/pause_trial_root.bin	title:message	Return to Title	Return to Title	в главное меню	короткая игровая подпись
+непереведённый интерфейс	en/pause_trial_root.bin	option:message	Settings	Settings	настройки	короткая игровая подпись
+непереведённый интерфейс	en/player.bin	yagami:name	Yagami	Yagami	ягами	короткая игровая подпись
+непереведённый интерфейс	en/player.bin	yagami:fullname	Takayuki Yagami	Takayuki Yagami	такаюки ягами	короткая игровая подпись
+непереведённый интерфейс	en/player_skill_category.bin	battle:name	Battle	Battle	боевые	короткая игровая подпись
+непереведённый интерфейс	en/player_skill_category.bin	heat:name	EX Action	EX Action	ex-действия	короткая игровая подпись
+непереведённый интерфейс	en/player_skill_category.bin	ability:name	Physical	Physical	физические	короткая игровая подпись
+непереведённый интерфейс	en/player_skill_category.bin	special:name	Special	Special	особые	короткая игровая подпись

@@ -1,0 +1,342 @@
+## speech_list_judge_main_c09
+1 r789
+ E: <color=ｍonologue>(The person Shono killed to frame Okubo was...)</color>
+ R: <color=ｍonologue>(человек, которого шоно убил, чтобы подставить \n окубо, был...)</color>
+2 r790
+ E: This man right here.
+ R: вот этот мужчина.
+3 r791#4
+ E: Hey, hold on a sec.
+ R: эй, постой-ка.
+4 r791#6
+ E: Hey, hold on a sec, Yagami-san.
+ R: эй, постой-ка, ягами-сан.
+5 r792
+ E: Hm?
+ R: хм?
+6 r793#4
+ E: That's not the right person, Yagami-san.
+ R: это не тот человек, ягами-сан.
+7 r793#6
+ E: That's not the right person.
+ R: это не тот человек.
+8 r794#4
+ E: Oh.
+ R: о.
+9 r794#6
+ E: Oh, ahem!
+ R: о, кхм!
+10 r795#4
+ E: You needed to frame Okubo...\nand you murdered someone in cold blood to do it.
+ R: тебе нужно было подставить окубо...\nи ты хладнокровно убил кого-то ради этого.
+11 r795#6
+ E: In order to set Okubo up, you murdered\nsomebody in cold blood.
+ R: чтобы подставить окубо, ты хладнокровно\nубил кого-то.
+12 r796
+ E: Emi Terasawa. A coworker of yours,\nand Okubo's girlfriend.
+ R: эми терасава. твоя коллега\nи девушка окубо.
+13 r798#4
+ E: You forced your way into their\napartment, and murdered Emi.
+ R: ты ворвался в их\nквартиру и убил эми.
+14 r798#6
+ E: You forced your way into their apartment,\nand murdered Emi.
+ R: ты ворвался в их квартиру\nи убил эми.
+15 r799
+ E4: According to the autopsy report,\nshe was stabbed at least fifteen times.
+ E6: The autopsy report said she was\nstabbed at least fifteen times.
+ R: согласно отчету о вскрытии,\nона была зарезана не менее пятнадцати раз.
+16 r800
+ E: I didn't...
+ R: я не...
+17 r801#4
+ E: Did she tell you Okubo-kun had been\ntaking pills to help him sleep at night?
+ R: она рассказала тебе, что окубо-кун\nпринимал таблетки, чтобы спать по ночам?
+18 r801#6
+ E: Did she tell you Okubo-kun had been taking\npills to help him sleep at night?
+ R: она рассказала тебе, что окубо-кун принимал\nтаблетки, чтобы спать по ночам?
+19 r802#4
+ E: Conveniently enough, he didn't wake up while\nyou were murdering his girlfriend.
+ R: как удобно, что он не проснулся, пока\nты убивал его девушку.
+20 r802#6
+ E: Luckily for you, he slept through\nyou murdering his girlfriend.
+ R: к счастью для тебя, он проспал, пока\nты убивал его девушку.
+21 r803#4
+ E: Him smelling like booze was probably\nyour doing, too.
+ R: то, что от него пахло выпивкой, вероятно,\nтоже твоих рук дело.
+22 r803#6
+ E: That he reeked of liquor was\nprobably your doing, too.
+ R: то, что от него разило спиртным,\nвероятно, тоже твоих рук дело.
+23 r804#4
+ E: Lemme guess, you injected him with alcohol?
+ R: дай угадаю, ты вколол ему алкоголь?
+24 r804#6
+ E: Lemme guess, you injected Okubo\nwith alcohol?
+ R: дай угадаю, ты вколол окубо\nалкоголь?
+25 r805
+ E: That'd raise his BAC no problem.
+ R: это без проблем повысило бы его \n содержание алкоголя в крови.
+26 r806
+ E4: And sure he could've died if you messed up,\nbut that wouldn't have mattered.
+ E6: And sure, he could've died if you messed up,\nbut that wouldn't have mattered.
+ R: и конечно, он мог умереть, если бы ты напортачил,\nно это не имело бы значения.
+27 r807
+ E4: As long as you could chalk up Emi's murder\nto a drunk, suicidal Okubo-kun.
+ E6: As long as you could pin Emi's murder\non a drunk, suicidal Okubo-kun.
+ R: главное, чтобы ты мог списать убийство эми\nна пьяного, склонного к суициду окубо-куна.
+## speech_list_judge_main_c10
+28 r0#4
+ E: Um. I'm going to go discuss\na few things with Ayabe-san.
+ R: хм. я пойду обсужу\nпару вещей с аябе-саном.
+29 r0#6
+ E: Um... I'm going to meet\nwith Ayabe-san.
+ R: хм... я пойду встречусь\nс аябе-саном.
+30 r1#4
+ E: Yagami joining you?
+ R: ягами присоединится к тебе?
+31 r1#6
+ E: Good. Yagami joining you?
+ R: хорошо. ягами присоединится к тебе?
+32 r2#4
+ E: No, I'm going alone. Yagami-san, well...\nHe may be keeping his distance for a while.
+ R: нет, я пойду один. ягами-сан, ну...\nон может некоторое время держаться на расстоянии.
+33 r2#6
+ E: No, I'm going alone. Yagami-san, well...\nHe may be keeping his distance for a while.
+ R: нет, я пойду один. ягами-сан...\nон, похоже, будет держаться на расстоянии какое-то время.
+34 r3
+ E: He thinks the Mole might target him,\nso he doesn't want to get us involved.
+ R: он думает, что крот может выбрать его целью,\nпоэтому не хочет втягивать нас.
+35 r4#4
+ E: You should watch your\nback too, Genda-sensei.
+ R: вам тоже стоит быть осторожнее, генда-сенсей.
+36 r4#6
+ E: You should watch your back\ntoo, Genda-sensei.
+ R: вам тоже стоит быть осторожнее,\nгенда-сенсей.
+37 r5#4
+ E: Been a while since\nhe's been this distant.
+ R: давно он так не отдалялся.
+38 r5#6
+ E: Tch, now he takes my advice?
+ R: тц, теперь он прислушивается к моим \n советам?
+39 r6#4
+ E: Knowing Yagami-san, he'll want to solve\nevery single incident related to AD-9.
+ R: зная ягами-сана, он захочет раскрыть\nкаждый инцидент, связанный с ad-9.
+40 r6#6
+ E: Knowing Yagami-san, he'll want to solve\nevery last incident related to AD-9.
+ R: зная ягами-сана, он захочет раскрыть\nабсолютно каждый инцидент, связанный с ad-9.
+41 r7#4
+ E: And if he does, maybe he can prove that Ayabe-san\nand Okubo-kun are innocent.
+ R: и если он это сделает, то, возможно, сможет доказать, что аябе-сан\nи окубо-кун невиновны.
+42 r7#6
+ E: Ayabe-san and Okubo-kun got wrapped up in this...\nbut he can prove both of them innocent.
+ R: аябе-сан и окубо-кун в это вляпались...\nно он может доказать невиновность обоих.
+43 r8
+ E: Clearing Shinpei Okubo's name this late on...\nYagami'd be a damn hero.
+ R: очистить имя шинпея окубо спустя столько времени...\nягами будет чертовым героем.
+44 r9#4
+ E: I think he might enjoy that.
+ R: думаю, ему это понравится.
+45 r9#6
+ E: There's no doubt.
+ R: в этом нет никаких сомнений.
+46 r10#4
+ E: Yeah, "hero" is hardly a big enough word.\nA legend is more like it!
+ R: да, "герой" - это слишком мелкое слово.\nскорее, легенда!
+47 r10#6
+ E: Yeah! Forget "hero."\nHe'd be a legend!
+ R: ага! забудьте про "героя".\nон станет легендой!
+48 r11
+ E: ...Don't get ahead of yourself, kid.
+ R: ...не забегай вперед, парень.
+49 r12#4
+ E: The bugs in the Matsugane office are still working,\njust like I said they'd be.
+ R: жучки в офисе мацугане все еще работают,\nкак я и говорил.
+50 r12#6
+ E: Thought so. The bugs in the Matsugane office\nare still working, just like I said they'd be.
+ R: так и думал. жучки в офисе мацугане\nвсе еще работают, как я и говорил.
+51 r13
+ E: Good. Can you hear anything?
+ R: хорошо. слышно что-нибудь?
+52 r14
+ E4: Just small talk.\nSounds like there are a ton of people in there.
+ E6: Just small talk.\nSounds like a ton of people in there.
+ R: только болтовня.\nпохоже, там куча народу.
+53 r15#4
+ E: Hamura, too?
+ R: хамура тоже там?
+54 r15#6
+ E: Hamura, too? You hear him?
+ R: хамура тоже там? слышно его?
+55 r16#4
+ E: Doubt it.
+ R: сомневаюсь.
+56 r16#6
+ E: Nah. Doubt it.
+ R: не-а. сомневаюсь.
+57 r17
+ E: Everyone'd be on edge with him in the house.\nNo chance of small talk.
+ R: с ним в здании все будут на нервах.\nникакой болтовни не получится.
+58 r18#4
+ E: But Hamura's still gonna get\nin touch with them, right?
+ R: но хамура все равно свяжется\nс ними, верно?
+59 r18#6
+ E: But... Hamura's still gonna get in touch\nwith them, right?
+ R: но... хамура все равно свяжется\nс ними, верно?
+60 r19
+ E: Mmm, maybe.
+ R: хмм, может быть.
+61 r20#4
+ E: Whaddya mean, maybe!?\nYou're the one who said he'd be calling 'em!
+ R: что значит, может быть!?\nты же сам говорил, что он им позвонит!
+62 r20#6
+ E: "Maybe"!? You're the one\nwho said he'd be calling 'em!
+ R: "может быть"!? ты же сам\nговорил, что он им позвонит!
+63 r21#4
+ E: You don't gotta\nlose your shit over it.
+ R: не надо так\nкипятиться из-за этого.
+64 r21#6
+ E: You don't gotta lose your shit over it.
+ R: не надо так кипятиться из-за этого.
+65 r22
+ E: Ugh... Where the hell is he?
+ R: уф... где он, черт возьми?
+66 r23#4
+ E: Guess all we can do now is sit here and wait\n'til somebody spills the beans.
+ R: похоже, все, что нам остается, - это сидеть и ждать,\nпока кто-нибудь не проболтается.
+67 r23#6
+ E: Ah, well. Guess all we can do now is sit and wait\n'til somebody spills the beans on him.
+ R: ладно. похоже, все, что нам остается, - это сидеть и ждать,\nпока кто-нибудь не проболтается о нем.
+68 r24#4
+ E: Can you at least put that shit out?\nYou're stinking up the whole van.
+ R: можешь хотя бы это потушить?\nвесь фургон провонял.
+69 r24#6
+ E: Can you at least put that shit out?\nThe air already sucks in here.
+ R: можешь хотя бы это потушить?\nздесь и так воздух не ахти.
+70 r25#4
+ E: Fair enough.
+ R: справедливо.
+71 r25#6
+ E: My bad.
+ R: моя вина.
+72 r26#4
+ E: Whoops, bad habit.
+ R: упс, вредная привычка.
+73 r26#6
+ E: Yeah, bad habit. Sorry.
+ R: да, вредная привычка. извини.
+74 r27#4
+ E: Sorry, but you're just\ngonna have to deal.
+ R: извини, но тебе просто\nпридется потерпеть.
+75 r27#6
+ E: You can stick it out.
+ R: можешь потерпеть.
+76 r28#4 [кальк]
+ E: Anyway. You're serious\nabout capturing Hamura, yeah?
+ R: в любом случае. ты серьезно\nнастроен поймать хамуру, да?
+77 r28#6
+ E: You're serious about capturing Hamura, yeah?
+ R: ты серьезно настроен поймать хамуру, да?
+78 r29#4
+ E: Yeah. He's our only chance\nof finding the Mole.
+ R: да. он наш единственный шанс\nнайти крота.
+79 r29#6
+ E: Yup. Hamura's our only chance\nof finding the Mole.
+ R: ага. хамура - наш единственный шанс\nнайти крота.
+80 r30#4
+ E: We don't get Hamura, we lose.\nAyabe and Okubo are done for.
+ R: если не поймаем хамуру, мы проиграем.\nаябе и окубо пропадут.
+81 r30#6
+ E: If we don't get Hamura, then our case is finished.\nAyabe and Okubo are done for.
+ R: если не поймаем хамуру, то наше дело провалено.\nаябе и окубо пропадут.
+82 r31#4
+ E: I'm hearin' you, but sitting crammed\nin this damn car ain't gonna help us nab him.
+ R: я тебя понимаю, но сидеть, стиснувшись\nв этой чертовой машине, нам его не поймать.
+83 r31#6
+ E: I hear you, but we're not gettin' anywhere\ncrammed in this damn car.
+ R: я тебя понимаю, но мы никуда не денемся,\nстиснувшись в этой чертовой машине.
+84 r32#4
+ E: Luckily, I have just the thing.
+ R: к счастью, у меня есть кое-что.
+85 r32#6
+ E: Well... I might have just the thing.
+ R: ну... у меня может быть кое-что.
+86 r33#4
+ E: We'll spy on them from the sky.
+ R: мы будем следить за ними с \n неба.
+87 r33#6
+ E: We'll spy on the Matsugane\nfrom the sky.
+ R: мы будем следить за мацугане\nс неба.
+88 r34#4
+ E: The hell're you going, man?\nWe're supposed to be scoutin' the office.
+ R: какого черта ты уходишь?\nмы должны разведывать офис.
+89 r34#6
+ E: Hey, the hell're you going?\nWe're supposed to be scoutin' the office.
+ R: эй, какого черта ты уходишь?\nмы должны разведывать офис.
+90 r35
+ E: Is that Higashi?
+ R: это хигаси?
+91 r36#4
+ E: Yup. Guy really thinks\nhe's hot shit, huh?
+ R: ага. парень реально думает,\nчто он крутой, да?
+92 r36#6
+ E: Looks like. Guy really thinks\nhe's hot shit, huh?
+ R: похоже на то. парень реально думает,\nчто он крутой, да?
+93 r37#4
+ E: Heh, guess he's movin' up in the world.
+ R: хех, похоже, он поднимается в мире.
+94 r37#6
+ E: Heh. He's movin' up in the world.
+ R: хех. он поднимается в мире.
+95 r38#4
+ E: Maybe with Hamura gone he's been\nable to relax a little.
+ R: может быть, с исчезновением хамуры он смог\nнемного расслабиться.
+96 r38#6
+ E: With Hamura gone,\ndoes he call the shots?
+ R: с исчезновением хамуры,\nон теперь главный?
+97 r39#4
+ E: Hm? He's leaving.
+ R: хм? он уходит.
+98 r39#6
+ E: Hm? Look. Higashi's leaving.
+ R: хм? смотри. хигаси уходит.
+99 r40#4
+ E: I'm gonna follow him. Better to split up\nthan all sit around in one place.
+ R: я пойду за ним. лучше разделиться,\nчем всем сидеть в одном месте.
+100 r40#6
+ E: I'm gonna follow Higashi.\nBetter to split up than all sit around in one place.
+ R: я пойду за хигаси.\nлучше разделиться, чем всем сидеть в одном месте.
+101 r41
+ E: I'll come with.\nMy legs're getting sore as shit in here.
+ R: я пойду с тобой.\nмои ноги тут чертовски затекли.
+102 r42#4
+ E: So what, I'm stuck here by myself?
+ R: что, я тут один застрял?
+103 r42#6
+ E: What? So I'm stuck here by myself?
+ R: что? я тут один застрял?
+104 r43#4
+ E: I'll switch with you later, promise.
+ R: я потом с тобой поменяюсь, обещаю.
+105 r43#6
+ E: I'll switch with you later!
+ R: я потом с тобой поменяюсь!
+106 r44
+ E: (I need to find Higashi...)
+ R: (мне нужно найти хигаси...)
+107 r45
+ E: (There he is!)
+ R: (вот он!)
+108 r46
+ E: (That's definitely not Higashi.\nWhat am I, blind?)
+ R: (это точно не хигаси.\nя что, слепой?)
+109 r47
+ E: (I'll wait for Higashi to start moving.)
+ R: (я подожду, пока хигаси начнет двигаться.)
+110 r48#4
+ E: Dude, you're too close!\nBack off a bit.
+ R: чувак, ты слишком близко!\nотойди немного.
+111 r48#6
+ E: Whoa, dude, you're too close!\nBack off a bit.
+ R: эй, чувак, ты слишком близко!\nотойди немного.
+112 r49#4
+ E: Hey Tak...\nYou sure we can be out like this?
+ R: эй, так...\nты уверен, что нам можно так вот просто разгуливать?

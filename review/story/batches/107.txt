@@ -1,0 +1,346 @@
+## speech_list_judge_main_c09
+1 r577
+ E: So. Shono's looking more\nsuspicious every day.
+ R: итак. шоно выглядит все более\nподозрительно с каждым днем.
+2 r578#4
+ E: 'Bout time for a good old face-to-face?
+ R: не пора ли нам устроить старую \n добрую встречу лицом к лицу?
+3 r578#6
+ E: Whatcha think? 'Bout time for\na good old face-to-face?
+ R: как думаешь? не пора ли нам устроить\nстарую добрую встречу лицом к лицу?
+4 r579
+ E: <color=ｍonologue>(Yeah... We'll just have to\nconfront Shono about it directly.)</color>
+ R: <color=ｍonologue>(да... нам просто придется\nспросить об этом напрямую у шоно.)</color>
+5 r580#4
+ E: Judging from our last visit, we won't be able\nto get an appointment. With Shono or Kido.
+ R: судя по нашему последнему визиту, мы не сможем\nзаписаться на прием. ни к шоно, ни к кидо.
+6 r580#6
+ E: I doubt we'd be able to make an appointment.\nWith Shono <font_kind=yakuza_italic>or</font_kind> Kido.
+ R: сомневаюсь, что мы сможем записаться на прием.\nни к шоно, ни к кидо.
+7 r581#4
+ E: Then we won't make an appointment.
+ R: тогда мы не будем записываться на \n прием.
+8 r581#6
+ E: Then we won't make\nan appointment.
+ R: тогда мы не будем записываться\nна прием.
+9 r582#4
+ E: All we do is wait in the lobby,\nthen ambush Shono when he comes out.
+ R: мы просто подождем в вестибюле,\nа потом устроим засаду на шоно, когда он выйдет.
+10 r582#6
+ E: All we do is wait for Shono in the lobby,\nthen ambush him when he comes out.
+ R: мы просто подождем шоно в вестибюле,\nа потом устроим на него засаду, когда он выйдет.
+11 r583#4
+ E: A stakeout, huh?\nThat's my kinda job.
+ R: наблюдение, да?\nэто работа по мне.
+12 r583#6
+ E: A stakeout, huh?\nWell, if I gotta do it...
+ R: наблюдение, да?\nну, если надо...
+13 r584#4
+ E: Actually, you're gonna be staying back.
+ R: вообще-то, ты останешься.
+14 r584#6
+ E: Nope. You're gonna be staying back.
+ R: нет. ты останешься.
+15 r585
+ E: Huh?
+ R: а?
+16 r586#4 [кальк]
+ E: I mean, they'd catch on in a heartbeat\nif they saw a tough guy like you standing around.
+ R: я имею в виду, они сразу же поймут,\nесли увидят такого крутого парня, как ты, слоняющегося без дела.
+17 r586#6
+ E: With a big thug like you standing around\nis gonna make academic types nervous.
+ R: если такой громила, как ты, будет слоняться без дела,\nэто заставит нервничать ученых мужей.
+18 r587#4
+ E: And Hoshino-kun.\nYou should go back to Genda's.
+ R: и хошино-кун.\nтебе следует вернуться к генде.
+19 r587#6
+ E: And Hoshino-kun should go\nback to Genda's.
+ R: и хошино-кун должен вернуться\nк генде.
+20 r588
+ E: Okay, but...
+ R: хорошо, но...
+21 r589#4
+ E: All right, then.\nSounds like I'm tagging along.
+ R: ладно тогда.\nпохоже, я иду с вами.
+22 r589#6
+ E: Okay. Sounds like I'm coming\non the ADDC tour.
+ R: ладно. похоже, я иду с вами\nна экскурсию в addc.
+23 r590#4
+ E: Yeah. Let's go.
+ R: да. пошли.
+24 r590#6
+ E: Yup. Let's go.
+ R: ага. пошли.
+25 r591#4
+ E: Man, this place is fucking huge...
+ R: блин, это место чертовски огромное...
+26 r591#6
+ E: This place is fucking huge...\nWhat <font_kind=yakuza_italic>is</font_kind> all this?
+ R: это место охренеть какое огромное...\nчто это всё такое?
+27 r592#4
+ E: Keep it close to your chest, Sugiura.\nWe're supposed to blend in, remember?
+ R: держи себя в руках, сугиура.\nмы должны слиться с толпой, помнишь?
+28 r592#6
+ E: Keep it close to your chest, Sugiura.\nWe're supposed to blend in.
+ R: держи себя в руках, сугиура.\nмы должны слиться с толпой.
+29 r593
+ E: Now, let's settle down\nand wait for Shono.
+ R: теперь давай успокоимся\nи подождём шёно.
+30 r594#4
+ E: But what if he already went home?\nC'mon, let's ask somebody.
+ R: а что, если он уже ушёл домой?\nдавай, спросим кого-нибудь.
+31 r594#6
+ E: I dunno. What if he already went home?\nC'mon, let's ask somebody.
+ R: не знаю. а что, если он уже ушёл домой?\nдавай, спросим кого-нибудь.
+32 r595
+ E: I don't wanna sit here all night\nif he's never coming out.
+ R: я не хочу сидеть здесь всю ночь,\nесли он вообще не выйдет.
+33 r596
+ E: Good point.
+ R: резонно.
+34 r597
+ E: Excuse me, do you mind\nif I ask you something?
+ R: извините, вы не возражаете,\nесли я вас кое о чём спрошу?
+35 r598#4
+ E: Yes?
+ R: да?
+36 r598#6
+ E: Go ahead.
+ R: вперед.
+37 r599#4
+ E: Is Shono-san from the AD-9 team\nstill here?
+ R: здесь ещё шёно-сан\nиз команды ad-9?
+38 r599#6
+ E: Has Shono-san from the\nAD-9 team already left?
+ R: шёно-сан из команды\nad-9 уже ушёл?
+39 r600#4
+ E: Oh, um, most likely.\nHe's always one of the last researchers to leave.
+ R: о, хм, скорее всего.\nон всегда один из последних исследователей, кто уходит.
+40 r600#6
+ E: No... He's always one of the\nlast researchers to leave.
+ R: нет... он всегда один из\nпоследних исследователей, кто уходит.
+41 r601#4
+ E: Do you have an appointment\nwith him, sir?
+ R: у вас назначена встреча\nс ним, сэр?
+42 r601#6
+ E: Do you have an appointment?
+ R: у вас назначена встреча?
+43 r602
+ E: Not exactly, no.
+ R: не совсем, нет.
+44 r603#4
+ E: Oh, Yagami-san.\nGood evening.
+ R: о, ягами-сан.\nдобрый вечер.
+45 r603#6
+ E: Good evening, Yagami-san.
+ R: добрый вечер, ягами-сан.
+46 r604#4
+ E: Oh, you're...
+ R: о, вы...
+47 r604#6
+ E: Hm?
+ R: хм?
+48 r605#4
+ E: Hashimoto. I showed you\nto Shono's lab the other day.
+ R: хашимото. я провожал вас\nв лабораторию шёно на днях.
+49 r605#6
+ E: I showed you to Shono's lab the other day.\nI'm Hashimoto.
+ R: я провожал вас в лабораторию шёно на днях.\nя хашимото.
+50 r606#4
+ E: Oh, right.\nGood to see you.
+ R: а, точно.\nрад вас видеть.
+51 r606#6
+ E: Oh... right! Good to see you.
+ R: а... точно! рад вас видеть.
+52 r607
+ E4: Do you need something\nmore from him?
+ E6: Do you need something more\nfrom him?
+ R: вам ещё что-то нужно\nот него?
+53 r608
+ E: Well...
+ R: ну...
+54 r609#4
+ E: Yagami-san, there he is.\nIt's Shono.
+ R: ягами-сан, вот он.\nэто шёно.
+55 r609#6
+ E: There he is, Yagami-san.\nIt's Shono.
+ R: вот он, ягами-сан.\nэто шёно.
+56 r610#4
+ E: Gotta run!
+ R: надо бежать!
+57 r610#6
+ E: Gotta run.
+ R: надо бежать.
+58 r611
+ E: Where is he?
+ R: где он?
+59 r612
+ E: Over there, by the stairs.
+ R: вон там, у лестницы.
+60 r613
+ E: Found him.\nLooks like he's talking to Kido.
+ R: нашёл его.\nпохоже, он разговаривает с кидо.
+61 r614
+ E: What do we do?
+ R: что будем делать?
+62 r615#4
+ E: <color=ｍonologue>(There are some researchers talking over there.)</color>
+ R: <color=ｍonologue>(там какие-то исследователи разговаривают.)</color>
+63 r615#6
+ E: <color=ｍonologue>(There are some researchers\ntalking over there.)</color>
+ R: <color=ｍonologue>(там какие-то исследователи\nразговаривают.)</color>
+64 r616
+ E: <color=ｍonologue>(Is that...\nNo, not him.)</color>
+ R: <color=ｍonologue>(это...\nнет, не он.)</color>
+65 r617
+ E: <color=ｍonologue>(No, I think Shono's shorter\nthan that.)</color>
+ R: <color=ｍonologue>(нет, мне кажется, шёно ниже ростом.\nчем этот.)</color>
+66 r618
+ E: <color=ｍonologue>(Is that Kido?\nI'm looking for Shono, though.)\n
+ R: <color=ｍonologue>(это кидо?\nхотя я ищу шёно.)\n
+67 r619#4
+ E: Okay, let's move in.
+ R: ладно, пошли.
+68 r619#6
+ E: Let's move in.
+ R: пошли.
+69 r620
+ E4: Well if it isn't Yagami-san!\nKamurocho's finest private eye.
+ E6: Well, if it isn't Yagami-san!\nKamurocho's finest private eye.
+ R: ну надо же, ягами-сан!\nлучший частный детектив камурочо.
+70 r621#4
+ E: You again.
+ R: вы снова.
+71 r621#6
+ E: ...You.
+ R: ...вы.
+72 r623
+ E: This had better be the last time\nI see you in this Center.
+ R: лучше бы это был последний раз,\nкогда я вас вижу в этом центре.
+73 r624#4
+ E: Are you aware that I filed a complaint\nwith the bar association about you?
+ R: вам известно, что я подал жалобу\nна вас в ассоциацию адвокатов?
+74 r624#6
+ E: I've filed a complaint\nwith the bar association.
+ R: я подал жалобу\nв ассоциацию адвокатов.
+75 r625#4
+ E: Aren't you the Vice Minister of Health?
+ R: вы же заместитель министра здравоохранения?
+76 r625#6
+ E: You're that bureaucrat, right?\nVice Minister of Health, was it?
+ R: вы же тот чиновник, верно?\nзаместитель министра здравоохранения, кажется?
+77 r626#4
+ E: My name is Ichinose.
+ R: меня зовут ичиносэ.
+78 r626#6
+ E: It's Ichinose.
+ R: ичиносэ.
+79 r627
+ E: Yeah, I remember you from the other day.\nLooks like you come here often.
+ R: да, я помню вас с прошлого раза.\nпохоже, вы часто сюда приходите.
+80 r628
+ E: Of course. The success of AD-9\nis a matter of national importance.
+ R: конечно. успех ad-9\n— вопрос государственной важности.
+81 r629
+ E4: As such, there are a great many discussions\nthat need to be had. Patents, legislation, the like.
+ E6: As such, there are a great many discussions to be had\nabout patents, legislation, and the like.
+ R: поэтому необходимо провести множество обсуждений\nпо поводу патентов, законодательства и тому подобного.
+82 r631#4
+ E: Now, I suggest you leave before\nI call the guards to escort you out.
+ R: а теперь я предлагаю вам уйти, прежде чем\nя вызову охрану, чтобы вас выпроводить.
+83 r631#6
+ E: Now, I suggest you leave before\nI call security.
+ R: а теперь я предлагаю вам уйти, прежде чем\nя вызову охрану.
+84 r632
+ E: So much for the plan.\nShono's gonna be on red alert after that.
+ R: вот и весь план.\nшёно теперь будет настороже.
+85 r633#4
+ E: Doubt he'll be coming down through\nthe lobby now. What do we do?
+ R: сомневаюсь, что он теперь спустится\nчерез вестибюль. что будем делать?
+86 r633#6
+ E: Doubt he'll be visiting the lobby now.\nWhat do we do?
+ R: сомневаюсь, что он теперь появится в вестибюле.\nчто будем делать?
+87 r635
+ E: Hashimoto-san.\nSorry for running off earlier.
+ R: хашимото-сан.\nизвините, что убежал раньше.
+88 r636#4
+ E: It's all right.\nI, um... saw what happened.
+ R: всё в порядке.\nя, хм... видел, что произошло.
+89 r636#6
+ E: It's all right.\nI actually saw what happened...
+ R: всё в порядке.\nя, собственно, видел, что произошло...
+90 r637#4
+ E: Dr. Shono slipped away\nfrom you, huh?
+ R: доктор шёно улизнул\nот вас, да?
+91 r637#6
+ E: Shono-sensei slipped away\nfrom you, huh?
+ R: шёно-сэнсэй улизнул\nот вас, да?
+92 r638
+ E: Yeah. We just wanted to talk, too...
+ R: да. мы тоже просто хотели поговорить...
+93 r639#4
+ E: Hm. He has been especially busy lately.
+ R: хм. он последнее время особенно занят.
+94 r639#6
+ E: Hm. He <font_kind=yakuza_italic>has</font_kind> been\nespecially busy lately.
+ R: хм. он последнее время\nособенно занят.
+95 r640#4
+ E: Lately he only goes home once\nevery three days or so.
+ R: в последнее время он уходит домой только раз\nв три дня или около того.
+96 r640#6
+ E: Shono-sensei spends all day in his lab,\nand only goes home once every three days.
+ R: шёно-сэнсэй проводит весь день в лаборатории\nи уходит домой только раз в три дня.
+97 r641
+ E: Even so, he makes his morning rounds\nat the hospital every single day without fail.
+ R: и всё же он каждое утро без исключения\nобходит пациентов в больнице.
+98 r642#4
+ E: I can't overstate how much respect\nI have for him.
+ R: не могу не выразить своего уважения\nк нему.
+99 r642#6
+ E: You really have to admire him.
+ R: его действительно нужно admire.
+100 r643
+ E: <color=ｍonologue>(Shono makes his rounds every morning?)</color>
+ R: <color=ｍonologue>(шёно каждое утро обходит пациентов?)</color>
+101 r644#4
+ E: What do you mean, "rounds"?
+ R: что вы имеете в виду под \n "обходом"?
+102 r644#6
+ E: Uh... What do you mean, "rounds"?
+ R: э... что вы имеете в виду \n под "обходом"?
+103 r645#4
+ E: It's a little custom of his. He takes a walk around\nthe hospital every morning. Been doing it for years.
+ R: это его маленькая традиция. он каждое утро прогуливается\nпо больнице. делает это уже много лет.
+104 r645#6
+ E: Right... Shono-sensei considers it his morning walk\naround the hospital. He's been doing it for years now.
+ R: верно... шёно-сэнсэй считает это своей утренней прогулкой\nпо больнице. он делает это уже много лет.
+105 r646#4
+ E: Right.\nHe did the same three years ago.
+ R: точно.\nон делал то же самое три года назад.
+106 r646#6
+ E: Oh yeah... He did the same\nthree years ago.
+ R: о да... он делал то же самое\nтри года назад.
+107 r647#4
+ E: Passion like his is what's going\nto make or break our research.
+ R: такая страсть, как у него, — это то, что сделает\nнаше исследование успешным или провальным.
+108 r647#6
+ E: His passion will surely bring about\nsome amazing new drugs.
+ R: его страсть непременно приведёт\nк созданию каких-нибудь удивительных новых лекарств.
+109 r648#4
+ E: And with that, I should be going.\nSorry to be so curt.
+ R: ну, на этом я, пожалуй, пойду. \nизвините за краткость.
+110 r648#6
+ E: Now, I'm sorry to run,\nbut I really should be going.
+ R: простите, что убегаю,\nно мне правда пора.
+111 r649#4
+ E: It's fine.
+ R: ничего страшного.
+112 r649#6
+ E: Go ahead.
+ R: давай, иди.
+113 r650
+ E: Goodbye, then.
+ R: тогда до свидания.
+114 r651#4
+ E: Security on Shono's lab is airtight.\nCan't get in without a special gold keycard.
+ R: охрана лаборатории шоно непробиваемая. \nбез специальной золотой карты доступа туда не попасть.

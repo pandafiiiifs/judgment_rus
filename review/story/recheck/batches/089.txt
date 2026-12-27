@@ -1,0 +1,183 @@
+## speech_list_judge_main_c07
+1 r604#6 [калька; калька]
+ -1 Wait, what!? | подожди, что!?
+ E: Where is this coming from?
+ O: что это значит?
+ N: с чего это вдруг?
+ W: «where is this coming from?» → не «что это значит?»
+ +1 If this is a joke, Yagami-san...\nIt's not funny. Not funny at all. | если это шутка, ягами-сан...\nто она совсем не смешная. вообще.
+2 r605#4 [смысл; смысл]
+ -1 Where is this coming from? | с чего это вдруг?
+ E: If this is a joke, Yagami-san,\nyou have terrible comedic timing.
+ O: если это шутка, ягами-сан,\nто у тебя ужасное чувство юмора.
+ N: если это шутка, ягами-сан,\nто ты выбрал ужасное время.
+ W: «terrible comedic timing» — неудачный момент, а не «ужасное чувство юмора»
+ +1 Come on, I'm just messing with you. | да ладно, я просто прикалываюсь.
+3 r607#6 [калька; калька]
+ -1 Just messing with you. | просто шучу.
+ E: Honestly...
+ O: честно...
+ N: ну правда...
+ W: «honestly...» → не «честно...»
+ +1 Anyway, I'm done changing. | в общем, я переоделась.
+4 r609#6 [калька; калька]
+ -1 Anyway, I'm done changing. | в общем, я переоделась.
+ E: Heyyy, not bad.
+ O: эй, неплохо.
+ N: о-о, неплохо.
+ W: «heyyy» → не «эй»
+ +1 You think? | думаешь?
+5 r617#4 [калька; калька]
+ -1 Huh? | а?
+ E: Annnd, speak of the devil.
+ O: о, чёрт, как раз о нём.
+ N: а вот и он, лёгок на помине.
+ W: «speak of the devil» → не «о, чёрт, как раз о нём»
+ +1 It's me, Hoshino!\nYou're a natural at this, Yagami-san! | это я, хошино!\nу тебя талант к этому, ягами-сан!
+6 r617#6 [калька; калька]
+ -1 Ah. | а.
+ E: Whoops, speak of the devil.
+ O: опа, как раз о нём.
+ N: опа, лёгок на помине.
+ W: то же, вариант #6
+ +1 Hoshino here!\nYou're a genius, Yagami-san! | это хошино!\nты гений, ягами-сан!
+7 r621#4 [калька; калька]
+ -1 Man, this is incredible!\nI should've tagged along after all! | блин, это невероятно!\nнадо было идти с вами!
+ E: So? Which salon should we go to?
+ O: итак? в какой салон пойдём?
+ N: ну? в какой салон пойдём?
+ W: «so?» → не «итак?»
+ +1 Oh, right. There's a place called Cherry,\nalso on Showa Street. | ах, точно. есть место под названием "черри",\nтоже на улице сёва.
+8 r621#6 [калька; калька]
+ -1 Man, this is incredible!\nI should've tagged along after all! | блин, это невероятно!\nнадо было пойти с вами!
+ E: So? Which salon should we go to?
+ O: итак? в какой салон пойдём?
+ N: ну? в какой салон пойдём?
+ W: «so?» → не «итак?»
+ +1 Oh, right. There's a place called Cherry,\nalso on Showa Street. | ах, точно. есть место под названием "черри",\nтоже на улице сёва.
+9 r623#4 [калька; калька]
+ -1 Oh, right. There's a place called Cherry,\nalso on Showa Street. | ах, точно. есть место под названием "черри",\nтоже на улице сёва.
+ E: They do top-notch work.\nIt's not far, either.
+ O: они делают первоклассную работу.\nи недалеко отсюда.
+ N: работают там первоклассно.\nи недалеко отсюда.
+ W: «they do top-notch work» → не «они делают первоклассную работу»
+ +1 Got it, thanks. | понял, спасибо.
+10 r623#6 [калька; калька]
+ -1 Oh, right. There's a place called Cherry,\nalso on Showa Street. | ах, точно. есть место под названием "черри",\nтоже на улице сёва.
+ E: They do some top-notch work.\nIt's not far, either.
+ O: они делают первоклассную работу.\nи недалеко отсюда.
+ N: работают там первоклассно.\nи недалеко отсюда.
+ W: «they do top-notch work» → не «они делают первоклассную работу»
+ +1 Got it. Thanks. | понял. спасибо.
+11 r624#6 [грамматика; ты/вы, род, склонение]
+ -1 They do some top-notch work.\nIt's not far, either. | работают там первоклассно.\nи недалеко отсюда.
+ E: Got it. Thanks.
+ O: поняла, спасибо.
+ N: понял. спасибо.
+ W: говорит ягами — мужской род, как в варианте #4
+ +1 (Hair Salon Cherry.\nThis is the place Hoshino-kun mentioned.) | (парикмахерская "черри".\nэто то место, о котором говорил хошино-кун.)
+12 r627#6 [грамматика; ты/вы, род, склонение]
+ -1 Welcome, sir.\nWhat can we do for you today? | добро пожаловать.\nчто вам угодно?
+ E: Whoaaa.\nYou look better than I expected.
+ O: вау.\nвыглядишь лучше, чем я ожидала.
+ N: вау.\nвыглядишь лучше, чем я ожидал.
+ W: говорит ягами — мужской род, как в варианте #4
+ +1 I'd rather you didn't stare like that. | не пялься так, пожалуйста.
+13 r647#4 [единообразие; единообразие]
+ -1 Not a problem, not a problem at all!\nWith looks like that, who needs experience!? | не проблема, совсем не проблема!\nс такой внешностью опыт не нужен!
+ E: Let's get you situated.\nRight this way, beautiful.
+ O: давайте устроим вас.\nсюда, красавица.
+ N: давай тебя устроим.\nсюда, красавица.
+ W: менеджер обращается к саори на «ты»; «давайте устроим вас» — калька
+ +1 This is the first and last time, Yagami-san. | это первый и последний раз, ягами-сан.
+14 r647#6 [единообразие; единообразие]
+ -1 Not a problem, not a problem at all!\nWith looks like that, who needs experience!? | не проблема, совсем не проблема!\nс такой внешностью опыт не нужен!
+ E: Let's get you situated.\nRight this way, beautiful.
+ O: давайте устроим вас.\nсюда, красавица.
+ N: давай тебя устроим.\nсюда, красавица.
+ W: менеджер обращается к саори на «ты»; «давайте устроим вас» — калька
+ +1 This is the only time, Yagami-san. | это единственный раз, ягами-сан.
+15 r652#4 [единообразие; единообразие]
+ -1 Okay, I'll track her down somehow.\nI'll call you once I do. | хорошо, я как-нибудь её найду.\nпозвоню, как только что-то узнаю.
+ E: Saori-san, was it?\nFollow me.
+ O: саори-сан, верно?\nследуйте за мной.
+ N: саори-сан, верно?\nиди за мной.
+ W: то же
+ +1 Hey girl, what club you work for? | эй, красотка, где работаешь?
+16 r652#6 [единообразие; единообразие]
+ -1 I'll track her down somehow.\nI'll call you if I find any leads. | хорошо, я как-нибудь её найду.\nпозвоню, если найду зацепки.
+ E: Saori-san, was it?\nThis way. Follow me.
+ O: саори-сан, верно?\nсюда. следуйте за мной.
+ N: саори-сан, верно?\nсюда. иди за мной.
+ W: то же
+ +1 Hey, honey, what club\nyou workin' for? | эй, детка, в каком клубе\nработаешь?
+17 r662#4 [калька; калька]
+ -1 Now, you said you don't\nhave much experience. | итак, ты сказала, что у тебя не\nочень много опыта.
+ E: But honestly, you seem okay to me.\nYour responses have been spot-on.
+ O: но, честно говоря, ты кажешься мне подходящей.\nтвои ответы были точными.
+ N: но, честно говоря, по-моему, ты справишься.\nи отвечаешь ты как надо.
+ W: «your responses have been spot-on» → не «твои ответы были точными»
+ +1 Do you mean that? | вы серьёзно?
+18 r662#6 [калька; калька]
+ -1 Now. You said you don't have\nmuch experience. | итак. ты сказала, что у тебя немного\nопыта.
+ E: But honestly, you seem okay to me.\nYour responses have been spot-on.
+ O: но, честно говоря, ты кажешься мне подходящей.\nтвои ответы были точными.
+ N: но, честно говоря, по-моему, ты справишься.\nи отвечаешь ты как надо.
+ W: «your responses have been spot-on» → не «твои ответы были точными»
+ +1 Do you mean that? | вы серьёзно?
+19 r664#4 [калька; калька]
+ -1 Do you mean that? | вы серьёзно?
+ E: See? That humility is key! Young girls\nlike you are way too casual nowadays.
+ O: видишь? вот это смирение — ключ к успеху!\nсовременные девушки слишком развязны.
+ N: видишь? вот эта скромность — ключ к успеху!\nсовременные девушки слишком развязны.
+ W: «humility» → не «смирение»
+ +1 I'm not even that young... | я не такая уж и молодая...
+20 r671#4 [калька; калька]
+ -1 Number one is, try to stay engaged, no matter what.\nAct like you're having fun, and toss out tons of compliments. | номер один: старайся поддерживать разговор, несмотря ни на что.\nделай вид, что тебе весело, и делай много комплиментов.
+ E: So I should kill them with kindness.
+ O: то есть, убивать их добротой.
+ N: то есть брать их лаской.
+ W: «kill them with kindness» → не «убивать их добротой»
+ +1 And once they drain their glass, get them\nto order another. Ask for one for yourself, too. | и как только они опустошат бокал, уговори их\nзаказать ещё. и себе тоже закажи.
+21 r671#6 [калька; калька]
+ -1 Number one: try to stay engaged, no matter what.\nAct like you're having fun, and toss out tons of compliments. | номер один: старайся поддерживать разговор, несмотря ни на что.\nделай вид, что тебе весело, и делай много комплиментов.
+ E: I see. So, kill them with kindness.
+ O: понятно. то есть, убивать их добротой.
+ N: понятно. то есть брать их лаской.
+ W: то же, вариант #6
+ +1 Once they drain their glass, get them to order another.\nAsk for one for yourself, too. | как только они опустошат бокал, уговори их заказать ещё.\nи себе тоже закажи.
+22 r672#4 [калька; калька]
+ -1 So I should kill them with kindness. | то есть брать их лаской.
+ E: And once they drain their glass, get them\nto order another. Ask for one for yourself, too.
+ O: и как только они опустошат свой бокал, заставь их\nзаказать ещё. и себе тоже закажи.
+ N: и как только они опустошат бокал, уговори их\nзаказать ещё. и себе тоже закажи.
+ W: «get them to order» → не «заставь их заказать»
+ +1 You're saying I need to beg? | то есть мне нужно выпрашивать?
+23 r672#6 [калька; калька]
+ -1 I see. So, kill them with kindness. | понятно. то есть брать их лаской.
+ E: Once they drain their glass, get them to order another.\nAsk for one for yourself, too.
+ O: как только они опустошат свой бокал, заставь их заказать ещё.\nи себе тоже закажи.
+ N: как только они опустошат бокал, уговори их заказать ещё.\nи себе тоже закажи.
+ W: то же, вариант #6
+ +1 You're saying I should beg? | то есть мне нужно выпрашивать?
+24 r676#4 [калька; калька]
+ -1 I'm not doing that. | я этого делать не буду.
+ E: Either way, you're not gonna\nbe the only girl at the table.
+ O: в любом случае, ты не будешь\nединственной девушкой за столом.
+ N: так или иначе, ты не будешь\nединственной девушкой за столом.
+ W: «either way» → не «в любом случае»
+ +1 Just do it like the other hostesses do.\nThat's how everyone learns coming in. | просто делай, как другие хостесс.\nтак все учатся.
+25 r676#6 [калька; калька]
+ -1 ...I'm not doing that. | ...я этого делать не буду.
+ E: Either way, you won't be alone out there.\nI'll have other girls at your table.
+ O: в любом случае, ты не будешь там одна.\nза твоим столиком будут и другие девушки.
+ N: так или иначе, ты не будешь там одна.\nза твоим столиком будут и другие девушки.
+ W: то же, вариант #6
+ +1 Just do it like the other hostesses do, and you'll be fine.\nThat's how everyone learns coming in. | просто делай, как другие хостесс, и все будет хорошо.\nтак все учатся.
+26 r679#4 [калька; калька]
+ -1 I'll see what I can do. | посмотрю, что можно сделать.
+ E: <color=ｍonologue>(I'm not really here to score brownie points\nas a hostess... This is still an investigation.)</color>
+ O: <color=ｍonologue>(я здесь не для того, чтобы зарабатывать очки,\nкак хостесс... это все еще расследование.)</color>
+ N: <color=ｍonologue>(я здесь не для того, чтобы выслуживаться\nв роли хостесс... это все еще расследование.)</color>
+ W: «score brownie points» → не «зарабатывать очки»
+ +1 <color=ｍonologue>(I have to find the girl who was with Hashiki\nwithout blowing my cover.)</color> | <color=ｍonologue>(я должна найти девушку, которая была с хашики,\nне раскрывая себя.)</color>

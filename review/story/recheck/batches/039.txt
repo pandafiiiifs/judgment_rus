@@ -1,0 +1,183 @@
+## speech_list_judge_main_c03
+1 r312#6 [калька; калька]
+ -1 Sounds interesting... All right.\nYou wait here, and I'll go win you that prize. | звучит интересно... хорошо.\nподожди здесь, а я пойду выиграю тебе этот приз.
+ E: Great! In that case, I'll ask around\nand see if anyone knows your guy.
+ O: отлично! в таком случае, я поспрашиваю\nи узнаю, знает ли кто-нибудь твоего парня.
+ N: отлично! тогда я поспрашиваю\nи узнаю, знает ли кто-нибудь твоего парня.
+ W: «in that case» → не «в таком случае,»
+ +1 Hey, do you have a second? | эй, есть минутка?
+2 r318#4 [калька; калька]
+ -1 Yeah, I know him.\nAin't seen him in at least a year, though. | да, я его знаю.\nне видел его, правда, уже как минимум год.
+ E: Any idea where he went?
+ O: есть идеи, куда он мог деться?
+ N: не знаешь, куда он делся?
+ W: «any idea where he went?» → не «есть идеи»
+ +1 Nope. | нет.
+3 r318#6 [калька; калька]
+ -1 ...Yeah, I know him.\nHaven't seen him for about a year, though. | ...да, я его знаю.\nне видел его уже около года.
+ E: Any idea where he went?
+ O: есть идеи, куда он мог деться?
+ N: не знаешь, куда он делся?
+ W: «any idea where he went?» → не «есть идеи»
+ +1 Don't think so. | не думаю.
+4 r322#4 [калька; калька]
+ -1 Nah, I really don't know. \nGo bug someone else. | не, я правда не знаю. \nиди кого-нибудь другого доставай.
+ E: Sorry, mind if I ask you a question?
+ O: извините, не возражаете, если я задам \n вам вопрос?
+ N: извините, можно задать\nвам вопрос?
+ W: «mind if I ask» → не «не возражаете, если я задам»
+ +1 Go on. | валяй.
+5 r322#6 [калька; калька]
+ -1 Nah, I seriously don't know.\nGo bug someone else. | не, я серьёзно не знаю.\nиди кого-нибудь другого доставай.
+ E: Sorry, mind if I ask you a question?
+ O: извините, не возражаете, если я задам \n вам вопрос?
+ N: извините, можно задать\nвам вопрос?
+ W: «mind if I ask» → не «не возражаете, если я задам»
+ +1 Go on. | валяй.
+6 r329#4 [калька; калька]
+ -1 Whaddya want? | чего тебе?
+ E: I'm looking for someone.\nMan by the name of Red Nose.
+ O: я ищу кого-то.\nчеловека по имени красный нос.
+ N: я ищу одного человека.\nего зовут красный нос.
+ W: то же, что #6
+ +1 You call that a red nose?\nI sure as hell don't. | это, по-твоему, красный нос?\nпо-моему, ни разу.
+7 r329#6 [калька; калька]
+ -1 Whaddya want? | чего тебе?
+ E: I'm looking for someone.\nMan by the name of Red Nose.
+ O: я ищу кого-то.\nчеловека по имени красный нос.
+ N: я ищу одного человека.\nего зовут красный нос.
+ W: то же, что #6
+ +1 Red Nose?\nShit doesn't look red to me. | красный нос?\nчёт не особо красный, как по мне.
+8 r330#4 [калька; калька]
+ -1 I'm looking for someone.\nMan by the name of Red Nose. | я ищу одного человека.\nего зовут красный нос.
+ E: You call that a red nose?\nI sure as hell don't.
+ O: ты это называешь красным носом?\nя точно нет.
+ N: это, по-твоему, красный нос?\nпо-моему, ни разу.
+ W: «you call that a red nose? I sure as hell don't» → не «ты это называешь... я точно нет»
+ +1 I thought the same thing. Guess that's\nwhat his friends call him, though. | я тоже так подумал. наверное, так его\nдрузья называют.
+9 r331#6 [калька; калька]
+ -1 Red Nose?\nShit doesn't look red to me. | красный нос?\nчёт не особо красный, как по мне.
+ E: I know, right? Guess that's what his\nfriends call him, though.
+ O: я знаю, правда? наверное, так его\nдрузья называют.
+ N: вот и я о том же. наверное, так его\nдрузья называют.
+ W: «I know, right?» → не «я знаю, правда?»
+ +1 Never seen the guy.\nNow fuck off, yeah? | никогда его не видел.\nа теперь отвали, ладно?
+10 r333#4 [смысл; смысл]
+ -1 Never seen him. Now fuck off, yeah? | никогда его не видел. а теперь\nотвали, ладно?
+ E: Damn, guy.
+ O: черт, парень.
+ N: ну ты и грубый, мужик.
+ W: «damn, guy» — реакция на грубость, а не «черт, парень»
+ +1 Excuse me, can I ask you something? | извините, можно вас кое о чем\nспросить?
+11 r336#4 [калька; калька]
+ -1 Not interested, sorry. | не интересует, извините.
+ E: It won't be long, please.\nDo you know a man named Red Nose?
+ O: это не займёт много времени, пожалуйста.\nвы знаете человека по имени красный нос?
+ N: пожалуйста, это ненадолго.\nвы знаете человека по имени красный нос?
+ W: «it won't be long, please» → не «это не займёт много времени, пожалуйста»
+ +1 Oh... Suppose he looks familiar. | о... кажется, он мне знаком.
+12 r338#4 [калька; калька]
+ -1 Oh... Suppose he looks familiar. | о... кажется, он мне знаком.
+ E: Any idea where he is?
+ O: есть идеи, где он?
+ N: не знаете, где он?
+ W: «any idea» → не «есть идеи»
+ +1 Haven't seen him in ages, man.\nI'd guess he skipped town, or worse. | давно его не видел, чувак.\nдумаю, он свалил из города. или что похуже.
+13 r338#6 [калька; калька]
+ -1 Hm... Looks familiar, yeah. | хм... кажется, знаком.
+ E: So, any idea where he is?
+ O: итак, есть идеи, где он?
+ N: так не знаете, где он?
+ W: то же; «so» → не «итак»
+ +1 Not a one. Haven't seen him in ages.\nBet he skipped town or some shit. | без понятия. давно его не видел.\nспорим, он свалил из города или типа того.
+14 r339#4 [калька; калька]
+ -1 Any idea where he is? | не знаете, где он?
+ E: Haven't seen him in ages, man.\nI'd guess he skipped town, or worse.
+ O: давно его не видел, чувак.\nполагаю, он свалил из города, или хуже.
+ N: давно его не видел, чувак.\nдумаю, он свалил из города. или что похуже.
+ W: «I'd guess... or worse» → не «полагаю... или хуже»
+ +1 Oh. Thanks. | о. спасибо.
+15 r339#6 [калька; калька]
+ -1 So, any idea where he is? | так не знаете, где он?
+ E: Not a one. Haven't seen him in ages.\nBet he skipped town or some shit.
+ O: никаких. давно его не видел.\nставлю, что он свалил из города или что-то типа того.
+ N: без понятия. давно его не видел.\nспорим, он свалил из города или типа того.
+ W: «not a one» → не «никаких»; «bet» → не «ставлю»
+ +1 I see. | понятно.
+16 r342#4 [калька; калька]
+ -1 (Great. Now to give this to the homeless guy\nand figure out where Red Nose is.) | (отлично. теперь нужно отдать это бездомному\nи выяснить, где красный нос.)
+ E: (Too bad. Guess I should report back\nto the homeless guy.) 
+ O: (жаль. пожалуй, стоит доложить\nбездомному.)
+ N: (жаль. пожалуй, стоит вернуться\nк бездомному.)
+ W: «report back» → не «доложить»
+ +1 Hey pal, how'd it go?\nGet me one of those sweet VR prizes? | эй, приятель, как всё прошло?\nвыиграл мне один из тех классных vr-призов?
+17 r342#6 [калька; калька]
+ -1 (Great. Now to give this to the homeless guy\nand figure out where Red Nose is.) | (отлично. теперь нужно отдать это бездомному\nи выяснить, где красный нос.)
+ E: (Too bad. Guess I should report back\nto the homeless guy.) 
+ O: (жаль. пожалуй, стоит доложить\nбездомному.)
+ N: (жаль. пожалуй, стоит вернуться\nк бездомному.)
+ W: «report back» → не «доложить»
+ +1 Hey, pal! How'd it go?\nYou win me that sweet VR prize? | эй, приятель! как всё прошло?\nвыиграл мне тот классный vr-приз?
+18 r347#4 [калька; калька]
+ -1 You couldn't do it, huh?\nOh well, sorry for borrowing your legs. | ты не смог, да?\nну ладно, извини, что одолжил твои ноги.
+ E: Anyways, I asked around\nabout your Red Nose fella.
+ O: в любом случае, я поспрашивал\nнасчёт твоего красного носа.
+ N: короче, я поспрашивал\nнасчёт твоего красного носа.
+ W: «anyways» → не «в любом случае»
+ +1 Still dunno where he is,\nbut I did find who might. | всё ещё не знаю, где он,\nно я нашёл того, кто может знать.
+19 r347#6 [калька; калька]
+ -1 What, you couldn't do it?\nMeh, fine. Sorry for borrowing your legs. | что, ты не смог?\nну ладно. извини, что одолжил твои ноги.
+ E: Anyways, I asked around for you,\ntrying to find out about your Red Nose fella.
+ O: в любом случае, я поспрашивал о \n твоём красном носе.
+ N: короче, я поспрашивал\nнасчёт твоего красного носа.
+ W: то же, вариант #6
+ +1 Didn't really have much luck.\nBut I did find someone who might have more clues. | не особо повезло.\nно я нашёл кого-то, у кого могут быть зацепки.
+20 r349#4 [калька; калька]
+ -1 Still dunno where he is,\nbut I did find who might. | всё ещё не знаю, где он,\nно я нашёл того, кто может знать.
+ E: Least that's what they told me.\nOh, and speak of the devil.
+ O: по крайней мере, так они мне сказали.\nо, и легок на помине.
+ N: по крайней мере, так мне сказали.\nо, а вот и он, лёгок на помине.
+ W: «that's what they told me» → безличное; «speak of the devil» без «вот и он» неясно
+ +1 You're the one looking\nfor that homeless guy, yeah? | это ты ищешь\nтого бездомного, да?
+21 r349#6 [калька; калька]
+ -1 Didn't really have much luck.\nBut I did find someone who might have more clues. | не особо повезло.\nно я нашёл кого-то, у кого могут быть зацепки.
+ E: Least that's what they told me.\nOh, and speak of the devil.
+ O: по крайней мере, так они мне сказали.\nо, и легок на помине.
+ N: по крайней мере, так мне сказали.\nо, а вот и он, лёгок на помине.
+ W: «that's what they told me» → безличное; «speak of the devil» без «вот и он» неясно
+ +1 Hey. You're the one looking for\nthat homeless guy, yeah? | эй. это ты ищешь\nтого бездомного, да?
+22 r350#4 [калька; калька]
+ -1 Least that's what they told me.\nOh, and speak of the devil. | по крайней мере, так мне сказали.\nо, а вот и он, лёгок на помине.
+ E: You're the one looking\nfor that homeless guy, yeah?
+ O: ты тот, кто ищет\nтого бездомного, да?
+ N: это ты ищешь\nтого бездомного, да?
+ W: «you're the one looking» → не «ты тот, кто ищет»
+ +1 Yeah? | да?
+23 r350#6 [калька; калька]
+ -1 Least that's what they told me.\nOh, and speak of the devil. | по крайней мере, так мне сказали.\nо, а вот и он, лёгок на помине.
+ E: Hey. You're the one looking for\nthat homeless guy, yeah?
+ O: эй. ты тот, кто ищет\nтого бездомного, да?
+ N: эй. это ты ищешь\nтого бездомного, да?
+ W: то же, вариант #6
+ +1 Huh? | а?
+24 r356#6 [калька; калька]
+ -1 All the hungry homeless\nof Kamurocho'll be there. | все голодные бездомные\nкамурочо будут там.
+ E: Really... Thanks for the tip.
+ O: в самом деле... спасибо за наводку.
+ N: надо же... спасибо за наводку.
+ W: «really...» → не «в самом деле...»
+ +1 Eh, don't mention it.\nSeeya. | да не за что.\nувидимся.
+25 r361#4 [калька; калька]
+ -1 Yo, it's Kaito.\nWhere are you? | йо, это кайто.\nгде ты?
+ E: On my way to the Children's Park.\nThink I might run into the thief.
+ O: иду в детский парк.\nдумаю, что могу наткнуться на вора.
+ N: иду в детский парк.\nможет, наткнусь там на вора.
+ W: «think I might run into» → не «думаю, что могу наткнуться»
+ +1 You mean the guy who robbed\nus is still in town? | хочешь сказать, тот, кто ограбил\nнас, всё ещё в городе?
+26 r361#6 [калька; калька]
+ -1 It's Kaito.\nWhere are you, Tak? | это кайто.\nгде ты, так?
+ E: On my way to the Children's Park.\nThink I might run into the thief.
+ O: иду в детский парк.\nдумаю, что могу наткнуться на вора.
+ N: иду в детский парк.\nможет, наткнусь там на вора.
+ W: «think I might run into» → не «думаю, что могу наткнуться»
+ +1 Wait, you mean the thief is still in Kamurocho?\nEven after pissing off the yakuza? | погоди, ты хочешь сказать, что вор всё ещё в камурочо?\nдаже после того, как разозлил якудза?

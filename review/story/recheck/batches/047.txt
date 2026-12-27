@@ -1,0 +1,176 @@
+## speech_list_judge_main_c04
+1 r223#4 [смысл; смысл]
+ -1 Kaito, just now. | кайто, только что.
+ E: Huh? You forget how to keep a secret Kaito-san?\nOr are you trying to get your buddy killed?
+ O: ха? ты разучился хранить секреты, кайто-сан?\nили ты пытаешься подставить своего приятеля?
+ N: ха? ты разучился хранить секреты, кайто-сан?\nили хочешь, чтобы твоего приятеля убили?
+ W: «get your buddy killed» — убили, а не «подставить»
+ +1 Higashi's screwed if Hamura\nfinds out he's been helping us. | хигаши конец, если хамура\nузнает, что он нам помогает.
+2 r227#4 [калька; калька]
+ -1 Better to just tell him up front\nthan have him find out somewhere else. | лучше сразу ему всё рассказать,\nчем ждать, пока он узнает от других.
+ E: What can I say? I'm a professional.
+ O: что я могу сказать? я профессионал.
+ N: что тут скажешь? я профессионал.
+ W: «what can I say?» → не «что я могу сказать?»
+ +1 Sure, professional snitch. | конечно, профессиональный стукач.
+3 r227#6 [калька; калька]
+ -1 Better to tell him up front\nthan let him dig it up. | лучше рассказать ему напрямую,\nчем позволить ему самому докопаться.
+ E: What can I say?\nI'm a pro.
+ O: что я могу сказать?\nя профи.
+ N: что тут скажешь?\nя профи.
+ W: то же, вариант #6
+ +1 A pro...?\nA professional snitch, maybe. | профи...?\nпрофессиональный стукач, может быть.
+4 r229#4 [калька; калька]
+ -1 Sure, professional snitch. | конечно, профессиональный стукач.
+ E: If the shoe fits.
+ O: если подходит описание.
+ N: на правду не обижаются.
+ W: «if the shoe fits» → не «если подходит описание»
+ +1 But sorry.\nI really don't have much for you today. | но извини.\nу меня сегодня для тебя не так много информации.
+5 r229#6 [калька; калька]
+ -1 A pro...?\nA professional snitch, maybe. | профи...?\nпрофессиональный стукач, может быть.
+ E: Phrasing, man!
+ O: подбор слов, мужик!
+ N: выбирай выражения, мужик!
+ W: «phrasing, man!» → не «подбор слов, мужик!»
+ +1 But I really don't have much\nfor you today. Sorry. | но у меня сегодня для тебя не так много\nинформации. извини.
+6 r231#4 [калька; калька]
+ -1 But sorry.\nI really don't have much for you today. | но извини.\nу меня сегодня для тебя не так много информации.
+ E: Say what? You telling me\nI bought you a drink for nothing?
+ O: что? ты говоришь мне,\nчто я купил тебе выпивку зря?
+ N: что? хочешь сказать, я зря\nкупил тебе выпивку?
+ W: «you telling me» → не «ты говоришь мне»
+ +1 What, are times too tough\nto buy a round? | что, времена такие тяжёлые,\nчто и выпивкой не угостить?
+7 r231#6 [калька; калька]
+ -1 But I really don't have much\nfor you today. Sorry. | но у меня сегодня для тебя не так много\nинформации. извини.
+ E: Nothing!? I bought you a drink\nfor nothin' then?
+ O: ничего!? я купил тебе выпивку\nзря тогда?
+ N: ничего!? значит, я зря\nкупил тебе выпивку?
+ W: «then» в конце → не «зря тогда?»
+ +1 Come on, that's a low blow. | да ладно, это удар ниже пояса.
+8 r232#4 [калька; калька]
+ -1 Say what? You telling me\nI bought you a drink for nothing? | что? хочешь сказать, я зря\nкупил тебе выпивку?
+ E: What, are times too tough\nto buy a round?
+ O: что, времена слишком тяжёлые,\nчтобы купить круг?
+ N: что, времена такие тяжёлые,\nчто и выпивкой не угостить?
+ W: «buy a round» → не «купить круг»
+ +1 Here, lemme at least repay\nyou for the booze. | ладно, дай мне хотя бы отплатить\nтебе за выпивку.
+9 r233#6 [калька; калька]
+ -1 Come on, that's a low blow. | да ладно, это удар ниже пояса.
+ E: Fine...\nI'll give you a drink's worth of intel.
+ O: ладно...\nя дам тебе информацию на стоимость выпивки.
+ N: ладно...\nполучишь сведений на стоимость выпивки.
+ W: «a drink's worth of intel» → не «информацию на стоимость выпивки»
+ +1 Go on. | продолжай.
+10 r235#6 [калька; калька]
+ -1 Go on. | продолжай.
+ E: So Hamura's been in hiding since last night.\nMaybe you heard? Hasn't been seen in the office.
+ O: итак, хамура скрывается с прошлой ночи.\nможет, слышал? его не видели в офисе.
+ N: в общем, хамура скрывается с прошлой ночи.\nможет, слышал? в офисе его не видели.
+ W: «so» → не «итак»
+ +1 Not even the cops can find the guy. | даже копы не могут его найти.
+11 r238#6 [калька; калька]
+ -1 Higashi already gave us that. | хигаши уже нам это рассказал.
+ E: Is that all a drink buys these days?\nAyabe, you're price gouging us.
+ O: это всё, что можно купить на один стакан в наши дни?\nаябе, ты задираешь цены.
+ N: нынче на стакан только это и купишь?\nаябе, ты задираешь цены.
+ W: «is that all a drink buys these days?» — громоздкая калька
+ +1 I get it, guys... | я понял, ребята...
+12 r240#6 [калька; калька]
+ -1 I get it, guys... | я понял, ребята...
+ E: Whatever you wanna know, just ask.\nIt's on the house this time.
+ O: что хотите узнать, просто спросите.\nсегодня за мой счёт.
+ N: что хотите узнать — спрашивайте.\nсегодня за мой счёт.
+ W: «just ask» → не «просто спросите»
+ +1 Sure beats the three of us\nsitting here bored and quiet. | всяко лучше, чем сидеть тут втроём\nи скучать в тишине.
+13 r242#4 [калька; калька]
+ -1 I'd rather talk business\nthan sit here in silence anyway. | я лучше поговорю о делах,\nчем буду сидеть здесь в тишине.
+ E: Sounds good to me.\nLemme think...
+ O: звучит неплохо.\nдай подумать...
+ N: идёт.\nдай подумать...
+ W: «sounds good to me» → не «звучит неплохо»
+ +1 Why are the Kyorei in Kamurocho to begin with?\nWhat's a Kansai group doing this far from home? | почему кёрей вообще в камурочо?\nчто кансайская группировка делает так далеко от дома?
+14 r244#6 [калька; калька]
+ -1 I've been wondering. Why are the Kyorei\nin Kamurocho at all? They're Kansai-based. | мне вот интересно. почему кёрей\nвообще в камурочо? они же из кансая.
+ E: Easy. 'Cause they wanted turf in Tokyo.
+ O: просто. потому что они хотели территорию \n в токио.
+ N: всё просто. потому что они хотели территорию\nв токио.
+ W: «easy» → не «просто.»
+ +1 Even if it meant war\nwith the Tojo Clan? | даже если это означало войну\nс кланом тодзё?
+15 r246#4 [калька; калька]
+ -1 Even if it meant war with the Tojo? | даже если это означало войну с\nтодзё?
+ E: They couldn't have the numbers for that.
+ O: у них не могло быть для \n этого достаточно людей.
+ N: у них на это\nлюдей не хватит.
+ W: «they couldn't have the numbers» → не «у них не могло быть для этого достаточно людей»
+ +1 True. Compared to the Tojo's 25,000...\nThe Kyorei have a meager 1,000 at most. | верно. по сравнению с 25 000 тодзё...\nу кёрей максимум жалкие 1 000.
+16 r246#6 [калька; калька]
+ -1 Even if it meant war\nwith the Tojo Clan? | даже если это означало войну\nс кланом тодзё?
+ E: They don't have the numbers for that.
+ O: у них нет для этого достаточно \n людей.
+ N: у них на это\nне хватит людей.
+ W: то же, вариант #6
+ +1 True. Compared to the Tojo's 25,000,\nthe Kyorei have a meager 1,000 at most. | верно. по сравнению с 25 000 тодзё,\nу кёрей максимум жалкие 1 000.
+17 r248#4 [калька; калька]
+ -1 True. Compared to the Tojo's 25,000...\nThe Kyorei have a meager 1,000 at most. | верно. по сравнению с 25 000 тодзё...\nу кёрей максимум жалкие 1 000.
+ E: Plus Kamurocho's not exactly\ntheir home turf.
+ O: плюс камурочо - не совсем\nих родная территория.
+ N: к тому же камурочо —\nне их территория.
+ W: «plus» → не «плюс»; тире вместо дефиса
+ +1 By that logic,\nthey don't stand a chance. | по этой логике,\nу них нет ни единого шанса.
+18 r248#6 [калька; калька]
+ -1 True. Compared to the Tojo's 25,000,\nthe Kyorei have a meager 1,000 at most. | верно. по сравнению с 25 000 тодзё,\nу кёрей максимум жалкие 1 000.
+ E: Plus Kamurocho's not exactly\ntheir home turf. Not even close.
+ O: плюс камурочо — не совсем\nих территория. даже близко нет.
+ N: к тому же камурочо — совсем\nне их территория. абсолютно.
+ W: «not even close» → не «даже близко нет»
+ +1 They shouldn't stand a chance. | у них не должно быть ни\nединого шанса.
+19 r252#4 [калька; калька]
+ -1 Even the cops put money on the Tojo Clan\ncrushing them into dust. | даже копы ставили на то, что клан тодзё\nсотрёт их в порошок.
+ E: So what's the hold up then?
+ O: так в чём же задержка?
+ N: так в чём же загвоздка?
+ W: «what's the hold up» → не «в чём задержка»
+ +1 The Kyorei has the backing of the Kajihira Group.\nIn other words, a lot of fucking money. | кёрей поддерживает группа кадзихира.\nдругими словами, до хрена денег.
+20 r254#4 [калька; калька]
+ -1 The Kyorei has the backing of the Kajihira Group.\nIn other words, a lot of fucking money. | кёрей поддерживает группа кадзихира.\nдругими словами, до хрена денег.
+ E: Kajihira... Isn't he a construction bigwig?
+ O: кадзихира... разве он не строительный босс?
+ N: кадзихира... разве он не крупная шишка в строительстве?
+ W: «construction bigwig» → не «строительный босс»
+ +1 Yup. And one of his subsidiaries\nis the perfect Kyorei cover. | ага. и одна из его дочерних компаний\n— идеальное прикрытие для кёрей.
+21 r256#4 [калька; калька]
+ -1 Yup. And one of his subsidiaries\nis the perfect Kyorei cover. | ага. и одна из его дочерних компаний\n— идеальное прикрытие для кёрей.
+ E: I suppose you'd know\nit better as KJ Art.
+ O: полагаю, ты знаешь её\nлучше как kj art.
+ N: тебе она, наверное, известна\nкак kj art.
+ W: «I suppose you'd know it better as» → не «полагаю, ты знаешь её лучше как»
+ +1 Yeah, we're familiar. | да, знакомы.
+22 r260#4 [грамматика; ты/вы, род, склонение]
+ -1 What does Kajihira have to do with the Kyorei?\nWhy is he funding yakuza? | какое отношение кадзихира имеет к кёрей?\nзачем он финансирует якудза?
+ E: Probably so he can expand east out of Kansai.\nThe real money's out here anyway.
+ O: вероятно, для того, чтобы расшириться на восток из кансай.\nнастоящие деньги всё равно здесь.
+ N: вероятно, для того, чтобы расшириться на восток из кансая.\nнастоящие деньги всё равно здесь.
+ W: «кансай» склоняется
+ +1 From what I hear, he's got some big\nredevelopment plans for Tokyo. | насколько я слышал, у него есть большие\nпланы по перестройке токио.
+23 r266#4 [калька; калька]
+ -1 Like what? | например?
+ E: Evictions. Land sharks.\nLaying the political groundwork.
+ O: выселения. земельные акулы.\nподготовка политической почвы.
+ N: выселения. земельные спекулянты.\nподготовка политической почвы.
+ W: «land sharks» → не «земельные акулы»
+ +1 The Kyorei's handling all that shit for Kajihira.\nLeast that's the word on the street. | кёрей занимается всем этим дерьмом для кадзихиры.\nпо крайней мере, так говорят на улицах.
+24 r266#6 [калька; калька]
+ -1 Like what? | например?
+ E: Evictions, land sharks...\nPolitical groundwork, you know?
+ O: выселения, земельные акулы...\nполитическая подготовка, понимаешь?
+ N: выселения, земельные спекулянты...\nполитическая подготовка, понимаешь?
+ W: то же, вариант #6
+ +1 Kajihira's leaving all that shit to the Kyorei.\nLeast that's the rumor. | кадзихира поручает всё это дерьмо кёрей.\nпо крайней мере, ходят такие слухи.
+25 r267#6 [калька; калька]
+ -1 Evictions, land sharks...\nPolitical groundwork, you know? | выселения, земельные спекулянты...\nполитическая подготовка, понимаешь?
+ E: Kajihira's leaving all that shit to the Kyorei.\nLeast that's the rumor.
+ O: кадзихира оставляет всё это дерьмо кёрей.\nпо крайней мере, ходят такие слухи.
+ N: кадзихира поручает всё это дерьмо кёрей.\nпо крайней мере, ходят такие слухи.
+ W: «leaving all that to» → не «оставляет всё это кёрей»
+ +1 Well, rumor or not...\nThat was a helluva tip. Thanks a lot. | ну, слухи или нет...\nэто была чертовски ценная наводка. большое спасибо.

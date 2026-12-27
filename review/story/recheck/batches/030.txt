@@ -1,0 +1,183 @@
+## speech_list_judge_main_c02
+1 r242#6 [смысл; смысл]
+ -1 Not a face I'll forget. | это лицо я не забуду.
+ E: Good. He already knows yours.
+ O: хорошо. он уже знает твою.
+ N: хорошо. он твоё тоже уже знает.
+ W: «he already knows yours» — твоё лицо; «он уже знает твою» непонятно
+ +1 After all, you're the guy\nwho got Hamura acquitted. | в конце концов, ты тот парень,\nкоторый добился оправдания хамуры.
+2 r243#4 [смысл; смысл]
+ -1 Right. He knows who you are,\nby the way. | верно. кстати,\nон знает, кто ты.
+ E: After all, you're the guy\nwho got Hamura acquitted.
+ O: в конце концов, ты тот парень,\n который оправдал хамуру.
+ N: в конце концов, ты тот парень,\nкоторый добился оправдания хамуры.
+ W: адвокат добивается оправдания, а не «оправдал хамуру»
+ +1 Fair enough. | справедливо.
+3 r243#6 [смысл; смысл]
+ -1 Good. He already knows yours. | хорошо. он твоё тоже уже знает.
+ E: After all, you're the guy\nwho got Hamura acquitted.
+ O: в конце концов, ты тот парень,\n который оправдал хамуру.
+ N: в конце концов, ты тот парень,\nкоторый добился оправдания хамуры.
+ W: адвокат добивается оправдания, а не «оправдал хамуру»
+ +1 I see. | понятно.
+4 r245#4 [калька; калька]
+ -1 Fair enough. | справедливо.
+ E: Anyway.\nDon't open that here, okay?
+ O: в любом случае.\n не открывай это здесь, ладно?
+ N: так вот.\nне открывай это здесь, ладно?
+ W: «anyway» → не «в любом случае»
+ +1 I'll keep it shut tight\nuntil I'm back in my office. | я не буду открывать его,\nпока не вернусь в свой офис.
+5 r245#6 [калька; калька]
+ -1 I see. | понятно.
+ E: Anyway, don't open that here, okay?
+ O: в любом случае, не открывай это \n здесь, ладно?
+ N: так вот, не открывай это\nздесь, ладно?
+ W: то же, вариант #6
+ +1 I'll keep it shut tight until I'm back in my office.\nToo many prying eyes everywhere else. | я не буду открывать его, пока не вернусь в свой офис.\nслишком много любопытных глаз повсюду.
+6 r250#4 [калька; калька]
+ -1 Got it. | понял.
+ E: Glad that's over with.\nI'm gonna play a few hands while I'm here.
+ O: рад, что всё закончилось.\n я сыграю несколько партий, пока я здесь.
+ N: рад, что всё закончилось.\nраз уж я здесь, сыграю пару партий.
+ W: «while I'm here» → не «пока я здесь» с повтором «я»
+ +1 You staying, or...? | ты остаёшься, или...?
+7 r252#4 [калька; калька]
+ -1 You staying, or...? | ты остаёшься, или...?
+ E: I'll think about it.
+ O: я подумаю об этом.
+ N: подумаю.
+ W: «I'll think about it» → лишнее «об этом»
+ +1 Righto. See ya around. | ладно. увидимся.
+8 r252#6 [калька; калька]
+ -1 You staying too? | ты тоже остаёшься?
+ E: I'll think about it.
+ O: я подумаю об этом.
+ N: подумаю.
+ W: «I'll think about it» → лишнее «об этом»
+ +1 Righto.\nI'll see ya around. | ладно.\nувидимся.
+9 r254#4 [калька; калька]
+ -1 Righto. See ya around. | ладно. увидимся.
+ E: What was that about?
+ O: о чём это было?
+ N: что это было?
+ W: «what was that about?» → не «о чём это было?»
+ +1 Were they going after this...? | они охотились за этим...?
+10 r254#6 [калька; калька]
+ -1 Righto.\nI'll see ya around. | ладно.\nувидимся.
+ E: What was that about...?
+ O: о чём это было...?
+ N: что это было...?
+ W: то же, вариант #6
+ +1 Did they want this? | им нужно было это?
+11 r261#6 [калька; калька]
+ -1 I'd've kept going,\nbut that seemed like a good round number. | я бы продолжил, но это показалось\nмне подходящим круглым числом.
+ E: So, Kaito-san...\nI guess you don't need a check this month?
+ O: значит, кайто-сан...\nполагаю, в этом месяце чек тебе не нужен?
+ N: значит, кайто-сан...\nв этом месяце зарплата тебе не нужна?
+ W: «check» → не «чек»; «I guess» → не «полагаю»
+ +1 C'mon, that's not the same thing. | да ладно, это не одно и\nто же.
+12 r264#4 [калька; калька]
+ -1 Hey, I ain't a charity. | эй, я не благотворительная организация.
+ E: Anyway.\nAnything good in there?
+ O: в любом случае, там есть что-нибудь \n стоящее?
+ N: ладно. там есть что-нибудь\nстоящее?
+ W: «anyway» → не «в любом случае»
+ +1 Not yet. The cops only got\nas far as arresting Hamura. | пока нет. копы смогли\nтолько арестовать хамуру.
+13 r264#6 [калька; калька]
+ -1 Yeah, maybe. | ну, может быть.
+ E: Anyway.\nYou find anything on the Mole in there?
+ O: в любом случае, нашёл что-нибудь о \n кроте?
+ N: ладно. нашёл там что-нибудь\nо кроте?
+ W: то же, вариант #6
+ +1 Not yet. After all, they had to resort to\narresting our "innocent" captain. | пока нет. им ведь пришлось\nарестовать нашего "невинного" капитана.
+14 r265#6 [калька; калька]
+ -1 Anyway.\nYou find anything on the Mole in there? | ладно. нашёл там что-нибудь\nо кроте?
+ E: Not yet. After all, they had to resort to\narresting our "innocent" captain.
+ O: пока нет. в конце концов, им пришлось\nарестовать нашего "невинного" капитана.
+ N: пока нет. им ведь пришлось\nарестовать нашего "невинного" капитана.
+ W: «after all» → не «в конце концов»
+ +1 According to the case history...\nAside from him, they didn't have any other leads. | судя по истории дела...\nкроме него, у них не было никаких других зацепок.
+15 r267#4 [смысл; смысл]
+ -1 According to this, that was the only lead\nthey had. They're as stumped as we are. | судя по всему, это была единственная зацепка.\nони в таком же тупике, как и мы.
+ E: Huh. No wonder Ayabe was practically\ngiving that shit away.
+ O: ха. неудивительно, что аябэ\nпрактически раздавал это дерьмо.
+ N: ха. неудивительно, что аябэ\nотдал нам это барахло почти даром.
+ W: «practically giving that shit away» — отдал почти даром, а не «раздавал»
+ +1 There is something in here\nabout the second murder, though. | тут есть кое-что\nо втором убийстве.
+16 r267#6 [смысл; смысл]
+ -1 According to the case history...\nAside from him, they didn't have any other leads. | судя по истории дела...\nкроме него, у них не было никаких других зацепок.
+ E: Guess that kinda makes sense...\nNo wonder Ayabe practically gave that shit away.
+ O: похоже, в этом есть смысл...\nнеудивительно, что аябэ практически раздавал это дерьмо.
+ N: что ж, понятно...\nнеудивительно, что аябэ отдал нам это барахло почти даром.
+ W: то же, вариант #6; «guess that kinda makes sense» → не «похоже, в этом есть смысл»
+ +1 Except... there is something\non the Mole's second victim. | хотя... тут есть кое-что\nо второй жертве крота.
+17 r268#6 [калька; калька]
+ -1 Guess that kinda makes sense...\nNo wonder Ayabe practically gave that shit away. | что ж, понятно...\nнеудивительно, что аябэ отдал нам это барахло почти даром.
+ E: Except... there is something\non the Mole's second victim.
+ O: кроме... тут есть кое-что\nо второй жертве крота.
+ N: хотя... тут есть кое-что\nо второй жертве крота.
+ W: «except...» → не «кроме...»
+ +1 Seems like the police had been tracking this guy\nKunimura, right up until his death. | похоже, полиция следила за этим парнем,\nкунимурой, вплоть до его смерти.
+18 r280#6 [калька; калька]
+ -1 You're too young to handle\na married woman anyway. | ты слишком молод, чтобы справиться\nс замужней женщиной.
+ E: What "handling" do you expect to do?\nI only need to talk to her.
+ O: какого "обращения" ты ожидаешь?\nмне нужно только поговорить с ней.
+ N: с чем это мне "справляться"?\nмне нужно только поговорить с ней.
+ W: «what "handling" do you expect» — обыгрывается «справиться» из предыдущей реплики
+ +1 You seriously making me sit out\non Konban Wife? | ты серьёзно заставляешь меня сидеть сложа руки,\nпока дело касается "konban wife"?
+19 r288#4 [единообразие; единообразие, имя/термин]
+ -1 Huh? Oh... | а? ох...
+ E: Yuna-chan, Marin-chan,\nand Kanae-chan are all free tonight.
+ O: юна-чан, марин-чан\nи канаэ-чан свободны сегодня вечером.
+ N: юна-тян, марин-тян\nи канаэ-тян свободны сегодня вечером.
+ W: в сцене «-тян», а здесь «-чан»
+ +1 Here's their pictures.\nIt's 1,000 extra to make specific requests. | вот их фотографии.\nзаказ конкретной девушки стоит на 1000 йен дороже.
+20 r288#6 [единообразие; единообразие, имя/термин]
+ -1 Huh? I, uh... | а? я, э-э...
+ E: Available right now are...\nYuna-chan, Marin-chan, and Kanae-chan.
+ O: прямо сейчас доступны...\nюна-чан, марин-чан и канаэ-чан.
+ N: сейчас свободны...\nюна-тян, марин-тян и канаэ-тян.
+ W: то же; «available» → не «доступны»
+ +1 Here are their pictures.\nIt'll cost 1,000 extra to request a specific girl. | вот их фотографии.\nвыбор конкретной девушки обойдётся на 1000 йен дороже.
+21 r289#6 [калька; калька]
+ -1 Available right now are...\nYuna-chan, Marin-chan, and Kanae-chan. | сейчас свободны...\nюна-тян, марин-тян и канаэ-тян.
+ E: Here are their pictures.\nIt'll cost 1,000 extra to request a specific girl.
+ O: вот их фотографии.\nзапрос конкретной девушки обойдётся на 1000 йен дороже.
+ N: вот их фотографии.\nвыбор конкретной девушки обойдётся на 1000 йен дороже.
+ W: «request» → не «запрос»
+ +1 So I don't have to pick\nany of them? | то есть я не обязан выбирать\nкого-то из них?
+22 r298#4 [калька; калька]
+ -1 Let's do 35 minutes? | давайте 35 минут?
+ E: That will work...
+ O: это сработает...
+ N: можно и так...
+ W: «that will work» → не «это сработает»
+ +1 Though I'd truthfully suggest staying a little longer.\nEspecially for a first-timer like yourself. | хотя, честно говоря, я бы посоветовал остаться подольше.\nособенно новичку вроде вас.
+23 r301#4 [калька; калька]
+ -1 Interesting... | интересно...
+ E: Ultimately it's your choice, though.\nDon't worry, there's no wrong answer.
+ O: в конечном итоге, выбор за вами.\nне волнуйтесь, неправильного ответа нет.
+ N: впрочем, выбор за вами.\nне волнуйтесь, неправильного ответа нет.
+ W: «ultimately» → не «в конечном итоге»
+ +1 Let's do 50 minutes? | давайте 50 минут?
+24 r301#6 [калька; калька]
+ -1 Interesting... | интересно...
+ E: Ultimately it's your choice, though.\nDon't worry, there's no wrong answer.
+ O: в конечном итоге, выбор за вами.\nне волнуйтесь, неправильного ответа нет.
+ N: впрочем, выбор за вами.\nне волнуйтесь, неправильного ответа нет.
+ W: «ultimately» → не «в конечном итоге»
+ +1 I'll go with the 50 minute one. | я выберу 50 минут.
+25 r303#4 [калька; калька]
+ -1 Let's do 50 minutes? | давайте 50 минут?
+ E: Ah, the big 5-0.\nOur most popular duration.
+ O: а, целых 5-0.\nсамая популярная продолжительность.
+ N: а, золотые пятьдесят.\nсамая популярная продолжительность.
+ W: «the big 5-0» → не «целых 5-0»
+ +1 Not too short, but not too long.\nThe perfect length to soothe your body and mind. | не слишком коротко, но и не слишком долго.\nидеальное время, чтобы расслабить тело и душу.
+26 r303#6 [калька; калька]
+ -1 I'll go with the 50 minute one. | я выберу 50 минут.
+ E: Ah, the big 5-0.\nOur most popular duration.
+ O: а, целых 5-0.\nсамая популярная продолжительность.
+ N: а, золотые пятьдесят.\nсамая популярная продолжительность.
+ W: «the big 5-0» → не «целых 5-0»
+ +1 Not too short, but not too long.\nThe perfect length to soothe your body and mind. | не слишком коротко, но и не слишком долго.\nидеальное время, чтобы расслабить тело и душу.

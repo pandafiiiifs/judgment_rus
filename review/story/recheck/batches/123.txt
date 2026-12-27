@@ -1,0 +1,176 @@
+## speech_list_judge_main_c09
+1 r649#6 [грамматика; ты/вы, род, склонение]
+ -1 Now, I'm sorry to run,\nbut I really should be going. | простите, что убегаю,\nно мне правда пора.
+ E: Go ahead.
+ O: давай, иди.
+ N: конечно, идите.
+ W: ягами говорит хашимото «вы»
+ +1 Goodbye, then. | тогда до свидания.
+2 r652#4 [калька; калька]
+ -1 Security on Shono's lab is airtight.\nCan't get in without a special gold keycard. | охрана лаборатории шоно непробиваемая.\nбез специальной золотой карты доступа туда не попасть.
+ E: But that's not the case for the hospital wing.\nMeaning we have some time to kill until Shono's rounds.
+ O: но это не относится к больничному крылу. \nзначит, у нас есть время до обхода шоно.
+ N: но больничного крыла это не касается.\nзначит, у нас есть время до обхода шоно.
+ W: «это не относится к» — канцелярит
+ +1 Wait, you wanna chill 'til the morning\nand ambush him in the hospital? | погоди, ты хочешь отсидеться до утра\nи перехватить его в больнице?
+3 r652#6 [калька; калька]
+ -1 We know security on Shono's lab is airtight.\nCan't get in without a gold keycard. | мы знаем, что охрана лаборатории шоно непробиваемая.\nбез золотой карты доступа туда не попасть.
+ E: But... that's not the case for the hospital wing.\nMeaning we can kill time until Shono's rounds.
+ O: но... это не относится к больничному крылу. \nзначит, мы можем убить время до обхода шоно.
+ N: но... больничного крыла это не касается.\nзначит, до обхода шоно можно просто переждать.
+ W: «kill time» → не «убить время»
+ +1 Wait, you wanna chill 'til the morning\nand ambush him in the hospital? | погоди, ты хочешь отсидеться до утра\nи перехватить его в больнице?
+4 r653#4 [смысл; смысл]
+ -1 But that's not the case for the hospital wing.\nMeaning we have some time to kill until Shono's rounds. | но больничного крыла это не касается.\nзначит, у нас есть время до обхода шоно.
+ E: Wait, you wanna chill 'til the morning\nand ambush him in the hospital?
+ O: подожди, ты хочешь остыть до утра\nи устроить ему засаду в больнице?
+ N: погоди, ты хочешь отсидеться до утра\nи перехватить его в больнице?
+ W: «chill 'til the morning» — отсидеться, а не «остыть»
+ +1 Yeah. Just have to sneak in\nbetween now and then. | ага. только нужно пробраться внутрь\nдо этого времени.
+5 r653#6 [смысл; смысл]
+ -1 But... that's not the case for the hospital wing.\nMeaning we can kill time until Shono's rounds. | но... больничного крыла это не касается.\nзначит, до обхода шоно можно просто переждать.
+ E: Wait, you wanna chill 'til the morning\nand ambush him in the hospital?
+ O: подожди, ты хочешь остыть до утра\nи устроить ему засаду в больнице?
+ N: погоди, ты хочешь отсидеться до утра\nи перехватить его в больнице?
+ W: «chill 'til the morning» — отсидеться, а не «остыть»
+ +1 Yup. Just have to sneak in\nbetween now and then. | ага. только нужно пробраться внутрь\nдо этого времени.
+6 r655#4 [калька; калька]
+ -1 Yeah. Just have to sneak in\nbetween now and then. | ага. только нужно пробраться внутрь\nдо этого времени.
+ E: Guess the next question is...\nWhere do we get in?
+ O: думаю, следующий вопрос...\nгде мы проникнем внутрь?
+ N: думаю, следующий вопрос...\nкак нам попасть внутрь?
+ W: «где мы проникнем внутрь» — неграмотно
+ +1 Let's check the map. | давай посмотрим на карту.
+7 r655#6 [калька; калька]
+ -1 Yup. Just have to sneak in\nbetween now and then. | ага. только нужно пробраться внутрь\nдо этого времени.
+ E: Makes sense...\nNow, where do we get in?
+ O: логично...\nтеперь, где мы проникнем внутрь?
+ N: логично...\nи как нам попасть внутрь?
+ W: то же
+ +1 Let's check the map. | давай посмотрим на карту.
+8 r657#4 [калька; калька]
+ -1 Let's check the map. | давай посмотрим на карту.
+ E: This is the garage for the hospital.
+ O: это гараж для больницы.
+ N: это больничный гараж.
+ W: «гараж для больницы» — дословно
+ +1 The service entrance, that is.\nAnyone who makes deliveries parks down here. | служебный вход.\nвсе, кто привозит товары, паркуются здесь.
+9 r657#6 [калька; калька]
+ -1 Let's check the map. | давай посмотрим на карту.
+ E: This is the garage for the hospital.
+ O: это гараж для больницы.
+ N: это больничный гараж.
+ W: «гараж для больницы» — дословно
+ +1 The service entrance.\nAnyone who makes deliveries parks down here. | служебный вход.\nвсе, кто привозит товары, паркуются здесь.
+10 r658#4 [калька; калька]
+ -1 This is the garage for the hospital. | это больничный гараж.
+ E: The service entrance, that is.\nAnyone who makes deliveries parks down here.
+ O: служебный вход. \nвсе, кто делает поставки, паркуются здесь.
+ N: служебный вход.\nвсе, кто привозит товары, паркуются здесь.
+ W: «makes deliveries» → не «делает поставки»
+ +1 Heh, this could work. | хех, это может сработать.
+11 r658#6 [калька; калька]
+ -1 This is the garage for the hospital. | это больничный гараж.
+ E: The service entrance.\nAnyone who makes deliveries parks down here.
+ O: служебный вход. \nвсе, кто делает поставки, паркуются здесь.
+ N: служебный вход.\nвсе, кто привозит товары, паркуются здесь.
+ W: «makes deliveries» → не «делает поставки»
+ +1 Heh... this could work. | хех... это может сработать.
+12 r661#6 [калька; калька]
+ -1 The Director's office.\nKido's in there... We'd better stay away. | кабинет директора.\nкидо там... лучше держаться подальше.
+ E: The research wing. Shono's lab is in here...\nCan't sneak in with all that security.
+ O: исследовательское крыло. лаборатория шоно здесь...\nнельзя прокрасться с такой охраной.
+ N: исследовательское крыло. лаборатория шоно здесь...\nс такой охраной туда не пробраться.
+ W: то же
+ +1 So, why don't we just steal a keycard?\nA gold one, right? | так почему бы нам просто не украсть карту доступа?\nзолотую, верно?
+13 r664#4 [калька; калька]
+ -1 No need to get violent.\nMost of those researchers are innocent. | не нужно применять насилие.\nбольшинство этих исследователей невиновны.
+ E: We should just sneak into the hospital\nand wait until morning for Shono.
+ O: нам нужно просто прокрасться в больницу\nи подождать до утра шоно.
+ N: нам нужно просто прокрасться в больницу\nи дождаться там шоно до утра.
+ W: «подождать до утра шоно» — порядок слов
+ +1 This is the research wing.\nShono works here. | это исследовательское крыло.\nшоно работает здесь.
+14 r666#4 [калька; калька]
+ -1 This is the research wing.\nShono works here. | это исследовательское крыло.\nшоно работает здесь.
+ E: The security gate.\nThe research wing is just past here.
+ O: ворота безопасности. \nисследовательское крыло сразу за ними.
+ N: пропускной пункт.\nисследовательское крыло сразу за ним.
+ W: «security gate» → не «ворота безопасности»
+ +1 This gate leads to the hospital. | эти ворота ведут в больницу.
+15 r666#6 [калька; калька]
+ -1 This is research wing.\nShono works here. | это исследовательское крыло.\nшоно работает здесь.
+ E: The security gate.\nThe research wing is just past here.
+ O: ворота безопасности. \nисследовательское крыло сразу за ними.
+ N: пропускной пункт.\nисследовательское крыло сразу за ним.
+ W: «security gate» → не «ворота безопасности»
+ +1 Here's the gate.\nIt leads to the hospital. | вот ворота.\nони ведут в больницу.
+16 r668#4 [грамматика; ты/вы, род, склонение]
+ -1 This gate leads to the hospital. | эти ворота ведут в больницу.
+ E: You need a keycard to get past, though.
+ O: но вам понадобится карта доступа, чтобы \n пройти.
+ N: но, чтобы пройти, нужна\nкарта доступа.
+ W: ягами говорит о себе и сугиуре — не «вам понадобится»
+ +1 Guess we're sneaking in\nthrough the garage, huh? | похоже, мы пробираемся\nчерез гараж, да?
+17 r678#4 [калька; калька]
+ -1 You blind or something?\nWe're already leaving. | ты что, слепой?\nмы уже уходим.
+ E: I'm sorry, but I'm going to have to escort\nyou the rest of the way.
+ O: извините, но я должен буду проводить вас\nдо конца пути.
+ N: извините, но мне придётся проводить вас\nдо самого выхода.
+ W: «the rest of the way» → не «до конца пути»
+ +1 That's a lot of guys for an "escort." | многовато парней для "сопровождения".
+18 r678#6 [калька; калька]
+ -1 Look, you blind or something?\nWe're already leaving. | ты что, слепой?\nмы уже уходим.
+ E: I'm sorry, but I'll have to escort you\nthe rest of the way.
+ O: извините, но я должен буду проводить вас\nдо конца пути.
+ N: извините, но мне придётся проводить вас\nдо самого выхода.
+ W: «the rest of the way» → не «до конца пути»
+ +1 How many men did you\nthink you'd need? | сколько человек, по-вашему,\nвам понадобится?
+19 r688#6 [калька; калька]
+ -1 The fuck...? | какого хрена...?
+ E: Is that thing standard-issue around here?
+ O: это стандартное снаряжение здесь?
+ N: у вас тут такое выдают?
+ W: «is that thing standard-issue» → не «это стандартное снаряжение здесь?»
+ +1 No, not really.\nThis is more of a... personal effect. | нет, не совсем.\nэто скорее... личная вещь.
+20 r689#4 [калька; калька]
+ -1 That doesn't look like\nstandard-issue guard equipment. | это не похоже на\nстандартное снаряжение охранника.
+ E: That's 'cause it's not.\nThis is more of a... personal effect.
+ O: потому что это не так. \nэто скорее... личная вещь.
+ N: потому что оно и не стандартное.\nэто скорее... личная вещь.
+ W: «that's 'cause it's not» → не «потому что это не так»
+ +1 And lemme guess,\nyou're off the clock? | и дай угадаю,\nты сейчас не при исполнении?
+21 r690#4 [калька; калька]
+ -1 That's 'cause it's not.\nThis is more of a... personal effect. | потому что оно и не стандартное.\nэто скорее... личная вещь.
+ E: And lemme guess,\nyou're off the clock?
+ O: и дай угадаю,\nты не на работе?
+ N: и дай угадаю,\nты сейчас не при исполнении?
+ W: «off the clock» → не «не на работе»
+ +1 You bet. I'm on break...\nAnd I'm ready to blow off some steam. | еще бы. у меня перерыв...\nи я готов выпустить пар.
+22 r690#6 [калька; калька]
+ -1 No, not really.\nThis is more of a... personal effect. | нет, не совсем.\nэто скорее... личная вещь.
+ E: And lemme guess, you're off the clock?
+ O: и дай угадаю, ты не на \n работе?
+ N: и дай угадаю, ты сейчас\nне при исполнении?
+ W: то же
+ +1 You bet. I'm on break...\nand I'm ready to blow off some steam. | еще бы. у меня перерыв...\nи я готов выпустить пар.
+23 r692#4 [калька; калька]
+ -1 You bet. I'm on break...\nAnd I'm ready to blow off some steam. | еще бы. у меня перерыв...\nи я готов выпустить пар.
+ E: Now fight me!
+ O: теперь дерись со мной!
+ N: а теперь дерись!
+ W: «now fight me!» → не «теперь дерись со мной!»
+ +1 C'mon, do you have to keep waving? | слушай, хватит уже махать.
+24 r693#4 [калька; калька]
+ -1 Now fight me! | а теперь дерись!
+ E: C'mon, do you have to keep waving?
+ O: слушай, тебе обязательно продолжать махать?
+ N: слушай, хватит уже махать.
+ W: «do you have to keep waving» → не «тебе обязательно продолжать махать»
+ +1 Whaddya mean?\nThey're the only reason we got in so easy. | ты о чём?\nтолько благодаря им мы так легко проникли внутрь.
+25 r694#4 [калька; калька]
+ -1 C'mon, do you have to keep waving? | слушай, хватит уже махать.
+ E: Whaddya mean?\nThey're the only reason we got in so easy.
+ O: что ты имеешь в виду? \nтолько благодаря им мы так легко проникли внутрь.
+ N: ты о чём?\nтолько благодаря им мы так легко проникли внутрь.
+ W: «whaddya mean?» → не «что ты имеешь в виду?»
+ +1 True. Though ultimately, we have\nthe vice minister to thank for that. | правда. хотя, по сути, спасибо за это\nнужно сказать вице-министру.

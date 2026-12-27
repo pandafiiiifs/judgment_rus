@@ -1,0 +1,266 @@
+## speech_list_judge_main_c05
+1 r799#6
+ E: It's a photograph of the victim's room\nas viewed from the hallway door.
+ R: это фотография палаты жертвы,\nвид с двери из коридора.
+2 r800#4 [смесь]
+ E: In other words, this is what Shono-san\nwould have seen when he checked in on Waku-san.
+ R: другими словами, это то, что шoно-сан\nвидел, когда проверял ваку-сана.
+3 r800#6 [смесь]
+ E: In other words, this is what Shono-san would have seen\nwhen he checked in on Waku-san.
+ R: другими словами, это то, что шoно-сан видел,\nкогда проверял ваку-сана.
+4 r801#4
+ E: <color=ｍonologue>(And this evidence points to this fact...)</color>
+ R: <color=ｍonologue>(и это доказательство указывает на этот \n факт...)</color>
+5 r801#6
+ E: <color=ｍonologue>(And this evidence points to this fact...)</color>
+ R: <color=ｍonologue>(и эти улики указывают на этот \n факт...)</color>
+6 r802#4
+ E: Waku-san was already dead\nwhen Shono-san went to check on him.
+ R: ваку-сан был уже мертв\nкогда шоно-сан пошел его проверить.
+7 r802#6
+ E: The victim was already dead\nwhen Shono-san saw him.
+ R: потерпевший был уже мертв\nкогда шоно-сан его увидел.
+8 r803#4
+ E: What are you implying?
+ R: что вы подразумеваете?
+9 r803#6
+ E: Huh...? What are you talking about?
+ R: а...? о чем вы говорите?
+10 r804#4
+ E: At the time, the defendant hadn't yet collected\nthe linens. In fact, he hadn't even arrived at the ADDC.
+ R: в то время подсудимый еще не собрал\nпостельное белье. фактически, он еще даже не прибыл в цдл.
+11 r804#6
+ E: At the time, the defendant hadn't gathered the linens.\nHe hadn't even arrived at the Center.
+ R: в то время подсудимый еще не собрал белье.\nон еще даже не приехал в центр.
+12 r805#4
+ E: Meaning Okubo-san could not\nhave been the murderer. 
+ R: значит, окубо-сан не мог\nбыть убийцей.
+13 r805#6
+ E: Which means the murderer was not the defendant,\nbut someone else entirely.
+ R: это означает, что убийца был не подсудимый,\nа кто-то совершенно другой.
+14 r806#4
+ E: Assuming that's true, then...
+ R: если предположить, что это правда, то...
+15 r806#6
+ E: If the defendant isn't the killer...
+ R: если подсудимый не убийца...
+16 r807#4
+ E: Why did he go through the trouble of hiding\nWaku-san's body in his laundry cart?
+ R: зачем он стал прятать\nтело ваку-сана в своей тележке для белья?
+17 r807#6
+ E: ...then why did he go to the trouble of hiding the body\nin his laundry cart and taking it out of the room?
+ R: ...тогда зачем он стал прятать тело\nв своей тележке для белья и вывозить его из комнаты?
+18 r808#4
+ E: Huh? Well, depending on how you look at it...
+ R: а? ну, смотря как посмотреть...
+19 r808#6
+ E: Huh? Well, you see, that's... Um...
+ R: а? ну, видите ли, это... эм...
+20 r809#4
+ E: Please. You know this is\na court of law, don't you?
+ R: пожалуйста. вы же знаете, что это\nзал суда, не так ли?
+21 r809#6
+ E: Do you even understand\nwhat you're saying?
+ R: вы вообще понимаете,\nчто говорите?
+22 r810
+ E: <color=ｍonologue>(Shoot, I have to calm down.\nLet's try this again!)</color>
+ R: <color=ｍonologue>(черт, мне нужно успокоиться.\nпопробую еще раз!)</color>
+23 r811#4
+ E: The murderer was already\nhiding in the room.
+ R: убийца уже\nпрятался в комнате.
+24 r811#6
+ E: The killer was hiding in the room.
+ R: убийца прятался в комнате.
+25 r812#4
+ E: He then killed Waku-san after Shono-san left.
+ R: затем он убил ваку-сана после ухода \n шоно-сана.
+26 r812#6
+ E: Then, they killed the victim\nafter Shono-san left.
+ R: затем он убил потерпевшего\nпосле ухода шоно-сана.
+27 r813#4
+ E: After that, he used a laundry cart to carry\nthe body down to Okubo-san's truck in the garage.
+ R: после этого он использовал тележку для белья, чтобы отвезти\nтело к грузовику окубо-сана в гараже.
+28 r813#6
+ E: They used a laundry cart to hide the body,\nand take it to the truck in the parking garage.
+ R: он использовал тележку для белья, чтобы спрятать тело\nи отвезти его к грузовику на парковке.
+29 r814#4
+ E: But there was only one person seen taking\na laundry cart from Waku-san's room...
+ R: но видели только одного человека, вывозящего\nтележку для белья из комнаты ваку-сана...
+30 r814#6
+ E: C'mon! The person who took the laundry cart\nafter the victim was seen...
+ R: да ладно! человек, который взял тележку для белья\nпосле того, как видели жертву...
+31 r815#4
+ E: ...And that's Okubo-san himself!
+ R: ...и это сам окубо-сан!
+32 r815#6
+ E: ...Was the man you're defending!
+ R: ...был тот, кого вы защищаете!
+33 r816#4
+ E: Are you saying he really is the culprit?
+ R: вы хотите сказать, что он действительно \n виновник?
+34 r816#6
+ E: So that means he <font_kind=yakuza_italic>is</font_kind> the culprit\nafter all, right?
+ R: значит, он все-таки виновник,\nверно?
+35 r817#4
+ E: Huh? I, um...
+ R: а? я, эм...
+36 r817#6
+ E: Huh? Wait, hold on...
+ R: а? подождите, постойте...
+37 r818#4
+ E: The one who killed Waku-san...\nis actually our witness, Shono-san.
+ R: тот, кто убил ваку-сана...\nна самом деле наш свидетель, шоно-сан.
+38 r818#6
+ E: The real culprit in Waku-san's murder\nis Shono-san, the witness.
+ R: настоящий виновник в убийстве ваку-сана\nэто шоно-сан, свидетель.
+39 r819#4
+ E: Excuse me? What grounds do you\nhave for that assertion!?
+ R: простите? на каком основании вы\nделаете такое заявление!?
+40 r819#6
+ E: Huh...? Wait, what!?\nWhat basis do you have for that?
+ R: а...? подождите, что!?\nна каком основании вы это утверждаете?
+41 r820#4
+ E: Grounds? Grounds... Um, well...
+ R: основания? основания... эм, ну...
+42 r820#6
+ E: Basis? My basis is...\nUh, you see...
+ R: основания? мои основания...\nэ, видите ли...
+43 r821#4
+ E: Sorry. Let me start over.
+ R: извините. позвольте мне начать сначала.
+44 r821#6
+ E: My apologies. Let me start over.
+ R: прошу прощения. позвольте мне начать сначала.
+45 r822#4
+ E: Our witness, Shono-san, claims he saw Waku-san\nsleeping in his bed during his morning rounds.
+ R: наш свидетель, шоно-сан, утверждает, что видел ваку-сана\nспящим в своей постели во время утреннего обхода.
+46 r822#6
+ E: The witness, Shono-san, said that\nWaku-san was sleeping in his room.
+ R: свидетель, шоно-сан, сказал, что\nваку-сан спал в своей комнате.
+47 r823#4
+ E: However, I'm not convinced\nthat's actually what happened.
+ R: однако я не уверен,\nчто на самом деле произошло именно так.
+48 r823#6
+ E: However, it should be impossible\nfor him to testify to that.
+ R: однако для него должно быть невозможно\nдать такие показания.
+49 r824#6
+ E: Correct. As such, there's no way he could have known\nwhether or not it was Waku-san in the bed.
+ R: верно. таким образом, он никак не мог знать,\nбыл ли это ваку-сан в постели или нет.
+50 r825#4
+ E: Shono-san was lying when he said\nhe saw Waku-san in the bed.
+ R: шоно-сан солгал, когда сказал,\nчто видел ваку-сана в постели.
+51 r825#6
+ E: Shono-san testified that he saw Waku-san,\nbut that's untrue.
+ R: шоно-сан показал, что видел ваку-сана,\nно это неправда.
+52 r826#4
+ E: Excuse me?
+ R: простите?
+53 r826#6
+ E: What...?
+ R: что...?
+54 r827#4
+ E: What he saw from the door was likely\nnothing more than a bulge of sheets.
+ R: то, что он увидел из-за двери, вероятно,\nбыло не более чем грудой простыней.
+55 r827#6
+ E: Shono-san believes he saw someone,\nbut what he saw was not necessarily Waku-san.
+ R: шоно-сан считает, что видел кого-то,\nно то, что он видел, не обязательно был ваку-сан.
+56 r828#4
+ E: He couldn't have been able to identify\nit specifically as Waku-san.
+ R: он не мог точно определить,\nчто это именно ваку-сан.
+57 r828#6
+ E: The sheets could have been\nruffled for all he knew.
+ R: простыни могли быть просто\nскомканы, насколько ему известно.
+58 r829#4
+ E: So, to claim as much in his testimony\nseems like quite an exaggeration, don't you think?
+ R: поэтому утверждать такое в своих показаниях\nкажется довольно преувеличенным, не так ли?
+59 r829#6
+ E: Despite that, testifying that he saw Waku-san sleeping\nis quite an exaggeration.
+ R: несмотря на это, свидетельствовать о том, что он видел спящего ваку-сана\nдовольно преувеличено.
+60 r830#4
+ E: But common sense would dictate otherwise, would it not?\nWho would be in the bed other than Waku-san?
+ R: но здравый смысл подсказывает обратное, не так ли?\nкто бы мог быть в постели, кроме ваку-сана?
+61 r830#6
+ E: How so? It would be common sense\nto suppose Waku-san is in his own bed.
+ R: как так? здравый смысл подсказывает,\nчто ваку-сан находится в своей собственной кровати.
+62 r832#4
+ E: The staff nurses are trained to always enter\na room when checking in on a patient.
+ R: медсестры обучены всегда входить\nв палату при осмотре пациента.
+63 r832#6
+ E: In our training as nurses, we always enter a room\nwhen checking in on a patient.
+ R: согласно нашему обучению, медсестры всегда входят в палату\nпри осмотре пациента.
+64 r833#6
+ E: And in the course of a day,\nhow often does a nurse visit each patient?
+ R: и в течение дня,\nкак часто медсестра посещает каждого пациента?
+65 r834#6
+ E: At least ten times a day on average.
+ R: в среднем не менее десяти раз \n в день.
+66 r835#6
+ E: Even in the middle of the night, we'll go in\nevery three hours or so to change their diapers.
+ R: даже посреди ночи мы заходим\nпримерно каждые три часа, чтобы сменить им подгузники.
+67 r836#6
+ E: Patients will sometimes call for a nurse's assistance\noutside of our regular check-ins as well.
+ R: пациенты иногда зовут медсестру на помощь\nи вне наших обычных обходов.
+68 r837#6
+ E: And you always walk into the room?
+ R: и вы всегда заходите в палату?
+69 r838
+ E4: In Waku-san's case, it's impossible to tell\nanything just by looking in from the hallway.
+ E6: In Waku-san's case, it's impossible to tell\njust by looking in from the hallway.
+ R: в случае с ваку-саном невозможно что-либо сказать,\nпросто заглянув из коридора.
+70 r839#4
+ E: There was actually one time a while back\nwhere we thought he was under the covers...
+ R: однажды, некоторое время назад,\nмы подумали, что он был под одеялом...
+71 r839#6
+ E: In one instance, we believed we saw him\nunder the covers in his room...
+ R: однажды мы подумали, что увидели его\nпод одеялом в его комнате...
+72 r840#4
+ E: Only to find Waku-san eating\nin the break room a second later.
+ R: ...но через секунду обнаружили ваку-сана, поедающего\nв комнате отдыха.
+73 r840#6
+ E: ...Only to find him eating\nin the day room a second later.
+ R: ...но через секунду обнаружили его за едой\nв общей комнате.
+74 r841#4
+ E: And upon re-examining the room, we realized\nthat we had mistaken a bunched-up pillow for Waku-san.
+ R: и повторно осмотрев комнату, мы поняли,\nчто приняли скомканную подушку за ваку-сана.
+75 r841#6
+ E: After we entered the room ourselves to check,\nwe realized it had just been a bunched-up pillow.
+ R: после того, как мы сами вошли в комнату, чтобы проверить,\nмы поняли, что это была просто скомканная подушка.
+76 r842#4
+ E: The witness makes an important distinction.
+ R: свидетель делает важное замечание.
+77 r842#6
+ E: Our witness makes an important point.
+ R: наш свидетель делает важное замечание.
+78 r843#4
+ E: The prosecution asserts that\nShono-san's testimony is clear.
+ R: обвинение утверждает, что\nпоказания шоно-сана ясны.
+79 r843#6
+ E: The prosecution asserts that\na clear timeframe exists.
+ R: обвинение утверждает, что\nсуществуют четкие временные рамки.
+80 r844#4
+ E: That the victim was taken out of his room\nat some point between 7:50 and 8:30 in the morning.
+ R: что жертва была вынесена из своей комнаты\nгде-то между 7:50 и 8:30 утра.
+81 r844#6
+ E: By Shono-san's account, the victim was removed at some point\nbetween 7:50 and 8:30 in the morning.
+ R: по словам шоно-сана, жертва была вынесена где-то\nмежду 7:50 и 8:30 утра.
+82 r845#4
+ E: They claim that because of this time frame, the defendant must\nhave smuggled Waku-san's body out in his laundry bin.
+ R: они утверждают, что из-за этих временных рамок подсудимый должен был\nвынести тело ваку-сана в своей корзине для белья.
+83 r845#6
+ E: Based on this testimony, they suggest the defendant\nsmuggled Waku-san's body out in a laundry cart.
+ R: основываясь на этих показаниях, они предполагают, что подсудимый\nвынес тело ваку-сана в тележке для белья.
+84 r846
+ E: <color=ｍonologue>(That's why Okubo-kun was assumed to be\nthe only person who could have killed Waku-san.)</color>
+ R: <color=ｍonologue>(вот почему предполагалось, что окубо-кун был\nединственным человеком, который мог убить ваку-сана.)</color>
+85 r847#4
+ E: But if Shono-san's testimony is invalid,\nas the defense asserts...
+ R: но если показания шоно-сана недействительны,\nкак утверждает защита...
+86 r847#6
+ E: But if Shono-san's testimony\nis thrown into question...
+ R: но если показания шоно-сана\nпоставить под сомнение...
+87 r848#4
+ E: We have to consider the possibility that Waku-san\nwas taken in the middle of the night, when nobody else was around.
+ R: мы должны рассмотреть возможность того, что ваку-сана\nвынесли посреди ночи, когда никого не было рядом.
+88 r848#6
+ E: ...Then there is another possibility: That Waku-san was taken\nin the middle of the night, with nobody to see it.
+ R: ...тогда есть другая возможность: ваку-сана вынесли\nпосреди ночи, когда никто не видел.

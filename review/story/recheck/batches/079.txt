@@ -1,0 +1,156 @@
+## speech_list_judge_main_c06
+1 r518#4 [калька; калька]
+ -1 Told ya! | говорил же!
+ E: Trust us next time, man.
+ O: доверяй нам в следующий раз, чувак.
+ N: в следующий раз верь в нас, чувак.
+ W: «trust us next time» → не «доверяй нам в следующий раз»
+ +1 Right. Let's get going! | верно. пошли!
+## speech_list_judge_main_c07
+2 r4#4 [калька; калька]
+ -1 So he's the guy... | так это он...
+ E: You're familiar with Hattori-san here, yes?
+ O: вы знакомы с хаттори-саном, не так \n ли?
+ N: с хаттори-саном вы ведь знакомы?
+ W: «yes?» → не «не так ли?»
+ +1 He's told me a great deal about you, Yagami-san. | он много рассказывал мне о вас,\nягами-сан.
+3 r4#6 [калька; калька]
+ -1 For real? | серьезно?
+ E: You're familiar with Hattori-san here, yes?
+ O: вы знакомы с хаттори-саном, не так \n ли?
+ N: с хаттори-саном вы ведь знакомы?
+ W: «yes?» → не «не так ли?»
+ +1 He's shared a great deal, Yagami-san.\nI've learned quite a lot about you. | он много чего рассказал, ягами-сан.\nя многое о вас узнал.
+4 r8#4 [калька; калька]
+ -1 He even clued me in on the perfect\nway to get inside your head. | он даже подсказал мне идеальный\nспособ добраться до вас.
+ E: You better not be talking\nabout Mafuyu-chan.
+ O: лучше бы тебе не говорить\nо мафую-тян.
+ N: только попробуй сказать,\nчто это мафую-тян.
+ W: «you better not be talking about» → не «лучше бы тебе не говорить о»
+ +1 As I understand it, you two are practically family.\nThe young lady is quite fond of you, you know. | насколько я понимаю, вы двое практически семья.\nэта девушка очень к вам привязана, знаете ли.
+5 r10#6 [единообразие; единообразие]
+ -1 She sees Yagami-san as\nfondly as family, wouldn't you say? | она относится к ягами-сану\nкак к члену семьи, не так ли?
+ E: So Shioya only went after Mafuyu...\nbecause you ordered him to?
+ O: значит, шиоя пошел за мафую...\nтолько потому, что ты ему приказал?
+ N: значит, шиоя пошел за мафую...\nтолько потому, что вы ему приказали?
+ W: ягами говорит с кадзихирой на «вы», как в варианте #4
+ +1 I wanted to see what\nyou were capable of. | я хотел увидеть, на что\nвы способны.
+6 r15#4 [калька; калька]
+ -1 And lemme guess,\nthere's a condition? | и дай угадаю,\nесть условие?
+ E: There's something I'd like you to do.\nA job only a detective can handle.
+ O: есть кое-что, что я хотел бы, чтобы вы сделали.\nработа, с которой справится только детектив.
+ N: я хотел бы кое-что вам поручить.\nработу, с которой справится только детектив.
+ W: «there's something I'd like you to do» → не «есть кое-что, что я хотел бы, чтобы вы сделали»
+ +1 Here we go. | началось.
+7 r15#6 [калька; калька]
+ -1 But lemme guess...\nthere's a condition? | но дай угадаю...\nесть условие?
+ E: There's something I'd like you to do.\nA job for a Kamurocho detective.
+ O: есть кое-что, что я хотел бы, чтобы вы сделали.\nработа для детектива из камурочо.
+ N: я хотел бы кое-что вам поручить.\nработу для детектива из камурочо.
+ W: то же, вариант #6
+ +1 Here we go. | началось.
+8 r18#4 [калька; калька]
+ -1 A year ago, I set in motion a plan to redevelop\na massive plot of land owned by the Ministry of Health. | год назад я запустил план по реконструкции\nогромного участка земли, принадлежащего министерству здравоохранения.
+ E: Yeah, I know.\nHattori-san's article told me as much.
+ O: да, я знаю.\nстатья хаттори-сана рассказала мне об этом.
+ N: да, я знаю.\nя читал об этом в статье хаттори-сана.
+ W: «Hattori-san's article told me as much» → не «статья рассказала мне об этом»
+ +1 Sharp. | сообразительный.
+9 r18#6 [калька; калька]
+ -1 A year ago, I set in motion a plan to redevelop\na massive plot of land owned by the Ministry of Health. | год назад я запустил план по реконструкции\nогромного участка земли, принадлежащего министерству здравоохранения.
+ E: Yeah. Hattori-san's article\ntold me as much.
+ O: да. статья хаттори-сана\nрассказала мне об этом.
+ N: да. я читал об этом\nв статье хаттори-сана.
+ W: то же, вариант #6
+ +1 Sharp. | сообразительный.
+10 r22#4 [калька; калька]
+ -1 That's enough land there\nfor three or four Kamurochos. | там достаточно земли\nдля трех или четырех камурочо.
+ E: So, I struck a deal with Minister Kazami, and bought up\nthe surrounding properties for next to nothing.
+ O: итак, я заключил сделку с министром казами и скупил\nокрестные участки практически за бесценок.
+ N: я заключил сделку с министром казами и скупил\nокрестные участки практически за бесценок.
+ W: «so,» → не «итак,»
+ +1 All that remained was closing down the ADDC\nand the other arms of the Institute. | оставалось только закрыть addc\nи другие отделения института.
+11 r22#6 [калька; калька]
+ -1 That's enough land for\nthree or four Kamurochos. | там достаточно земли для\nтрех или четырех камурочо.
+ E: So I struck a deal with Minister Kazami,\nand bought up the surrounding properties at a discount.
+ O: итак, я заключил сделку с министром казами\nи скупил окрестные участки с большой скидкой.
+ N: я заключил сделку с министром казами\nи скупил окрестные участки с большой скидкой.
+ W: то же, вариант #6
+ +1 All that remained was closing down the ADDC\nand the other arms of the Institute. | всё, что оставалось, — это закрыть addc\nи другие подразделения института.
+12 r23#6 [единообразие; единообразие]
+ -1 So I struck a deal with Minister Kazami,\nand bought up the surrounding properties at a discount. | я заключил сделку с министром казами\nи скупил окрестные участки с большой скидкой.
+ E: All that remained was closing down the ADDC\nand the other arms of the Institute.
+ O: всё, что оставалось — это закрыть addc\nи другие подразделения института.
+ N: всё, что оставалось, — это закрыть addc\nи другие подразделения института.
+ W: то же; пропущена запятая перед тире
+ +1 But I don't have enough time on this planet\nto wait for that to just happen naturally. | но я не настолько молод,\nчтобы ждать, пока всё случится само собой.
+13 r24#4 [калька; калька]
+ -1 All that remained was closing down the ADDC\nand the other arms of the Institute. | оставалось только закрыть addc\nи другие отделения института.
+ E: But I don't have enough time on this planet\nto wait for that to just happen naturally.
+ O: но у меня нет столько времени на этой планете,\nчтобы ждать, пока это произойдет естественным путем.
+ N: но я не настолько молод,\nчтобы ждать, пока всё случится само собой.
+ W: «I don't have enough time on this planet» → не «у меня нет столько времени на этой планете»
+ +1 So I turned to a man named Hashiki. | поэтому я обратился к человеку по\nимени хашики.
+14 r24#6 [калька; калька]
+ -1 All that remained was closing down the ADDC\nand the other arms of the Institute. | всё, что оставалось, — это закрыть addc\nи другие подразделения института.
+ E: But I don't have enough time on this planet\nto wait for that to just happen naturally.
+ O: но у меня нет столько времени на этой планете,\nчтобы ждать, пока это произойдет естественным путем.
+ N: но я не настолько молод,\nчтобы ждать, пока всё случится само собой.
+ W: «I don't have enough time on this planet» → не «у меня нет столько времени на этой планете»
+ +1 So I turned to a man\nnamed Hashiki. | поэтому я обратился к человеку\nпо имени хашики.
+15 r34#4 [калька; калька]
+ -1 He performed his part admirably. | он превосходно справился со своей задачей.
+ E: Sounds like a real douchebag,\nif you ask me.
+ O: звучит как настоящий мудак,\nесли хотите знать мое мнение.
+ N: по-моему, тот ещё мудак.
+ W: «sounds like a real douchebag, if you ask me» → не «звучит как настоящий мудак, если хотите знать мое мнение»
+ +1 So you're saying you bought off\na government official. | то есть вы подкупили\nгосударственного чиновника.
+16 r34#6 [калька; калька]
+ -1 He truly did a fine job. | он действительно отлично поработал.
+ E: Fine job of bein' a douchebag.
+ O: отлично поработал мудаком.
+ N: да уж, мудак он отменный.
+ W: «fine job of bein' a douchebag» → не «отлично поработал мудаком»
+ +1 So Hashiki was your spy\nin the system? | значит, хашики был вашим шпионом\nв системе?
+17 r40#4 [смысл; смысл]
+ -1 AD-9. | ad-9.
+ E: Minister Kazami did a complete 180.\nHe took Kido's side, and vowed to keep the Center open.
+ O: министр казама полностью изменил свою позицию.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+ N: министр казами полностью изменил свою позицию.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+ W: «казама» → «казами»
+ +1 That drug ruined\nthe whole damn operation. | этот препарат сорвал\nвсю чертову операцию.
+18 r40#6 [смысл; смысл]
+ -1 AD-9. | ad-9.
+ E: From that day forward, Kazami's stance changed completely.\nHe took Kido's side, and vowed to keep the Center open.
+ O: с того дня позиция казамы полностью изменилась.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+ N: с того дня позиция казами полностью изменилась.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+ W: то же
+ +1 That damn drug ruined\nthe whole damn operation. | этот чертов препарат сорвал\nвсю чертову операцию.
+19 r41#4 [калька; калька]
+ -1 Minister Kazami did a complete 180.\nHe took Kido's side, and vowed to keep the Center open. | министр казами полностью изменил свою позицию.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+ E: That drug ruined\nthe whole damn operation.
+ O: этот препарат разрушил\nвсю чертову операцию.
+ N: этот препарат сорвал\nвсю чертову операцию.
+ W: «ruined the whole operation» → не «разрушил всю операцию»
+ +1 And where's Hashiki now? | а где сейчас хашики?
+20 r41#6 [калька; калька]
+ -1 From that day forward, Kazami's stance changed completely.\nHe took Kido's side, and vowed to keep the Center open. | с того дня позиция казами полностью изменилась.\nон встал на сторону кидо и поклялся сохранить центр открытым.
+ E: That damn drug ruined\nthe whole damn operation.
+ O: этот чертов препарат разрушил\nвсю чертову операцию.
+ N: этот чертов препарат сорвал\nвсю чертову операцию.
+ W: то же, вариант #6
+ +1 And where's Hashiki now? | а где сейчас хашики?
+21 r47#4 [калька; калька]
+ -1 Somebody murdered the\nvice director of the ADDC? | кто-то убил\nзаместителя директора addc?
+ E: They're still not sure who was responsible.
+ O: они до сих пор не знают, \n кто это сделал.
+ N: до сих пор неизвестно,\nкто это сделал.
+ W: безличное «they're still not sure» → не «они до сих пор не знают»
+ +1 The cops wrote it off as a drunken brawl,\nand that was the end of it. | полиция списала это на пьяную драку,\nи на этом все закончилось.
+22 r47#6 [калька; калька]
+ -1 The vice director of the ADDC\nwas murdered...? | заместителя директора addc\nубили...?
+ E: They never found the one responsible.
+ O: они так и не нашли виновного.
+ N: виновного так и не нашли.
+ W: то же, вариант #6
+ +1 The cops wrote it off as a drunken brawl,\nand that was the end of it. | полиция списала это на пьяную драку,\nи на этом все закончилось.

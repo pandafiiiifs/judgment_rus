@@ -1,0 +1,304 @@
+## speech_list_judge_main_c05
+1 r187#6
+ E: And the man they arrested for it...\nwas Shinpei Okubo.
+ R: и человека, которого за это арестовали...\nзвали шинпей окубо.
+2 r188#4
+ E: Okubo, Okubo...
+ R: окубо, окубо...
+3 r188#6
+ E: Okubo...?
+ R: окубо...?
+4 r189#4
+ E: Wait, he was your client, wasn't he?
+ R: погоди, он был твоим клиентом, не \n так ли?
+5 r189#6
+ E: Wait, he was your client... wasn't he?
+ R: погоди, он был твоим клиентом... не \n так ли?
+6 r190#4
+ E: Yeah, exactly.
+ R: да, точно.
+7 r190#6
+ E: Yeah, that's him.
+ R: да, это он.
+8 r192#4
+ E: He worked as a contract laundry man\nfor the center.
+ R: он работал в центре по контракту \n прачечником.
+9 r192#6
+ E: Shinpei Okubo was... a laundry guy\nover at the Center.
+ R: шинпей окубо был... прачечным\nв центре.
+10 r193#4
+ E: Every two or three days, he'd stop by\nto pick up their dirty linens.
+ R: каждые два-три дня он заезжал,\nчтобы забрать их грязное бельё.
+11 r193#6
+ E: Every two or three days,\nhe'd pick up their dirty linens.
+ R: каждые два-три дня\nон забирал их грязное бельё.
+12 r194#4
+ E: According to the police report, it was thought he\ncarried the body out in a bundle of sheets.
+ R: согласно полицейскому отчету, предполагалось, что он\nвынес тело в тюке с простынями.
+13 r194#6
+ E: And, according to the police report,\nhe carried the body out in a bundle of sheets.
+ R: и, согласно полицейскому отчету,\nон вынес тело в тюке с простынями.
+14 r195#4
+ E: Right. And you defended him in court,\nand won...
+ R: верно. и ты защищал его в суде\nи выиграл...
+15 r195#6
+ E: ...Right. And you were the one responsible\nfor clearing Okubo's name. 
+ R: ...верно. и ты был тем, кто\nочистил имя окубо.
+16 r196#4
+ E: But then he...\nHe got free and...
+ R: но потом он...\nон вышел на свободу и...
+17 r196#6
+ E: But then, once he was free...
+ R: но потом, когда он вышел на \n свободу...
+18 r197
+ E: You can stop there.
+ R: можешь остановиться.
+19 r198
+ E4: But why would Shintani-sensei have called the ADDC?\nWho would he even talk to?
+ E6: But then... why would Shintani-sensei call the ADDC?\nWho would he even talk to?
+ R: но зачем шинтани-сенсею звонить в цпрл?\nс кем бы он там говорил?
+20 r199
+ E: I bet we'll find out if we give them a ring.
+ R: думаю, мы узнаем, если позвоним им.
+21 r200#4
+ E: But it's getting late.
+ R: но уже поздно.
+22 r200#6
+ E: Then again, it's getting late.
+ R: с другой стороны, уже поздно.
+23 r202#4
+ E: You should go home.\nWe both need some shut eye, yeah?
+ R: тебе следует идти домой.\nнам обоим нужно поспать, да?
+24 r202#6
+ E: You should go home, Hoshino-kun.\nWe both need some shuteye, yeah?
+ R: тебе следует идти домой, хошино-кун.\nнам обоим нужно поспать, да?
+25 r203
+ E: Yeah, we can start fresh tomorrow.\nWhere do we want to meet?
+ R: да, мы можем начать завтра с чистого листа.\nгде мы хотим встретиться?
+26 r204#4
+ E: Oh right...
+ R: ах да...
+27 r204#6
+ E: Oh, right.
+ R: ах, точно.
+28 r205#4
+ E: We wanna keep this a secret\nfrom Genda-sensei, after all.
+ R: мы же хотим сохранить это в секрете\nот генды-сенсея, в конце концов.
+29 r205#6
+ E: Gotta keep this a secret from\nGenda-sensei, after all.
+ R: надо сохранить это в секрете от\nгенды-сенсея, в конце концов.
+30 r206
+ E: There's an arcade called Charles up on\nPark Boulevard. That should work for now.
+ R: есть игровая площадка под названием "чарльз" на\nпарк-бульваре. это должно пока подойти.
+31 r207#4
+ E: Okay, I'll let Kaito-san know.
+ R: хорошо, я сообщу кайто-сан.
+32 r207#6
+ E: Okay, I'll be sure to let\nKaito-san know.
+ R: хорошо, я обязательно сообщу\nкайто-сан.
+33 r208
+ E: Yeah. Thanks.
+ R: да. спасибо.
+34 r209#4
+ E: Yeah, I'll see you.
+ R: да, увидимся.
+35 r209#6
+ E: Yeah, I'll see you at Charles.
+ R: да, увидимся в "чарльзе".
+36 r210
+ E: (I told Hoshino I'd meet him at Charles today.\nGuess it's time to head over.)
+ R: (я сказал хошино, что встречусь с ним сегодня в "чарльзе".\nпора отправляться.)
+37 r211#4
+ E: Sugiura.
+ R: сугиура.
+38 r211#6
+ E: Sugiura...
+ R: сугиура...
+39 r212
+ E: Kaito-san told me you'd be here.
+ R: кайто-сан сказал мне, что ты будешь \n здесь.
+40 r213
+ E: Don't forget about me next time, yeah?
+ R: не забывай обо мне в следующий \n раз, ладно?
+41 r214#4
+ E: I wish you'd fuckin' forget about me. Is there a reason\nyour little gang needs to keep meeting up here?
+ R: лучше бы ты, блин, забыл обо мне. есть причина,\nпо которой твоя банда встречается именно здесь?
+42 r214#6
+ E: I wish you'd fuckin' forget about <font_kind=yakuza_italic>me</font_kind>. Come on,\nwhy do you have to meet <font_kind=yakuza_italic>here</font_kind> of all places anyway?
+ R: лучше бы ты, блин, забыл обо мне.  ну,\nпочему вы встречаетесь именно здесь?
+43 r215#4
+ E: It's so nice of you to let us use your store, Higashi-san.\nEspecially when you're clearly so opposed to the idea.
+ R: так мило с твоей стороны, что ты позволяешь нам пользоваться твоим магазином, хигаши-сан.\nособенно когда ты явно против этой идеи.
+44 r215#6
+ E: It's so nice of you to let us use your place, Higashi-san.\nEspecially when you're clearly so opposed to the idea.
+ R: так мило с твоей стороны, что ты позволяешь нам пользоваться твоим заведением, хигаши-сан.\nособенно когда ты явно против этой идеи.
+45 r216#4
+ E: Don't talk down to yakuza, kid.
+ R: не разговаривай с якудза свысока, малыш.
+46 r216#6
+ E: ...Don't tease the yakuza, kid.
+ R: ...не дразни якудза, малыш.
+47 r217#4
+ E: It's okay, Higashi-san. I think we all know\nyou're nicer than you let on.
+ R: всё в порядке, хигаши-сан. я думаю, мы все знаем,\nчто ты добрее, чем кажешься.
+48 r217#6
+ E: It's all right, really! We can all tell\nyou're nicer than you let on.
+ R: всё в порядке, правда! мы все видим,\nчто ты добрее, чем кажешься.
+49 r218#4 [кальк]
+ E: What the hell!?
+ R: что за черт!?
+50 r218#6
+ E: What was that!?
+ R: что это было!?
+51 r219#4
+ E: Damn, and you're braver than you look,\nHoshino-kun.
+ R: черт, а ты смелее, чем кажешься,\nхошино-кун.
+52 r219#6
+ E: Wow. You're braver than\nyou look, Hoshino.
+ R: ого. ты смелее, чем\nкажешься, хошино.
+53 r220#4
+ E: You got the skills to back it up?
+ R: у тебя есть навыки, чтобы подтвердить \n это?
+54 r220#6
+ E: You have the skill\nto back that bravery up?
+ R: у тебя есть навыки,\nчтобы подтвердить эту смелость?
+55 r221#4
+ E: Just a third degree blackbelt.
+ R: всего лишь третий дан по карате.
+56 r221#6
+ E: Just a third degree\nblack belt in karate.
+ R: всего лишь третий дан\nпо карате.
+57 r222
+ E: Huh?
+ R: а?
+58 r223#4
+ E: Not that I've ever had to use it.
+ R: не то чтобы мне когда-либо приходилось \n им пользоваться.
+59 r223#6
+ E: Not that I've ever used it.
+ R: не то чтобы я когда-либо им \n пользовался.
+60 r225#4
+ E: Well, wanna call this meeting to order?
+ R: что ж, хотите начать собрание?
+61 r225#6
+ E: So the gang's all here.
+ R: итак, все в сборе.
+62 r226#4
+ E: Sure, I'll do the honors.
+ R: конечно, я возьму на себя эту \n честь.
+63 r226#6
+ E: Yeah. So we are.
+ R: да. так и есть.
+64 r227
+ E4: Masamichi Shintani of the Genda Law Office,\nhas been murdered.
+ E6: Masamichi Shintani, of the Genda Law Office,\nhas been murdered.
+ R: масамичи шинтани из юридической фирмы "генда"\nбыл убит.
+65 r228#4
+ E: Given that his eyes were gouged out,\nit's likely the Mole was responsible.
+ R: учитывая, что у него были выколоты глаза,\nскорее всего, это дело рук крота.
+66 r228#6
+ E: Given that his eyes were gouged out,\nit's likely the Mole was responsible somehow.
+ R: учитывая, что у него были выколоты глаза,\nскорее всего, как-то замешан крот.
+67 r229#4
+ E: And I'll need all of your help\nto track him down.
+ R: и мне понадобится ваша помощь,\nчтобы выследить его.
+68 r229#6
+ E: Everyone... I'll need your help\nto track him down.
+ R: всем... мне понадобится ваша помощь,\nчтобы выследить его.
+69 r230
+ E: The ADDC, huh?\nWeird time for that to come up again.
+ R: цпрл, да?\nстранное время, чтобы это всплыло снова.
+70 r231#4
+ E: Again? It's come up before?
+ R: снова? это уже всплывало раньше?
+71 r231#6
+ E: You're already familiar\nwith them, Yagami-san?
+ R: ты уже знаком\nс ними, ягами-сан?
+72 r232#4
+ E: We can talk about that later. What's important now is,\nShintani called them before he was killed.
+ R: мы можем поговорить об этом позже. сейчас важно то,\nчто шинтани звонил им перед смертью.
+73 r232#6
+ E: Yeah. But the key thing now is that Shintani\ncalled them just before his death.
+ R: да. но главное сейчас то, что шинтани\nзвонил им прямо перед смертью.
+74 r233
+ E: <color=ｍonologue>(I don't get it.\nWhat's the connection between Shintani and the ADDC?)</color>
+ R: <color=ｍonologue>(я не понимаю.\nкакая связь между шинтани и цпрл?)</color>
+75 r234#4
+ E: Hm. I think I remember them being\nin the news a lot last year.
+ R: хм. кажется, я помню, что о \n них много писали в прошлом году.
+76 r234#6
+ E: I heard a little about the ADDC.\nWeren't they in the news a lot last year?
+ R: я немного слышал о цпрл.\nразве о них не много писали в прошлом году?
+77 r235#4
+ E: Something about a new drug\nthat could win a Nobel Prize.
+ R: что-то о новом лекарстве,\nкоторое может получить нобелевскую премию.
+78 r235#6
+ E: Something like... a new drug\nthat could win a Nobel Prize?
+ R: что-то вроде... нового лекарства,\nкоторое может получить нобелевскую премию?
+79 r236#4
+ E: Yeah, here it is.
+ R: да, вот оно.
+80 r236#6
+ E: Yes. Here it is.
+ R: да. вот оно.
+81 r237#4
+ E: The ADDC's research into AD-9 has now been published\nin one of the world's leading scientific magazines...
+ R: исследование цпрл препарата ad-9 теперь опубликовано\nв одном из ведущих мировых научных журналов...
+82 r237#6
+ E: Yes, the ADDC would like to welcome reporters from Japan\nand abroad to discuss our research into AD-9...
+ R: да, цпрл хотел бы приветствовать репортеров из японии\nи из-за рубежа, чтобы обсудить наши исследования ad-9...
+83 r238#4
+ E: Leading to the gathering of reporters from both\nJapan and abroad that we have here today.
+ R: что привело к собранию здесь сегодня репортеров как из\nяпонии, так и из-за рубежа.
+84 r238#6
+ E: You may already have read of it in some of the papers\npublished in scientific journals across the world...
+ R: возможно, вы уже читали об этом в некоторых статьях,\nопубликованных в научных журналах по всему миру...
+85 r239#4
+ E: It's a brand new dementia drug.\nThey call it AD-9.
+ R: это совершенно новый препарат от деменции.\nони называют его ad-9.
+86 r239#6
+ E: It's a brand new dementia drug\ncalled AD-9.
+ R: это совершенно новый препарат от деменции\nпод названием ad-9.
+87 r240#4
+ E: This was right after Director Kido\nfrom the ADDC published his paper on it.
+ R: это было сразу после того, как директор кидо\nиз addc опубликовал свою статью об этом.
+88 r240#6
+ E: This was after the ADDC's Director Kido\npublished his paper on it.
+ R: это было после того, как директор кидо из addc\nопубликовал свою статью об этом.
+89 r241#4
+ E: They're still undergoing clinical trials on larger animals, but apparently\nevery single mouse they've given it to has made a full recovery.
+ R: они всё ещё проводят клинические испытания на более крупных животных, но, видимо,\nкаждая мышь, которой они её давали, полностью выздоровела.
+90 r241#6
+ E: They're still undergoing clinical trials on larger animals,\nbut apparently it's been reliably curing affected mice.
+ R: они всё ещё проводят клинические испытания на более крупных животных,\nно, видимо, это надежно излечивает пораженных мышей.
+91 r256#4
+ E: The man giving the presentation\nhere is Dr. Ryusuke Kido.
+ R: человек, проводящий презентацию\nздесь, это доктор рюсуке кидо.
+92 r256#6
+ E: There... The man smiling for the cameras\nis Dr. Kido.
+ R: вот... человек, улыбающийся в камеры,\nэто доктор кидо.
+93 r257
+ E4: A world leader in neurophysiology\nand the primary researcher on AD-9.
+ E6: A world leader in neurophysiology,\nand the primary researcher into AD-9.
+ R: ведущий мировой специалист в нейрофизиологии\nи главный исследователь ad-9.
+94 r258#4
+ E: He's the one who showed me around the Center\nwhen I was looking into Okubo's case.
+ R: он тот, кто показал мне центр,\nкогда я расследовал дело окубо.
+95 r258#6
+ E: Three years ago, during the Okubo case,\nhe showed me around the building.
+ R: три года назад, во время дела окубо,\nон показал мне здание.
+96 r259
+ E: Guess he's been the director for a while now.
+ R: полагаю, он уже некоторое время директор.
+97 r260#4
+ E: From what I can tell, the Ministry of Health is increasing\nthe ADDC's budget to hasten the development of AD-9. 
+ R: насколько я понимаю, министерство здравоохранения увеличивает\nбюджет addc, чтобы ускорить разработку ad-9.
+98 r260#6
+ E: To get AD-9 ready for the public faster, the\nMinistry of Health is increasing the ADDC's budget.
+ R: чтобы быстрее подготовить ad-9 для публики,\nминистерство здравоохранения увеличивает бюджет addc.
+99 r261#4
+ E: They're even adding another building to the Center.\nIt's a huge project.
+ R: они даже добавляют еще одно здание к центру.\nэто огромный проект.
+100 r261#6
+ E: They're definitely committed to expanding it.\nThe ADDC is even getting another building.
+ R: они определенно настроены на его расширение.\naddc даже получает еще одно здание.

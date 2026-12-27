@@ -1,0 +1,169 @@
+## speech_list_judge_main_c07
+1 r58#4 [калька; калька]
+ -1 That's what Hashiki thought, at least. He was sure\nthat there was more to AD-9 than met the eye. | по крайней мере, так думал хашики. он был уверен,\nчто с ad-9 все не так просто.
+ E: So, he did some digging...\nand not long after, he was murdered.
+ O: итак, он начал копать...\nи вскоре после этого был убит.
+ N: и вот он начал копать...\nи вскоре после этого был убит.
+ W: «so,» → не «итак,»
+ +1 Are you saying Director Kido bumped him off?\nThat's a pretty serious accusation. | вы хотите сказать, что директор кидо убрал его?\nэто довольно серьезное обвинение.
+2 r58#6 [калька; калька]
+ -1 Hashiki was sure there was\nmore to AD-9 than met the eye. | хашики был уверен, что с\nad-9 все не так просто.
+ E: So, he did some digging for answers...\nand turned up dead in Kamurocho.
+ O: итак, он начал копать в поисках ответов...\nи оказался мертвым в камурочо.
+ N: и вот он начал копать в поисках ответов...\nи его нашли мёртвым в камурочо.
+ W: то же; «оказался мертвым» — калька
+ +1 So, what you're saying is Kido\nbumped the guy off? | то есть, вы хотите сказать, что кидо\nубрал его?
+3 r60#4 [калька; калька]
+ -1 Are you saying Director Kido bumped him off?\nThat's a pretty serious accusation. | вы хотите сказать, что директор кидо убрал его?\nэто довольно серьезное обвинение.
+ E: If that were the case,\nI'd still be able to shutter the Center.
+ O: если бы это было так,\nя бы все еще мог закрыть центр.
+ N: если бы это было так,\nцентр ещё можно было бы закрыть.
+ W: «I'd still be able to shutter the Center» → не «я бы все еще мог закрыть центр»
+ +1 The redevelopment project would begin anew,\nand all of my investments would finally turn a profit. | проект реконструкции начался бы заново,\nи все мои инвестиции наконец-то принесли бы прибыль.
+4 r60#6 [калька; калька]
+ -1 So, what you're saying is Kido\nbumped the guy off? | то есть, вы хотите сказать, что кидо\nубрал его?
+ E: If that were the case,\nI'd still be able to shutter the Center.
+ O: если бы это было так,\nя бы все еще мог закрыть центр.
+ N: если бы это было так,\nцентр ещё можно было бы закрыть.
+ W: «I'd still be able to shutter the Center» → не «я бы все еще мог закрыть центр»
+ +1 The redevelopment project would begin anew,\nand all of my investment would finally see some profit. | проект реконструкции начался бы заново,\nи все мои инвестиции наконец-то принесли бы прибыль.
+5 r64#4 [калька; калька]
+ -1 That's a lot of money! | это большие деньги!
+ E: I can't leave that large\nan investment on the table.
+ O: я не могу оставить такие большие\nинвестиции без внимания.
+ N: я не могу просто так поставить крест\nна таких вложениях.
+ W: «leave on the table» → не «оставить без внимания»
+ +1 No wonder you're so hung up. | неудивительно, что вы так зациклены.
+6 r64#6 [калька; калька]
+ -1 Huh!? A hundred billion!? | что!? сто миллиардов!?
+ E: I can't leave that large an investment\non the table.
+ O: я не могу оставить такие большие инвестиции\nбез внимания.
+ N: я не могу просто так поставить\nкрест на таких вложениях.
+ W: то же, вариант #6
+ +1 No wonder you've\ngot an axe to grind. | неудивительно, что у вас\nсвои счёты.
+7 r65#6 [калька; калька]
+ -1 I can't leave that large an investment\non the table. | я не могу просто так поставить\nкрест на таких вложениях.
+ E: No wonder you've\ngot an axe to grind.
+ O: неудивительно, что у вас\nесть зуб на это дело.
+ N: неудивительно, что у вас\nсвои счёты.
+ W: «an axe to grind» → не «зуб на это дело»
+ +1 <color=ｍonologue>(Whoever killed Hashiki probably did it to spite Kajihira.\nMost likely someone working to protect AD-9.)</color> | <color=ｍonologue>(кто бы ни убил хашики, вероятно, сделал это назло каджихире.\nскорее всего, кто-то, кто защищает ad-9.)</color>
+8 r67#4 [единообразие; единообразие]
+ -1 <color=ｍonologue>(Whoever killed Hashiki probably did it to spite Kajihira.\nMost likely someone working to protect AD-9.)</color> | <color=ｍonologue>(кто бы ни убил хашики, вероятно, сделал это назло каджихире.\nскорее всего, кто-то, кто защищает ad-9.)</color>
+ E: The ADDC is hiding something, I'm sure of it.
+ O: addc что-то скрывает, я уверен в \n этом.
+ N: addc что-то скрывает, я в этом\nуверен.
+ W: название центра — «addc», как в словаре
+ +1 And that lawyer Shintani was close to figuring out what.\nAt least, until he got his eyes gouged out. | и этот адвокат синтани был близок к тому, чтобы выяснить что.\nпо крайней мере, пока ему не выкололи глаза.
+9 r67#6 [единообразие; единообразие]
+ -1 <color=ｍonologue>(Whoever killed Hashiki probably did it to spite Kajihira.\nMost likely someone working to protect AD-9.)</color> | <color=ｍonologue>(кто бы ни убил хашики, вероятно, сделал это назло каджихире.\nскорее всего, кто-то, кто защищает ad-9.)</color>
+ E: The ADDC is hiding something,\nI'm sure of it.
+ O: addc что-то скрывает,\nя уверен в этом.
+ N: addc что-то скрывает,\nя в этом уверен.
+ W: то же
+ +1 And that lawyer Shintani was close to figuring out what.\nUntil he got his eyes gouged out. | и этот адвокат синтани был близок к тому, чтобы выяснить что.\nпока ему не выкололи глаза.
+10 r69#4 [единообразие; единообразие]
+ -1 And that lawyer Shintani was close to figuring out what.\nAt least, until he got his eyes gouged out. | и этот адвокат синтани был близок к тому, чтобы выяснить что.\nпо крайней мере, пока ему не выкололи глаза.
+ E: Things are not all they seem\nto be at the ADDC.
+ O: в addc все не так, как \n кажется.
+ N: в addc все не так, как\nкажется.
+ W: то же
+ +1 And if that's the case, you must want\nto know the truth, too... Yagami-san. | и если это так, вы ведь тоже\nхотите знать правду... ягами-сан.
+11 r69#6 [единообразие; единообразие]
+ -1 And that lawyer Shintani was close to figuring out what.\nUntil he got his eyes gouged out. | и этот адвокат синтани был близок к тому, чтобы выяснить что.\nпока ему не выкололи глаза.
+ E: Things are not all they seem to be\nat the ADDC.
+ O: в addc все не так, как \n кажется.
+ N: в addc все не так, как\nкажется.
+ W: то же
+ +1 And if that's the case,\nyou must want to know the truth, too... Yagami-san. | и если это так,\nвы ведь тоже хотите знать правду... ягами-сан.
+12 r70#4 [калька; калька]
+ -1 Things are not all they seem\nto be at the ADDC. | в addc все не так, как\nкажется.
+ E: And if that's the case, you must want\nto know the truth, too... Yagami-san.
+ O: и если это так, вы тоже должны хотеть\nзнать правду... ягами-сан.
+ N: и если это так, вы ведь тоже\nхотите знать правду... ягами-сан.
+ W: «you must want to know» → не «вы тоже должны хотеть знать»
+ +1 That's why I came to you. | вот почему я пришел к вам.
+13 r70#6 [калька; калька]
+ -1 Things are not all they seem to be\nat the ADDC. | в addc все не так, как\nкажется.
+ E: And if that's the case,\nyou must want to know the truth, too... Yagami-san.
+ O: и если это так,\nвы тоже должны хотеть знать правду... ягами-сан.
+ N: и если это так,\nвы ведь тоже хотите знать правду... ягами-сан.
+ W: то же, вариант #6
+ +1 That's why I came to you specifically. | вот почему я пришел именно к\nвам.
+14 r73#4 [калька; калька]
+ -1 That's why I came to you. | вот почему я пришел к вам.
+ E: There's nobody else\nI could ask to do this.
+ O: больше не к кому\nмне было обратиться с этой просьбой.
+ N: мне больше не к кому\nс этим обратиться.
+ W: «there's nobody else I could ask» → не «больше не к кому мне было обратиться с этой просьбой»
+ +1 Hattori-san. | хаттори-сан.
+15 r79#4 [калька; калька]
+ -1 Chairman Kajihira pretty much\nkidnapped me, too. | председатель каджихира меня, считай,\nтоже похитил.
+ E: Going after your girl wasn't my idea.\nI was just looking out for myself.
+ O: преследование вашей девушки было не моей идеей.\nя просто заботился о себе.
+ N: охотиться на вашу девушку придумал не я.\nя просто спасал свою шкуру.
+ W: «going after your girl wasn't my idea. I was just looking out for myself» → не «преследование... я просто заботился о себе»
+ +1 Still feels like you owe us an apology. | и всё же, по-моему, вы должны\nперед нами извиниться.
+16 r80#4 [калька; калька]
+ -1 Going after your girl wasn't my idea.\nI was just looking out for myself. | охотиться на вашу девушку придумал не я.\nя просто спасал свою шкуру.
+ E: Still feels like you owe us an apology.
+ O: все равно кажется, что вы должны \n нам извинения.
+ N: и всё же, по-моему, вы должны\nперед нами извиниться.
+ W: «feels like you owe us an apology» → не «кажется, что вы должны нам извинения»
+ +1 That guy's the fucking worst. | этот парень — худший из худших.
+17 r80#6 [калька; калька]
+ -1 It's not like I enjoyed being\ninterrogated for dirt on you. | не то чтобы мне нравилось, что меня\nдопрашивали, чтобы найти на вас компромат.
+ E: Still feels like you owe us\nan apology.
+ O: все равно кажется, что вы должны нам\nизвинения.
+ N: и всё же, по-моему, вы должны\nперед нами извиниться.
+ W: то же, вариант #6
+ +1 That guy's the fucking worst. | этот парень — худший из худших.
+18 r83#6 [калька; калька]
+ -1 That guy's the fucking worst. | этот парень — худший из худших.
+ E: Hey, shouldn't we roll outta here?\nLook. Nap time's almost over.
+ O: эй, не пора ли нам сматываться?\nсмотри. время сна почти закончилось.
+ N: эй, не пора ли нам сматываться?\nсмотри. тихий час почти закончился.
+ W: «nap time's almost over» → не «время сна почти закончилось»
+ +1 Good point.\nLet's go. | хорошая мысль.\nпойдем.
+19 r85#4 [смысл; смысл]
+ -1 Good point. Let's go. | хорошая мысль. пойдем.
+ E: Yeah, the name's Hashiki.\nUsed to be vice director of the ADDC.
+ O: да, меня зовут хашики.\nбыл заместителем директора addc.
+ N: да, его фамилия хашики.\nбывший заместитель директора addc.
+ W: ягами называет чужое имя — «меня зовут» ошибочно
+ +1 Mmhm. Murdered in Kamurocho six months ago. | ммм. убит в камурочо шесть месяцев\nназад.
+20 r87#4 [калька; калька]
+ -1 Mmhm. Murdered in Kamurocho six months ago. | ммм. убит в камурочо шесть месяцев\nназад.
+ E: Sorry to spring this on you, Hoshino.\nThink you could get all that for me by tomorrow?
+ O: извини, что так внезапно, хошино.\nдумаешь, сможешь всё это найти к завтрашнему дню?
+ N: извини, что так внезапно, хошино.\nсможешь всё это разузнать к завтрашнему дню?
+ W: «think you could» → не «думаешь, сможешь»
+ +1 Okay, thanks. | хорошо, спасибо.
+21 r90#4 [калька; калька]
+ -1 Well, looks like that's it for today.\nSee ya at Genda's tomorrow? | ну, похоже, на сегодня всё.\nувидимся завтра у генды?
+ E: Sounds good.
+ O: звучит неплохо.
+ N: договорились.
+ W: «sounds good» → не «звучит неплохо»
+ +1 Night, boys. | спокойной ночи, ребята.
+22 r95#4 [калька; калька]
+ -1 I was just thinking,\nteaming up with you was the right call. | я просто подумал,\nчто объединиться с тобой было правильным решением.
+ E: Should make some progress on my investigation\nnow that Kajihira himself is out in the open.
+ O: теперь, когда каджихира сам вышел на свет,\nя должен продвинуться в своем расследовании.
+ N: теперь, когда сам каджихира раскрыл карты,\nмоё расследование должно сдвинуться с места.
+ W: «out in the open» → не «вышел на свет»; «я должен продвинуться» — калька
+ +1 I wouldn't have saved Mafuyu without you,\neither. Thanks again. | без тебя я бы не спас мафую.\nещё раз спасибо.
+23 r95#6 [калька; калька]
+ -1 I think... teaming up with you\nwas the right call. | я думаю... объединиться с тобой\nбыло правильным решением.
+ E: Now that Kajihira himself is out in the open,\ndigging up the rest of this shouldn't be too hard.
+ O: теперь, когда сам каджихира появился,\nраскопать остальное не составит труда.
+ N: теперь, когда сам каджихира раскрыл карты,\nраскопать остальное не составит труда.
+ W: то же, вариант #6
+ +1 I wouldn't have saved Mafuyu without you,\neither. Thanks again. | я бы не спас мафую без тебя.\nещё раз спасибо.
+24 r98#4 [калька; калька]
+ -1 No prob. Lemme know\nif anything else comes up. | не за что. дай знать,\nесли что-нибудь ещё появится.
+ E: (A full night's sleep sounds pretty good\nright about now.)
+ O: (полный ночной сон сейчас бы очень \n пригодился.)
+ N: (хорошенько выспаться сейчас\nбыло бы очень кстати.)
+ W: «a full night's sleep sounds pretty good» → не «полный ночной сон сейчас бы пригодился»
+ +1 (I've gotta get over to Genda's office.\nI hope Hoshino-kun found some info...) | (мне нужно попасть в офис генды.\nнадеюсь, хошино-кун нашел какую-нибудь информацию...)

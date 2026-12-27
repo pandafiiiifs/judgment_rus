@@ -1,0 +1,309 @@
+## speech_list_judge_main_c09
+1 r372#4
+ E: We just go to Okubo\nand ask if he did it.
+ R: мы просто пойдем к окубо\nи спросим, сделал ли он это.
+2 r372#6
+ E: We go to him and ask\nif he's really innocent.
+ R: мы пойдем к нему и спросим,\nдействительно ли он невиновен.
+3 r373#4
+ E: You wanna talk to him face-to-face?\nMeeting with a death row inmate isn't that easy.
+ R: хочешь поговорить с ним лично?\nвстретиться с приговорённым к смерти не так-то просто.
+4 r373#6
+ E: You wanna talk to Okubo face-to-face?\nBut he's on death row, so...
+ R: хочешь поговорить с окубо лично?\nно он в камере смертников, так что...
+5 r374#4
+ E: A lawyer like you should have\nno problem setting that up. Right?
+ R: адвокат, вроде тебя, должен\nлегко с этим справиться. верно?
+6 r374#6
+ E: A lawyer like you could still\nset that meeting up. Right?
+ R: адвокат, вроде тебя, всё ещё может\nустроить эту встречу. верно?
+7 r375
+ E: <color=ｍonologue>(Shinpei Okubo is still in jail.\nI could meet him, but...)</color>
+ R: <color=ｍonologue>(синпей окубо всё ещё в тюрьме.\nя мог бы встретиться с ним, но...)</color>
+8 r376
+ E: ...He can't stand me, though.
+ R: ...хотя он меня терпеть не может.
+9 r377#4
+ E: From day one, Okubo insisted he was innocent.\nThat he didn't kill Emi.
+ R: с первого дня окубо настаивал на своей невиновности.\nчто он не убивал эми.
+10 r377#6
+ E: Okubo's insisted from day one that he\ndidn't kill Emi Terasawa.
+ R: с первого дня окубо настаивал, что он\nне убивал эми тэрасаву.
+11 r378#4
+ E: But I... I abandoned him.\nTold him he'd be better off just giving up.
+ R: но я... я бросил его.\nсказал ему, что ему лучше просто сдаться.
+12 r378#6
+ E: But I... I abandoned him.\nTold him he should give up.
+ R: но я... я бросил его.\nсказал ему сдаться.
+13 r379#4
+ E: Fine, but that's a pretty weak excuse\nfor not going to talk to him now.
+ R: ладно, но это довольно слабая отговорка,\nчтобы не идти с ним разговаривать сейчас.
+14 r379#6
+ E: All the same... that's no reason\nnot to talk to him now.
+ R: тем не менее... это не причина\nне говорить с ним сейчас.
+15 r380#4
+ E: If you really wanna pursue this case,\nyou don't have a choice, Yagami-san.
+ R: если ты действительно хочешь расследовать это дело,\nу тебя нет выбора, ягами-сан.
+16 r380#6
+ E: Yagami-san... If you want to solve this,\nyou don't have a choice.
+ R: ягами-сан... если ты хочешь раскрыть это дело,\nу тебя нет выбора.
+17 r381
+ E: ...Well?
+ R: ...ну?
+18 r382#4
+ E: Hoshino-kun...
+ R: хосино-кун...
+19 r382#6
+ E: Hoshino-kun.
+ R: хосино-кун.
+20 r383
+ E4: Yes?
+ E6: Yeah?
+ R: да?
+21 r384#4
+ E: Let's go talk to Okubo.\nThink you can arrange that for me?
+ R: пойдём поговорим с окубо.\nдумаешь, сможешь это для меня устроить?
+22 r384#6
+ E: I wanna talk to Shinpei Okubo.\nSo... can you arrange that?
+ R: я хочу поговорить с синпеем окубо.\nтак... можешь это устроить?
+23 r385
+ E: I can try.\nLet me get in touch with the prison.
+ R: я могу попробовать.\nдайте мне связаться с тюрьмой.
+24 r386#4
+ E: Thanks.\nI'll be at Genda's if you wanna find me.
+ R: спасибо.\nя буду у генды, если захочешь меня найти.
+25 r386#6
+ E: In the meantime, I'm gonna review\nthe Okubo case files again.
+ R: тем временем я ещё раз просмотрю\nматериалы дела окубо.
+26 r387#4
+ E: Looking over the old case files.
+ R: просматриваю старые материалы дела.
+27 r387#6
+ E: I'll be over at Genda-sensei's.
+ R: я буду у генды-сенсея.
+28 r388#4
+ E: All right.
+ R: хорошо.
+29 r388#6
+ E: Got it.
+ R: понял.
+30 r389#4
+ E: Guess I was pretty harsh earlier.\nSorry about that.
+ R: наверное, я был слишком резок раньше.\nизвини за это.
+31 r389#6
+ E: Guess I was kinda\nharsh earlier... Sorry.
+ R: наверное, я был немного\nрезок раньше... извини.
+32 r390#4
+ E: Goin' to see Okubo, huh?\nWon't be easy for you... but you can do it, man.
+ R: идёшь к окубо, да?\nэто будет нелегко для тебя... но ты справишься.
+33 r390#6
+ E: Goin' to see Okubo, huh...?\nSounds like it ain't gonna be easy on you.
+ R: идёшь к окубо, да...?\nпохоже, тебе будет нелегко.
+34 r391#4
+ E: I'll let you know once I've made the arrangements\nto get you in to see him.
+ R: я дам тебе знать, как только договоримся о\nтвоей встрече с ним.
+35 r391#6
+ E: Once I've made arrangements to see Okubo,\nI'll get in contact with you.
+ R: как только договорюсь о встрече с окубо,\nя свяжусь с тобой.
+36 r392#4
+ E: Oh, Yagami.\nYou need something?
+ R: о, ягами.\nтебе что-то нужно?
+37 r392#6
+ E: Oh... Need something, Yagami?
+ R: о... что-то нужно, ягами?
+38 r393
+ E: Mind if I look over a case file?\nThe ADDC one, from three years ago.
+ R: не возражаешь, если я посмотрю материалы дела?\nдело addc, трёхлетней давности.
+39 r394#4
+ E: I'm seeing Okubo soon.
+ R: я скоро увижусь с окубо.
+40 r394#6
+ E: I'm going to see Shinpei Okubo soon.
+ R: я скоро увижусь с синпеем окубо.
+41 r395#4
+ E: Huh? What do you mean,\nyou're seeing Okubo?
+ R: а? что ты имеешь в виду,\nты увидишься с окубо?
+42 r395#6
+ E: Huh? What's all this about now?
+ R: а? что это всё значит?
+43 r396#4
+ E: Hold on, I'll go pull the documents up.
+ R: подожди, я сейчас подниму документы.
+44 r396#6
+ E: Understood. I'll go pull\nthe documents up.
+ R: поняла. я сейчас подниму\nдокументы.
+45 r397
+ E: Thanks, Saori-san.
+ R: спасибо, саори-сан.
+46 r398#4
+ E: How's it going, Yagami-san?
+ R: как дела, ягами-сан?
+47 r398#6
+ E: Will these do, Yagami-san?
+ R: эти подойдут, ягами-сан?
+48 r399#4
+ E: Oh, not bad.
+ R: о, неплохо.
+49 r399#6
+ E: Mm? Oh, thanks.
+ R: мм? о, спасибо.
+50 r400
+ E: ...What do you have there?
+ R: ...что у тебя там?
+51 r401#4
+ E: The files for Emi Terasawa's case.\nI thought they might be useful, too.
+ R: материалы дела эми тэрасавы.\nя подумал, что они тоже могут быть полезны.
+52 r401#6
+ E: The files for Emi Terasawa's case.\nI thought they could be useful, too.
+ R: материалы дела эми тэрасавы.\nя подумал, что они тоже могут пригодиться.
+53 r402#4
+ E: Well, er...
+ R: ну, э...
+54 r402#6
+ E: I don't know if...
+ R: я не знаю, стоит ли...
+55 r403#4 [кальк]
+ E: Yagami-san. I think you should look them over\nif you're going to talk to Okubo.
+ R: ягами-сан. я думаю, тебе стоит их просмотреть,\nесли ты собираешься поговорить с окубо.
+56 r403#6
+ E: I think you should look them over\nif you're going to see Okubo.
+ R: я думаю, тебе стоит их просмотреть,\nесли ты собираешься увидеться с окубо.
+57 r404
+ E: If you really don't need them, just leave them here.\nI'll put everything back later. 
+ R: если они тебе действительно не нужны, просто оставь их здесь.\nя потом всё уберу.
+58 r406#4
+ E: Emi Terasawa. 26 years old at time of death.
+ R: эми тэрасава. 26 лет на момент \n смерти.
+59 r406#6
+ E: Emi Terasawa.\n26 years old at the time of her death.
+ R: эми тэрасава.\n26 лет на момент смерти.
+60 r407
+ E4: December 2nd, 2015. About 11 PM. Her body is found on\nthe second floor of a burnt-out apartment building.
+ E6: December 2nd, 2015. About 11 PM. Her body is found\non the second floor of a burnt-out apartment building.
+ R: 2 декабря 2015 года. около 23:00. её тело найдено\nна втором этаже сгоревшего многоквартирного дома.
+61 r408
+ E: Fifteen stab wounds to the chest, presumably inflicted\nwhile she was still alive. Cause of death: Blood loss.
+ R: пятнадцать ножевых ранений в грудь, предположительно нанесённых\nпри жизни. причина смерти: потеря крови.
+62 r409#4
+ E: No ash in her lungs, so she didn't inhale any smoke.\nEmi died before the fire started.
+ R: в лёгких нет пепла, значит, она не вдыхала дым.\nэми умерла до начала пожара.
+63 r409#6
+ E: No ash in her lungs, so she didn't inhale any smoke.\nSo... Emi died before the fire started.
+ R: в лёгких нет пепла, значит, она не вдыхала дым.\nзначит... эми умерла до начала пожара.
+64 r410
+ E: Shinpei Okubo, the victim's boyfriend and roommate,\nwas found at the scene and arrested.
+ R: синпей окубо, парень и сосед жертвы,\nбыл найден на месте преступления и арестован.
+65 r411#4
+ E: Murder weapon is thought to be a kitchen knife.\nIt was covered in Okubo's prints.
+ R: орудием убийства считается кухонный нож.\nон был покрыт отпечатками окубо.
+66 r411#6
+ E: Murder weapon is thought to be a kitchen knife.\nThing was covered in Okubo's prints.
+ R: орудием убийства считается кухонный нож.\nон был весь в отпечатках окубо.
+67 r412#4
+ E: Okubo was wasted out of his mind\nwhen firefighters arrived at the apartment.
+ R: окубо был пьян в стельку,\nкогда пожарные прибыли в квартиру.
+68 r412#6
+ E: And... when firefighters arrived at the apartment,\nOkubo was drunk out of his mind.
+ R: и... когда пожарные прибыли в квартиру,\nокубо был пьян в стельку.
+69 r413#4
+ E: Okubo-san is not a violent person.
+ R: окубо-сан не жестокий человек.
+70 r413#6
+ E: Okubo-san isn't some\nkind of violent criminal.
+ R: окубо-сан не какой-то там\nжестокий преступник.
+71 r414#4
+ E: And he hasn't even had a drink in over six years.\nNot a single drop since the incident!
+ R: и он не пил уже больше шести лет.\nни капли с момента инцидента!
+72 r414#6
+ E: He hasn't touched a drop of alcohol\nsince his outburst six years ago.
+ R: он не притрагивался к алкоголю\nс момента своего срыва шесть лет назад.
+73 r415#4
+ E: But Okubo claims he doesn't remember ever\ndrinking. That he woke up surrounded by flames.
+ R: но окубо утверждает, что не помнит, как\nпил. что он проснулся в окружении пламени.
+74 r415#6
+ E: But according to Okubo, he doesn't remember ever\ndrinking. He woke up surrounded by flames.
+ R: но, по словам окубо, он не помнит, как\nпил. он проснулся в окружении пламени.
+75 r416#4
+ E: He's pleaded innocence from day one.
+ R: он с самого начала заявлял о \n своей невиновности.
+76 r416#6
+ E: Ever since the beginning,\nhe's pleaded innocent.
+ R: с самого начала\nон заявлял о своей невиновности.
+77 r417
+ E: Yagami.
+ R: ягами.
+78 r418
+ E: Do you really have to do this?\nGo see Okubo, I mean.
+ R: ты действительно должен это делать?\nимею в виду, идти к окубо.
+79 r419#4
+ E: Yeah, looks like I do.
+ R: да, похоже, что должен.
+80 r419#6
+ E: ...Yep. Looks like it.
+ R: ...да. похоже на то.
+81 r420
+ E: But why?
+ R: но зачем?
+82 r421#4
+ E: I need to know if he was really innocent.\nIf he killed Waku-san three years ago.
+ R: мне нужно знать, действительно ли он был невиновен.\nубил ли он ваку-сана три года назад.
+83 r421#6
+ E: I need to know if he was really innocent.\nIf he killed Waku-san three years ago.
+ R: мне нужно знать, был ли он действительно невиновен.\nесли он убил ваку-сана три года назад.
+84 r422#4
+ E: I'm going to find the truth, Genda-sensei.
+ R: я собираюсь найти правду, генда-сенсей.
+85 r422#6
+ E: I'm going there so I can\nfind the truth.
+ R: я иду туда, чтобы\nнайти правду.
+86 r423#4
+ E: What, in just one little prison chat?
+ R: что, всего за одну короткую тюремную \n беседу?
+87 r423#6
+ E: What, in just one little\nvisitor's chat?
+ R: что, всего за одну короткую беседу\nс посетителем?
+88 r424
+ E: Well...
+ R: ну...
+89 r425#4 [кальк]
+ E: Either way, I never felt like I closed\nthe book on this. I should have done this years ago.
+ R: в любом случае, я никогда не чувствовал, что закрыл\nэту главу. мне следовало сделать это много лет назад.
+90 r425#6 [кальк]
+ E: Either way, it's always felt like\nI needed to see him again.
+ R: в любом случае, у меня всегда было ощущение,\nчто мне нужно снова увидеть его.
+91 r427#4 [кальк]
+ E: I mean... Yeah, I defended him in court.
+ R: я имею в виду... да, я \n защищал его в суде.
+92 r427#6
+ E: Shinpei Okubo... Yeah, I defended\nhim in court.
+ R: шинпей окубо... да, я защищал\nего в суде.
+93 r428#4
+ E: But we didn't have anything\ndefinitive to prove his innocence.
+ R: но у нас не было ничего\nопределенного, чтобы доказать его невиновность.
+94 r428#6
+ E: But we didn't have anything definitive\nto prove his innocence.
+ R: но у нас не было ничего определенного,\nчтобы доказать его невиновность.
+95 r429#4
+ E: The only thing the ruling said was that\nthey couldn't conclusively prove his guilt.
+ R: единственное, что говорилось в постановлении, это то,\nчто они не смогли окончательно доказать его вину.
+96 r429#6
+ E: We got a ruling, but all it proved was that\nthey couldn't conclusively prove Okubo's guilt.
+ R: мы получили постановление, но все, что оно доказало, это то,\nчто они не смогли окончательно доказать вину окубо.
+97 r430#4
+ E: Meaning for the public at large,\nhe as good as did it.
+ R: то есть для широкой публики\nон как бы сделал это.
+98 r430#6
+ E: Meaning for the public at large...\nhe's not innocent. May as well be guilty.
+ R: то есть для широкой публики...\nон не невиновен. с таким же успехом может быть виновен.
+99 r431#4
+ E: Okubo got laid off from his job, and had his\npersonal details smeared all over the internet.
+ R: окубо уволили с работы, а его\nличные данные размазали по всему интернету.
+100 r431#6
+ E: Okubo got laid off from his job. Naturally,\nhis personal details got put all over the internet.
+ R: окубо уволили с работы. естественно,\nего личные данные попали в интернет.
+101 r432
+ E: Yeah...
+ R: да...
+102 r433
+ E: The guy barely even went outside.\nCouldn't sleep at night without his pills.
+ R: парень почти не выходил на улицу.\nне мог спать по ночам без таблеток.

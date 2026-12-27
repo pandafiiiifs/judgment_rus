@@ -1,0 +1,266 @@
+## speech_list_judge_main_c07
+1 r1204#6
+ E: There was clear evidence of physical assault,\nand he died in the hospital three weeks later.
+ R: были явные признаки физического нападения,\nи он умер в больнице три недели спустя.
+2 r1205
+ E: The culprit is still at large.\nDid you know of this case?
+ R: преступник всё ещё на свободе.\nвы знали об этом деле?
+3 r1206#4
+ E: ...It's the first I've heard of it.
+ R: ...впервые слышу об этом.
+4 r1206#6
+ E: Actually, it's the first I've heard of it.
+ R: вообще-то, впервые слышу об этом.
+5 r1207#4
+ E: Understandable.\nIt didn't make many headlines.
+ R: понятно.\nэто не попало в заголовки газет.
+6 r1207#6
+ E: Understandable, considering it didn't\nreally make headlines.
+ R: понятно, учитывая, что это не особо\nпопало в заголовки газет.
+7 r1208
+ E: Incidentally, this Hashiki guy\nhad a pretty big secret.
+ R: кстати, у этого хашики\nбыл довольно большой секрет.
+8 r1209
+ E: Uh-huh.
+ R: ага.
+9 r1210#4
+ E: Turns out he was working for the Kajihira Group,\na massive construction company based out of Kansai.
+ R: оказывается, он работал на группу каджихира,\nкрупную строительную компанию из кансай.
+10 r1210#6
+ E: He was working for the Kajihira Group,\na massive construction company based out of Kansai.
+ R: он работал на группу каджихира,\nкрупную строительную компанию из кансай.
+11 r1211#4
+ E: Kajihira was planning to redevelop\nthe land the ADDC sits on.
+ R: каджихира планировала реконструировать\nземлю, на которой находится addc.
+12 r1211#6
+ E: And Kajihira? He was planning to redevelop\nthe land the ADDC sits on.
+ R: а каджихира? он планировал реконструировать\nземлю, на которой находится addc.
+13 r1212#4
+ E: He'd already settled it with the Minister of Health.\nHad the Kyorei Clan muscle in on the turf, too.
+ R: он уже договорился с министром здравоохранения.\nклан кёрей тоже вмешался в дело.
+14 r1212#6
+ E: He had the Kyorei muscle in on their turf,\nand even made arrangements with the Minister of Health.
+ R: он подмял под себя клан кёрей,\nи даже договорился с министром здравоохранения.
+15 r1213
+ E: But the plan fell apart when AD-9 was announced.\nKajihira ended up taking a pretty big hit.
+ R: но план провалился, когда был объявлен ad-9.\nкаджихира понёс довольно большие потери.
+16 r1214
+ E: To the tune of a hundred billion yen.
+ R: в размере ста миллиардов иен.
+17 r1215
+ E: What...?
+ R: что...?
+18 r1216#4
+ E: That's when Hashiki came in, swearing to Kajihira\nthat he'd scuttle AD-9, no matter what it took.
+ R: тогда появился хашики, поклявшись каджихире,\nчто он уничтожит ad-9, чего бы это ни стоило.
+19 r1216#6
+ E: That's when Hashiki came in, swearing to Kajihira\nthat he'd get rid of AD-9 no matter what.
+ R: тогда появился хашики, поклявшись каджихире,\nчто он избавится от ad-9, чего бы это ни стоило.
+20 r1218#4
+ E: Just before he was beaten half to death,\nHashiki went out with another member of the ADDC.
+ R: незадолго до того, как его избили до полусмерти,\nхашики встречался с другим сотрудником addc.
+21 r1218#6
+ E: Just before he was beaten half to death in Kamurocho,\nHashiki met with another member of the ADDC.
+ R: незадолго до того, как его избили до полусмерти в камурочо,\nхашики встречался с другим сотрудником addc.
+22 r1219#4
+ E: Someone deeply involved in the development of AD-9.\nSomeone he thought he could manipulate.
+ R: кто-то, глубоко вовлеченный в разработку ad-9.\nкто-то, кем он думал, что сможет манипулировать.
+23 r1219#6
+ E: Hashiki went drinking with a colleague.\nSomeone deeply involved in the development of AD-9.
+ R: хашики выпивал с коллегой.\nкто-то, глубоко вовлеченный в разработку ad-9.
+24 r1220
+ E: <color=ｍonologue>(Who was the ADDC employee that\nHashiki met with before he got killed?)</color>
+ R: <color=ｍonologue>(кто был тем сотрудником addc, с которым\nхашики встречался перед смертью?)</color>
+25 r1221#4
+ E: It was her.
+ R: это была она.
+26 r1221#6
+ E: This is who.
+ R: вот кто.
+27 r1222#4
+ E: And... Wait, you of all people should \nknow it couldn't be Emi Terasawa.
+ R: и... постойте, вы-то должны\nзнать, что это не могла быть эми терасава.
+28 r1222#6
+ E: Emi Terasawa was involved with AD-9?\nIn what capacity?
+ R: эми терасава была связана с ad-9?\nв каком качестве?
+29 r1223#4
+ E: Hm? Oh yeah, right.\nUh, clearly.
+ R: хм? о да, точно.\nэ-э, конечно.
+30 r1223#6
+ E: Hm? Wait, sorry.\nIt wasn't her.
+ R: хм? погодите, извините.\nэто была не она.
+31 r1224#4
+ E: I'm sure you recognize this man,\nIzumida-san.
+ R: уверен, вы узнаёте этого человека,\nизумида-сан.
+32 r1224#6
+ E: I'm sure Prosecutor Izumida\nrecognizes this man.
+ R: уверен, прокурор изумида\nузнаёт этого человека.
+33 r1225
+ E: Three years ago, he testified about the murder\nthat had taken place at the ADDC.
+ R: три года назад он дал показания об убийстве,\nкоторое произошло в addc.
+34 r1226#4
+ E: He claimed he had seen the victim,\na patient by the name of Waku, still alive.
+ R: он утверждал, что видел жертву,\nпациента по имени ваку, ещё живым.
+35 r1226#6
+ E: According to his testimony, he'd seen the victim,\nWaku-san, while he was alive.
+ R: согласно его показаниям, он видел жертву,\nваку-сана, ещё живым.
+36 r1227#4
+ E: I remember him.\nYou're referring to Dr. Shono.
+ R: я помню его.\nвы имеете в виду доктора шоно.
+37 r1227#6
+ E: I remember.\nHe's the researcher, Shono.
+ R: я помню.\nэто исследователь, шоно.
+38 r1228#4
+ E: Mmhm. He's also the head\nof the AD-9 research team.
+ R: мгм. он также глава\nисследовательской группы ad-9.
+39 r1228#6
+ E: Yeah. He's also the head of\nthe AD-9 research team.
+ R: да. он также глава\nисследовательской группы ad-9.
+40 r1229#4
+ E: Hashiki was grilling Shono, convinced that there\nwas something fishy going on with AD-9.
+ R: хашики допрашивал шоно, убеждённый, что с ad-9\nтворится что-то неладное.
+41 r1229#6
+ E: Hashiki was interrogating Shono, convinced\nthere was something fishy going on with AD-9.
+ R: хашики допрашивал шоно, убеждённый,\nчто с ad-9 творится что-то неладное.
+42 r1230
+ E: Like what?
+ R: например?
+43 r1231#4
+ E: He thought they had fabricated data.\nAnd falsified the effects of the drug.
+ R: он думал, что они сфабриковали данные.\nи фальсифицировали действие препарата.
+44 r1231#6
+ E: He believed they had fabricated data.\nAnd falsified the effects of the drug.
+ R: он считал, что они сфабриковали данные.\nи фальсифицировали действие препарата.
+45 r1232#4
+ E: After all, it wasn't until rumors of closing the ADDC\nstarted swirling that Director Kido suddenly announced AD-9.
+ R: в конце концов, только после того, как пошли слухи о закрытии addc,\nдиректор кидо внезапно объявил об ad-9.
+46 r1232#6
+ E: After all, Director Kido announced AD-9 so suddenly.\nRight when talks of closing the ADDC began.
+ R: в конце концов, директор кидо так внезапно объявил об ad-9.\nкак раз когда начались разговоры о закрытии addc.
+47 r1233#4
+ E: Hashiki was convinced it was all too\nconvenient to be coincidence.
+ R: хашики был убеждён, что всё это слишком\nудобно, чтобы быть совпадением.
+48 r1233#6
+ E: By Hashiki's estimation, looking at the facts,\nit was all too convenient to be coincidence.
+ R: по оценке хашики, судя по фактам,\nвсё это было слишком удобно, чтобы быть совпадением.
+49 r1234#4
+ E: But that doubt didn't sit well with those who\nstood to rake in massive profits off AD-9's development.
+ R: но это сомнение не понравилось тем, кто\nсобирался получить огромную прибыль от разработки ad-9.
+50 r1234#6
+ E: Unfortunately for him, that doubt was inconvenient\nfor those who stood to profit massively off of AD-9.
+ R: к сожалению для него, это сомнение было неудобным\nдля тех, кто собирался получить огромную прибыль от ad-9.
+51 r1235#4
+ E: Are you implying...\nHashiki's murder was premeditated?
+ R: вы намекаете...\nубийство хашики было преднамеренным?
+52 r1235#6
+ E: Does that mean... Hashiki's murder in Kamurocho\nwas premeditated?
+ R: значит... убийство хашики в камурочо\nбыло преднамеренным?
+53 r1236#4
+ E: Sounds like we're finally\non the same page, Izumida-san.
+ R: похоже, мы наконец\nна одной волне, изумида-сан.
+54 r1236#6
+ E: Nice. Looks like I'm not the\nonly one with any sense around here.
+ R: отлично. похоже, я не\nодин здесь здравомыслящий.
+55 r1237#4
+ E: I had the exact same thought.
+ R: у меня была точно такая же \n мысль.
+56 r1237#6
+ E: I had the exact same thought,\nProsecutor Izumida.
+ R: у меня была точно такая же мысль,\nпрокурор изумида.
+57 r1239
+ E4: Taking all this into account, doesn't it seem like\nthere really is something fishy about AD-9?
+ E6: Taking all this into account, doesn't it seem like\nthere really <font_kind=yakuza_italic>is</font_kind> something fishy about AD-9?
+ R: учитывая всё это, не кажется ли вам, что\nс ad-9 действительно что-то не так?
+58 r1241
+ E: <color=ｍonologue>(That should do it for the explanation of AD-9.\nNow to bring this full circle.)</color>
+ R: <color=ｍonologue>(на этом с объяснением ad-9 покончено.\nтеперь нужно замкнуть круг.)</color>
+59 r1242#4
+ E: But let's get back to Shintani.
+ R: но вернёмся к синтани.
+60 r1242#6
+ E: That all said,\nlet's get back to Shintani.
+ R: тем не менее,\nвернёмся к синтани.
+61 r1243#4
+ E: Just before he was murdered, he called the ADDC\nand tried to get in touch with a very specific someone.
+ R: незадолго до убийства он позвонил в addc\nи пытался связаться с кем-то конкретным.
+62 r1243#6
+ E: Just before he was murdered, he called the ADDC\nand tried to get in touch with a very specific someone.
+ R: незадолго до убийства он звонил в addc\nи пытался связаться с очень важным человеком.
+63 r1244#4
+ E: Maybe that phone call provoked whoever is trying\nto hide the truth about AD-9.
+ R: возможно, этот звонок спровоцировал того, кто пытается\nскрыть правду об ad-9.
+64 r1244#6
+ E: Maybe... that phone call provoked whoever is\ntrying to hide the truth about AD-9.
+ R: возможно... этот звонок разозлил того, кто\nпытается скрыть правду об ad-9.
+65 r1245#4
+ E: Shintani was an obstacle, just like Hashiki.\nAnd he had to be removed.
+ R: синтани был помехой, как и хашики.\nи его нужно было убрать.
+66 r1245#6
+ E: Just like Hashiki, they saw Shintani\nas an obstacle to be dealt with.
+ R: как и хашики, синтани был для них помехой,\nкоторую нужно было устранить.
+67 r1247#4 [кальк]
+ E: What I'm saying is...
+ R: я имею в виду...
+68 r1247#6
+ E: What I'm saying is...
+ R: я вот что хочу сказать...
+69 r1248#4
+ E: There's a chance anyone who gets too close to learning\nthe true nature of AD-9 is being murdered.
+ R: есть вероятность, что любого, кто слишком близко подойдет к разгадке\nистинной природы ad-9, убьют.
+70 r1248#6
+ E: There's a chance someone is silencing anyone who\ngets too close to learning the true nature of AD-9.
+ R: есть вероятность, что кто-то убирает всех, кто\nслишком близко подходит к разгадке истинной природы ad-9.
+71 r1249#4
+ E: And if you haven't investigated down that path,\nthen one thing's pretty clear.
+ R: и если вы не исследовали этот путь,\nто одна вещь совершенно ясна.
+72 r1249#6
+ E: One thing's for sure.\nIf you haven't even started investigating that...
+ R: могу сказать одно точно.\nесли вы даже не начали это расследовать...
+73 r1250#4
+ E: You have a lot more work to do before you\ncan arrest me. Wouldn't you say?
+ R: вам предстоит еще много работы, прежде чем вы\nсможете меня арестовать. не так ли?
+74 r1250#6
+ E: You've got a hell of a lot of work to do\nbefore you try arresting me, don't you!?
+ R: вам ещё пахать и пахать,\nпрежде чем пытаться меня арестовать, разве нет!?
+75 r1251
+ E: Answer me, Izumida!
+ R: ответь мне, изумида!
+76 r1252#4
+ E: If you still want to bring me in,\nlet's see some proof.
+ R: если вы все еще хотите меня арестовать,\nпредъявите доказательства.
+77 r1252#6
+ E: If you still want to bring me in,\nshow me some proof.
+ R: если вы всё ещё хотите меня арестовать,\nпредъявите доказательства.
+78 r1253#4
+ E: All these prosecutors,\nand nobody's got any proof?
+ R: столько прокуроров,\nи ни у кого нет доказательств?
+79 r1253#6
+ E: At least <font_kind=yakuza_italic>one</font_kind> of you\nhas to have some proof.
+ R: хоть у кого-то из вас\nдолжны быть доказательства.
+80 r1255#4
+ E: That's quite a theory, Yagami-san.\nTruly fascinating.
+ R: интересная теория, ягами-сан.\nвесьма увлекательно.
+81 r1255#6
+ E: That's quite a theory.\nTruly fascinating.
+ R: интересная теория.\nвесьма увлекательно.
+82 r1256#4
+ E: There were details in there even we weren't aware of.\nYou've clearly done your homework.
+ R: там были детали, о которых даже мы не знали.\nвы явно хорошо подготовились.
+83 r1256#6
+ E: There were details in there even we weren't aware of.\nYou've clearly done your homework.
+ R: там были детали, о которых даже мы не знали.\nвы явно проделали большую работу.
+84 r1257#4
+ E: I'd be glad to hand over\nmy findings if it'll help.
+ R: я буду рад передать\nсвои выводы, если это поможет.
+85 r1257#6
+ E: I'd be glad to hand over\nmy findings if it'll help.
+ R: я с радостью поделюсь\nсвоими находками, если это поможет.
+86 r1258#4
+ E: After all, AD-9's practically\na household name at this point.
+ R: в конце концов, ad-9 сейчас практически\nу всех на слуху.
+87 r1258#6
+ E: AD-9's practically a household name\nat this point.
+ R: в конце концов, ad-9 сейчас у всех\nна слуху.
+88 r1259#4
+ E: Lifting the lid on it might be too much\nfor me to handle all on my own.
+ R: раскрыть всю правду может быть слишком\nсложно для меня одного.

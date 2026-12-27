@@ -1,0 +1,317 @@
+## speech_list_judge_main_c06
+1 r86#4
+ E: So, Hashimoto-san. What kind\nof work do you yourself do here?
+ R: итак, хашимото-сан. какую\nработу вы сами здесь выполняете?
+2 r86#6
+ E: Hashimoto-san, what kind\nof work do you do here?
+ R: хашимото-сан, какую\nработу вы здесь выполняете?
+3 r87
+ E: I'm part of the team developing AD-9.
+ R: я вхожу в команду, разрабатывающую ad-9.
+4 r88#4
+ E: Dr. Shono is the head of that team,\nbut I'm pretty new around here.
+ R: доктор шоно возглавляет эту команду,\nно я здесь довольно новенький.
+5 r88#6
+ E: Dr. Shono is our unit's leader...\nBut I'm pretty new around here.
+ R: доктор шоно - руководитель нашего отдела...\nно я здесь довольно новенький.
+6 r89#4
+ E: Speaking of,\nwhat exactly does AD-9 stand for?
+ R: кстати говоря,\nчто именно означает ad-9?
+7 r89#6
+ E: Speaking of, what exactly does\nAD-9 stand for?
+ R: кстати говоря, что именно означает\nad-9?
+8 r90#4
+ E: Well, the "AD" comes from\nthe name of the Center.
+ R: ну, "ad" происходит от\nназвания центра.
+9 r90#6
+ E: The "AD" comes from the name\nof the Center.
+ R: "ad" происходит от названия\nцентра.
+10 r91
+ E: The Advanced Drug Development Center, ADDC.
+ R: центр разработки передовых лекарств, addc.
+11 r92#4
+ E: And it's the 9th drug\nour department's developed.
+ R: и это 9-е лекарство,\nразработанное нашим отделом.
+12 r92#6
+ E: And it was the 9th drug\ndeveloped here.
+ R: и это было 9-е лекарство,\nразработанное здесь.
+13 r93#4
+ E: Oh, that was surprisingly easy.
+ R: о, это было на удивление просто.
+14 r93#6
+ E: Hence AD-9.
+ R: отсюда и ad-9.
+15 r94#4
+ E: It'll be the first dementia-curing\ndrug on the market, right?
+ R: это будет первое лекарство от деменции\nна рынке, верно?
+16 r94#6
+ E: From what I heard, it'll be the first\ncure for dementia on the market.　
+ R: насколько я слышал, это будет первое\nлекарство от деменции на рынке.
+17 r95
+ E4: Seems like it's really getting\nfast-tracked 'cause of that.
+ E6: Seems like that's really\nput it on the fast track.
+ R: похоже, что из-за этого его действительно\nбыстро продвигают.
+18 r96#4
+ E: But there's a lot riding on this one, right?\nIt could finally cure Alzheimer's disease.
+ R: но на кону очень многое, верно?\nоно может наконец-то вылечить болезнь альцгеймера.
+19 r96#6
+ E: But that's because there's a lot riding on AD-9, right?\nIt may finally be a cure for Alzheimer's.
+ R: но это потому, что на ad-9 возлагаются большие надежды, верно?\nвозможно, это наконец-то лекарство от болезни альцгеймера.
+20 r97
+ E4: That's right. Do you know how many dementia\npatients there are in Japan alone?
+ E6: That's right. Do you know how many dementia patients\nthere are in Japan alone?
+ R: это верно. вы знаете, сколько больных деменцией\nтолько в японии?
+21 r98
+ E: A couple hundred thousand, at least.\nMaybe even in the millions?
+ R: несколько сотен тысяч, как минимум.\nможет быть, даже миллионы?
+22 r99#4
+ E: Right. As of 2012, there were 4.62 million.
+ R: верно. по состоянию на 2012 год \n их было 4,62 миллиона.
+23 r99#6
+ E: Yes. As of 2012, there were 4.62 million.
+ R: да. по состоянию на 2012 год \n их было 4,62 миллиона.
+24 r100
+ E: That many...?
+ R: столько...?
+25 r101#4
+ E: By 2025 that number will increase to at least 7 million,\npotentially up to 13 million including at-risk patients.
+ R: к 2025 году это число увеличится как минимум до 7 миллионов,\nпотенциально до 13 миллионов, включая пациентов из группы риска.
+26 r101#6
+ E: By 2025 that number will increase to at least 7 million.\nPotentially up to 13 million, including at-risk patients.
+ R: к 2025 году это число увеличится как минимум до 7 миллионов.\nпотенциально до 13 миллионов, включая пациентов из группы риска.
+27 r102
+ E: That's one in every nine people.
+ R: это каждый девятый человек.
+28 r103#4
+ E: Yikes...
+ R: ужас...
+29 r103#6
+ E: Wow...
+ R: вот это да...
+30 r104#4
+ E: However, as a nation we're already at capacity\nin caring for these patients.
+ R: однако, как нация, мы уже достигли предела\nв уходе за этими пациентами.
+31 r104#6
+ E: But our nation has reached its capacity\nto accommodate them.
+ R: но наша страна достигла предела\nв своих возможностях по уходу за ними.
+32 r105#4
+ E: In many cases, people over 60 are stuck looking\nafter their dementia-struck parents in their own homes.
+ R: во многих случаях люди старше 60 лет вынуждены ухаживать\nза своими родителями, страдающими деменцией, у себя дома.
+33 r105#6
+ E: Many over 60 are stuck looking after their\ndementia-struck parents in their own homes.
+ R: многие люди старше 60 лет вынуждены ухаживать\nза своими родителями, страдающими деменцией, у себя дома.
+34 r107#4
+ E: Worldwide, it's estimated that there will be 135 \nmillion patients by the year 2050. It's staggering.
+ R: по всему миру, по оценкам, к 2050 году будет 135\nмиллионов пациентов. это ошеломляет.
+35 r107#6
+ E: As for the worldwide number, by the year 2050,\nthere will be an estimated 135 million patients.
+ R: что касается мирового числа, то к 2050 году,\nпо оценкам, будет 135 миллионов пациентов.
+36 r108#4
+ E: In other words, AD-9 could save the world.\nThis could be a real miracle.
+ R: другими словами, ad-9 может спасти мир.\nэто может быть настоящее чудо.
+37 r108#6
+ E: Simply put, the goal of AD-9 is to save our future.\nThe very world's future.
+ R: проще говоря, цель ad-9 - спасти наше будущее.\nбудущее всего мира.
+38 r109#4
+ E: I gotta say, this is making me feel kinda bad\nabout how we treated Kido-san back there.
+ R: должен сказать, мне теперь немного стыдно\nза то, как мы обошлись с кидо-саном.
+39 r109#6
+ E: After hearing all that, I feel bad about how we\ntreated Kido-san. He's done so much...
+ R: после всего услышанного мне стыдно за то, как мы\nобошлись с кидо-саном. он столько сделал...
+40 r110#4
+ E: Director Kido will go down in history\nif we achieve this.
+ R: имя директора кидо войдет в историю,\nесли мы этого добьемся.
+41 r110#6
+ E: Director Kido helped us achieve this.\nHis name will go down in history.
+ R: директор кидо помог нам добиться этого.\nего имя войдет в историю.
+42 r111#4
+ E: A lot's changed in three years.\nThe bastard's really made a name for himself.
+ R: многое изменилось за три года.\nэтот мерзавец действительно сделал себе имя.
+43 r111#6
+ E: A lot's changed in three years.\nNo wonder he was such a bastard.
+ R: многое изменилось за три года.\nнеудивительно, что он был таким мерзавцем.
+44 r112
+ E: Be nice!
+ R: будьте добрее!
+45 r113
+ E4: Dr. Shono is right over there.
+ E6: Dr. Shono's right over there.
+ R: доктор шоно прямо вон там.
+46 r114#4
+ E: Well, if you'll excuse me.
+ R: ну, извините меня.
+47 r114#6
+ E: Well then, I'll be off now.
+ R: ну тогда я пойду.
+48 r115
+ E: Shono-san.
+ R: шоно-сан.
+49 r116
+ E: Yagami-san?\nBut... how did you get in here!?
+ R: ягами-сан?\nно... как вы сюда попали!?
+50 r117#4
+ E: Calm down. I just want to talk.
+ R: успокойтесь. я просто хочу поговорить.
+51 r117#6
+ E: I just need you to answer\na couple questions.
+ R: мне просто нужно, чтобы вы ответили\nна пару вопросов.
+52 r118#4
+ E: I can't do that. Kido-san doesn't know\nyou're here, does he!?
+ R: я не могу этого сделать. кидо-сан не знает,\nчто вы здесь, не так ли!?
+53 r118#6
+ E: No, I can't do that!\nDoes the Director know you're here!?
+ R: нет, я не могу этого сделать!\nдиректор знает, что вы здесь!?
+54 r119
+ E: Is there a problem?
+ R: есть проблема?
+55 r121#4
+ E: Ah, Ichinose-san. Well, um...
+ R: ах, ичиносе-сан. ну, эм...
+56 r121#6
+ E: Ichinose-san?\nWell, um...
+ R: ичиносе-сан?\nну, эм...
+57 r122#4
+ E: I've never heard you\nraise your voice, Shono-san.
+ R: я никогда не слышал, чтобы вы\nповышали голос, шоно-сан.
+58 r122#6
+ E: I don't think I've ever heard you\nshout like that, Shono-san.
+ R: не думаю, что я когда-либо слышал, чтобы вы\nкричали вот так, шоно-сан.
+59 r123#4
+ E: Aren't you... the guy from the lobby?
+ R: вы не... тот парень из вестибюля?
+60 r123#6
+ E: You're... I recognize you\nfrom the lobby.
+ R: вы... я узнал вас\nиз вестибюля.
+61 r124
+ E: My name is Ichinose.
+ R: меня зовут ичиносе.
+62 r125
+ E: I'm here from the Ministry of Health,\noffering political support to AD-9's development.
+ R: я здесь из министерства здравоохранения,\nпредлагаю политическую поддержку разработке ad-9.
+63 r126
+ E4: Kido-san called you "Vice Minister".
+ E6: Kido-san called you "Vice Minister."
+ R: кидо-сан назвал вас "заместителем министра".
+64 r127#4
+ E: I'm sorry, but I'm going to have\nto ask you to leave.
+ R: извините, но я вынужден буду\nпопросить вас уйти.
+65 r127#6
+ E: Shono-san doesn't want you here.\nYou'll have to leave.
+ R: шоно-сан не хочет, чтобы вы здесь были.\nвам придется уйти.
+66 r128
+ E: Pretty lofty for a Vice Minister.
+ R: довольно высокомерно для заместителя министра.
+67 r129#4
+ E: You can boss scientists around,\nbut I'm not biting.
+ R: вы можете командовать учеными,\nно я не куплюсь.
+68 r129#6
+ E: You can boss around the\nscientists all you like, but not me.
+ R: вы можете командовать\nучеными сколько угодно, но не мной.
+69 r130
+ E: So I see.
+ R: ясно.
+70 r131#4
+ E: Shono-san, please.\nI just need a few minutes to talk.
+ R: шоно-сан, пожалуйста.\nмне нужно всего несколько минут, чтобы поговорить.
+71 r131#6
+ E: Shono-san...\nWe just need a few minutes.
+ R: шоно-сан...\nнам нужно всего несколько минут.
+72 r132#4
+ E: We'll leave right after we're done, promise.
+ R: мы уйдем сразу после того, как \n закончим, обещаю.
+73 r132#6
+ E: We'll leave right after we're done.
+ R: мы уйдем сразу после того, как \n закончим.
+74 r133#4
+ E: I already told you, I can't.\nNot without Kido-san here...
+ R: я уже говорил вам, я не могу.\nне без кидо-сана здесь...
+75 r133#6
+ E: I told you, I can't\nwithout the Director here...
+ R: я говорил вам, я не могу\nбез директора здесь...
+76 r134#4
+ E: I need you to tell me.\nWhy did Shintani call you?
+ R: мне нужно, чтобы вы мне сказали.\nпочему синтани позвонил вам?
+77 r134#6
+ E: I need to know why Shintani\ncalled you.
+ R: мне нужно знать, почему синтани\nпозвонил вам.
+78 r135#4
+ E: Shintani? I've never heard\nthat name in my life.
+ R: синтани? я никогда не слышал\nэтого имени в своей жизни.
+79 r135#6
+ E: But I... I've never even heard\nof a Shintani!
+ R: но я... я даже никогда не слышал\nо синтани!
+80 r136#4
+ E: This is important, Shono.\nYou have to have some idea.
+ R: это важно, шоно.\nвы должны что-то знать.
+81 r136#6
+ E: This is important.\nYou have to have some idea.
+ R: это важно.\nвы должны что-то знать.
+82 r137
+ E: Please, I don't!
+ R: пожалуйста, я не знаю!
+83 r139#4
+ E: Now get out of here.
+ R: а теперь убирайтесь отсюда.
+84 r139#6
+ E: Now please leave.
+ R: а теперь, пожалуйста, уходите.
+85 r140
+ E: I'm calling Director Kido.
+ R: я звоню директору кидо.
+86 r141#4
+ E: Do what you want.\nJust let me ask you one thing first.
+ R: делайте, что хотите.\nтолько позвольте мне сначала спросить вас кое-что.
+87 r141#6
+ E: Fine, but...\nJust one more question, then.
+ R: хорошо, но...\nтолько еще один вопрос.
+88 r143
+ E: After Shintani was murdered,\nthe killer gouged out both of his eyes.
+ R: после того, как синтани был убит,\nубийца выколол ему оба глаза.
+89 r144
+ E: Three other near-identical murders\nhave taken place in Kamurocho recently.
+ R: три других почти идентичных убийства\nпроизошли недавно в камурочо.
+90 r145#4
+ E: Are you aware of that, Shono-san?
+ R: вам известно об этом, шоно-сан?
+91 r145#6
+ E: Are you aware of that, Shono-san?
+ R: вы в курсе этого, шоно-сан?
+92 r146
+ E: Of course I am.\nIt's all over the news.
+ R: конечно.\nоб этом везде пишут.
+93 r147#4
+ E: And you still have no idea\nwhy Shintani called you? Nothing at all?
+ R: и вы до сих пор не знаете,\nзачем шинтани вам звонил? совсем ничего?
+94 r147#6
+ E: And you still have no idea why Shintani called you?\nNothing at all?
+ R: и вы до сих пор не знаете, зачем шинтани вам звонил?\nсовсем ничего?
+95 r148#4
+ E: No, I don't!\nNow please let me get back to work.
+ R: нет, не знаю!\nа теперь, пожалуйста, дайте мне вернуться к работе.
+96 r148#6
+ E: I really don't know. Now please\nlet me get back to work.
+ R: я правда не знаю. пожалуйста,\nдайте мне вернуться к работе.
+97 r149#4
+ E: You seem awfully deferent towards Kido-san.
+ R: вы слишком почтительно относитесь к кидо-сан.
+98 r149#6
+ E: You seem almost overly\nreliant on Kido-san.
+ R: вы слишком полагаетесь\nна кидо-сан.
+99 r150#4
+ E: I mean, you won't even talk to me if the guy's not here.
+ R: то есть, вы даже не станете \n говорить со мной, если его здесь нет.
+100 r150#6
+ E: You really need the\ndirector's permission to talk?
+ R: вам действительно нужно разрешение\nдиректора, чтобы говорить?
+101 r151#4
+ E: So... why are you so afraid of him?
+ R: итак... почему вы его так боитесь?
+102 r151#6
+ E: I have to wonder why you're\nso afraid of him.
+ R: мне интересно, почему вы\nего так боитесь.
+103 r152#4
+ E: Well, given how much tax money is going into the development of AD-9...
+ R: ну, учитывая, сколько налоговых денег уходит \n на разработку ad-9...
+104 r152#6
+ E: AD-9's development requires resources.\nPeople's taxes are paying for it.
+ R: разработка ad-9 требует ресурсов.\nлюди платят за это своими налогами.

@@ -1,0 +1,183 @@
+## speech_list_judge_main_c04
+1 r51#4 [калька; калька]
+ -1 Oh... Sorry about that. | о... извини.
+ E: Fine by me. Just wanted\nto make sure you're okay.
+ O: меня это устраивает. просто хотел\nубедиться, что ты в порядке.
+ N: я не против. просто хотел\nубедиться, что ты в порядке.
+ W: «fine by me» → «я не против», а не «меня это устраивает»
+ +1 I'm good. He's a little\npreoccupied now anyway. | я в порядке. да ему сейчас\nи не до меня.
+2 r51#6 [калька; калька]
+ -1 Yeah, sorry about that. | да, извини.
+ E: It's fine by me.\nJust wanted to make sure you're okay.
+ O: меня это устраивает.\nпросто хотел убедиться, что ты в порядке.
+ N: я не против.\nпросто хотел убедиться, что ты в порядке.
+ W: то же, вариант #6
+ +1 Yeah. He's a little preoccupied\nat the moment, anyway. | да. ему сейчас\nне до меня.
+3 r52#4 [калька; калька]
+ -1 Fine by me. Just wanted\nto make sure you're okay. | я не против. просто хотел\nубедиться, что ты в порядке.
+ E: I'm good. He's a little\npreoccupied now anyway.
+ O: я в порядке. он сейчас немного\nзанят в любом случае.
+ N: я в порядке. да ему сейчас\nи не до меня.
+ W: «he's a little preoccupied anyway» → не «немного занят в любом случае»
+ +1 There was a shooting\nat the Matsugane Family office. | в офисе семьи мацугане\nбыла стрельба.
+4 r52#6 [калька; калька]
+ -1 It's fine by me.\nJust wanted to make sure you're okay. | я не против.\nпросто хотел убедиться, что ты в порядке.
+ E: Yeah. He's a little preoccupied\nat the moment, anyway.
+ O: да. он сейчас немного занят\nв любом случае.
+ N: да. ему сейчас\nне до меня.
+ W: то же, вариант #6
+ +1 Last night, someone got shot\noutside the Matsugane office. | вчера вечером кого-то подстрелили\nу офиса мацугане.
+5 r54#4 [калька; калька]
+ -1 There was a shooting\nat the Matsugane Family office. | в офисе семьи мацугане\nбыла стрельба.
+ E: Yeah, I heard. This damn city\ngets rougher every day...
+ O: да, слышал. этот чертов город\nстановится все хуже с каждым днем...
+ N: да, слышал. в этом чертовом городе\nс каждым днем всё опаснее...
+ W: «gets rougher every day» → не «становится все хуже»
+ +1 Move along!\nNothing to see here! | проходите!\nздесь не на что смотреть!
+6 r54#6 [калька; калька]
+ -1 Last night, someone got shot\noutside the Matsugane office. | вчера вечером кого-то подстрелили\nу офиса мацугане.
+ E: For crying out loud...\nKamurocho's getting rougher every day.
+ O: господи...\nкамурочо становится все хуже с каждым днем.
+ N: господи...\nв камурочо с каждым днем всё опаснее.
+ W: то же, вариант #6
+ +1 Nothing to see here!\nCome on, keep moving! Keep moving! | здесь не на что смотреть!\nпроходите! проходите!
+7 r56#4 [калька; калька]
+ -1 Move along!\nNothing to see here! | проходите!\nздесь не на что смотреть!
+ E: (This place is a mess.\nMakes sense after the shooting last night...)
+ O: (это место – бардак.\nлогично, после вчерашней стрельбы...)
+ N: (тут полный бардак.\nоно и понятно, после вчерашней стрельбы...)
+ W: «this place is a mess. makes sense» → не «это место – бардак. логично»
+ +1 (I wonder what Hoshino-kun was talking about.\nOnly one way to find out.) | (интересно, о чем говорил хошино-кун.\nесть только один способ узнать.)
+8 r56#6 [калька; калька]
+ -1 Nothing to see here!\nCome on, keep moving! Keep moving! | здесь не на что смотреть!\nпроходите! проходите!
+ E: (This place is a mess.\nMakes sense after the shooting last night...)
+ O: (это место – бардак.\nлогично, после вчерашней стрельбы...)
+ N: (тут полный бардак.\nоно и понятно, после вчерашней стрельбы...)
+ W: «this place is a mess. makes sense» → не «это место – бардак. логично»
+ +1 (I wonder what Hoshino-kun was talking about.\nOnly one way to find out.) | (интересно, о чем говорил хошино-кун.\nесть только один способ узнать.)
+9 r65#4 [калька; калька]
+ -1 Right. I'm just wondering...\nWhy'd the Kyorei decide to come after you now? | понятно. мне просто интересно...\nпочему кёрей решили напасть на вас сейчас?
+ E: They've been pretty quiet.
+ O: они были довольно тихими.
+ N: до сих пор они вели себя тихо.
+ W: «they've been pretty quiet» → не «они были довольно тихими»
+ +1 It's obvious. Their second-in-command's\nin town and ready for war. | это очевидно. их второй человек\nв городе и готов к войне.
+10 r65#6 [калька; калька]
+ -1 Makes sense. I gotta wonder...\nWhy are the Kyorei so worked up all of a sudden? | понятно. мне вот интересно...\nпочему кёрей вдруг так взбесились?
+ E: They've been pretty quiet\nup until now.
+ O: они были довольно тихими\nдо сих пор.
+ N: до сих пор они вели себя\nдовольно тихо.
+ W: то же, вариант #6
+ +1 Because their number two just got into Kamurocho,\nand he's ready for war. | потому что их номер два только что приехал в камурочо,\nи он готов к войне.
+11 r66#4 [калька; калька]
+ -1 They've been pretty quiet. | до сих пор они вели себя тихо.
+ E: It's obvious. Their second-in-command's\nin town and ready for war.
+ O: это очевидно. их второй командир\nв городе и готов к войне.
+ N: это очевидно. их второй человек\nв городе и готов к войне.
+ W: «second-in-command» → не «второй командир»
+ +1 Took the train up from Kansai\nand everything. | приехал на поезде из кансая\nи все такое.
+12 r67#4 [грамматика; ты/вы, род, склонение]
+ -1 It's obvious. Their second-in-command's\nin town and ready for war. | это очевидно. их второй человек\nв городе и готов к войне.
+ E: Took the train up from Kansai\nand everything.
+ O: приехал на поезде из кансай\nи все такое.
+ N: приехал на поезде из кансая\nи все такое.
+ W: «кансай» склоняется
+ +1 Who is this guy? | кто этот парень?
+13 r78#4 [калька; калька]
+ -1 His clothes?\nWhat about them? | его одежда?\nчто с ней?
+ E: The captain was wearing\nthe same jacket yesterday.
+ O: капитан был в такой же куртке\nвчера.
+ N: вчера капитан был\nв такой же куртке.
+ W: порядок слов «...в такой же куртке\nвчера» — калька
+ +1 Wait... | подожди...
+14 r80#4 [калька; калька]
+ -1 Wait... | подожди...
+ E: They're about the same age,\nand they look the same from behind, too.
+ O: они примерно одного возраста,\nи сзади тоже выглядят одинаково.
+ N: они примерно одного возраста,\nи со спины тоже похожи.
+ W: «look the same from behind» → не «сзади тоже выглядят одинаково»
+ +1 Safe to say the captain knows\nwho they were really after. | можно с уверенностью сказать, что капитан знает,\nна кого они охотились на самом деле.
+15 r85#4 [калька; калька]
+ -1 Heh. Funny how this all worked out. | хех. забавно, как все обернулось.
+ E: You don't look very worried.
+ O: ты не выглядишь особо обеспокоенным.
+ N: что-то ты не особо волнуешься.
+ W: «you don't look very worried» → не «ты не выглядишь особо обеспокоенным»
+ +1 If the Kyorei are gunning for Captain Hamura, why wouldn't\nthey go for the guys who set him free, too? | если кёрей охотятся за капитаном хамурой, почему бы им не взяться\nи за тех, кто его освободил?
+16 r86#4 [калька; калька]
+ -1 You don't look very worried. | что-то ты не особо волнуешься.
+ E: If the Kyorei are gunning for Captain Hamura, why wouldn't\nthey go for the guys who set him free, too?
+ O: если кёрей охотятся за капитаном хамурой, почему бы им не пойти\nза теми, кто его освободил?
+ N: если кёрей охотятся за капитаном хамурой, почему бы им не взяться\nи за тех, кто его освободил?
+ W: «go for the guys» → не «пойти за теми»
+ +1 What, you think they're coming for me? | что, думаешь, они придут за мной?
+17 r86#6 [калька; калька]
+ -1 What, you think this shit\ndoesn't affect you? | что, думаешь, это дерьмо\nтебя не касается?
+ E: If the captain's on the Kyorei shitlist, why wouldn't they\ngo for the guys who set him free? Think about it.
+ O: если капитан в черном списке кёрей, почему бы им не\nпойти за теми, кто его освободил? подумай об этом.
+ N: если капитан в черном списке кёрей, почему бы им не\nвзяться и за тех, кто его освободил? подумай об этом.
+ W: то же, вариант #6
+ +1 You think they'll come for me next? | думаешь, они придут за мной следующим?
+18 r87#4 [калька; калька]
+ -1 If the Kyorei are gunning for Captain Hamura, why wouldn't\nthey go for the guys who set him free, too? | если кёрей охотятся за капитаном хамурой, почему бы им не взяться\nи за тех, кто его освободил?
+ E: What, you think they're coming for me?
+ O: что, думаешь, они идут за мной?
+ N: что, думаешь, они придут за мной?
+ W: «they're coming for me» → не «они идут за мной»
+ +1 Nah. If anything,\nShintani's the one who should worry. | неа. если уж на то пошло,\nволноваться стоит синтани.
+19 r88#4 [калька; калька]
+ -1 What, you think they're coming for me? | что, думаешь, они придут за мной?
+ E: Nah. If anything,\nShintani's the one who should worry.
+ O: неа. если уж на то пошло,\nсинтани должен волноваться.
+ N: неа. если уж на то пошло,\nволноваться стоит синтани.
+ W: «Shintani's the one who should worry» → не «синтани должен волноваться»
+ +1 After all, he was Hamura's lawyer. | в конце концов, он был адвокатом\nхамуры.
+20 r88#6 [калька; калька]
+ -1 You think they'll come for me next? | думаешь, они придут за мной следующим?
+ E: Nah. If anything,\nShintani's the one who should worry.
+ O: неа. если уж на то пошло,\nсинтани должен волноваться.
+ N: неа. если уж на то пошло,\nволноваться стоит синтани.
+ W: «Shintani's the one who should worry» → не «синтани должен волноваться»
+ +1 After all, he was the actual defense\nin that case. | в конце концов, он был его защитником\nв этом деле.
+21 r99#6 [единообразие; единообразие]
+ -1 And you're calling me because...? | и ты звонишь мне, потому что...?
+ E: Yagami-san, don't listen to him!
+ O: ягами-сан, не слушай его!
+ N: ягами-сан, не слушайте его!
+ W: ким обращается к ягами на «вы», как в варианте #4
+ +1 Kim-san? Everything okay? | ким-сан? все в порядке?
+22 r106#4 [калька; калька]
+ -1 (Shintani's gonna have to wait.\nI need to go save Kim-san!) | (синтани придется подождать.\nмне нужно спасти ким-сана!)
+ E: We're done with the 20 questions, yeah?\nI gotta head over to the office soon.
+ O: мы закончили с двадцатью вопросами, да?\nмне скоро нужно идти в офис.
+ N: ну что, допрос окончен?\nмне скоро нужно идти в офис.
+ W: «done with the 20 questions» → не «закончили с двадцатью вопросами»
+ +1 Kim-san! | ким-сан!
+23 r108#6 [единообразие; единообразие]
+ -1 Kim-san! | ким-сан!
+ E: Yagami-san... I'm sorry.
+ O: ягами-сан... прости.
+ N: ягами-сан... простите.
+ W: ким обращается к ягами на «вы», как в варианте #4
+ +1 I forgot how much you\npiss me off, know-it-all. | я забыл, как сильно ты\nменя бесишь, всезнайка.
+24 r111#4 [смысл; смысл]
+ -1 And I forgot how dumb you look,\nso we might as well call it even. | а я забыл, как глупо ты выглядишь,\nтак что можем считать, что квиты.
+ E: What was that!?
+ O: что это было!?
+ N: что ты сказал!?
+ W: «what was that!?» — возмущённый переспрос, а не «что это было»
+ +1 So this is our guy, huh? | так это он и есть, да?
+25 r111#6 [смысл; смысл]
+ -1 And I forgot how dumb you look,\nso we might as well call it even. | а я забыл, как глупо ты выглядишь,\nтак что можем считать, что квиты.
+ E: What was that!?
+ O: что это было!?
+ N: что ты сказал!?
+ W: «what was that!?» — возмущённый переспрос, а не «что это было»
+ +1 So this is Yagami-san, huh? | так это ягами-сан, да?
+26 r112#4 [калька; калька]
+ -1 What was that!? | что ты сказал!?
+ E: So this is our guy, huh?
+ O: так это наш парень, да?
+ N: так это он и есть, да?
+ W: «so this is our guy» → не «так это наш парень»
+ +1 I've heard a lot about you, Yagami-san.\nRumor has it you're a skilled little skullbuster. | я много о вас слышал, ягами-сан.\nходят слухи, что вы мастер помахать кулаками.

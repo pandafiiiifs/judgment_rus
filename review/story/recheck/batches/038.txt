@@ -1,0 +1,148 @@
+## speech_list_judge_main_c03
+1 r280#4 [калька; калька]
+ -1 He tracked Red Nose down and took the money back.\nBut Kaito-san's still out in the cold. | он выследил красного носа и забрал деньги.\nно кайто-сан все еще в опале.
+ E: Ain't that funny? Meanwhile Higashi's shooting up\nthe ranks. Guess he got on Hamura's good side.
+ O: забавно, правда? а тем временем хигаси поднимается\nпо служебной лестнице. похоже, он понравился хамуре.
+ N: забавно, правда? а тем временем хигаси идёт\nв гору. похоже, он понравился хамуре.
+ W: «shooting up the ranks» → не «по служебной лестнице»
+ +1 And Red Nose? | а красный нос?
+2 r280#6 [калька; калька]
+ -1 He tracked Red Nose down and took the money back.\nBut Kaito-san's still out in the cold. | он выследил красного носа и забрал деньги.\nно кайто-сан все еще в опале.
+ E: Higashi's climbed the ranks in the meantime, though.\nAll that work got him on the captain's good side.
+ O: хигаси тем временем поднялся по служебной лестнице.\nвся эта работа помогла ему завоевать расположение капитана.
+ N: а хигаси тем временем пошёл в гору.\nвся эта работа помогла ему завоевать расположение капитана.
+ W: то же, вариант #6
+ +1 And Red Nose? Where'd he go? | а красный нос? куда он делся?
+3 r282#4 [калька; калька]
+ -1 And Red Nose? | а красный нос?
+ E: Haven't heard a peep about him.\nAnd I'm keen to keep it that way.
+ O: ничего о нем не слышал.\nи я очень хочу, чтобы так и оставалось.
+ N: ничего о нем не слышал.\nи предпочёл бы, чтобы так и оставалось.
+ W: «I'm keen to keep it that way» → не «я очень хочу»
+ +1 Higashi didn't... kill him, did he? | хигаси ведь не...\nубил его?
+4 r283#4 [калька; калька]
+ -1 Haven't heard a peep about him.\nAnd I'm keen to keep it that way. | ничего о нем не слышал.\nи предпочёл бы, чтобы так и оставалось.
+ E: Higashi didn't... kill him, did he?
+ O: хигаси не... убил его, не так \n ли?
+ N: хигаси ведь не...\nубил его?
+ W: «didn't..., did he?» → не «не так ли?»
+ +1 Beats me. | понятия не имею.
+5 r283#6 [калька; калька]
+ -1 Higashi never talked much about him.\nI wasn't too keen on asking, either. | хигаси никогда особо о нем не говорил.\nи я не очень хотел спрашивать.
+ E: You don't think Higashi... killed him, do you?
+ O: ты не думаешь, что хигаси... убил \n его, не так ли?
+ N: ты же не думаешь, что хигаси...\nубил его?
+ W: «you don't think..., do you?» → не «ты не думаешь... не так ли?»
+ +1 Beats me. | понятия не имею.
+6 r291#4 [калька; калька]
+ -1 Depends.\nWhaddya want? | смотря что.\nчего тебе надо?
+ E: I'm looking for someone.\nMan by the name of Red Nose.
+ O: я ищу одного человека.\nчеловека по имени красный нос.
+ N: я ищу одного человека.\nего зовут красный нос.
+ W: «man by the name of» → не повтор «человека по имени»
+ +1 Red Nose?\nNever heard of him. | красный нос?\nникогда о нем не слышал.
+7 r291#6 [калька; калька]
+ -1 Mm? Whaddaya want? | мм? чего тебе надо?
+ E: I'm looking for someone.\nMan by the name of Red Nose.
+ O: я ищу одного человека.\nчеловека по имени красный нос.
+ N: я ищу одного человека.\nего зовут красный нос.
+ W: «man by the name of» → не повтор «человека по имени»
+ +1 Red Nose?\nNever heard of him. | красный нос?\nникогда о нем не слышал.
+8 r293#4 [калька; калька]
+ -1 Red Nose?\nNever heard of him. | красный нос?\nникогда о нем не слышал.
+ E: Nothing, huh?
+ O: ничего, да?
+ N: совсем ничего?
+ W: «nothing, huh?» → не «ничего, да?»
+ +1 But, maybe my friends'd\nknow something. | но, может быть, мои друзья\nчто-нибудь знают.
+9 r298#4 [калька; калька]
+ -1 That's all right.\nI can wait. | все в порядке.\nя могу подождать.
+ E: If you say so.\nOh, and in return...
+ O: ну, если ты так говоришь.\nо, и взамен...
+ N: ну, как скажешь.\nо, и взамен...
+ W: «if you say so» → не «если ты так говоришь»
+ +1 I've got this thing called a Play Pass.\nYou mind taking a shot at it? | у меня есть такая штука, называется игровой пропуск.\nне хочешь сыграть вместо меня?
+10 r298#6 [калька; калька]
+ -1 That's all right.\nI can wait. | все в порядке.\nя могу подождать.
+ E: If you say so.\nOh, and in return...
+ O: ну, если ты так говоришь.\nо, и взамен...
+ N: ну, как скажешь.\nо, и взамен...
+ W: «if you say so» → не «если ты так говоришь»
+ +1 Say, buddy, you mind using\nthis Play Pass for a bit? | слушай, приятель, не хочешь\nвоспользоваться этим игровым пропуском?
+11 r299#4 [смысл; смысл]
+ -1 If you say so.\nOh, and in return... | ну, как скажешь.\nо, и взамен...
+ E: I've got this thing called a Play Pass.\nYou mind taking a shot at it?
+ O: у меня есть такая штука, называется игровой пропуск.\nне возражаешь попробовать его?
+ N: у меня есть такая штука, называется игровой пропуск.\nне хочешь сыграть вместо меня?
+ W: «taking a shot at it» — сыграть, а не «попробовать пропуск»
+ +1 ...Come again? | ...что?
+12 r299#6 [калька; калька]
+ -1 If you say so.\nOh, and in return... | ну, как скажешь.\nо, и взамен...
+ E: Say, buddy, you mind using\nthis Play Pass for a bit?
+ O: слушай, приятель, не мог бы ты немного\nпопользоваться этим игровым пропуском?
+ N: слушай, приятель, не хочешь\nвоспользоваться этим игровым пропуском?
+ W: «you mind using» → не «не мог бы ты немного попользоваться»
+ +1 ...Come again? | ...что?
+13 r301#4 [калька; калька]
+ -1 ...Come again? | ...что?
+ E: It's for a new game this bigshot committee just opened.\nThey call it Dice & Cube over at Paradise VR.
+ O: это для новой игры, которую только что открыл этот комитет шишек.\nони называют ее "кости и кубики" в paradise vr.
+ N: это для новой игры, которую открыл какой-то комитет больших шишек.\nназывается "кости и кубики", в paradise vr.
+ W: «this bigshot committee» → не «этот комитет шишек»; «они называют ее» — калька
+ +1 Which is what? | и что это?
+14 r301#6 [калька; калька]
+ -1 ...Come again? | ...что?
+ E: It's for a new game this bigshot Kamurocho committee\njust started. They call it VR Dice & Cube.
+ O: это для новой игры, которую только что запустил этот комитет шишек камурочо.\nони называют ее vr "кости и кубики".
+ N: это для новой игры, которую запустил какой-то комитет больших шишек камурочо.\nназывается vr "кости и кубики".
+ W: то же, вариант #6
+ +1 Which is what? | и что это?
+15 r303#4 [калька; калька]
+ -1 Which is what? | и что это?
+ E: It's uh, some kinda fancy board game. You wear\nstupid glasses, you roll dice... Heck if I know.
+ O: это, э-э, какая-то крутая настольная игра. надеваешь\nдурацкие очки, бросаешь кости... черт возьми, понятия не имею.
+ N: это, э-э, какая-то навороченная настольная игра. надеваешь\nдурацкие очки, бросаешь кости... а чёрт его знает.
+ W: «heck if I know» → не «черт возьми, понятия не имею»
+ +1 It's over on Theater Alley, and you need\none of the Play Passes to get in. | это на театральной аллее, а чтобы\nпопасть внутрь, нужен игровой пропуск.
+16 r304#4 [калька; калька]
+ -1 It's uh, some kinda fancy board game. You wear\nstupid glasses, you roll dice... Heck if I know. | это, э-э, какая-то навороченная настольная игра. надеваешь\nдурацкие очки, бросаешь кости... а чёрт его знает.
+ E: It's over on Theater Alley, and you need\none of the Play Passes to get in.
+ O: это на театральной аллее, и тебе нужен\nодин из игровых пропусков, чтобы туда попасть.
+ N: это на театральной аллее, а чтобы\nпопасть внутрь, нужен игровой пропуск.
+ W: «one of the Play Passes» → не «один из игровых пропусков»
+ +1 Huh, this town's crazy sometimes. | ха, чего только нет\nв этом городе.
+17 r304#6 [калька; калька]
+ -1 It's, uh... some kinda interactive experience thing?\nY'know Suguroku, the board game? Like that, but life-size. | это, э-э... какая-то интерактивная штука?\nзнаешь сугуроку, настольную игру? типа того, но в натуральную величину.
+ E: They'll let ya give it a shot over on Theater Alley\nif you've got one o' them Play Passes.
+ O: тебя пустят на театральной аллее,\nесли у тебя есть один из этих игровых пропусков.
+ N: на театральной аллее тебя пустят сыграть,\nесли у тебя есть такой игровой пропуск.
+ W: то же, вариант #6
+ +1 Huh. Never knew that\nkinda thing existed. | ха. никогда не знал, что\nтакое существует.
+18 r305#4 [калька; калька]
+ -1 It's over on Theater Alley, and you need\none of the Play Passes to get in. | это на театральной аллее, а чтобы\nпопасть внутрь, нужен игровой пропуск.
+ E: Huh, this town's crazy sometimes.
+ O: ха, этот город иногда сводит с \n ума.
+ N: ха, чего только нет\nв этом городе.
+ W: «this town's crazy sometimes» → не «этот город иногда сводит с ума»
+ +1 I hear they got some pretty\nnice prizes if you win, too. | я слышал, что там есть довольно\nнеплохие призы, если выиграешь.
+19 r308#4 [смысл; смысл]
+ -1 But my legs are shot to shit.\nNo VR for this hobo. | но мои ноги совсем ни к черту.\nникакого vr для этого бомжа.
+ E: Yeah, I guess you'd still\nhave to move around.
+ O: да, наверное, тебе все равно\nпридется двигаться.
+ N: да, там ведь всё равно\nпридётся двигаться.
+ W: речь о VR-игре: там нужно двигаться, а не «тебе все равно придется»
+ +1 I got a few friends who've tried,\nbut it sounds like they're all havin' trouble. | у меня есть несколько друзей, которые пробовали,\nно, похоже, ни у кого не выходит.
+20 r309#4 [смысл; смысл]
+ -1 Yeah, I guess you'd still\nhave to move around. | да, там ведь всё равно\nпридётся двигаться.
+ E: I got a few friends who've tried,\nbut it sounds like they're all havin' trouble.
+ O: у меня есть несколько друзей, которые пробовали,\nно, похоже, у всех у них проблемы.
+ N: у меня есть несколько друзей, которые пробовали,\nно, похоже, ни у кого не выходит.
+ W: «they're all havin' trouble» — не получается выиграть, а не «у всех проблемы»
+ +1 Sooo, I want you to get a prize for me.\nYoung guy like you can do it no problem. Whaddya say? | так вот, я хочу, чтобы ты выиграл для меня приз.\nтакой молодой парень, как ты, справится без проблем. ну что скажешь?
+21 r309#6 [смысл; смысл]
+ -1 Right, it would be tough\nfor you to move around. | верно, тебе будет трудно\nпередвигаться.
+ E: I got a few friends who've tried,\nbut it sounds like they're all havin' trouble.
+ O: у меня есть несколько друзей, которые пробовали,\nно, похоже, у всех у них проблемы.
+ N: у меня есть несколько друзей, которые пробовали,\nно, похоже, ни у кого не выходит.
+ W: «they're all havin' trouble» — не получается выиграть, а не «у всех проблемы»
+ +1 You're a strapping young fella, so it'll be easy for you.\nGo win a little prize for me, huh? Whaddya say? | ты крепкий молодой парень, так что тебе будет легко.\nвыиграй для меня небольшой приз, а? ну что скажешь?

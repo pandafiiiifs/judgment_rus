@@ -1,0 +1,334 @@
+## speech_list_judge_main_c05
+1 r47#6
+ E: I didn't think you'd get here\nso quick, Officer Kuroiwa.
+ R: не думал, что вы так быстро \n доберётесь, офицер куроива.
+2 r48
+ E: Shintani, huh?
+ R: синтани, да?
+3 r49#4
+ E: ...Yeah.
+ R: ...да.
+4 r49#6
+ E: Uh-huh.
+ R: ага.
+5 r50
+ E4: His name has been coming up a lot lately.\nHe's the reason Hamura walked, after all.
+ E6: He's been coming up a lot lately.\nHe's the reason Hamura walked, after all.
+ R: его имя в последнее время часто всплывает.\nв конце концов, из-за него хамура вышел на свободу.
+6 r51#4
+ E: Perhaps... you couldn't stand his newfound fame,\nso you offed him?
+ R: возможно... вы не смогли вынести его новообретённую славу,\nпоэтому и прикончили его?
+7 r51#6
+ E: I see. Got too popular for you,\nso you offed him?
+ R: ясно. стал слишком популярен,\nпоэтому вы его и прикончили?
+8 r52#4
+ E: Huh?
+ R: а?
+9 r52#6
+ E: What?
+ R: что?
+10 r53#4
+ E: I heard you two weren't\nexactly on good terms.
+ R: я слышал, вы двое были не в\nлучших отношениях.
+11 r53#6
+ E: I hear you two weren't on good terms, either.
+ R: я слышал, вы двое тоже были \n не в лучших отношениях.
+12 r54#4
+ E: Do you greet everyone by\naccusing them of murder?
+ R: вы всех приветствуете,\nобвиняя в убийстве?
+13 r54#6
+ E: Nice. Jump to murder accusations\nbefore you even say hello.
+ R: здорово. сразу к обвинениям в убийстве,\nдаже не поздоровавшись.
+14 r55
+ E: Guess that's just how cops like you operate.
+ R: полагаю, так работают такие копы, как \n вы.
+15 r56#4
+ E: Forensics will be here soon.
+ R: криминалисты скоро будут здесь.
+16 r56#6
+ E: ...Forensics will be here soon.
+ R: ...криминалисты скоро будут здесь.
+17 r57#4
+ E: We will need you present as a resident of the property.\nAfter that, we'll need some time to investigate.
+ R: нам нужно ваше присутствие как жильца.\nпосле этого нам потребуется время для расследования.
+18 r57#6
+ E: You need to be present as a resident of the property.\nWe'll need time to investigate after that.
+ R: вам нужно присутствовать как жильцу.\nпосле этого нам потребуется время для расследования.
+19 r58#4
+ E: How long?
+ R: сколько?
+20 r58#6
+ E: How long are we talking?
+ R: сколько времени это займёт?
+21 r59#4
+ E: You'll have to find somewhere else\nto stay tonight, at the very least.
+ R: вам придется найти другое место,\nгде остановиться сегодня вечером, как минимум.
+22 r59#6
+ E: You'll need other accommodations\nfor tonight, at least.
+ R: вам нужно другое жильё\nкак минимум на сегодня.
+23 r60
+ E4: I don't have money for that...
+ E6: I don't have the money for that...
+ R: у меня нет на это денег...
+24 r61#4
+ E: Yet you can afford bribing a cop?
+ R: и всё же вы можете позволить \n себе подкупить копа?
+25 r61#6
+ E: Yet you have the cash\nto spare on bribing a cop?
+ R: и всё же у вас есть деньги,\nчтобы подкупить копа?
+26 r62#4
+ E: Ayabe's sources aren't even that reliable.
+ R: источники аябе не так уж надёжны.
+27 r62#6
+ E: Ayabe's intel isn't always accurate.
+ R: информация аябе не всегда точна.
+28 r63#4
+ E: Don't know what you mean.
+ R: не знаю, о чём вы.
+29 r63#6
+ E: Don't know what you're talking about.
+ R: не знаю, о чём вы говорите.
+30 r64#4
+ E: Oh, I'm sure you do.
+ R: о, я уверен, что знаете.
+31 r64#6
+ E: Listen. Don't underestimate the police.
+ R: слушайте. не стоит недооценивать полицию.
+32 r66#4
+ E: Yeah, sorry. I had to wait around\nfor the cops to get here.
+ R: да, извините. мне пришлось ждать,\nпока сюда приедет полиция.
+33 r66#6
+ E: ...Yeah. I had to wait around\nfor the cops to get here.
+ R: ...да. мне пришлось ждать,\nпока сюда приедет полиция.
+34 r67
+ E: Is Genda-sensei still at the office?
+ R: генда-сенсей всё ещё в офисе?
+35 r68
+ E: Yes. He wants to talk to you\nabout Shintani.
+ R: да. он хочет поговорить с вами\nо синтани.
+36 r69
+ E: As do I.\nHoshino, too.
+ R: как и я.\nхошино тоже.
+37 r70#4
+ E: Okay, I'll head over now.
+ R: хорошо, я сейчас же отправлюсь туда.
+38 r70#6
+ E: Okay. I'll head over now.
+ R: хорошо. я сейчас же отправлюсь туда.
+39 r71
+ E: See you soon.
+ R: до скорой встречи.
+40 r72#4
+ E: I know you've had a rough night, Yagami... But if you're\nup to it, can you tell us what happened to Shintani?
+ R: я знаю, у тебя была тяжёлая ночь, ягами... но если ты\nв состоянии, можешь рассказать нам, что случилось с синтани?
+41 r72#6
+ E: You've had a rough night, Yagami... but if you're up to it,\ncan you tell us what happened with Shintani?
+ R: у тебя была тяжёлая ночь, ягами... но если ты в состоянии,\nможешь рассказать нам, что случилось с синтани?
+42 r73#4
+ E: Saori-san was having trouble getting\nin touch with Shintani.
+ R: саори-сан не могла связаться\nс синтани.
+43 r73#6
+ E: ...Shintani-sensei wasn't answering any calls.
+ R: ...синтани-сенсей не отвечал на звонки.
+44 r74#4
+ E: So I decided to give him a call myself,\nsee what the deal was.
+ R: поэтому я решил сам ему позвонить,\nузнать, в чём дело.
+45 r74#6
+ E: At least, not from Saori-san.\nSo I thought I'd give him a call myself.
+ R: по крайней мере, от саори-сан.\nпоэтому я решил сам ему позвонить.
+46 r75
+ E: But when I dialed him up...\nI heard the phone ringing in my closet.
+ R: но когда я набрал его номер...\nя услышал звонок телефона в своём шкафу.
+47 r77#4
+ E: Shintani was killed the same way\nas all the others.
+ R: синтани был убит так же,\nкак и все остальные.
+48 r77#6
+ E: I found Shintani.\nJust like the Mole's other victims.
+ R: я нашёл синтани.\nточно так же, как и других жертв крота.
+49 r78#4
+ E: The others?\nDo you mean his eyes were...
+ R: остальные?\nты имеешь в виду, что его глаза были...
+50 r78#6
+ E: It looked like the Mole's work?\nYou mean Shintani-sensei's eyes were...?
+ R: похоже на дело рук крота?\nты имеешь в виду, что глаза синтани-сенсея были...?
+51 r79#4
+ E: Gouged out, yeah.
+ R: выколоты, да.
+52 r79#6
+ E: Yeah. Gouged out.
+ R: да. выколоты.
+53 r81#4
+ E: But Shintani's beef was with the Kyorei Clan.\nWhy would the Mole target him?
+ R: но у синтани были проблемы с кланом кёрей.\nзачем кроту преследовать его?
+54 r81#6
+ E: But the Kyorei were the ones after him.\nThere was no reason for the Mole to target him.
+ R: но за ним охотились кёрей.\nу крота не было причин преследовать его.
+55 r82#4
+ E: I'm not so sure... It sounded like he knew\nsomething when you talked earlier.
+ R: я не совсем уверен... похоже, он что-то знал,\nкогда вы разговаривали раньше.
+56 r82#6
+ E: But Shintani-sensei... He sounded like he knew something\nearlier today, right?
+ R: но синтани-сенсей... похоже, он что-то знал\nсегодня, верно?
+57 r83
+ E: Right.
+ R: верно.
+58 r84#4
+ E: Think this is some kind of yakuza pissing contest, do you?\nCome on! The Mole is way bigger than you know!
+ R: думаешь, это какая-то якудза собачится?\nда ладно! крот куда опаснее, чем ты думаешь!
+59 r84#6
+ E: You think this is just some yakuza dispute?\nThe Mole is bigger than any of that shit!
+ R: думаешь, это просто разборки якудза?\nкрот куда серьёзнее всей этой херни!
+60 r85#4
+ E: He probably knew more about the Mole than I did.\nAnd his source had to have been Hamura.
+ R: он, вероятно, знал о кроте больше, чем я.\nи его источником должен был быть хамура.
+61 r85#6
+ E: So he knew something about the Mole that I didn't.\nI'd guess... he heard something from Hamura.
+ R: значит, он знал о кроте то, чего не знал я.\nполагаю... он что-то услышал от хамуры.
+62 r86
+ E: Maybe they killed him to keep their secret safe.
+ R: может быть, они убили его, чтобы \n сохранить свой секрет в тайне.
+63 r87#4
+ E: But... why did he have to put\nShintani-sensei's body in your office?
+ R: но... зачем ему было класть\nтело синтани-сенсея в твой офис?
+64 r87#6
+ E: But, um... Why would the Mole have put Shintani-sensei...\nThat is, put his body in your office?
+ R: но, эм... зачем кроту было класть синтани-сенсея...\nто есть, класть его тело в твой офис?
+65 r88
+ E: Not sure.
+ R: не уверен.
+66 r89#4
+ E: Maybe to harass me,\nmaybe to scare me off their trail. Maybe both.
+ R: может, чтобы досадить мне,\nможет, чтобы сбить меня со следа. может, и то, и другое.
+67 r89#6
+ E: Maybe to harass me, maybe to scare me\noff their trail. Maybe both.
+ R: может, чтобы досадить мне, может, чтобы сбить меня\nсо следа. может, и то, и другое.
+68 r90
+ E: Yagami.
+ R: ягами.
+69 r91#4
+ E: Hm?
+ R: хм?
+70 r91#6
+ E: Yeah?
+ R: да?
+71 r92
+ E: You might wanna lay low for a bit.\nIt's not safe for you here.
+ R: тебе лучше залечь на дно на некоторое время.\nтебе здесь небезопасно.
+72 r93
+ E: Get outta town, go somewhere quiet.
+ R: уезжай из города, отправляйся куда-нибудь в \n тихое место.
+73 r94
+ E: If the Mole comes after you next...
+ R: если крот придёт за тобой следующим...
+74 r95#4
+ E: Right. I'll do just that, Genda-sensei.
+ R: хорошо. я так и сделаю, генда-сенсей.
+75 r95#6
+ E: Makes sense.\nI'll do just that, Genda-sensei.
+ R: есть смысл.\nя так и сделаю, генда-сенсей.
+76 r97#4
+ E: Y'know, I watched over Shintani\nsince his first day as a lawyer.
+ R: знаешь, я присматривал за синтани\nс его первого дня в качестве адвоката.
+77 r97#6
+ E: ...I've been watching over Shintani\nsince his first day.
+ R: ...я присматривал за синтани\nс его первого дня.
+78 r98
+ E: Kid had a good head on his shoulders.\nAnd a knack for the job I could never compete with.
+ R: у парня была хорошая голова на плечах.\nи талант к работе, с которым я никогда не мог соперничать.
+79 r99#4
+ E: But he didn't have the guts to succeed when push came\nto shove. Not the most persistent lawyer I've seen.
+ R: но у него не хватало смелости, чтобы добиться успеха, когда дело доходило\nдо сути. не самый упорный адвокат, которого я видел.
+80 r99#6
+ E: But... he didn't have the guts when push came to shove.\nNot the most persistent lawyer I've seen.
+ R: но... у него не хватало смелости, когда дело доходило до сути.\nне самый упорный адвокат, которого я видел.
+81 r100
+ E: Even so, he looked up to me.
+ R: и всё же он смотрел на \n меня с уважением.
+82 r101#4
+ E: Guess I took it for granted.\nThought he'd always be part of the team.
+ R: наверное, я принимал это как должное.\nдумал, он всегда будет частью команды.
+83 r101#6
+ E: Figured he'd always be part of the team here.\nTook him for granted.
+ R: думал, он всегда будет частью команды.\nпринимал его как должное.
+84 r102#4
+ E: When I first joined, Shintani-sensei was the one\nwho showed me the ropes. He was a reliable man.
+ R: когда я только пришёл, синтани-сенсей был тем,\nкто ввёл меня в курс дела. он был надёжным человеком.
+85 r102#6
+ E: When I first started working here, it was Shintani-sensei\nwho showed me the ropes of the job. He was my senpai.
+ R: когда я только начала работать здесь, синтани-сенсей\nввёл меня в курс дела. он был моим семпаем.
+86 r103
+ E: Or so you thought, right?
+ R: или ты так думала, верно?
+87 r104
+ E: Thanks for this, Yagami.
+ R: спасибо за это, ягами.
+88 r105#4
+ E: Come on, Saori-kun.\nI'll walk you to the station.
+ R: пойдем, саори-кун. \nя провожу тебя до станции.
+89 r105#6
+ E: Saori-kun... come on.\nI'll walk you to the station.
+ R: саори-кун... пойдем. \nя провожу тебя до станции.
+90 r106#4
+ E: Sure.
+ R: конечно.
+91 r106#6
+ E: Okay.
+ R: хорошо.
+92 r107#4
+ E: Feel free to stay here tonight, Yagami.
+ R: не стесняйся остаться здесь на ночь, \n ягами.
+93 r107#6
+ E: Feel free to stay here tonight.
+ R: не стесняйся остаться здесь на ночь.
+94 r108#4
+ E: I appreciate it.
+ R: я ценю это.
+95 r108#6
+ E: Thanks.
+ R: спасибо.
+96 r109
+ E4: What about you, Hoshino-kun?
+ E6: And you, Hoshino-kun?
+ R: а ты как, хошино-кун?
+97 r110
+ E: I think I'll work a little more\nbefore I head home.
+ R: я, пожалуй, еще немного поработаю \nпрежде чем отправиться домой.
+98 r111#4
+ E: If you say so. G'night.
+ R: ну, как хочешь. спокойной ночи.
+99 r111#6
+ E: If you say so.\nWell... 'Night.
+ R: ну, как хочешь. \nладно... спокойной ночи.
+100 r112#4
+ E: Good night, Boss.
+ R: спокойной ночи, босс.
+101 r112#6
+ E: Good night.
+ R: спокойной ночи.
+102 r114
+ E: (I need to go tell Genda-sensei\nwhat happened to Shintani...)
+ R: (мне нужно рассказать генде-сенсею \nо том, что случилось с синтани...)
+103 r115#4
+ E: Make yourself at home, Yagami-san.\nI'll leave you the key.
+ R: располагайся как дома, ягами-сан. \nя оставлю тебе ключ.
+104 r115#6
+ E: Make yourself at home, Yagami-san.\nHere, I'll even leave the key for you.
+ R: располагайся как дома, ягами-сан. \nвот, я даже оставлю тебе ключ.
+105 r116#4
+ E: You've been here way longer anyway.\nYou deserve it more than me.
+ R: ты все равно здесь дольше был. \nты заслуживаешь этого больше, чем я.
+106 r116#6
+ E: You've been here way longer than I have, anyway.\nYou ought to have it.
+ R: ты все равно здесь дольше меня был. \nтебе он нужнее.
+107 r117
+ E: Are you going out, Yagami-san?
+ R: ты куда-то идешь, ягами-сан?
+108 r118#4
+ E: ...Yeah?
+ R: ...да?
+109 r118#6
+ E: ...Hm?
+ R: ...хм?
+110 r119#4
+ E: There's, um...\nsomething I need to talk to you about.
+ R: тут, э-э... \nмне нужно кое-что тебе сказать.

@@ -1,0 +1,183 @@
+## speech_list_judge_main_c05
+1 r585#6 [калька; калька]
+ -1 So you finished collecting the sheets at around 10 AM,\nbut when you went to leave the hospital... | итак, вы закончили собирать простыни около 10 утра,\nно когда вы собрались уехать из больницы...
+ E: ...You found the body of the victim\nstashed in the flatbed of your truck.
+ O: ...вы обнаружили тело жертвы\nспрятанным в кузове вашего грузовика.
+ N: ...вы обнаружили, что в кузове вашего грузовика\nспрятано тело жертвы.
+ W: «found the body stashed» → не «обнаружили тело спрятанным»
+ +1 That's... what happened, yes. | именно так... все и было, да.
+2 r590#4 [калька; калька]
+ -1 I had a criminal assault on my record. I knew\nthe police would've suspected me if I went to them. | у меня была судимость за нападение. я знал,\nчто полиция заподозрит меня, если я к ним обращусь.
+ E: Aren't you forgetting the bad blood\nyou had with Waku-san?
+ O: вы забываете о вашей вражде\nс ваку-саном?
+ N: а вы не забыли о своей вражде\nс ваку-саном?
+ W: «aren't you forgetting» → не «вы забываете о вашей»
+ +1 Huh? | а?
+3 r590#6 [калька; калька]
+ -1 I had a criminal assault on my record.\nThe police would've suspected me if I went to them. So... | у меня была судимость за нападение.\nполиция заподозрила бы меня, если бы я к ним обратился. так что...
+ E: If I recall, there was some kind of trouble between\nyou and Waku-san, wasn't there?
+ O: если я правильно помню, между вами\nи ваку-саном были какие-то проблемы, не так ли?
+ N: если я правильно помню, у вас с ваку-саном\nбыли какие-то проблемы?
+ W: «wasn't there?» → не «не так ли?»
+ +1 What? | что?
+4 r593#4 [калька; калька]
+ -1 Bad blood?\nWhat are you talking about? | вражда?\nо чем вы говорите?
+ E: Three days before the murder, Waku-san claimed\nOkubo-kun here punched him and stole his wallet.
+ O: за три дня до убийства ваку-сан заявил,\nчто окубо-кун ударил его и украл его кошелек.
+ N: за три дня до убийства ваку-сан заявил,\nчто окубо-кун ударил его и украл кошелек.
+ W: лишнее «его» перед «кошелек»
+ +1 They told me all about it at the Center. | мне все рассказали в центре.
+5 r593#6 [калька; калька]
+ -1 Trouble? What are you talking about? | проблемы? о чем вы говорите?
+ E: Three days before the murder, Waku-san claimed\nOkubo-kun punched him and stole his wallet.
+ O: за три дня до убийства ваку-сан заявил,\nчто окубо-кун ударил его и украл его кошелек.
+ N: за три дня до убийства ваку-сан заявил,\nчто окубо-кун ударил его и украл кошелек.
+ W: лишнее «его» перед «кошелек»
+ +1 They told me all about it at the Center. | мне все рассказали в центре.
+6 r596#4 [единообразие; единообразие, имя/термин]
+ -1 When did you even ask? | когда ты вообще успел спросить?
+ E: While you were busy chatting up\nTerasawa-chan.
+ O: пока ты болтал\nс терасавой-чан.
+ N: пока ты болтал\nс терасавой-тян.
+ W: суффикс «-тян», как в глоссарии
+ +1 Even if I bitch about it,\nI'm still damn good at my job. | даже если я ворчу,\nя все равно чертовски хорош в своей работе.
+7 r596#6 [единообразие; единообразие, имя/термин]
+ -1 When did you have the time to ask that? | когда ты успел спросить об этом?
+ E: While you were busy chatting up\nTerasawa-chan.
+ O: пока ты болтал\nс терасавой-чан.
+ N: пока ты болтал\nс терасавой-тян.
+ W: суффикс «-тян», как в глоссарии
+ +1 Heh. I might complain the whole way,\nbut I still do my job. | хех. я могу ворчать всю дорогу,\nно я все равно делаю свою работу.
+8 r605#6 [калька; калька]
+ -1 Not the easiest thing to deal with, right? | непросто с этим справиться, правда?
+ E: Outta the blue, someone starts calling you a thief.\nProbably a pretty big shock.
+ O: ни с того ни с сего кто-то начинает называть тебя вором.\nнаверное, это был большой шок.
+ N: ни с того ни с сего кто-то начинает называть тебя вором.\nнаверное, ты был в шоке.
+ W: «probably a pretty big shock» → не «наверное, это был большой шок»
+ +1 So when the old man tried to hit you,\nyou just about hit him back. | поэтому, когда старик попытался ударить тебя,\nты чуть не ударил его в ответ.
+9 r608#6 [калька; калька]
+ -1 But I didn't hit him. | но я его не бил.
+ E: Right... You jumped to murder.
+ O: верно... ты перешел к убийству.
+ N: верно... и ты сразу убил его.
+ W: «you jumped to murder» → не «ты перешел к убийству»
+ +1 I couldn't... I'd never kill a man\nover something like that. | я не мог... я бы никогда не убил человека\nиз-за такой ерунды.
+10 r615#4 [смысл; смысл, имя/термин]
+ -1 Calm down! | успокойся!
+ E: Yagami-sensei...\nDo you believe me?
+ O: учитель ягами...\nвы мне верите?
+ N: ягами-сенсей...\nвы мне верите?
+ W: «-sensei» — почётный суффикс адвоката, а не «учитель»
+ +1 I do. | верю.
+11 r615#6 [смысл; смысл, имя/термин]
+ -1 Calm down! | успокойся!
+ E: Yagami-sensei...\nDo you really believe me?
+ O: учитель ягами...\nвы мне правда верите?
+ N: ягами-сенсей...\nвы мне правда верите?
+ W: то же, вариант #6
+ +1 I do. | верю.
+12 r618#4 [грамматика; ты/вы, род, склонение, имя/термин]
+ -1 Okay...\nThen next time, come alone. | хорошо...\nтогда в следующий раз приходи один.
+ E: Fine, I can take a hint. You and Yagami-sensei\ncan cuddle up all you want.
+ O: ладно, я поняла намёк. вы с учителем ягами\nможете обниматься сколько угодно.
+ N: ладно, я понял намёк. вы с ягами-сенсеем\nможете обниматься сколько угодно.
+ W: говорит синтани — мужской род; «учитель ягами» → «ягами-сенсей»
+ +1 Hey, you know that nurse,\nTerasawa-san? Cute girl. | эй, знаешь ту медсестру,\nтерасаву-сан? милая девушка.
+13 r625#4 [калька; калька]
+ -1 So Shintani just left you hanging, huh? | значит, синтани просто бросил тебя, да?
+ E: He's gotta learn some damn patience.
+ O: ему нужно научиться чёртовому терпению.
+ N: ему не помешало бы научиться\nхоть какому-то терпению.
+ W: «he's gotta learn some damn patience» → не «научиться чёртовому терпению»
+ +1 Maybe so... but this is my case now.\nI can handle it myself. | может быть... но теперь это моё дело.\nя сам справлюсь.
+14 r635#4 [калька; калька]
+ -1 Right, okay. | хорошо, ладно.
+ E: You mean that friend of yours, Saori-kun?
+ O: ты имеешь в виду ту свою \n подругу, саори-кун?
+ N: ты про ту свою\nподругу, саори-кун?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 She's got Shintani all riled up. | она разозлила синтани.
+15 r635#6 [калька; калька]
+ -1 Wait, what? | погоди, что?
+ E: You mean that friend of yours, Saori-kun?
+ O: ты имеешь в виду ту свою \n подругу, саори-кун?
+ N: ты про ту свою\nподругу, саори-кун?
+ W: «you mean» → не «ты имеешь в виду»
+ +1 Shintani's all bitter about her. | синтани из-за неё весь извёлся.
+16 r638#6 [калька; калька]
+ -1 Said he'd have been nicer to you\nif he knew you had pretty friends like her. | сказал, что был бы к тебе добрее,\nесли бы знал, что у тебя есть такие красивые подруги, как она.
+ E: Nothing's official yet anyway, guys.
+ O: в любом случае, ребята, пока ничего \n официального.
+ N: да и вообще, ребята, пока ничего\nофициального.
+ W: «anyway» → не «в любом случае»
+ +1 "Yet," you say?\nThe word speaks volumes. | "пока", говоришь?\nэто слово говорит о многом.
+17 r640#4 [калька; калька]
+ -1 Yet? That word says more than you think. | пока? это слово говорит больше, чем\nты думаешь.
+ E: Regardless, keep it on the downlow, okay?
+ O: в любом случае, держите это в \n секрете, ладно?
+ N: так или иначе, держите это в\nсекрете, ладно?
+ W: «regardless» → не «в любом случае»
+ +1 I'll keep my lips sealed. | я — могила.
+18 r640#6 [калька; калька]
+ -1 "Yet," you say?\nThe word speaks volumes. | "пока", говоришь?\nэто слово говорит о многом.
+ E: Regardless, no gossiping, okay?
+ O: в любом случае, никаких сплетен, ладно?
+ N: так или иначе, никаких сплетен, ладно?
+ W: то же, вариант #6
+ +1 I'll give you space, don't worry. | не волнуйтесь, я не буду вмешиваться.
+19 r642#4 [калька; калька]
+ -1 Regardless, keep it on the downlow, okay? | так или иначе, держите это в\nсекрете, ладно?
+ E: I'll keep my lips sealed.
+ O: мои губы запечатаны.
+ N: я — могила.
+ W: «I'll keep my lips sealed» → не «мои губы запечатаны»
+ +1 Mafuyu-kun's a prosecutor, right? Isn't it kinda\ntaboo for her to date a defense attorney? | мафую-кун — прокурор, верно? разве это не табу —\nвстречаться с адвокатом защиты?
+20 r644#4 [калька; калька]
+ -1 Mafuyu-kun's a prosecutor, right? Isn't it kinda\ntaboo for her to date a defense attorney? | мафую-кун — прокурор, верно? разве это не табу —\nвстречаться с адвокатом защиты?
+ E: Can we not do this?
+ O: можем мы не говорить об этом?
+ N: давайте не будем об этом?
+ W: «can we not do this?» → не «можем мы не говорить об этом?»
+ +1 Either way, guess the Okubo case comes first.\nWe're pleading innocent, yeah? | так или иначе, сначала дело окубо.\nмы будем настаивать на невиновности, да?
+21 r644#6 [калька; калька]
+ -1 Mafuyu-kun's a prosecutor, right?\nIsn't it kinda taboo to date the defense? | мафую-кун — прокурор, верно?\nразве не табу — встречаться с защитой?
+ E: Can we please stop talking about this?
+ O: можем мы, пожалуйста, перестать говорить об \n этом?
+ N: давайте, пожалуйста,\nсменим тему?
+ W: «can we please stop» → не «можем мы, пожалуйста, перестать»
+ +1 Either way, guess Shinpei Okubo comes first.\nYou're pleading innocent, yeah? | так или иначе, сначала синпей окубо.\nты будешь настаивать на невиновности, да?
+22 r645#4 [калька; калька]
+ -1 Can we not do this? | давайте не будем об этом?
+ E: Either way, guess the Okubo case comes first.\nWe're pleading innocent, yeah?
+ O: в любом случае, дело окубо на первом месте.\nмы будем настаивать на невиновности, да?
+ N: так или иначе, сначала дело окубо.\nмы будем настаивать на невиновности, да?
+ W: «either way» → не «в любом случае»
+ +1 That's the plan. | да, собираюсь.
+23 r645#6 [калька; калька]
+ -1 Can we please stop talking about this? | давайте, пожалуйста,\nсменим тему?
+ E: Either way, guess Shinpei Okubo comes first.\nYou're pleading innocent, yeah?
+ O: в любом случае, синпей окубо на первом месте.\nмы будем настаивать на невиновности, да?
+ N: так или иначе, сначала синпей окубо.\nты будешь настаивать на невиновности, да?
+ W: то же; «you're pleading» — «ты», а не «мы»
+ +1 That's the plan. | да, собираюсь.
+24 r646#4 [калька; калька]
+ -1 Either way, guess the Okubo case comes first.\nWe're pleading innocent, yeah? | так или иначе, сначала дело окубо.\nмы будем настаивать на невиновности, да?
+ E: That's the plan.
+ O: таков план.
+ N: да, собираюсь.
+ W: «that's the plan» → не «таков план» (тот же текст и оригинал, что у speech_list_judge_main_c08:table/#174:#4)
+ +1 What is your plan here?\nThis isn't gonna be an easy win. | и какой у тебя план?\nлегко выиграть не получится.
+25 r646#6 [калька; калька]
+ -1 Either way, guess Shinpei Okubo comes first.\nYou're pleading innocent, yeah? | так или иначе, сначала синпей окубо.\nты будешь настаивать на невиновности, да?
+ E: That's the plan.
+ O: таков план.
+ N: да, собираюсь.
+ W: «that's the plan» → не «таков план» (тот же текст и оригинал, что у speech_list_judge_main_c08:table/#174:#4)
+ +1 But how are you going to clinch it?\nDo you have a strategy? | но как ты собираешься этого добиться?\nу тебя есть стратегия?
+26 r647#4 [калька; калька]
+ -1 That's the plan. | да, собираюсь.
+ E: What is your plan here?\nThis isn't gonna be an easy win.
+ O: каков твой план?\nэто будет нелёгкая победа.
+ N: и какой у тебя план?\nлегко выиграть не получится.
+ W: «this isn't gonna be an easy win» → не «это будет нелёгкая победа»
+ +1 Well, I'm working on that. There's one piece\nof evidence that still bothers me. | ну, я работаю над этим. есть одна улика,\nкоторая меня всё ещё беспокоит.

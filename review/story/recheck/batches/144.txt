@@ -1,0 +1,176 @@
+## speech_list_judge_main_c12
+1 r532#6 [калька; калька]
+ -1 Guess we can take turns\nheadin' out to grab food. | думаю, мы можем по очереди\nвыходить за едой.
+ E: I'm ready when you are, man.
+ O: я готов, когда ты будешь готов, \n чувак.
+ N: я готов, как скажешь,\nчувак.
+ W: «я готов, когда ты будешь готов» — дословно
+ +1 Or you wanna rough him up\nsome more first? | или ты хочешь сначала\nещё помучить его?
+2 r535#4 [калька; калька]
+ -1 Hey, remind me what we're\ntrying to get outta him. | эй, напомни мне, что мы\nпытаемся из него вытащить.
+ E: Where we can get proof\nof the AD-9 experiments.
+ O: где мы можем получить доказательства \n. экспериментов ад-9.
+ N: где добыть доказательства\nэкспериментов с ад-9.
+ W: «где мы можем получить доказательства» — дословно
+ +1 Whether or not we actually get\nthat proof depends on us. | получим ли мы на самом деле\nэто доказательство, зависит от нас.
+3 r535#6 [калька; калька]
+ -1 Hey, remind me what\nwe're trying to get outta him. | эй, напомни мне, что мы\nпытаемся из него вытащить.
+ E: Where we can get proof of\nAD-9's human experiments.
+ O: где мы можем получить доказательства \n. экспериментов над людьми ад-9.
+ N: где добыть доказательства\nэкспериментов ад-9 над людьми.
+ W: то же
+ +1 After that, it's up to us to get it. | а после этого уже от нас\nзависит, добудем ли мы их.
+4 r536#6 [калька; калька]
+ -1 Where we can get proof of\nAD-9's human experiments. | где добыть доказательства\nэкспериментов ад-9 над людьми.
+ E: After that, it's up to us to get it.
+ O: а после этого, уже от нас \n зависит, как его получить.
+ N: а после этого уже от нас\nзависит, добудем ли мы их.
+ W: «как его получить» — смысл «добудем ли»
+ +1 Who were those guys\nat the batting center? | кто были те парни\nв бейсбольном центре?
+5 r554#6 [калька; калька]
+ -1 Yes... sir... | да... сэр...
+ E: ...Look, think about this rationally!\nIchinose-san knows I've been abducted.
+ O: ...послушайте, подумайте об этом рационально!\nичиносэ-сан знает, что меня похитили.
+ N: ...послушайте, подумайте здраво!\nичиносэ-сан знает, что меня похитили.
+ W: «think about this rationally» → не «подумайте об этом рационально»
+ +1 If you don't release me this instant,\nmore of them could rush this place at any time! | если вы меня немедленно не отпустите,\nсюда в любой момент может ворваться ещё больше его людей!
+6 r556#4 [калька; калька]
+ -1 More of them could rush in here\nany minute if you don't release me...! | ещё больше его людей могут ворваться сюда\nв любую минуту, если вы меня не отпустите...!
+ E: Eh. If you haven't noticed, we've got this\nwhole "fighting" thing pretty down by now.
+ O: да уж. если вы не заметили, мы уже довольно хорошо\nосвоили это "боевое" дело.
+ N: да уж. если вы не заметили, драться\nмы уже научились неплохо.
+ W: «освоили это "боевое" дело» — дословно
+ +1 Next question. It's about what happened\nthree years ago. | следующий вопрос. о том, что произошло\nтри года назад.
+7 r560#6 [калька; калька]
+ -1 Yes? | да?
+ E: An Alzheimer's patient at the ADDC was murdered.\nHis body, found buried far out in the mountains.
+ O: пациент с болезнью альцгеймера в addc был убит.\nего тело нашли похороненным далеко в горах.
+ N: в addc убили пациента с болезнью альцгеймера.\nего тело нашли зарытым далеко в горах.
+ W: «нашли похороненным» — калька
+ +1 They said it was\ndone by Shinpei Okubo. | считалось, что это\nсделал шинпэй окубо.
+8 r563#4 [грамматика; ты/вы, род, склонение]
+ -1 At the time,\nShinpei Okubo was thought to be the killer. | в то время\nсчиталось, что убийцей был шинпэй окубо.
+ E: But the truth is, it was an unforeseen consequence\nof AD-9, which Shono had administered to this Waku-san.
+ O: но правда в том, что это было непредвиденным последствием\nдействия ad-9, который шоно ввёл этому ваку-сан.
+ N: но на самом деле это было непредвиденное действие\nad-9, который шоно ввёл ваку-сану.
+ W: «этому ваку-сан» — не склонено
+ +1 You knew, didn't you? | вы знали, не так ли?
+9 r572#4 [калька; калька]
+ -1 I'm sorry, I can't say any more than that. If I did, I...\nPlease, just give me some time to figure things out! | извините, больше я ничего сказать не могу. если скажу, то...\nпожалуйста, дайте мне время всё обдумать!
+ E: Time's one thing I don't have. Shinpei Okubo's about\nto get executed for a murder he didn't commit.
+ O: время — это то, чего у меня нет. шинпэя окубо\nсобираются казнить за убийство, которого он не совершал.
+ N: вот времени-то у меня и нет. шинпэя окубо\nвот-вот казнят за убийство, которого он не совершал.
+ W: «время — это то, чего у меня нет» — дословно
+ +1 Huh...? | а...?
+10 r579#4 [калька; калька]
+ -1 Of course not! | конечно, нет!
+ E: Then start talking!
+ O: тогда начинайте говорить!
+ N: тогда говорите!
+ W: «then start talking» → не «тогда начинайте говорить»
+ +1 Nobody's gonna come help you now. | никто не придёт вам на помощь.
+11 r579#6 [калька; калька]
+ -1 Of course not! | конечно, нет!
+ E: Then start talking!
+ O: тогда начинайте говорить!
+ N: тогда говорите!
+ W: «then start talking» → не «тогда начинайте говорить»
+ +1 Nobody's gonna come\nhelp you now. | никто не придёт\nвам на помощь.
+12 r584#4 [смысл; смысл]
+ -1 Kido's already a broken man. | кидо уже сломленный человек.
+ E: My guess? At this point,\nhe's just desperate to save his own skin.
+ O: как думаешь? на данный момент\nон просто отчаянно пытается спасти свою шкуру.
+ N: по-моему, сейчас он просто\nотчаянно пытается спасти свою шкуру.
+ W: «my guess?» — «по-моему», а не вопрос «как думаешь?»
+ +1 Yeah... I guess so. | да... наверное, так.
+13 r584#6 [смысл; смысл]
+ -1 Kido's already a broken man. | кидо уже сломленный человек.
+ E: My guess? At this point, he's just desperate\nto save his own skin.
+ O: как думаешь? на данный момент он просто отчаянно\nпытается спасти свою шкуру.
+ N: по-моему, сейчас он просто отчаянно\nпытается спасти свою шкуру.
+ W: то же
+ +1 True. | верно.
+14 r588#4 [калька; калька]
+ -1 I'm sure giving Kido some time to stew'll make him realize talking's\nthe only option. We'll keep an eye on him in the meantime. | уверен, если дать кидо повариться в собственном соку,\nон поймёт, что выхода нет. а мы пока присмотрим за ним.
+ E: Thanks, Sugiura.\nI appreciate it.
+ O: спасибо, сугиура.\nя ценю это.
+ N: спасибо, сугиура.\nвыручаешь.
+ W: «I appreciate it» → не «я ценю это»
+ +1 Hey, even a guy like you needs to take breaks.\nYou've been up and out all freaking day. | слушай, даже такому парню, как ты, нужно отдыхать.\nты был на ногах и в делах весь чёртов день.
+15 r590#6 [калька; калька]
+ -1 We're gonna be fine. <font_kind=yakuza_italic>You're</font_kind> the one\nwho's been up and out all freaking day. | с нами всё будет в порядке. это ты\nбыл на ногах и в делах весь чёртов день.
+ E: Feel like talking yet?
+ O: хотите поговорить?
+ N: готовы говорить?
+ W: «feel like talking yet?» → не «хотите поговорить?»
+ +1 ...Okay. | ...ладно.
+16 r600#4 [грамматика; ты/вы, род, склонение]
+ -1 Good to go, Yagami-san?\nKido's had enough time to think. | готов, ягами-сан?\nу кидо было достаточно времени, чтобы подумать.
+ E: Is that all Shono told you?
+ O: это всё, что шоно тебе рассказал?
+ N: это всё, что шоно вам рассказал?
+ W: ягами говорит кидо «вы»
+ +1 There's gotta be more. | должно быть что-то ещё.
+17 r600#6 [грамматика; ты/вы, род, склонение]
+ -1 Good to go, Yagami-san?\nKido's had enough time to think. | готов, ягами-сан?\nу кидо было достаточно времени, чтобы подумать.
+ E: Is that all Shono told you?
+ O: это всё, что шоно тебе рассказал?
+ N: это всё, что шоно вам рассказал?
+ W: ягами говорит кидо «вы»
+ +1 There's gotta be more. | должно быть что-то ещё.
+18 r604#4 [единообразие; единообразие]
+ -1 Waku-san wasn't the only person\nShono killed, was he? | ваку-сан был не единственным, кого убил\nшоно, верно?
+ E: No. He needed Shinpei Okubo\nto take the fall...
+ O: нет. ему нужно было, чтобы окубо \n шинпей взял вину на себя...
+ N: нет. ему нужно было, чтобы шинпей окубо\nвзял вину на себя...
+ W: японский порядок «окубо шинпей» — в тексте везде «имя фамилия»
+ +1 ...And murdered Emi Terasawa\nto accomplish that. | ...и для этого убил\nэми терасаву.
+19 r604#6 [единообразие; единообразие]
+ -1 Shono didn't stop at one death, right? | шоно не остановился на одной смерти,\nверно?
+ E: He needed Shinpei Okubo\nto take the fall... so...
+ O: ему нужно было, чтобы окубо шинпей \n взял вину на себя... так что...
+ N: ему нужно было, чтобы шинпей окубо\nвзял вину на себя... так что...
+ W: то же
+ +1 ...He murdered Emi Terasawa. | ...он убил эми терасаву.
+20 r605#4 [единообразие; единообразие]
+ -1 No. He needed Shinpei Okubo\nto take the fall... | нет. ему нужно было, чтобы шинпей окубо\nвзял вину на себя...
+ E: ...And murdered Emi Terasawa\nto accomplish that.
+ O: ...и убил терасаву эми, чтобы добиться \n этого.
+ N: ...и для этого убил\nэми терасаву.
+ W: японский порядок «терасаву эми» — в тексте везде «имя фамилия»
+ +1 So you <font_kind=yakuza_italic>did</font_kind> know! | так ты знал!
+21 r605#6 [единообразие; единообразие]
+ -1 He needed Shinpei Okubo\nto take the fall... so... | ему нужно было, чтобы шинпей окубо\nвзял вину на себя... так что...
+ E: ...He murdered Emi Terasawa.
+ O: ...он убил терасаву эми.
+ N: ...он убил эми терасаву.
+ W: то же
+ +1 So you <font_kind=yakuza_italic>did</font_kind> know! | так ты знал!
+22 r607#4 [калька; калька]
+ -1 So you <font_kind=yakuza_italic>did</font_kind> know! | так ты знал!
+ E: Save it, Sugiura.\nWe're not done yet.
+ O: прибереги это, сугиура.\nмы ещё не закончили.
+ N: погоди, сугиура.\nмы ещё не закончили.
+ W: «save it» → не «прибереги это»
+ +1 Fuck that! | пошёл ты!
+23 r607#6 [калька; калька]
+ -1 So you <font_kind=yakuza_italic>did</font_kind> know! | так ты знал!
+ E: We're not done talking yet.\nSave it.
+ O: мы ещё не закончили разговор.\nприбереги это.
+ N: мы ещё не закончили разговор.\nпогоди.
+ W: то же
+ +1 Dammit! | чёрт!
+24 r612#4 [смысл; смысл]
+ -1 Don't you already know!? | разве ты ещё не знаешь!?
+ E: You had Hashiki murdered.
+ O: ты убил хашики.
+ N: ты заказал убийство хашики.
+ W: «had Hashiki murdered» — заказал убийство, а не «убил»
+ +1 I didn't!\nIt wasn't me! | я не...! это был не я!
+25 r612#6 [смысл; смысл]
+ -1 Do I have to say it!?\nYou know what happened! | мне обязательно говорить!?\nты знаешь, что случилось!
+ E: ...You had Hashiki murdered.
+ O: ...ты убил хашики.
+ N: ...ты заказал убийство хашики.
+ W: то же
+ +1 That wasn't my fault! | это не моя вина!

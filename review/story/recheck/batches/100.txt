@@ -1,0 +1,162 @@
+## speech_list_judge_main_c08
+1 r4#4 [калька; калька]
+ -1 Hey, good luck down at the station. | эй, удачи тебе в участке.
+ E: It seems the news of Ayabe's arrest\nis spreading like wildfire.
+ O: похоже, новость об аресте аябе\nраспространяется как лесной пожар.
+ N: похоже, новость об аресте аябе\nразлетелась мгновенно.
+ W: «spreading like wildfire» → не «распространяется как лесной пожар»
+ +1 An on-duty detective, arrested\nfor murder. Now this is a shock. | действующий детектив, арестованный\nза убийство. вот это шок.
+2 r4#6 [калька; калька]
+ -1 Hey, good luck down at the station. | эй, удачи тебе в участке.
+ E: News of Ayabe's arrest traveled fast.\nIt's spreading like wildfire.
+ O: новости об аресте аябе разлетелись мгновенно.\nони распространяются, как лесной пожар.
+ N: новость об аресте аябе разлетелась мгновенно.\nо нём уже все говорят.
+ W: то же, вариант #6
+ +1 An active detective, arrested for murder.\nShocking development, huh? | действующий детектив, арестованный за убийство.\nшокирующая новость, да?
+3 r8#4 [калька; калька]
+ -1 This is Hoshino-sensei, from the Genda Law Office.\nHe's young, but he's reliable. | это хошино-сенсей, из юридической фирмы "генда".\nон молод, но надежен.
+ E: Oh, here I thought the great\nTakayuki Yagami would represent me.
+ O: о, а я думал, что великий\nтакаюки ягами будет меня представлять.
+ N: о, а я-то думал, меня будет защищать\nсам великий такаюки ягами.
+ W: «represent» в суде → «защищать», не «представлять»
+ +1 It's been years since\nI've defended someone in court. | я уже много лет\nникого не защищал в суде.
+4 r8#6 [калька; калька]
+ -1 This is Hoshino-sensei, from the Genda Law Office.\nHe's young, but he's reliable. | это хошино-сенсей из юридической фирмы "генда".\nон молод, но надёжен.
+ E: Hey, I thought you were\nrepresenting me.
+ O: эй, я думал, ты будешь\nменя представлять.
+ N: эй, я думал, ты будешь\nменя защищать.
+ W: то же
+ +1 It's been years since I've\ndefended someone in court. | я уже много лет никого\nне защищал в суде.
+5 r9#4 [калька; калька]
+ -1 Oh, here I thought the great\nTakayuki Yagami would represent me. | о, а я-то думал, меня будет защищать\nсам великий такаюки ягами.
+ E: It's been years since\nI've defended someone in court.
+ O: прошли годы с тех пор, как\nя защищал кого-то в суде.
+ N: я уже много лет\nникого не защищал в суде.
+ W: «it's been years since» → не «прошли годы с тех пор, как»
+ +1 I'll still be gathering all the evidence,\nthough. Don't worry, it worked for Hamura. | но улики я всё равно буду собирать сам.\nне волнуйся, в деле хамуры это сработало.
+6 r9#6 [калька; калька]
+ -1 Hey, I thought you were\nrepresenting me. | эй, я думал, ты будешь\nменя защищать.
+ E: It's been years since I've\ndefended someone in court.
+ O: прошли годы с тех пор, как я\nзащищал кого-то в суде.
+ N: я уже много лет никого\nне защищал в суде.
+ W: то же
+ +1 I'll still be gathering all the evidence, though.\nDon't worry, it worked for Hamura. | но улики я всё равно буду собирать сам.\nне волнуйся, в деле хамуры это сработало.
+7 r10#4 [грамматика; ты/вы, род, склонение]
+ -1 It's been years since\nI've defended someone in court. | я уже много лет\nникого не защищал в суде.
+ E: I'll still be gathering all the evidence,\nthough. Don't worry, it worked for Hamura.
+ O: но я все равно буду собирать все улики.\nне волнуйтесь, это сработало с хамурой.
+ N: но улики я всё равно буду собирать сам.\nне волнуйся, в деле хамуры это сработало.
+ W: ягами и аябе на «ты» (см. #6), а не «не волнуйтесь»; «сработало с хамурой» — калька
+ +1 I'm Hoshino. I'll do whatever\nit takes to clear your name. | я хошино. я сделаю всё,\nчтобы доказать вашу невиновность.
+8 r10#6 [калька; калька]
+ -1 It's been years since I've\ndefended someone in court. | я уже много лет никого\nне защищал в суде.
+ E: I'll still be gathering all the evidence, though.\nDon't worry, it worked for Hamura.
+ O: но я всё равно буду собирать улики.\nне волнуйся, это сработало с хамурой.
+ N: но улики я всё равно буду собирать сам.\nне волнуйся, в деле хамуры это сработало.
+ W: «it worked for Hamura» → в деле хамуры
+ +1 I'm Hoshino.\nI'm here to help. | я хошино.\nя пришёл вам помочь.
+9 r11#4 [калька; калька]
+ -1 I'll still be gathering all the evidence,\nthough. Don't worry, it worked for Hamura. | но улики я всё равно буду собирать сам.\nне волнуйся, в деле хамуры это сработало.
+ E: I'm Hoshino. I'll do whatever\nit takes to clear your name.
+ O: я хошино. я сделаю все,\nчтобы очистить ваше имя.
+ N: я хошино. я сделаю всё,\nчтобы доказать вашу невиновность.
+ W: «clear your name» → не «очистить ваше имя»
+ +1 You sure, kid? | ты уверен, парень?
+10 r11#6 [калька; калька]
+ -1 I'll still be gathering all the evidence, though.\nDon't worry, it worked for Hamura. | но улики я всё равно буду собирать сам.\nне волнуйся, в деле хамуры это сработало.
+ E: I'm Hoshino.\nI'm here to help.
+ O: я хошино.\nя здесь, чтобы помочь.
+ N: я хошино.\nя пришёл вам помочь.
+ W: «I'm here to help» → не «я здесь, чтобы помочь»
+ +1 ...You sure? | ...ты уверен?
+11 r14#4 [калька; калька]
+ -1 Shintani was practically your boss,\nyeah? If I'm really the killer... | синтани был практически твоим начальником,\nда? если я действительно убийца...
+ E: Well, I mean...\nYou're not the killer, right?
+ O: ну, я имею в виду...\nты же не убийца, верно?
+ N: ну, то есть...\nты же не убийца, верно?
+ W: «I mean» → не «я имею в виду»
+ +1 He's not the killer, is he? | он же не убийца, правда?
+12 r14#6 [калька; калька]
+ -1 Shintani was practically your boss, yeah?\nIf I'm really the killer... | синтани был практически твоим начальником, да?\nесли я действительно убийца...
+ E: Well, I mean... You're <font_kind=yakuza_italic>not</font_kind> the killer,\nare you?
+ O: ну, я имею в виду... ты же не убийца,\nтак ведь?
+ N: ну, то есть... ты же не убийца,\nтак ведь?
+ W: то же
+ +1 Uh... Right? He's <font_kind=yakuza_italic>not</font_kind>, is he? | э... правда? он же не убийца?
+13 r30#4 [калька; калька]
+ -1 And apparently, the marks on the bullet\nthat killed Shintani matched my gun's rifling. | и, видимо, следы на пуле,\nкоторой убили синтани, совпали с нарезами моего пистолета.
+ E: So your gun must have\nkilled Shintani-sensei.
+ O: значит, твой пистолет точно\nубил синтани-сенсея.
+ N: значит, синтани-сенсея точно\nубили из твоего пистолета.
+ W: «your gun must have killed» → не «твой пистолет убил»
+ +1 Yeah, it was the murder weapon for sure. | да, это точно было орудие убийства.
+14 r32#4 [калька; калька]
+ -1 Yeah, it was the murder weapon for sure. | да, это точно было орудие убийства.
+ E: So someone used my gun to commit\nthe crime, and I'm being set up.
+ O: значит, кто-то использовал мой пистолет, чтобы совершить\nпреступление, и меня подставили.
+ N: значит, кто-то совершил преступление\nиз моего пистолета, чтобы меня подставить.
+ W: «used my gun to commit the crime» → не «использовал мой пистолет, чтобы совершить»
+ +1 <color=ｍonologue>(Someone went through the trouble of stealing\na <font_kind=yakuza_italic>detective's</font_kind> gun just to kill Shintani?)</color> | <color=ｍonologue>(кто-то потрудился украсть пистолет\nу детектива, только чтобы убить синтани?)</color>
+15 r38#4 [смысл; смысл]
+ -1 Yeah, I remember.\nThat was my first time meeting Kuroiwa. | да, помню.\nтогда я впервые встретил куроиву.
+ E: I hung around after you guys beat it.\nWasn't a while 'til I decided to go home.
+ O: я задержался после того, как вы ушли.\nпрошло немало времени, прежде чем я решил пойти домой.
+ N: я задержался после того, как вы ушли.\nвскоре и я решил пойти домой.
+ W: «wasn't a while 'til» — вскоре, а не «прошло немало времени»
+ +1 Thing is, I don't remember\nwhat happened next. | дело в том, что я не помню,\nчто случилось потом.
+16 r38#6 [смысл; смысл]
+ -1 Yeah, I remember.\nThat was my first time meeting Kuroiwa. | да, помню.\nтогда я впервые встретил куроиву.
+ E: I hung around after you guys beat it.\nWasn't a while 'til I decided to go home.
+ O: я задержался после того, как вы ушли.\nпрошло немало времени, прежде чем я решил пойти домой.
+ N: я задержался после того, как вы ушли.\nвскоре и я решил пойти домой.
+ W: «wasn't a while 'til» — вскоре, а не «прошло немало времени»
+ +1 Thing is... I don't remember\nwhat happened next. | дело в том... я не помню,\nчто случилось потом.
+17 r44#4 [калька; калька]
+ -1 Close to the bar, I bet... but I'm not sure.\nIt all happened so damn fast. | рядом с баром, наверное... но я не уверен.\nвсё произошло так чертовски быстро.
+ E: Some great detective work there.
+ O: отличная детективная работа.
+ N: ну ты и сыщик.
+ W: сарказм «some great detective work there» → не «отличная детективная работа»
+ +1 Whaddya expect? Whoever knocked me out moved me,\ntoo. That just fucks with things even more. | а чего ты хотел? тот, кто меня вырубил,\nещё и перетащил меня. от этого всё только запутаннее.
+18 r44#6 [калька; калька]
+ -1 Close to the bar, I bet... but I'm not sure.\nIt all happened so damn fast. | рядом с баром, наверное... но я не уверен.\nвсё произошло так чертовски быстро.
+ E: Some great detective work there.
+ O: отличная детективная работа.
+ N: ну ты и сыщик.
+ W: сарказм «some great detective work there» → не «отличная детективная работа»
+ +1 Whaddya expect? Whoever knocked me out\nmoved me, too. That just fucks with things even more. | а чего ты хотел? тот, кто меня вырубил,\nещё и перетащил меня. от этого всё только запутаннее.
+19 r47#4 [калька; калька]
+ -1 Moved you to where? | куда тебя перетащили?
+ E: Random bench, over in\nthe Kamurocho Children's Park.
+ O: на случайную скамейку\nв детском парке камурочо.
+ N: на какую-то скамейку\nв детском парке камурочо.
+ W: «random bench» → не «случайную скамейку»
+ +1 Not a soul around when I came to. | когда я очнулся, вокруг ни души.
+20 r60#4 [смысл; смысл]
+ -1 ...then put it back where they found it,\nall within the course of an hour. | ...а потом вернул его на место,\nи всё это в течение часа.
+ E: So the only thing missing was a bullet?
+ O: так что пропала только пуля?
+ N: значит, не хватало только одного патрона?
+ W: «missing a bullet» — в магазине недостаёт патрона, а не «пропала пуля»
+ +1 Not even that, if you'd believe it.\nThey got rid of any sign it'd ever been used. | представь себе, даже патроны все на месте.\nони избавились от любых следов того, что из него стреляли.
+21 r60#6 [смысл; смысл]
+ -1 ...then put it back where they found it.\nAll within the course of an hour. | ...а потом вернул его на место.\nи всё это в течение часа.
+ E: Just... missing a bullet?
+ O: только... пуля пропала?
+ N: только... одного патрона не хватало?
+ W: то же
+ +1 Not even that, if you'd believe it.\nThey got rid of any sign it'd ever been used. | представь себе, даже патроны все на месте.\nони избавились от любых следов того, что из него стреляли.
+22 r61#4 [смысл; смысл]
+ -1 So the only thing missing was a bullet? | значит, не хватало только одного патрона?
+ E: Not even that, if you'd believe it.\nThey got rid of any sign it'd ever been used.
+ O: даже её нет, поверишь ли.\nони избавились от любых следов использования.
+ N: представь себе, даже патроны все на месте.\nони избавились от любых следов того, что из него стреляли.
+ W: «not even that» — даже патрон не пропал; «даже её нет» — бессмыслица
+ +1 Maybe if we look at the bullet\nfrom Shintani's body... | может, если мы посмотрим на пулю\nиз тела синтани...
+23 r61#6 [смысл; смысл]
+ -1 Just... missing a bullet? | только... одного патрона не хватало?
+ E: Not even that, if you'd believe it.\nThey got rid of any sign it'd ever been used.
+ O: даже её нет, поверишь ли.\nони избавились от любых следов использования.
+ N: представь себе, даже патроны все на месте.\nони избавились от любых следов того, что из него стреляли.
+ W: «not even that» — даже патрон не пропал; «даже её нет» — бессмыслица
+ +1 Maybe... if we look at the bullet\nfrom Shintani's body... | может... если мы посмотрим на пулю\nиз тела синтани...

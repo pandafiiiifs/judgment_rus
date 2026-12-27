@@ -1,0 +1,1603 @@
+﻿num	file	columns	cells	en
+1	en/continue_info_tips_condition.bin	#1	26	Hint
+2	en/continue_info_tips_condition.bin	#2	1	Move left or right to navigate around obstacles preemptively.\nAvoiding these obstacles beforehand will eliminate the need to press any prompts.
+3	en/continue_info_tips_condition.bin	#2	1	Be mindful of where your target is looking. If you enter the target's field of view, their Caution Gauge will rise, so keep your distance and stay out of sight as much as possible.
+4	en/continue_info_tips_condition.bin	#2	1	Locate a spot to take cover when the target turns around. If there is a hiding place nearby, you can take cover there by pressing <symbol=button_maru>. There is no risk of getting spotted by the target while hiding for cover.
+5	en/continue_info_tips_condition.bin	#2	1	Be careful not to get too close to your target. Your risk of being spotted increases substantially if you get too close, so make sure to keep a proper distance.
+6	en/continue_info_tips_condition.bin	#2	1	You can perform various EX Actions as the EX Gauge charges up.\nEX Actions deal an incredible amount of damage, and come in handy when you're in a pinch.
+7	en/continue_info_tips_condition.bin	#2	1	Use recovery items whenever your health starts running low.\nYou can use items by either setting them as your shortcuts or navigating through the Items App.
+8	en/continue_info_tips_condition.bin	#2	1	If you want to improve your skills, go to the Pause Menu and open up the Skills App.\nPowering up your skills will help you defeat powerful enemies.\nNote that learning new skills requires SP.
+9	en/continue_info_tips_condition.bin	#2	1	Find the bomb hidden somewhere in the city before the timer runs out.\nThe bomber gave you a hint that should be at least somewhat related to a location in town.
+10	en/continue_info_tips_condition.bin	#2	1	Complete the objectives before the time limit reaches 0.\nIf you can't find the required object, it might be hiding behind something.\nTry looking from a different angle to change up your perspective.
+11	en/continue_info_tips_condition.bin	#2	1	Make sure you review the objectives before taking your picture, and be careful to avoid drawing your target's attention.
+12	en/continue_info_tips_condition.bin	#2	1	Your target might notice you if you get too close to them or move into their line of sight.\nKeep your distance from the target and wait for the right moment to get that perfect shot.
+13	en/continue_info_tips_condition.bin	#2	1	Take a picture that satisfies all the objectives on the right side of the screen.\nYou can raise your camera long before all of them will be checked, so wait until the opportunity is right!
+14	en/continue_info_tips_condition.bin	#2	1	Take your picture at just the right moment in order to satisfy all the objectives.\nThese objectives will be displayed on the right side of the screen.\nMake sure all the objectives are checked off before you take the shot.
+15	en/continue_info_tips_condition.bin	#2	4	"""CAUTION"" will display onscreen whenever an enemy targets your drone.\nQuickly maneuver your drone to avoid incoming attacks whenever you see this appear."
+16	en/continue_info_tips_condition.bin	#2	1	Successfully pick the lock within the time limit. Lifting a pin too high may reset all the work you've done so far, so be sure to move the pins delicately.
+17	en/continue_info_tips_condition.bin	#2	1	Matsugane is more frail than you. Prioritize helping him, especially if he gets surrounded.
+18	en/continue_info_tips_condition.bin	#2	1	When battles are timed, you've got to make the most of your damage. Remember that the Tiger Style has single, high-powered attacks, while the Crane Style can deal with large enemy groups effectively. Moreover, EX Actions pause the timer, so use them liberally.
+19	en/continue_info_tips_condition.bin	#2	1	Mafuyu isn't used to combat and will go down quickly. Prioritize helping her, especially when she's surrounded.
+20	en/continue_info_tips_condition.bin	#2	1	Let your EX Gauge charge. EX Actions deal an incredible amount of damage and can be valuable in a pinch.
+21	en/continue_info_tips_condition.bin	#2	1	Use a recovery item when your health runs low. You can set them to a shortcut or navigate to them through the Items app.
+22	en/continue_info_tips_condition.bin	#2	1	Improve your skills through the Skills App by using SP. This should help give you an edge in battle.
+23	en/continue_info_tips_condition.bin	#2	1	The Tiger Style is better suited to single, powerful foes. Unlike Crane, it can not only break enemy guards, but also makes you less likely to falter when blocked. It also contains some of your most powerful skills.
+24	en/continue_info_tips_condition.bin	#2	1	The Tiger Style is better suited to single, powerful foes. To avoid Deadly Attacks, note that the enemy will be enveloped with an intense aura, and use wall kicks or EX Boosts to maximize your effectiveness against them.
+25	en/controller_guide.bin	message	1	Mahjong
+26	en/controller_guide.bin	#2	21	Pause / Quit
+27	en/controller_guide.bin	#2,message	40	View Controls
+28	en/controller_guide.bin	#2	2	Select Tile
+29	en/controller_guide.bin	#2	1	Check Discard
+30	en/controller_guide.bin	#2	1	View Tutorial
+31	en/controller_guide.bin	#2	1	Toggle Command Display
+32	en/controller_guide.bin	#2	9	Confirm
+33	en/controller_guide.bin	#2,#6	13	Cancel
+34	en/controller_guide.bin	message	2	Batting Center
+35	en/controller_guide.bin	#2	2	Move Swing Cursor
+36	en/controller_guide.bin	#2	4	View Rules
+37	en/controller_guide.bin	#2	2	Swing Bat / Confirm
+38	en/controller_guide.bin	message	1	Darts
+39	en/controller_guide.bin	#2	9	Move Cursor
+40	en/controller_guide.bin	#2	1	Confirm / Throw
+41	en/controller_guide.bin	#2	1	Move Camera (On Opponent's Turn)
+42	en/controller_guide.bin	message	1	Karaoke (Singing)
+43	en/controller_guide.bin	message	1	Karaoke (Backup)
+44	en/controller_guide.bin	message	1	UFO Catcher
+45	en/controller_guide.bin	#2	2	Move Camera Left / Right
+46	en/controller_guide.bin	#2	1	Insert 500 Yen
+47	en/controller_guide.bin	#2	1	Move Crane
+48	en/controller_guide.bin	#2	4	Quit
+49	en/controller_guide.bin	message	1	Blackjack
+50	en/controller_guide.bin	#2	2	Select Action / Change Bet
+51	en/controller_guide.bin	#2	2	Use Item
+52	en/controller_guide.bin	#2	8	Move Camera
+53	en/controller_guide.bin	message	1	Poker
+54	en/controller_guide.bin	#2	2	Select Action
+55	en/controller_guide.bin	message	1	Chase and Capture
+56	en/controller_guide.bin	#2	1	Move Left and Right / Evade
+57	en/controller_guide.bin	#2	4	Evade
+58	en/controller_guide.bin	message	1	Shogi
+59	en/controller_guide.bin	#2	2	Take Back
+60	en/controller_guide.bin	#2	2	View Piece Details
+61	en/controller_guide.bin	#2	1	Super Take Back
+62	en/controller_guide.bin	message	1	Oicho-kabu
+63	en/controller_guide.bin	message	1	Koi-koi
+64	en/controller_guide.bin	#2	1	Hands
+65	en/controller_guide.bin	message	1	Tailing
+66	en/controller_guide.bin	#2	8	Move
+67	en/controller_guide.bin	#2	1	Hide / Emerge
+68	en/controller_guide.bin	#2	2	Sprint
+69	en/controller_guide.bin	#2	1	Fixed Camera
+70	en/controller_guide.bin	message	2	Dice & Cube
+71	en/controller_guide.bin	#2	2	Map Display
+72	en/controller_guide.bin	#2	2	Reset Camera
+73	en/controller_guide.bin	#2	2	Check Items Obtained
+74	en/controller_guide.bin	#2	2	Check Bonus Rewards
+75	en/controller_guide.bin	#2	2	Roll Dice
+76	en/controller_guide.bin	#2	2	Look Around
+77	en/controller_guide.bin	#2	2	Toggle Camera Height
+78	en/controller_guide.bin	#2	1	Sprint (Outside of Battle)
+79	en/controller_guide.bin	#2	1	Reset Camera\n(Hold down) Fixed Camera
+80	en/controller_guide.bin	#2	1	Select / Sprint
+81	en/controller_guide.bin	#6	1	Confirm / Dash
+82	en/controller_guide.bin	#2	1	Zoom In / Zoom Out (Minimap)
+83	en/controller_guide.bin	#2	1	First Person View
+84	en/controller_guide.bin	#2	3	Change Expression (Camera Mode)
+85	en/controller_guide.bin	#2	1	Reset Expression (Camera Mode)
+86	en/controller_guide.bin	#2	2	View Map
+87	en/controller_guide.bin	#2	2	Pause Menu
+88	en/controller_guide.bin	#2	1	EX Boost
+89	en/controller_guide.bin	#2	1	Reset Camera / Disable EX Actions
+90	en/controller_guide.bin	#2	1	Guard
+91	en/controller_guide.bin	#2	1	Fighting Stance
+92	en/controller_guide.bin	#2	1	Strong Attack / Finishing Blow\nEX Action
+93	en/controller_guide.bin	#2	1	Weak Attack / Rush Combo
+94	en/controller_guide.bin	#2	1	Grab / Throw
+95	en/controller_guide.bin	#2	1	Sprint / Quickstep (During Fighting Stance)
+96	en/controller_guide.bin	#2	1	Change Minimap Size
+97	en/controller_guide.bin	#2	1	Taunt / Discard Weapon
+98	en/controller_guide.bin	#2	3	Shortcut
+99	en/controller_guide.bin	#2	1	Style Switch
+100	en/controller_guide.bin	message	1	Kamuro of the Dead
+101	en/controller_guide.bin	#2	1	Move Reticle 
+102	en/controller_guide.bin	#2	2	Shoot
+103	en/controller_guide.bin	#2	1	Shoot / Cancel
+104	en/controller_guide.bin	#2	1	Throw Grenade
+105	en/controller_guide.bin	#2	2	Reload
+106	en/controller_guide.bin	#2	1	Start / Change Perspective
+107	en/controller_guide.bin	#2	5	Direction
+108	en/controller_guide.bin	#2	6	Brake
+109	en/controller_guide.bin	#2	1	Accelerate\nPress Twice to Boost
+110	en/controller_guide.bin	#2	1	Punch
+111	en/controller_guide.bin	#2	1	Kick
+112	en/controller_guide.bin	#2	1	View Controls / Quit
+113	en/controller_guide.bin	message	1	Puzzle Shogi
+114	en/controller_guide.bin	message	1	Lock Picking: Keyring
+115	en/controller_guide.bin	#2	7	Choose Key
+116	en/controller_guide.bin	message	2	Lock Picking
+117	en/controller_guide.bin	#2	2	Move Pick (Left/Right)
+118	en/controller_guide.bin	#2	2	Move Pick (Up/Down)
+119	en/controller_guide.bin	message	2	Lock Picking: Thumb-Turn
+120	en/controller_guide.bin	#2	4	Thumb turn bypass
+121	en/controller_guide.bin	message	5	Drone Race
+122	en/controller_guide.bin	#2	3	Move Forward / Move Backward / Curve
+123	en/controller_guide.bin	#2	9	Move Up / Move Down / Move Sideways
+124	en/controller_guide.bin	#2	5	Use Turbo
+125	en/controller_guide.bin	#2	16	Change Perspective
+126	en/controller_guide.bin	#2	5	Rear View
+127	en/controller_guide.bin	#2	6	Move Forward / Move Backward / Move Sideways
+128	en/controller_guide.bin	#2	6	Move Up / Move Down / Rotate
+129	en/controller_guide.bin	#2	6	Move Forward / Move Backward / Rotate
+130	en/controller_guide.bin	message	1	2D Investigation
+131	en/controller_guide.bin	#2	2	Help
+132	en/controller_guide.bin	#2	4	Examine
+133	en/controller_guide.bin	#2	2	Finish\n(Upon completing the examination)
+134	en/controller_guide.bin	#2	4	Menu
+135	en/controller_guide.bin	#2	2	Switch Display\n(When multiple screens are available)
+136	en/controller_guide.bin	message	1	3D Investigation
+137	en/controller_guide.bin	#2	3	Focus
+138	en/controller_guide.bin	#2	3	Enlarge Image / Shrink Image\n(When checking an image)
+139	en/controller_guide.bin	#2	1	Move\n(When possible)
+140	en/controller_guide.bin	message	1	Drone Investigation
+141	en/controller_guide.bin	#2	2	Finish\n(Upon completion)
+142	en/controller_guide.bin	#2	2	Control Drone
+143	en/controller_guide.bin	#2	4	Control Camera
+144	en/controller_guide.bin	#2	2	Tutorial
+145	en/controller_guide.bin	message	1	Photo Missions
+146	en/controller_guide.bin	#2	1	Take Photo
+147	en/controller_guide.bin	#2	1	Lower Camera
+148	en/controller_guide.bin	#2	1	Zoom Out
+149	en/controller_guide.bin	#2	1	Zoom In
+150	en/controller_guide.bin	#2	1	Help (Normal)\nOpen Album (With Camera Out)
+151	en/controller_guide.bin	#2	1	Raise Camera
+152	en/controller_guide.bin	message	1	Tailing Search Mode
+153	en/controller_guide.bin	message	10	Drone Shooting
+154	en/controller_guide.bin	#2	5	Shoot Bullet
+155	en/controller_guide.bin	message	1	Decorating the Office
+156	en/controller_guide.bin	#2	1	Select Item
+157	en/controller_guide.bin	#2	1	Put Away
+158	en/controller_guide.bin	#2	1	Exit
+159	en/controller_guide.bin	#2	1	Rotate
+160	en/controller_guide.bin	#2	1	Switch Location\nRotate 30 Degrees Left
+161	en/controller_guide.bin	#2	1	Switch Location\nRotate 30 Degrees Right
+162	en/controller_guide.bin	#2	1	Zoom
+163	en/controller_guide.bin	#2	5	Fire Bullet
+164	en/drone_course.bin	text	1	1. Simple Road
+165	en/drone_course.bin	tips	1	A standard oval circuit. Stick close to the curves to lower your overall race time.
+166	en/drone_course.bin	text	1	2. Wide Way
+167	en/drone_course.bin	tips	1	This wide-open course is great for building up speed and zipping through at high velocity.
+168	en/drone_course.bin	text	1	3. Northern Canyon
+169	en/drone_course.bin	tips	1	A course that cuts through the Millennium Tower on the north side of town. Prepare for steep climbs and sharp drops.
+170	en/drone_course.bin	text	1	4. Breakthrough Cafe
+171	en/drone_course.bin	tips	1	A course that starts in Little Asia and ends in M Side Cafe. Make sure you know when to brake, as the pathways get tricky toward the end.
+172	en/drone_course.bin	text	1	5. Pipeline
+173	en/drone_course.bin	tips	1	A grueling course full of long, narrow paths. Avoiding obstacles is key to survival.
+174	en/drone_course.bin	text	1	6. Simple Road (Reverse)
+175	en/drone_course.bin	tips	1	The reversed version of Simple Road. Make sure to hit all the Boost Points to build up to maximum speed.
+176	en/drone_course.bin	text	1	7. Wide Way (Reverse)
+177	en/drone_course.bin	tips	1	The reversed version of Wide Way. The roads are wide open and the course is mostly straight, so your machine's overall speed is the most important aspect here.
+178	en/drone_course.bin	text	1	8. Northern Canyon (Reverse)
+179	en/drone_course.bin	tips	1	The reversed version of Northern Canyon. Swerving in and out of Millennium Tower will be your biggest challenge here.
+180	en/drone_course.bin	text	1	9. Breakthrough Cafe (Reverse)
+181	en/drone_course.bin	tips	1	The reversed version of Breakthrough Cafe. Features many narrow passages that are difficult to navigate, even for experienced racers.
+182	en/drone_course.bin	text	1	10. Pipeline (Reverse)
+183	en/drone_course.bin	tips	1	A no-mercy, no Boost Points reversal of Pipeline. This brutal course takes every ounce of skill the racer has in order to reach the finish line.
+184	en/drone_message.bin	text	1	Quit?
+185	en/drone_message.bin	text	1	Would you like to quit?\nIf you quit, you will automatically earn last place.
+186	en/drone_message.bin	text	1	Exit minigame?
+187	en/drone_message.bin	text	1	Current Rank: <color=#00e6f0>${rank}</color>
+188	en/drone_message.bin	text	1	Round: ${course_index}
+189	en/drone_message.bin	text	1	${point} pts
+190	en/drone_message.bin	text	1	Beginner League
+191	en/drone_message.bin	text	1	Amateur League
+192	en/drone_message.bin	text	1	Regular League
+193	en/drone_message.bin	text	1	Expert League
+194	en/drone_message.bin	text	1	Champion League
+195	en/drone_message.bin	text	1	◆Unlocked new parts.
+196	en/drone_message.bin	text	1	-${parts}
+197	en/drone_message.bin	text	1	${rank}
+198	en/drone_message.bin	text	1	Customize your drone, hone your skills, and aim for first place!
+199	en/drone_message.bin	text	1	You don't have enough money to develop this.
+200	en/drone_message.bin	text	1	You don't have the materials needed to develop this.
+201	en/drone_message.bin	text	1	This has already been developed.
+202	en/drone_message.bin	text	1	Couldn't find any registered data for rankings.
+203	en/drone_message.bin	text	1	You didn't set the new course record, so your record wasn't uploaded.
+204	en/drone_message.bin	text	1	An error occurred, so the upload was canceled.
+205	en/drone_message.bin	text	1	An error occurred, so the download was canceled.
+206	en/drone_message.bin	text	1	Congratulations on your victory! Now try challenging the Regular league!
+207	en/drone_message.bin	text	1	Congratulations on your victory! Now try challenging the Expert league!
+208	en/drone_message.bin	text	1	Congratulations on your victory! Now try challenging the Champion league!
+209	en/drone_message.bin	text	1	Congratulations on your victory and becoming the new champion!
+210	en/drone_message.bin	text	1	Congratulations on your victory! Now try challenging the Amateur league!
+211	en/drone_message.bin	text	1	Up / Down = Move Forward / Backward\nLeft / Right = Rotate + Move Left / Right
+212	en/drone_message.bin	text	3	Up / Down = Move Up / Down\nLeft / Right = Move Left / Right
+213	en/drone_message.bin	text	2	Up / Down = Move Forward / Backward\nLeft / Right = Move Left / Right
+214	en/drone_message.bin	text	2	Up / Down = Move Up / Down\nLeft / Right = Rotate
+215	en/drone_message.bin	text	2	Up / Down = Move Forward / Backward\nLeft / Right = Rotate
+216	en/drone_message.bin	text	1	Cost
+217	en/drone_message.bin	text	1	Cost Limit
+218	en/drone_message.bin	text	1	New parts available at the Drone Lab.
+219	en/drone_message.bin	text	1	This can't be activated here.
+220	en/drone_message.bin	text	1	This can't be activated right now.
+221	en/drone_message.bin	text	1	World Rank Top 100
+222	en/drone_message.bin	text	1	Rival 100
+223	en/drone_message.bin	text	1	Top 100 Friends
+224	en/drone_message.bin	text	1	Would you like to quit?\nIf you quit, you will automatically get a game over.
+225	en/drone_message.bin	text	1	Restart?
+226	en/drone_message.bin	text	1	Start the race?
+227	en/drone_message.bin	text	1	Quit the race?
+228	en/drone_message.bin	text	1	Change Controls
+229	en/drone_message.bin	text	1	Calibrating motion sensor. Please hold the controller flat and press the <symbol=button_decide> button.
+230	en/help.bin	title	1	Basic Attacks <symbol=case_file_right_arrow><symbol=button_shikaku><symbol=button_sankaku>
+231	en/help.bin	title	1	Guard <symbol=case_file_right_arrow><symbol=button_l1>
+232	en/help.bin	title	1	Fighting Stance / Lock Onto Target <symbol=case_file_right_arrow><symbol=button_r1>
+233	en/help.bin	title	1	Evade <symbol=case_file_right_arrow><symbol=button_r1> + <symbol=button_batsu>
+234	en/help.bin	title	1	Grab Enemies and Weapons <symbol=case_file_right_arrow><symbol=button_maru>
+235	en/help.bin	title	1	EX Actions <symbol=case_file_right_arrow><symbol=button_sankaku>
+236	en/help.bin	title	1	Change Styles <symbol=case_file_right_arrow><symbol=button_down>
+237	en/help.bin	title	1	Wall Jump / Wall Strike <symbol=case_file_right_arrow><symbol=button_l_stick> + <symbol=button_batsu>
+238	en/help.bin	title	1	Upgrade Abilities
+239	en/help.bin	title	1	Deadly Attacks / Mortal Wounds
+240	en/help.bin	title	1	About Skills
+241	en/help.bin	title	1	How to Learn Skills
+242	en/help.bin	title	1	Earning SP
+243	en/help.bin	title	1	Unlocking Skills
+244	en/help.bin	title	1	Tailing <symbol=case_file_right_arrow> Basic Rules
+245	en/help.bin	title	1	Tailing <symbol=case_file_right_arrow> Taking Cover
+246	en/help.bin	title	1	Disguises
+247	en/help.bin	title	1	Drone
+248	en/help.bin	title	1	Chasing
+249	en/help.bin	title	1	Restaurants <symbol=case_file_right_arrow> The Importance of Regular Meals
+250	en/help.bin	title	1	Restaurants <symbol=case_file_right_arrow> Pros and Cons of Getting Drunk
+251	en/help.bin	title	1	Shopping
+252	en/help.bin	title	1	Taxi
+253	en/help.bin	title	1	Hangout Spots
+254	en/help.bin	title	1	KamuroGo
+255	en/help.bin	title	1	Map
+256	en/help.bin	title	1	Quickstarter
+257	en/help.bin	title	1	Case File
+258	en/help.bin	title	1	Save
+259	en/help.bin	title	1	Onodera's Wares
+260	en/help.bin	title	1	Side Cases
+261	en/help.bin	title	1	Friends
+262	en/help.bin	title	1	Girlfriends
+263	en/help.bin	title	1	Girlfriends <symbol=case_file_right_arrow> Dates
+264	en/help.bin	title	1	Yagami Detective Agency
+265	en/help.bin	title	1	Bar Tender
+266	en/help.bin	title	1	Genda Law Office
+267	en/help.bin	title	1	Lullaby Mahjong
+268	en/help.bin	title	1	Modern Mahjong
+269	en/help.bin	title	1	Yoshida Batting Center
+270	en/help.bin	title	1	Outdoor Shogi
+271	en/help.bin	title	1	Club SEGA
+272	en/help.bin	title	1	Dragon's Palace
+273	en/help.bin	title	1	L'Amant
+274	en/help.bin	title	1	Drone League
+275	en/help.bin	title	1	Paradise VR
+276	en/help.bin	title	1	Unlocking <symbol=case_file_right_arrow> Keys
+277	en/help.bin	title	1	Unlocking <symbol=case_file_right_arrow> Lock Picking
+278	en/help.bin	title	1	Unlocking <symbol=case_file_right_arrow> Thumb Turn Bypass
+279	en/help.bin	title	1	Yagami Detective Agency: Side Cases
+280	en/help.bin	title	1	Yagami Detective Agency: Records
+281	en/help.bin	title	1	Yagami Detective Agency: Out Run
+282	en/help.bin	title	1	Yagami Detective Agency: Tomioka-san's Homemade Cooking
+283	en/help.bin	title	1	Bonus Content
+284	en/help.bin	title	1	Girlfriends <symbol=case_file_right_arrow> Topic Talks
+285	en/help.bin	title	1	Photo Missions
+286	en/help.bin	title	1	Active Search Mode
+287	en/help.bin	title	1	Drone Lab
+288	en/help.bin	title	1	Selfie <symbol=case_file_right_arrow> How to Change Your Expression
+289	en/help.bin	title	1	Selfie <symbol=case_file_right_arrow> Even More Expressions
+290	en/help.bin	title	1	EX Wall Acrobatics
+291	en/help.bin	title	1	EX Leapfrog Destruction
+292	en/help.bin	title	1	EX Flying Blow
+293	en/help.bin	title	1	EX Mounting Punch
+294	en/help.bin	title	1	EX Frontal Beatdown
+295	en/help.bin	title	1	EX Reverse Beatdown
+296	en/help.bin	title	1	EX Running Palm Strike
+297	en/help.bin	title	1	EX Running Assault
+298	en/help.bin	title	1	EX Running Wall Smash
+299	en/help.bin	title	1	EX Waking Wrath
+300	en/help.bin	title	1	EX Bind Reversal
+301	en/help.bin	title	1	EX Infuriating Counter
+302	en/help.bin	title	1	EX Flowing Kick
+303	en/help.bin	title	1	EX Airborne Assault
+304	en/help.bin	title	1	EX Blasting Kick
+305	en/help.bin	title	1	EX Drunken Fist
+306	en/help.bin	title	1	EX Playground Panic
+307	en/help.bin	title	1	EX Light Bullet
+308	en/help.bin	title	1	EX Finishing Blow
+309	en/help.bin	title	1	EX Tiger Dances With Crane
+310	en/help.bin	title	1	EX Knockout
+311	en/help.bin	title	1	EX Pendulum Kick
+312	en/help.bin	title	1	EX Tragic Downfall
+313	en/help.bin	title	1	EX Frontal Wall Crush
+314	en/help.bin	title	1	EX Reverse Wall Crush
+315	en/help.bin	title	1	EX Stand Crush
+316	en/help.bin	title	1	EX Barrier Bash
+317	en/help.bin	title	1	EX Disposal
+318	en/help.bin	title	1	EX Electromagnetic Torture
+319	en/help.bin	title	1	EX Feeding Frenzy
+320	en/help.bin	title	1	EX Traffic Safety
+321	en/help.bin	title	1	EX Dislocation
+322	en/help.bin	title	1	EX Flying Press
+323	en/help.bin	title	1	EX Sweeping Strike
+324	en/help.bin	title	1	EX Hammer Head
+325	en/help.bin	title	1	EX Solid Smash
+326	en/help.bin	title	1	EX Poleway to Heaven
+327	en/help.bin	title	1	EX Face Smash
+328	en/help.bin	title	1	EX Tonfa Flurry
+329	en/help.bin	title	1	EX Nunchaku Flurry
+330	en/help.bin	title	1	EX Home Run Spiral
+331	en/help.bin	title	1	EX Chopstick Mastery
+332	en/help.bin	title	1	EX Sucks to Be You
+333	en/help.bin	title	1	EX Bowling Strike
+334	en/help.bin	title	1	EX Salt Shaker
+335	en/help.bin	title	1	EX Battering Ram
+336	en/help.bin	title	1	EX Impulse Blade
+337	en/help.bin	title	1	EX Tera Charge Shot
+338	en/help.bin	title	1	EX Meteor Drop
+339	en/help.bin	title	1	EX Guts Piercer
+340	en/help.bin	title	1	EX Heavyweight Drop
+341	en/help.bin	title	1	EX Hammer Fall
+342	en/help.bin	title	1	EX Pole Slam
+343	en/help.bin	title	1	EX Bat Appropriation
+344	en/help.bin	title	1	EX Cooperative Knee Kick
+345	en/help.bin	title	1	EX Cooperative Power Surge
+346	en/help.bin	title	1	Yagami Detective Agency: Changing the Time of Day
+347	en/help.bin	title	1	Valuables
+348	en/help.bin	title	1	Drone <symbol=case_file_right_arrow> Shooting
+349	en/help.bin	title	1	Tachibana Mahjong
+350	en/help.bin	title	1	Quick Search Mode
+351	en/help.bin	title	1	Conversation: Chaining Correct Choices
+352	en/help.bin	title	1	Drone Search Mode
+353	en/help.bin	title	1	Girlfriend <symbol=case_file_right_arrow> Presents
+354	en/help.bin	title	1	Girlfriend <symbol=case_file_right_arrow> Once It's Official
+355	en/help.bin	title	1	EX Boost <symbol=case_file_right_arrow><symbol=button_r2>
+356	en/help.bin	title	1	Encountering the Keihin Gang
+357	en/help.bin	title	1	Threat Level
+358	en/help.bin	title	1	Maximum Threat Level
+359	en/help.bin	title	1	Cooperative EX Action
+360	en/help.bin	title	1	EX Cooperative Jump Kick
+361	en/help.bin	title	1	EX Cooperative Sucker Punch
+362	en/help.bin	title	1	EX Cooperative Powerbomb
+363	en/help.bin	title	1	EX Cooperative Sucker Kick
+364	en/help.bin	title	1	EX Cooperative Knee Bash
+365	en/help.bin	title	1	EX Bond: Manager Yoshida
+366	en/help.bin	title	1	EX Bond: Kyushu No. 1 Star Owner
+367	en/help.bin	title	1	EX Bond: Haoyu Xiu
+368	en/help.bin	title	1	EX Bond: Hiroto Nasugawa
+369	en/help.bin	title	1	EX Bond: Kim Won-soon
+370	en/help.bin	title	1	EX Bond: Kenta Uozumi
+371	en/help.bin	title	1	EX Bond: Yasuhiro Furuya
+372	en/help.bin	title	1	EX Bond: Takeo Inose
+373	en/help.bin	title	1	EX Bond: Alice Ino
+374	en/help.bin	title	1	EX Bond: Sota Nonomura
+375	en/help.bin	title	1	EX Bond: Kiyoshiro Asamura
+376	en/help.bin	title	1	EX Bond: Dwayne Cruise
+377	en/help.bin	title	1	EX Bond: Hanae Ida
+378	en/help.bin	title	1	Extracts
+379	en/help.bin	title	1	Creating Extracts
+380	en/help.bin	title	1	Extract Ingredients
+381	en/help.bin	title	1	Shortcuts
+382	en/help.bin	title	1	Tailing Search Mode
+383	en/input_action.bin	name	1	Move (Forward)
+384	en/input_action.bin	name	1	Move (Backward)
+385	en/input_action.bin	name	1	Move (Right)
+386	en/input_action.bin	name	1	Move (Left)
+387	en/input_action.bin	name	1	Turn Camera Up
+388	en/input_action.bin	name	1	Turn Camera Down
+389	en/input_action.bin	name	1	Turn Camera Right
+390	en/input_action.bin	name	1	Turn Camera Left
+391	en/input_action.bin	name	3	Pause
+392	en/input_action.bin	name	3	Confirm
+393	en/input_action.bin	name	3	Cancel
+394	en/input_action.bin	name	1	Sprint
+395	en/input_action.bin	name	1	Camera
+396	en/input_action.bin	name	1	Zoom In
+397	en/input_action.bin	name	1	Zoom Out
+398	en/input_action.bin	name	1	Apply Filter
+399	en/input_action.bin	name	1	Apply Sticker
+400	en/input_action.bin	name	1	View Gallery
+401	en/input_action.bin	name	1	Take Picture
+402	en/input_action.bin	name	1	End
+403	en/input_action.bin	name	1	Change Camera
+404	en/input_action.bin	name	1	Change Expression 1
+405	en/input_action.bin	name	1	Change Expression 2
+406	en/input_action.bin	name	1	Change Expression 3
+407	en/input_action.bin	name	1	Change Expression 4
+408	en/input_action.bin	name	1	Shift Up
+409	en/input_action.bin	name	1	Shift Down
+410	en/input_action.bin	name	1	Rotate Right
+411	en/input_action.bin	name	1	Rotate Left
+412	en/input_action.bin	name	2	Map Display
+413	en/input_action.bin	name	2	View Controls
+414	en/input_action.bin	name	1	First-Person View
+415	en/input_action.bin	name	1	Menu Sort Items
+416	en/input_action.bin	name	1	Menu Discard Item
+417	en/input_action.bin	name	1	Weak Attack / Rush Combo
+418	en/input_action.bin	name	1	Strong Attack / Finishing Blow\nEX Action
+419	en/input_action.bin	name	1	Grab / Throw
+420	en/input_action.bin	name	1	Guard
+421	en/input_action.bin	name	1	Fighting Stance
+422	en/input_action.bin	name	1	EX Boost
+423	en/input_action.bin	name	1	Reset Camera / Disable EX Actions
+424	en/input_action.bin	name	1	Sprint / Quickstep (During Fighting Stance)
+425	en/input_action.bin	name	1	Up
+426	en/input_action.bin	name	1	Down
+427	en/input_action.bin	name	1	Left
+428	en/input_action.bin	name	1	Right
+429	en/input_action.bin	name	1	Up (Selection)
+430	en/input_action.bin	name	1	Down (Selection)
+431	en/input_action.bin	name	1	Left (Selection)
+432	en/input_action.bin	name	1	Right (Selection)
+433	en/input_action.bin	name	2	Move Camera (Right)
+434	en/input_action.bin	name	2	Move Camera (Left)
+435	en/input_action.bin	name	1	Throw
+436	en/input_action.bin	name	1	Use Item
+437	en/input_action.bin	name	1	Hands
+438	en/input_action.bin	name	1	Take Back
+439	en/input_action.bin	name	1	Super Take Back
+440	en/input_action.bin	name	1	More Details
+441	en/input_action.bin	name	1	Toggle Command Display
+442	en/input_action.bin	name	1	Check Discard
+443	en/input_action.bin	name	3	View Tutorial
+444	en/input_action.bin	name	1	Swing Bat
+445	en/input_action.bin	name	1	Begin Shot
+446	en/input_action.bin	name	1	Cancel Shot
+447	en/input_action.bin	name	1	Move Crane
+448	en/input_action.bin	name	2	Insert Money
+449	en/input_action.bin	name	1	Reset
+450	en/input_action.bin	name	1	Begin
+451	en/input_action.bin	name	1	Move Cursor (Up)
+452	en/input_action.bin	name	1	Move Cursor (Down)
+453	en/input_action.bin	name	1	Move Cursor (Left)
+454	en/input_action.bin	name	1	Move Cursor (Right)
+455	en/input_action.bin	name	1	Read Email
+456	en/input_action.bin	name	1	Reset Camera
+457	en/input_action.bin	name	1	None
+458	en/input_action.bin	name	1	Action
+459	en/input_action.bin	name	1	Toggle Street Names
+460	en/input_action.bin	name	1	Toggle Camera
+461	en/input_action.bin	name	3	Brake
+462	en/input_action.bin	name	2	Accelerate
+463	en/input_action.bin	name	2	Change Gears
+464	en/input_action.bin	name	1	Toggle Screen Options
+465	en/input_action.bin	name	1	Function 1
+466	en/input_action.bin	name	1	Function 2
+467	en/input_action.bin	name	1	Fast
+468	en/input_action.bin	name	1	Style Switch
+469	en/input_action.bin	name	3	Shoot
+470	en/input_action.bin	name	2	Reload
+471	en/input_action.bin	name	1	Bomb
+472	en/input_action.bin	name	1	Move Reticle (Up)
+473	en/input_action.bin	name	1	Move Reticle (Down)
+474	en/input_action.bin	name	1	Move Reticle (Right)
+475	en/input_action.bin	name	1	Move Reticle (Left)
+476	en/input_action.bin	name	1	Choose Key 1
+477	en/input_action.bin	name	1	Choose Key 2
+478	en/input_action.bin	name	1	Choose Key 3
+479	en/input_action.bin	name	1	Choose Key 4
+480	en/input_action.bin	name	1	Choose Key 5
+481	en/input_action.bin	name	1	Choose Key 6
+482	en/input_action.bin	name	1	Choose Key 7
+483	en/input_action.bin	name	1	Select Item
+484	en/input_action.bin	name	1	Put Away
+485	en/input_action.bin	name	1	Switch Location (Right)
+486	en/input_action.bin	name	1	Switch Location (Left)
+487	en/input_action.bin	name	1	Zoom
+488	en/input_action.bin	name	1	Move (Up)
+489	en/input_action.bin	name	1	Move (Down)
+490	en/input_action.bin	name	1	Switch Display (Right)
+491	en/input_action.bin	name	1	Switch Display (Left)
+492	en/input_action.bin	name	1	Examine
+493	en/input_action.bin	name	1	Finish
+494	en/input_action.bin	name	1	Enlarge Image / Shrink Image
+495	en/input_action.bin	name	2	Focus
+496	en/input_action.bin	name	1	Menu
+497	en/input_action.bin	name	1	Help
+498	en/input_action.bin	name	1	Use Turbo
+499	en/input_action.bin	name	1	Rear View
+500	en/input_action.bin	name	1	Rotate (Up)
+501	en/input_action.bin	name	1	Rotate (Down)
+502	en/input_action.bin	name	1	Rotate (Left)
+503	en/input_action.bin	name	1	Rotate (Right)
+504	en/input_action.bin	name	1	(Hold Down) Fixed Camera
+505	en/input_action.bin	name	1	Hide / Emerge
+506	en/input_action.bin	name	1	Change Minimap Size
+507	en/input_action.bin	name	1	Taunt / Discard Weapon
+508	en/input_action.bin	name	1	Start
+509	en/input_action.bin	name	1	Shortcut (Up)
+510	en/input_action.bin	name	1	Shortcut (Left)
+511	en/input_action.bin	name	1	Shortcut (Right)
+512	en/input_action.bin	name	1	Invert Y-axis
+513	en/input_action.bin	name	1	Shoot / Confirm
+514	en/input_action.bin	name	3	Rapid Fire
+515	en/input_action.bin	name	1	Shoot / Select Parts
+516	en/input_action.bin	name	1	Bomb / Select Parts
+517	en/input_action.bin	name	1	Rapid Bombs
+518	en/input_action.bin	name	1	Punch
+519	en/input_action.bin	name	1	Kick
+520	en/input_action.bin	name	1	Move Pick Left
+521	en/input_action.bin	name	1	Move Pick Right
+522	en/input_action.bin	name	1	Roll Dice
+523	en/input_action.bin	name	1	Look Around (Front)
+524	en/input_action.bin	name	1	Look Around (Back)
+525	en/input_action.bin	name	1	Look Around (Left)
+526	en/input_action.bin	name	1	Look Around (Right)
+527	en/input_action.bin	name	1	Toggle Camera Height
+528	en/input_action.bin	name	1	Check Items Obtained
+529	en/input_action.bin	name	1	Check Bonus Rewards
+530	en/input_action.bin	name	1	Accelerate (Press twice to boost)
+531	en/input_action.bin	name	1	Start / Change Perspective
+532	en/input_action.bin	name	1	Hint
+533	en/input_action.bin	name	1	Lower Camera
+534	en/input_action.bin	name	1	Raise Camera
+535	en/input_action.bin	name	1	Help (Normal) / Open Album (With Camera Out)
+536	en/input_action.bin	name	3	Chase Action
+537	en/input_action.bin	name	1	Chase Action / Catch
+538	en/input_action.bin	name	1	Move (Right) / Chase Action
+539	en/input_action.bin	name	1	Move (Left) / Chase Action
+540	en/input_game_state.bin	name	1	Adventure
+541	en/input_game_state.bin	name	1	Battle
+542	en/input_game_state.bin	name	1	Blackjack
+543	en/input_game_state.bin	name	1	Batting Center
+544	en/input_game_state.bin	name	1	Darts
+545	en/input_game_state.bin	name	1	Koi-koi
+546	en/input_game_state.bin	name	1	Mahjong
+547	en/input_game_state.bin	name	1	Oicho-kabu
+548	en/input_game_state.bin	name	1	Poker
+549	en/input_game_state.bin	name	1	Shogi
+550	en/input_game_state.bin	name	1	UFO Catcher
+551	en/input_game_state.bin	name	1	Virtua Fighter 2/ver2.1 (1P)
+552	en/input_game_state.bin	name	1	Virtua Fighter 2/ver2.1 (2P)
+553	en/input_game_state.bin	name	1	Out Run
+554	en/input_game_state.bin	name	1	Space Harrier
+555	en/input_game_state.bin	name	1	Fantasy Zone
+556	en/input_game_state.bin	name	1	Virtua Fighter 5 Final Showdown (1P)
+557	en/input_game_state.bin	name	1	Virtua Fighter 5 Final Showdown (2P)
+558	en/input_game_state.bin	name	1	KAMURO OF THE DEAD
+559	en/input_game_state.bin	name	1	Keys
+560	en/input_game_state.bin	name	1	Decorating the Office
+561	en/input_game_state.bin	name	1	Quick Search Mode
+562	en/input_game_state.bin	name	1	Active Search Mode
+563	en/input_game_state.bin	name	1	Drone Race
+564	en/input_game_state.bin	name	1	Drone Shooting
+565	en/input_game_state.bin	name	1	Drone Photo
+566	en/input_game_state.bin	name	1	Drone Search Mode
+567	en/input_game_state.bin	name	1	Tailing
+568	en/input_game_state.bin	name	1	Motor Raid
+569	en/input_game_state.bin	name	1	Lock Picking
+570	en/input_game_state.bin	name	1	Thumb Turn Bypass
+571	en/input_game_state.bin	name	1	Dice & Cube
+572	en/input_game_state.bin	name	1	Fighting Vipers (1P)
+573	en/input_game_state.bin	name	1	Fighting Vipers (2P)
+574	en/input_game_state.bin	name	1	Photo Missions
+575	en/input_game_state.bin	name	1	Chases
+576	en/map_icon.bin	name	2	Player
+577	en/map_icon.bin	name	1	Enemy
+578	en/map_icon.bin	name	1	NPC
+579	en/map_icon.bin	name	1	Wanderer
+580	en/map_icon.bin	name	1	Objective
+581	en/map_icon.bin	name	1	Boss
+582	en/map_icon.bin	name	1	Important NPC
+583	en/map_icon.bin	name	1	Store
+584	en/map_icon.bin	name	1	Eatery
+585	en/map_icon.bin	name	1	Minigames
+586	en/map_icon.bin	name	2	Taxi
+587	en/map_icon.bin	name	1	Instant Missions
+588	en/map_icon.bin	name	1	Vending Machine
+589	en/map_icon.bin	name	1	Street Name
+590	en/map_icon.bin	name	1	Instant Mission NPC
+591	en/map_icon.bin	name	1	Objective set up by the user (Programming purposes)
+592	en/map_icon.bin	name	1	Substories
+593	en/map_icon.bin	name	1	DLC Gift Icon
+594	en/map_icon.bin	name	1	Object Access
+595	en/map_icon.bin	name	1	No entry
+596	en/map_icon.bin	name	1	Manhole
+597	en/map_icon.bin	name	1	Safe (Locked)
+598	en/map_icon.bin	name	1	Safe (Unlocked)
+599	en/map_icon.bin	name	1	Search PIN
+600	en/map_icon.bin	name	1	Police Officer
+601	en/map_icon.bin	name	1	Drone
+602	en/map_icon.bin	name	2	Door Icon for a door that needs to be opened with a key
+603	en/map_icon.bin	name	1	Yagami Detective Agency
+604	en/map_icon.bin	name	1	Important Facility
+605	en/map_icon.bin	name	1	Side Cases
+606	en/map_icon.bin	name	1	Friend
+607	en/map_icon.bin	name	1	Girlfriend
+608	en/map_icon.bin	name	1	Important Person
+609	en/map_icon.bin	name	1	Searching enemies
+610	en/map_icon.bin	name	1	Encounter Boss
+611	en/map_icon.bin	name	1	Objective area
+612	en/map_icon.bin	name	1	Danger zone
+613	en/map_icon.bin	name	1	Substories (Activate)
+614	en/map_icon.bin	name	1	Stalker
+615	en/map_icon.bin	name	1	Enemy drone
+616	en/map_icon.bin	name	1	Hangout Spot
+617	en/map_icon.bin	name	1	Objective area (Sidecase)
+618	en/map_icon.bin	name	1	Lockpicking Mission NPC
+619	en/map_icon.bin	name	1	Lockpicking Mission Location
+620	en/map_icon.bin	name	1	Friend (For friend search)
+621	en/map_icon.bin	name	1	Sugoroku blue arrow
+622	en/map_icon.bin	name	1	Sugoroku red arrow
+623	en/map_icon.bin	name	1	Sugoroku yellow arrow
+624	en/map_icon.bin	name	1	Sugoroku purple arrow
+625	en/map_icon.bin	name	1	Gift
+626	en/map_icon.bin	name	1	Dice Plus
+627	en/map_icon.bin	name	1	Battle
+628	en/map_icon.bin	name	1	Dice Minus
+629	en/map_icon.bin	name	1	Safe
+630	en/map_icon.bin	name	1	Warp
+631	en/map_icon.bin	name	1	Normal
+632	en/map_icon.bin	name	1	Sugoroku gray arrow
+633	en/map_icon.bin	name	1	Start
+634	en/map_icon.bin	name	2	Goal
+635	en/map_icon.bin	name	1	Koro-nyan
+636	en/map_icon.bin	name	1	King Koro-nyan
+637	en/map_icon.bin	name	1	Kuro-nyan
+638	en/map_icon.bin	name	1	Kasai
+639	en/map_icon.bin	name	1	Koga
+640	en/map_icon.bin	name	1	Sakakiba
+641	en/map_icon.bin	name	1	Honda
+642	en/map_icon.bin	name	1	Objective (Side Cases)
+643	en/message_dialog.bin	name	3	Continue?
+644	en/message_dialog.bin	name	3	Not enough free space.
+645	en/message_dialog.bin	name	1	No new updates found.
+646	en/message_dialog.bin	name	1	Update has been canceled.
+647	en/message_dialog.bin	name	1	A problem has occurred with the trophy.
+648	en/message_dialog.bin	name	1	Failed to obtain the trophy.
+649	en/message_dialog.bin	name	1	An error has occurred.
+650	en/message_dialog.bin	name	1	Please use only full-width characters.
+651	en/message_dialog.bin	name	1	Cannot input anything other than half-width numerals.
+652	en/message_dialog.bin	name	1	You may only use 0-9, a-z, and A-Z.
+653	en/message_dialog.bin	name	1	You may only use 0-9 , a-z, A-Z, and -,_.
+654	en/message_dialog.bin	name	1	There is not enough free space in system storage.\n\nTo free up space without quitting the game, delete applications from the home screen or delete video clips or screenshots from the Capture Gallery.
+655	en/message_dialog.bin	name	1	There is not enough free space in system storage.
+656	en/message_dialog.bin	name	1	There is not enough free space.
+657	en/message_dialog.bin	name	1	Press the A button to resume the game.
+658	en/message_dialog.bin	name	1	Profile has changed. Returning to title screen.
+659	en/message_dialog.bin	name	1	No controller is connected. Please connect a controller and press the A button.
+660	en/message_dialog.bin	name	1	You have been signed out. If you want to continue where you left off, please choose the same profile as before.
+661	en/message_dialog.bin	name	1	Please press a button on the controller you would like to use as the second controller.
+662	en/message_dialog.bin	name	1	Controller 1 is not connected. Please press a button on the controller you would like to use.
+663	en/message_dialog.bin	name	1	Controller 2 is not connected. Please press a button on the controller you would like to use.
+664	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Hair Accessories
+665	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change hair accessory.
+666	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Glasses
+667	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change glasses.
+668	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Earrings
+669	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change earrings.
+670	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Necklaces
+671	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change necklace.
+672	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Nails
+673	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change nail style.
+674	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Rings
+675	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change ring.
+676	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Wristwatch
+677	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change watch.
+678	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Bracelets
+679	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change bracelet.
+680	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Perfumes
+681	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change perfume.
+682	en/minigame_cabaret_island_coordinate_accessory_category.bin	name	1	Dresses
+683	en/minigame_cabaret_island_coordinate_accessory_category.bin	explanation	1	Change dress.
+684	en/minigame_cabaret_island_coordinate_accessory_category.bin	color_explanation	1	Change dress color.
+685	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Eyebrows
+686	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change eyebrow shape and color.
+687	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change eyebrow color.
+688	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Eyelashes
+689	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change eyelash shape and color.
+690	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change eyelash color.
+691	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Eyeliner
+692	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change eyeliner style and color.
+693	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change eyeliner color.
+694	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Eye Shadow
+695	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change eye shadow.
+696	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change eye shadow color.
+697	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Color Contacts
+698	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change contacts.
+699	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change contact color.
+700	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Cheeks
+701	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change cheek.
+702	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change cheek color.
+703	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Lips
+704	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change lip.
+705	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change lip color.
+706	en/minigame_cabaret_island_coordinate_makeup_category.bin	name	1	Hair
+707	en/minigame_cabaret_island_coordinate_makeup_category.bin	explanation	1	Change hair style.
+708	en/minigame_cabaret_island_coordinate_makeup_category.bin	color_explanation	1	Change hair color.
+709	en/minigame_mahjong_string_common.bin	text	1	${value} Han
+710	en/minigame_mahjong_string_common.bin	text	1	${value} Fu
+711	en/minigame_mahjong_string_common.bin	text	1	${value} pts.
+712	en/minigame_mahjong_string_common.bin	text	1	Rank
+713	en/minigame_mahjong_string_common.bin	text	1	Dora
+714	en/minigame_mahjong_string_common.bin	text	1	Ura-Dora
+715	en/minigame_mahjong_string_common.bin	text	1	Your Total Points
+716	en/minigame_mahjong_string_common.bin	text	1	Quit
+717	en/minigame_mahjong_string_common.bin	text	1	<Sign:2> Hide Window
+718	en/minigame_mahjong_string_common.bin	text	1	Current Winning Streak: ${count}
+719	en/minigame_mahjong_string_common.bin	text	1	　　Winning Streak: ${count}
+720	en/minigame_mahjong_string_common.bin	text	1	Highest Winning Streak: ${count}
+721	en/minigame_mahjong_string_common.bin	text	1	View Rules
+722	en/minigame_mahjong_string_common.bin	text	1	Hands
+723	en/minigame_mahjong_string_common.bin	text	1	Declare nine terminals and redraw the hand?
+724	en/minigame_mahjong_string_common.bin	text	1	End game?
+725	en/minigame_mahjong_string_yaku.bin	text	1	No-Points Hand
+726	en/minigame_mahjong_string_yaku.bin	text	1	Higashi
+727	en/minigame_mahjong_string_yaku.bin	text	1	Double East
+728	en/minigame_mahjong_string_yaku.bin	text	1	South
+729	en/minigame_mahjong_string_yaku.bin	text	1	Double South
+730	en/minigame_mahjong_string_yaku.bin	text	1	West
+731	en/minigame_mahjong_string_yaku.bin	text	1	Double West
+732	en/minigame_mahjong_string_yaku.bin	text	1	North
+733	en/minigame_mahjong_string_yaku.bin	text	1	Double North
+734	en/minigame_mahjong_string_yaku.bin	text	1	White Dragon
+735	en/minigame_mahjong_string_yaku.bin	text	1	Green Dragon
+736	en/minigame_mahjong_string_yaku.bin	text	1	Red Dragon
+737	en/minigame_mahjong_string_yaku.bin	text	1	All Simples
+738	en/minigame_mahjong_string_yaku.bin	text	1	Identical Sequences
+739	en/minigame_mahjong_string_yaku.bin	text	1	Riichi
+740	en/minigame_mahjong_string_yaku.bin	text	1	Ippatsu
+741	en/minigame_mahjong_string_yaku.bin	text	1	Fully Concealed Hand
+742	en/minigame_mahjong_string_yaku.bin	text	1	Dead Wall Draw
+743	en/minigame_mahjong_string_yaku.bin	text	1	Last Tile Draw - Tsumo
+744	en/minigame_mahjong_string_yaku.bin	text	1	Last Tile Discard - Ron
+745	en/minigame_mahjong_string_yaku.bin	text	1	Mixed Outside Hand
+746	en/minigame_mahjong_string_yaku.bin	text	1	All Terminals and Honors
+747	en/minigame_mahjong_string_yaku.bin	text	1	Full Straight
+748	en/minigame_mahjong_string_yaku.bin	text	1	All Triplet Hand
+749	en/minigame_mahjong_string_yaku.bin	text	1	Three Concealed Triplets
+750	en/minigame_mahjong_string_yaku.bin	text	1	Three Consecutive Pons
+751	en/minigame_mahjong_string_yaku.bin	text	1	Three Quads
+752	en/minigame_mahjong_string_yaku.bin	text	1	Seven Pairs
+753	en/minigame_mahjong_string_yaku.bin	text	1	Three Color Straight
+754	en/minigame_mahjong_string_yaku.bin	text	1	Three Color Triplets
+755	en/minigame_mahjong_string_yaku.bin	text	1	Little Three Dragons
+756	en/minigame_mahjong_string_yaku.bin	text	1	Double Riichi
+757	en/minigame_mahjong_string_yaku.bin	text	1	Pure Outside Hand
+758	en/minigame_mahjong_string_yaku.bin	text	1	Half Flush
+759	en/minigame_mahjong_string_yaku.bin	text	1	Double Identical Sequences
+760	en/minigame_mahjong_string_yaku.bin	text	1	Full Flush
+761	en/minigame_mahjong_string_yaku.bin	text	1	All Honors
+762	en/minigame_mahjong_string_yaku.bin	text	1	All Green
+763	en/minigame_mahjong_string_yaku.bin	text	1	Nine Gates
+764	en/minigame_mahjong_string_yaku.bin	text	1	Pure Nine Gates
+765	en/minigame_mahjong_string_yaku.bin	text	1	Four Concealed Triplets
+766	en/minigame_mahjong_string_yaku.bin	text	1	Four Concealed Triplets w/ Single Wait
+767	en/minigame_mahjong_string_yaku.bin	text	1	Four Quads
+768	en/minigame_mahjong_string_yaku.bin	text	1	Big Three Dragons
+769	en/minigame_mahjong_string_yaku.bin	text	1	Big Four Winds
+770	en/minigame_mahjong_string_yaku.bin	text	1	Little Four Winds
+771	en/minigame_mahjong_string_yaku.bin	text	1	All Terminals
+772	en/minigame_mahjong_string_yaku.bin	text	1	Heavenly Hand
+773	en/minigame_mahjong_string_yaku.bin	text	1	Earthly Hand
+774	en/minigame_mahjong_string_yaku.bin	text	1	Thirteen Orphans
+775	en/minigame_mahjong_string_yaku.bin	text	1	Pure Thirteen Orphans
+776	en/minigame_mahjong_string_yaku.bin	text	1	Broken Thirteen
+777	en/minigame_mahjong_string_yaku.bin	text	1	Dora
+778	en/minigame_mahjong_string_yaku.bin	text	1	Blessing of Man
+779	en/minigame_mahjong_string_yaku.bin	text	1	Robbing a Quad
+780	en/minigame_mahjong_string_yaku.bin	text	1	Big Wheel
+781	en/minigame_mahjong_string_yaku.bin	text	1	Terminal Discard
+782	en/minigame_mahjong_string_yaku.bin	text	1	Open Riichi
+783	en/minigame_oichokabu_string_oichokabu.bin	text	1	Stand
+784	en/minigame_oichokabu_string_oichokabu.bin	text	2	Draw Card
+785	en/minigame_oichokabu_string_oichokabu.bin	text	1	One more!
+786	en/minigame_oichokabu_string_oichokabu.bin	text	1	Showdown with three!
+787	en/minigame_oichokabu_string_oichokabu.bin	text	1	Showdown!
+788	en/minigame_oichokabu_string_oichokabu.bin	text	1	Start Game
+789	en/minigame_oichokabu_string_oichokabu.bin	text	1	Change Settings
+790	en/minigame_oichokabu_string_oichokabu.bin	text	1	View Rules
+791	en/minigame_oichokabu_string_oichokabu.bin	text	1	Showdown
+792	en/minigame_oichokabu_string_oichokabu.bin	text	1	Play oicho-kabu again?
+793	en/minigame_oichokabu_string_oichokabu.bin	text	1	Quit
+794	en/minigame_oichokabu_string_oichokabu.bin	text	1	Newbie Furubira
+795	en/minigame_oichokabu_string_oichokabu.bin	text	1	Worrier Wakamiya
+796	en/minigame_oichokabu_string_oichokabu.bin	text	1	Fortunate Gen
+797	en/minigame_oichokabu_string_oichokabu.bin	text	1	Grubby Senji
+798	en/minigame_oichokabu_string_oichokabu.bin	text	1	Vagrant Takenaka
+799	en/minigame_oichokabu_string_oichokabu.bin	text	1	Chatterbox Karui
+800	en/minigame_oichokabu_string_oichokabu.bin	text	1	Reckless Yosugi
+801	en/minigame_oichokabu_string_oichokabu.bin	text	1	Easy Money Kanie
+802	en/minigame_oichokabu_string_oichokabu.bin	text	1	Moneybags Mita
+803	en/minigame_oichokabu_string_oichokabu.bin	text	1	You are the dealer.
+804	en/minigame_oichokabu_string_oichokabu.bin	text	1	Select where to place your bet.
+805	en/minigame_oichokabu_string_oichokabu.bin	text	1	Decide how much to bet.
+806	en/minigame_oichokabu_string_oichokabu.bin	text	1	Other players are selecting.
+807	en/minigame_oichokabu_string_oichokabu.bin	text	1	Select player to challenge.
+808	en/minigame_oichokabu_string_oichokabu.bin	text	1	Going into showdown with this hand.
+809	en/minigame_oichokabu_string_oichokabu.bin	text	1	The dealer is challenging.
+810	en/minigame_oichokabu_string_oichokabu.bin	text	1	You don't have enough points to keep playing.
+811	en/minigame_oichokabu_string_oichokabu.bin	text	1	A player lost all their points. Exiting.
+812	en/minigame_oichokabu_string_oichokabu.bin	text	1	Bet: ${point} points
+813	en/minigame_oichokabu_string_oichokabu.bin	text	2	Result: ${point} points
+814	en/minigame_oichokabu_string_oichokabu.bin	text	1	A ten-ten-one.
+815	en/minigame_oichokabu_string_oichokabu.bin	text	1	Four-Six
+816	en/minigame_oichokabu_string_oichokabu.bin	text	1	Card Type
+817	en/minigame_oichokabu_string_oichokabu.bin	text	1	On
+818	en/minigame_oichokabu_string_oichokabu.bin	text	1	Off
+819	en/minigame_oichokabu_string_oichokabu.bin	text	1	Kabufuda
+820	en/minigame_oichokabu_string_oichokabu.bin	text	1	Hanafuda
+821	en/minigame_oichokabu_string_oichokabu.bin	text	1	Retiring with a 4-6.
+822	en/minigame_oichokabu_string_oichokabu.bin	text	1	You won the same amount as your bet.
+823	en/minigame_oichokabu_string_oichokabu.bin	text	1	You won double your bet with a 4-1.
+824	en/minigame_oichokabu_string_oichokabu.bin	text	1	You won double your bet with a 9-1.
+825	en/minigame_oichokabu_string_oichokabu.bin	text	1	You won triple your bet with a Three of a Kind.
+826	en/minigame_oichokabu_string_oichokabu.bin	text	1	You won 5 times your bet with a 10-10-1.
+827	en/minigame_oichokabu_string_oichokabu.bin	text	1	You lost your bet.
+828	en/minigame_oichokabu_string_oichokabu.bin	text	1	You lost double your bet to a 4-1.
+829	en/minigame_oichokabu_string_oichokabu.bin	text	1	You lost double your bet to a 9-1.
+830	en/minigame_oichokabu_string_oichokabu.bin	text	1	You lost triple your bet to a Three of a Kind.
+831	en/minigame_oichokabu_string_oichokabu.bin	text	1	You lost 5 times your bet to a 10-10-1.
+832	en/minigame_oichokabu_string_oichokabu.bin	text	1	Continue playing?
+833	en/minigame_oichokabu_string_oichokabu.bin	text	1	Select the cards to challenge with.
+834	en/minigame_oichokabu_string_oichokabu.bin	text	1	The dealer wins.
+835	en/minigame_oichokabu_string_oichokabu.bin	text	1	The result is zero.
+836	en/minigame_oichokabu_string_oichokabu.bin	text	1	The player wins.
+837	en/minigame_oichokabu_string_oichokabu.bin	text	1	The result is double.
+838	en/minigame_oichokabu_string_oichokabu.bin	text	1	Continue doubling up?
+839	en/minigame_oichokabu_string_oichokabu.bin	text	1	Winnings exceed losses. Bet amount increased.
+840	en/minigame_oichokabu_string_oichokabu.bin	text	1	Losses exceed winnings. Bet amount decreased.
+841	en/minigame_oichokabu_string_oichokabu.bin	text	1	Losses cancel out winnings.
+842	en/minigame_oichokabu_string_oichokabu.bin	text	1	Double Up
+843	en/minigame_oichokabu_string_oichokabu.bin	text	1	Beginner
+844	en/minigame_oichokabu_string_oichokabu.bin	text	1	Intermediate
+845	en/minigame_oichokabu_string_oichokabu.bin	text	1	Advanced
+846	en/minigame_oichokabu_string_oichokabu.bin	text	1	You need at least 100 points to play Beginner.
+847	en/minigame_oichokabu_string_oichokabu.bin	text	1	You need at least 500 points to play Intermediate.
+848	en/minigame_oichokabu_string_oichokabu.bin	text	1	You need at least 1,000 points to play Advanced.
+849	en/minigame_oichokabu_string_oichokabu.bin	text	1	You don't have enough points to play. You need at least 100 points.
+850	en/minigame_oichokabu_string_oichokabu.bin	text	1	You don't have enough points to play. You need at least 500 points.
+851	en/minigame_oichokabu_string_oichokabu.bin	text	1	You don't have enough points to play. You need at least 1,000 points.
+852	en/minigame_oichokabu_string_oichokabu.bin	text	1	${point} pts.
+853	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Snap a Photo
+854	en/minigame_photo_shooting_mission_mission_data.bin	mission_subtitle	14	Photo Missions
+855	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	3	Get the Infidelity on Camera
+856	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get Some Good Dirt on Camera
+857	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get Iseya Staring at Rei's Chest on Camera
+858	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get Iseya Rubbing Rei's Shoulders on Camera
+859	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get Iseya Rubbing Rei's Chest on Camera
+860	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get Kotatsu Higurashi on Camera
+861	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get Bram-sama on Camera
+862	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get the White Crow on Camera
+863	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Selfie Smile
+864	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Selfie with a Nice Smile
+865	en/minigame_photo_shooting_mission_mission_data.bin	mission_title	1	Get a Picture of the Building
+866	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Defeat the enemy.
+867	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Destroy everything in sight.
+868	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Defeat the enemy within time limit.
+869	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using only Crane Style.
+870	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using only Tiger Style.
+871	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using a bat.
+872	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight while weakened.
+873	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Land a hit on the enemy.
+874	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Evade the enemy's attacks.
+875	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Defeat the enemy drone.
+876	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using a sword.
+877	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using a railgun.
+878	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using a golf club.
+879	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using a tonfa.
+880	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using nunchaku.
+881	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using a double stick.
+882	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Defeat enemies that can leave mortal wounds.
+883	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight to regain your stolen items.
+884	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Destroy objects to gain a bonus.
+885	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Unleash as many attacks as possible to gain a bonus.
+886	en/minigame_sugoroku_sugoroku_event_rule.bin	mission_message	1	Fight using a spear.
+887	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Back to Square One!
+888	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Be Healed!
+889	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Get Wrecked!
+890	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward one space.
+891	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward two spaces.
+892	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward three spaces.
+893	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward four spaces.
+894	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward five spaces.
+895	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward six spaces.
+896	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward seven spaces.
+897	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward eight spaces.
+898	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move forward nine spaces.
+899	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back one space.
+900	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back two spaces.
+901	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back three spaces.
+902	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back four spaces.
+903	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back five spaces.
+904	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back six spaces.
+905	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back seven spaces.
+906	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back eight spaces.
+907	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Move back nine spaces.
+908	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 1 die.
+909	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 2 dice.
+910	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 3 dice.
+911	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 4 dice.
+912	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 5 dice.
+913	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 6 dice.
+914	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 7 dice.
+915	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 8 dice.
+916	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Add 9 dice.
+917	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 1 die.
+918	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 2 dice.
+919	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 3 dice.
+920	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 4 dice.
+921	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 5 dice.
+922	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 6 dice.
+923	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 7 dice.
+924	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 8 dice.
+925	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Subtract 9 dice.
+926	en/minigame_sugoroku_sugoroku_random_slot_item.bin	message	1	Koro-nyan Mode!
+927	en/pause_complete_profile.bin	name	1	Play Time
+928	en/pause_complete_profile.bin	name	1	Distance Traveled
+929	en/pause_complete_profile.bin	name	1	Total Money Earned
+930	en/pause_complete_profile.bin	name	1	Total Money Used
+931	en/pause_complete_profile.bin	name	1	Encounters
+932	en/pause_complete_profile.bin	name	1	Enemies Defeated
+933	en/pause_complete_profile.bin	name	1	EX Actions Used
+934	en/pause_complete_profile.bin	name	1	Side Cases Completed
+935	en/pause_complete_profile.bin	name	1	City Reputation Level
+936	en/pause_complete_profile.bin	name	1	Friends
+937	en/pause_complete_profile.bin	name	1	Girlfriends
+938	en/pause_complete_profile.bin	name	1	Skills Learned
+939	en/pause_complete_profile.bin	name	1	Drone Races Won
+940	en/pause_complete_profile.bin	name	1	Drone Parts Developed
+941	en/pause_complete_profile.bin	name	1	Difficulty
+942	en/pause_complete_profile.bin	name	1	Total KamuroGo Missions Cleared
+943	en/pause_complete_profile.bin	name	1	　<symbol=case_file_right_arrow>Gold
+944	en/pause_complete_profile.bin	name	1	　<symbol=case_file_right_arrow>Bronze
+945	en/pause_complete_profile.bin	name	1	Completion Total
+946	en/pause_complete_profile.bin	name	1	　<symbol=case_file_right_arrow>Silver
+947	en/pause_others.bin	name	1	View Controls
+948	en/pause_others.bin	explanation	1	Check how to play the game.
+949	en/pause_others.bin	name	1	Text Language
+950	en/pause_others.bin	explanation	1	Change what language the game's text is displayed in.
+951	en/position_stage_warp.bin	name	1	Taxi to Kamurocho
+952	en/position_stage_warp.bin	name	1	West Shichifuku Street
+953	en/position_stage_warp.bin	name	1	East Taihei Boulevard
+954	en/position_stage_warp.bin	name	1	Tenkaichi Street Entrance
+955	en/position_stage_warp.bin	name	1	Pink Street Entrance
+956	en/position_stage_warp.bin	name	1	East Shichifuku Street
+957	en/position_stage_warp.bin	name	1	Theater Avenue
+958	en/position_stage_warp.bin	name	1	Theater Alley
+959	en/position_stage_warp.bin	name	1	Millennium Tower
+960	en/position_stage_warp.bin	name	1	Tenkaichi Street
+961	en/position_stage_warp.bin	name	1	Pink Street
+962	en/position_stage_warp.bin	name	3	Kamuro Police Station
+963	en/position_stage_warp.bin	name	1	ADDC
+964	en/position_stage_warp.bin	name	1	Tokyo Public Prosecutor's Office
+965	en/position_stage_warp.bin	name	1	Kamuro Kikunoya
+966	en/position_stage_warp.bin	name	1	Lab
+967	en/position_stage_warp.bin	name	1	Tokyo Detention Center
+968	en/position_stage_warp.bin	name	1	Park Alley
+969	en/reward_delivery_box.bin	message	1	Ryu Ga Gotoku Studio Save Data Bonus:\n<color=striking>50,000 yen</color>
+970	en/reward_delivery_box.bin	message	1	Gift for wrecking Renji Honda:\n<color=striking>Red Pyroxene</color>
+971	en/reward_delivery_box.bin	message	1	Gift for clobbering Kenta Kasai:\n<color=striking>Blue Pyroxene</color>
+972	en/reward_delivery_box.bin	message	1	Gift for messing up Matsuhisa Koga:\n<color=striking>Rainbow Pyroxene</color>
+973	en/reward_delivery_box.bin	message	1	Gift for crushing Kaito Sakakiba:\n<color=striking>Yellow Pyroxene</color>
+974	en/reward_delivery_box.bin	message	1	"""Cipher Secrets: Mind over Matter"" Project Achievement Bonus:\n<color=striking>Mind Over Matter"
+975	en/reward_delivery_box.bin	message	1	"""Cipher Secrets: Brains over Brawn"" Project Achievement Bonus:\n<color=striking>Brains Over Brawn"
+976	en/reward_delivery_box.bin	message	1	"""QR Codes for Dummies"" Project Achievement Bonus:\n<color=striking>Electronic Eye </color>"
+977	en/reward_delivery_box.bin	message	1	"""Unofficial D&C Strategy Guide"" Project Achievement Bonus:\n<color=striking>Unofficial D&C Strategy Guide</color>"
+978	en/reward_delivery_box.bin	message	1	"""Unabridged D&C Strategy Guide"" Project Achievement Bonus:\n<color=striking>Unabridged D&C Strategy Guide</color>"
+979	en/reward_delivery_box.bin	message	1	"""Ultimate D&C Strategy Guide"" Project Achievement Bonus:\n<color=striking>Ultimate D&C Strategy Guide</color>"
+980	en/reward_delivery_box.bin	message	1	"""Hyper Propeller Q"" Project Achievement Bonus:\n<color=striking>Hyper Propeller Q</color>"
+981	en/reward_delivery_box.bin	message	1	"""Super Motor S"" Project Achievement Bonus:\n<color=striking>Super Motor S</color>"
+982	en/reward_delivery_box.bin	message	1	"""Low-Cost ESC"" Project Achievement Bonus:\n<color=striking>Low-Cost ESC</color>"
+983	en/reward_delivery_box.bin	message	1	"""Low-Cost Turbo"" Project Achievement Bonus:\n<color=striking>Low-Cost Turbo</color>"
+984	en/reward_delivery_box.bin	message	1	"""Premier Darts"" Project Achievement Bonus:\n<color=striking>Premier Darts</color>"
+985	en/reward_delivery_box.bin	message	1	"""Miracle Darts"" Project Achievement Bonus:\n<color=striking>Miracle Darts</color>"
+986	en/reward_delivery_box.bin	message	1	"""Artisanal Shogi Set"" Project Achievement Bonus:\n<color=striking>Artisanal Shogi Set</color>"
+987	en/reward_delivery_box.bin	message	8	Please take your present.
+988	en/reward_delivery_box.bin	message	5	Thank you for your purchase. Please take your item.
+989	en/reward_delivery_box.bin	message	23	Thank you for your purchase. Here's your item!
+990	en/reward_delivery_box.bin	message	1	Thank you for your purchase. Here's your items!
+991	en/reward_delivery_box.bin	message	5	Thank you for your purchase. Here's your kitties!
+992	en/reward_delivery_box.bin	message	1	Thank you for your purchase. Take some nice pictures!
+993	en/reward_delivery_box.bin	message	1	Thank you for your purchase. Be nice to Saori!
+994	en/save_data_detail.bin	text_for_en	1	Difficulty:
+995	en/save_data_detail.bin	text_for_en	1	Total Play Time:
+996	en/save_data_detail.bin	text_for_en	1	Money:
+997	en/save_data_detail.bin	text_for_en	1	Shop Missions:
+998	en/save_data_detail.bin	text_for_en	1	City Missions:
+999	en/save_data_detail.bin	text_for_en	1	Chapter:
+1000	en/save_data_detail.bin	text_for_en	1	Simple
+1001	en/save_data_detail.bin	text_for_en	1	Easy
+1002	en/save_data_detail.bin	text_for_en	1	Normal
+1003	en/save_data_detail.bin	text_for_en	1	Hard
+1004	en/save_data_detail.bin	text_for_en	1	Legend
+1005	en/side_case_side_case_request.bin	title	1	Infidelity Investigation
+1006	en/side_case_side_case_request.bin	detail	1	My name Noriko Taguchi. My husband has started going out frequently recently and I want to know where he's going. It's hard to imagine that he's cheating on me, but could you investigate? Thank you.
+1007	en/side_case_side_case_request.bin	title	1	Entertainment Industry Job
+1008	en/side_case_side_case_request.bin	detail	1	One of my agency's top talents has gotten entangled in quite a mess, so I'd like your assistance. I can't get down to your office, so would you mind coming to the 6th floor of Hotel New Deborah? I'll wait in the hallway. Please come at some point in the day, as I'm quite busy at night.
+1009	en/side_case_side_case_request.bin	title	1	There's a Panty Thief on the Loose!
+1010	en/side_case_side_case_request.bin	detail	1	Not even the police can get this guy, so I'm asking you! He stole my sister's panties and now that he has her in his sights, I'm worried about what'll happen next. I'll wait at M Side Cafe with my sister. I'm the pretty boy with black, short hair, lol. My sister looks like me, but with longer hair.
+1011	en/side_case_side_case_request.bin	title	1	Where'd My Jacket Go?
+1012	en/side_case_side_case_request.bin	detail	1	My special jacket has disappeared. It was given to me by my older brother, and it means a lot to me. It's my soul. More important than my life. Please find it as quickly as possible! I'll be waiting at Wild Jackson on Tenkaichi Street! If you see some gaudy guy with brown hair, gray jacket and red shirt, that's probably me. 
+1013	en/side_case_side_case_request.bin	title	1	There's a Groper on the Loose!
+1014	en/side_case_side_case_request.bin	detail	1	Another pervert in the Twisted Trio has taken a liking to Tsukino. This one's a groper, and he already got a big handful of her ass. She can't even go outside without an escort. Please catch him, Yagami-san! I'll drop by your office.
+1015	en/side_case_side_case_request.bin	title	1	Searching for Missing Nephew
+1016	en/side_case_side_case_request.bin	detail	1	Could you please search for my missing nephew? He left home three years ago saying he was going to become the number one host in Kamurocho, and I haven't heard from him since. His parents have long since passed away, and I am his only living relative. Please, help me. I will be waiting at M Side Cafe. Could you please look for a black-haired, middle-aged woman wearing a blue coat?
+1017	en/side_case_side_case_request.bin	title	1	Sexual Harassment Investigation
+1018	en/side_case_side_case_request.bin	detail	1	I want you to get proof that my superior is sexually harassing me. I would prefer rock-solid evidence he can't weasel out of. However, my boss is the president's son, so I'm not sure how to handle this. I would like to consult you about this issue. I will be waiting at Café Mijore. I have black hair and uh, large breasts. Men don't have trouble spotting me.
+1019	en/side_case_side_case_request.bin	title	1	A Publisher's Request
+1020	en/side_case_side_case_request.bin	detail	1	Greetings, Yagami-sama. I'm Kawada, and I'm contacting you today in hopes that you'll take on a rather odd request. Can we discuss this further at Café Mijore on Nakamichi Street? I'm a middle-aged, average looking man in a suit. Please come at your leisure.
+1021	en/side_case_side_case_request.bin	title	1	Another Mystery Event!
+1022	en/side_case_side_case_request.bin	detail	1	Good day, Yagami-sama. This is Kawada from Cloudy Skies Publishing. Thank you for your help the other day. I have contacted you again in hopes to ask for your help once more. I'll await you at Café Mijore on Nakamichi Street. Could you please come by when you have time? Thank you.
+1023	en/side_case_side_case_request.bin	condition_message2	2	Why not pass some time?
+1024	en/side_case_side_case_request.bin	title	1	A Final Event
+1025	en/side_case_side_case_request.bin	detail	1	Good day, Yagami-san. It is Kawada from Cloudy Skies Publishing. Thank you for the other day! I'm sorry to keep asking you this, but I have another request for you, Yagami-san. I'll be waiting at Café Mijore on Nakamichi Street as usual. Could you please come when you have time? Thank you.
+1026	en/side_case_side_case_request.bin	title	1	A Golden Mouse
+1027	en/side_case_side_case_request.bin	detail	1	Yagami-san, there's a golden mouse out in the wild, and he's worth a loooot of money. He'll have lots of pursuers, so we've got to move quickly. I'll wait for you on the roof of Stardust! It's easier to get up there from the building's next door neighbor's back entrance.
+1028	en/side_case_side_case_request.bin	condition_message	1	"Trigger all of the ""???"" events"
+1029	en/side_case_side_case_request.bin	condition_message3	1	Defeat the Keihin Gang leaders.
+1030	en/side_case_side_case_request.bin	title	1	Let's Chat About a Pervert
+1031	en/side_case_side_case_request.bin	detail	1	I have something kinda private to discuss, Yagami-san. I'll wait for you at M Side Cafe. Be discreet, okay?
+1032	en/side_case_side_case_request.bin	title	1	Second Infidelity Investigation
+1033	en/side_case_side_case_request.bin	detail	1	I'd like to ask you to investigate if my husband is having an affair or not. I'd actually asked another detective to investigate, and he concluded that he wasn't, but something's not sitting right with me... So I'd like to get a second detective's opinion. I know where your office is, so I'll drop by shortly.
+1034	en/side_case_side_case_request.bin	title	1	Please Find My Son
+1035	en/side_case_side_case_request.bin	detail	1	My name is Ohata. I have an urgent request. I'll be waiting at Café Mijore at Nakamichi Street. Could you please come? Please look for a man in glasses wearing a brown jacket with green pants. Sorry for the inconvenience. Thank you.
+1036	en/side_case_side_case_request.bin	title	1	Please Find My Son Again
+1037	en/side_case_side_case_request.bin	detail	1	It's Ohata. Thank you for the other day. It happened again, and I'd like to leave it in your hands. I'll be waiting at Café Mijore at Nakamichi Street. Thank you.
+1038	en/side_case_side_case_request.bin	title	1	Please Find My Son (Again)
+1039	en/side_case_side_case_request.bin	detail	1	It's Ohata. Thanks for last time. I'm sorry, but can I ask you to do it again? I'll be waiting at Café Mijore as usual. Thank you.
+1040	en/side_case_side_case_request.bin	title	1	Photojournalist Job
+1041	en/side_case_side_case_request.bin	detail	1	I need a photographer I can trust, and Yagami-san, you're the man. This one's kind of big, so can I save the details for later? Meet me at Beef Zone tonight, if you could. Thanks.
+1042	en/side_case_side_case_request.bin	condition_message2	1	<symbol=case_file_subhead> Befriend Hiranuma
+1043	en/side_case_side_case_request.bin	title	1	My Subordinate is Missing
+1044	en/side_case_side_case_request.bin	detail	1	My name is Fuyuhiko Tanaka. I would like to talk to you about helping me look for someone. I'll be waiting at M Side Cafe, in a navy jacket with a purple shirt. Thank you.
+1045	en/side_case_side_case_request.bin	title	1	Ghost Capture Request
+1046	en/side_case_side_case_request.bin	detail	1	I heard a rumor that a ghost appears in the apartment I plan to move in next month. No one said anything about that in the lease. Please capture the ghost to prove the place is haunted! Please come to Quadra Garden on the first floor of Hotel New Deborah at night. I'll be waiting, wearing a hoodie with a heart-mark on it.
+1047	en/side_case_side_case_request.bin	title	1	I Got Honey Trapped!
+1048	en/side_case_side_case_request.bin	detail	1	I was tricked by a woman into a trap. Think you can find proof it was a trap? If not, my life is over. Please uncover that woman's evil true nature! Please, I'm begging you! I'll come by your office!
+1049	en/side_case_side_case_request.bin	title	1	So Much Murder
+1050	en/side_case_side_case_request.bin	detail	1	I want you to solve a mystery that happened at my store. It's a murder, and it involves... dismemberment. I can't talk about this to the police for... reasons. That's why I want to leave it to your capable hands, great detective. Solve the mystery of this case and capture the true culprit. I'll be waiting in front of Koi Bride.
+1051	en/side_case_side_case_request.bin	title	1	A Challenge
+1052	en/side_case_side_case_request.bin	detail	1	Takayuki Yagami, I await you at Little Asia. Come.
+1053	en/side_case_side_case_request.bin	condition_message	1	Clear 49 side cases.
+1054	en/side_case_side_case_request.bin	title	1	A Valuable Cat
+1055	en/side_case_side_case_request.bin	detail	1	I want you to find a certain cat. It's a very special cat, but I can't seem to capture it. Please, you must do this. Additionally, I should mention that in case the contents of this request leaks to outsiders, a great danger may befall you. I ask you to please keep it a secret. Please come to the roof of the building that houses the izakaya called Happy Family on Senryo Avenue, and come alone.
+1056	en/side_case_side_case_request.bin	title	1	Background Investigation of My Son's Wife
+1057	en/side_case_side_case_request.bin	detail	1	Please investigate whether or not my son's wife is trying to kill my son. Ever since my son got married, he's been struck with no shortage of misfortunes. I'm suspecting the wife has something to do with it. I'll be waiting at Café Alps, wearing a pink coat and jeans.
+1058	en/side_case_side_case_request.bin	title	1	Job Request
+1059	en/side_case_side_case_request.bin	detail	1	I heard the Yagami Detective Agency is the best detective agency in Kamurocho from the master of Tender. Come to Hills Garden on Park Boulevard.
+1060	en/talk_category_title.bin	msg_title	1	The Twisted Professor
+1061	en/talk_category_title.bin	msg_title	1	The Twisted Groper
+1062	en/talk_category_title.bin	msg_title	1	The Twisted Judge
+1063	en/talk_category_title.bin	msg_title	1	The Pervert King
+1064	en/talk_category_title.bin	msg_title	1	The Mad Bomber Strikes
+1065	en/talk_category_title.bin	msg_title	1	The Mad Bomber Strikes Again
+1066	en/talk_category_title.bin	msg_title	1	Return of the Mad Bomber
+1067	en/talk_category_title.bin	msg_title	1	The Mystery Writer's Stratagem
+1068	en/talk_category_title.bin	msg_title	1	The Mystery Writer's Gambit
+1069	en/talk_category_title.bin	msg_title	1	The Mystery Writer's Masterstroke
+1070	en/talk_category_title.bin	msg_title	1	The Darkest Place
+1071	en/talk_category_title.bin	msg_title	1	Under the Table Politics
+1072	en/talk_category_title.bin	msg_title	1	Way of the Detective
+1073	en/talk_category_title.bin	msg_title	1	Morale and Morals
+1074	en/talk_category_title.bin	msg_title	1	Amidst a Dream
+1075	en/talk_category_title.bin	msg_title	1	Reckless Aspirations
+1076	en/talk_category_title.bin	msg_title	1	Queen of Hearts
+1077	en/talk_category_title.bin	msg_title	1	The Black Calamity
+1078	en/talk_category_title.bin	msg_title	1	The Black and White Calamity
+1079	en/talk_category_title.bin	msg_title	1	The Fire Calamity
+1080	en/talk_category_title.bin	msg_title	1	The Ghost Tenant
+1081	en/talk_category_title.bin	msg_title	1	Gone in 20 Minutes
+1082	en/talk_category_title.bin	msg_title	1	Gone with the Breeze
+1083	en/talk_category_title.bin	msg_title	1	Gone with the Gust
+1084	en/talk_category_title.bin	msg_title	1	Gone with the Gale
+1085	en/talk_category_title.bin	msg_title	1	Underneath the Mask
+1086	en/talk_category_title.bin	msg_title	1	The Socialite's Secret
+1087	en/talk_category_title.bin	msg_title	1	Captain Cop
+1088	en/talk_category_title.bin	msg_title	1	The Circle of Law
+1089	en/talk_category_title.bin	msg_title	1	The Bird Takes Flight
+1090	en/talk_category_title.bin	msg_title	1	A VR Pair of Dice
+1091	en/talk_category_title.bin	msg_title	1	Revenge of the Keihin Gang
+1092	en/talk_category_title.bin	msg_title	1	Worst Birthday Ever
+1093	en/talk_category_title.bin	msg_title	1	Partners
+1094	en/talk_category_title.bin	msg_title	1	Interview with a Detective
+1095	en/talk_category_title.bin	msg_title	1	Entrapment
+1096	en/talk_category_title.bin	msg_title	1	Justice is Sweet
+1097	en/talk_category_title.bin	msg_title	1	Dangerous Hide-and-seek
+1098	en/talk_category_title.bin	msg_title	1	Perilous Hide-and-seek
+1099	en/talk_category_title.bin	msg_title	1	Treacherous Hide-and-seek
+1100	en/talk_category_title.bin	msg_title	1	Honey Trap
+1101	en/talk_category_title.bin	msg_title	2	Sashimi of the Fallen
+1102	en/talk_category_title.bin	msg_title	1	A Final Request
+1103	en/talk_category_title.bin	msg_title	1	Secrets of Cats
+1104	en/talk_category_title.bin	msg_title	1	The Devil Wife
+1105	en/talk_category_title.bin	msg_title	1	Smart Watching
+1106	en/talk_category_title.bin	msg_title	1	Tiger Jacket
+1107	en/talk_category_title.bin	msg_title	1	The Ono Michio Bandit
+1108	en/talk_category_title.bin	msg_title	1	Love and Madness
+1109	en/talk_category_title.bin	msg_title	1	Burger Fugitive
+1110	en/talk_category_title.bin	msg_title	1	Makoto Tsukumo
+1111	en/talk_category_title.bin	msg_title	1	Morio Onodera
+1112	en/talk_category_title.bin	msg_title	1	Takeo Inose
+1113	en/talk_category_title.bin	msg_title	1	Yoshida
+1114	en/talk_category_title.bin	msg_title	1	Shuichi Hatano
+1115	en/talk_category_title.bin	msg_title	1	Ryan Acosta
+1116	en/talk_category_title.bin	msg_title	1	Mari
+1117	en/talk_category_title.bin	msg_title	1	Kyushu No. 1 Star Owner
+1118	en/talk_category_title.bin	msg_title	1	Yasuhiro Furuya
+1119	en/talk_category_title.bin	msg_title	1	Toshikazu Sagara
+1120	en/talk_category_title.bin	msg_title	1	Sakura Amamiya
+1121	en/talk_category_title.bin	msg_title	1	Bantam Owner
+1122	en/talk_category_title.bin	msg_title	1	Kanrai Owner, Fumio Matsuzaki
+1123	en/talk_category_title.bin	msg_title	1	Ryo Suzaki
+1124	en/talk_category_title.bin	msg_title	1	Kim Won-soon
+1125	en/talk_category_title.bin	msg_title	1	Tashiro-kun
+1126	en/talk_category_title.bin	msg_title	1	Masakazu Nekomiya
+1127	en/talk_category_title.bin	msg_title	1	Takumi Katagiri
+1128	en/talk_category_title.bin	msg_title	1	Norika Miyanishi
+1129	en/talk_category_title.bin	msg_title	1	Sebastian Hutton
+1130	en/talk_category_title.bin	msg_title	1	Haoyu Xiu
+1131	en/talk_category_title.bin	msg_title	1	Hiroshi Kawasaki
+1132	en/talk_category_title.bin	msg_title	1	Voluptuous Woman
+1133	en/talk_category_title.bin	msg_title	1	Kenta Uozumi
+1134	en/talk_category_title.bin	msg_title	1	Yuma Kominato
+1135	en/talk_category_title.bin	msg_title	1	Mami Sakuma
+1136	en/talk_category_title.bin	msg_title	1	Hiroto Nasugawa
+1137	en/talk_category_title.bin	msg_title	1	Kenji Tanago
+1138	en/talk_category_title.bin	msg_title	1	Hanae Ida
+1139	en/talk_category_title.bin	msg_title	1	Alice Ino
+1140	en/talk_category_title.bin	msg_title	1	Sota Nonomura
+1141	en/talk_category_title.bin	msg_title	1	Kiyoshiro Asamura
+1142	en/talk_category_title.bin	msg_title	1	Dwayne Cruise
+1143	en/talk_category_title.bin	msg_title	1	Noboru Hiranuma
+1144	en/talk_category_title.bin	msg_title	1	Noboru Tateyama
+1145	en/talk_category_title.bin	msg_title	1	Kaede Sanada
+1146	en/talk_category_title.bin	msg_title	1	Naotaro Terahara
+1147	en/talk_category_title.bin	msg_title	1	Goro Moroboshi
+1148	en/talk_category_title.bin	msg_title	1	Japanese Sweet Shop, Takemitsu Owner
+1149	en/talk_category_title.bin	msg_title	1	Shin Fujimori
+1150	en/talk_category_title.bin	msg_title	1	Kazuhisa Norimoto
+1151	en/talk_category_title.bin	msg_title	1	Miharu Shima
+1152	en/talk_category_title.bin	msg_title	1	Shun Isaka
+1153	en/talk_category_title.bin	msg_title	1	Ebisu Pawn Owner, Fukutsu
+1154	en/talk_category_title.bin	msg_title	1	Toshiro Koizuka
+1155	en/talk_category_title.bin	msg_title	1	The Hermit of the Dragon's Palace, Iyama
+1156	en/talk_category_title.bin	msg_title	1	Yosuke Saotome
+1157	en/talk_category_title.bin	msg_title	1	Shinzato Madoka
+1158	en/talk_category_title.bin	msg_title	1	The Missing Diamond
+1159	en/talk_category_title.bin	msg_title	1	Sana Mihama
+1160	en/talk_category_title.bin	msg_title	1	Tsukino Saotome
+1161	en/talk_category_title.bin	msg_title	1	Amane
+1162	en/talk_category_title.bin	msg_title	1	Nanami Matsuoka
+1163	en/talk_category_title.bin	msg_title	1	Rie Tomioka
+1164	en/talk_category_title.bin	msg_title	1	Kazufumi Kamaguchi
+1165	en/talk_category_title.bin	msg_title	1	Hideaki Deguchi
+1166	en/talk_category_title.bin	msg_title	1	Kunio Ichinose
+1167	en/talk_category_title.bin	msg_title	1	Yurika Tachibana
+1168	en/talk_popup_popup.bin	talk1	1	Heeey! Someone!
+1169	en/talk_popup_popup.bin	talk1	1	Hey. Wanna be Japan's next star?
+1170	en/talk_popup_popup.bin	talk1	1	This might turn into\nsomething big.
+1171	en/talk_popup_popup.bin	talk2	1	Let's cash in\non all the hype.
+1172	en/talk_popup_popup.bin	talk1	1	Well, I'm counting on you.
+1173	en/talk_popup_popup.bin	talk2	1	Yeah, and I'll be\ncounting the clock...
+1174	en/talk_popup_popup.bin	talk1,talk3	2	You're doing it wrong!
+1175	en/talk_popup_popup.bin	talk2,talk4	2	Do it like I said!
+1176	en/talk_popup_popup.bin	talk1	1	Yes, that's more like it!
+1177	en/talk_popup_popup.bin	talk2	1	Please come right away!
+1178	en/talk_popup_popup.bin	talk1	1	About that incident...
+1179	en/talk_popup_popup.bin	talk2	1	Oh, right...
+1180	en/talk_popup_popup.bin	talk1	1	You know that shooting?
+1181	en/talk_popup_popup.bin	talk2	1	A friend of a friend did it.
+1182	en/talk_popup_popup.bin	talk1	1	Man, this place's\ngotten kinda scary.
+1183	en/talk_popup_popup.bin	talk2	1	For real. I'm still\npretty shook.
+1184	en/talk_popup_popup.bin	talk1	1	I hear there's a bounty on\nsomeone named Yagami.
+1185	en/talk_popup_popup.bin	talk2	1	10 million yen sure is tempting.
+1186	en/talk_popup_popup.bin	talk1	1	Seriously? Madonkadonk did?
+1187	en/talk_popup_popup.bin	talk1	1	When's Tsuyoshi gonna\nbe here...
+1188	en/talk_popup_popup.bin	talk2	1	It's way past\nour meeting time...
+1189	en/talk_popup_popup.bin	talk1	1	Where the heck\nis Bar Tender?
+1190	en/talk_popup_popup.bin	talk2	1	This city's ridiculous...
+1191	en/talk_popup_popup.bin	talk1	1	*sigh* So bored...
+1192	en/talk_popup_popup.bin	talk2	1	No one wants to\nhang out.
+1193	en/talk_popup_popup.bin	talk1	1	I'm not gonna budge.
+1194	en/talk_popup_popup.bin	talk2	1	I might cry though...
+1195	en/talk_popup_popup.bin	talk1	1	Oh no...
+1196	en/talk_popup_popup.bin	talk2	1	Ren-chan, where'd\nyou run off to?
+1197	en/talk_popup_popup.bin	talk1	1	It's ninja time...
+1198	en/talk_popup_popup.bin	talk2	1	Believe it!
+1199	en/talk_popup_popup.bin	talk1	1	Who's the guy\nthat won the Beginner League?
+1200	en/talk_popup_popup.bin	talk2	1	I really wanna\nmeet him!
+1201	en/talk_popup_popup.bin	talk1	1	I wonder if that boy's lost...
+1202	en/talk_popup_popup.bin	talk1	1	Hey, isn't that the\nboy from earlier?
+1203	en/talk_popup_popup.bin	talk2	1	I wonder if he's still lost...
+1204	en/talk_popup_popup.bin	talk1	1	Oh no. Is he lost again?
+1205	en/talk_popup_popup.bin	talk2	1	A shame his parents\nlet this happen.
+1206	en/talk_popup_popup.bin	talk1	1	That's gotta be\nthat politician guy.
+1207	en/talk_popup_popup.bin	talk2	1	You mean the\nex-pro wrestler?
+1208	en/talk_popup_popup.bin	talk1	1	You know Yagami-san, right?
+1209	en/talk_popup_popup.bin	talk2	1	Isn't he such a nice guy?
+1210	en/talk_popup_popup.bin	talk1	1	Sorry if I'm going too fast.
+1211	en/talk_popup_popup.bin	talk2	1	No worries.
+1212	en/talk_popup_popup.bin	talk1	1	What's Lullaby supposed to be?
+1213	en/talk_popup_popup.bin	talk2	1	It's that mahjong spot above us.
+1214	en/talk_popup_popup.bin	talk1	1	Honey, I've got <font_kind=yakuza_italic>way</font_kind> more\nboys than toys.
+1215	en/talk_popup_popup.bin	talk2	1	Blame it on the E-cups!
+1216	en/talk_popup_popup.bin	talk1	1	Asking to be wrestled\ninto submission... Wow.
+1217	en/talk_popup_popup.bin	talk2	1	So that customer\nwas Miki after all...
+1218	en/talk_popup_popup.bin	talk1	1	Sounds like you had it\npretty rough there.
+1219	en/talk_popup_popup.bin	talk2	1	A 10 million yen bounty, huh?
+1220	en/talk_popup_popup.bin	talk1	1	I'm not getting anyone.
+1221	en/talk_popup_popup.bin	talk2	1	No one pulls it off like Yosuke.
+1222	en/talk_popup_popup.bin	talk1	1	I'm sick of this shit.
+1223	en/talk_popup_popup.bin	talk2	1	You gotta stay\nmotivated, man.
+1224	en/talk_popup_popup.bin	talk1	1	I got pretty lucky, eh?
+1225	en/talk_popup_popup.bin	talk2	1	That is way too generous.
+1226	en/talk_popup_popup.bin	talk1	1	Oogh. Not good.
+1227	en/talk_popup_popup.bin	talk2	1	That was pretty close...
+1228	en/talk_popup_popup.bin	talk1	1	I wonder what's up\nwith Tsukino.
+1229	en/talk_popup_popup.bin	talk2	1	Maybe she found a man?
+1230	en/talk_popup_popup.bin	talk1	1	Tsukino's been acting\npretty depressed lately.
+1231	en/talk_popup_popup.bin	talk2	1	Hopefully she's okay.
+1232	en/talk_popup_popup.bin	talk1	1	Stupid Keihin fuckheads.\nServes them right.
+1233	en/talk_popup_popup.bin	talk2	1	Guns are scary.
+1234	en/talk_popup_popup.bin	talk1	1	Those Keihin gangsters...
+1235	en/talk_popup_popup.bin	talk2	1	Are they trying to\navoid their debt?
+1236	en/talk_popup_popup.bin	talk1	1	Heard he even collected\non the Keihin Gang.
+1237	en/talk_popup_popup.bin	talk2	1	Apparently he got help\nfrom someone amazing.
+1238	en/talk_popup_popup.bin	talk1	1	Guess people really do\nborrow money and run.
+1239	en/talk_popup_popup.bin	talk2	1	How should I deal with this...
+1240	en/talk_popup_popup.bin	talk1	1	Quite impressive, Kamaguchi-san.
+1241	en/talk_popup_popup.bin	talk2	1	Eh. It all comes with experience.
+1242	en/talk_popup_popup.bin	talk1	1	Apparently it's a present\nfor his girlfriend.
+1243	en/talk_popup_popup.bin	talk2	1	And he's a loan shark? Crazy.
+1244	en/talk_popup_popup.bin	talk1	1	Those Keihin Gang bastards\ngot what they deserved.
+1245	en/talk_popup_popup.bin	talk2	1	Yeah, justice is served.
+1246	en/talk_popup_popup.bin	talk1	1	So, the underground doctor...
+1247	en/talk_popup_popup.bin	talk2	1	The Hermit of the Dragon's Palace...
+1248	en/talk_popup_popup.bin	talk1	1	Man! I thought I was going to die.
+1249	en/talk_popup_popup.bin	talk2	1	Better thank Yagami-san.
+1250	en/talk_popup_popup.bin	talk1	1	*yawn* So sleepy...
+1251	en/talk_popup_popup.bin	talk2	1	I need booze...
+1252	en/talk_popup_popup.bin	talk1	1	It's already been two years.
+1253	en/talk_popup_popup.bin	talk2	1	Kon-chan completely\nfits in here now.
+1254	en/talk_popup_popup.bin	talk1	1	I'm bored off my ass.
+1255	en/talk_popup_popup.bin	talk2	1	Anything interesting happenin'?
+1256	en/talk_popup_popup.bin	talk1	1	I'm bored as shit here.
+1257	en/talk_popup_popup.bin	talk2	1	Nothing interesting\ngoing on, is there?
+1258	en/talk_popup_popup.bin	talk1	1	Aren't you glad those\nKeihin guys are gone?
+1259	en/talk_popup_popup.bin	talk2	1	Mm. But what we did\nto Yagami-san...
+1260	en/talk_popup_popup.bin	talk1	1	Gonna die of boredom here.
+1261	en/talk_popup_popup.bin	talk2	1	Maybe I'll just <font_kind=yakuza_italic>make</font_kind>\nsomethin' happen.
+1262	en/talk_popup_popup.bin	talk1	1	Tsubasa's into some weird stuff.\nBanging an old lady like that...
+1263	en/talk_popup_popup.bin	talk2	1	I hear she spends a\ngrip on him, though.
+1264	en/talk_popup_popup.bin	talk1	1	How do I become\nnumber one...
+1265	en/talk_popup_popup.bin	talk2	1	I'm telling you,\nit's impossible.
+1266	en/talk_popup_popup.bin	talk1	1	Yo, that's pretty bad.
+1267	en/talk_popup_popup.bin	talk2	1	That's some ratchet shit.
+1268	en/talk_popup_popup.bin	talk1	1	Well there's a relief.
+1269	en/talk_popup_popup.bin	talk2	1	I totally thought\nhe was fucked.
+1270	en/talk_popup_popup.bin	talk1	1	I heard Yagami-san pulled it off.
+1271	en/talk_popup_popup.bin	talk2	1	Yeah, I'm happy for him.
+1272	en/talk_popup_popup.bin	talk1	1	That customer scares me.
+1273	en/talk_popup_popup.bin	talk2	1	Isn't he a yakuza?
+1274	en/talk_popup_popup.bin	talk1	1	Did you hear who won\nthe Battle of the Alps?
+1275	en/talk_popup_popup.bin	talk2	1	The owner sounded\npretty happy about it.
+1276	en/talk_popup_popup.bin	talk1	1	Geisha coffee.\nOf course!
+1277	en/talk_popup_popup.bin	talk2	1	I thought you meant\nthose girls in Kyoto.
+1278	en/talk_popup_popup.bin	talk1	1	He's alive, right?
+1279	en/talk_popup_popup.bin	talk2	1	I think so.
+1280	en/talk_popup_popup.bin	talk1	1	Dad will never find me.
+1281	en/talk_popup_popup.bin	talk2	1	Would you like some coffee?
+1282	en/talk_popup_popup.bin	talk1	1	I hear the Keihin Gang\nmembers got arrested.
+1283	en/talk_popup_popup.bin	talk2	1	But the organization's\nstill active, right?
+1284	en/talk_popup_popup.bin	talk1	1	This is bad...
+1285	en/talk_popup_popup.bin	talk2	1	What should I do?
+1286	en/talk_popup_popup.bin	talk1	1	A cat café, huh?\nWanna check it out?
+1287	en/talk_popup_popup.bin	talk2	1	Doesn't it seem\noverpriced, though?
+1288	en/talk_popup_popup.bin	talk1	1	Damn, I can't freakin' win...
+1289	en/talk_question_text.bin	message	1	(I have to figure out the cause of death first. This has gotta be it...)
+1290	en/talk_question_text.bin	message	1	(Something's not right. If this is where the murder happened, where is the blood?)
+1291	en/talk_question_text.bin	message	1	(Next I need to figure out how they disposed of the corpse. Is there anything that would point to that?)
+1292	en/talk_question_text.bin	message	1	(Come to think of it, where are the victim's possessions, like a wallet or cellphone?)
+1293	en/talk_question_text.bin	message	1	(Kume's body was moved here after he died. There was something in this picture that showed that.)
+1294	en/talk_question_text.bin	message	1	(Let's find the research wing where Shono is and a path that leads to that area.)
+1295	en/talk_question_text.bin	message	1	(Is there anywhere I can sneak into the hospital?)
+1296	en/talk_question_text.bin	message	1	(Where could Giant Impact appear next?)
+1297	en/talk_question_text.bin	message	1	(I guess I'll check for any signs of intrusion first.)
+1298	en/talk_question_text.bin	message	1	(I've gotta hope the security camera caught something... Did it?)
+1299	en/talk_question_text.bin	message	1	(What evidence would prove these thieves are anything but righteous?)
+1300	en/talk_question_text.bin	message	1	(What evidence would contradict the statement that these thieves are poor?)
+1301	en/talk_question_text.bin	message	1	(What evidence can prove how Karin-chan really feels?)
+1302	en/talk_question_text.bin	message	1	(What evidence could prove Mafuyu didn't eat the cake this morning?)
+1303	en/talk_question_text.bin	message	1	(What else disappeared from the fridge besides the cake?)
+1304	en/talk_question_text.bin	message	1	(What evidence explains why Genda-sensei threw away three milk cartons at the same time?)
+1305	en/talk_question_text.bin	message	1	(What evidence raises the possibility that Wakahara was involved in another crime?)
+1306	en/talk_question_text.bin	message	1	(What evidence raises the possibility Kaneda was involved in a cover-up at the crime scene?)
+1307	en/talk_question_text.bin	message	1	(What evidence would point to Kaneda throwing away the robber's sneakers?)
+1308	en/talk_question_text.bin	message	1	(What evidence proves Daisuke here is the culprit?)
+1309	en/talk_question_text.bin	message	1	(What evidence proves Kamaukura here is the culprit?)
+1310	en/talk_question_text.bin	message	1	(What evidence proves Nishimura here is the culprit?)
+1311	en/talk_question_text.bin	message	1	(What evidence proves this man is involved?)
+1312	en/talk_question_text.bin	message	1	The location of the body and the murder scene aren't the same place. This proves it...
+1313	en/talk_question_text.bin	message	1	What was Shintani doing before he died? I have some evidence that might help.
+1314	en/talk_question_text.bin	message	1	There's a piece of evidence I should focus on if I want Okubo found innocent.
+1315	en/talk_question_text.bin	message	1	There's no way Shono could've checked on Waku. And this proves it.
+1316	en/talk_question_text.bin	message	1	The evidence that proves Hamura was involved in the Kyorei Clan attack is...
+1317	en/talk_question_text.bin	message	1	The ADDC's secret leaked, and this is what proves it...
+1318	en/talk_question_text.bin	message	1	The evidence that proves Ichinose ordered the murders through the Mole is...
+1319	en/talk_question_text.bin	message	1	(A murder where both the perpetrator and the victim are yakuza...\nNo time to mess around. I need to get to the core of this case.)
+1320	en/talk_question_text.bin	message	1	(Why was it Captain Hamura who got arrested? Let's not waste\nany time getting to the bottom of this.)
+1321	en/talk_question_text.bin	message	1	(There's something only this guy can answer,\nso let's start with that.)
+1322	en/talk_question_text.bin	message	1	(Saving Seiya's sister is top priority. Gotta get the info\nI need, and fast.)
+1323	en/talk_question_text.bin	message	1	(Not too bad shooting the breeze with a dirty cop.\nBut I need to learn about last night's shooting.)
+1324	en/talk_question_text.bin	message	1	(Who can I ask that would know where to find a killer\ndessert in Kamurocho?)
+1325	en/talk_question_text.bin	message	1	(Something that Saori-san would die for... What words would\nget me closer?)
+1326	en/talk_question_text.bin	message	1	(Have to keep in mind that this is a classy club.)
+1327	en/talk_question_text.bin	message	1	(Mika's struggling. I need to back her up without\nkilling the mood.)
+1328	en/talk_question_text.bin	message	1	(Today, I'm a hostess. A glass should never be left empty!)
+1329	en/talk_question_text.bin	message	1	(I bet Mika would be thrilled if he ordered a bottle.)
+1330	en/talk_question_text.bin	message	1	(I know this. It's the name of the ADDC employee who was\nkilled six months ago.)
+1331	en/talk_question_text.bin	message	1	(Who was with Hashiki in Kamurocho the night he got killed?)
+1332	en/talk_question_text.bin	message	1	(The guy at the casino told me\nhow many times I'm supposed to knock.)
+1333	en/talk_question_text.bin	message	1	(The second part of the password was...)
+1334	en/talk_question_text.bin	message	1	(The last part of the password. Man, I'm getting hungry!)
+1335	en/talk_question_text.bin	message	1	(Who could have brought a simple researcher like Shono\nin contact with the yakuza?)
+1336	en/talk_question_text.bin	message	1	(When would have been the first time that Shono used the Mole to kill someone?)
+1337	en/talk_question_text.bin	message	1	(He isn't even trying to hide his ulterior motives.\nNormally I'd just give him my usual silent glare, but...)
+1338	en/talk_question_text.bin	message	1	(I need to keep this interview rolling, which means\nasking questions that pique Kido's interest.)
+1339	en/talk_question_text.bin	message	1	(I told myself I'd do anything if it meant bringing these monsters to justice.\nRight now, that means getting Kido to show his true nature!)
+1340	en/talk_system_msg.bin	msg_system	1	You can now play <color=striking>Out Run</color> in your office.
+1341	en/talk_system_msg.bin	msg_system	1	You are now able to call Sakura Amamiya to the office using the Messages App.
+1342	en/talk_system_msg.bin	msg_system	1	The SMZ: Chariot line has been added to the Drone Lab.
+1343	en/talk_system_msg.bin	msg_system	1	The Modded Thunder God Motor has been added to the Drone Lab.
+1344	en/talk_system_msg.bin	msg_system	1	The Modded Wind God Propeller has been added to the Drone Lab.
+1345	en/talk_system_msg.bin	msg_system	1	The Modded God Speed Turbo has been added to the Drone Lab.
+1346	en/talk_system_msg.bin	msg_system	1	The Modded Akashic ESC has been added to the Drone Lab.
+1347	en/talk_system_msg.bin	msg_system	1	You lost 10,000 yen.
+1348	en/talk_system_msg.bin	msg_system	1	You've completed your trial run, so next time you'll be able to play Short Course: Standard.
+1349	en/talk_system_msg.bin	msg_system	1	Middle Course: Standard for<symbol=case_file_lower_than><color=striking>Dice & Cube</color><symbol=case_file_greater_than>\n is now unlocked.
+1350	en/talk_system_msg.bin	msg_system	1	Long Course: Standard for<symbol=case_file_lower_than><color=striking>Dice & Cube</color><symbol=case_file_greater_than>\n is now unlocked.
+1351	en/talk_system_msg.bin	msg_system	1	Short Course: Challenge for<symbol=case_file_lower_than><color=striking>Dice & Cube</color><symbol=case_file_greater_than>\n is now unlocked.
+1352	en/talk_system_msg.bin	msg_system	1	Middle Course: Challenge for<symbol=case_file_lower_than><color=striking>Dice & Cube</color><symbol=case_file_greater_than>\n is now unlocked.
+1353	en/talk_system_msg.bin	msg_system	1	Long Course: Challenge for<symbol=case_file_lower_than><color=striking>Dice & Cube</color><symbol=case_file_greater_than>\n is now unlocked.
+1354	en/talk_system_msg.bin	msg_system	1	<symbol=case_file_lower_than><color=striking>Dice & Cube</color><symbol=case_file_greater_than>\n\nYou can obtain Play Passes needed to play Dice & Cube by completing minigames in Kamurocho.\n\nSo get your game on and take a trip to virtual Kamurocho!
+1355	en/talk_system_msg.bin	msg_system	2	You can now play Puzzle Shogi in the sewers.
+1356	en/talk_system_msg.bin	msg_system	1	<color=striking>Pause Menu <symbol=case_file_right_arrow> Fly the Drone Using the Drone App</color>\n\n<symbol=case_file_lower_than><color=striking>Flight</color><symbol=case_file_greater_than>\nTake command of the drone.\n\n<symbol=case_file_lower_than><color=striking>Customize</color><symbol=case_file_greater_than>\nCustomize your drone's various parts.\n* Currently unavailable.\n\n<symbol=case_file_lower_than><color=striking>Race Record</color><symbol=case_file_greater_than>\nCheck the Drone League records.\n* Currently unavailable.\n\n<symbol=case_file_lower_than><color=striking>Operation</color><symbol=case_file_greater_than>\nDon't like how it flies? Change the controls!
+1357	en/talk_system_msg.bin	msg_system	1	Show Her How Much You Care\nBefore you go for a night on the town, you can buy your date a present at Le Marche. If you give her a present that suits her particular tastes, your intimacy will increase. And depending on how much she likes the present, your Intimacy Gauge may fill up immensely. So what it boils down to is this: if you're terrible with words, you can somewhat make up for it by giving her something special.
+1358	en/talk_system_msg.bin	msg_system	1	<symbol=case_file_lower_than><color=striking>　Warning　</color><symbol=case_file_greater_than>\nThings are going to get <color=striking>pretty intense</color> from here on, so if there's anything you want to do, now is the time. It might be a good idea to <color=striking>save your game</color> too. Just in case. This is almost the end of the story, so settle in for the climactic finale. It could take a while, so if you need sleep, continue at your own discretion. You can save along the way, but once you start, <color=striking>you can't go back</color>, so consider making a separate save.
+1359	en/talk_system_msg.bin	msg_system	1	You obtained an extract recipe.
+1360	en/talk_system_msg.bin	msg_system	1	"""Hyper Propeller H"" Project Achievement Bonus:\n<color=striking>Hyper Propeller H</color>"
+1361	en/talk_system_msg.bin	msg_system	1	"""Super Motor S"" Project Achievement Bonus:\n<color=striking>Super Motor S</color>"
+1362	en/talk_system_msg.bin	msg_system	1	"""Low-Cost ESC"" Project Achievement Bonus:\n<color=striking>Low-Cost ESC</color>"
+1363	en/talk_system_msg.bin	msg_system	1	"""Low-Cost Turbo"" Project Achievement Bonus:\n<color=striking>Low-Cost Turbo</color>"
+1364	en/talk_system_msg.bin	msg_system	1	Traded 50,000 yen for 500 chips.
+1365	en/talk_system_msg.bin	msg_system	1	You lost all your money.
+1366	en/talk_system_msg.bin	msg_system	1	You can now accept requests from <color=striking>Yagami Detective Agency</color> and <color=striking>Genda Law Office</color>. Check out the <color=striking>bulletin board</color> in Yagami's office.
+1367	en/talk_system_msg.bin	msg_system	1	You can now accept requests at <color=striking>Bar Tender</color>.
+1368	en/talk_system_msg.bin	msg_system	1	You can obtain <color=striking>materials</color> for drone parts as prizes for minigames or by finding them in the city. Some materials can only be found in places accessible by drone. 
+1369	en/talk_system_msg.bin	msg_system	1	Obtained <color=striking>300 casino chips</color> and <color=striking>L'Amant Key</color>.
+1370	en/talk_system_msg.bin	msg_system	1	You can now get treated by Moroboshi and buy Medical Kits from him as well.
+1371	en/talk_system_msg.bin	msg_system	1	Once you've become friends with someone, you'll sometimes receive items from them when you pay them a visit. If you don't get an item, try coming back later.
+1372	en/talk_system_msg.bin	msg_system	1	Quickstarter has been added to the pause menu.
+1373	en/talk_system_msg.bin	msg_system	1	You can now ask Sana Mihama to wear the <color=striking>Racing Jacket</color> outfit on dates.
+1374	en/talk_system_msg.bin	msg_system	1	You can now ask Tsukino Saotome to wear the <color=striking>Refined Lady</color> outfit on dates.
+1375	en/talk_system_msg.bin	msg_system	1	You can now ask Amane to wear the <color=striking>Kimono</color> outfit on dates.
+1376	en/talk_system_msg.bin	msg_system	1	You can now ask Nanami Matsuoka to wear the <color=striking>Jacket</color> outfit on dates.
+1377	en/talk_system_msg.bin	msg_system	1	<symbol=case_file_lower_than><color=striking>Just So You Know!</color><symbol=case_file_greater_than>\nThis is your <color=striking>last free time</color> in this demo. You may want to make a backup save.
+1378	en/tips.bin	short_caption	1	Difficulty has been reverted.
+1379	en/tips.bin	short_caption	1	The Fun Never Stops!
+1380	en/tips.bin	short_caption	1	Make It Feel Like Home
+1381	en/tips.bin	short_caption	1	Managing Your Case File
+1382	en/tips.bin	short_caption	1	Changing the Time of Day
+1383	en/tips.bin	short_caption	1	Attacking Enemies
+1384	en/tips.bin	short_caption	1	Blocking Attacks
+1385	en/tips.bin	short_caption	1	Entering a Fighting Stance / Focusing on a Target
+1386	en/tips.bin	short_caption	1	Evading Attacks with Quickstep
+1387	en/tips.bin	short_caption	1	Grabbing Enemies and Picking Up Weapons
+1388	en/tips.bin	short_caption	1	EX Actions
+1389	en/tips.bin	short_caption	1	Changing Styles
+1390	en/tips.bin	short_caption	1	Wall Jump / Wall Strike
+1391	en/tips.bin	short_caption	1	Upgrading Abilities
+1392	en/tips.bin	short_caption	1	Mortal Wounds
+1393	en/tips.bin	short_caption	1	EX Boost
+1394	en/tips.bin	short_caption	1	Threat Level
+1395	en/tips.bin	short_caption	1	Extracts and Shortcuts
+1396	en/tips.bin	short_caption	1	Improve Your Skills
+1397	en/tips.bin	short_caption	1	Update Your Records
+1398	en/tips.bin	short_caption	1	Earn Rewards on the Go
+1399	en/tips.bin	short_caption	1	The Importance of Regular Meals
+1400	en/tips.bin	short_caption	1	Pros and Cons of Getting Drunk
+1401	en/tips.bin	short_caption	1	Valuable Information
+1402	en/tips.bin	short_caption	1	The Hottest Spots in Town
+1403	en/tips.bin	short_caption	1	Broaden Your Scope
+1404	en/tips.bin	short_caption	1	Deliver the Extract and Add It to Your Recipes
+1405	en/tips.bin	short_caption	2	When the Going Gets Tough
+1406	en/title_movie.bin	title	1	Fall from Grace
+1407	en/title_movie.bin	title	1	Detectives Tailing Detectives
+1408	en/title_movie.bin	title	1	Dropping the Disguise
+1409	en/title_movie.bin	title	1	A Kamurocho Detective
+1410	en/title_movie.bin	title	1	Opening
+1411	en/title_movie.bin	title	1	Neon and Shadows
+1412	en/title_movie.bin	title	1	Captain Hamura
+1413	en/title_movie.bin	title	1	Old Haunts, New Leads
+1414	en/title_movie.bin	title	1	An Old Flame?
+1415	en/title_movie.bin	title	1	The Prosecution
+1416	en/title_movie.bin	title	1	Three Blind Mice
+1417	en/title_movie.bin	title	1	Patriarch Matsugane
+1418	en/title_movie.bin	title	1	Revenge of the Kyorei Clan
+1419	en/title_movie.bin	title	1	Witness Tampering
+1420	en/title_movie.bin	title	1	Hollow Victory
+1421	en/title_movie.bin	title	1	That's My Phone
+1422	en/title_movie.bin	title	1	Kamurocho Thieves
+1423	en/title_movie.bin	title	1	Konban Wife
+1424	en/title_movie.bin	title	1	Running Away
+1425	en/title_movie.bin	title	1	Anonymous Confession
+1426	en/title_movie.bin	title	1	Kaito's Expulsion
+1427	en/title_movie.bin	title	1	Robbery at Gunpoint
+1428	en/title_movie.bin	title	1	The Raid
+1429	en/title_movie.bin	title	1	Red Nose
+1430	en/title_movie.bin	title	12	Previously...
+1431	en/title_movie.bin	title	1	Corporate Greed
+1432	en/title_movie.bin	title	1	A Dead Lawyer's Trial
+1433	en/title_movie.bin	title	1	Cabaret Attack
+1434	en/title_movie.bin	title	1	The Mole
+1435	en/title_movie.bin	title	1	Direct Confrontation
+1436	en/title_movie.bin	title	1	A Devil Saving the World
+1437	en/title_movie.bin	title	1	Oath of Justice
+1438	en/title_movie.bin	title	1	All or Nothing
+1439	en/title_movie.bin	title	1	Long Lost Brother
+1440	en/title_movie.bin	title	1	Another Attack
+1441	en/title_movie.bin	title	1	Utter Defeat
+1442	en/title_movie.bin	title	1	Distorted Justice
+1443	en/title_movie.bin	title	1	Enmity
+1444	en/title_movie.bin	title	1	Friends in Kamurocho
+1445	en/title_movie.bin	title	1	Truth Entrusted
+1446	en/title_movie.bin	title	1	The Tail Can Grow Back
+1447	en/title_movie.bin	title	1	AD-9's Target
+1448	en/title_movie.bin	title	1	Back to Kamurocho
+1449	en/title_movie.bin	title	1	Revenge of the Mole
+1450	en/title_movie.bin	title	1	To the ADDC
+1451	en/title_movie.bin	title	1	Chase
+1452	en/title_movie.bin	title	1	Chase, Continued
+1453	en/title_movie.bin	title	1	Final Confrontation
+1454	en/title_movie.bin	title	1	Indisputable Evidence
+1455	en/title_movie.bin	title	1	Appreciation
+1456	en/title_movie.bin	title	1	Warning of an Old Man
+1457	en/title_movie.bin	title	1	A Day in the Detective's Life
+1458	en/title_movie.bin	title	1	Credits
+1459	en/title_movie.bin	title	1	Masked Attack
+1460	en/title_movie.bin	title	1	Taking Responsibility
+1461	en/title_movie.bin	title	1	Bullets of Retribution
+1462	en/title_movie.bin	title	1	Attorney Client Privilege 
+1463	en/title_movie.bin	title	1	A Powerful Force
+1464	en/title_movie.bin	title	1	Second in Command
+1465	en/title_movie.bin	title	1	The Mask Comes Down
+1466	en/title_movie.bin	title	1	A New Victim
+1467	en/title_movie.bin	title	1	Advanced Drug Development Center
+1468	en/title_movie.bin	title	1	A Daydream
+1469	en/title_movie.bin	title	1	The ADDC Murder
+1470	en/title_movie.bin	title	1	Meeting Three Years Ago
+1471	en/title_movie.bin	title	1	Emi Terasawa's Testimony
+1472	en/title_movie.bin	title	1	A Lady's Peril
+1473	en/title_movie.bin	title	1	A Kyorei Clan Request
+1474	en/title_movie.bin	title	1	The Kansai Mastermind
+1475	en/title_movie.bin	title	1	Shintani's Killer
+1476	en/title_movie.bin	title	1	Detective Ayabe's Defense
+1477	en/title_movie.bin	title	1	Negotiation Breakdown
+1478	en/title_movie.bin	title	1	The Old Yakuza
+1479	en/title_movie.bin	title	1	Twenty Years Ago
+1480	en/title_movie.bin	title	1	Betting on Chaos
+1481	en/title_movie.bin	title	1	Fire in the Hole
+1482	en/title_movie.bin	title	1	A Lawyer's Duty
+1483	en/title_movie.bin	title	1	So We Meet Again
+1484	en/title_movie.bin	title	1	Innocence
+1485	en/title_movie.bin	title	1	To Catch Shono
+1486	en/title_movie.bin	title	1	The ADDC Resurfaces
+1487	en/title_movie.bin	title	1	Declaration of War
+1488	en/title_movie.bin	title	1	A Private Interrogation
+1489	en/title_movie.bin	title	1	A Promise
+1490	en/title_movie.bin	title	1	Taking the Bait
+1491	en/title_movie.bin	title	1	Cornered Rat
+1492	en/title_movie.bin	title	1	Showdown
+1493	en/title_movie.bin	title	1	Infighting
+1494	en/title_movie.bin	title	1	Dusting off the Badge
+1495	en/title_movie.bin	title	1	A Tragic Day
+1496	en/title_movie_chapter.bin	name	1	Chapter 1: Three Blind Mice
+1497	en/title_movie_chapter.bin	name	1	Chapter 2: Beneath the Surface
+1498	en/title_movie_chapter.bin	name	1	Chapter 3: The Stickup
+1499	en/title_movie_chapter.bin	name	1	Chapter 4: Skeletons in the Closet
+1500	en/title_movie_chapter.bin	name	1	Chapter 5: Days Gone By
+1501	en/title_movie_chapter.bin	name	1	Chapter 6: Collusion
+1502	en/title_movie_chapter.bin	name	1	Chapter 7: Limelight
+1503	en/title_movie_chapter.bin	name	1	Chapter 8: A Broken Bond
+1504	en/title_movie_chapter.bin	name	1	Chapter 9: The Miracle Drug
+1505	en/title_movie_chapter.bin	name	1	Chapter 10: Chumming the Water
+1506	en/title_movie_chapter.bin	name	1	Chapter 11: Curtain Call
+1507	en/title_movie_chapter.bin	name	1	Chapter 12: Behind Closed Doors
+1508	en/title_movie_chapter.bin	name	1	The Final Chapter: Down Came the Rain
+1509	en/trophy.bin	title	1	The Greatest Detective
+1510	en/trophy.bin	detail	1	Obtained all other trophies.
+1511	en/trophy.bin	title	1	Trust Issues
+1512	en/trophy.bin	detail	1	Completed Chapter 2.
+1513	en/trophy.bin	title	1	Skeletons in the Closet
+1514	en/trophy.bin	detail	1	Completed Chapter 4.
+1515	en/trophy.bin	title	1	The Kansai Factor
+1516	en/trophy.bin	detail	1	Completed Chapter 6.
+1517	en/trophy.bin	title	1	Blowing the Lid Off
+1518	en/trophy.bin	detail	1	Completed Chapter 8.
+1519	en/trophy.bin	title	1	Enemies of My Enemies
+1520	en/trophy.bin	detail	1	Completed Chapter 10.
+1521	en/trophy.bin	title	1	Politics of Justice
+1522	en/trophy.bin	detail	1	Completed Chapter 12.
+1523	en/trophy.bin	title	1	Thank You!
+1524	en/trophy.bin	detail	1	Completed all of the main story.
+1525	en/trophy.bin	title	1	Detective of Legend
+1526	en/trophy.bin	detail	1	Completed the game on LEGEND difficulty.
+1527	en/trophy.bin	title	1	On the Case
+1528	en/trophy.bin	detail	1	Cleared 10 side cases.
+1529	en/trophy.bin	title	1	Local Detective
+1530	en/trophy.bin	detail	1	Cleared 30 side cases.
+1531	en/trophy.bin	title	1	Got to the Bottom of It
+1532	en/trophy.bin	detail	1	Cleared all of the side cases.
+1533	en/trophy.bin	title	1	A Friendly Guy
+1534	en/trophy.bin	detail	1	Made 10 friends.
+1535	en/trophy.bin	title	1	A Popular Guy
+1536	en/trophy.bin	detail	1	Made 30 friends.
+1537	en/trophy.bin	title	1	A Guy Everybody Knows
+1538	en/trophy.bin	detail	1	Made 50 friends.
+1539	en/trophy.bin	title	1	Going Steady
+1540	en/trophy.bin	detail	1	A girl revealed her true feelings.
+1541	en/trophy.bin	title	1	Ladies, Please
+1542	en/trophy.bin	detail	1	Two girls revealed their true feelings.
+1543	en/trophy.bin	title	1	Now You're Just Bragging
+1544	en/trophy.bin	detail	1	Four girls revealed their true feelings.
+1545	en/trophy.bin	title	1	Skill Dabbler
+1546	en/trophy.bin	detail	1	Obtained 30 skills.
+1547	en/trophy.bin	title	1	Skill Pro
+1548	en/trophy.bin	detail	1	Obtained 60 skills.
+1549	en/trophy.bin	title	1	Skill Master
+1550	en/trophy.bin	detail	1	Obtained all skills.
+1551	en/trophy.bin	title	1	KamuroGo Shopper
+1552	en/trophy.bin	detail	1	Completed five stores in KamuroGo's Shop Missions.
+1553	en/trophy.bin	title	1	KamuroGo Trendsetter
+1554	en/trophy.bin	detail	1	Completed 10 stores in KamuroGo's Shop Missions.
+1555	en/trophy.bin	title	1	KamuroGo Socialite
+1556	en/trophy.bin	detail	1	Completed all of KamuroGo's Shop Missions.
+1557	en/trophy.bin	title	1	KamuroGo Tourist
+1558	en/trophy.bin	detail	1	Completed 10 KamuroGo City Missions.
+1559	en/trophy.bin	title	1	KamuroGo Local
+1560	en/trophy.bin	detail	1	Completed 30 KamuroGo City Missions.
+1561	en/trophy.bin	title	1	KamuroGo Guide
+1562	en/trophy.bin	detail	1	Completed all KamuroGo City Missions.
+1563	en/trophy.bin	title	1	Pawn Star
+1564	en/trophy.bin	detail	1	Sold 100 items to Ebisu Pawn.
+1565	en/trophy.bin	title	1	Retail Therapy
+1566	en/trophy.bin	detail	1	Shopped 100 times.
+1567	en/trophy.bin	title	1	The Bird's the Word
+1568	en/trophy.bin	detail	1	Controlled the drone for over an hour.
+1569	en/trophy.bin	title	1	Electronic Perspective
+1570	en/trophy.bin	detail	1	Flew the drone in first person mode for 60 seconds.
+1571	en/trophy.bin	title	1	Drone Champion
+1572	en/trophy.bin	detail	1	Won first place in every D-League race.
+1573	en/trophy.bin	title	1	Drone Enthusiast
+1574	en/trophy.bin	detail	1	Obtained all drone parts.
+1575	en/trophy.bin	title	1	Yagami Party
+1576	en/trophy.bin	detail	1	Completed all Dice & Cube courses and rules at Paradise VR.
+1577	en/trophy.bin	title	1	The Gamer Life
+1578	en/trophy.bin	detail	1	Played every arcade game.
+1579	en/trophy.bin	title	1	Pay Your Rent, Yagami
+1580	en/trophy.bin	detail	1	Ate all of Tomioka-san's homecooked meals.
+1581	en/trophy.bin	title	1	The Game is Afoot
+1582	en/trophy.bin	detail	1	Retrieved the money from the Horseplayer Detective.
+1583	en/trophy.bin	title	1	I'll Make it Double
+1584	en/trophy.bin	detail	1	Doubled your chips at L'Amant.
+1585	en/trophy.bin	title	1	Way Too Thorough!
+1586	en/trophy.bin	detail	1	Fully investigated Terasawa.
+1587	en/trophy.bin	title	1	The Art of Conversation
+1588	en/trophy.bin	detail	1	Entertained the customer flawlessly.
+1589	en/trophy.bin	title	1	Professional Password Presenter
+1590	en/trophy.bin	detail	1	Got the password right on the first try.
+1591	en/trophy.bin	title	1	Hung Jury
+1592	en/trophy.bin	detail	1	Saved Sugiura with less than 10 seconds left.
+1593	en/trophy.bin	title	1	The Final Nail
+1594	en/trophy.bin	detail	1	Presented the right evidence to the judge on the first try.
+1595	en/trophy.bin	title	1	KamuroGo Master
+1596	en/trophy.bin	detail	1	Achieved 100% completion of KamuroGo. Wow!
+1597	en/trophy.bin	title	1	Zombie Apocalypse Survivor
+1598	en/trophy.bin	detail	1	Obtained 50 pickups in Kamuro of the Dead.
+1599	en/trophy.bin	title	1	He Just Doesn't Quit
+1600	en/trophy.bin	detail	1	"Defeated the opponent in the side case, ""A Final Request."""
+1601	en/trophy.bin	title	1	Oh Look, a Cat!
+1602	en/trophy.bin	detail	1	Found all the stray cats while in search mode during the main story.

@@ -1,0 +1,339 @@
+## speech_list_judge_main_c09
+1 r651#6
+ E: We know security on Shono's lab is airtight.\nCan't get in without a gold keycard.
+ R: мы знаем, что охрана лаборатории шоно непробиваемая. \nбез золотой карты доступа туда не попасть.
+2 r652#4
+ E: But that's not the case for the hospital wing.\nMeaning we have some time to kill until Shono's rounds.
+ R: но это не относится к больничному крылу. \nзначит, у нас есть время до обхода шоно.
+3 r652#6
+ E: But... that's not the case for the hospital wing.\nMeaning we can kill time until Shono's rounds.
+ R: но... это не относится к больничному крылу. \nзначит, мы можем убить время до обхода шоно.
+4 r653
+ E: Wait, you wanna chill 'til the morning\nand ambush him in the hospital?
+ R: подожди, ты хочешь остыть до утра\nи устроить ему засаду в больнице?
+5 r654
+ E4: Yeah. Just have to sneak in\nbetween now and then.
+ E6: Yup. Just have to sneak in\nbetween now and then.
+ R: ага. только нужно пробраться внутрь\nдо этого времени.
+6 r655#4
+ E: Guess the next question is...\nWhere do we get in?
+ R: думаю, следующий вопрос...\nгде мы проникнем внутрь?
+7 r655#6
+ E: Makes sense...\nNow, where do we get in?
+ R: логично...\nтеперь, где мы проникнем внутрь?
+8 r656
+ E: Let's check the map.
+ R: давай посмотрим на карту.
+9 r657
+ E: This is the garage for the hospital.
+ R: это гараж для больницы.
+10 r658
+ E4: The service entrance, that is.\nAnyone who makes deliveries parks down here.
+ E6: The service entrance.\nAnyone who makes deliveries parks down here.
+ R: служебный вход. \nвсе, кто делает поставки, паркуются здесь.
+11 r659#4
+ E: Heh, this could work.
+ R: хех, это может сработать.
+12 r659#6
+ E: Heh... this could work.
+ R: хех... это может сработать.
+13 r660#4
+ E: That's Director Kido's office.\nThere's nothing we need up there.
+ R: это кабинет директора кидо. \nнам там ничего не нужно.
+14 r660#6
+ E: The Director's office.\nKido's in there... We'd better stay away.
+ R: кабинет директора. \nкидо там... лучше держаться подальше.
+15 r661#4
+ E: The research wing where Shono's lab is.\nCan't sneak in with all that security.
+ R: исследовательское крыло, где находится лаборатория шоно. \nнельзя прокрасться с такой охраной.
+16 r661#6
+ E: The research wing. Shono's lab is in here...\nCan't sneak in with all that security.
+ R: исследовательское крыло. лаборатория шоно здесь...\nнельзя прокрасться с такой охраной.
+17 r662#4
+ E: Why don't we just steal a keycard, then?\nOne of them gold ones.
+ R: почему бы нам просто не украсть карту доступа? \nодну из тех золотых.
+18 r662#6
+ E: So, why don't we just steal a keycard?\nA gold one, right?
+ R: так почему бы нам просто не украсть карту доступа? \nзолотую, верно?
+19 r663
+ E: No need to get violent.\nMost of those researchers are innocent.
+ R: не нужно применять насилие. \nбольшинство этих исследователей невиновны.
+20 r664#4
+ E: We should just sneak into the hospital\nand wait until morning for Shono.
+ R: нам нужно просто прокрасться в больницу\nи подождать до утра шоно.
+21 r664#6
+ E: If we just sneak into the hospital and wait,\nShono should pop up.
+ R: если мы просто прокрадемся в больницу и подождем,\nшоно должен появиться.
+22 r665
+ E4: This is the research wing.\nShono works here.
+ E6: This is research wing.\nShono works here.
+ R: это исследовательское крыло. \nшоно работает здесь.
+23 r666
+ E: The security gate.\nThe research wing is just past here.
+ R: ворота безопасности. \nисследовательское крыло сразу за ними.
+24 r667#4
+ E: This gate leads to the hospital.
+ R: эти ворота ведут в больницу.
+25 r667#6
+ E: Here's the gate.\nIt leads to the hospital.
+ R: вот ворота. \nони ведут в больницу.
+26 r668#4
+ E: You need a keycard to get past, though.
+ R: но вам понадобится карта доступа, чтобы \n пройти.
+27 r668#6
+ E: But... we'll need a keycard\nto get past security.
+ R: но... нам понадобится карта доступа,\nчтобы пройти охрану.
+28 r669
+ E: Guess we're sneaking in\nthrough the garage, huh?
+ R: похоже, мы пробираемся\nчерез гараж, да?
+29 r670
+ E4: Yeah. Come on, let's head outside.\nWe should go scope the place out.
+ E6: Yup. Come on, let's head outside.\nGotta scope the place out.
+ R: ага. пойдем, выйдем наружу. \nнужно осмотреть место.
+30 r671
+ E: Can I help you?
+ R: чем могу помочь?
+31 r672
+ E: Are you from\nthe Yagami Detective Agency?
+ R: вы из\nдетективного агентства ягами?
+32 r673
+ E: That's right.
+ R: верно.
+33 r674#4
+ E: I'm the head of security here.\nThe name's Mashiko.
+ R: я здесь начальник охраны. \nменя зовут машико.
+34 r674#6
+ E: I'm Mashiko, the head of security here.
+ R: я машико, начальник охраны.
+35 r675#4
+ E: The vice minister has instructed me\nto see you two out.
+ R: вице-министр поручил мне\nпроводить вас двоих.
+36 r675#6
+ E: Vice minister's orders. I'll have to see\nthe both of you out of the building.
+ R: приказ вице-министра. я должен буду проводить\nвас обоих из здания.
+37 r676#4
+ E: Ichinose-san did?
+ R: ичиносе-сан?
+38 r676#6
+ E: Ichinose-san's orders?
+ R: приказ ичиносе-сан?
+39 r677
+ E4: You blind or something?\nWe're already leaving.
+ E6: Look, you blind or something?\nWe're already leaving.
+ R: ты что, слепой? \nмы уже уходим.
+40 r678
+ E4: I'm sorry, but I'm going to have to escort\nyou the rest of the way.
+ E6: I'm sorry, but I'll have to escort you\nthe rest of the way.
+ R: извините, но я должен буду проводить вас\nдо конца пути.
+41 r680#4
+ E: That's a lot of guys for an "escort."
+ R: многовато парней для "сопровождения".
+42 r680#6
+ E: How many men did you\nthink you'd need?
+ R: сколько человек, по-вашему,\nвам понадобится?
+43 r683
+ E: Hey, where the hell're you taking us?\nAnswer me, asshole!
+ R: эй, куда, черт возьми, вы нас ведете? \nотвечай, ублюдок!
+44 r684#4
+ E: This should be fine.
+ R: достаточно.
+45 r684#6
+ E: This should be far enough.
+ R: достаточно далеко.
+46 r685
+ E: Mashiko-san, yeah?\nWhat exactly did Ichinose tell you to do?
+ R: машико-сан, да? \nчто именно вам сказал сделать ичиносе?
+47 r686
+ E4: Make sure you never show your\nface here again.
+ E6: Make sure you never show\nyour face here again.
+ R: убедиться, что вы больше никогда не покажетесь\nздесь.
+48 r687
+ E: The fuck...?
+ R: какого хрена...?
+49 r688#4
+ E: That doesn't look like\nstandard-issue guard equipment.
+ R: это не похоже на\nстандартное снаряжение охранника.
+50 r688#6
+ E: Is that thing standard-issue around here?
+ R: это стандартное снаряжение здесь?
+51 r689#4
+ E: That's 'cause it's not.\nThis is more of a... personal effect.
+ R: потому что это не так. \nэто скорее... личная вещь.
+52 r689#6
+ E: No, not really.\nThis is more of a... personal effect.
+ R: нет, не совсем. \nэто скорее... личная вещь.
+53 r690#4
+ E: And lemme guess,\nyou're off the clock?
+ R: и дай угадаю,\nты не на работе?
+54 r690#6
+ E: And lemme guess, you're off the clock?
+ R: и дай угадаю, ты не на \n работе?
+55 r691
+ E4: You bet. I'm on break...\nAnd I'm ready to blow off some steam.
+ E6: You bet. I'm on break...\nand I'm ready to blow off some steam.
+ R: еще бы. у меня перерыв...\nи я готов выпустить пар.
+56 r692#4
+ E: Now fight me!
+ R: теперь дерись со мной!
+57 r692#6
+ E: Let's go, detective!
+ R: давай, детектив!
+58 r693#4
+ E: C'mon, do you have to keep waving?
+ R: слушай, тебе обязательно продолжать махать?
+59 r693#6
+ E: Hey, I think they got the point.
+ R: эй, думаю, они поняли.
+60 r694
+ E: Whaddya mean?\nThey're the only reason we got in so easy.
+ R: что ты имеешь в виду? \nтолько благодаря им мы так легко проникли внутрь.
+61 r695#4
+ E: True. Though ultimately, we have\nthe vice minister to thank for that.
+ R: правда. хотя, в конечном счете, мы должны\nпоблагодарить за это вице-министра.
+62 r695#6
+ E: True. Though I gotta say,\nthe vice minister was a big help.
+ R: правда. хотя, должен сказать,\nвице-министр очень помог.
+63 r696
+ E4: So? How's it look?\nAny different from three years ago?
+ E6: Well? How's it look?\nAny different from three years ago?
+ R: ну? как выглядит? \nесть отличия от трехлетней давности?
+64 r697#4
+ E: Not even a little bit.
+ R: ни капельки.
+65 r697#6
+ E: Nope. Not a bit.
+ R: нет. ничуть.
+66 r698
+ E: Well, it's open.
+ R: ну, оно открыто.
+67 r699
+ E: You're not going in?
+ R: ты не войдешь?
+68 r700#4
+ E: And lose my perfectly good smoking spot?\nWe'll be fine here for now. Just gotta wait for dawn.
+ R: и потерять свое прекрасное место для курения? \nпока что нам здесь хорошо. просто нужно дождаться рассвета.
+69 r700#6
+ E: What, and lose my perfectly good smoking spot?\nWe'll be fine here for now. Just gotta wait for dawn.
+ R: что, и потерять свое прекрасное место для курения? \nпока что нам здесь хорошо. просто нужно дождаться рассвета.
+70 r701#4
+ E: Huh...
+ R: хм...
+71 r701#6
+ E: Great...
+ R: отлично...
+72 r702#4
+ E: Yagami-san. Have you decided\nhow you're gonna approach Shono?
+ R: ягами-сан. вы решили,\nкак будете действовать с шоно?
+73 r702#6
+ E: Yagami-san. Any idea how\nyou're gonna approach Shono?
+ R: ягами-сан. есть идеи, как\nвы будете действовать с шоно?
+74 r703#4
+ E: We just have to confront him head on.\nWhere we go from there depends on his response.
+ R: нам просто нужно поговорить с ним напрямую. \nдальнейшие действия зависят от его ответа.
+75 r703#6
+ E: We just have to confront him head on.\nWhere we go from there is up to him.
+ R: нам просто нужно поговорить с ним лицом к лицу.\nдальше всё зависит от него.
+76 r704#4
+ E: You don't wanna negotiate with him?
+ R: ты не хочешь с ним договариваться?
+77 r704#6
+ E: You don't wanna negotiate?
+ R: ты не хочешь договариваться?
+78 r705#4
+ E: I doubt we have the time for that.
+ R: сомневаюсь, что у нас на это \n есть время.
+79 r705#6
+ E: Nah. I doubt we have\nthe time for that.
+ R: неа. сомневаюсь, что у нас\nна это есть время.
+80 r706
+ E4: After all, this is probably the only chance\nwe'll get to talk to Shono before Ayabe's trial.
+ E6: After all, this is probably the only chance we'll get\nto talk to Shono before Ayabe's trial.
+ R: в конце концов, это, вероятно, единственный шанс\nпоговорить с шоно до суда над аябе.
+81 r707#4
+ E: ...Guess so, huh.
+ R: ...наверное, так.
+82 r707#6
+ E: ...Guess so.
+ R: ...наверное.
+83 r708
+ E: Meaning we don't have time\nto waste on negotiation.
+ R: значит, у нас нет времени\nтратить на переговоры.
+84 r709#4
+ E: Gotcha.
+ R: понял.
+85 r709#6
+ E: Right.
+ R: верно.
+86 r710#4
+ E: Speakin' of Shono,\nI actually had an idea.
+ R: кстати, о шоно,\nу меня на самом деле есть идея.
+87 r710#6
+ E: Though, ah... speakin' of Shono,\nI actually had an idea.
+ R: хотя, э... кстати, о шоно,\nу меня на самом деле есть идея.
+88 r711#4
+ E: What's that?
+ R: что за идея?
+89 r711#6
+ E: Hm? What's that?
+ R: хм? что за идея?
+90 r712#4
+ E: Well, the murder at\nthe ADDC three years ago...
+ R: ну, убийство в\naddc три года назад...
+91 r712#6
+ E: The murder at the ADDC\nthree years ago...
+ R: убийство в addc\nтри года назад...
+92 r713#4
+ E: The thought is that Shono framed Okubo\nfor that and got away with it, right?
+ R: считается, что шоно подставил окубо\nи ему это сошло с рук, верно?
+93 r713#6
+ E: Shono was behind it. He even framed Okubo\nfor that whole thing, right?
+ R: шоно стоял за этим. он даже подставил окубо\nво всей этой истории, верно?
+94 r714#4
+ E: Mmhm.
+ R: угу.
+95 r714#6
+ E: Right.
+ R: верно.
+96 r715#4
+ E: But you defended Okubo, and won.
+ R: но ты защищал окубо и выиграл.
+97 r715#6
+ E: But you still defended Okubo,\nand won.
+ R: но ты всё равно защищал окубо\nи выиграл.
+98 r716#4
+ E: Wouldn't the cops've started looking for the real killer\nonce they realized Okubo wasn't their guy?
+ R: разве копы не начали бы искать настоящего убийцу\nпосле того, как поняли, что окубо не их парень?
+99 r716#6
+ E: So after he got cleared... wouldn't the cops\nhave started chasing the real killer?
+ R: так что, после того, как его оправдали... разве копы\nне начали искать настоящего убийцу?
+100 r717
+ E: I'm sure they did.
+ R: уверен, что начали.
+101 r718#4
+ E: But... it wasn't long\nuntil Okubo killed again.
+ R: но... прошло совсем немного времени\nдо того, как окубо снова убил.
+102 r718#6
+ E: But... it wasn't long until Okubo killed again.\nThe next murder changed everything.
+ R: но... прошло совсем немного времени, прежде чем окубо снова убил.\nследующее убийство всё изменило.
+103 r719#4
+ E: They didn't have much reason\nto keep searching, I would imagine.
+ R: у них не было особых причин\nпродолжать поиски, я полагаю.
+104 r719#6
+ E: Thanks to that... I figure they didn't bother\ndoing much searching.
+ R: благодаря этому... я думаю, они не стали\nзаморачиваться с поисками.
+105 r720
+ E: <color=ｍonologue>(And thanks to that, Shono's escaped consequences\nfor what he did.)</color>
+ R: <color=ｍonologue>(и благодаря этому шоно избежал последствий\nза то, что он сделал.)</color>
+106 r721#4
+ E: Exactly.
+ R: именно.
+107 r721#6
+ E: Got that right.
+ R: всё верно.
+108 r722
+ E4: Everyone pegged him as the murderer.
+ E6: Everyone pinned him as a murderer.
+ R: все считали его убийцей.
+109 r723#4
+ E: Makes sense they'd think he's\nthe one responsible for Waku-san, too.
+ R: логично, что они думали, что он\nвиновен и в смерти ваку-сан.

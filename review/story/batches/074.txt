@@ -1,0 +1,328 @@
+## speech_list_judge_main_c07
+1 r301#6
+ E: How 'bout you come back with a membership,\nrecommendation and all.
+ R: как насчёт того, чтобы вы вернулись с членством,\nрекомендацией и всем остальным.
+2 r302#4
+ E: Lemme say, though... Our rates aren't\nexactly what I would call cheap.
+ R: позвольте сказать, однако... наши цены не совсем\nто, что я бы назвал дешёвыми.
+3 r302#6
+ E: But... you probably oughta know,\nour rates aren't exactly cheap.
+ R: но... вам, вероятно, следует знать,\nнаши цены не совсем дешёвые.
+4 r303#4
+ E: I don't have time to go hunt\ndown a recommendation.
+ R: у меня нет времени охотиться\nза рекомендацией.
+5 r303#6
+ E: I don't have time to hunt down\na recommendation.
+ R: у меня нет времени искать\nрекомендацию.
+6 r304
+ E: Then get out of my face.
+ R: тогда убирайтесь с глаз моих.
+7 r305
+ E: <color=ｍonologue>(Ugh, I can't afford to waste time with this crap.)</color>
+ R: <color=ｍonologue>(фу, я не могу позволить себе \n тратить время на эту хрень.)</color>
+8 r306#4
+ E: Hold on, you guys're recruiting?
+ R: подождите, вы, ребята, набираете?
+9 r306#6
+ E: Hey. Says here...\nyou guys're recruiting?
+ R: эй. здесь написано...\nвы, ребята, набираете?
+10 r307
+ E: And?
+ R: и?
+11 r308#4
+ E: Think this girl fits the bill?\nPretty damn fine, huh?
+ R: думаешь, эта девушка подходит?\nчёрт возьми, хороша, да?
+12 r308#6
+ E: Well, think this girl fits the bill?\nPretty hot, right?
+ R: ну, думаешь, эта девушка подходит?\nдовольно горячая, правда?
+13 r309#4
+ E: Hmm, well, she's not bad, I guess.
+ R: хм, ну, она неплохая, наверное.
+14 r309#6
+ E: Enh... I guess so.\nShe's not bad.
+ R: э... наверное.\nона неплохая.
+15 r310#4
+ E: Not bad?
+ R: неплохая?
+16 r310#6
+ E: Not bad!?
+ R: неплохая!?
+17 r311#4
+ E: You, my friend,\nhave impossibly high standards.
+ R: у тебя, мой друг,\nневероятно высокие стандарты.
+18 r311#6
+ E: <font_kind=yakuza_italic>She's not bad?</font_kind>\nYou got some high standards.
+ R: она неплохая?\nу тебя высокие стандарты.
+19 r312
+ E: Look, we only go for the hottest chicks.\nThat's how we rake in the big bucks.
+ R: слушай, мы работаем только с самыми горячими цыпочками.\nвот так мы и гребём бабки.
+20 r313#4
+ E: But there's more to being hot than just looks.\nYou gotta have something extra. Some charm, y'know?
+ R: но быть горячей - это не только внешность.\nдолжна быть какая-то изюминка. очарование, понимаешь?
+21 r313#6
+ E: But there's more to being hot than just looks.\nYou gotta have a little extra oomph, some charm.
+ R: но быть горячей - это не только внешность.\nдолжна быть какая-то изюминка, очарование.
+22 r314
+ E: What the hell are you doing, Kaito-san?\nMafuyu's gonna be pissed.
+ R: какого чёрта ты творишь, каито-сан?\nмафую будет в ярости.
+23 r315
+ E: If you can think of a better way,\nbe my guest.
+ R: если ты можешь придумать способ получше,\nпожалуйста.
+24 r316#4
+ E: All Mafuyu's gotta do is get hired and find out\nwhat Shono and Hashiki were talking about.
+ R: всё, что нужно сделать мафую, это устроиться на работу и выяснить,\nо чём говорили шоно и хашики.
+25 r316#6
+ E: If she gets hired,\nwe'll get our story.
+ R: если её возьмут на работу,\nмы узнаем всю историю.
+26 r317
+ E: Don't be an idiot.\nWe can't ask her to do that.
+ R: не будь идиотом.\nмы не можем просить её об этом.
+27 r318#4
+ E: Hmm. In that case...
+ R: хм. в таком случае...
+28 r318#6
+ E: Hmm. Then...
+ R: хм. тогда...
+29 r319
+ E: How about her?
+ R: как насчёт неё?
+30 r320#4
+ E: Saori-san? She wouldn't stand more\nof a chance than Mafuyu did.
+ R: саори-сан? у неё не больше\nшансов, чем у мафую.
+31 r320#6
+ E: Saori-san? Don't be ridiculous!\nShe couldn't do any better than Mafuyu!
+ R: саори-сан? не смеши меня!\nу неё не больше шансов, чем у мафую!
+32 r321
+ E: Who else do we got?
+ R: кто у нас ещё есть?
+33 r322#4
+ E: Whoa, whoa, who's that?\nNow there's a girl I wanna see.
+ R: ого, ого, кто это?\nвот девушка, которую я хочу увидеть.
+34 r322#6
+ E: Whoa, who's <font_kind=yakuza_italic>that</font_kind>?\nNow there's a girl I wanna see.
+ R: ого, кто это?\nвот девушка, которую я хочу увидеть.
+35 r323#4
+ E: Huh?
+ R: а?
+36 r323#6
+ E: Huh!?
+ R: а!?
+37 r324#4
+ E: Huh?
+ R: а?
+38 r324#6
+ E: Huh!?
+ R: а!?
+39 r325#4
+ E: That photo's not doing her any favors...\nBut polish her up and she'll shine like a diamond.
+ R: эта фотография не делает ей чести...\nно отполируй её, и она засияет как бриллиант.
+40 r325#6
+ E: That photo's not doing her any favors...\nbut she's good. A diamond in the rough.
+ R: эта фотография не делает ей чести...\nно она хороша. неогранённый алмаз.
+41 r326#4
+ E: Trust me, boys.
+ R: поверьте мне, ребята.
+42 r326#6
+ E: Trust me.
+ R: поверьте мне.
+43 r327#4 [кальк]
+ E: See what I mean?\nEven Hoshino-kun's got the hots for her.
+ R: видите, что я имею в виду?\nдаже хошино-кун от неё без ума.
+44 r327#6
+ E: Hoshino-kun's always raving about\nhow pretty she is. Can't shut him up, either.
+ R: хошино-кун всё время твердит\nо том, какая она красивая. его не заткнуть.
+45 r328#4
+ E: Seriously?
+ R: серьёзно?
+46 r328#6
+ E: Are you serious?
+ R: ты серьёзно?
+47 r329
+ E: You run this club, yeah?
+ R: вы управляете этим клубом, да?
+48 r330#4
+ E: That's right. Please, bring that\nfriend of yours over here.
+ R: всё верно. пожалуйста, приведите эту\nсвою подругу сюда.
+49 r330#6
+ E: Yeah. Bring that\nfriend of yours by.
+ R: да. приведите эту\nсвою подругу.
+50 r331
+ E: I wanna see her for myself.\nHell, I'll hire her on the spot.
+ R: я хочу увидеть её сам.\nчёрт, я найму её на месте.
+51 r332#4
+ E: I think we can manage that. C'mon, Tak.
+ R: думаю, мы справимся. пошли, так.
+52 r332#6
+ E: I think we can manage that. See you later.\nLet's go, Tak.
+ R: думаю, мы справимся. увидимся позже.\nпошли, так.
+53 r333#4
+ E: Ugh...
+ R: фу...
+54 r333#6
+ E: Come on...
+ R: давай...
+55 r334#4
+ E: I'll be waiting!
+ R: я буду ждать!
+56 r334#6
+ E: I'll be waiting, you two!
+ R: я буду ждать вас двоих!
+57 r335#4
+ E: Well, looks like we're sending\nSaori-san in there.
+ R: похоже, мы отправляем\nсаори-сан туда.
+58 r335#6
+ E: Well, looks like Saori-san\nis going undercover.
+ R: похоже, саори-сан\nидёт под прикрытием.
+59 r336#4
+ E: It's the quickest way.
+ R: это самый быстрый способ.
+60 r336#6
+ E: No quicker way about it!
+ R: быстрее никак!
+61 r337#4
+ E: Easier said than done.\nHow are we even gonna get her on board?
+ R: легче сказать, чем сделать.\nкак мы вообще уговорим её?
+62 r337#6
+ E: Easier said than done.\nHow do we get Saori-san on board?
+ R: легче сказать, чем сделать.\nкак нам уговорить саори-сан?
+63 r338#4
+ E: I dunno. She likes dessert, right?\nJust give her something sweet and call it a day.
+ R: я не знаю. она любит десерты, верно?\nпросто дай ей что-нибудь сладенькое, и дело с концом.
+64 r338#6
+ E: I dunno. She likes food, right?\nJust give her something sweet and call it a day.
+ R: я не знаю. она любит поесть, верно?\nпросто дай ей что-нибудь сладенькое, и дело с концом.
+65 r339#4
+ E: You think she'd really go for that?\nI bring sweets to the office all the time.
+ R: думаешь, она на это клюнет?\nя постоянно приношу сладости в офис.
+66 r339#6
+ E: You think she'd really go for that!?\nI bring sweets to the office all the time.
+ R: думаешь, она на это клюнет!?\nя постоянно приношу сладости в офис.
+67 r340#4
+ E: Sounds to me like you're gonna need the Kaito of desserts.\nA dessert to crush all other desserts.
+ R: мне кажется, тебе понадобится каито десертов.\nдесерт, который сокрушит все остальные десерты.
+68 r340#6
+ E: There you go. You just gotta find something better!\nThe dessert to crush all desserts.
+ R: вот именно. тебе просто нужно найти что-то получше!\nдесерт, который сокрушит все остальные десерты.
+69 r341#4
+ E: Oh yeah?\nWhat'd you have in mind?
+ R: да ну?\nчто ты имеешь в виду?
+70 r341#6
+ E: ...What did you have in mind?
+ R: ...что ты имеешь в виду?
+71 r342#4
+ E: Do I look like a dessert menu?\nThis is all you, buddy.
+ R: я что, похож на меню десертов?\nэто всё на тебе, приятель.
+72 r342#6
+ E: Oh, I got no clue.\nYou're the guy with the hookups.
+ R: о, я без понятия.\nу тебя связи.
+73 r343#4
+ E: It was your idea, jackass...
+ R: это была твоя идея, придурок...
+74 r343#6
+ E: Hey, this whole thing was <font_kind=yakuza_italic>your</font_kind> idea!
+ R: эй, вся эта затея была твоей!
+75 r344
+ E: (The dessert to crush all others?)
+ R: (десерт, который сокрушит все остальные?)
+76 r345
+ E: (I thought the ones before were damn good, though...\nMaybe I should ask for some help.)
+ R: (хотя я думал, что те, что были раньше, чертовски хороши...\nможет, мне стоит попросить помощи.)
+77 r346#4
+ E: (I bet Mafuyu would know\nwhat kinda sweets Saori-san likes.)
+ R: (готов поспорить, мафую знает,\nкакие сладости любит саори-сан.)
+78 r346#6
+ E: (I bet Mafuyu would know\nwhat kinda sweets Saori-san likes.)
+ R: (спорим, мафую знает,\nкакие сладости любит саори-сан.)
+79 r347
+ E: (I don't know how I'd even begin\nto explain it to her, though.)
+ R: (хотя я не знаю, как я вообще начну\nей это объяснять.)
+80 r348
+ E: (After she got that file for us, too...\nI don't want to saddle her with more of this.)
+ R: (после того, как она достала для нас тот файл...\nне хочу нагружать её ещё и этим.)
+81 r349
+ E: (But who else would be able to help...?)
+ R: (но кто ещё сможет помочь...?)
+82 r350
+ E: (I wonder if Ayabe knows a place.)
+ R: (интересно, знает ли аябе какое-нибудь место.)
+83 r351
+ E: (Though with how much time he spends at Tender,\nhe probably knows more about booze than bakeries.)
+ R: (хотя, учитывая, сколько времени он проводит в "тендере",\nон, вероятно, знает больше о выпивке, чем о выпечке.)
+84 r352 [кальк]
+ E: (Either way, Kuroiwa's got him on lockdown right now.\nWouldn't be very smart to be seen together.)
+ R: (в любом случае, куроива сейчас держит его на коротком поводке.\nне очень умно было бы показываться вместе.)
+85 r353
+ E: (But who else would be able to help...?)
+ R: (но кто ещё сможет помочь...?)
+86 r354
+ E: (Hm, asking Saori-san herself\nwould be the quickest way.)
+ R: (хм, спросить саму саори-сан\nбыло бы быстрее всего.)
+87 r355
+ E: (Though I'm sure she'd just\nget suspicious if I did that.)
+ R: (хотя я уверен, что она просто\nзаподозрит что-то, если я это сделаю.)
+88 r356
+ E: (I can't talk to her about it\nuntil I actually have the dessert in question.)
+ R: (я не могу говорить с ней об этом,\nпока у меня на самом деле нет этого десерта.)
+89 r357
+ E: (But who else would be able to help...?)
+ R: (но кто ещё сможет помочь...?)
+90 r358
+ E: (I bet Tsukumo could find something\nreally easily.)
+ R: (спорим, цукумо мог бы найти что-нибудь\nочень легко.)
+91 r359
+ E: (Hey, that's a good idea!\nI can have him do another search for me!)
+ R: (эй, это хорошая идея!\nя могу попросить его ещё раз поискать для меня!)
+92 r360
+ E: (Just gotta give him a call.)
+ R: (просто нужно ему позвонить.)
+93 r361#4
+ E: How's it going, Yagami-shi?
+ R: как дела, ягами-ши?
+94 r361#6
+ E: Yagami-shi! How's it going?
+ R: ягами-ши! как дела?
+95 r362#4
+ E: There's something I need help finding.
+ R: мне нужно найти кое-что.
+96 r362#6
+ E: There's something I need\nyour help finding.
+ R: мне нужна твоя помощь\nв поисках кое-чего.
+97 r363#4
+ E: What is it this time?
+ R: что на этот раз?
+98 r363#6
+ E: Ooh. What is it this time?
+ R: о-о. что на этот раз?
+99 r364#4
+ E: I need the king of desserts. Something that\na sweet tooth hound would do anything to get.
+ R: мне нужен король десертов. что-то,\nради чего сладкоежка пошёл бы на всё.
+100 r364#6
+ E: I need something for a real hardcore sweet tooth.\nSome dessert that a girl would just about die for.
+ R: мне нужно что-то для настоящей сладкоежки.\nдесерт, ради которого девушка готова умереть.
+101 r365#4
+ E: Hehehe, that's the oldest trick in the book!\nYou think a modern woman's gonna fall for that one?
+ R: хе-хе, это самый старый трюк в книге!\nдумаешь, современная женщина на это поведётся?
+102 r365#6
+ E: Hehehe! Yagami-shi, that's the oldest trick in the book!\nYou think a modern woman would really fall for that?
+ R: хе-хе! ягами-ши, это самый старый трюк в книге!\nдумаешь, современная женщина на это поведётся?
+103 r366
+ E: Oh yeah. Guys still do it,\nand girls still eat it up.
+ R: о да. парни всё ещё делают это,\nа девушки всё ещё ведутся.
+104 r367#4 [кальк]
+ E: Really? Dating sounds pretty stupid. But anyway,\nI'm up for a search. Hit me with some keywords.
+ R: серьёзно? свидания кажутся довольно глупыми. но в любом случае,\nя готов к поиску. давай ключевые слова.
+105 r367#6
+ E: Is that so? Well, give me some keywords\nand I'll scan Chatter for you again.
+ R: в самом деле? ну, давай ключевые слова,\nи я снова просканирую "чаттер" для тебя.
+106 r368#4
+ E: Hm, let's try "sweets" and "limited."
+ R: хм, давай попробуем "сладости" и "лимитированные".
+107 r368#6
+ E: Okay... How about:\n"sweets" and "limited"?
+ R: хорошо... как насчёт:\n"сладости" и "лимитированные"?
+108 r369#4
+ E: Let's give it a shot.\nSharing my screen with you now.
+ R: давай попробуем.\nсейчас поделюсь с тобой экраном.
+109 r369#6
+ E: Roger. Sharing my screen\nwith you now.
+ R: понял. делюсь экраном\nс тобой.

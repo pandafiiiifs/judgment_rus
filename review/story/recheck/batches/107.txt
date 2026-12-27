@@ -1,0 +1,162 @@
+## speech_list_judge_main_c08
+1 r405#6 [калька; калька]
+ -1 You're good.\nNobody's gonna suspect you're not Tashiro-kun. | всё отлично.\nникто не заподозрит, что ты не тасиро-кун.
+ E: (I've gotta get these bugs planted, fast.\nI don't wanna wander around town dressed like this anyway.)
+ O: (мне нужно быстро установить эти жучки.\nв любом случае, я не хочу разгуливать по городу в таком виде.)
+ N: (надо поскорее поставить эти жучки.\nда и разгуливать по городу в таком виде мне не хочется.)
+ W: «anyway» → не «в любом случае»
+ +1 (I've gotta get these bugs planted, fast.\nThe less time I spend here, the better.) | (мне нужно быстро установить эти жучки.\nчем меньше времени я здесь проведу, тем лучше.)
+2 r413#4 [калька; калька]
+ -1 (Doesn't look like he noticed.) | (похоже, он ничего не заметил.)
+ E: (Conveniently, I'm alone now.\nI've gotta set these bugs before he gets back.)
+ O: (удобно, что я сейчас один.\nмне нужно установить эти жучки, пока он не вернулся.)
+ N: (как удачно, что я сейчас один.\nнадо поставить жучки, пока он не вернулся.)
+ W: «conveniently» → не «удобно, что»
+ +1 (Question is, where's the best place...?) | (вопрос в том, куда их лучше поставить...)
+3 r413#6 [калька; калька]
+ -1 (Doesn't look like he noticed.) | (похоже, он ничего не заметил.)
+ E: (Conveniently, I'm alone now.\nI've gotta set these bugs before he gets back.)
+ O: (удобно, что я сейчас один.\nмне нужно установить эти жучки, пока он не вернулся.)
+ N: (как удачно, что я сейчас один.\nнадо поставить жучки, пока он не вернулся.)
+ W: «conveniently» → не «удобно, что»
+ +1 (Question is, where's the best place...?) | (вопрос в том, куда их лучше поставить...)
+4 r414#4 [калька; калька]
+ -1 (Conveniently, I'm alone now.\nI've gotta set these bugs before he gets back.) | (как удачно, что я сейчас один.\nнадо поставить жучки, пока он не вернулся.)
+ E: (Question is, where's the best place...?)
+ O: (вопрос в том, где лучшее место...?)
+ N: (вопрос в том, куда их лучше поставить...)
+ W: «where's the best place» → не «где лучшее место»
+ +1 <color=ｍonologue>(It's an outlet. I'll put one here.)</color> | <color=ｍonologue>(это розетка. поставлю один сюда.)</color>
+5 r414#6 [калька; калька]
+ -1 (Conveniently, I'm alone now.\nI've gotta set these bugs before he gets back.) | (как удачно, что я сейчас один.\nнадо поставить жучки, пока он не вернулся.)
+ E: (Question is, where's the best place...?)
+ O: (вопрос в том, где лучшее место...?)
+ N: (вопрос в том, куда их лучше поставить...)
+ W: «where's the best place» → не «где лучшее место»
+ +1 <color=ｍonologue>(It's an outlet. I'll put one here.)</color> | <color=ｍonologue>(это розетка. поставлю один сюда.)</color>
+6 r425#4 [калька; калька]
+ -1 <color=ｍonologue>(I knew it! I'll put a bug here.)</color> | <color=ｍonologue>(я так и знал! поставлю жучок\nсюда.)</color>
+ E: <color=ｍonologue>(Found an outlet. But...\nthere aren't any open spots.)</color>
+ O: <color=ｍonologue>(нашёл розетку. но...\nздесь нет свободных мест.)</color>
+ N: <color=ｍonologue>(нашёл розетку. но...\nвсе гнёзда заняты.)</color>
+ W: «there aren't any open spots» → не «здесь нет свободных мест»
+ +1 <color=ｍonologue>(How many phones do they have\non this thing!?)</color> | <color=ｍonologue>(сколько же у них телефонов\nподключено!?)</color>
+7 r425#6 [калька; калька]
+ -1 <color=ｍonologue>(I knew it! I'll put a bug here.)</color> | <color=ｍonologue>(я так и знал! поставлю жучок\nсюда.)</color>
+ E: <color=ｍonologue>(Found an outlet. But...\nthere aren't any open spots.)</color>
+ O: <color=ｍonologue>(нашёл розетку. но...\nздесь нет свободных мест.)</color>
+ N: <color=ｍonologue>(нашёл розетку. но...\nвсе гнёзда заняты.)</color>
+ W: «there aren't any open spots» → не «здесь нет свободных мест»
+ +1 <color=ｍonologue>(How many phones do they have\non this thing!?)</color> | <color=ｍonologue>(сколько же у них телефонов\nподключено!?)</color>
+8 r428#4 [калька; калька]
+ -1 <color=ｍonologue>(Dammit. I'll have to look for\nanother one.)</color> | <color=ｍonologue>(чёрт. придётся поискать\nдругую.)</color>
+ E: <color=ｍonologue>(Kaito-san taught me how to pray\nwith one of these years ago.)</color>
+ O: <color=ｍonologue>(кайто-сан много лет назад научил меня\nмолиться с помощью этого.)</color>
+ N: <color=ｍonologue>(кайто-сан много лет назад научил меня\nмолиться у такого алтаря.)</color>
+ W: «with one of these» → не «с помощью этого»
+ +1 <color=ｍonologue>(Bow twice, clap twice, then bow again.)</color> | <color=ｍonologue>(два поклона, два хлопка, затем ещё\nодин поклон.)</color>
+9 r428#6 [калька; калька]
+ -1 <color=ｍonologue>(Dammit. I'll have to look for\nanother one.)</color> | <color=ｍonologue>(чёрт. придётся поискать\nдругую.)</color>
+ E: <color=ｍonologue>(Kaito-san taught me how to pray\nwith one of these years ago.)</color>
+ O: <color=ｍonologue>(кайто-сан много лет назад научил меня\nмолиться с помощью этого.)</color>
+ N: <color=ｍonologue>(кайто-сан много лет назад научил меня\nмолиться у такого алтаря.)</color>
+ W: «with one of these» → не «с помощью этого»
+ +1 <color=ｍonologue>(Bow twice, clap twice, then bow again.)</color> | <color=ｍonologue>(два поклона, два хлопка, затем ещё\nодин поклон.)</color>
+10 r438#4 [калька; калька]
+ -1 Hey, it's Yagami.\nCan you hear me? | эй, это ягами.\nменя слышно?
+ E: Loud and clear.\nNow hurry up and get your ass down here.
+ O: громко и чётко.\nа теперь шевели задницей и спускайся сюда.
+ N: слышу отлично.\nа теперь шевели задницей и спускайся сюда.
+ W: «loud and clear» → не «громко и чётко»
+ +1 Got it. | понял.
+11 r438#6 [калька; калька]
+ -1 Hey, it's Yagami.\nCan you hear me? | эй, это ягами.\nменя слышно?
+ E: Yep, loud and clear.\nNow get your ass over here.
+ O: да, громко и чётко.\nдавай, дуй сюда.
+ N: да, слышу отлично.\nдавай, дуй сюда.
+ W: то же
+ +1 Got it. | понял.
+12 r451#4 [калька; калька]
+ -1 Whoa, we have laws against\nthose you know! | эй, погодите!\nесть же законы!
+ E: Laws! Says the guy who's trespassing!
+ O: законы! говорит тот, кто сам вторгся \n в чужой дом!
+ N: законы! и это говорит тот,\nкто сам сюда вломился!
+ W: «says the guy who» → не «говорит тот, кто»
+ +1 Dammit, how am I gonna\nget out of this...? | блин, как мне теперь\nотсюда выбраться...?
+13 r451#6 [калька; калька]
+ -1 Hey, hold on!\nThere are laws about those things! | эй, постойте!\nесть же законы на этот счёт!
+ E: Laws, huh!?\nSays the guy who's trespassing!
+ O: законы!?\nговорит тот, кто сам незаконно проник сюда!
+ N: законы!?\nи это говорит тот, кто сам сюда вломился!
+ W: то же
+ +1 Dammit, what now...? | блин, и что теперь...?
+14 r455#4 [калька; калька]
+ -1 That'll work! | сработает!
+ E: That was a close one, Yagami-san!
+ O: это было опасно, ягами-сан!
+ N: еле успели, ягами-сан!
+ W: «that was a close one» → не «это было опасно»
+ +1 Did you cut the lights back there? | это ты вырубил свет?
+15 r455#6 [калька; калька]
+ -1 Now! | сейчас!
+ E: That was a close one, Yagami-san!
+ O: это было опасно, ягами-сан!
+ N: еле успели, ягами-сан!
+ W: «that was a close one» → не «это было опасно»
+ +1 Was that you?\nDid you cut the lights? | это ты?\nвырубил свет?
+16 r461#4 [калька; калька]
+ -1 Yeah. | ага.
+ E: Think we're safe now. What about the bugs?\nCan you hear what they're saying?
+ O: кажется, мы в безопасности. что насчёт жучков?\nслышно, что они говорят?
+ N: кажется, мы в безопасности. а жучки?\nслышно, что они говорят?
+ W: «what about» → не «что насчёт»
+ +1 Gimme a sec. | секунду.
+17 r461#6 [калька; калька]
+ -1 Yeah. | ага.
+ E: Think we're safe now. What about the bugs?\nCan you hear what they're saying?
+ O: кажется, мы в безопасности. что насчёт жучков?\nслышно, что они говорят?
+ N: кажется, мы в безопасности. а жучки?\nслышно, что они говорят?
+ W: «what about» → не «что насчёт»
+ +1 Gimme a sec. | секунду.
+18 r475#4 [калька; калька]
+ -1 And I think I know just the spot. | и я знаю, где его найти.
+ E: Oh, you mean the casino?\nThe one under Koi Bride!
+ O: о, ты имеешь в виду казино?\nто, что под "koi bride"!
+ N: а, казино?\nто, что под "koi bride"!
+ W: «oh, you mean» → не «о, ты имеешь в виду»
+ +1 Somebody there has to know where\nto find cho-han in this town. | там кто-нибудь точно знает, где\nв этом городе найти чо-хан.
+19 r491#4 [калька; калька]
+ -1 Yeah, I think there's a joint in the Champion District.\nHeard they're exclusive as all fuck. | ага, вроде есть заведение в квартале чемпионов.\nслышал, туда попасть непросто.
+ E: You actually know a place?\nCould you maybe tell me the name?
+ O: ты правда знаешь такое место?\nне мог бы ты назвать мне его?
+ N: ты правда знаешь такое место?\nможет, скажешь, как оно называется?
+ W: «could you maybe tell me the name» → не «не мог бы ты назвать мне его»
+ +1 Hmmm. I could, sure. But... | хммм. мог бы, конечно. но...
+20 r491#6 [калька; калька]
+ -1 Yeah, think there's a joint in the Champion District.\nHeard they're pretty damn exclusive. | да, вроде есть заведение в квартале чемпионов.\nслышал, туда попасть непросто.
+ E: Whoa, you actually know a place?\nCould you maybe tell me the name?
+ O: в самом деле знаешь такое место?\nне мог бы ты назвать мне его?
+ N: в самом деле знаешь такое место?\nможет, скажешь, как оно называется?
+ W: то же
+ +1 Hmmm. I <font_kind=yakuza_italic>could</font_kind>, sure, but... | хммм. мог бы, конечно, но...
+21 r494#4 [калька; калька]
+ -1 But what? | но что?
+ E: Check her out.\nThat chick's got the goods, right?
+ O: глянь на нее.\nу этой цыпочки есть все, правда?
+ N: глянь на неё.\nу цыпочки всё при ней, а?
+ W: «got the goods» → не «у этой цыпочки есть все»
+ +1 Huh? | а?
+22 r496#4 [калька; калька]
+ -1 Huh? | а?
+ E: Uh, sure. I guess she's got... goods.\nWhat's your point?
+ O: ну, да. у нее есть... все.\nк чему ты клонишь?
+ N: ну, да. всё при ней...\nк чему ты клонишь?
+ W: то же
+ +1 I wanna have a drink with her!\nCan you go make introductions for me? | я хочу выпить с ней!\nможешь нас познакомить?
+23 r498#6 [калька; калька]
+ -1 I wanna drink with the girl it belongs to.\nThink you could talk to her for me? | хочу выпить с обладательницей этой задницы.\nможешь нас познакомить?
+ E: The hell? Why can't you do it yourself?
+ O: что за черт? почему сам не \n можешь?
+ N: какого чёрта? а сам\nне можешь?
+ W: «why can't you do it yourself» → не «почему сам не можешь»
+ +1 Good lookin' guy like you's got a better chance\nof sealin' the deal. I mean, look at me. | у такого красавчика, как ты, больше шансов\nдобиться своего. ты на меня посмотри.

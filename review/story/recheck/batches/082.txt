@@ -1,0 +1,197 @@
+## speech_list_judge_main_c07
+1 r154#4 [калька; калька]
+ -1 But we can't say for sure\nwithout evidence. | но без доказательств\nнаверняка не скажешь.
+ E: ...More or less.
+ O: ...более или менее.
+ N: ...ну, в общем, да.
+ W: «more or less» → не «более или менее»
+ +1 What kind of evidence do you mean? | какие доказательства ты имеешь в виду?
+2 r154#6 [смысл; смысл]
+ -1 Still, we can't say for sure\nwithout evidence. | и всё же без доказательств\nнаверняка не скажешь.
+ E: Guess not.
+ O: наверное, нет.
+ N: пожалуй.
+ W: «guess not» — согласие, что наверняка не скажешь
+ +1 What kind of evidence? | какие доказательства?
+3 r163#4 [калька; калька]
+ -1 Should've known. | так и знал.
+ E: We got someone else coming in his place, though.\nMeeting at the same place as before. L'Amant.
+ O: но у нас есть кто-то другой на его место.\nвстреча в том же месте, что и раньше. л'амант.
+ N: но вместо него придёт другой человек.\nвстреча в том же месте, что и раньше. л'амант.
+ W: «someone else coming in his place» → не «у нас есть кто-то другой на его место»
+ +1 You're gonna come, right? | ты ведь пойдешь?
+4 r163#6 [калька; калька]
+ -1 Should've known. | так и знал.
+ E: We got someone else coming in his place, though.\nMeeting at L'Amant, like before.
+ O: но у нас есть кто-то другой на его место.\nвстреча в л'аманте, как и раньше.
+ N: но вместо него придёт другой человек.\nвстреча в л'аманте, как и раньше.
+ W: то же, вариант #6
+ +1 You're gonna come, right? | ты ведь пойдешь?
+5 r164#4 [калька; калька]
+ -1 We got someone else coming in his place, though.\nMeeting at the same place as before. L'Amant. | но вместо него придёт другой человек.\nвстреча в том же месте, что и раньше. л'амант.
+ E: You're gonna come, right?
+ O: ты пойдешь, правда?
+ N: ты ведь пойдешь?
+ W: «right?» → не «правда?»
+ +1 Sure, let's do it. | конечно, пойдем.
+6 r164#6 [калька; калька]
+ -1 We got someone else coming in his place, though.\nMeeting at L'Amant, like before. | но вместо него придёт другой человек.\nвстреча в л'аманте, как и раньше.
+ E: You're gonna come, right?
+ O: ты пойдешь, правда?
+ N: ты ведь пойдешь?
+ W: «right?» → не «правда?»
+ +1 Yeah, of course. | да, конечно.
+7 r170#6 [калька; калька]
+ -1 Hold up.\nThese guys're Matsugane. | погоди.\nэти парни из мацуганэ.
+ E: What's their deal?\nThey don't look very happy with us.
+ O: в чем дело?\nони выглядят не очень довольными нами.
+ N: что это с ними?\nвид у них не очень-то дружелюбный.
+ W: «they don't look very happy with us» → не «выглядят не очень довольными нами»
+ +1 Yeah?\nWonder why that might be? | да?\nинтересно, почему?
+8 r172#6 [калька; калька]
+ -1 Yeah?\nWonder why that might be? | да?\nинтересно, почему?
+ E: If I had to guess...\nThey think we're working with the Kyorei?
+ O: если бы мне пришлось гадать...\nони думают, что мы работаем с кёрей?
+ N: думаю...\nони считают, что мы работаем с кёрей?
+ W: «if I had to guess» → не «если бы мне пришлось гадать»
+ +1 Either way, doesn't look like\nthey wanna talk it over! | так или иначе, обсуждать это\nони, похоже, не намерены!
+9 r173#4 [калька; калька]
+ -1 Maybe they think we're working\nwith the Kyorei Clan. | может, они думают, что мы работаем\nс кланом кёрей.
+ E: Either way, doesn't look\nlike they wanna talk it over!
+ O: в любом случае, не похоже,\nчто они хотят это обсуждать!
+ N: так или иначе, обсуждать это\nони, похоже, не намерены!
+ W: «either way» → не «в любом случае»
+ +1 C'mon, Tak.\nLet's get outta here. | пошли, так.\nвалим отсюда.
+10 r173#6 [калька; калька]
+ -1 If I had to guess...\nThey think we're working with the Kyorei? | думаю...\nони считают, что мы работаем с кёрей?
+ E: Either way, doesn't look like\nthey wanna talk it over!
+ O: в любом случае, не похоже,\nчто они хотят это обсуждать!
+ N: так или иначе, обсуждать это\nони, похоже, не намерены!
+ W: «either way» → не «в любом случае»
+ +1 C'mon.\nLet's get outta here, Tak.  | пошли.\nвалим отсюда, так.
+11 r174#4 [калька; калька]
+ -1 Either way, doesn't look\nlike they wanna talk it over! | так или иначе, обсуждать это\nони, похоже, не намерены!
+ E: C'mon, Tak.\nLet's get outta here.
+ O: пошли, так.\nдавай уйдем отсюда.
+ N: пошли, так.\nвалим отсюда.
+ W: «let's get outta here» → не «давай уйдем отсюда»
+ +1 Right. | хорошо.
+12 r174#6 [калька; калька]
+ -1 Either way, doesn't look like\nthey wanna talk it over! | так или иначе, обсуждать это\nони, похоже, не намерены!
+ E: C'mon.\nLet's get outta here, Tak. 
+ O: пошли.\nдавай уйдем отсюда, так.
+ N: пошли.\nвалим отсюда, так.
+ W: то же, вариант #6
+ +1 Yeah. | ага.
+13 r177#4 [калька; калька]
+ -1 All we gotta do now\nis meet up with Ayabe's boy. | теперь нам нужно только\nвстретиться с парнем аябе.
+ E: Any idea what he looks like?
+ O: есть идеи, как он выглядит?
+ N: а ты знаешь, как он выглядит?
+ W: «any idea» → не «есть идеи»
+ +1 Nope.\nBet he'll talk to us first, though. | нет.\nно, держу пари, он сам к нам подойдет.
+14 r177#6 [калька; калька]
+ -1 Here we are.\nNow to meet up with Ayabe's boy. | вот мы и здесь.\nтеперь нужно встретиться с парнем аябе.
+ E: Any idea what he looks like?
+ O: есть идеи, как он выглядит?
+ N: а ты знаешь, как он выглядит?
+ W: «any idea» → не «есть идеи»
+ +1 Nope.\nHe'll probably ID us, though. | нет.\nно он, вероятно, сам нас найдет.
+15 r190#4 [калька; калька]
+ -1 I'm... not? | я... и не шучу?
+ E: Can you please?
+ O: можно, пожалуйста?
+ N: ну пожалуйста.
+ W: «can you please?» → не «можно, пожалуйста?»
+ +1 Now, are you okay\ndoing this here? | так, тебя устраивает\nсделать это здесь?
+16 r191#4 [калька; калька]
+ -1 Can you please? | ну пожалуйста.
+ E: Now, are you okay\ndoing this here?
+ O: так, ты в порядке с тем, чтобы\nделать это здесь?
+ N: так, тебя устраивает\nсделать это здесь?
+ W: «are you okay doing this here?» → не «ты в порядке с тем, чтобы делать это здесь?»
+ +1 Or would you rather go somewhere\na little quieter? | или ты предпочла бы пойти куда-нибудь\nпотише?
+17 r191#6 [калька; калька]
+ -1 Seriously. | серьезно.
+ E: Are you okay\ndoing this in public?
+ O: ты в порядке с тем, чтобы\nделать это на публике?
+ N: тебя устраивает\nсделать это на людях?
+ W: то же, вариант #6
+ +1 Or would you rather go\nsomewhere a little quieter? | или ты предпочла бы пойти\nкуда-нибудь потише?
+18 r199#4 [калька; калька]
+ -1 I'm more of a "take it slow" kinda guy, you know?\nI don't like to rush into these things... | я больше из тех, кто "не торопится", понимаешь?\nя не люблю спешить в таких вещах...
+ E: Yagami-kun!\nCan you seriously not tell it's me!?
+ O: ягами-кун!\nты серьезно не можешь понять, что это я!?
+ N: ягами-кун!\nты что, правда меня не узнаёшь!?
+ W: «can you seriously not tell it's me» → не «ты серьезно не можешь понять, что это я»
+ +1 Wait. Who? | подожди. кто?
+19 r199#6 [калька; калька]
+ -1 But I'm more of a "take it slow" guy myself.\nI mean, I barely know you... | но я сам больше из тех, кто "не торопится".\nв смысле, я тебя едва знаю...
+ E: Yagami-kun!\nCan you seriously not tell it's me!?
+ O: ягами-кун!\nты серьезно не можешь понять, что это я!?
+ N: ягами-кун!\nты что, правда меня не узнаёшь!?
+ W: «can you seriously not tell it's me» → не «ты серьезно не можешь понять, что это я»
+ +1 Huh? Who? | а? кто?
+20 r203#4 [калька; калька]
+ -1 I hate to break it to you, but when a woman comes on\nthat strong, she's not after what you think she is. | не хочу тебя расстраивать, но когда женщина так напористо себя ведет,\nей нужно не то, что ты думаешь.
+ E: Right, uh... Anyway.\nWhat are you doing here?
+ O: хорошо, э... в любом случае.\nчто ты здесь делаешь?
+ N: ладно, э... так.\nчто ты здесь делаешь?
+ W: «anyway» → не «в любом случае»
+ +1 I'm here on behalf of Ayabe. | я здесь от имени аябе.
+21 r203#6 [калька; калька]
+ -1 I'm not exactly impulsive <font_kind=yakuza_italic>or</font_kind> passionate.\nSorry to break it to you. | я не такая уж импульсивная или страстная.\nизвини, что разочаровываю.
+ E: No, uh... Anyway,\nWhat are you doing here?
+ O: нет, э... в любом случае,\nчто ты здесь делаешь?
+ N: нет, э... так.\nчто ты здесь делаешь?
+ W: то же, вариант #6
+ +1 I'm here on behalf of Ayabe. | я здесь от имени аябе.
+22 r206#4 [калька; калька]
+ -1 Wait, but... Really?\nWhy did Ayabe send you? | подожди, но... правда?\nзачем аябе тебя послал?
+ E: He gave me a call this morning out of the blue.\nSaid he needed me to help you in his stead.
+ O: он позвонил мне сегодня утром как снег на голову.\nсказал, что ему нужно, чтобы я помогла тебе вместо него.
+ N: он позвонил мне сегодня утром как снег на голову.\nпопросил помочь тебе вместо него.
+ W: «said he needed me to help you in his stead» → не «сказал, что ему нужно, чтобы я помогла»
+ +1 Here's the investigation report on Hashiki's murder.\nThis is what you want, right? | вот отчет о расследовании убийства хашики.\nэто то, что ты хотел, верно?
+23 r206#6 [калька; калька]
+ -1 You're... uh... Ayabe sent you? | ты... э... аябе тебя послал?
+ E: He gave me a call this morning out of the blue.\nSaid he needed me to help you in his stead.
+ O: он позвонил мне сегодня утром как снег на голову.\nсказал, что ему нужно, чтобы я помогла тебе вместо него.
+ N: он позвонил мне сегодня утром как снег на голову.\nпопросил помочь тебе вместо него.
+ W: «said he needed me to help you in his stead» → не «сказал, что ему нужно, чтобы я помогла»
+ +1 Here's the report. All the info on Hashiki's murder.\nThis is what you want, right? | вот отчет. вся информация об убийстве хашики.\nэто то, что ты хотел, верно?
+24 r210#4 [калька; калька]
+ -1 Hence the disguise.\nThink it's okay to hand it over here? | поэтому и маскировка.\nдумаешь, здесь нормально его передать?
+ E: This is really intense.
+ O: это очень напряженно.
+ N: у меня аж сердце колотится.
+ W: «this is really intense» → не «это очень напряженно»
+ +1 Try to stay calm. | постарайся сохранять спокойствие.
+25 r213#6 [грамматика; ты/вы, род, склонение]
+ -1 It's okay. Think of this as a thank you\nfor saving me yesterday. | все в порядке. считай это благодарностью\nза то, что спас меня вчера.
+ E: One more thing.\nIt's about Izumida-san.
+ O: и еще кое-что.\nнасчет изумиды-сан.
+ N: и еще кое-что.\nнасчет изумиды-сана.
+ W: «изумиды-сан» — не склонено
+ +1 Huh? | а?
+26 r217#4 [калька; калька]
+ -1 I suggest you figure something out quick. | советую тебе что-нибудь придумать побыстрее.
+ E: Will do. Thanks.
+ O: сделаю. спасибо.
+ N: постараюсь. спасибо.
+ W: «will do» → не «сделаю»
+ +1 Bye then. | тогда пока.
+27 r217#6 [калька; калька]
+ -1 I suggest you figure something out quick. | советую тебе что-нибудь придумать побыстрее.
+ E: Will do. Thanks.
+ O: сделаю. спасибо.
+ N: постараюсь. спасибо.
+ W: «will do» → не «сделаю»
+ +1 See you. | увидимся.
+28 r219#4 [смысл; смысл]
+ -1 Bye then. | тогда пока.
+ E: Who was that?\nShe was smoking.
+ O: кто это был?\nона курила.
+ N: кто это был?\nвот это красотка.
+ W: «she was smoking» — сленг «горячая штучка», а не «она курила»
+ +1 That was Ayabe's replacement. | это вместо аябе.

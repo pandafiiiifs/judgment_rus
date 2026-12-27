@@ -1,0 +1,260 @@
+## speech_list_judge_main_c13
+1 r756#4
+ E: We can speak further\nonce we get inside.
+ R: мы сможем поговорить подробнее, \n когда окажемся внутри.
+2 r756#6
+ E: ...Well. We can speak\nmore downstairs.
+ R: ...что ж. мы сможем \n поговорить подробнее внизу.
+3 r757#4
+ E: I've learned a lot about you,\nChief Prosecutor.
+ R: я многое узнал о вас, \n главный прокурор.
+4 r757#6
+ E: I've learned a lot about you,\nChief Prosecutor Morita.
+ R: я многое узнал о вас, \n главный прокурор морита.
+5 r758#4
+ E: About the tragedy in your family\nten years ago.
+ R: о трагедии в вашей семье \n десять лет назад.
+6 r758#6
+ E: Ten years ago... there was a tragedy\nin your family.
+ R: десять лет назад... в вашей семье \n произошла трагедия.
+7 r759
+ E4: Then someone has betrayed me?
+ E6: So, someone has betrayed me?
+ R: значит, кто-то меня предал?
+8 r760
+ E4: Someone you betrayed.\nSomeone who trusted you for years.
+ E6: Someone who you betrayed.\nSomeone who had trusted you for years.
+ R: кто-то, кого предали вы. \n кто-то, кто доверял вам годами.
+9 r762#4
+ E: I have to say, it was strange seeing\nhow you behaved in Shono's lab.
+ R: должен сказать, было странно видеть, \n как вы вели себя в лаборатории сёно.
+10 r762#6
+ E: Back in Shono's lab, you made\na very strange choice. 
+ R: в лаборатории сёно вы сделали \n очень странный выбор.
+11 r763#4
+ E: A public prosecutor, the so-called defenders of justice...\nchose to protect AD-9 over the sanctity of the law.
+ R: государственный прокурор, так называемый защитник справедливости... \n предпочёл защитить ад-9, а не святость закона.
+12 r763#6
+ E: A public prosecutor defends justice.\nBut you chose to protect AD-9 over the sanctity of the law.
+ R: государственный прокурор защищает справедливость. \n но вы предпочли защитить ад-9, а не святость закона.
+13 r765#4
+ E: I think it's time you dropped the act.
+ R: думаю, вам пора прекратить этот спектакль.
+14 r765#6
+ E: I know everything, so drop the act.
+ R: я всё знаю, так что прекратите \n этот спектакль.
+15 r766#4
+ E: My mother, she... was afflicted with early onset\nAlzheimer's. The disease progressed quickly.
+ R: моя мать... у неё была ранняя \n стадия болезни альцгеймера. болезнь быстро прогрессировала.
+16 r766#6
+ E: My mother, she... she was afflicted with early onset Alzheimer's.\nThe disease progressed quickly.
+ R: моя мать... у неё была ранняя стадия болезни альцгеймера. \n болезнь быстро прогрессировала.
+17 r768
+ E: <color=ｍonologue>(So this is Morita's family...)</color>
+ R: <color=ｍonologue>(так это семья мориты...)</color>
+18 r769
+ E: Not long after she started showing symptoms,\nshe couldn't even recognize my face.
+ R: вскоре после того, как у неё появились симптомы, \n она перестала узнавать моё лицо.
+19 r770#4
+ E: Whenever I went to visit her, I was greeted with\n"nice to meet you". As if she didn't know who I was.
+ R: каждый раз, когда я навещал её, она встречала меня словами \n "приятно познакомиться". как будто она не знала, кто я.
+20 r770#6
+ E: Soon every visit began with,\n"Nice to meet you."
+ R: вскоре каждый мой визит начинался со слов: \n "приятно познакомиться".
+21 r771#4
+ E: Occasionally she'd yell at me.\nAccuse me of being a thief or a murderer.
+ R: иногда она кричала на меня. \n обвиняла меня в том, что я вор или убийца.
+22 r771#6
+ E: She'd call names. Accuse me of being a thief or a murderer.\nShrieking accusations as I left.
+ R: она обзывалась. обвиняла меня в том, что я вор или убийца. \n выкрикивала обвинения, когда я уходил.
+23 r773
+ E4: Watching my mother's mind deteriorate...\nWell, it nearly broke me.
+ E6: Watching my mother's mind deteriorate...\nIt nearly broke me.
+ R: видеть, как угасает разум моей матери... \n это почти сломило меня.
+24 r774#4
+ E: And yet, my brother continued caring for her.\nHe was there when I couldn't be, all by himself.
+ R: и всё же мой брат продолжал заботиться о ней. \n он был рядом, когда я не мог, совсем один.
+25 r774#6
+ E: But all through her pain, my brother alone\ncontinued caring for her. For years.
+ R: но несмотря на всю её боль, только мой брат \n продолжал заботиться о ней. годами.
+26 r775#4
+ E: When we were young,\nhe and I had both dreamt of becoming lawyers.
+ R: когда мы были молоды, \n мы оба мечтали стать юристами.
+27 r775#6
+ E: He and I had both dreamt\nof becoming lawyers.
+ R: мы оба мечтали \n стать юристами.
+28 r776#4
+ E: He devoted himself to his studies, far better\nthan I ever did. Practically worked himself to the bone.
+ R: он посвятил себя учёбе, гораздо больше, \n чем я. практически работал на износ.
+29 r776#6
+ E: Day after day, he devoted himself to studying.\nFar more than I ever did.
+ R: день за днём он посвящал себя учёбе. \n гораздо больше, чем я.
+30 r777#4
+ E: Yet ultimately,\nhe never managed to pass the bar.
+ R: и всё же, в конечном итоге, \n ему так и не удалось сдать экзамен на адвоката.
+31 r777#6
+ E: Yet ultimately, he never managed\nto pass the bar.
+ R: и всё же, в конечном итоге, ему так и не удалось \n сдать экзамен на адвоката.
+32 r778#4
+ E: I can only imagine how he felt\nwhen I passed on my first attempt.
+ R: я могу только представить, что он чувствовал, \n когда я сдал с первой попытки.
+33 r778#6
+ E: And when I passed on my first attempt...\nI can only imagine how he felt.
+ R: и когда я сдал с первой попытки... \n я могу только представить, что он чувствовал.
+34 r779#4
+ E: And yet, he was happy for me.\nAlmost as if my success was his.
+ R: и всё же, он был рад за меня. \n как будто мой успех был его собственным.
+35 r779#6
+ E: But even so... he expressed nothing but joy\nfor my success.
+ R: но несмотря на это... он выражал только радость \n за мой успех.
+36 r780#4
+ E: He was truly... A good man.
+ R: он был действительно... хорошим человеком.
+37 r780#6
+ E: He was... a truly kind person.
+ R: он был... по-настоящему добрым человеком.
+38 r781
+ E: <color=ｍonologue>(His confidence is wavering...\nThis left a lot of scars.)</color>
+ R: <color=ｍonologue>(его уверенность ослабевает...\nэто оставило много шрамов.)</color>
+39 r782#4
+ E: Please, go on.
+ R: пожалуйста, продолжайте.
+40 r782#6
+ E: Go on, please.
+ R: продолжайте, пожалуйста.
+41 r783#4
+ E: When we learned that my mother had Alzheimers,\nmy brother was devasted by the news. He took it hard.
+ R: когда мы узнали, что у моей матери болезнь альцгеймера,\nмой брат был потрясен этой новостью. он воспринял это тяжело.
+42 r783#6
+ E: When we learned of my mother's illness,\nmy brother was genuinely concerned for her.
+ R: когда мы узнали о болезни моей матери,\nмой брат искренне беспокоился за нее.
+43 r784#4
+ E: I, on the other hand...\nwas filled with internal conflict.
+ R: я же, с другой стороны...\nбыл наполнен внутренним конфликтом.
+44 r784#6
+ E: But I... I was filled with\ninternal conflict.
+ R: но я... я был наполнен\nвнутренним конфликтом.
+45 r785
+ E4: I was torn between caring for my ailing mother\nand continuing my burgeoning career as a lawyer.
+ E6: I was torn between caring for my ailing mother,\nand continuing my burgeoning career as a lawyer.
+ R: я разрывался между заботой о больной матери\nи продолжением своей многообещающей карьеры юриста.
+46 r786#4
+ E: But my brother could sense how I felt...\nAnd then he said to me...
+ R: но мой брат чувствовал, что я ощущаю...\nи тогда он сказал мне...
+47 r786#6
+ E: My brother must have sensed it.\nThen he told me...
+ R: мой брат, должно быть, почувствовал это.\nтогда он сказал мне...
+48 r787#4
+ E: Don't worry.\nLeave Mom to me.
+ R: не волнуйся.\nоставь маму мне.
+49 r787#6
+ E: Leave Mom to me.
+ R: оставь маму мне.
+50 r788#4
+ E: Your success is all that matters.\nAs long as you make it, my dream comes true too.
+ R: твой успех — это все, что имеет значение.\nпока ты добиваешься успеха, моя мечта тоже сбывается.
+51 r788#6
+ E: "I want to see you succeed... Grasp the dream I couldn't.\nThat's all I need."
+ R: "я хочу видеть твой успех... воплоти мечту, которую я не смог.\nэто все, что мне нужно".
+52 r790#4
+ E: And so, he continued caring for our mother for seven long years,\n24 hours a day. A woman who couldn't even recognize him as her own son.
+ R: и так он продолжал заботиться о нашей матери в течение семи долгих лет,\n24 часа в сутки. о женщине, которая даже не узнавала в нем своего сына.
+53 r790#6
+ E: He looked after our mother for seven long years, 24 hours a day.\nA woman who couldn't even recognize her own son.
+ R: он ухаживал за нашей матерью семь долгих лет, 24 часа в сутки.\nза женщиной, которая даже не узнавала своего собственного сына.
+54 r791#4
+ E: Whereas I...\nRan further and further away.
+ R: в то время как я...\nубегал все дальше и дальше.
+55 r791#6
+ E: Whereas I... kept running.
+ R: в то время как я... продолжал \n бежать.
+56 r792#4
+ E: But somewhere deep down in my heart, I knew it couldn't\ncontinue that way. That someday he would break.
+ R: но где-то глубоко в душе я знал, что так не может\nпродолжаться вечно. что однажды он сломается.
+57 r792#6
+ E: But I knew in my heart that it couldn't last.\nThat someday he would break.
+ R: но в глубине души я знал, что так не может продолжаться вечно.\nчто однажды он сломается.
+58 r793#4
+ E: And the regret you feel, that failure...\nIs what led you to AD-9.
+ R: и сожаление, которое ты чувствуешь, эта неудача...\nэто то, что привело тебя к ад-9.
+59 r793#6
+ E: And your regrets about it...\nled you to abet AD-9.
+ R: и твои сожаления об этом...\nпривели тебя к пособничеству ад-9.
+60 r794#4
+ E: When was it?
+ R: когда это было?
+61 r794#6
+ E: When'd you get involved?
+ R: когда ты ввязался?
+62 r795
+ E: After Shintani-sensei's murder.
+ R: после убийства синтани-сенсея.
+63 r796#4
+ E: Not long after, Vice Minister Ichinose\nsummoned me personally to fill me in on the details.
+ R: вскоре после этого вице-министр ичиносэ\nлично вызвал меня, чтобы сообщить подробности.
+64 r796#6
+ E: At that point, Vice Minister Ichinose summoned me personally.\nHe filled me in on the details.
+ R: в тот момент вице-министр ичиносэ вызвал меня лично.\nон сообщил мне подробности.
+65 r797#4
+ E: He did? But why?
+ R: он сделал? но почему?
+66 r797#6
+ E: Ichinose did? Personally?\nBut why?
+ R: ичиносэ сделал? лично?\nно почему?
+67 r798#4
+ E: Ichinose-san predicted that the prosecutors' office\nwould discover the dark truth about AD-9 before long.
+ R: ичиносэ-сан предсказал, что прокуратура\nвскоре раскроет темную правду об ад-9.
+68 r798#6
+ E: Ichinose-san knew. Eventually the prosecutors\nwould discover the truth of AD-9.
+ R: ичиносэ-сан знал. в конце концов прокуратура\nраскроет правду об ад-9.
+69 r799#4
+ E: And upon looking into some family histories...\nHe discovered what happened to my mother.
+ R: и, изучив историю некоторых семей...\nон узнал, что случилось с моей матерью.
+70 r799#6
+ E: And upon looking into some family histories...\nhe discovered the case of my mother's Alzheimer's.
+ R: и, изучив историю некоторых семей...\nон узнал о случае болезни альцгеймера у моей матери.
+71 r800#4
+ E: When he realized the extent of it,\nhe knew I would be sympathetic to their cause.
+ R: когда он осознал всю степень этого,\nон понял, что я буду сочувствовать их делу.
+72 r800#6
+ E: When Ichinose-san discovered the extent of the tragedy...\nhe knew I'd be sympathetic to their cause.
+ R: когда ичиносэ-сан осознал всю степень трагедии...\nон понял, что я буду сочувствовать их делу.
+73 r801#4
+ E: His proposal was quite clear.
+ R: его предложение было довольно ясным.
+74 r801#6
+ E: His proposal was clear.
+ R: его предложение было ясным.
+75 r802#4
+ E: AD-9 was a groundbreaking new drug, meant to save\ncountless suffering patients and families...
+ R: ад-9 был революционно новым лекарством, призванным спасти\nбесчисленное количество страдающих пациентов и семей...
+76 r802#6
+ E: AD-9 was a groundbreaking new drug.\nMeant to save countless suffering patients and families...
+ R: ад-9 был революционно новым лекарством.\nпризванным спасти бесчисленное количество страдающих пациентов и семей...
+77 r803
+ E: But if it was to see the light of day...\nI would have to look the other way for a while.
+ R: но если бы он должен был увидеть свет...\nмне пришлось бы некоторое время смотреть в другую сторону.
+78 r804
+ E: <color=ｍonologue>(And that's how someone with\nthe best intentions gets led astray.)</color>
+ R: <color=ｍonologue>(и вот как кого-то с\nлучшими намерениями сбивают с пути.)</color>
+79 r805#4
+ E: Prosecutor Morita.\nHave you heard this saying before?
+ R: прокурор морита.\nвы слышали раньше эту поговорку?
+80 r805#6
+ E: You know, there's a saying\nthat's stuck with me...
+ R: знаете, есть поговорка,\nкоторая мне запомнилась...
+81 r806
+ E: Hm?
+ R: хм?
+82 r807#4
+ E: Fire tempers iron,\nand temptation steels the just.
+ R: огонь закаляет железо,\nа искушение закаляет праведника.
+83 r807#6
+ E: "Fire tempers iron,\nand temptation steels the just."
+ R: "огонь закаляет железо,\nа искушение закаляет праведника".
+84 r809#4
+ E: If someone told you they knew how to make\nmankind immortal at the sacrifice of a few...
+ R: если бы кто-то сказал вам, что знает, как сделать\nчеловечество бессмертным ценой нескольких жертв...
+85 r809#6
+ E: If someone offered you the secret\nto immortality, for a "small" sacrifice...
+ R: если бы кто-то предложил вам секрет\nбессмертия за "небольшую" жертву...

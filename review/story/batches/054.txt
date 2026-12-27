@@ -1,0 +1,307 @@
+## speech_list_judge_main_c05
+1 r469#6
+ E: He confessed, but only to\ndumping the body itself.
+ R: он признался, но только в том, что\nизбавился от тела.
+2 r470
+ E: <color=ｍonologue>(You can't say for sure that the guy who\ndumped the body actually committed the murder.)</color>
+ R: <color=ｍonologue>(нельзя с уверенностью сказать, что тот, кто\nизбавился от тела, действительно совершил убийство.)</color>
+3 r471
+ E: <color=ｍonologue>(If I budge on that, I'd be admitting\nOkubo-kun did it before the trial even started.)</color>
+ R: <color=ｍonologue>(если я уступлю в этом, я признаю,\nчто окубо-кун виновен еще до начала суда.)</color>
+4 r472#4
+ E: Oh, sure.
+ R: ах да, конечно.
+5 r472#6
+ E: Sure.
+ R: конечно.
+6 r473#4
+ E: But come on, Yagami. The guy's got a history\nof assault, and it's on record.
+ R: но да ладно, ягами. у парня есть история\nнападений, и это зафиксировано.
+7 r473#6
+ E: Think about the context, though.\nThe guy's got a history of assault, right?
+ R: подумай о контексте.\nу парня есть история нападений, верно?
+8 r474#4
+ E: Roughed up his girlfriend.\nAccidentally broke her finger.
+ R: избил свою девушку.\nслучайно сломал ей палец.
+9 r474#6
+ E: He broke his girlfriend's finger.
+ R: он сломал палец своей девушке.
+10 r475#4
+ E: Right, but that was over six years ago.
+ R: верно, но это было более шести \n лет назад.
+11 r475#6
+ E: Sure, six years ago.
+ R: да, шесть лет назад.
+12 r476#4
+ E: He was just a kid.\nGot drunk, made a huge mistake.
+ R: он был всего лишь ребенком.\nнапился, совершил огромную ошибку.
+13 r476#6
+ E: He was just a kid.\nCould've gotten drunk, made a mistake.
+ R: он был всего лишь ребенком.\nмог напиться, совершить ошибку.
+14 r477#4
+ E: And what, it's okay for a kid\nto hit a woman?
+ R: и что, ребенку можно\nбить женщину?
+15 r477#6
+ E: So it's okay to hit a girl if you're a <font_kind=yakuza_italic>kid</font_kind>?
+ R: так что бить девушку можно, если \n ты ребенок?
+16 r478#4
+ E: Of course not.\nBut that's not what he's on trial for.
+ R: конечно, нет.\nно его судят не за это.
+17 r478#6
+ E: No. The law might not have\njudged him for it, but I do.
+ R: нет. закон, может, и не\nосудил его за это, но я осуждаю.
+18 r479#4
+ E: True.
+ R: верно.
+19 r479#6
+ E: Right?
+ R: верно?
+20 r480#4
+ E: I don't condone what he did, but legally, committing\none crime doesn't mean you're guilty of another.
+ R: я не оправдываю его поступок, но юридически совершение\nодного преступления не означает виновность в другом.
+21 r480#6
+ E: But still. That doesn't necessarily mean\nhe's guilty this time, too.
+ R: но все же. это не обязательно означает,\nчто он виновен и в этот раз.
+22 r481#4
+ E: Fine, but what about Okubo's shaky alibi?
+ R: ладно, а как насчет шаткого алиби \n окубо?
+23 r481#6
+ E: What about Okubo's testimony?
+ R: а как насчет показаний окубо?
+24 r482
+ E: He said he left the Center at 10 AM,\nafter grabbing the sheets from the general ward.
+ R: он сказал, что уехал из центра в 10 утра,\nзабрав белье из общего отделения.
+25 r483#6
+ E: Then it wasn't until he got to the linen supplier\nthat he discovered the body.
+ R: и только когда он добрался до поставщика белья,\nон обнаружил тело.
+26 r484#4
+ E: Claimed Waku-san's corpse "somehow"\ngot loaded into his truck.
+ R: заявил, что труп ваку-сана "каким-то образом"\nпопал в его грузовик.
+27 r484#6
+ E: Claimed Waku-san's corpse "somehow"\ngot mixed in the sheets on his truck.
+ R: заявил, что труп ваку-сана "каким-то образом"\nоказался среди белья в его грузовике.
+28 r485#4
+ E: Who's gonna believe garbage like that?
+ R: кто поверит в такую чушь?
+29 r485#6
+ E: Who'd believe a garbage alibi like that?
+ R: кто поверит в такое жалкое алиби?
+30 r486#4
+ E: If anyone should, it's his lawyers.
+ R: если кто и должен, то его \n адвокаты.
+31 r486#6
+ E: If anyone's gonna believe him,\nit should be his lawyers.
+ R: если кто и поверит ему,\nто это должны быть его адвокаты.
+32 r487#4
+ E: Hmph. We're meeting with\nOkubo after this, right?
+ R: хм. мы встретимся с\nокубо после этого, верно?
+33 r487#6
+ E: Well, we're going to meet with Okubo ourselves\nafter this, right?
+ R: мы ведь сами встретимся с окубо\nпосле этого, верно?
+34 r488#4
+ E: You should just be honest with him.\nTell him the case is unwinnable.
+ R: тебе следует быть с ним честным.\nскажи ему, что дело безнадежно.
+35 r488#6
+ E: Just be honest with him.\nTell him the case is unwinnable.
+ R: просто будь с ним честен.\nскажи ему, что дело безнадежно.
+36 r490
+ E: Are you two done here?
+ R: вы двое закончили здесь?
+37 r491#4
+ E: Yup. Can you show us the garage next?\nThe one where Okubo-kun parked his truck.
+ R: ага. можешь показать нам гараж?\nтот, где окубо-кун припарковал свой грузовик.
+38 r491#6
+ E: Yup. How about you show us the parking garage\nwhere Okubo-kun parked his truck, Terasawa-chan?
+ R: ага. как насчет того, чтобы показать нам гараж,\nгде окубо-кун припарковал свой грузовик, терасава-тян?
+39 r492#4
+ E: The service entrance, I think it was.
+ R: служебный вход, кажется.
+40 r492#6
+ E: The service entrance, right?
+ R: служебный вход, верно?
+41 r493#4
+ E: That's the only other place\nwe'll need to see today.
+ R: это единственное место,\nкоторое нам нужно осмотреть сегодня.
+42 r493#6
+ E: That's our last stop,\nthen I think we're done.
+ R: это наша последняя остановка,\nдумаю, на этом все.
+43 r494#4
+ E: We'll need to take an elevator\ndown there. Follow me.
+ R: нам нужно спуститься туда на лифте. \n за мной.
+44 r494#6
+ E: We'll need to take an elevator down to the\nservice entrance garage. Follow me.
+ R: нам нужно спуститься на лифте в \n гараж служебного входа. за мной.
+45 r495
+ E: (I need to follow Terasawa-san.)
+ R: (мне нужно следовать за тэрасавой-сан.)
+46 r496#4 [кальк]
+ E: Looks like a regular old garage to me.
+ R: выглядит как обычный старый гараж.
+47 r496#6
+ E: Seems like a regular old garage to me.
+ R: похоже на обычный старый гараж.
+48 r497#4
+ E: Hm. You'd make it out with no problem if you\nput a body into your truck down here. It's quiet.
+ R: хм. без проблем можно было бы \n вывезти тело в грузовике отсюда. тихо.
+49 r497#6
+ E: Look. You'd make it out no problem\nif you put a body in a truck down here.
+ R: смотри. без проблем можно было бы \n вывезти тело в грузовике отсюда.
+50 r498#4
+ E: It is.
+ R: и правда.
+51 r498#6
+ E: I suppose.
+ R: возможно.
+52 r499
+ E: Hey, Yagami.\nCheck this out.
+ R: эй, ягами.\nглянь сюда.
+53 r500
+ E: These are the carts they use\nto collect sheets and linens.
+ R: это тележки, которые используют\nдля сбора простыней и белья.
+54 r501#4
+ E: Day of the crime, Okubo was all over\nthe hospital with one of these things.
+ R: в день преступления окубо снова и снова\nтаскал одну из этих штук по больнице.
+55 r501#6
+ E: Okubo took one of these\nall over the hospital.
+ R: окубо снова и снова\nтаскал одну из этих штук по больнице.
+56 r502#4
+ E: It would've been simple for him to sneak\na body in there and cart it right out.
+ R: ему было бы легко спрятать\nтело туда и вывезти его.
+57 r502#6
+ E: With one of these on hand, he could easily\nsneak a body in there and cart it right out.
+ R: с одной из этих тележек он мог легко\nспрятать тело и вывезти его.
+58 r503#4
+ E: Maybe so.
+ R: возможно.
+59 r503#6
+ E: Guess so.
+ R: наверное.
+60 r504#4
+ E: Where was Okubo parked\non the day of the incident?
+ R: где окубо парковался\nв день инцидента?
+61 r504#6
+ E: On the day of the incident, where was\nOkubo specifically parked?
+ R: в день инцидента, где именно\nпарковался окубо?
+62 r505#4
+ E: Oh, um...
+ R: ох, эм...
+63 r505#6
+ E: Uh...
+ R: э...
+64 r506#6
+ E: Right about here.
+ R: прямо здесь.
+65 r507#4
+ E: The truck was parked here with the back\nfacing the elevator. Here's a recreation of it.
+ R: грузовик был припаркован здесь задней частью\nк лифту. вот реконструкция.
+66 r507#6
+ E: The truck was parked with the back facing the elevator.\nHere's a recreation of it.
+ R: грузовик был припаркован задней частью к лифту.\nвот реконструкция.
+67 r508
+ E: I see.
+ R: понятно.
+68 r509#4
+ E: DNA evidence from the victim was found\nin the flatbed of the truck.
+ R: на грузовой платформе были найдены\nследы днк жертвы.
+69 r509#6
+ E: The truck was two tons. DNA evidence\nfrom the victim was found in the flatbed.
+ R: грузовик был двухтонным. на грузовой платформе\nбыли найдены следы днк жертвы.
+70 r510
+ E: That's proof enough that the body was there.
+ R: этого достаточно, чтобы доказать, что тело \n было там.
+71 r511#4
+ E: And when they confronted Okubo,\nhe flat out admitted it.
+ R: и когда они допросили окубо,\nон во всем признался.
+72 r511#6
+ E: And when they confronted him,\nOkubo flat out admitted it.
+ R: и когда они его допросили,\nокубо во всем признался.
+73 r512#4
+ E: So the body was hidden in a laundry basket,\nand taken out through here...
+ R: значит, тело было спрятано в корзине для белья\nи вывезено отсюда...
+74 r512#6
+ E: So as far as we know, he took the body\nout through here in a laundry cart...
+ R: насколько нам известно, он вывез тело отсюда\nв тележке для белья...
+75 r513
+ E: There was evidence that the body\nwas in Okubo's truck...
+ R: были доказательства того, что тело\nнаходилось в грузовике окубо...
+76 r514#4
+ E: When was Waku-san last seen?
+ R: когда ваку-сан видели в последний раз?
+77 r514#6
+ E: Um, when was Waku-san last seen?
+ R: эм, когда ваку-сан видели в последний \n раз?
+78 r515
+ E: Just before 8 AM on the day of the crime.
+ R: незадолго до 8 утра в день \n преступления.
+79 r516
+ E: Yeah. 7:50, to be precise.\nAn ADDC scientist will be testifying to that.
+ R: ага. в 7:50, если быть точным.\nученый из addc будет свидетельствовать об этом.
+80 r517
+ E: He claims he saw him\nnice and cozy in his bed.
+ R: он утверждает, что видел его\nмирно спящим в своей кровати.
+81 r518#4
+ E: I see. Can we talk to this witness?
+ R: понятно. можем мы поговорить с этим \n свидетелем?
+82 r518#6
+ E: I see. And can we talk to this witness?
+ R: понятно. а можем мы поговорить с \n этим свидетелем?
+83 r519#4
+ E: I tried to get an appointment, but they shut me down.\nSaid they don't want us interfering with their research anymore.
+ R: я пытался договориться о встрече, но они мне отказали.\nсказали, что не хотят, чтобы мы вмешивались в их исследования.
+84 r519#6
+ E: Nope. I couldn't get an appointment.\nSaid they couldn't have their research interrupted.
+ R: нет.  мне не удалось договориться о встрече.\nсказали, что их исследования нельзя прерывать.
+85 r520#4
+ E: They're not willing to make\nan exception this once?
+ R: они не готовы сделать\nисключение на этот раз?
+86 r520#6
+ E: What, they can't make\nan exception this once?
+ R: что, они не могут сделать\nисключение на этот раз?
+87 r521#4
+ E: This isn't an issue you wanna push, Yagami. Worst-case\nscenario, you get charged with witness intimidation.
+ R: не стоит на этом настаивать, ягами. в худшем случае\nтебя обвинят в запугивании свидетелей.
+88 r521#6
+ E: Fact is, we can't be that emphatic about it.\nWe could get charged with witness intimidation, so drop it.
+ R: правда в том, что мы не можем так на этом настаивать.\nнас могут обвинить в запугивании свидетелей, так что брось это.
+89 r522#4 [кальк]
+ E: All right, all right. Anyway.\nThe victim was last seen at 7:50.
+ R: ладно, ладно. в любом случае.\nжертву видели в последний раз в 7:50.
+90 r522#6 [кальк]
+ E: I get it. Well...\nAnyway. The victim was last seen at 7:50.
+ R: понял. ну...\nв любом случае. жертву видели в последний раз в 7:50.
+91 r523#4
+ E: That's right. Breakfast is at 8 o'clock, so the patients\nwho can walk on their own gather in the break room.
+ R: верно. завтрак в 8 часов, поэтому пациенты,\nкоторые могут ходить самостоятельно, собираются в комнате отдыха.
+92 r523#6
+ E: Breakfast is at 8 o'clock, so the patients who can walk\non their own gather in the day room.
+ R: завтрак в 8 часов, поэтому пациенты, которые могут ходить\nсамостоятельно, собираются в общей комнате.
+93 r524#4
+ E: But on the day of his disappearance, 8:30\ncame and went with no sign of Waku-san.
+ R: но в день его исчезновения 8:30\nпришло и ушло, а ваку-сан так и не появился.
+94 r524#6
+ E: But on the day of his disappearance,\n8:30 came and went with no sign of Waku-san.
+ R: но в день его исчезновения\n8:30 пришло и ушло, а ваку-сан так и не появился.
+95 r525#4
+ E: You thought you'd find him quickly.\nDidn't exactly turn out that way.
+ R: ты думал, что быстро его найдешь.\nне совсем так получилось.
+96 r525#6
+ E: You thought you'd find him quickly...\nBut it didn't exactly turn out that way.
+ R: ты думал, что быстро его найдешь...\nно не совсем так получилось.
+97 r526#4
+ E: Right.
+ R: верно.
+98 r526#6
+ E: Uh-huh.
+ R: ага.
+99 r528#4
+ E: Got that, Yagami?\nHere, let's go over some more details.
+ R: понял, ягами?\nдавай пройдемся по некоторым деталям.
+100 r528#6
+ E: Got that?\nHere, let's go over some more details.
+ R: понял?\nдавай пройдемся по некоторым деталям.
+101 r529
+ E: <color=ｍonologue>(Sure, let's hear what the great\nShintani-sensei has to say.)</color>
+ R: <color=ｍonologue>(конечно, давайте послушаем, что скажет великий\nсинтани-сенсей.)</color>
+102 r530#4
+ E: With me?\nThis thing's airtight, Yagami.
+ R: со мной?\nвсе сходится, ягами.

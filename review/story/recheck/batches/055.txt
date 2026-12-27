@@ -1,0 +1,148 @@
+## speech_list_judge_main_c05
+1 r281#4 [калька; калька]
+ -1 Hm... | хм...
+ E: Why don't you just tell me what the call was about,\nand I'll connect you to the proper department.
+ O: почему бы вам просто не сказать мне, о чем был звонок,\nи я соединю вас с нужным отделом.
+ N: скажите, о чём был звонок,\nи я соединю вас с нужным отделом.
+ W: «why don't you just tell me» → не «почему бы вам просто не сказать мне»
+ +1 Oh, in that case... | о, в таком случае...
+2 r281#6 [калька; калька]
+ -1 Hmm... | хмм...
+ E: Why don't you just tell me what the call was about?\nI'll connect you to the proper department.
+ O: почему бы вам просто не сказать мне, о чем был звонок?\nя соединю вас с нужным отделом.
+ N: скажите, о чём был звонок?\nя соединю вас с нужным отделом.
+ W: то же, вариант #6
+ +1 That should be fine. Uh... | в таком случае...
+3 r283#4 [калька; калька]
+ -1 Oh, in that case... | о, в таком случае...
+ E: It was about the Shinpei Okubo incident.
+ O: это было об инциденте с шинпеем \n окубо.
+ N: речь шла о деле шинпея\nокубо.
+ W: «the Shinpei Okubo incident» → не «об инциденте с»
+ +1 A patient of yours was murdered\non-site three years ago. | три года назад прямо в центре\nубили вашего пациента.
+4 r283#6 [калька; калька]
+ -1 That should be fine. Uh... | в таком случае...
+ E: It was about the Shinpei Okubo incident.
+ O: это было об инциденте с шинпеем \n окубо.
+ N: речь шла о деле шинпея\nокубо.
+ W: «the Shinpei Okubo incident» → не «об инциденте с»
+ +1 A patient of yours was murdered\non-site three years ago. | три года назад прямо в центре\nубили вашего пациента.
+5 r284#4 [смысл; смысл]
+ -1 It was about the Shinpei Okubo incident. | речь шла о деле шинпея\nокубо.
+ E: A patient of yours was murdered\non-site three years ago.
+ O: ваш пациент был убит\nна месте три года назад.
+ N: три года назад прямо в центре\nубили вашего пациента.
+ W: «on-site» — в самом центре, а не «на месте»
+ +1 You're... not with the media, are you? | вы... ведь не журналист?
+6 r284#6 [смысл; смысл]
+ -1 It was about the Shinpei Okubo incident. | речь шла о деле шинпея\nокубо.
+ E: A patient of yours was murdered\non-site three years ago.
+ O: ваш пациент был убит\nна месте три года назад.
+ N: три года назад прямо в центре\nубили вашего пациента.
+ W: «on-site» — в самом центре, а не «на месте»
+ +1 Um... You're not with the media, are you? | хм... вы ведь не журналист?
+7 r285#4 [калька; калька]
+ -1 A patient of yours was murdered\non-site three years ago. | три года назад прямо в центре\nубили вашего пациента.
+ E: You're... not with the media, are you?
+ O: вы... не из сми, не так \n ли?
+ N: вы... ведь не журналист?
+ W: «you're not with the media, are you?» → не «вы не из сми, не так ли?»
+ +1 Nope, I'm most certainly a lawyer. | нет, я, безусловно, адвокат.
+8 r285#6 [калька; калька]
+ -1 A patient of yours was murdered\non-site three years ago. | три года назад прямо в центре\nубили вашего пациента.
+ E: Um... You're not with the media, are you?
+ O: хм... вы не из сми, не \n так ли?
+ N: хм... вы ведь не журналист?
+ W: то же, вариант #6
+ +1 No, no. I'm a lawyer, like I said. | нет, нет. я адвокат, как я\nи сказал.
+9 r287#4 [калька; калька]
+ -1 Nope, I'm most certainly a lawyer. | нет, я, безусловно, адвокат.
+ E: Why don't I connect you with our publicity department?\nThey'll know more about what you're looking for.
+ O: почему бы мне не соединить вас с нашим отделом по связям с общественностью?\nони будут знать больше о том, что вы ищете.
+ N: давайте я соединю вас с нашим отделом по связям с общественностью?\nтам знают больше о том, что вы ищете.
+ W: «why don't I connect you» → не «почему бы мне не соединить вас»
+ +1 It was about AD-9. The drug that can\nsupposedly cure dementia. | речь шла об ad-9. препарате, который якобы\nизлечивает деменцию.
+10 r287#6 [калька; калька]
+ -1 No, no. I'm a lawyer, like I said. | нет, нет. я адвокат, как я\nи сказал.
+ E: Of course. Our PR department might have more\ninformation. May I connect you?
+ O: конечно. наш отдел по связям с общественностью может иметь больше\nинформации. могу я вас соединить?
+ N: конечно. у нашего отдела по связям с общественностью может быть больше\nинформации. соединить вас?
+ W: «might have more information» → не «может иметь больше»
+ +1 It was about a specialized drug?\nA new medication for dementia, I believe. | речь шла о специализированном препарате?\nновом лекарстве от деменции, я полагаю.
+11 r289#4 [калька; калька]
+ -1 It was about AD-9. The drug that can\nsupposedly cure dementia. | речь шла об ad-9. препарате, который якобы\nизлечивает деменцию.
+ E: Sorry, but I'm not authorized to talk about that.\nWhy don't I connect you with our publicity department?
+ O: извините, но я не уполномочен говорить об этом.\nпочему бы мне не соединить вас с нашим отделом по связям с общественностью?
+ N: извините, но я не уполномочен говорить об этом.\nдавайте я соединю вас с нашим отделом по связям с общественностью?
+ W: то же, что #41
+ +1 Sure. | конечно.
+12 r289#6 [калька; калька]
+ -1 It was about a specialized drug?\nA new medication for dementia, I believe. | речь шла о специализированном препарате?\nновом лекарстве от деменции, я полагаю.
+ E: That's... Sorry, but I'm not authorized to discuss that.\nCan I connect you to our PR department?
+ O: это... извините, но я не уполномочен обсуждать это.\nмогу я вас соединить с нашим отделом по связям с общественностью?
+ N: это... извините, но я не уполномочен обсуждать это.\nсоединить вас с нашим отделом по связям с общественностью?
+ W: «can I connect you» → не «могу я вас соединить»
+ +1 Sure. | конечно.
+13 r292#4 [калька; калька]
+ -1 Please hold, sir. | пожалуйста, подождите, сэр.
+ E: Doesn't sound like you're\nmaking much progress.
+ O: не похоже, что ты\nдобиваешься большого прогресса.
+ N: что-то не очень\nу тебя выходит.
+ W: «doesn't sound like you're making much progress» → не «не похоже, что ты добиваешься большого прогресса»
+ +1 Thank you for waiting. | спасибо за ожидание.
+14 r292#6 [калька; калька]
+ -1 Please hold, sir. | пожалуйста, подождите, сэр.
+ E: I dunno. Doesn't sound like you're\nmaking much progress.
+ O: не знаю. не похоже, что ты\nдобиваешься большого прогресса.
+ N: не знаю. что-то не очень\nу тебя выходит.
+ W: то же, вариант #6
+ +1 Thank you for waiting. | спасибо за ожидание.
+15 r296#4 [калька; калька]
+ -1 It seems our publicity department never received\na call from a Shintani-sama. | похоже, наш отдел по связям с общественностью никогда не получал\nзвонка от шинтани-сама.
+ E: ...I see.\nThank you anyway.
+ O: ...понятно.\nспасибо в любом случае.
+ N: ...понятно.\nвсё равно спасибо.
+ W: «thank you anyway» → не «спасибо в любом случае»
+ +1 It was about the murders in Kamurocho. | речь шла об убийствах в камурочо.
+16 r296#6 [калька; калька]
+ -1 It seems our PR department never\nreceived a call from a Shintani-sama. | похоже, наш отдел по связям с общественностью никогда не\nполучал звонка от шинтани-сама.
+ E: I see...\nThanks anyway.
+ O: понятно...\nспасибо в любом случае.
+ N: понятно...\nвсё равно спасибо.
+ W: то же, вариант #6
+ +1 It was about the murders in Kamurocho,\nI believe. | речь шла об убийствах в камурочо,\nя полагаю.
+17 r303#4 [калька; калька]
+ -1 Huh? | а?
+ E: Anyway, uh... I think a lawyer named Shintani\ncalled your office yesterday.
+ O: в любом случае, э-э... я думаю, адвокат по имени шинтани\nзвонил в ваш офис вчера.
+ N: так вот, э-э... кажется, вчера в ваш офис\nзвонил адвокат по имени шинтани.
+ W: «anyway» → не «в любом случае»; «я думаю» — калька
+ +1 I was wondering if you could connect me\nwith whoever he spoke to. | не могли бы вы соединить меня\nс тем, с кем он говорил?
+18 r303#6 [калька; калька]
+ -1 ...Huh? | ...а?
+ E: Anyway, uh... I think a lawyer\nnamed Shintani called your office yesterday.
+ O: в любом случае, э-э... я думаю, адвокат\nпо имени шинтани звонил в ваш офис вчера.
+ N: так вот, э-э... кажется, вчера в ваш офис\nзвонил адвокат по имени шинтани.
+ W: то же, вариант #6
+ +1 I was wondering if you could connect me\nwith whoever he spoke to. | не могли бы вы соединить меня\nс тем, с кем он говорил?
+19 r304#4 [калька; калька]
+ -1 Anyway, uh... I think a lawyer named Shintani\ncalled your office yesterday. | так вот, э-э... кажется, вчера в ваш офис\nзвонил адвокат по имени шинтани.
+ E: I was wondering if you could connect me\nwith whoever he spoke to.
+ O: мне интересно, не могли бы вы соединить меня\nс тем, с кем он говорил.
+ N: не могли бы вы соединить меня\nс тем, с кем он говорил?
+ W: «I was wondering if» → не «мне интересно, не могли бы»
+ +1 I'm sorry, but I can't do that.\nIt's in violation of our personal information policy. | извините, но я не могу этого сделать.\nэто нарушает нашу политику конфиденциальности.
+20 r304#6 [калька; калька]
+ -1 Anyway, uh... I think a lawyer\nnamed Shintani called your office yesterday. | так вот, э-э... кажется, вчера в ваш офис\nзвонил адвокат по имени шинтани.
+ E: I was wondering if you could connect me\nwith whoever he spoke to.
+ O: мне интересно, не могли бы вы соединить меня\nс тем, с кем он говорил.
+ N: не могли бы вы соединить меня\nс тем, с кем он говорил?
+ W: «I was wondering if» → не «мне интересно, не могли бы»
+ +1 I'm sorry, but I can't do that.\nIt's in violation of our personal information policy. | извините, но я не могу этого сделать.\nэто нарушает нашу политику конфиденциальности.
+21 r306#4 [калька; калька]
+ -1 I'm sorry, but I can't do that.\nIt's in violation of our personal information policy. | извините, но я не могу этого сделать.\nэто нарушает нашу политику конфиденциальности.
+ E: Well the truth is...\nShintani-san passed away yesterday.
+ O: ну, правда в том, что...\nшинтани-сан скончался вчера.
+ N: дело в том, что...\nшинтани-сан вчера скончался.
+ W: «the truth is» → не «правда в том, что»
+ +1 This is the last number he dialed,\nso I'm calling to ask about him. | это последний номер, который он набрал,\nпоэтому я звоню, чтобы спросить о нем.

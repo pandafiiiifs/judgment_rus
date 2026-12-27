@@ -1,0 +1,304 @@
+## speech_list_judge_main_c13
+1 r365#6
+ E: Not normal? That's a bit of\nan understatement. 
+ R: ненормально? это ещё\nмягко сказано.
+2 r366#4
+ E: They want to protect AD-9 so bad, they ignored\nevidence of a murder under their noses.
+ R: они так хотят защитить ад-9, что проигнорировали\nулики убийства прямо у себя под носом.
+3 r366#6
+ E: They're so focused on protecting AD-9,\nthey ignored clear evidence of murder.
+ R: они так сосредоточены на защите ад-9,\nчто проигнорировали явные улики убийства.
+4 r367#4
+ E: You're working with them too, aren't you?
+ R: ты ведь тоже с ними работаешь, \n не так ли?
+5 r367#6
+ E: You in on it too?
+ R: ты тоже в деле?
+6 r368
+ E: What are you implying?
+ R: на что ты намекаешь?
+7 r369#4
+ E: Chief Prosecutor Morita is part of a conspiracy\nto push AD-9 through, no matter the cost.
+ R: главный прокурор морита является частью заговора\nпо продвижению ад-9 любой ценой.
+8 r369#6
+ E: Chief Prosecutor Morita is entangled in\na conspiracy around AD-9.
+ R: главный прокурор морита втянут в\nзаговор вокруг ад-9.
+9 r370
+ E: Do you have proof of that?
+ R: у тебя есть доказательства?
+10 r371#4
+ E: This. I got it from Mafuyu.
+ R: вот. я получил это от мафую.
+11 r371#6
+ E: I've got this.\nMafuyu gave it to me.
+ R: у меня есть это.\nмне дала это мафую.
+12 r372#4
+ E: It's a case file detailing a domestic murder\nwithin Morita's family. Sound familiar?
+ R: это дело об убийстве на бытовой почве\nв семье мориты. знакомо звучит?
+13 r372#6
+ E: Ten years ago, there was a domestic murder in Morita's family.\nSound familiar?
+ R: десять лет назад в семье мориты произошло убийство на бытовой почве.\nзвучит знакомо?
+14 r373#4
+ E: This is the first I'm hearing of it.
+ R: я впервые об этом слышу.
+15 r373#6
+ E: No... I had no idea.
+ R: нет... я понятия не имел.
+16 r374#4
+ E: I'll give it to you...\nif you have the strength to fight.
+ R: я отдам это тебе...\nесли у тебя хватит сил бороться.
+17 r374#6
+ E: Take it... if you think you'll\nhave the strength to fight.
+ R: возьми это... если думаешь, что у тебя\nхватит сил бороться.
+18 r375
+ E: Excuse me?
+ R: простите?
+19 r376
+ E: What happens if you find out\nI'm telling the truth?
+ R: что будет, если ты узнаешь,\nчто я говорю правду?
+20 r377#4
+ E: How far will you go, Izumida?
+ R: как далеко ты зайдёшь, изумида?
+21 r377#6
+ E: How far will you go?
+ R: как далеко ты зайдёшь?
+22 r378#4
+ E: Would you be willing to bring\nyour own boss to justice?
+ R: готов ли ты привлечь\nк ответственности своего собственного босса?
+23 r378#6
+ E: Can you confront your own boss?\nBring him to justice?
+ R: сможешь ли ты выступить против своего босса?\nпривлечь его к ответственности?
+24 r379#4
+ E: Of course. Ask a hundred prosecutors,\nand they'd answer the same way.
+ R: конечно. спроси сотню прокуроров,\nи они ответят так же.
+25 r379#6
+ E: Of course. Ask a hundred prosecutors,\nthey'd tell you the same.
+ R: конечно. спроси сотню прокуроров,\nи они ответят то же самое.
+26 r380#4
+ E: Huh. Maybe you're not\nas bad as I thought.
+ R: хм. может, ты и не\nтак плох, как я думал.
+27 r380#6
+ E: ...Maybe you're not so bad.
+ R: ...может, ты и не так плох.
+28 r381
+ E: This incident is what gave Morita motivation\nto support AD-9. That's how I see it, at least.
+ R: этот инцидент и дал морите мотивацию\nподдерживать ад-9. по крайней мере, я так это вижу.
+29 r382
+ E: <color=ｍonologue>(Heh, glad Izumida's loyalty lies with the law.)</color>
+ R: <color=ｍonologue>(хех, рад, что преданность изумиды на \n стороне закона.)</color>
+30 r383#4
+ E: This is tragic...
+ R: это трагично...
+31 r383#6
+ E: This is horrible...
+ R: это ужасно...
+32 r384#4
+ E: Yeah. His sick mom,\nstrangled to death by his own brother...
+ R: да. его больная мать,\nзадушенная его собственным братом...
+33 r384#6
+ E: Homicide in his own family.\nA caretaker murder.
+ R: убийство в его собственной семье.\nубийство при опеке.
+34 r386#4
+ E: Morita's doing what he thinks is right in all this.\nThat's why he suppressed evidence earlier.
+ R: морита делает то, что считает правильным во всём этом.\nвот почему он скрыл улики ранее.
+35 r386#6
+ E: Morita's doing what he thinks is right in all this.\nLike earlier... He'll even suppress evidence for it.
+ R: морита делает то, что считает правильным во всём этом.\nкак и раньше... он даже скроет улики ради этого.
+36 r387#4 [кальк]
+ E: Back at Shono's lab, I mean.
+ R: я имею в виду, тогда в \n лаборатории сёно.
+37 r387#6
+ E: What you saw at Shono's lab.
+ R: то, что ты видел в лаборатории \n сёно.
+38 r389#4
+ E: The Mole killed countless people there.\nIt's only natural there'd be traces left behind.
+ R: крот убил там бесчисленное количество людей.\nестественно, что там остались следы.
+39 r389#6
+ E: It's all there. That place has all the evidence\nof the Mole's murders.
+ R: там всё есть. в том месте есть все улики\nубийств крота.
+40 r390#4
+ E: Our case would be practically\nbulletproof if we found them.
+ R: наше дело было бы практически\nжелезобетонным, если бы мы их нашли.
+41 r390#6
+ E: If we had that, our case\nwould be bulletproof.
+ R: если бы у нас было это, наше дело\nбыло бы железобетонным.
+42 r391#4 [кальк]
+ E: It's just...\nI can't believe he would do this...
+ R: просто...\nя не могу поверить, что он бы сделал такое...
+43 r391#6
+ E: I just... He would go that far?\nThat's...
+ R: просто... неужели он зашёл так далеко?\nэто...
+44 r394#4
+ E: The way he acted at the lab, we have to believe\nhe's wrapped up in this. Wouldn't you agree?
+ R: судя по тому, как он вёл себя в лаборатории, мы должны поверить,\nчто он в это втянут. ты не согласен?
+45 r394#6
+ E: You saw him at the lab. He's at the center of this.\nDon't you think?
+ R: ты видел его в лаборатории. он в центре всего этого.\nразве ты не согласен?
+46 r396#4
+ E: Izumida!
+ R: изумида!
+47 r396#6
+ E: Well?
+ R: ну?
+48 r397#4
+ E: I... I guess I can't deny that.
+ R: я... думаю, я не могу этого \n отрицать.
+49 r397#6
+ E: I suppose... I can't deny that.
+ R: полагаю... я не могу этого отрицать.
+50 r398
+ E: Right?
+ R: верно?
+51 r399#4
+ E: But if he really is trying\nto protect AD-9...
+ R: но если он действительно пытается\nзащитить ад-9...
+52 r399#6
+ E: But... if he really <font_kind=yakuza_italic>is</font_kind>\ntrying to protect AD-9...
+ R: но... если он действительно\nпытается защитить ад-9...
+53 r400
+ E: How do we stop him?\nWhat can we even do?
+ R: как нам его остановить?\nчто мы вообще можем сделать?
+54 r401#4
+ E: Well, I was planning to use Ayabe's trial to bring\nall the dark truths about AD-9 out into the light.
+ R: ну, я планировал использовать суд над аябэ, чтобы вывести\nвсю тёмную правду об ад-9 на свет.
+55 r401#6
+ E: I had a plan. I was planning to use Ayabe's trial\nto bring all the dark truths of AD-9 into the light.
+ R: у меня был план. я планировал использовать суд над аябэ,\nчтобы вывести всю тёмную правду об ад-9 на свет.
+56 r402#4
+ E: That's why I chased Hamura down.\nWhy I needed to find Shono's lab.
+ R: вот почему я преследовал хамуру.\nвот почему мне нужно было найти лабораторию сёно.
+57 r402#6
+ E: That's why I did all of this. Chasing Hamura down,\nsearching for Shono's lab...
+ R: вот почему я всё это делал. преследовал хамуру,\nискал лабораторию сёно...
+58 r403#4
+ E: But Ichinose and Morita crushed those leads\nbefore they really even took off.
+ R: но ичиносэ и морита раздавили эти зацепки,\nещё до того, как они действительно начали работать.
+59 r403#6
+ E: But Ichinose and Morita just\ncrushed those leads.
+ R: но ичиносэ и морита просто\nраздавили эти зацепки.
+60 r404#4
+ E: And you don't have\nthe ammo to stop them.
+ R: и у тебя нет\nсил, чтобы их остановить.
+61 r404#6
+ E: And on your own, you don't have\nthe ammo to stop them.
+ R: и у тебя самого нет\nсил, чтобы их остановить.
+62 r405
+ E4: It hurts to hear the truth\nlaid out like that.
+ E6: Hurts to hear the truth\nlaid out like that.
+ R: больно слышать правду,\nизложенную таким образом.
+63 r406#4
+ E: But... it is a relief knowing you're not\non their side. Believe it or not.
+ R: но... я рад, что ты не \n на их стороне. хочешь верь, хочешь нет.
+64 r406#6
+ E: But... now I know you're not part of AD-9's web.\nKind of a relief, really.
+ R: но... теперь я знаю, что ты не в паутине ад-9.\nправда, полегчало.
+65 r407#4
+ E: Heh, not sure this is\nthe time to be relieved.
+ R: хех, не уверен, что сейчас\nсамое время радоваться.
+66 r407#6
+ E: I'd say it's too\nearly to breathe easy.
+ R: я бы сказал, что ещё слишком\nрано расслабляться.
+67 r408
+ E: Yeah, I know.
+ R: да, я знаю.
+68 r409
+ E: <color=ｍonologue>(There has to still be something\nwe can do before Ayabe's trial.)</color>
+ R: <color=ｍonologue>(должно же быть что-то ещё,\nчто мы можем сделать до суда над аябэ.)</color>
+69 r410
+ E: Hey.
+ R: слушай.
+70 r411
+ E: Hm?
+ R: хм?
+71 r412#4
+ E: I was wondering... you think we could get Ichinose\nto testify? Get him called to the stand?
+ R: я вот думаю... как ты считаешь, мы могли бы заставить ичиносэ\nдать показания? вызвать его на трибуну?
+72 r412#6
+ E: I was wondering... you think we could get\nIchinose to testify? Call him to the stand.
+ R: я вот думаю... как ты считаешь, мы могли бы заставить\nичиносэ дать показания? вызвать его на трибуну?
+73 r413
+ E: Under what pretense?
+ R: под каким предлогом?
+74 r414#4
+ E: I dunno. Maybe to explain AD-9?\nIt could be anything, really.
+ R: не знаю. может, чтобы объяснить ад-9?\nда что угодно, на самом деле.
+75 r414#6
+ E: I dunno... maybe to explain AD-9,\nor something innocuous like that.
+ R: не знаю... может, чтобы объяснить ад-9,\nили что-то безобидное вроде этого.
+76 r415#4
+ E: He can't say no if the prosecution\nrequests him, right?
+ R: он не сможет отказаться, если прокуратура\nего вызовет, верно?
+77 r415#6
+ E: If the prosecution requests him specifically,\nit's not like he can say no.
+ R: если прокуратура сделает запрос именно на \n него, он не сможет отказаться.
+78 r416
+ E4: Then? What do we do once\nwe have him there?
+ E6: And? Once we have him there?
+ R: и что тогда? что нам делать, \n когда он будет у нас?
+79 r417
+ E: We corner him, eloquently. Shower him with questions\nuntil he gives up. Me and you both.
+ R: мы загоним его в угол изящной \n формулировкой. будем засыпать его вопросами, пока он не сдастся. ты и я вместе.
+80 r418#4
+ E: Wait, that's your big plan?
+ R: подожди, и это твой грандиозный план?
+81 r418#6
+ E: Really? <font_kind=yakuza_italic>That</font_kind> is your big plan?
+ R: серьёзно? и это твой грандиозный план?
+82 r419#4
+ E: Hey, desperate times\ncall for desperate measures!
+ R: эй, в отчаянные времена нужны отчаянные \n меры!
+83 r419#6
+ E: Desperate measures for desperate times.
+ R: отчаянные меры для отчаянных времён.
+84 r420#4
+ E: We don't have a chance of winning\nif we're not willing to take some risks.
+ R: у нас нет шансов на победу, \n если мы не готовы пойти на риск.
+85 r420#6
+ E: If we don't take some risks... we don't\nstand a chance at winning this thing.
+ R: если мы не пойдём на риск... \n у нас не будет ни единого шанса на победу.
+86 r421#4
+ E: Okay, I'm in. I'll let you know\nonce I've made the arrangements.
+ R: ладно, я в деле. я дам \n тебе знать, как только всё организую.
+87 r421#6
+ E: ...Okay. I'll figure something out.\nOnce it's set, I'll call you.
+ R: ...ладно. я что-нибудь придумаю. когда всё \n будет готово, я позвоню.
+88 r422
+ E: What a day...
+ R: что за день...
+89 r423#4
+ E: So basically, it's up to Izumida\nwhether or not Ichinose shows at the trial.
+ R: то есть, по сути, от изумиды \n зависит, появится ли ичиносэ на суде.
+90 r423#6
+ E: So now, we might get Ichinose at Ayabe's trial.\nBut that's up to Izumida.
+ R: итак, возможно, ичиносэ будет на суде \n аябэ. но это зависит от изумиды.
+91 r424
+ E4: The question now is, how do we\npress Ichinose once he's there...?
+ E6: Question is, how do we press Ichinose\nonce he's there...?
+ R: вопрос в том, как нам надавить \n на ичиносэ, когда он там будет?..
+92 r425#4
+ E: Before we get too far...
+ R: прежде чем мы продолжим...
+93 r425#6
+ E: I have an announcement first.
+ R: сначала я хочу кое-что объявить.
+94 r426#4
+ E: Genda-sensei and Ayabe are both on board\nwith Yagami-san representing the defense.
+ R: генда-сенсей и аябэ согласны с тем, \n чтобы ягами-сан представлял защиту.
+95 r426#6
+ E: Both Genda-sensei and Detective Ayabe have accepted\nYagami-san as the attorney.
+ R: и генда-сенсей, и детектив аябэ согласны, \n чтобы адвокатом был ягами-сан.
+96 r427#4
+ E: The lousiest lawyer ever,\nback in the court.
+ R: самый паршивый адвокат на свете возвращается \n в зал суда.
+97 r427#6
+ E: Return of the lousiest lawyer ever.
+ R: возвращение самого паршивого адвоката на свете.
+98 r428#4
+ E: Looks like it. Now, let's talk about\nour next steps. First on the agenda, though...
+ R: похоже на то. а теперь давайте \n поговорим о наших дальнейших действиях. но сначала в повестке дня...
+99 r428#6
+ E: Looks like it. Now, we'd better get to our next steps,\nso first up is...
+ R: похоже на то. что ж, теперь \n нужно перейти к нашим следующим шагам, так что в первую очередь...
+100 r429
+ E: What do we call Sugiura now?
+ R: как нам теперь называть сугиуру?

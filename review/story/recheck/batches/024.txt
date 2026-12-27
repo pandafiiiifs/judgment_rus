@@ -1,0 +1,127 @@
+## speech_list_judge_main_c01
+1 r1709#6 [калька; калька]
+ -1 About two years. | около двух лет.
+ E: For that short a timeframe, you seem to have\nan awful lot of trouble with your customers.
+ O: за такой короткий промежуток времени у вас, похоже,\nвозникает ужасно много проблем с вашими клиентами.
+ N: для такого короткого срока у вас, похоже,\nслишком много проблем с клиентками.
+ W: «an awful lot of trouble with your customers» → не «ужасно много проблем с вашими клиентами»; клиентки хост-клуба — женщины
+ +1 Huh? What do you mean? | а? что вы имеете в виду?
+2 r1711#6 [грамматика; ты/вы, род, склонение]
+ -1 Huh? What do you mean? | а? что вы имеете в виду?
+ E: Several of them have approached you\nin hopes of marriage, have they not?
+ O: некоторые из них предлагали вам\nвыйти замуж, не так ли?
+ N: некоторые из них предлагали вам\nпожениться, не так ли?
+ W: сэйя — мужчина: «выйти замуж» неверно
+ +1 They come spending huge sums of cash,\nso you act like you're ready to seal the deal. | они приходят и тратят огромные деньги,\nа вы ведёте себя так, будто готовы на них жениться.
+3 r1712#4 [смысл; смысл]
+ -1 Several of them have approached you\nin hopes of marriage, have they not? | некоторые из них обращались к вам\nв надежде на брак, не так ли?
+ E: They come spending huge sums of cash,\nso you act like you're ready to seal the deal.
+ O: они приходят, тратя огромные суммы наличных, \n, поэтому вы ведете себя так, как будто готовы заключить сделку.
+ N: они приходят и тратят огромные деньги,\nа вы ведёте себя так, будто готовы на них жениться.
+ W: «seal the deal» — о браке, а не «заключить сделку»
+ +1 You say whatever it takes to make them happy in the moment,\nbut your story changes once things start to get real. | вы говорите что угодно, лишь бы порадовать их сейчас,\nно как только доходит до дела, ваша история меняется.
+4 r1712#6 [смысл; смысл]
+ -1 Several of them have approached you\nin hopes of marriage, have they not? | некоторые из них предлагали вам\nпожениться, не так ли?
+ E: They come spending huge sums of cash,\nso you act like you're ready to seal the deal.
+ O: они приходят, тратя огромные суммы наличных, \n, поэтому вы ведете себя так, как будто готовы заключить сделку.
+ N: они приходят и тратят огромные деньги,\nа вы ведёте себя так, будто готовы на них жениться.
+ W: «seal the deal» — о браке, а не «заключить сделку»
+ +1 You say whatever it takes to make them happy in the moment,\nbut once things get too real, your story changes. | вы говорите что угодно, лишь бы порадовать их сейчас,\nно как только всё становится слишком серьёзно, ваша история меняется.
+5 r1713#4 [калька; калька]
+ -1 They come spending huge sums of cash,\nso you act like you're ready to seal the deal. | они приходят и тратят огромные деньги,\nа вы ведёте себя так, будто готовы на них жениться.
+ E: You say whatever it takes to make them happy in the moment,\nbut your story changes once things start to get real.
+ O: вы говорите все, что угодно, лишь бы осчастливить их в данный момент, \n, но ваша история меняется, как только все становится серьезно.
+ N: вы говорите что угодно, лишь бы порадовать их сейчас,\nно как только доходит до дела, ваша история меняется.
+ W: «make them happy in the moment» → не «осчастливить их в данный момент»
+ +1 Five women have filed reports with the Consumer Affairs Bureau,\nand those are just the ones who have stepped forward. | пять женщин подали жалобы в бюро по делам потребителей,\nи это только те, кто решился заявить.
+6 r1713#6 [калька; калька]
+ -1 They come spending huge sums of cash,\nso you act like you're ready to seal the deal. | они приходят и тратят огромные деньги,\nа вы ведёте себя так, будто готовы на них жениться.
+ E: You say whatever it takes to make them happy in the moment,\nbut once things get too real, your story changes.
+ O: вы говорите все, что угодно, лишь бы осчастливить их в данный момент, \n, но как только все становится слишком серьезно, ваша история меняется.
+ N: вы говорите что угодно, лишь бы порадовать их сейчас,\nно как только всё становится слишком серьёзно, ваша история меняется.
+ W: то же, вариант #6
+ +1 Of the women you've deceived, all upstanding citizens,\nfive have filed reports with the Consumer Affairs Bureau. | пять обманутых вами женщин, добропорядочных гражданок,\nподали жалобы в бюро по делам потребителей.
+7 r1714#4 [калька; калька]
+ -1 You say whatever it takes to make them happy in the moment,\nbut your story changes once things start to get real. | вы говорите что угодно, лишь бы порадовать их сейчас,\nно как только доходит до дела, ваша история меняется.
+ E: Five women have filed reports with the Consumer Affairs Bureau,\nand those are just the ones who have stepped forward.
+ O: пять женщин подали заявления в бюро по делам потребителей, \n, и это только те, кто выступил.
+ N: пять женщин подали жалобы в бюро по делам потребителей,\nи это только те, кто решился заявить.
+ W: «stepped forward» → не «кто выступил»
+ +1 Can we really trust the words\nof such a manipulative man? | можем ли мы действительно доверять словам\nтакого манипулятора?
+8 r1714#6 [калька; калька]
+ -1 You say whatever it takes to make them happy in the moment,\nbut once things get too real, your story changes. | вы говорите что угодно, лишь бы порадовать их сейчас,\nно как только всё становится слишком серьёзно, ваша история меняется.
+ E: Of the women you've deceived, all upstanding citizens,\nfive have filed reports with the Consumer Affairs Bureau.
+ O: из женщин, которых вы обманули, все добропорядочные гражданки, \n, пять подали заявления в бюро по делам потребителей.
+ N: пять обманутых вами женщин, добропорядочных гражданок,\nподали жалобы в бюро по делам потребителей.
+ W: разорванная конструкция «из женщин..., все..., пять подали»
+ +1 This man's clients know him to be a liar and manipulator.\nCan we really trust his word? | клиенты этого человека знают его как лжеца и манипулятора.\nможем ли мы действительно доверять его словам?
+9 r1715#4 [смысл; смысл]
+ -1 Five women have filed reports with the Consumer Affairs Bureau,\nand those are just the ones who have stepped forward. | пять женщин подали жалобы в бюро по делам потребителей,\nи это только те, кто решился заявить.
+ E: Can we really trust the words\nof such a manipulative man?
+ O: можем ли мы действительно доверять словам\nтакого лживого человека?
+ N: можем ли мы действительно доверять словам\nтакого манипулятора?
+ W: «manipulative» — манипулятор, а не «лживый»
+ +1 With these character traits in mind, I sincerely doubt\nthe credibility of the witness's testimony. | учитывая эти черты характера, я искренне сомневаюсь\nв достоверности показаний свидетеля.
+10 r1730#6 [калька; калька]
+ -1 Huh? Well... | а? ну...
+ E: I find that very strange.
+ O: я нахожу это очень странным.
+ N: мне это кажется очень странным.
+ W: «I find that very strange» → не «я нахожу это»
+ +1 You stated earlier that you hadn't seen any footage\nfrom the camera near the sauna. | ранее вы заявили, что не видели никаких записей\nс камеры возле сауны.
+11 r1740#6 [калька; калька]
+ -1 But instead, you claimed you hadn't\nseen the footage at all. | но вместо этого вы заявили, что\nвообще не видели запись.
+ E: If I had to guess, when you first saw that footage...
+ O: если бы мне пришлось угадывать, когда \n вы впервые увидели эту запись...
+ N: рискну предположить: когда вы\nвпервые увидели эту запись...
+ W: «if I had to guess» → не «если бы мне пришлось угадывать»
+ +1 ...you realized you couldn't rule out the possibility\nthat Hamura-san here was the other man. | ...вы поняли, что не можете исключить, что вторым\nмужчиной был присутствующий здесь хамура-сан.
+12 r1741#6 [калька; калька]
+ -1 If I had to guess, when you first saw that footage... | рискну предположить: когда вы\nвпервые увидели эту запись...
+ E: ...you realized you couldn't rule out the possibility\nthat Hamura-san here was the other man.
+ O: ...вы поняли, что не можете исключить возможность\nтого, что хамура-сан здесь был тем другим мужчиной.
+ N: ...вы поняли, что не можете исключить, что вторым\nмужчиной был присутствующий здесь хамура-сан.
+ W: «Hamura-san here» → не «хамура-сан здесь»
+ +1 If I had to guess, when you first saw the footage,\nyou realized Hamura might've been the other man. | рискну предположить: когда вы впервые увидели эту запись,\nвы поняли, что вторым мужчиной мог быть хамура.
+13 r1742#4 [калька; калька]
+ -1 But instead, you claimed you hadn't\nseen the footage at all. | но вместо этого вы заявили, что\nвообще не видели запись.
+ E: If I had to guess, when you first saw the footage,\nyou realized Hamura might've been the other man.
+ O: если бы мне пришлось угадывать, когда вы впервые увидели эту запись,\nвы поняли, что хамура мог быть тем другим мужчиной.
+ N: рискну предположить: когда вы впервые увидели эту запись,\nвы поняли, что вторым мужчиной мог быть хамура.
+ W: то же, вариант #4
+ +1 At the very least, you couldn't rule out\nthe possibility. So, you lied, I would say. | по крайней мере, вы не могли исключить\nэту возможность. поэтому, смею сказать, вы солгали.
+14 r1742#6 [калька; калька]
+ -1 ...you realized you couldn't rule out the possibility\nthat Hamura-san here was the other man. | ...вы поняли, что не можете исключить, что вторым\nмужчиной был присутствующий здесь хамура-сан.
+ E: If I had to guess, when you first saw the footage,\nyou realized Hamura might've been the other man.
+ O: если бы мне пришлось угадывать, когда вы впервые увидели эту запись,\nвы поняли, что хамура мог быть тем другим мужчиной.
+ N: рискну предположить: когда вы впервые увидели эту запись,\nвы поняли, что вторым мужчиной мог быть хамура.
+ W: то же, вариант #4
+ +1 At the very least, you couldn't rule out the possibility.\nSo, you obscured the evidence. | по крайней мере, вы не могли исключить эту возможность.\nпоэтому вы скрыли улики.
+15 r1743#4 [калька; калька]
+ -1 If I had to guess, when you first saw the footage,\nyou realized Hamura might've been the other man. | рискну предположить: когда вы впервые увидели эту запись,\nвы поняли, что вторым мужчиной мог быть хамура.
+ E: At the very least, you couldn't rule out\nthe possibility. So, you lied, I would say.
+ O: по крайней мере, вы не могли исключить\nэту возможность. итак, вы солгали, я бы сказал.
+ N: по крайней мере, вы не могли исключить\nэту возможность. поэтому, смею сказать, вы солгали.
+ W: «so, you lied, I would say» → не «итак, вы солгали, я бы сказал»
+ +1 That's not true! | это неправда!
+16 r1743#6 [калька; калька]
+ -1 If I had to guess, when you first saw the footage,\nyou realized Hamura might've been the other man. | рискну предположить: когда вы впервые увидели эту запись,\nвы поняли, что вторым мужчиной мог быть хамура.
+ E: At the very least, you couldn't rule out the possibility.\nSo, you obscured the evidence.
+ O: по крайней мере, вы не могли исключить эту возможность.\nитак, вы скрыли улики.
+ N: по крайней мере, вы не могли исключить эту возможность.\nпоэтому вы скрыли улики.
+ W: «so» → не «итак»
+ +1 No! I didn't! | нет! я не делал этого!
+17 r1745#6 [калька; калька]
+ -1 No! I didn't! | нет! я не делал этого!
+ E: Are you above your own "credibility"?
+ O: вы сами-то можете похвастаться "доверием"?
+ N: а ваши-то слова заслуживают "доверия"?
+ W: «are you above your own credibility» — «можете похвастаться доверием» неестественно
+ +1 You've already lied outright\nin a court of law. | вы уже откровенно солгали\nв зале суда.
+18 r1746#4 [калька; калька]
+ -1 Can we be sure that what\nyou say is credible? | можем ли мы быть уверены, что то, что\nвы говорите, заслуживает доверия?
+ E: You've already lied outright\nin a court of law.
+ O: вы уже солгали прямо\nв зале суда.
+ N: вы уже откровенно солгали\nв зале суда.
+ W: «lied outright» → «солгали прямо» двусмысленно
+ +1 And unfortunately for you, there's only one\nperson who thinks the defendant is guilty. | и, к несчастью для вас, есть только один\nчеловек, который думает, что обвиняемый виновен.

@@ -1,0 +1,163 @@
+## speech_list_judge_main_c04
+1 r359#4 [калька; калька]
+ -1 Remember when you asked\nto team up, Yagami-san? | помнишь, ты предлагал\nобъединиться, ягами-сан?
+ E: I thought about it...\nand it seems like a pretty good deal.
+ O: я подумал об этом...\nи это кажется неплохой сделкой.
+ N: я подумал...\nи, похоже, сделка неплохая.
+ W: «it seems like a pretty good deal» → не «это кажется неплохой сделкой»
+ +1 Might be worth putting our heads together\nfor a while. Me and the Yagami Detective Agency. | пожалуй, нам стоит на время объединить усилия.\nмне и детективному агентству ягами.
+2 r359#6 [калька; калька]
+ -1 Yagami-san... Weren't you the one who\nsaid we should work together? | ягами-сан... разве не ты\nпредложил нам работать вместе?
+ E: Well, I've decided that\nsounds like a good deal.
+ O: ну, я решил, что это\nзвучит как неплохая сделка.
+ N: ну, я решил, что\nсделка неплохая.
+ W: «sounds like a good deal» → не «звучит как неплохая сделка»
+ +1 Might be worth putting our heads together.\nYagami Detective Agency is the real deal. | пожалуй, нам стоит объединить усилия.\nдетективное агентство ягами — это серьезно.
+3 r360#4 [калька; калька]
+ -1 I thought about it...\nand it seems like a pretty good deal. | я подумал...\nи, похоже, сделка неплохая.
+ E: Might be worth putting our heads together\nfor a while. Me and the Yagami Detective Agency.
+ O: возможно, стоит нам объединить усилия\nна некоторое время. мне и детективному агентству ягами.
+ N: пожалуй, нам стоит на время объединить усилия.\nмне и детективному агентству ягами.
+ W: порядок слов «возможно, стоит нам» — калька
+ +1 Especially you, Kaito-san. | особенно ты, кайто-сан.
+4 r360#6 [калька; калька]
+ -1 Well, I've decided that\nsounds like a good deal. | ну, я решил, что\nсделка неплохая.
+ E: Might be worth putting our heads together.\nYagami Detective Agency is the real deal.
+ O: возможно, стоит нам объединить усилия.\nдетективное агентство ягами — это серьезно.
+ N: пожалуй, нам стоит объединить усилия.\nдетективное агентство ягами — это серьезно.
+ W: то же, вариант #6
+ +1 Especially you, Kaito-san. | особенно ты, кайто-сан.
+5 r364#4 [калька; калька]
+ -1 Huh? | а?
+ E: No matter how many yakuza come to take you down,\nyou always have it handled. It's incredible.
+ O: неважно, сколько якудза приходит, чтобы тебя убрать,\nты всегда справляешься. это невероятно.
+ N: сколько бы якудза ни приходило, чтобы тебя убрать,\nты всегда справляешься. это невероятно.
+ W: «no matter how many» → не «неважно, сколько»
+ +1 What can I say.\nYou got a good eye, kid. | что тут скажешь.\nглаз у тебя намётан, парень.
+6 r364#6 [калька; калька]
+ -1 ...Huh? | ...а?
+ E: No matter how many yakuza come at you,\nyou always have it handled. It's incredible.
+ O: неважно, сколько якудза нападает на тебя,\nты всегда справляешься. это невероятно.
+ N: сколько бы якудза на тебя ни нападало,\nты всегда справляешься. это невероятно.
+ W: то же, вариант #6
+ +1 Hey, you've got a good eye\nfor a kid your age, huh? | эй, а глаз у тебя намётан\nне по годам, да?
+7 r365#4 [калька; калька]
+ -1 No matter how many yakuza come to take you down,\nyou always have it handled. It's incredible. | сколько бы якудза ни приходило, чтобы тебя убрать,\nты всегда справляешься. это невероятно.
+ E: What can I say.\nYou got a good eye, kid.
+ O: что я могу сказать.\nу тебя наметанный глаз, парень.
+ N: что тут скажешь.\nглаз у тебя намётан, парень.
+ W: «what can I say» → не «что я могу сказать»
+ +1 Don't let it go to your head. | не зазнавайся.
+8 r365#6 [калька; калька]
+ -1 No matter how many yakuza come at you,\nyou always have it handled. It's incredible. | сколько бы якудза на тебя ни нападало,\nты всегда справляешься. это невероятно.
+ E: Hey, you've got a good eye\nfor a kid your age, huh?
+ O: эй, у тебя наметанный глаз\nдля парня твоего возраста.
+ N: эй, а глаз у тебя намётан\nне по годам, да?
+ W: «for a kid your age» → не «для парня твоего возраста»
+ +1 Don't let it get to your head. | не зазнавайся.
+9 r372#4 [смысл; смысл]
+ -1 You want your Mole.\nI want the Kyorei Clan. | ты хочешь своего крота.\nя хочу клан кёрей.
+ E: We might not be after the same thing,\nbut there's a lot of overlap.
+ O: мы, может быть, и преследуем разные цели,\nно у нас много общего.
+ N: мы, может быть, и преследуем разные цели,\nно они во многом пересекаются.
+ W: «a lot of overlap» — цели пересекаются, а не «много общего»
+ +1 How can I get in touch with you? | как я могу с тобой связаться?
+10 r372#6 [смысл; смысл]
+ -1 You want your Mole.\nI want the Kyorei Clan. | ты хочешь своего крота.\nя хочу клан кёрей.
+ E: We might not be after the same thing,\nbut there's a lot of overlap.
+ O: мы, может быть, и преследуем разные цели,\nно у нас много общего.
+ N: мы, может быть, и преследуем разные цели,\nно они во многом пересекаются.
+ W: «a lot of overlap» — цели пересекаются, а не «много общего»
+ +1 How can I get in touch with you? | как я могу с тобой связаться?
+11 r374#4 [калька; калька]
+ -1 How can I get in touch with you? | как я могу с тобой связаться?
+ E: Will that work?
+ O: это сработает?
+ N: так пойдёт?
+ W: «will that work?» → не «это сработает?»
+ +1 How the hell'd you do that? | как, чёрт возьми, ты это сделал?
+12 r374#6 [калька; калька]
+ -1 How can I get in touch with you? | как я могу с тобой связаться?
+ E: That'll work, right?
+ O: это сработает, верно?
+ N: так пойдёт, да?
+ W: то же, вариант #6
+ +1 Where'd you get my number? | где ты взял мой номер?
+13 r375#4 [смысл; смысл]
+ -1 Will that work? | так пойдёт?
+ E: How the hell'd you do that?
+ O: какого черта ты это сделал?
+ N: как, чёрт возьми, ты это сделал?
+ W: «how the hell» — «как», а не «какого черта» (= зачем)
+ +1 I took your phone, remember?\nNot like I had to hack it or anything. | я взял твой телефон, помнишь?\nне то чтобы мне пришлось его взламывать или что-то в этом роде.
+14 r381#4 [калька; калька]
+ -1 It's not like I fully trust him yet, man. | не то чтобы я ему полностью\nдоверял.
+ E: We scratch his back, he scratches ours.\nAs long as that's all he wants, I'm good.
+ O: услуга за услугу.\nпока это все, чего он хочет, я согласен.
+ N: услуга за услугу.\nесли ему больше ничего не нужно, я не против.
+ W: «as long as that's all he wants, I'm good» → не «пока это все, чего он хочет, я согласен»
+ +1 Agreed. Anyway,\nI'm gonna head back to the office. | согласен. ладно,\nя возвращаюсь в офис.
+15 r382#4 [калька; калька]
+ -1 We scratch his back, he scratches ours.\nAs long as that's all he wants, I'm good. | услуга за услугу.\nесли ему больше ничего не нужно, я не против.
+ E: Agreed. Anyway,\nI'm gonna head back to the office.
+ O: согласен. в любом случае,\nя возвращаюсь в офис.
+ N: согласен. ладно,\nя возвращаюсь в офис.
+ W: «anyway» → не «в любом случае»
+ +1 Cool. Later man. | круто. увидимся, чувак.
+16 r382#6 [калька; калька]
+ -1 We scratch his back, he scratches ours.\nThat seems fair enough. | услуга за услугу.\nвполне справедливо.
+ E: Agreed. Anyway, that's enough for one night.\nI'm gonna head back to the office.
+ O: согласен. в любом случае, на сегодня хватит.\nя возвращаюсь в офис.
+ N: согласен. ладно, на сегодня хватит.\nя возвращаюсь в офис.
+ W: то же, вариант #6
+ +1 Sure.\nLater, man. | конечно.\nувидимся, чувак.
+## speech_list_judge_main_c05
+17 r1#4 [грамматика; ты/вы, род, склонение]
+ -1 What do you mean, he's dead? | что значит, он мертв?
+ E: Didn't you just say everything\nwould be okay?
+ O: разве ты только не сказала, что все\nбудет хорошо?
+ N: ты же только что говорил, что все\nбудет хорошо?
+ W: саори обращается к ягами: «сказала» — неверный род
+ +1 Stay calm, Saori-san.\nI'm just as shocked as you. | успокойся, саори-сан.\nя так же шокирован, как и ты.
+18 r4#4 [единообразие; единообразие]
+ -1 But... I think the Mole is responsible. | но... я думаю, что виноват крот.
+ E: Have you contacted the police?
+ O: вы связались с полицией?
+ N: ты уже позвонила в полицию?
+ W: ягами говорит с саори на «ты»
+ +1 No, not yet. | нет еще.
+19 r4#6 [единообразие; единообразие]
+ -1 But... I think the Mole is responsible. | но... я думаю, что виноват крот.
+ E: Have you contacted the police?
+ O: вы связались с полицией?
+ N: ты уже позвонила в полицию?
+ W: ягами говорит с саори на «ты»
+ +1 No, not yet. | нет еще.
+20 r15#6 [калька; калька]
+ -1 ...I understand. | ...я понимаю.
+ E: I appreciate it.
+ O: я ценю это.
+ N: благодарю.
+ W: «I appreciate it» → не «я ценю это» (текст общий с r108#4 — одна запись в архиве)
+ +1 <color=ｍonologue>(His eyes are gouged out.\nSame as all the Mole's other victims.)</color> | <color=ｍonologue>(его глаза выколоты.\nтак же, как и у всех остальных жертв крота.)</color>
+21 r23#4 [калька; калька]
+ -1 <color=ｍonologue>(Hm, what about Shintani's phone?\nMight be a good place to look.)</color> | <color=ｍonologue>(хм, а как насчет телефона синтани?\nвозможно, стоит поискать там.)</color>
+ E: <color=ｍonologue>(It was going off when I called him earlier,\nso it's definitely on his body.)</color>
+ O: <color=ｍonologue>(он звонил, когда я звонил ему раньше,\nтак что он точно на его теле.)</color>
+ N: <color=ｍonologue>(когда я звонил ему раньше, телефон звонил,\nзначит, он точно при нём.)</color>
+ W: «it was going off» / «on his body» — «он звонил... на его теле» неясно
+ +1 <color=ｍonologue>(Quickest way to find it would be calling it again.)</color> | <color=ｍonologue>(быстрее всего найти его —\nпозвонить ещё раз.)</color>
+22 r23#6 [калька; калька]
+ -1 <color=ｍonologue>(Hm, what about Shintani's phone?\nMight be a good place to look.)</color> | <color=ｍonologue>(хм, а как насчет телефона синтани?\nвозможно, стоит поискать там.)</color>
+ E: <color=ｍonologue>(It was going off when I called him earlier,\nso it's definitely on his body.)</color>
+ O: <color=ｍonologue>(он звонил, когда я звонил ему раньше,\nтак что он точно на его теле.)</color>
+ N: <color=ｍonologue>(когда я звонил ему раньше, телефон звонил,\nзначит, он точно при нём.)</color>
+ W: «it was going off» / «on his body» — «он звонил... на его теле» неясно
+ +1 <color=ｍonologue>(Quickest way to find it would be calling it again.)</color> | <color=ｍonologue>(быстрее всего найти его —\nпозвонить ещё раз.)</color>
+23 r24#4 [калька; калька]
+ -1 <color=ｍonologue>(It was going off when I called him earlier,\nso it's definitely on his body.)</color> | <color=ｍonologue>(когда я звонил ему раньше, телефон звонил,\nзначит, он точно при нём.)</color>
+ E: <color=ｍonologue>(Quickest way to find it would be calling it again.)</color>
+ O: <color=ｍonologue>(самый быстрый способ найти его - \n это позвонить ему еще раз.)</color>
+ N: <color=ｍonologue>(быстрее всего найти его —\nпозвонить ещё раз.)</color>
+ W: «quickest way to find it would be» → не «самый быстрый способ найти его - это»
+ +1 <color=ｍonologue>(The ringtone'll lead me straight to it.)</color> | <color=ｍonologue>(мелодия звонка приведет меня прямо к\nнему.)</color>

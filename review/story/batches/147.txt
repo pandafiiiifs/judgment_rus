@@ -1,0 +1,293 @@
+## speech_list_judge_main_c13
+1 r914#4
+ E: ADDC researchers were carrying out clinical trials behind closed\ndoors in order to speed up the development of AD-9.
+ R: исследователи из addc проводили клинические испытания за закрытыми\nдверьми, чтобы ускорить разработку ad-9.
+2 r914#6
+ E: The ADDC was carrying out dangerous human experiments\nin order to complete AD-9.
+ R: addc проводил опасные эксперименты на людях,\nчтобы завершить ad-9.
+3 r915#4
+ E: Of course, they tried to keep that a secret...\nBut it eventually found its way out.
+ R: конечно, они пытались сохранить это в тайне...\nно в конце концов информация просочилась наружу.
+4 r915#6
+ E: However, whispers of that secret started to\nleak to outsiders.
+ R: тем не менее, слухи об этом секрете начали\nпросачиваться к посторонним.
+5 r916#4
+ E: And I have the evidence to prove it.
+ R: и у меня есть доказательства этого.
+6 r916#6
+ E: And I have evidence to prove that.\nRight here, in this very courtroom.
+ R: и у меня есть доказательства этого.\nпрямо здесь, в этом зале суда.
+7 r917#4
+ E: This secret was about\nCaptain Hamura's own livelihood.
+ R: этот секрет касался\nсобственного заработка капитана хамуры.
+8 r917#6
+ E: What Shintani-sensei heard from Hamura\nwas about his work for the Matsugane Family.
+ R: то, что синьсэй синтани услышал от хамуры,\nкасалось его работы на семью мацуганэ.
+9 r918#4
+ E: The truth of it was, the Matsugane Family,\na Tojo Clan subsidiary, was killing people for money.
+ R: правда заключалась в том, что семья мацуганэ,\nдочерняя организация клана тодзё, убивала людей за деньги.
+10 r918#6
+ E: That the Matsugane Family, a Tojo Clan\nyakuza organization, was killing people for money.
+ R: что семья мацуганэ, организация якудза\nклана тодзё, убивала людей за деньги.
+11 r919#4
+ E: Hm? I thought this was about the ADDC.
+ R: хм? я думал, речь шла об \n addc.
+12 r919#6
+ E: Hm...? But... wasn't the secret Shintani-sensei learned\nsupposed to be about the ADDC?    
+ R: хм...? но... разве секрет, который узнал синьсэй синтани,\nне должен был быть об addc?
+13 r920#4
+ E: What you just said would be more pertinent\nto the Matsugane Family...
+ R: то, что вы только что сказали, больше относится\nк семье мацуганэ...
+14 r920#6
+ E: Unless it's your intention to\nindict the Matsugane Family?
+ R: если только вы не намерены\nобвинить семью мацуганэ?
+15 r921#4
+ E: Wait, uh...
+ R: подождите, э-э...
+16 r921#6
+ E: Huh? What?
+ R: а? что?
+17 r922#4
+ E: This secret was that the data published\nin the AD-9 research had been falsified.
+ R: секрет заключался в том, что данные, опубликованные\nв исследовании ad-9, были сфальсифицированы.
+18 r922#6
+ E: What Shintani-sensei heard from Hamura\nwas that the data for AD-9 was falsified.
+ R: то, что синьсэй синтани услышал от хамуры,\nбыло то, что данные по ad-9 были сфальсифицированы.
+19 r923#4
+ E: What!?
+ R: что!?
+20 r923#6
+ E: What!? Really?
+ R: что!? правда?
+21 r924#4
+ E: That's quite a bold assertion.\nDo you have any evidence that can prove it, though?
+ R: это довольно смелое утверждение.\nесть ли у вас какие-либо доказательства, подтверждающие это?
+22 r924#6
+ E: AD-9's data was being falsified?\nWhat evidence proves that?
+ R: данные ad-9 были сфальсифицированы?\nкакие есть доказательства?
+23 r925#4
+ E: This secret was that someone from the ADDC was connected\nto the serial murders taking place in Kamurocho.
+ R: секрет заключался в том, что кто-то из addc был связан\nс серийными убийствами, происходящими в камуротё.
+24 r925#6
+ E: What Shintani-sensei heard from Hamura... was that someone at the ADDC\nhad a connection to the serial murders in Kamurocho.
+ R: то, что синьсэй синтани услышал от хамуры... что кто-то из addc\nбыл причастен к серийным убийствам в камуротё.
+25 r926#4
+ E: And so, Shintani-sensei called the Center\nand asked specifically for a researcher named Shono.
+ R: и поэтому синьсэй синтани позвонил в центр\nи попросил к телефону исследователя по имени сёно.
+26 r926#6
+ E: And so, Shintani-sensei placed a call to the ADDC,\nand asked for a man named Shono.
+ R: и поэтому синьсэй синтани позвонил в addc\nи попросил к телефону человека по имени сёно.
+27 r927#4
+ E: The man spearheading\nthe AD-9 human experiments.
+ R: человека, возглавляющего\nэксперименты ad-9 над людьми.
+28 r927#6
+ E: This Shono... is the one leading\nAD-9's human experiments.
+ R: этот сёно... и есть тот, кто руководит\nэкспериментами ad-9 над людьми.
+29 r928#6
+ E: And I have the evidence to prove it.
+ R: и у меня есть доказательства этого.
+30 r929#6
+ E: Take a look at this.
+ R: взгляните сюда.
+31 r930#6
+ E: Hm? What is this supposed to show...?
+ R: хм? и что это должно показать...?
+32 r931#6
+ E: Were you not going to prove the victim was close to\ndiscovering the Center's secret?
+ R: разве вы не собирались доказать, что жертва была близка к\nраскрытию секрета центра?
+33 r932#6
+ E: I was, Your Honor. Just making sure you were paying\nattention.
+ R: собирался, ваша честь. просто проверял, внимательно ли вы слушаете.\n
+34 r933#4
+ E: Yagami-san, come on...
+ R: ягами-сан, ну что вы...
+35 r933#6
+ E: Come on, Yagami-san...
+ R: ну что вы, ягами-сан...
+36 r934#6
+ E: In that case...
+ R: в таком случае...
+37 r935#6
+ E: I think this is it.
+ R: думаю, это оно.
+38 r936#4
+ E: You... think? Are you absolutely certain?
+ R: вы... думаете? вы абсолютно уверены?
+39 r936#6
+ E: You think...?\nIs the counsel... absolutely certain?
+ R: вы думаете...?\nзащита... абсолютно уверена?
+40 r937
+ E: Oh, not at all.
+ R: о, вовсе нет.
+41 r938#6
+ E: Here. This piece of evidence is what first led us\nto look into the ADDC.
+ R: вот. это доказательство впервые привело нас\nк расследованию addc.
+42 r939#4
+ E: Please elaborate to the jury\nwhat exactly you mean by that.
+ R: пожалуйста, объясните присяжным,\nчто именно вы имеете в виду.
+43 r939#6
+ E: Counsel, please elaborate\non these implications.
+ R: защита, пожалуйста, поясните\nэти утверждения.
+44 r940#6
+ E: On the day of his death, the victim, Shintani-sensei,\nmade a phone call to someone at the ADDC.
+ R: в день своей смерти жертва, синьсэй синтани,\nпозвонил кому-то в addc.
+45 r941#6
+ E: That someone was a man named Shono.
+ R: этим человеком был мужчина по имени \n сёно.
+46 r942#6
+ E: Shono-sensei is the lead researcher on AD-9, and is thought to be\nthe one responsible for the human experiments I mentioned earlier.
+ R: синсэй сёно — ведущий исследователь ad-9, и считается,\nчто именно он несёт ответственность за эксперименты над людьми, о которых я упоминал ранее.
+47 r943
+ E: Enough of this nonsense!
+ R: довольно этой чепухи!
+48 r944
+ E: Human experimentation!?\nDon't be ridiculous!
+ R: эксперименты над людьми!?\nне говорите глупостей!
+49 r946#4
+ E: What kind of trial is being run here? How can he say\nwhatever he wants without a single piece of evidence?
+ R: что здесь вообще за суд такой? как он может говорить\nвсё, что ему вздумается, без единого доказательства?
+50 r946#6
+ E: What kind of trial is this!?\nHe hasn't even presented credible proof!
+ R: что это вообще за суд!?\nон даже не представил убедительных доказательств!
+51 r947#4
+ E: Why doesn't the prosecution stop him!?
+ R: почему обвинение его не остановит!?
+52 r947#6
+ E: Why doesn't the prosecution object!?
+ R: почему обвинение не возражает!?
+53 r948#4
+ E: Sorry, I was enjoying hearing\nwhat he had to say.
+ R: извините, мне было интересно послушать,\nчто он скажет.
+54 r948#6
+ E: You must admit, it's entertaining.
+ R: согласитесь, это занимательно.
+55 r949#4
+ E: Have you lost your mind?
+ R: вы сошли с ума?
+56 r949#6
+ E: What...? Have you lost your mind?
+ R: что...? вы сошли с ума?
+57 r950#4
+ E: Ichinose-san. I'm not finished\nwith my line of questioning.
+ R: итиносэ-сан. я ещё не закончил\nсвои вопросы.
+58 r950#6
+ E: Witness... I'm not finished with\nmy line of questioning.
+ R: свидетель... я ещё не закончил\nсвои вопросы.
+59 r951
+ E: Excuse me?
+ R: прошу прощения?
+60 r952#4
+ E: Actually, it's more of a confirmation\nthan a question.
+ R: вообще-то, это скорее подтверждение,\nчем вопрос.
+61 r952#6
+ E: Well, it's more of a confirmation\nthan a question.
+ R: что ж, это скорее подтверждение, \n, чем вопрос.
+62 r954
+ E: <color=ｍonologue>(Time to go for the kill.)</color>
+ R: <color=ｍonologue>(время прикончить его.)</color>
+63 r955
+ E: Do you know who Shinpei Okubo is?
+ R: вам знакомо имя симпэй окубо?
+64 r956#4
+ E: Yes. He's the murderer\nyou set free three years ago.
+ R: да. это убийца, \n, которого вы отпустили на свободу три года назад.
+65 r956#6
+ E: Yes. He's the murderer you set free\nthree years ago.
+ R: да. это убийца, которого вы отпустили на свободу \n, три года назад.
+66 r957#4
+ E: I set him free, yes.\nBut he's not a murderer.
+ R: я отпустил его, да. \n, но он не убийца.
+67 r957#6
+ E: No... He's no murderer.
+ R: нет... он не убийца.
+68 r958#4
+ E: The one who actually killed\nWaku-san and Emi Terasawa...
+ R: тот, кто на самом деле убил \n, ваку-сан и эми тэрасаву...
+69 r958#6
+ E: Three years ago, the one who actually killed\nWaku-san and Emi Terasawa...
+ R: тот, кто на самом деле убил \n, ваку-сан и эми тэрасаву три года назад...
+70 r959
+ E: ...Was the same Shono\nI mentioned earlier.
+ R: ...был тот самый сёно, \n, о котором я упоминал ранее.
+71 r960
+ E: This garbage again!?
+ R: опять этот бред!?
+72 r961#4
+ E: Don't act like you don't already know all of this.\nYou're just not coming clean.
+ R: не делайте вид, будто вы не знаете всего этого. \n, вы просто не хотите сознаваться.
+73 r961#6
+ E: Don't act like you don't already know all this.\nYou're just stalling.
+ R: не делайте вид, будто вы не знаете всего этого. \n, вы просто тянете время.
+74 r962#4
+ E: Even though Okubo-kun's sitting on death row,\nwaiting for the day they decide it's his turn.
+ R: хотя окубо-кун сидит в камере смертников, \n, ожидая того дня, когда они решат, что пришла его очередь.
+75 r962#6
+ E: Okubo-kun's an innocent man on death row,\nwaiting to die.
+ R: окубо-кун, невиновный человек, сидит в камере смертников, \n, ожидая смерти.
+76 r963
+ E: Enough. I was only asked here to explain to the jury\nabout AD-9 and the ADDC.
+ R: хватит. меня попросили прийти сюда только для того, чтобы объяснить присяжным \n, про ад-9 и циан.
+77 r964
+ E: How dare you treat me like this!?
+ R: как вы смеете так со мной \n обращаться!?
+78 r965#4
+ E: You and Shono hired\nthe Mole to murder for you!
+ R: вы и сёно наняли \n, крота, чтобы он убивал для вас!
+79 r965#6
+ E: You lied, murdered, and conspired for\nyour human experiments!
+ R: вы лгали, убивали и вступали в сговор ради \n, ваших экспериментов над людьми!
+80 r966#4
+ E: That was the only way you'd have "patients"\nfor your underground human experiments.
+ R: это был единственный способ получить "пациентов" \n, для ваших подпольных экспериментов над людьми.
+81 r966#6
+ E: And because you thought you could... you and Shono\nhired the Mole to kidnap your victims.
+ R: и поскольку вы думали, что можете... вы и сёно \n, наняли крота, чтобы похищать ваших жертв.
+82 r967
+ E4: And all to protect the interests of AD-9.
+ E6: All to protect the interests of AD-9.
+ R: и всё ради защиты интересов ад-9.
+83 r968#4
+ E: You can't make these claims without proof!\nShow me your evidence!
+ R: вы не можете выдвигать эти обвинения без доказательств! \n, покажите мне свои улики!
+84 r968#6
+ E: Show me a shred of evidence that\nsupports these baseless claims!
+ R: покажите мне хоть каплю доказательств, которые \n, подкрепляют эти беспочвенные заявления!
+85 r969
+ E: If you say so.
+ R: как скажете.
+86 r970
+ E: What?
+ R: что?
+87 r971#4
+ E: Just the other day...\nSomeone reached out to me over in Kamurocho.
+ R: буквально на днях... \n, кое-кто связался со мной в камурочо.
+88 r971#6
+ E: Just the other day... someone reached out to me\nover in Kamurocho.
+ R: буквально на днях... кое-кто связался со мной \n, в камурочо.
+89 r972#4
+ E: They wanted to entrust me with\na crucial piece of information.
+ R: они хотели доверить мне \n, важнейшую информацию.
+90 r972#6
+ E: They entrusted me with something...\na crucial piece of information.
+ R: они доверили мне нечто... \n, важнейшую информацию.
+91 r973
+ E: Hm?
+ R: хм?
+92 r975#4
+ E: This is the bullet found\nin Shintani-sensei's chest.
+ R: это пуля, найденная \n, в груди синтани-сэнсэя.
+93 r975#6
+ E: This is the bullet that was found\nin Shintani-sensei's body.
+ R: это пуля, которая была найдена \n, в теле синтани-сэнсэя.
+94 r976#4
+ E: Shintani-sensei was murdered because\nof what he knew about the human experiments.
+ R: синтани-сэнсэя убили из-за того, \n, что он знал об экспериментах над людьми.
+95 r976#6
+ E: Shintani-sensei was murdered because he knew too much.\nHe knew vital information, with the power to reveal the human experiments.
+ R: синтани-сэнсэя убили, потому что он знал слишком много. \n, он знал жизненно важную информацию, которая могла раскрыть эксперименты над людьми.
+96 r977
+ E: <color=ｍonologue>(That piece of information was...)</color>
+ R: <color=ｍonologue>(этой информацией было...)</color>
+97 r978#4
+ E: He knew all about the serial murders\ntaking place in Kamurocho...
+ R: он знал всё о серийных убийствах, \n, происходящих в камурочо...

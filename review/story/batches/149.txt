@@ -1,0 +1,380 @@
+## speech_list_judge_main_c13
+1 r1044#4
+ E: You again? Just keep drawing\nthe short straw, huh?
+ R: снова ты? тебе вечно\n достаётся самая короткая спичка, да?
+2 r1044#6
+ E: Man, you're goin' up against us again?\nYou just keep getting the short straw, huh?
+ R: опять ты?\n тебе вечно достаётся самая короткая спичка, да?
+3 r1045
+ E: Don't give me your snark, punk!\nYou're done for!
+ R: не груби мне, сопляк!\n тебе конец!
+4 r1046#4
+ E: I dunno how long I can keep doing this...\nBut we can't stop. Not now.
+ R: не знаю, сколько ещё я смогу...\n но мы не можем остановиться. не сейчас.
+5 r1046#6
+ E: I dunno how long I can keep doing this...\nBut we can't stop now.
+ R: не знаю, сколько ещё я смогу...\n но мы не можем остановиться сейчас.
+6 r1047#4
+ E: Yagami-san! What's wrong!?
+ R: ягами-сан! что случилось!?
+7 r1047#6
+ E: Whoa... you okay?
+ R: ого... ты в порядке?
+8 r1049#4
+ E: Just... a little dizzy...
+ R: просто... немного кружится голова...
+9 r1049#6
+ E: I'm just... a little dizzy...
+ R: у меня просто... немного кружится голова...
+10 r1050
+ E: No surprise there.
+ R: неудивительно.
+11 r1052#4
+ E: Are you okay, Yagami-san?\nYou're, uh... You're kinda bleeding a lot.
+ R: с вами всё в порядке, ягами-сан?\n у вас, э-э... у вас довольно сильное кровотечение.
+12 r1052#6
+ E: Are you okay, Yagami-san?\nYou're, uh... kinda bleeding a lot.
+ R: ты в порядке, ягами-сан?\nу тебя, эм... довольно сильное кровотечение.
+13 r1053#4
+ E: Dunno. I'm not seeing the light at the end\nof the tunnel just yet, though.
+ R: не знаю. но я пока не вижу света в конце\nтуннеля.
+14 r1053#6
+ E: Dunno...\nBut I'm not going into the light yet.
+ R: не знаю...\nно я пока не собираюсь идти на свет.
+15 r1054
+ E: Heh, maybe you're better than you look.\nC'mon, let's go.
+ R: хех, может, ты лучше, чем кажешься.\nпошли.
+16 r1055#4
+ E: Wh-What the...!?
+ R: ч-что за...!?
+17 r1055#6
+ E: G-Gah! What the...!?
+ R: ч-чёрт! что за...!?
+18 r1056#4
+ E: Why is there a body in here...?
+ R: почему здесь труп...?
+19 r1056#6
+ E: A... body...? Why is it here...?
+ R: т... труп...? почему он здесь...?
+20 r1057#4
+ E: This can't be happening...
+ R: этого не может быть...
+21 r1057#6
+ E: This... can't be happening...
+ R: этого... не может быть...
+22 r1058
+ E: Is this some kinda sick joke?\nWho would do something like this...?
+ R: это что, чья-то больная шутка?\nкто мог такое сделать...?
+23 r1059
+ E4: The cops'll definitely think I did it...\nNobody's gonna believe me!
+ E6: The cops'll think I did this for sure...\nNobody's gonna believe me!
+ R: копы точно подумают, что это я...\nникто мне не поверит!
+24 r1060
+ E: You're, uh...\nnot looking so hot, man.
+ R: ты, эм...\nневажно выглядишь, чувак.
+25 r1062
+ E: Hey, Yagami. You're never gonna last\nif you keep taking cases like this.
+ R: слушай, ягами. ты никогда не выживешь,\nесли будешь продолжать браться за такие дела.
+26 r1063#4
+ E: Criminal suits are a constant test\nof your conviction. Your sense of justice.
+ R: уголовные дела — это постоянное испытание\nтвоей стойкости. твоего чувства справедливости.
+27 r1063#6
+ E: Criminal suits are a constant test of your conviction.\nYour sense of justice.
+ R: уголовные дела — это постоянное испытание твоей стойкости.\nтвоего чувства справедливости.
+28 r1064
+ E: They don't even pay that well.
+ R: они даже не так хорошо оплачиваются.
+29 r1065#4
+ E: Look, just chill out, okay?
+ R: слушай, просто расслабься, ладно?
+30 r1065#6
+ E: Take it from me.
+ R: послушай меня.
+31 r1066#4
+ E: Take it from me. I've been around\nthe block way longer than you have.
+ R: послушай меня. я в этом деле\nнамного дольше тебя.
+32 r1066#6
+ E: I've been around the block\nway longer than you have.
+ R: я в этом деле намного дольше \n тебя.
+33 r1068
+ E: This is the right floor, yeah?\nThe skyway'll take us to the research wing.
+ R: это нужный этаж, да?\nвоздушный переход приведёт нас в исследовательское крыло.
+34 r1069#4
+ E: But you're still going to push an innocent plea?\nEven though Okubo-san is the one who'll suffer for it?
+ R: но ты всё равно будешь настаивать на невиновности?\nдаже если из-за этого пострадает окубо-сан?
+35 r1069#6
+ E: But you're still going to plead innocent, yes?\nEven though Okubo-san is the one who'll suffer for it?
+ R: но ты всё равно будешь настаивать на невиновности, да?\nдаже если из-за этого пострадает окубо-сан?
+36 r1070#4
+ E: If he's really not guilty,\nhe won't have to. I'll win.
+ R: если он действительно не виновен,\nему не придётся страдать. я выиграю.
+37 r1070#6
+ E: If he's really innocent, he won't suffer.\nI'll win.
+ R: если он действительно невиновен, ему не придётся страдать.\nя выиграю.
+38 r1071#4
+ E: But to be perfectly honest,\nthis is my first criminal case.
+ R: но если быть абсолютно честным,\nэто моё первое уголовное дело.
+39 r1071#6
+ E: If I'm being honest, though...\nThis is my first criminal case.
+ R: но если честно...\nэто моё первое уголовное дело.
+40 r1072
+ E: What?
+ R: что?
+41 r1073
+ E: Civil cases have been a mixed bag for me, too.\nI've actually lost more than I've won.
+ R: с гражданскими делами у меня тоже не всё гладко.\nя проигрывал чаще, чем выигрывал.
+42 r1074#4
+ E: Is that so?
+ R: вот как?
+43 r1074#6
+ E: O-Oh, really?
+ R: п-правда?
+44 r1075#4
+ E: Apparently a "smart" lawyer would never even consider\nan innocent plea in this case.
+ R: по-видимому, "умный" адвокат даже не стал бы рассматривать\nневиновность в этом деле.
+45 r1075#6
+ E: For this case... I've been told a "smart" lawyer\nwouldn't even think of pleading innocent.
+ R: в этом деле... мне сказали, что "умный" адвокат\nдаже не подумал бы о невиновности.
+46 r1076
+ E4: Guess it's a good thing that I'm not so smart, then...\nBecause I honestly believe I can win.
+ E6: Guess it's a good thing that I'm not so smart, then...\nbecause I honestly believe I can win.
+ R: наверное, хорошо, что я не такой умный...\nпотому что я искренне верю, что могу выиграть.
+47 r1077#4
+ E: Please, Yagami-san.\nYou need to help Okubo-kun.
+ R: пожалуйста, ягами-сан.\nвы должны помочь окубо-куну.
+48 r1077#6
+ E: You need to help Okubo-kun, Yagami-san.
+ R: вы должны помочь окубо-куну, ягами-сан.
+49 r1078#4
+ E: ...And my brother, too.\nHe's stubborn, but he means well.
+ R: ...и моему брату тоже.\nон упрямый, но у него добрые намерения.
+50 r1078#6
+ E: And... my brother, too.\nHe's stubborn, but he means well.
+ R: и... моему брату тоже.\nон упрямый, но у него добрые намерения.
+51 r1079#4
+ E: Yagami-san.
+ R: ягами-сан.
+52 r1079#6
+ E: Yagami-san?
+ R: ягами-сан?
+53 r1080
+ E: Hm?
+ R: хм?
+54 r1081
+ E: Just now, I...\nI heard Emi talking to me.
+ R: только что я...\nя слышала, как эми говорила со мной.
+55 r1082
+ E: It felt too real to just be my imagination.\nDid you notice anything?
+ R: это было слишком реально, чтобы быть просто моим воображением.\nты ничего не заметил?
+56 r1083#4
+ E: I can tell you all about it later.\nWe've got work to do.
+ R: я могу рассказать тебе всё об этом позже.\nу нас есть дела.
+57 r1083#6
+ E: Yeah, but... Let's save that for now.\nWe've got work to do.
+ R: да, но... давай оставим это на потом.\nу нас есть дела.
+58 r1084
+ E: Huh?
+ R: а?
+59 r1085#4
+ E: It's time we stop Kuroiwa\nonce and for all.
+ R: пришло время остановить куроиву\nраз и навсегда.
+60 r1085#6
+ E: Come on.\nWe're going to stop Kuroiwa.
+ R: пошли.\nмы остановим куроиву.
+61 r1086#4
+ E: Right. ...Huh. Whatever that fog over you was,\nit looks like it's cleared.
+ R: верно. ...хм. что бы там ни было,\nпохоже, туман над тобой рассеялся.
+62 r1086#6
+ E: Right.\nYou feeling better then?
+ R: верно.\nты чувствуешь себя лучше?
+63 r1087
+ E: Use the keycard.\nY'know, the gold one.
+ R: используй ключ-карту.\nну, золотую.
+## speech_list_judge_tailing
+64 r0
+ E: Hey! Hey you!
+ R: эй! эй, ты!
+65 r1
+ E: It's high time you pay\nall the rent you owe!
+ R: давно пора тебе заплатить\nза всю аренду, которую ты задолжал!
+66 r2
+ E: I just need a little longer, okay?
+ R: мне нужно ещё немного времени, ладно?
+67 r3
+ E: Just one more week!
+ R: ещё одну неделю!
+68 r4
+ E: Another week!?\nI am done warning you!
+ R: ещё неделю!?\nя больше не буду тебя предупреждать!
+69 r5
+ E: Yes, I assure you!
+ R: да, я уверяю вас!
+70 r6
+ E: It better be!\nBye for now, then!
+ R: чтобы это было так!\nтогда пока!
+71 r7
+ E: Whew, that was close.
+ R: фух, чуть не попались.
+72 r8
+ E: What is it?
+ R: в чём дело?
+73 r10#4
+ E: Got it. I'll be right there.
+ R: понял. я сейчас буду.
+74 r10#6
+ E: All right. I'll be right over.
+ R: всё. я сейчас же приду.
+75 r11#4
+ E: A-Aniki! U-Um...\nHelp me out here...
+ R: б-братан! н-ну...\nпомоги мне...
+76 r11#6
+ E: A-Aniki! U-Um...\nIt's them again...
+ R: б-братан! н-ну...\nэто снова они...
+77 r12#4
+ E: The fuck are you?
+ R: ты ещё кто?
+78 r12#6
+ E: Who the hell are you!?
+ R: ты ещё кто такой!?
+79 r13#4
+ E: Oh shit...
+ R: чёрт...
+80 r14#4
+ E: Get lost, pal!
+ R: проваливай, приятель!
+81 r14#6
+ E: Get lost!
+ R: проваливай!
+82 r16#4
+ E: He's out of our league, man...
+ R: он нам не по зубам, чувак...
+83 r16#6
+ E: This guy's a beast...
+ R: этот парень зверь...
+84 r17#4
+ E: Tch, let's move!
+ R: тц, пошли!
+85 r17#6
+ E: Tch, let's go!
+ R: тц, уходим!
+86 r18#4
+ E: Thank you so much!
+ R: большое спасибо!
+87 r18#6
+ E: Thank you so much, aniki!
+ R: большое спасибо, братан!
+88 r19#4
+ E: Anytime.
+ R: в любое время.
+89 r19#6
+ E: Yup.
+ R: ага.
+90 r20
+ E: (He watches out for his boys.\nHe's not all bad.)
+ R: (он присматривает за своими ребятами.\nне такой уж он и плохой.)
+91 r21#4
+ E: Hey! Watch it!
+ R: эй! осторожнее!
+92 r21#6
+ E: Ow! Be careful!
+ R: ой! осторожнее!
+93 r22#4
+ E: I'm so sorry!
+ R: мне так жаль!
+94 r22#6
+ E: I-I'm sorry!
+ R: м-мне жаль!
+95 r23
+ E: (Oh, nice. One disappeared.)
+ R: (о, отлично. один исчез.)
+96 r24
+ E: (Oh, another one left...\nEventually it'll be just Higashi, I suppose.)
+ R: (о, ещё один ушёл...\nв конце концов, останется только хигаси, я полагаю.)
+97 r25#4
+ E: Hey, how about a few drinks tonight?
+ R: эй, как насчёт того, чтобы выпить \n сегодня вечером?
+98 r25#6
+ E: Would you like to come play?
+ R: хочешь прийти поиграть?
+99 r26#4
+ E: N-No, I'm in a hurry...
+ R: н-нет, я спешу...
+100 r26#6
+ E: N-No, I'm in a hurry, so...
+ R: н-нет, я спешу, так что...
+101 r28
+ E: Yes.
+ R: да.
+102 r30
+ E: Uh-huh.
+ R: угу.
+103 r32#4
+ E: I understand.\nI'll be right there!
+ R: я понял.\nя сейчас же буду!
+104 r32#6
+ E: Yes, I understand.\nI'll get over there immediately!
+ R: да, я понял.\nя сейчас же приду!
+## speech_list_judge_girlfriend
+105 r1#4
+ E: You know... I've been meaning to tell you\nthis for a little while, and...
+ R: знаешь... я давно хотел тебе сказать\nкое-что, и...
+106 r1#6
+ E: There's something I've been\nmeaning to tell you.
+ R: я давно хотел тебе кое-что сказать.
+107 r2#4
+ E: I realized just how important you've been...\nthis whole time to me.
+ R: я поняла, насколько ты важен...\nвсё это время для меня.
+108 r2#6
+ E: You know, the more I spend\ntime with you...
+ R: знаешь, чем больше я провожу\nвремени с тобой...
+109 r3#4
+ E: We've been through so much. It feels like...\nWe've known each other for such a long time now.
+ R: мы через многое прошли. такое чувство...\nчто мы знакомы уже целую вечность.
+110 r3#6
+ E: The more I realize how\nimportant you are to me.
+ R: тем больше я понимаю, насколько\nты важен для меня.
+111 r4
+ E: Yagami-san.
+ R: ягами-сан.
+112 r5#4
+ E: I uhm...
+ R: я э-э-э...
+113 r6#4
+ E: Well, I guess I just gotta say it!\nAre you ready?
+ R: ну, думаю, я просто должна сказать это! \n$готов?
+114 r6#6
+ E: I wanted to say I love you!
+ R: я хотела сказать, что люблю тебя!
+115 r7#4
+ E: I love you... and the only thing I want\nis for us to be together!
+ R: я люблю тебя... и единственное, чего я хочу, \n- это чтобы мы были вместе!
+116 r7#6
+ E: And...\nI'd like to be your girlfriend!
+ R: и...\nя бы хотела быть твоей девушкой!
+117 r8
+ E: There... I said it...
+ R: вот... я сказала это...
+118 r10#4
+ E: Well. Here I go.
+ R: что ж. поехали.
+119 r10#6
+ E: Okay. Here goes.
+ R: ладно. поехали.
+120 r11#4
+ E: I know... this might seem sudden...\nBut I still gotta ask you anyway.
+ R: я знаю... это может показаться внезапным...\nно я всё равно должна тебя спросить.
+121 r11#6
+ E: Yagami-san.\nI have another favor to ask.
+ R: ягами-сан,\nу меня есть ещё одна просьба.
+122 r12#4
+ E: From here on out, maybe you and I could see\neach other more...? If that's okay.
+ R: может быть, с этого момента мы могли бы видеться\nчаще...? если ты не против.
+123 r12#6
+ E: Would it be okay\nif we kept seeing each other?
+ R: будет ли нормально,\nесли мы продолжим видеться?
+124 r13#4
+ E: I really have been wanting to get to know you a little more.\nIt's nice... that what I hoped for actually came true.
+ R: я действительно хотела узнать тебя получше.\nэто здорово... что то, на что я надеялась, сбылось.
+125 r13#6
+ E: I'm not talking anything work-related, either.\nI just want to spend some time with you.
+ R: я не говорю о работе.\nя просто хочу проводить с тобой время.

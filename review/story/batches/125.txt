@@ -1,0 +1,354 @@
+## speech_list_judge_main_c12
+1 r251#4
+ E: Sure, but everything's different\nthis time! Saori-san the journalist...
+ R: конечно, но в этот раз всё по-другому!\nжурналистка саори-сан...
+2 r251#6
+ E: Sure, I guess, but everything's different this time!\nSaori-san the journalist...
+ R: конечно, наверное, но в этот раз всё по-другому!\nжурналистка саори-сан...
+3 r252#4
+ E: An intellectual beauty... Classy...\nWorldly... What guy wouldn't fall for that?
+ R: интеллектуальная красавица... изысканная...\nопытная... какой мужчина устоит?
+4 r252#6
+ E: An intellectual beauty... with a mature charm\nto knock a guy's socks off...
+ R: интеллектуальная красавица... со зрелым очарованием,\nчтобы сбить мужчину с ног...
+5 r253
+ E4: Don't give me that look.
+ E6: Don't look at me like that.
+ R: не смотри на меня так.
+6 r254#4
+ E: Oh, sorry, I didn't mean to stare...
+ R: ой, прости, я не хотела так \n пялиться...
+7 r254#6
+ E: Sorry, I didn't mean to stare...
+ R: прости, я не хотел так пялиться...
+8 r255#4 [кальк]
+ E: Anyway, I'm sure you'll be stunning\nno matter how much makeup you wear!
+ R: в любом случае, я уверен, что ты будешь сногсшибательна\nнезависимо от того, сколько косметики ты нанесёшь!
+9 r255#6 [кальк]
+ E: Anyway, I'm sure you'll be stunning no matter what\nmakeup you wear! Guaranteed!
+ R: в любом случае, я уверен, что ты будешь сногсшибательна, какой бы\nмакияж ты ни нанесла! гарантирую!
+10 r256
+ E: And if I disappoint you?
+ R: а если я тебя разочарую?
+11 r257#4
+ E: Well that's just not possible.
+ R: ну, это просто невозможно.
+12 r257#6
+ E: That's impossible.
+ R: это невозможно.
+13 r258
+ E: I hope you're right.
+ R: надеюсь, ты прав.
+14 r259#4
+ E: I knew it...\nYou're a goddess, Saori-san!
+ R: я так и знал...\nты богиня, саори-сан!
+15 r259#6
+ E: I knew it... You look amazing,\nSaori-san!
+ R: я так и знал... ты выглядишь потрясающе,\nсаори-сан!
+16 r260#4
+ E: Just incredible. That off-limits allure...\nThat mature aura... 
+ R: просто невероятно. эта запретная привлекательность...\nэта зрелая аура...
+17 r260#6
+ E: Just incredible. That intellectual allure...\nThe mature aura...
+ R: просто невероятно. эта интеллектуальная привлекательность...\nэта зрелая аура...
+18 r261#4
+ E: Are you going to stop soon?
+ R: ты скоро остановишься?
+19 r261#6
+ E: Again with that?
+ R: опять ты за своё?
+20 r262
+ E: Sorry, I just...\ngot a little excited.
+ R: извини, я просто...\nнемного взволнован.
+21 r263
+ E: Well, I'm ready to go.\nI can take it from here.
+ R: что ж, я готова идти.\nдальше я справлюсь сама.
+22 r264
+ E: So independent, too!\nEr... Sorry, I'll stop now.
+ R: такая самостоятельная!\nэ-э... прости, я сейчас замолчу.
+23 r265
+ E: Well...
+ R: что ж...
+24 r266
+ E: Saori-san, um...
+ R: саори-сан, гм...
+25 r267#4
+ E: Hm?
+ R: хм?
+26 r267#6
+ E: Mm?
+ R: мм?
+27 r268
+ E: Don't push yourself, okay?
+ R: не перенапрягайся, ладно?
+28 r269
+ E: If things get dangerous, just run.
+ R: если станет опасно, просто беги.
+29 r270
+ E: <color=ｍonologue>(I'm glad you care,\nbut don't panic. I've got this.)</color>
+ R: <color=ｍonologue>(я рада, что ты беспокоишься,\nно не паникуй. я справлюсь.)</color>
+30 r271
+ E: Yagami-san said I'll be safe, though.
+ R: ягами-сан сказал, что я буду в \n безопасности.
+31 r272#4
+ E: Well, yeah, your life might not be in danger... But what if\nKido tries to... you know, cop a feel or something?
+ R: ну да, твоя жизнь может быть и не в опасности... но что, если\nкидо попытается... ну, знаешь, полапать тебя или что-то в этом роде?
+32 r272#6
+ E: Well, yeah, your life might not be in danger, but...\nwhat if Kido tries to... you know, touch you?
+ R: ну да, твоя жизнь может быть и не в опасности, но...\nчто, если кидо попытается... ну, знаешь, потрогать тебя?
+33 r273#4
+ E: If that's what needs to happen,\nthat's what will happen.
+ R: если это то, что должно произойти,\nто это произойдёт.
+34 r273#6
+ E: Then that's what happens.
+ R: значит, так тому и быть.
+35 r274
+ E: What!? But...
+ R: что!? но...
+36 r275
+ E: I should be going.
+ R: мне пора идти.
+37 r276
+ E: Saori-san...
+ R: саори-сан...
+38 r277#4
+ E: By the way, Hoshino-kun.
+ R: кстати, хосино-кун.
+39 r277#6
+ E: Hoshino-kun?
+ R: хосино-кун?
+40 r278
+ E4: Yeah?
+ E6: Yes?
+ R: да?
+41 r279#4
+ E: Thank you for complimenting\nmy makeup. It felt... nice.
+ R: спасибо, что похвалил\nмой макияж. это было... приятно.
+42 r279#6
+ E: ...Thank you. For the compliment.\nIt felt good.
+ R: ...спасибо. за комплимент.\nэто было приятно.
+43 r280
+ E: Huh?
+ R: а?
+44 r281#4
+ E: Hold on, Saori-san.
+ R: подожди, саори-сан.
+45 r281#6
+ E: Saori-san, hold on.
+ R: саори-сан, подожди.
+46 r282#4
+ E: Take this with you.\nIt's a hidden camera.
+ R: возьми это с собой.\nэто скрытая камера.
+47 r282#6
+ E: Take this hidden camera with you.
+ R: возьми с собой эту скрытую камеру.
+48 r283#4
+ E: A what...?
+ R: что?..
+49 r283#6
+ E: A camera...?
+ R: камеру?..
+50 r284
+ E: <color=ｍonologue>(I suppose for this to work,\nwe'll need physical proof...)</color>
+ R: <color=ｍonologue>(полагаю, чтобы всё сработало,\nнам понадобятся вещественные доказательства...)</color>
+51 r285#4
+ E: See, this is the lens. Any footage it takes'll\nget sent to my phone in real time.
+ R: вот, видишь, это объектив. всё, что он снимет,\nбудет передаваться на мой телефон в режиме реального времени.
+52 r285#6
+ E: See, this is the lens. Any footage it takes will\nget sent to my phone in real time.
+ R: вот, видишь, это объектив. всё, что он снимет, будет\nпередаваться на мой телефон в режиме реального времени.
+53 r286
+ E: Here, wear this earpiece too.
+ R: вот, надень ещё этот наушник.
+54 r287#4
+ E: I'll give you some conversation\npointers while you're in there.
+ R: я буду давать тебе подсказки\nпо ходу разговора.
+55 r287#6
+ E: I'll give you some conversation pointers\nwhile you're in there.
+ R: я буду давать тебе подсказки по разговору,\nпока ты там.
+56 r288#4
+ E: Oh?
+ R: о?
+57 r288#6
+ E: Pointers?
+ R: подсказки?
+58 r289#4
+ E: Yeah. This time you'll need to be seductive\nwith the words you say, not just your looks.
+ R: да. на этот раз тебе нужно будет соблазнять\nсловами, а не только внешностью.
+59 r289#6
+ E: This time the seduction won't just rely on your looks.\nYou'll have to say the right things and get him hooked.
+ R: на этот раз соблазнение будет зависеть не только от твоей внешности.\nтебе нужно будет говорить правильные вещи, чтобы зацепить его.
+60 r290#4
+ E: So...
+ R: так...
+61 r290#6
+ E: That's why...
+ R: поэтому...
+62 r291#4
+ E: You're going to give me tips,\nYagami-san? I'd appreciate that.
+ R: ты будешь давать мне советы,\nягами-сан? я была бы признательна.
+63 r291#6
+ E: I can leave the flirting to you, then?\nI'd appreciate that.
+ R: значит, я могу оставить флирт на тебя?\nя была бы признательна.
+64 r292#4
+ E: Wait, really?
+ R: подожди, правда?
+65 r292#6
+ E: Wait, I have to?
+ R: подожди, я должен?
+66 r293#4
+ E: Of course. Knowing how to woo a man\nisn't exactly my specialty.
+ R: конечно. умение обольщать мужчин\n— это не совсем моя специализация.
+67 r293#6
+ E: Of course. Wooing a man\nisn't exactly my area of expertise.
+ R: конечно. обольщение мужчин\n— это не совсем моя область знаний.
+68 r294#4
+ E: Also... what happens after I seduce him?
+ R: и ещё... что будет после того, \n как я его соблазню?
+69 r294#6
+ E: What happens after I seduce him?
+ R: что будет после того, как я \n его соблазню?
+70 r295#4
+ E: Once Kido starts coming on to you...
+ R: как только кидо начнёт к тебе \n приставать...
+71 r295#6
+ E: Once Kido starts coming on to you,\nwe'll catch it all on the hidden camera...
+ R: как только кидо начнёт к тебе приставать,\nмы всё это зафиксируем на скрытую камеру...
+72 r296#4
+ E: We'll catch it all on the camera.
+ R: мы всё это зафиксируем на камеру.
+73 r296#6
+ E: Meaning...
+ R: то есть...
+74 r297#4
+ E: Meaning there will be evidence\nof his sexual harassment.
+ R: то есть, у нас будут доказательства\nего сексуальных домогательств.
+75 r297#6
+ E: We'll have evidence of\nsexual harassment.
+ R: у нас будут доказательства\nсексуальных домогательств.
+76 r298
+ E4: Yeah. Your job'll be\ndone at that point.
+ E6: Yup. Your job'll be done\nat that point.
+ R: да. на этом твоя работа\nбудет закончена.
+77 r299#4
+ E: All we'll need to do after that is use\nthe footage to lure him to Kamurocho.
+ R: всё, что нам нужно будет сделать после этого, — это использовать\nвидео, чтобы заманить его в камуротё.
+78 r299#6
+ E: After that, we'll use what leverage we have\nto lure him back to Kamurocho.
+ R: после этого мы используем имеющиеся у нас рычаги,\nчтобы заманить его обратно в камуротё.
+79 r300#4
+ E: Blackmailing, hm?
+ R: шантаж, хм?
+80 r300#6
+ E: To avoid a sex scandal?
+ R: чтобы избежать сексуального скандала?
+81 r301
+ E: <color=ｍonologue>(Secretly recording sexual harassment\nand blackmailing him with it? This is... a rush!)</color>
+ R: <color=ｍonologue>(тайно записывать сексуальные домогательства\nи шантажировать его этим? это... волнительно!)</color>
+82 r302
+ E: Think you can handle it?
+ R: думаешь, ты справишься?
+83 r303#4
+ E: Don't worry. The more perverted things\nKido does, the more he'll suffer later.
+ R: не волнуйся. чем более извращённые вещи\nбудет делать кидо, тем больше он пострадает позже.
+84 r303#6
+ E: Don't worry. The more perverted things he does,\nthe more he'll suffer later.
+ R: не волнуйся. чем более извращённые вещи он будет делать,\nтем больше он пострадает позже.
+85 r304#4
+ E: Yeah, I guess.
+ R: да, наверное.
+86 r304#6
+ E: True, I guess.
+ R: наверное, да.
+87 r305#4
+ E: I'd rather keep his hands off of me as much as possible,\nthough. That'll be on you and your direction, Yagami-san.
+ R: я бы предпочла, чтобы он вообще меня не трогал,\nнасколько это возможно. это будет зависеть от тебя и твоих указаний, ягами-сан.
+88 r305#6
+ E: I'd rather keep his hands off of me if I can, though.\nThat'll be on you and your direction.
+ R: я бы предпочла, чтобы он вообще меня не трогал, если это возможно.\nэто будет зависеть от тебя и твоих указаний.
+89 r306
+ E4: Right. Anyway, you should head in.
+ E6: Right. Well, let's do this thing.
+ R: верно. ладно, давай сделаем это.
+90 r307#4
+ E: Can you hear me, Saori-san? First you're\ngonna want to go to the reception desk.
+ R: ты меня слышишь, саори-сан? сначала тебе нужно\nподойти к стойке регистрации.
+91 r307#6
+ E: Okay, can you hear me, Saori-san?\nFirst, take a look around the lobby.
+ R: хорошо, ты меня слышишь, саори-сан?\nсначала осмотрись в вестибюле.
+92 r308#4
+ E: Ask the lady there\nif you can interview Kido.
+ R: спроси у девушки там,\nможешь ли ты взять интервью у кидо.
+93 r308#6
+ E: Find the reception desk,\nand ask if you can interview Kido.
+ R: найди стойку регистрации\nи спроси, можешь ли ты взять интервью у кидо.
+94 r309
+ E4: Just make something up about wanting\nmore details on AD-9.
+ E6: Just make something up about\nwanting more details on AD-9.
+ R: просто придумай что-нибудь о том, что хочешь\nузнать больше подробностей об ad-9.
+95 r310#4
+ E: Sounds good.
+ R: хорошо.
+96 r310#6
+ E: Got it.
+ R: поняла.
+97 r311#4 [кальк]
+ E: Welcome, ma'am.\nDo you have an appointment?
+ R: добро пожаловать, мэм.\nу вас назначена встреча?
+98 r311#6
+ E: Welcome. Do you have an appointment?
+ R: добро пожаловать. у вас назначена встреча?
+99 r312#4
+ E: No. I was wondering if Director Kido\nwould be available for an interview.
+ R: нет. я хотела узнать, может ли директор кидо\nдать интервью.
+100 r312#6
+ E: No, I'm afraid not. I was hoping\nto interview Director Kido.
+ R: нет, боюсь, что нет. я надеялась\nвзять интервью у директора кидо.
+101 r313
+ E: And you are?
+ R: а вы кто?
+102 r314#4
+ E: A freelance journalist\nby the name of Shirosaki.
+ R: внештатный журналист\nпо имени сиросаки.
+103 r314#6
+ E: A freelance journalist by the name\nof Shirosaki.
+ R: внештатный журналист по имени\nсиросаки.
+104 r315#4
+ E: I wanted to speak with him about AD-9.
+ R: я хотела поговорить с ним об \n ad-9.
+105 r315#6
+ E: I wanted to speak with him\nabout AD-9.
+ R: я хотела поговорить с ним\nоб ad-9.
+106 r316 [кальк]
+ E: I'm terribly sorry, ma'am.\nI can't let you in without an appointment.
+ R: мне ужасно жаль, мэм.\nя не могу впустить вас без записи.
+107 r317
+ E: Oh, I see. In that case, um...
+ R: о, понятно. в таком случае, гм...
+108 r318#4
+ E: Don't be afraid to press\nthe issue, Saori-san.
+ R: не бойся настаивать\nна своём, саори-сан.
+109 r318#6
+ E: Saori-san, you can press the issue.
+ R: саори-сан, ты можешь настоять на своём.
+110 r319
+ E: I, um...
+ R: я, гм...
+111 r320#4
+ E: Director Kido is a very busy man.\nI'm sure you understand.
+ R: директор кидо очень занятой человек.\nя уверена, вы понимаете.
+112 r320#6
+ E: I'm sure you understand.\nDirector Kido is a very busy man.
+ R: уверен, ты понимаешь. \nдиректор кидо очень занятой человек.
+113 r321#4
+ E: It won't take long, I assure you.
+ R: уверяю тебя, это не займёт много \n времени.
+114 r321#6
+ E: But... I assure you, it won't take long...
+ R: но... уверяю вас, это не займёт \n много времени...
+115 r322
+ E: And I can wait if need be.
+ R: и я могу подождать, если потребуется.
+116 r323
+ E: Even so...
+ R: и всё же...

@@ -1,0 +1,176 @@
+## speech_list_judge_main_c12
+1 r734#4 [калька; калька]
+ -1 Don't worry.\nMe and Sugiura got it covered.  | не волнуйся.\nмы с сугиурой всё уладим.
+ E: Plan's good to go.\nJust gotta nail the execution...
+ O: план готов к исполнению.\nосталось только реализовать...
+ N: план готов к исполнению.\nосталось только всё не испортить...
+ W: «nail the execution» → не «осталось только реализовать»
+ +1 Get movin'. We'll have Kido make the call\nwhen you get to the Millennium Tower. | двигайтесь. мы скажем кидо позвонить,\nкогда вы доберётесь до башни тысячелетия.
+2 r741#4 [калька; калька]
+ -1 He'll get suspicious if we stay too close.\nLet's back off a bit. | он начнёт подозревать, если мы будем слишком близко.\nдавай немного отойдём.
+ E: How 'bout we switch for now? You go around\nand see if you can head where he's goin'.
+ O: как насчёт того, чтобы поменяться на время? ты обойди\nи посмотри, сможешь ли ты направиться туда, куда он идёт.
+ N: давай пока поменяемся? обойди его\nи попробуй выйти туда, куда он идёт.
+ W: «как насчёт того, чтобы... посмотри, сможешь ли ты направиться» — дословно; строки были слишком длинными
+ +1 Sounds good. | давай.
+3 r741#6 [калька; калька]
+ -1 He'll get suspicious if we stay too close.\nLet's back off a bit. | он начнёт подозревать, если мы будем слишком близко.\nдавай немного отойдём.
+ E: Okay, how 'bout we switch for now?\nYou see if you can head where he's goin'.
+ O: ладно, как насчёт того, чтобы поменяться на время?\nты посмотри, сможешь ли ты направиться туда, куда он идёт.
+ N: ладно, давай пока поменяемся?\nпопробуй выйти туда, куда он идёт.
+ W: то же
+ +1 Sounds good. | давай.
+4 r742#4 [калька; калька]
+ -1 How 'bout we switch for now? You go around\nand see if you can head where he's goin'. | давай пока поменяемся? обойди его\nи попробуй выйти туда, куда он идёт.
+ E: Sounds good.
+ O: звучит неплохо.
+ N: давай.
+ W: «sounds good» → не «звучит неплохо»
+ +1 There he is.\nComing right towards me. | вот он.\nидёт прямо на меня.
+5 r742#6 [калька; калька]
+ -1 Okay, how 'bout we switch for now?\nYou see if you can head where he's goin'. | ладно, давай пока поменяемся?\nпопробуй выйти туда, куда он идёт.
+ E: Sounds good.
+ O: звучит неплохо.
+ N: давай.
+ W: «sounds good» → не «звучит неплохо»
+ +1 Ishimatsu's right there.\nComing right toward me. | вон ишимацу.\nидёт прямо на меня.
+6 r743#4 [калька; калька]
+ -1 Sounds good. | давай.
+ E: There he is.\nComing right towards me.
+ O: вот он.\nидёт прямо ко мне.
+ N: вот он.\nидёт прямо на меня.
+ W: «coming right towards me» → «прямо на меня»
+ +1 All right. It's all on you now. | ладно. теперь всё зависит от тебя.
+7 r743#6 [калька; калька]
+ -1 Sounds good. | давай.
+ E: Ishimatsu's right there.\nComing right toward me.
+ O: ишимацу прямо там.\nидёт прямо ко мне.
+ N: вон ишимацу.\nидёт прямо на меня.
+ W: «ишимацу прямо там» — дословно
+ +1 All right. It's all on you now. | ладно. теперь всё зависит от тебя.
+8 r751#4 [калька; калька]
+ -1 You find the place? | нашёл место?
+ E: We've got a building that looks the part,\nat least. We're gonna head in.
+ O: у нас есть здание, которое выглядит подходящим,\nпо крайней мере. мы собираемся войти.
+ N: по крайней мере, нашли здание, похожее на то.\nмы заходим.
+ W: «у нас есть здание, которое выглядит подходящим» — дословно
+ +1 Be careful, man. | будь осторожен, мужик.
+9 r751#6 [калька; калька]
+ -1 Hey. You find the place? | эй. нашёл место?
+ E: A building that looks the part, at least.\nWe're gonna head in.
+ O: здание, которое выглядит подходящим, по крайней мере.\nмы собираемся войти.
+ N: по крайней мере, нашли здание, похожее на то.\nмы заходим.
+ W: то же
+ +1 Be careful, man. | будь осторожен, мужик.
+10 r753#4 [калька; калька]
+ -1 Be careful, man. | будь осторожен, мужик.
+ E: Yup, let's do it.
+ O: ага, давай сделаем это.
+ N: ага, пошли.
+ W: «let's do it» → не «давай сделаем это»
+ +1 Right. | верно.
+11 r757#4 [калька; калька]
+ -1 Hey, you think this counts\nas trespassing? | эй, как думаешь, это считается\nнезаконным проникновением?
+ E: ...More or less.
+ O: ...более или менее.
+ N: ...вроде того.
+ W: «more or less» → не «более или менее»
+ +1 Huh? Who the hell are you!? | а? ты ещё кто такой!?
+12 r757#6 [калька; калька]
+ -1 Hey, you think this counts\nas trespassing? | эй, как думаешь, это считается\nнезаконным проникновением?
+ E: ...More or less.
+ O: ...более или менее.
+ N: ...вроде того.
+ W: «more or less» → не «более или менее»
+ +1 Huh? Who the hell are you!? | а? ты ещё кто такой!?
+13 r760#6 [калька; калька]
+ -1 What's the plan, Yagami-san!? | какой план, ягами-сан!?
+ E: I say we tear through 'em!
+ O: я говорю, что мы прорвёмся через \n них!
+ N: предлагаю прорываться!
+ W: «я говорю, что мы прорвёмся через них» — дословно
+ +1 Well, I bet those weren't the last of 'em.\nIf anything, that was just the welcoming party. | ну, это наверняка были ещё не все.\nэто так, встречающая делегация.
+14 r761#4 [калька; калька]
+ -1 Only one thing to do.\nWe fight! | есть только один выход.\nбудем драться!
+ E: I bet those weren't the last of 'em, Yagami-san.\nIf anything that was just the welcoming party.
+ O: бьюсь об заклад, это были не последние из них, ягами-сан.\nесли уж на то пошло, это была просто приветственная вечеринка.
+ N: спорим, это были ещё не все, ягами-сан.\nэто так, встречающая делегация.
+ W: «бьюсь об заклад... приветственная вечеринка» — дословно
+ +1 They'll know we're here, too. Probably have\nweapons next time. Guns, worst case scenario. | они тоже знают, что мы здесь. в следующий раз\nпридут с оружием. а то и с пистолетами.
+15 r761#6 [калька; калька]
+ -1 I say we tear through 'em! | предлагаю прорываться!
+ E: Well, I bet those weren't the last of 'em.\nIf anything, that was just the welcoming party.
+ O: ну, держу пари, это были не последние из них.\nесли уж на то пошло, это была просто приветственная вечеринка.
+ N: ну, это наверняка были ещё не все.\nэто так, встречающая делегация.
+ W: то же
+ +1 They'll know we're here, too.\nThey'll be armed. Maybe even with guns. | они тоже знают, что мы здесь.\nони будут вооружены. может, даже пистолетами.
+16 r764#4 [калька; калька]
+ -1 Who are these guys anyway? | кто вообще эти парни?
+ E: Bums off the street, if I had to guess.\nIchinose must've offered them a lot to do this...
+ O: если бы мне пришлось угадывать, то бродяги с улицы.\nичиносэ, должно быть, предложил им много, чтобы они это сделали...
+ N: скорее всего, бродяги с улицы.\nичиносэ, должно быть, щедро им заплатил...
+ W: «если бы мне пришлось угадывать» — дословно
+ +1 Yo, you guys okay in there? | эй, вы там в порядке?
+17 r764#6 [калька; калька]
+ -1 Who are these guys anyway? | кто вообще эти парни?
+ E: If I had to guess... the homeless of Kamurocho.\nProbably offered big payouts from Ichinose's pocket.
+ O: если бы мне пришлось угадывать... бездомные из камурочо.\nвероятно, им предложили большие выплаты из кармана ичиносэ.
+ N: скорее всего... бездомные из камурочо.\nнаверное, ичиносэ щедро им заплатил из своего кармана.
+ W: то же; «большие выплаты» — канцелярит
+ +1 Yo, you okay in there, Tak? | эй, ты там в порядке, так?
+18 r766#4 [калька; калька]
+ -1 Yo, you guys okay in there? | эй, вы там в порядке?
+ E: Yup, we're right on track.
+ O: да, мы прямо по курсу.
+ N: да, всё идёт по плану.
+ W: «right on track» → не «прямо по курсу»
+ +1 They've got guards, too.\nThere's gotta be something here. | у них тоже есть охрана.\nздесь точно что-то есть.
+19 r766#6 [калька; калька]
+ -1 Yo, you okay in there, Tak? | эй, ты там в порядке, так?
+ E: Yup, we're right on track.
+ O: да, мы прямо по курсу.
+ N: да, всё идёт по плану.
+ W: «right on track» → не «прямо по курсу»
+ +1 They've got guards, too.\nThere's gotta be something here. | у них тоже есть охрана.\nздесь точно что-то есть.
+20 r769#4 [калька; калька]
+ -1 Something like a secret lab, maybe? | что-то вроде секретной лаборатории, может быть?
+ E: It'd be the perfect place.
+ O: это было бы идеальным местом.
+ N: место идеальное.
+ W: «it'd be the perfect place» → не «это было бы идеальным местом»
+ +1 It's so dark, you could carry a corpse\nin here and nobody'd ever know. | здесь так темно, что можно пронести\nтруп, и никто никогда не узнает.
+21 r769#6 [калька; калька]
+ -1 Shono's secret lab?  | секретная лаборатория сёно?
+ E: There's even a car here.\nIt'd be the perfect place.
+ O: здесь даже есть машина.\nэто было бы идеальным местом.
+ N: здесь даже есть машина.\nместо идеальное.
+ W: то же
+ +1 It's dark enough that you could\ncarry a corpse through unnoticed. | здесь так темно, что можно\nпронести труп незамеченным.
+22 r774#4 [калька; калька]
+ -1 Actually... | вообще-то...
+ E: I just thought of something. Can you call\nMafuyu for me? Get her over here.
+ O: я только что кое-что придумал. можешь позвонить\nмафую? приведи её сюда.
+ N: я только что кое-что придумал. можешь позвонить\nмафую? попроси её приехать сюда.
+ W: «get her over here» → не «приведи её сюда»
+ +1 And tell her to bring the cops. | и скажи ей, чтобы привела копов.
+23 r787#4 [калька; калька]
+ -1 Hold on. We shouldn't go in there\nwithout a light. | погоди. нам не стоит идти туда\nбез света.
+ E: Who knows what's gonna be in here.\nLet's be careful.
+ O: кто знает, что там будет.\nдавай будем осторожны.
+ N: кто знает, что там будет.\nдавай осторожнее.
+ W: «let's be careful» → не «давай будем осторожны»
+ +1 Dammit, I stepped in a puddle. | чёрт, я наступил в лужу.
+24 r802#4 [калька; калька]
+ -1 Aww, only two more minutes\n'til the pain's over! | о, всего две минуты,\nпока боль не закончится!
+ E: Tick tock! One minute to live!
+ O: тик-так! одна минута до смерти!
+ N: тик-так! жить осталась минута!
+ W: «one minute to live» → не «одна минута до смерти»
+ +1 (I can't abandon Sugiura!) | (я не могу бросить сугиуру!)
+25 r806#4 [калька; калька]
+ -1 Sugiura! Are you okay!? | сугиура! ты в порядке!?
+ E: ...Yeah, somehow.\nI owe you one, man.
+ O: ...да, каким-то образом.\nя твой должник, чувак.
+ N: ...да, вроде живой.\nя твой должник, чувак.
+ W: «somehow» → не «каким-то образом»
+ +1 Don't mention it.\nC'mon, let's keep going. | не стоит благодарности.\nпошли, продолжаем.
