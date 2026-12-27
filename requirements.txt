@@ -1,0 +1,2 @@
+Pillow==13.0.0
+ispc_texcomp==1.0.1
