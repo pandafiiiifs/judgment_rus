@@ -1,0 +1,649 @@
+﻿index	file	id	en	before	after
+0	en/access_type.bin	talk:info	Talk	Говорить	Поговорить
+1	en/access_type.bin	check:info	Examine	Изучите	Осмотреть
+2	en/access_type.bin	look:info	Look	Смотреть	Посмотреть
+3	en/access_type.bin	listen:info	Listen	Слушать	Послушать
+16	en/access_type.bin	mg_batting:info	Enter	Введите	Войти
+17	en/access_type.bin	mg_karaoke:info	Talk	Говорите	Поговорить
+23	en/access_type.bin	stand:info	Stand	Стоять	Встать
+24	en/access_type.bin	go_2f:info	To 2F	На 2f	На 2-й этаж
+25	en/access_type.bin	go_1f:info	To 1F	На 1f	На 1-й этаж
+26	en/access_type.bin	go_kannrai:info	To Kanrai	К канраю	В «Канрай»
+28	en/access_type.bin	daynight:info	Pass Time	Провести время	Скоротать время
+37	en/access_type.bin	go_fusion:info	To Video Booth	В видео-будку	В видеокабинку
+39	en/access_type.bin	go_atenshi:info	To Earth Angel	За земного ангела	В «Земной ангел»
+40	en/access_type.bin	go_shellac:info	To Shellac	За шеллак	В «Шеллак»
+41	en/access_type.bin	go_sai:info	To Purgatory	В чистилище	В «Чистилище»
+42	en/access_type.bin	go_grand:info	To the Grand	За гранд	В «Гранд»
+43	en/access_type.bin	go_keima:info	To Keima	За кейму	В «Кэйму»
+44	en/access_type.bin	go_forshaine:info	To Four Shine	to four shine	В «Фор Шайн»
+45	en/access_type.bin	go_stardust:info	To Stardust	to stardust	В «Стардаст»
+48	en/access_type.bin	shop:info	Talk	Говори	Поговорить
+50	en/access_type.bin	itembox:info	Equipment Box	Ящик с оборудованием	Ящик со снаряжением
+52	en/access_type.bin	mg_vf2:info	Virtua Fighter 2: Normal	virtua fighter 2: normal	virtua fighter 2: обычный
+54	en/access_type.bin	mg_chip:info	Talk	Разговор	Поговорить
+55	en/access_type.bin	mg_kifuda:info	Talk	Разговор	Поговорить
+56	en/access_type.bin	mg_uketuke:info	Talk	Разговор	Поговорить
+57	en/access_type.bin	mg_keihin:info	Talk	Говорить	Поговорить
+58	en/access_type.bin	mg_cabaret_island:info	Talk	Говорить	Поговорить
+59	en/access_type.bin	mg_cabaret_island_event:info	Talk	Разговор	Поговорить
+61	en/access_type.bin	locker:info	Examine	Изучить	Осмотреть
+68	en/access_type.bin	mg_bouncer:info	Talk	Говорить	Поговорить
+69	en/access_type.bin	mg_video:info	Talk	Разговор	Поговорить
+72	en/access_type.bin	mg_vf2_easy:info	Virtua Fighter 2: Easy	virtua fighter 2: легко	virtua fighter 2: лёгкий
+73	en/access_type.bin	mg_vf21:info	Virtua Fighter 2.1: Normal	virtua fighter 2.1: normal	virtua fighter 2.1: обычный
+74	en/access_type.bin	mg_vf21_easy:info	Virtua Fighter 2.1: Easy	virtua fighter 2.1: easy	virtua fighter 2.1: лёгкий
+75	en/access_type.bin	go_emoto:info	To Emoto Clinic	В клинику эмото	В клинику Эмото
+76	en/access_type.bin	check_notri:info	Examine	Изучите	Осмотреть
+78	en/access_type.bin	go_stijl:info	To Stijl	to stijl	В бар «Стиль»
+79	en/access_type.bin	go_aoi:info	To Aoi	to aoi	В «Аой»
+80	en/access_type.bin	mg_cabaret_island_shop:info	Partner	Партнер	Партнёр
+85	en/access_type.bin	atm:info	Deposit	Депозит	Внести деньги
+87	en/access_type.bin	use:info	Use	Используйте	Использовать
+89	en/access_type.bin	yagami_jimusho:info	Rest	Отдых	Отдохнуть
+90	en/access_type.bin	drone_race:info	Talk	Поговорим	Поговорить
+92	en/access_type.bin	delivery_box:info	Examine	Изучите	Осмотреть
+107	en/access_type.bin	record_player:info	Listen	Слушать	Послушать
+108	en/access_type.bin	gacha:info	Examine	Осмотрите	Осмотреть
+111	en/access_type.bin	smoking:info	Smoke	Курить	Покурить
+112	en/access_type.bin	rest:info	Rest	Отдых	Отдохнуть
+113	en/access_type.bin	treatment:info	Heal	Исцеление	Подлечиться
+114	en/access_type.bin	unlocking_order:info	Lockpicking Client	Клиент для отмычек	Заказ на вскрытие замка
+148	en/asset_asset_name_judge.bin	_e38393e383bce383abe6a8bd:arms_name	Beer Keg	Пивной кег	Пивная бочка
+237	en/asset_asset_name_judge.bin	_e5bf9ce9be8de381aee38388e383b3e38395e382a1e383bc:arms_name	Yinglong Tonfa	Тонфа инлун	Тонфа «Инлун»
+259	en/auth.bin	a01_010:cinema_telop/#2:#4	Yes, I understand completely.	Да, я всё понял.	Да, я вас прекрасно понимаю.
+261	en/auth.bin	a01_010:cinema_telop/#3:#4	We'll absolutely be able\nto help you out with that.	Мы обязательно сможем вам с этим\nпомочь.	С этим мы вам точно поможем.
+262	en/auth.bin	a01_010:cinema_telop/#3:#5	Yes, of course we can\nhelp you with that.	Да, конечно, мы можем вам помочь.	Да, конечно, мы вам поможем.
+265	en/auth.bin	a01_010:cinema_telop/#5:#4	Oh, you must be\ntalking about Yagami.	О, вы, должно быть, говорите о\nЯгами.	А, вы, наверное, про Ягами.
+266	en/auth.bin	a01_010:cinema_telop/#5:#5	Hm? Oh... You mean Yagami?	Хм? О... вы имеете в виду\nЯгами?	Хм? А... Вы про Ягами?
+267	en/auth.bin	a01_010:cinema_telop/#7:#4	Absolutely. We appreciate any interest\nyou might have, but it's just, uh...	Конечно. Мы ценим ваш интерес, но\nдело в том, что...	Конечно, нам очень приятно,\nчто вы обратились к нам, но...
+268	en/auth.bin	a01_010:cinema_telop/#7:#5	I'm terribly sorry, but I'm afraid\nhe's all tied up for a while.	Мне ужасно жаль, но боюсь, что\nон сейчас занят.	Прошу прощения, но боюсь,\nон ещё долго будет занят.
+269	en/auth.bin	a01_010:cinema_telop/#8:#4	Wow, you know, it must be\nso niiice to be a rockstar.	Ух ты, наверное, так приятно быть\nрок-звездой.	Эх, хорошо, наверно,\nбыть рок-звездой!
+270	en/auth.bin	a01_010:cinema_telop/#8:#5	Come on, how long is\nYagami fever going to last?	"Ну и долго ещё эта ""ягамимания""\nпродлится?"	Ну и долго ещё все будут\nс ума сходить по Ягами?
+273	en/auth.bin	a01_010:cinema_telop/#10:#4	Genda Law, Saori speaking.	"Юридическая фирма ""Генда"", говорит Саори."	Адвокатская контора «Генда».\nСаори слушает.
+274	en/auth.bin	a01_010:cinema_telop/#10:#5	Genda Law Office.	"Юридическая фирма ""Генда""."	Адвокатская контора «Генда».
+275	en/auth.bin	a01_010:cinema_telop/#11:#4	Yes. Yagami is currently\nemployed by our firm.	Да. Ягами в настоящее время работает\nв нашей фирме.	Да, Ягами сейчас у нас работает.
+276	en/auth.bin	a01_010:cinema_telop/#11:#5	Yes. Yagami is on our staff here.	Да. Ягами у нас в штате.	Да, Ягами у нас в штате.
+279	en/auth.bin	a01_010:cinema_telop/#13:#4	Guess everyone wants a lawyer\nwho can win, huh.	Наверное, все хотят адвоката, который может\nвыиграть дело, да?	Все хотят адвоката, который\nумеет выигрывать дела, да?
+280	en/auth.bin	a01_010:cinema_telop/#13:#5	Everyone wants a lawyer\nwho can win a defense, huh?	Все хотят адвоката, который может выиграть\nзащиту, да?	Всем подавай адвоката,\nкоторый добьётся оправдания, да?
+283	en/auth.bin	a01_010:cinema_telop/#15:#4	Hey, throw me a bone.	Эй, дай хоть слово сказать.	Да ладно вам.
+284	en/auth.bin	a01_010:cinema_telop/#15:#5	Gimme a break.	Дайте мне передохнуть.	Ну хватит уже.
+285	en/auth.bin	a01_010:cinema_telop/#16:#4	I never would've won without\na hand from these two.	Я бы никогда не выиграл без\nпомощи этих двоих.	Без этих двоих я бы ни за что\nне выиграл дело.
+286	en/auth.bin	a01_010:cinema_telop/#16:#5	I just had a lot of luck\non my side on that one.	Мне просто очень повезло в этом\nделе.	Мне тогда просто очень повезло.
+289	en/auth.bin	a01_010:cinema_telop/#18:#4	99 percent of these cases\nend up in convictions.	99 процентов этих дел заканчиваются обвинительными\nприговорами.	В 99 процентах таких дел\nвыносят обвинительный приговор.
+290	en/auth.bin	a01_010:cinema_telop/#18:#5	Especially considering 99%\nof trials end in convictions.	Особенно учитывая, что 99% судебных процессов\nзаканчиваются обвинительными приговорами.	Ещё бы. Ведь в 99% случаев\nсуд выносит обвинительный приговор.
+291	en/auth.bin	a01_010:cinema_telop/#19:#4	It makes an acquittal a big deal,\neven if it was just luck.	Это делает оправдательный приговор большим делом,\nдаже если это была просто удача.	Так что добиться оправдания —\nуже подвиг. Даже если повезло.
+292	en/auth.bin	a01_010:cinema_telop/#19:#5	So an acquittal's huge,\neven if it's just dumb luck.	Так что оправдательный приговор — это\nогромное событие, даже если это просто везение.	Оправдательный приговор — событие.\nДаже если тебе просто повезло.
+293	en/auth.bin	a01_010:cinema_telop/#20:#4	Talk about a lawyer being a hero.	Вот это адвокат-герой.	Тут любой адвокат станет героем.
+294	en/auth.bin	a01_010:cinema_telop/#20:#5	Any lawyer who pulls\nthat off is a hero.	Любой адвокат, который это провернёт, герой.	Добился оправдания — и ты герой.
+295	en/auth.bin	a01_010:cinema_telop/#21:#4	Makes even a former gangster\nlook good.	Даже бывший гангстер выглядит хорошо.	Даже если раньше был бандитом.
+296	en/auth.bin	a01_010:cinema_telop/#21:#5	Even ones who used to be thugs.	Даже те, кто раньше были бандитами.	Даже если в прошлом был хулиганом.
+299	en/auth.bin	a01_010:cinema_telop/#23:#4	Wipe that grin off your face.\nYou think you're better than us?	Сотри эту ухмылку со своего лица.\nДумаешь, ты лучше нас?	Хватит ухмыляться.\nДумаешь, ты лучше нас?
+300	en/auth.bin	a01_010:cinema_telop/#23:#5	"""You're right""!?\nDon't get cocky!"	"""Ты прав""!?\nНе зазнавайся!"	«Ты прав»?! Не зазнавайся!
+303	en/auth.bin	a01_010:cinema_telop/#25:#4	Could've fooled me.	Мог бы и обмануть.	А по тебе и не скажешь.
+304	en/auth.bin	a01_010:cinema_telop/#25:#5	Sure looks like it from\nwhere I'm sitting.	С моей стороны так и выглядит.	А по-моему, именно так.
+305	en/auth.bin	a01_010:cinema_telop/#26:#4	You know,\nyou're not gonna win all of 'em.	Знаешь, ты не выиграешь все дела.	Только не думай, что выиграешь\nвсе дела подряд.
+306	en/auth.bin	a01_010:cinema_telop/#26:#5	Y'know, you're not\ngonna win every time.	Знаешь, ты не будешь выигрывать каждый\nраз.	Учти, каждый раз побеждать\nне получится.
+307	en/auth.bin	a01_010:cinema_telop/#27:#4	Trust me pal,\nmy record's not...	Поверь мне, приятель, мой послужной список\nне...	Уж поверь, у меня самого\nне все дела...
+308	en/auth.bin	a01_010:cinema_telop/#27:#5	As your senpai, I'm warning you.	Как твой семпай, я тебя предупреждаю.	Я тебя как старший коллега\nпредупреждаю.
+312	en/auth.bin	a01_010:cinema_telop/#29:#5	Warning received, thank you.	Предупреждение принято, спасибо.	Я тебя услышал, спасибо.
+313	en/auth.bin	a01_010:cinema_telop/#30:#4	Hmph.	Хмф.	Хм.
+314	en/auth.bin	a01_010:cinema_telop/#30:#5	Hmph.	Хмф.	Хм.
+316	en/auth.bin	a01_010:cinema_telop/#31:#5	If you need someone right now,\nShintani is available.	Если вам нужен кто-то прямо сейчас,\nСинтани свободен.	Если вам срочно,\nСинтани сейчас свободен.
+317	en/auth.bin	a01_010:cinema_telop/#32:#4	Yes! You bet.\nHe's more experienced.	Да! Конечно. Он более опытный.	Да, конечно! У него больше опыта.
+318	en/auth.bin	a01_010:cinema_telop/#32:#5	Yes, he's more experienced than Yagami.	Да, он более опытный, чем Ягами.	Да, у него больше опыта, чем у Ягами.
+319	en/auth.bin	a01_010:cinema_telop/#33:#4	Are you hearing that?\nNow I'm getting tossed your goddamn leftovers.	Вы это слышите? Теперь мне подбрасывают\nваши чёртовы объедки.	Слышишь? Теперь мне, чёрт возьми,\nобъедки с твоего стола достаются.
+320	en/auth.bin	a01_010:cinema_telop/#33:#5	You hearing this?\nLooks like I'm getting your scraps.	Слышишь? Похоже, мне достаются твои объедки.	Слышишь? Мне теперь\nза тобой объедки подбирать?
+321	en/auth.bin	a01_010:cinema_telop/#34:#4	Shut up, man...	Заткнись, чувак...	Да заткнись ты уже...
+323	en/auth.bin	a01_010:cinema_telop/#35:#4	Okay.\nAnd you're sure?	Хорошо. И ты уверен?	Хорошо. Вы уверены?
+324	en/auth.bin	a01_010:cinema_telop/#35:#5	Oh no... You're sure?	О нет... ты уверен?	Что вы... Вы уверены?
+325	en/auth.bin	a01_010:cinema_telop/#36:#4	But that just can't be right.	Но это просто не может быть\nправдой.	Да этого просто не может быть.
+326	en/auth.bin	a01_010:cinema_telop/#36:#5	Yes, it's just hard to believe...	Да, просто трудно поверить...	Да, просто с трудом верится...
+327	en/auth.bin	a01_010:cinema_telop/#37:#4	He's as skilled as they come.\nTrust me.	Он очень опытный. Поверь мне.	Поверьте, он один из лучших.
+328	en/auth.bin	a01_010:cinema_telop/#37:#5	No, he's never gotten an acquittal.\nThey're quite rare, you know.	Нет, он никогда не добивался оправдательного\nприговора. Они довольно редки, знаешь ли.	Нет, оправдания он ещё не добивался.\nНо это вообще большая редкость.
+329	en/auth.bin	a01_010:cinema_telop/#38:#4	Well no, he hasn't won any cases.\nYou know how rare that is?	Нет, он не выиграл ни одного\nдела. Представляешь, насколько это редко?	Нет, пока ни одного. Вы знаете,\nкак редко удаётся выиграть дело?
+330	en/auth.bin	a01_010:cinema_telop/#38:#5	Don't you know?\nIn Japan, 99.9% of court cases end in convictions.	Разве ты не знаешь? В Японии\n99,9% судебных дел заканчиваются обвинительными приговорами.	Вы разве не знаете? В Японии в 99,9%\nслучаев суд выносит обвинительный приговор.
+331	en/auth.bin	a01_010:cinema_telop/#39:#4	Haven't you heard? 99.9% of criminal court\ncases end with the defendant behind bars.	Разве ты не слышал? 99,9% уголовных\nдел заканчиваются тем, что подсудимый оказывается за решёткой.	Вы разве не слышали? В 99,9% уголовных\nдел подсудимый оказывается за решёткой.
+332	en/auth.bin	a01_010:cinema_telop/#39:#5	Kind of ridiculous, isn't it?	Довольно нелепо, не так ли?	Смехотворно, правда?
+333	en/auth.bin	a01_010:cinema_telop/#40:#4	Pretty ridiculous, right?\nWhat? Oh...	Довольно нелепо, правда? Что? О...	Смешно, правда?\nЧто? А...
+335	en/auth.bin	a01_010:cinema_telop/#41:#4	You still want Yagami, though.	Но вы всё равно хотите Ягами.	Но вам всё равно нужен Ягами.
+336	en/auth.bin	a01_010:cinema_telop/#41:#5	You'll only take Yagami?	Вы возьмёте только Ягами?	Только Ягами, и больше никто?
+337	en/auth.bin	a01_010:cinema_telop/#42:#4	Man I am so done.	Я так устал от этого.	Всё, с меня хватит.
+339	en/auth.bin	a01_010:cinema_telop/#43:#4	Hey! Can it!	Эй! Прекратите!	Эй! А ну тихо!
+343	en/auth.bin	a01_010:cinema_telop/#45:#4	And you're absolutely sure?	И вы абсолютно уверены?	Вы совершенно уверены?
+344	en/auth.bin	a01_010:cinema_telop/#45:#5	There's no doubt about it?	В этом нет никаких сомнений?	Никаких сомнений?
+347	en/auth.bin	a01_010:cinema_telop/#47:#4	I'll tell him.	Я скажу ему.	Я ему передам.
+348	en/auth.bin	a01_010:cinema_telop/#47:#5	I'll tell him.	Я скажу ему.	Я ему передам.
+349	en/auth.bin	a01_010:cinema_telop/#48:#4	Who was that?	Кто это был?	Кто звонил?
+351	en/auth.bin	a01_010:cinema_telop/#49:#4	Another call for Yagami-sensei.	Ещё один звонок для Ягами-сенсея.	Опять звонят Ягами-сенсею.
+352	en/auth.bin	a01_010:cinema_telop/#49:#5	It's a job for Yagami-sensei.	Это работа для Ягами-сенсея.	Для Ягами-сенсея есть дело.
+353	en/auth.bin	a01_010:cinema_telop/#50:#4	Big whoop.	Большое дело.	Подумаешь.
+354	en/auth.bin	a01_010:cinema_telop/#50:#5	Big surprise.	Большой сюрприз.	Вот так неожиданность.
+355	en/auth.bin	a01_010:cinema_telop/#51:#4	But the client is... Shinpei Okubo.	Но клиент... Синпей Окубо.	Вот только клиент... Синпей Окубо.
+361	en/auth.bin	a01_010:cinema_telop/#54:#4	Not sure I believe that.\nOkubo's a free man now.	Не уверен, что верю этому. Окубо\nсейчас на свободе.	Не может быть.\nОкубо же на свободе.
+362	en/auth.bin	a01_010:cinema_telop/#54:#5	Shinpei Okubo...\nYou mean the guy he just got acquitted?	Синпей Окубо... вы имеете в виду\nтого парня, которого он только что оправдал?	Синпей Окубо... Тот, кого недавно\nоправдали благодаря Ягами?
+365	en/auth.bin	a01_010:cinema_telop/#56:#4	Come on.\nWe already proved he was innocent, right?	Да ладно. Мы уже доказали, что\nон невиновен, верно?	Погодите. Мы же уже доказали,\nчто он невиновен?
+366	en/auth.bin	a01_010:cinema_telop/#56:#5	Wait, but I already—	Подождите, но я уже—	Но я же уже...
+367	en/auth.bin	a01_010:cinema_telop/#57:#4	It's a new case.\nHe's being processed right now.	Это новое дело. Его сейчас допрашивают.	Это другое дело.\nСейчас оформляют задержание.
+368	en/auth.bin	a01_010:cinema_telop/#57:#5	It's a new charge.　	Это новое обвинение.	Ему предъявили новое обвинение.
+370	en/auth.bin	a01_010:cinema_telop/#58:#5	Just now, Okubo stabbed his girlfriend\nand set her place on fire with gasoline.	Только что Окубо зарезал свою девушку\nи поджёг её квартиру бензином.	Окубо только что зарезал свою девушку,\nоблил её квартиру бензином и поджёг.
+372	en/auth.bin	a01_010:cinema_telop/#59:#5	You've gotta be kidding me!	Вы, должно быть, шутите!	Вы шутите?!
+374	en/auth.bin	a01_010:cinema_telop/#60:#5	When you say he\nstabbed his girlfriend...	Когда вы говорите, что он зарезал\nсвою девушку...	Его девушку? То есть...
+375	en/auth.bin	a01_010:cinema_telop/#61:#4	I just don't understand it.	Я просто не понимаю этого.	В голове не укладывается.
+383	en/auth.bin	a01_010:cinema_telop/#65:#4	Move aside. It's not safe for you here.\nNow everyone clear out!	Отойдите. Здесь небезопасно. Всем уйти!	Отойдите, здесь опасно!\nВсе назад!
+384	en/auth.bin	a01_010:cinema_telop/#65:#5	Move it!\nGet away from the building! Move!	Шевелитесь! Отойдите от здания! Шевелитесь!	Живо! Отойдите от здания! Живо!
+387	en/auth.bin	a01_010:cinema_telop/#67:#4	My career as a lawyer died\nalongside Emi-chan...	Моя карьера адвоката умерла вместе с\nЭми-тян...	Вместе с Эми-тян умер и я как адвокат...
+388	en/auth.bin	a01_010:cinema_telop/#67:#5	My life as a lawyer died\nalongside Emi-chan...	Моя жизнь как адвоката умерла вместе\nс Эми-тян...	Вместе с Эми-тян умер и я как адвокат...
+389	en/auth.bin	a01_010:cinema_telop/#68:#4	Both murdered by Shinpei Okubo.	Оба убиты Синпеем Окубо.	Нас обоих убил Синпей Окубо.
+390	en/auth.bin	a01_010:cinema_telop/#68:#5	Both murdered by Shinpei Okubo,\nthe serial killer.	Оба убиты Синпеем Окубо, серийным убийцей.	Нас обоих убил серийный убийца\nСинпей Окубо.
+391	en/auth.bin	a01_020:cinema_telop/#1:#4	Come in, Kaito-san.	Заходи, Кайто-сан.	Кайто-сан, приём.
+394	en/auth.bin	a01_020:cinema_telop/#2:#5	Kaito-san, status?	Кайто-сан, статус?	Кайто-сан, как у тебя дела?
+395	en/auth.bin	a01_020:cinema_telop/#3:#4	Yup, right by the Don Quijote.	Ага, прямо у дон кихота.	Ага, прямо у «Дон Кихота».
+396	en/auth.bin	a01_020:cinema_telop/#3:#5	Almost there.\nI'm near Don Quijote.	Почти на месте. Я рядом с\nдон кихотом.	Почти на месте.\nЯ у «Дон Кихота».
+399	en/auth.bin	a01_020:cinema_telop/#5:#4	You just about see our man?	Ты уже видишь нашего человека?	Ну что, видишь нашего приятеля?
+405	en/auth.bin	a01_020:cinema_telop/#8:#4	You're getting good at this.\nAlmost like a pro.	Ты хорошо справляешься. Почти как профессионал.	А ты уже наловчился.\nПочти как профи.
+406	en/auth.bin	a01_020:cinema_telop/#8:#5	You've gotten pretty good at this.	Ты неплохо справляешься.	А ты здорово наловчился.
+407	en/auth.bin	a01_020:cinema_telop/#9:#4	Wow, thanks. I always dreamed\nof bein' a professional stalker.	Вау, спасибо. Я всегда мечтал стать\nпрофессиональным сталкером.	Ну спасибо. Всю жизнь мечтал\nстать профессиональным шпиком.
+408	en/auth.bin	a01_020:cinema_telop/#9:#5	Oh yeah, so good I scare myself.	О да, настолько хорошо, что сам\nсебя пугаю.	Ага. Сам себя боюсь.
+409	en/auth.bin	a01_020:cinema_telop/#10:#4	Not sure I'd call it that.	Не уверен, что назвал бы это\nтак.	Я бы это так не назвал.
+410	en/auth.bin	a01_020:cinema_telop/#10:#5	I wouldn't go that far.	Я бы так далеко не зашёл.	Ну, я бы так не сказал.
+411	en/auth.bin	a01_020:cinema_telop/#11:#4	You gotta admit,\nthis is crazy, though.	Должен признать, это безумие.	А всё-таки согласись,\nбред какой-то.
+412	en/auth.bin	a01_020:cinema_telop/#11:#5	Still, can you believe this?	И всё же, можешь в это\nповерить?	Ты только вдумайся.
+415	en/auth.bin	a01_020:cinema_telop/#13:#4	You only see that shit on TV.	Такое только по телевизору увидишь.	Такую хрень только по телеку и увидишь.
+416	en/auth.bin	a01_020:cinema_telop/#13:#5	This is TV level stuff right here.	Это прямо как в кино.	Прямо как в сериале.
+417	en/auth.bin	a01_020:cinema_telop/#14:#4	Crazy or not...\nStay focused.	Безумие или нет... сосредоточься.	Бред не бред, а ты не отвлекайся.
+419	en/auth.bin	a01_020:cinema_telop/#15:#4	All right,\nI'll join up with you soon.	Хорошо, я скоро к тебе присоединюсь.	Ладно, я скоро подойду.
+423	en/auth.bin	a01_020:cinema_telop/#17:#4	Step aside, old man!	Отойди, старик!	С дороги, дед!
+424	en/auth.bin	a01_020:cinema_telop/#17:#5	Move it, old guy!	Пошевеливайся, дед!	Посторонись, дед!
+427	en/auth.bin	a01_020:cinema_telop/#19:#4	Hey asshole, he said move!	Эй, мудак, он сказал отойти!	Эй, мудак, тебе сказали отойти!
+435	en/auth.bin	a01_020:cinema_telop/#23:#4	The hell's his problem?	Какого чёрта с ним такое?	Да что с ним, чёрт возьми?
+437	en/auth.bin	a01_020:cinema_telop/#24:#4	What's goin' on\nback there, buddy?	Что там происходит, приятель?	Эй, что у тебя там творится?
+438	en/auth.bin	a01_020:cinema_telop/#24:#5	Hey, what are you doing, Tak?	Эй, что ты делаешь, Так?	Эй, Так, ты там чего?
+439	en/auth.bin	a01_020:cinema_telop/#25:#4	Uh... Looks like I need to\nteach these punks a little lesson.	Э-э... похоже, мне нужно преподать этим\nпанкам небольшой урок.	Да тут надо парочку отморозков\nпроучить.
+440	en/auth.bin	a01_020:cinema_telop/#25:#5	Some punks picked a fight\nand I reflexed...	Какие-то панки затеяли драку, и у\nменя сработал рефлекс...	Ко мне тут отморозки полезли.\nНу и сработал рефлекс...
+441	en/auth.bin	a01_020:cinema_telop/#26:#4	"""Need to?"" Didn't you tell\nme to keep my head down?"	"""Нужно?"" Разве ты не говорил мне\nне высовываться?"	«Надо»? А кто мне говорил\nне высовываться?
+442	en/auth.bin	a01_020:cinema_telop/#26:#5	You reflexed? Weren't you the one\ntelling me to be careful?	Рефлекс? Разве не ты говорил мне\nбыть осторожным?	Рефлекс? А кто мне говорил\nбыть осторожнее?
+443	en/auth.bin	a01_020:cinema_telop/#27:#4	Hey, who are you calling punks,\nyou homeless piece of shit?	Эй, кого ты называешь панками, ты,\nбездомный кусок дерьма?	Ты кого отморозками назвал,\nбомж драный?!
+444	en/auth.bin	a01_020:cinema_telop/#27:#5	Who're you calling a punk, asshole?	Кого ты называешь панком, мудак?	Кого ты назвал отморозком, мудак?!
+448	en/auth.bin	a01_020:cinema_telop/#29:#5	My bad, Kaito-san.\nI'll catch up soon.	Мои извинения, Кайто-сан. Скоро догоню.	Извини, Кайто-сан. Скоро догоню.
+450	en/auth.bin	a01_020:cinema_telop/#30:#5	Get it together, man.	Возьми себя в руки, чувак.	Да соберись ты уже!
+451	en/auth.bin	a01_020:cinema_telop/#31:#4	Get a load of him.\nMan, you seein' this shit?	Ты только посмотри на него. Ты\nвидишь это дерьмо?	Ты глянь на него!\nВидал, что он творит?
+452	en/auth.bin	a01_020:cinema_telop/#31:#5	What the hell!?\nIs this guy for real right now?	Какого чёрта!? Этот парень серьёзно?	Какого чёрта?! Да он серьёзно?
+453	en/auth.bin	a01_020:cinema_telop/#32:#4	Heh, okay.\nOur boy's a movie star.	Хе, ладно. Наш парень кинозвезда.	Ого, да у нас тут кинозвезда!
+454	en/auth.bin	a01_020:cinema_telop/#32:#5	Hey, okay,\nwe'll go a round with ya!	Хей, ладно, давай сразимся!	Ну давай, померяемся силами!
+456	en/auth.bin	a01_020:cinema_telop/#33:#5	Achya, Achya!\nRight, dude!?	Ача, ача! Правда, чувак!?	Ача! Ача! Так, что ли?!
+457	en/auth.bin	a01_020:cinema_telop/#34:#4	You're a damn joke.	Ты чёртова шутка.	Ну ты и клоун.
+458	en/auth.bin	a01_020:cinema_telop/#34:#5	You dumbfuck...	Ты тупица...	Вот же долбоёб...
+459	en/auth.bin	a01_020:cinema_telop/#35:#4	Now let's do this thing!	А теперь давай сделаем это!	Ну всё, поехали!
+460	en/auth.bin	a01_020:cinema_telop/#35:#5	Let's kick his ass!	Давайте надерём ему задницу!	Надерём ему задницу!
+470	en/auth.bin	a01_025:cinema_telop/#5:#5	An alley heading toward Pink Street.	Переулок, ведущий к Розовой улице.	Я в переулке, который ведёт\nк Розовой улице.
+471	en/auth.bin	a01_025:cinema_telop/#6:#4	Crowd's thinnin' out.\nGet your ass over here.	Толпа редеет. Шевели задницей.	Народу всё меньше.\nТащи сюда свою задницу.
+472	en/auth.bin	a01_025:cinema_telop/#6:#5	Not too many people here.	Здесь не так много людей.	Тут уже почти никого.
+477	en/auth.bin	a01_025:cinema_telop/#9:#4	Any minute now he's gonna\nfigure out I'm shadowin' him.	С минуты на минуту он поймёт,\nчто я за ним слежу.	Он вот-вот заметит, что я за ним иду.
+478	en/auth.bin	a01_025:cinema_telop/#9:#5	He's gonna figure it out\nif it's just me on him.　	Он поймёт, если я буду один\nза ним следить.	Если я и дальше пойду за ним один,\nон меня засечёт.
+481	en/auth.bin	a01_030:cinema_telop/#2:#4	Didn't you say\nyou were a detective?	Разве ты не говорил, что ты\nдетектив?	Ты же вроде говорил, что ты детектив?
+485	en/auth.bin	a01_030:cinema_telop/#4:#4	I never said I'd field\nany questions, asshole.	Я никогда не говорил, что буду\nотвечать на какие-либо вопросы, мудак.	Я на допрос не подписывался, мудак.
+486	en/auth.bin	a01_030:cinema_telop/#4:#5	So now you wanna trade business cards?　	Так теперь ты хочешь обменяться визитками?	Может, ещё визитками обменяемся?
+489	en/auth.bin	a01_030:cinema_telop/#6:#4	Take a good look.\nNow do you believe me?	Внимательно посмотри. Теперь ты мне веришь?	Приглядись. Теперь веришь?
+490	en/auth.bin	a01_030:cinema_telop/#6:#5	From Kamurocho's Yagami Detective Agency.　	Из детективного агентства Ягами в Камурочо.	Детективное агентство «Ягами», Камурочо.
+491	en/auth.bin	a01_030:cinema_telop/#7:#4	So. Let's be civil here.	Итак. Давай по-хорошему.	Ну что, давай по-хорошему.
+492	en/auth.bin	a01_030:cinema_telop/#7:#5	Let's do this the easy way.	Давай сделаем это по-лёгкому.	Давай без лишних сложностей.
+493	en/auth.bin	a01_030:cinema_telop/#8:#4	Just hand over the cash, okay?\n150 grand sound good?	Просто отдайте деньги, ладно? 150 тысяч\nподойдёт?	Просто отдай деньги, ладно?\nСкажем, 150 тысяч.
+494	en/auth.bin	a01_030:cinema_telop/#8:#5	Hand over what you owe,\nand round it to 150k for my trouble.　	Отдай то, что должен, и округли\nдо 150 тысяч за мои хлопоты.	Верни долг. И за мои хлопоты\nокругли до 150 тысяч.
+497	en/auth.bin	a01_030:cinema_telop/#10:#4	You runnin' some\nkinda racket here?	Ты тут каким-то рэкетом занимаешься?	Вы что, рэкетом занимаетесь?
+503	en/auth.bin	a01_030:cinema_telop/#13:#4	You're gonna sue?	Ты подашь в суд?	В суд, говоришь?
+506	en/auth.bin	a01_030:cinema_telop/#14:#5	You think that's how this works? Huh!?	Ты думаешь, что так это работает?\nА!?	Думаешь, так всё просто? А?!
+507	en/auth.bin	a01_030:cinema_telop/#15:#4	Hold on, Kaito-san.	Подождите, Кайто-сан.	Постой, Кайто-сан.
+513	en/auth.bin	a01_030:cinema_telop/#18:#4	Oh yeah? Guess you know what'll\nhappen if you don't pay up then!	Ах да? Тогда ты понимаешь, что\nбудет, если не заплатишь!	Да ну? Тогда знаешь, что будет,\nесли не заплатишь!
+516	en/auth.bin	a01_030:cinema_telop/#19:#5	I'd listen, maybe.	Я бы послушал, пожалуй.	Я бы на твоём месте послушался.
+518	en/auth.bin	a01_030:cinema_telop/#20:#5	Unless you want to piss him off more?　	Если ты не хочешь разозлить его\nещё больше.	Или хочешь разозлить его ещё сильнее?
+521	en/auth.bin	a01_030:cinema_telop/#22:#4	I said all right!	Я сказал хорошо!	Да понял я, понял!
+523	en/auth.bin	a01_030:cinema_telop/#23:#4	Listen here, asshole.\nI'm gonna sue your ass into the goddamn ground.	Слушай сюда, мудак. Я засужу тебя\nдо чёртиков.	Слушай сюда, мудак.\nЯ тебя по судам затаскаю!
+524	en/auth.bin	a01_030:cinema_telop/#23:#5	You sure?\nYou take this, and I really will sue.	Уверен? Забирай это, и я действительно\nподам в суд.	Уверен? Возьмёшь деньги —\nя и правда подам в суд.
+527	en/auth.bin	a01_030:cinema_telop/#25:#4	Don't be so melodramatic.	Не будь таким мелодраматичным.	Не драматизируй.
+528	en/auth.bin	a01_030:cinema_telop/#25:#5	Looks like a nosebleed to me.	Похоже на кровотечение из носа.	По-моему, у тебя просто кровь из носа.
+529	en/auth.bin	a01_030:cinema_telop/#26:#4	I think we both know who\nthrew the first punch.	Думаю, мы оба знаем, кто нанёс\nпервый удар.	Мы оба знаем, кто первым ударил.
+530	en/auth.bin	a01_030:cinema_telop/#26:#5	And let's not forget who\nthrew the first punch.　	И давайте не будем забывать, кто\nнанёс первый удар.	А кто первым ударил, не забыл?
+531	en/auth.bin	a01_030:cinema_telop/#27:#4	No way I'm gonna let that slide!	Ни за что я это так\nне оставлю!	Я этого так не оставлю!
+532	en/auth.bin	a01_030:cinema_telop/#27:#5	No way, you hit me first!	Ни за что, ты ударил меня\nпервым!	Врёшь! Ты первый меня ударил!
+533	en/auth.bin	a01_030:cinema_telop/#28:#4	Just you watch.\nYou'll see, the court's gonna—	Посмотрим. Увидишь, суд—	Вот увидишь, суд ещё...
+534	en/auth.bin	a01_030:cinema_telop/#28:#5	Just you watch, the courts will—	Посмотрим, суды—	Ну погоди, в суде тебя...
+540	en/auth.bin	a01_030:cinema_telop/#31:#5	You said you were a detective...	Ты сказал, что ты детектив...	Ты же сказал, что ты детектив...
+544	en/auth.bin	a01_030:cinema_telop/#33:#5	Still wanna take this to court?	Всё ещё хочешь обратиться в суд?	Всё ещё хочешь судиться?
+547	en/auth.bin	a01_030:cinema_telop/#35:#4	You won't know what hit you.	Ты не поймёшь, что тебя ударило.	И глазом моргнуть не успеешь.
+549	en/auth.bin	a01_040:cinema_telop/#1:#4	Kamurocho.\nNo better place for a night out.	Камурочо. Нет лучшего места для ночных\nразвлечений.	Камурочо. Лучшего места,\nчтобы погулять ночью, не найти.
+550	en/auth.bin	a01_040:cinema_telop/#1:#5	There's no better place for a night\non the town than Kamurocho.	Нет лучшего места для ночных развлечений,\nчем Камурочо.	Хочешь погулять ночью?\nЛучше Камурочо места не найти.
+551	en/auth.bin	a01_040:cinema_telop/#2:#4	A neon city... But the brighter the lights,\nthe darker the shadows.	Город неоновых огней... но чем ярче\nогни, тем темнее тени.	Город неона... Но чем ярче огни,\nтем гуще тени.
+552	en/auth.bin	a01_040:cinema_telop/#2:#5	Here, bright neon lights make\neven darker shadows...	Здесь яркие неоновые огни создают ещё\nболее тёмные тени...	Здесь от яркого неона\nтени кажутся ещё гуще...
+553	en/auth.bin	a01_040:cinema_telop/#3:#4	The whole town's run by the toughest\nyakuza family out there, the Tojo Clan.	Весь город управляется самой крутой семьёй\nякудза, кланом Тодзё.	Здесь всем заправляет клан Тодзё —\nсамая влиятельная семья якудза в Японии.
+554	en/auth.bin	a01_040:cinema_telop/#3:#5	Japan's toughest yakuza, the Tojo Clan,\nkeeps an iron grip on this city.	Самые крутые якудза Японии, клан Тодзё,\nдержат этот город в ежовых рукавицах.	Клан Тодзё, сильнейшая группировка якудза\nв Японии, держит город в кулаке.
+555	en/auth.bin	a01_040:cinema_telop/#4:#4	And the deeper you dig,\nthe more interesting things get.	И чем глубже ты копаешь, тем\nинтереснее становится.	И чем глубже копнёшь,\nтем интереснее.
+556	en/auth.bin	a01_040:cinema_telop/#4:#5	Kamurocho gets more interesting\nthe deeper you go...	Камурочо становится интереснее, чем глубже ты\nкопаешь...	В Камурочо чем глубже копнёшь,\nтем интереснее...
+557	en/auth.bin	a01_040:cinema_telop/#5:#4	More dangerous, too.	И опаснее тоже.	И тем опаснее.
+558	en/auth.bin	a01_040:cinema_telop/#5:#5	...But more dangerous too.　	...Но и опаснее тоже.	...И тем опаснее.
+559	en/auth.bin	a01_040:cinema_telop/#6:#4	Take this burglary ring.\nJust a bunch of kids looking for kicks.	Взять эту банду грабителей. Просто кучка\nдетишек, ищущих острых ощущений.	Взять хоть эту шайку воров.\nПацаны просто ищут острых ощущений.
+560	en/auth.bin	a01_040:cinema_telop/#6:#5	Take this burglary gang.\nJust a bunch of kids doing it for kicks.	Взять эту банду грабителей. Просто кучка\nдетишек, которым это доставляет удовольствие.	Взять хоть эту шайку воров.\nПацаны воруют забавы ради.
+561	en/auth.bin	a01_040:cinema_telop/#7:#4	Word is they met on some sketchy website.\nNever even seen each other's faces.	Говорят, они познакомились на каком-то сомнительном\nсайте. Никогда даже не видели лиц друг друга.	Говорят, сошлись на каком-то мутном сайте.\nДаже в лицо друг друга не знают.
+562	en/auth.bin	a01_040:cinema_telop/#7:#5	Word is they met on some shady website\nand have never shown each other their faces.	Говорят, они познакомились на каком-то теневом\nсайте и никогда не показывали друг другу свои лица.	Говорят, познакомились на мутном сайте.\nДо сих пор друг другу лиц не показали.
+563	en/auth.bin	a01_040:cinema_telop/#8:#4	As for the cops...\nThey can't catch a single one.	Что касается копов... они не могут\nпоймать ни одного.	А копы... Так никого и не поймали.
+564	en/auth.bin	a01_040:cinema_telop/#8:#5	And the police can't even manage\nto catch a single one.　	А полиции не удаётся поймать ни\nодного.	А полиция до сих пор ни одного не поймала.
+565	en/auth.bin	a01_040:cinema_telop/#9:#4	The only thing anyone really cares about\nin Kamurocho these days, though...	Однако единственное, что действительно волнует всех\nв Камурочо в эти дни...	Только сейчас в Камурочо\nвсе говорят об одном...
+566	en/auth.bin	a01_040:cinema_telop/#9:#5	That said, the only thing anyone cares\nabout in Kamurocho these days...	Тем не менее, единственное, что волнует\nвсех в Камурочо в эти дни...	Впрочем, сейчас в Камурочо\nу всех на уме одно...
+567	en/auth.bin	a01_040:cinema_telop/#10:#4	...Is the murders.	...Это убийства.	...Об убийствах.
+568	en/auth.bin	a01_040:cinema_telop/#10:#5	...Is the serial murders.	...Это серийные убийства.	...Серия убийств.
+569	en/auth.bin	a01_040:cinema_telop/#11:#4	Over three months,\nthree Kansai yakuza have turned up dead.	За три месяца были найдены мёртвыми\nтри якудза из Кансая.	За три месяца нашли тела\nтроих якудза из Кансая.
+570	en/auth.bin	a01_040:cinema_telop/#11:#5	Over the last three months,\nthree Kansai yakuza have turned up dead.　	За последние три месяца были найдены\nмёртвыми три якудза из Кансая.	За последние три месяца нашли тела\nтроих якудза из Кансая.
+571	en/auth.bin	a01_040:cinema_telop/#12:#4	Most think it's the Tojo Clan making some\nkinda power move in the ongoing turf war.	Большинство считает, что это клан Тодзё\nделает какой-то силовой ход в продолжающейся войне за территорию.	Многие думают, что так клан Тодзё\nпытается взять верх в войне за территорию.
+572	en/auth.bin	a01_040:cinema_telop/#12:#5	Most think it's the Tojo Clan\nputting some muscle on Kansai.	Большинство считает, что это клан Тодзё\nпоказывает свою силу кансаю.	Многие считают, что это Тодзё\nтак давит на кансайцев.
+575	en/auth.bin	a01_040:cinema_telop/#14:#4	That's not the only thing, though.\nAll three of them were missing their eyes.	Но это не единственное. У всех\nтроих не хватало глаз.	Только вот что странно.\nУ всех троих выколоты глаза.
+576	en/auth.bin	a01_040:cinema_telop/#14:#5	Three yakuza, six eyes,\nall of them gone without a trace.	Три якудза, шесть глаз, все они\nпропали без следа.	Трое якудза. Шесть глаз.\nИ все шесть пропали бесследно.
+577	en/auth.bin	a01_040:cinema_telop/#15:#4	It's in one little corner of\nthis city that I run a detective agency.	В одном маленьком уголке этого города\nя управляю детективным агентством.	А у меня в одном из закоулков города\nсвоё детективное агентство.
+578	en/auth.bin	a01_040:cinema_telop/#15:#5	In one corner of this city,\nI run a detective agency.	В одном уголке этого города я\nуправляю детективным агентством.	А у меня в одном из уголков города\nсвоё детективное агентство.
+579	en/auth.bin	a01_040:cinema_telop/#16:#4	I work alongside my partner, Kaito-san.\nFunny enough, he's ex-Tojo.	Я работаю вместе со своим партнёром,\nКайто-сан. Забавно, что он бывший член Тодзё.	Мой напарник — Кайто-сан.\nЗабавно, но он и сам раньше был в Тодзё.
+580	en/auth.bin	a01_040:cinema_telop/#16:#5	An old aniki of mine works for me too.\nKaito-san, who's an ex-Tojo Clan yakuza.	Со мной также работает мой старый\nаники. Кайто-сан, бывший якудза клана Тодзё.	Со мной работает Кайто-сан, бывший якудза\nиз клана Тодзё. Он мне давно как брат.
+582	en/auth.bin	a01_040:cinema_telop/#17:#5	As for me...	Что касается меня...	А я...
+583	en/auth.bin	a01_040:cinema_telop/#18:#4	I'm Takayuki Yagami. Used to be a lawyer,\nbut I put that life behind me three years ago.	Я Такаюки Ягами. Раньше был адвокатом,\nно три года назад оставил эту жизнь позади.	Я Такаюки Ягами. Был адвокатом,\nно три года назад с этим завязал.
+584	en/auth.bin	a01_040:cinema_telop/#18:#5	I'm Takayuki Yagami. Three years ago,\nI put the legal life behind me.　	Я Такаюки Ягами. Три года назад\nя оставил юридическую жизнь позади.	Я Такаюки Ягами. Три года назад\nя ушёл из адвокатуры.
+585	en/auth.bin	a01_040:cinema_telop/#19:#4	As for my badge...	Что касается моего значка...	А мой адвокатский значок...
+587	en/auth.bin	a01_040:cinema_telop/#20:#4	It's barely even a\ndecoration at this point.	...Он едва ли даже украшение на\nданный момент.	...Теперь и на украшение-то\nс трудом тянет.
+588	en/auth.bin	a01_040:cinema_telop/#20:#5	...is just for decoration.　	...Просто для украшения.	...Разве что для красоты.
+596	en/auth.bin	a01_050:cinema_telop/#4:#5	Still finding trouble, Tak?　	Всё ещё находишь неприятности, Так?	Опять влип, Так?
+603	en/auth.bin	a01_050:cinema_telop/#8:#4	Our boy Tak here doesn't start\nshit without a real good reason.	Наш Так не начинает драку без\nвеской причины.	Наш Так без веской причины\nв драку не полезет.
+604	en/auth.bin	a01_050:cinema_telop/#8:#5	Tak here doesn't start shit\nwith punks for no reason.	Так не затевает драки с панками\nбез причины.	Наш Так без причины с уличной шпаной\nсвязываться не станет.
+607	en/auth.bin	a01_050:cinema_telop/#10:#4	It was you.\nYou dumbasses jumped the wrong guy.	Это были вы. Вы, тупицы, напали\nне на того парня.	Вы первые начали.\nНе на того нарвались, придурки.
+608	en/auth.bin	a01_050:cinema_telop/#10:#5	You idiots don't know who\nyou picked a fight with, do you?	Вы, идиоты, не знаете, с кем\nсвязались, не так ли?	Вы хоть поняли, придурки,\nс кем связались?
+611	en/auth.bin	a01_050:cinema_telop/#12:#4	You know this guy's like a son\nto the Matsugane patriarch, right?	Вы знаете, что этот парень как\nсын патриарху Мацугане, верно?	Да он главе семьи Мацугане как сын.\nВы хоть в курсе?
+612	en/auth.bin	a01_050:cinema_telop/#12:#5	You know this guy's like\na son to my patriarch?　	Вы знаете, что этот парень как\nсын моему патриарху?	Вы в курсе, что он моему боссу как сын?
+613	en/auth.bin	a01_050:cinema_telop/#13:#4	Know what I'm trying to say?\nAsshole.	Понимаете, о чём я? Мудак.	Дошло, к чему я клоню, мудак?
+614	en/auth.bin	a01_050:cinema_telop/#13:#5	Are you getting the picture?	Вы улавливаете?	Теперь дошло?
+615	en/auth.bin	a01_050:cinema_telop/#14:#4	C'mon cap, can't we just let it be?	Капитан, может, просто оставим всё как\nесть?	Да ладно, капитан. Может, хватит?
+616	en/auth.bin	a01_050:cinema_telop/#14:#5	C'mon, let's just leave it at that.　	Давай просто оставим всё как есть.	Давайте на этом и закончим.
+619	en/auth.bin	a01_050:cinema_telop/#16:#4	This right here...	Это прямо здесь...	Теперь на кону...
+621	en/auth.bin	a01_050:cinema_telop/#17:#4	Just became a matter of\nMatsugane Family honor.	...Только что стало вопросом чести семьи\nМацугане.	...Честь семьи Мацугане.
+626	en/auth.bin	a01_060:cinema_telop/#1:#5	Yo, Saori-san.　	Йоу, Саори-сан.	Привет, Саори-сан.
+627	en/auth.bin	a01_060:cinema_telop/#2:#4	Look, dorayaki.\nExtra fancy.	Смотри, дораяки. Особо изысканные.	Смотри, какие дораяки.\nПервый сорт!
+629	en/auth.bin	a01_060:cinema_telop/#3:#4	Genda Law Office,\nwhere I used to work.	"Юридическая фирма ""Генда"", где я раньше\nработал."	Адвокатская контора «Генда».\nРаньше я здесь работал.
+630	en/auth.bin	a01_060:cinema_telop/#3:#5	This is Genda Law Office,\nwhere I used to work.	"Это юридическая фирма ""Генда"", где я\nраньше работал."	Это контора «Генда».\nЗдесь я работал адвокатом.
+632	en/auth.bin	a01_060:cinema_telop/#4:#5	I left three years ago,\nso the staff's changed a bit.	Я ушёл три года назад, так\nчто персонал немного изменился.	С моего ухода прошло три года.\nПоявилось несколько новых лиц.
+635	en/auth.bin	a01_060:cinema_telop/#6:#4	Oh, I didn't see you there.\nYou getting situated? 	О, я тебя не заметил. Устраиваешься?	О, а я тебя и не заметил.\nНу как, освоился?
+636	en/auth.bin	a01_060:cinema_telop/#6:#5	Hoshino-kun, hey.\nGetting situated?	Хошино-кун, привет. Устраиваешься?	Привет, Хошино-кун.\nНу как, освоился?
+639	en/auth.bin	a01_060:cinema_telop/#8:#4	So I hear you're good.\nPassed the bar with top marks and everything.	Я слышал, ты хорош. Сдал экзамен\nна адвоката с высшими баллами и всё такое.	Говорят, ты у нас голова.\nЭкзамен на адвоката сдал на отлично.
+640	en/auth.bin	a01_060:cinema_telop/#8:#5	Heard you're pretty good?\nTop of your class on the bar?	Слышал, ты довольно хорош? Лучший в\nсвоём классе на экзамене?	Говорят, ты у нас голова.\nСдал экзамен на адвоката лучше всех?
+641	en/auth.bin	a01_060:cinema_telop/#9:#4	How'd you end up in this dump\nand not in a bigger office, huh?	Как ты оказался в этой дыре,\nа не в более крупной фирме, а?	И как тебя занесло в эту дыру?\nМог бы и в контору покрупнее пойти.
+642	en/auth.bin	a01_060:cinema_telop/#9:#5	So why didn't you join a bigger firm?	Так почему ты не присоединился к\nболее крупной фирме?	А почему в контору покрупнее не пошёл?
+643	en/auth.bin	a01_060:cinema_telop/#10:#4	Huh? Well you see, that's, uh...	А? Ну, видишь ли, это, э-э...	А? Ну, видите ли... Я...
+644	en/auth.bin	a01_060:cinema_telop/#10:#5	Oh, well, you know...	О, ну, знаешь...	Ну, знаете...
+645	en/auth.bin	a01_060:cinema_telop/#11:#4	I hear you over there, Yagami.	Я слышу тебя, Ягами.	Я всё слышу, Ягами.
+649	en/auth.bin	a01_060:cinema_telop/#13:#4	Other than my real dad, there's\ntwo people I look up to like a father.	Кроме моего настоящего отца, есть два\nчеловека, которых я уважаю как отца.	Кроме родного отца, есть ещё двое,\nкого я считаю своими отцами.
+650	en/auth.bin	a01_060:cinema_telop/#13:#5	I've got three people I look up to\nlike a father. My actual dad being one.	У меня есть три человека, которых\nя уважаю как отца. Один из них — мой настоящий отец.	У меня, считай, три отца.\nОдин из них — родной.
+651	en/auth.bin	a01_060:cinema_telop/#14:#4	Genda-sensei's one of those people.	Генда-сенсей — один из этих людей.	Один из них — Генда-сенсей.
+652	en/auth.bin	a01_060:cinema_telop/#14:#5	Genda-sensei is another.	Генда-сенсей — другой.	Второй — Генда-сенсей.
+653	en/auth.bin	a01_060:cinema_telop/#15:#4	He gave me a job here before I'd\neven gotten outta law school.	Он дал мне работу здесь ещё\nдо того, как я закончил юридический факультет.	Он взял меня на работу,\nкогда я ещё учился на юрфаке.
+654	en/auth.bin	a01_060:cinema_telop/#15:#5	He let me work here\nbefore I even became a lawyer.	Он позволил мне работать здесь ещё\nдо того, как я стал адвокатом.	Он взял меня сюда ещё до того,\nкак я стал адвокатом.
+655	en/auth.bin	a01_060:cinema_telop/#16:#4	Shintani-sensei out for the night?	Синтани-сенсей сегодня вечером не работает?	А Синтани-сенсей уже ушёл?
+657	en/auth.bin	a01_060:cinema_telop/#17:#4	I can't keep track of that boy.	Я не могу уследить за этим\nпарнем.	За ним разве уследишь?
+659	en/auth.bin	a01_060:cinema_telop/#18:#4	I'm sure you're happy, though.\nYou don't have to deal with him.	Уверен, ты рад. Тебе не придётся\nс ним иметь дело.	А ты, поди, и рад.\nНе придётся с ним общаться.
+660	en/auth.bin	a01_060:cinema_telop/#18:#5	Works out for you though, right?\nYou dodged him.	Тебе это на руку, верно? Ты\nего избежал.	Тебе-то оно и к лучшему, а?\nРазминулись.
+663	en/auth.bin	a01_060:cinema_telop/#20:#4	You two can't stand each other.	Вы двое терпеть друг друга не\nможете.	Да вы же друг друга терпеть не можете.
+665	en/auth.bin	a01_060:cinema_telop/#21:#4	You hate each other's guts.\nBe honest with me here.	Вы ненавидите друг друга. Будьте честны\nсо мной.	Да вы же друг друга на дух не переносите.\nНу признайся.
+667	en/auth.bin	a01_060:cinema_telop/#22:#4	Hold on now.\nShintani's like a mentor to me.	Подождите-ка. Синтани для меня как наставник.	Погодите. Синтани мне как наставник.
+668	en/auth.bin	a01_060:cinema_telop/#22:#5	C'mon, I respect the guy like a mentor.	Да ладно, я уважаю этого парня\nкак наставника.	Да бросьте. Я его за учителя почитаю.
+669	en/auth.bin	a01_060:cinema_telop/#23:#4	So... About that job you have.	Итак... насчёт той работы, что у\nтебя есть.	Так вот... Насчёт той работы,\nо которой вы говорили.
+672	en/auth.bin	a01_060:cinema_telop/#24:#5	You ever want my job,\nyou need to get along with him.	Если ты когда-нибудь захочешь мою работу,\nтебе нужно с ним ладить.	Хочешь когда-нибудь занять моё место —\nучись с ним ладить.
+679	en/auth.bin	a01_060:cinema_telop/#28:#4	Just sit right there.\nI'll grab you one.	Просто посидите здесь. Я вам принесу\nодин.	Вы сидите, я вам сейчас принесу.
+680	en/auth.bin	a01_060:cinema_telop/#28:#5	I think you'll really\nlike 'em, they're...	Думаю, вам очень понравится, они...	Думаю, вам понравятся. Они...
+684	en/auth.bin	a01_060:cinema_telop/#30:#5	Really?	Правда?	Да ты что...
+686	en/auth.bin	a01_060:cinema_telop/#31:#5	Are they all... gone?	Они все... пропали?	Что, уже... всё?
+687	en/auth.bin	a01_060:cinema_telop/#32:#4	All but half.\nHope you don't mind.	Все, кроме половины. Надеюсь, ты не\nпротив.	Половинку оставила.\nНадеюсь, ты не против.
+689	en/auth.bin	a01_080:cinema_telop/#1:#4	What the–\nWhy is she here?	Что— почему она здесь?	Какого... А она тут откуда?
+691	en/auth.bin	a01_080:cinema_telop/#2:#4	How 'bout you ask\nher yourself, Romeo.	Спроси её сам, ромео.	А ты сам у неё спроси, Ромео.
+692	en/auth.bin	a01_080:cinema_telop/#2:#5	How's about some manners, Tak?	Как насчёт манер, Так?	А где твои манеры, Так?
+696	en/auth.bin	a01_080:cinema_telop/#4:#5	Just so you know...	Просто чтобы ты знал...	Чтоб ты знал...
+697	en/auth.bin	a01_080:cinema_telop/#5:#4	And before you ask,\nshe's not here to win your heart again.	И прежде чем ты спросишь, она\nздесь не для того, чтобы снова завоевать твоё сердце.	И сразу отвечу на твой вопрос.\nОна сюда не за твоим сердцем пришла.
+698	en/auth.bin	a01_080:cinema_telop/#5:#5	...She's not here to win\nyou back or anything.	...Она здесь не для того, чтобы\nвернуть тебя или что-то в этом роде.	...Она сюда не за тем пришла,\nчтобы тебя вернуть.
+699	en/auth.bin	a01_080:cinema_telop/#6:#4	Win my heart again?	Завоевать моё сердце снова?	За моим сердцем?
+701	en/auth.bin	a01_080:cinema_telop/#7:#4	Hold on a minute. Let's make\none thing clear. We never dated.	Подожди минутку. Давай проясним одну вещь.\nМы никогда не встречались.	Так, минуточку. Давайте сразу проясним.\nМы с ней никогда не встречались.
+702	en/auth.bin	a01_080:cinema_telop/#7:#5	It's not like we ever\nreally started dating...	Не то чтобы мы когда-либо действительно\nначинали встречаться...	Да мы с ней вроде и встречаться-то\nне начинали...
+704	en/auth.bin	a01_080:cinema_telop/#8:#5	My humble apologies...	Мои смиренные извинения...	Прошу покорно простить меня...
+705	en/auth.bin	a01_080:cinema_telop/#9:#4	Don't sue.	Не подавай в суд.	Только в суд не подавай.
+713	en/auth.bin	a01_085:cinema_telop/#4:#4	And Yagami-kun?\nWhat are you doing?	А Ягами-кун? Что ты делаешь?	А ты что здесь делаешь, Ягами-кун?
+716	en/auth.bin	a01_085:cinema_telop/#5:#5	I thought I might walk you back...	Я подумал, что мог бы проводить\nтебя обратно...	Думал, может, проводить тебя...
+719	en/auth.bin	a01_085:cinema_telop/#7:#4	Well then.\nI apologize for my forcefulness. 	Ну тогда. Извиняюсь за свою настойчивость.	Тогда прошу прощения за резкость.
+726	en/auth.bin	a01_085:cinema_telop/#10:#5	Oh and...	О, и...	Ах да, ещё...
+730	en/auth.bin	a01_085:cinema_telop/#12:#5	It's been quite a while, Yagami-sensei.	Прошло довольно много времени, Ягами-сенсей.	Сколько лет, сколько зим, Ягами-сенсей.
+731	en/auth.bin	a01_085:cinema_telop/#13:#4	Courtroom just hasn't been the same without\nyou around. Damn near breaks my heart. 	Зал суда уже не тот без\nтебя. Чуть сердце не разрывается.	Без тебя в суде всё как-то не так.\nПрямо сердце кровью обливается.
+732	en/auth.bin	a01_085:cinema_telop/#13:#5	The courtroom's felt a little emptier\nsince you stopped showing up.　	В зале суда стало немного пустовато\nс тех пор, как ты перестал появляться.	С тех пор как ты перестал ходить в суд,\nв зале как-то пустовато.
+733	en/auth.bin	a01_090:cinema_telop/#1:#4	Here, right this way.	Сюда, прямо сюда.	Вот сюда, пожалуйста.
+734	en/auth.bin	a01_090:cinema_telop/#1:#5	Right this way.	Прямо сюда.	Прошу сюда.
+735	en/auth.bin	a01_090:cinema_telop/#2:#4	The Matsugane are an\noffshoot of the Tojo Clan.	Мацугане — ответвление клана Тодзё.	Семья Мацугане входит в клан Тодзё.
+739	en/auth.bin	a01_090:cinema_telop/#4:#4	They're a small branch\nthat's low on the tree.	Они небольшое ответвление, которое находится низко\nна дереве.	Мелкая сошка в иерархии клана.
+740	en/auth.bin	a01_090:cinema_telop/#4:#5	"They're bottom rung.\nA ""branch"" family to those in the know."	"Они на нижней ступени. ""Ветвь"" семьи\nдля тех, кто в курсе."	В иерархии клана они на самом дне.\nТакие семьи называют дочерними.
+741	en/auth.bin	a01_090:cinema_telop/#5:#4	But the family's patriarch,\nMitsugu Matsugane, is like a father to me.	Но патриарх семьи, Мицугу Мацугане, для\nменя как отец.	Но глава семьи, Мицугу Мацугане,\nмне как отец.
+742	en/auth.bin	a01_090:cinema_telop/#5:#5	But to me and Kaito-san,\ntheir patriarch, Mitsugu Matsugane...	Но для меня и Кайто-Сана, их\nпатриарх, Мицугу Мацугане...	Но для нас с Кайто-саном\nглава семьи, Мицугу Мацугане...
+743	en/auth.bin	a01_090:cinema_telop/#6:#4	And Kaito-san.	И Кайто-сан.	Кайто-сану тоже.
+746	en/auth.bin	a01_090:cinema_telop/#7:#5	Boss.\nYagami-san is here to see you.	Босс. Ягами-сан пришёл к вам.	Босс, к вам Ягами-сан.
+749	en/auth.bin	a01_090:cinema_telop/#9:#4	Now then, feels like ages\nsince you last stopped by.	Кажется, целая вечность прошла с тех\nпор, как ты последний раз заходил.	Давненько ты к нам не заглядывал.
+758	en/auth.bin	a01_090:cinema_telop/#13:#5	How's Kaito? Still doing well?	Как Кайто? Всё ещё в порядке?	Как там Кайто? Всё у него хорошо?
+761	en/auth.bin	a01_090:cinema_telop/#15:#4	If not for that incident,\nhe'd still be part of the family, you know.	Если бы не тот инцидент, он\nбы всё ещё был частью семьи, знаешь ли.	Если бы не тот случай,\nон бы до сих пор был в семье.
+762	en/auth.bin	a01_090:cinema_telop/#15:#5	If it hadn't been for that mess,\nhe'd still be one of us, you know.	Если бы не тот беспорядок, он\nбы всё ещё был одним из нас, знаешь ли.	Если бы не та история,\nон бы до сих пор был одним из нас.
+765	en/auth.bin	a01_090:cinema_telop/#17:#4	Bah, the both of you were more\nor less the sons I never had.	Ба, вы оба были для меня\nкак сыновья, которых у меня никогда не было.	Эх, своих сыновей у меня так и не было.\nВы мне их заменили.
+766	en/auth.bin	a01_090:cinema_telop/#17:#5	The both of you were like\nsons to me, you know.	Вы оба были для меня как\nсыновья, знаете ли.	Вы же мне оба как сыновья были.
+771	en/auth.bin	a01_090:cinema_telop/#20:#4	But I'm glad to hear\nhe's doing well... under your watch.	Но я рад слышать, что у\nнего всё хорошо... под твоим присмотром.	Рад слышать, что у него всё хорошо...\nПока ты за ним приглядываешь.
+772	en/auth.bin	a01_090:cinema_telop/#20:#5	But if he's doing well with you...\nI'm happy.	Но если у него всё хорошо\nс тобой... я рад.	Раз у него с тобой всё хорошо...\nЯ рад.
+773	en/auth.bin	a01_090:cinema_telop/#21:#4	I'm sure Kaito-san will\nalways... feel like my aniki.	Уверен, Кайто-сан всегда будет... чувствовать себя\nмоим аники.	Кайто-сан для меня всегда будет...\nстаршим братом.
+774	en/auth.bin	a01_090:cinema_telop/#21:#5	It still feels like Kaito-san is my aniki.	Всё ещё кажется, что Кайто-сан —\nмой аники.	Кайто-сан мне до сих пор как старший брат.
+775	en/auth.bin	a01_090:cinema_telop/#22:#4	If not for you, I would have taken another direction\nin life. I'd be a very different person I think.	Если бы не ты, я бы\nвыбрал другой путь в жизни. Думаю, я был бы совсем другим человеком.	Если бы не ты, моя жизнь сложилась бы иначе.\nИ я, думаю, был бы совсем другим.
+776	en/auth.bin	a01_090:cinema_telop/#22:#5	If I hadn't met you two twenty years ago,\nI'd be a very different person now.	Если бы я не встретил вас\nдвоих двадцать лет назад, я был бы совсем другим человеком сейчас.	Не встреть я вас двоих двадцать лет назад,\nсейчас был бы совсем другим человеком.
+778	en/auth.bin	a01_090:cinema_telop/#23:#5	Except you're still a good kid at heart!	Кроме того, в душе ты всё\nещё хороший парень!	А в душе ты всё тот же славный малый!
+785	en/auth.bin	a01_090:cinema_telop/#27:#4	What would drag you back to an office\nwhere you're not exactly welcome?	Что привело тебя обратно в офис,\nгде тебе не рады?	Ну и что тебя снова привело туда,\nгде тебе не особо рады?
+786	en/auth.bin	a01_090:cinema_telop/#27:#5	What drags you into an office\nwhere you're unwelcome?	Что привело тебя в офис, где\nтебе не рады?	Так зачем ты пришёл туда,\nгде тебе не рады?
+787	en/auth.bin	a01_090:cinema_telop/#28:#4	Hamura is giving me some grief.	Хамура доставляет мне неприятности.	Из-за Хамуры у меня тут хлопот прибавилось.
+791	en/auth.bin	a01_090:cinema_telop/#30:#4	I was under the assumption\nGenda is handling the issue.	Я предполагал, что Генда занимается этим\nвопросом.	Я думал, этим делом занимается Генда.
+792	en/auth.bin	a01_090:cinema_telop/#30:#5	We asked Genda-san to defend him.	Мы попросили Генда-Сана защищать его.	Мы попросили Генду-сана взяться за защиту.
+793	en/auth.bin	a01_090:cinema_telop/#31:#4	Are you helping him\nout with the case now?	Ты ему помогаешь с делом сейчас?	Ты теперь помогаешь ему с этим делом?
+794	en/auth.bin	a01_090:cinema_telop/#31:#5	Are you helping out with that, too?	Ты тоже помогаешь с этим?	Ты тоже подключился к делу?
+795	en/auth.bin	a01_090:cinema_telop/#32:#4	Shintani's got me looking\nfor the Kyorei Clan.	Синтани поручил мне найти клан Кёрей.	Синтани поручил мне разыскать людей из Кёрей.
+796	en/auth.bin	a01_090:cinema_telop/#32:#5	The Kyorei Clan has a base\nin Kamurocho, right?	У клана Кёрей есть база в\nКамурочо, верно?	У клана Кёрей ведь есть база в Камурочо?
+797	en/auth.bin	a01_090:cinema_telop/#33:#4	Just need to find them,\nso I can ask them a few things.	Просто нужно их найти, чтобы я\nмог задать им несколько вопросов.	Хочу их найти и задать пару вопросов.
+798	en/auth.bin	a01_090:cinema_telop/#33:#5	I need to find it so I can ask a few things.	Мне нужно найти её, чтобы я\nмог задать несколько вопросов.	Мне бы выяснить, где она.\nЕсть у меня к ним пара вопросов.
+800	en/auth.bin	a01_090:cinema_telop/#34:#5	You know they're all\nup in arms right now, right?	Ты знаешь, что они сейчас все\nна взводе, верно?	Ты же знаешь, они сейчас все на взводе?
+801	en/auth.bin	a01_090:cinema_telop/#35:#4	Sure you want this?	Уверен, что хочешь этого?	Точно хочешь туда соваться?
+805	en/auth.bin	a01_090:cinema_telop/#37:#4	Does the name the Kajihira Group\nmean anything to you?	"Название ""группа Кадзихира"" что-нибудь тебе говорит?"	«Группа Кадзихира» тебе о чём-нибудь говорит?
+806	en/auth.bin	a01_090:cinema_telop/#37:#5	Heard of a construction company\ncalled the Kajihira Group?	"Слышал о строительной компании под названием\n""группа Кадзихира""?"	Слышал о строительной компании\n«Группа Кадзихира»?
+807	en/auth.bin	a01_090:cinema_telop/#38:#4	No. Can't say that it does.	Нет. Не могу сказать, что слышал.	Нет, впервые слышу.
+810	en/auth.bin	a01_090:cinema_telop/#39:#5	They're big in Kansai.	Они крупные в Кансае.	В Кансае они большие шишки.
+811	en/auth.bin	a01_090:cinema_telop/#40:#4	It's... They've got a front in the city.\nThe KJ Art office down on Senryo Avenue. 	У них... у них есть прикрытие\nв городе. Офис kj art на проспекте Сенрё.	У них тут в городе есть прикрытие —\nофис kj art на проспекте Сенрё.
+813	en/auth.bin	a01_090:cinema_telop/#41:#4	Be careful, though. There's Kyorei crawling on every floor.\nThese are Tojo Clan streets, but that's their turf now.	Но будь осторожен. На каждом этаже\nкишат Кёрей. Это улицы клана Тодзё, но теперь это их территория.	Только осторожно. На каждом этаже полно людей\nКёрей. Улицы тут наши, а здание уже их.
+814	en/auth.bin	a01_090:cinema_telop/#41:#5	That whole building is theirs.\nAnd that's where you'll find the Kyorei Clan.	Всё здание принадлежит им. и именно\nтам ты найдёшь клан Кёрей.	Им принадлежит всё здание.\nТам и найдёшь людей из Кёрей.
+817	en/auth.bin	a01_090:cinema_telop/#43:#4	I'll check it out.	Я проверю.	Схожу проверю.
+821	en/auth.bin	a01_090:cinema_telop/#45:#4	Although, you think I could visit your office\nsome day soon? Keep it on the downlow?	Хотя, думаешь, я мог бы как-нибудь\nскоро посетить твой офис? По-тихому?	Может, я на днях загляну к тебе в контору?\nТолько давай без лишнего шума.
+822	en/auth.bin	a01_090:cinema_telop/#45:#5	You know, I'd like to visit your office\nsometime. Our secret, of course.	Знаешь, я хотел бы как-нибудь посетить\nтвой офис. Наш секрет, конечно.	Знаешь, я бы как-нибудь заглянул к тебе\nв контору. Только это между нами.
+827	en/auth.bin	a01_100:cinema_telop/#2:#4	I know you, boy!?	Я тебя знаю, парень!?	Мы с тобой знакомы, парень?!
+833	en/auth.bin	a01_100:cinema_telop/#5:#4	Clear your schedule,\n'cause I'm gonna take my time with you.	Освободи свой график, потому что я\nне буду торопиться с тобой.	Отменяй все дела.\nЯ с тобой ещё долго развлекаться буду.
+834	en/auth.bin	a01_100:cinema_telop/#5:#5	I'm gonna take my sweet time with you...	Я не буду с тобой торопиться...	Уж с тобой-то я спешить не буду...
+839	en/auth.bin	a01_100:cinema_telop/#8:#4	I really don't have time for this.	У меня действительно нет на это\nвремени.	У меня сейчас и правда нет на это времени.
+845	en/auth.bin	a01_100:cinema_telop/#11:#4	Stay the fuck outta this!	Не лезь, блядь, в это дело!	Не лезь, блядь!
+846	en/auth.bin	a01_100:cinema_telop/#11:#5	Stay the fuck outta this!	Не лезь, блядь, в это дело!	Не лезь, блядь!
+850	en/auth.bin	a01_100:cinema_telop/#13:#5	Let's do this!	Давай сделаем это!	Ну, поехали!
+851	en/auth.bin	a01_100:cinema_telop/#14:#4	That was pretty sweet, man.	Это было довольно круто, чувак.	А ты лихо, дружище.
+852	en/auth.bin	a01_100:cinema_telop/#14:#5	That was pretty badass, man!	Это было довольно круто, чувак!	Вот это ты дал, дружище!
+853	en/auth.bin	a01_100:cinema_telop/#15:#4	Hey, you want to try helping out?	Эй, хочешь помочь?	Эй, а помочь не хочешь?
+854	en/auth.bin	a01_100:cinema_telop/#15:#5	You want in, Tak!?	Хочешь присоединиться, Так!?	Ты со мной, Так?!
+859	en/auth.bin	a01_100:cinema_telop/#18:#4	You two fuckers are going down now!	Вы оба, ублюдки, сейчас отправитесь вниз!	Сейчас я вас обоих уделаю, ублюдки!
+861	en/auth.bin	a01_110:cinema_telop/#1:#4	This video shows everything\nyou need to see.	На этом видео показано всё, что\nвам нужно увидеть.	На этой записи видно всё,\nчто нам нужно.
+863	en/auth.bin	a01_110:cinema_telop/#2:#4	My client, Hamura-san, drunkenly attacked\nthis passerby on the night of the murder.	Мой клиент, Хамура-сан, в ночь убийства\nв пьяном виде напал на этого прохожего.	В ночь убийства мой подзащитный,\nХамура-сан, спьяну напал на этого прохожего.
+864	en/auth.bin	a01_110:cinema_telop/#2:#5	This is the defendant drunkenly attacking\na passerby on the night of the murder.	Это подсудимый, в пьяном виде нападающий\nна прохожего в ночь убийства.	Здесь видно, как в ночь убийства\nпьяный подсудимый нападает на прохожего.
+865	en/auth.bin	a01_110:cinema_telop/#3:#4	Then, after the altercation, that same passerby\nwatched Hamura-san walk into Sauna Goten.	"Затем, после ссоры, тот же прохожий\nвидел, как Хамура-сан вошёл в сауну ""goten""."	После стычки тот же прохожий видел,\nкак Хамура-сан вошёл в сауну «Готен».
+866	en/auth.bin	a01_110:cinema_telop/#3:#5	After the altercation, the passerby witnessed\nthe defendant entering the sauna.	После ссоры прохожий видел, как подсудимый\nвошёл в сауну.	После стычки прохожий видел,\nкак подсудимый вошёл в сауну.
+867	en/auth.bin	a01_110:cinema_telop/#4:#4	Nobody came out of the building after that\nuntil the trains started in the morning.	Никто не выходил из здания после этого\nдо самого утра, пока не пошли поезда.	После этого из здания никто не выходил\nдо утра, пока не пошли поезда.
+869	en/auth.bin	a01_110:cinema_telop/#5:#4	Meaning the defendant was accounted\nfor during the hours in question.	Это означает, что местонахождение обвиняемого\nбыло установлено в течение указанного времени.	Значит, мы точно знаем, где находился\nподсудимый в интересующие нас часы.
+870	en/auth.bin	a01_110:cinema_telop/#5:#5	In other words, the defendant\nwas in there until morning.	Другими словами, обвиняемый\nнаходился там до утра.	Иными словами, подсудимый\nоставался там до утра.
+871	en/auth.bin	a01_110:cinema_telop/#6:#4	The defense asserts that this video\nestablishes a clear alibi...\n 	Защита утверждает, что это видео\nявляется неопровержимым алиби...\n	По мнению защиты, эта запись даёт\nХамуре-сану бесспорное алиби...
+872	en/auth.bin	a01_110:cinema_telop/#6:#5	This establishes a clear alibi\nfor the defendant's whereabouts...	Это неопровержимое алиби,\nподтверждающее местонахождение обвиняемого...	Тем самым защита доказала,\nчто у подсудимого есть алиби...
+873	en/auth.bin	a01_110:cinema_telop/#7:#4	...which can only be seen\nas proof of Hamura-san's innocence. 	...Которое может рассматриваться только\nкак доказательство невиновности Хамуры-сан.	...А значит, доказывает его невиновность.
+878	en/auth.bin	a01_110:cinema_telop/#9:#5	Were you unaware of this footage\nbefore proceeding to trial?	Были ли вы не в курсе этой записи\nдо начала судебного разбирательства?	Неужели до начала процесса\nвы не знали об этой записи?
+879	en/auth.bin	a01_110:cinema_telop/#10:#4	I assure you that we reviewed all the relevant footage from\nthe sauna. And yet the defendant was nowhere to be found, council.	Уверяю вас, что мы просмотрели все соответствующие записи из\nсауны. И все же обвиняемого нигде не было, адвокат.	Уверяю вас, адвокат, мы изучили все записи\nиз сауны. Подсудимого на них нет.
+880	en/auth.bin	a01_110:cinema_telop/#10:#5	The police looked into footage from around\nthe sauna, but never picked up the defendant.　	Полиция изучила записи с камер видеонаблюдения вокруг\nсауны, но так и не нашла обвиняемого.	Полиция изучила записи с камер у сауны,\nно подсудимого на них не обнаружила.
+882	en/auth.bin	a01_110:cinema_telop/#11:#5	That's what I was given.	Мне предоставили такую информацию.	Так мне доложили.
+883	en/auth.bin	a01_110:cinema_telop/#12:#4	Meaning, you never actually went to examine the site\npersonally then. Would you say that's correct?	Значит, вы лично так и не посетили место\nпроисшествия. Вы бы сказали, что это верно?	То есть лично вы на место не выезжали.\nЯ правильно вас понял?
+884	en/auth.bin	a01_110:cinema_telop/#12:#5	So the prosecution never\ninspected the sauna personally?	Значит, обвинение так и не\nосмотрело сауну лично?	Значит, сами вы сауну не осматривали?
+885	en/auth.bin	a01_110:cinema_telop/#13:#4	Yes.\nMy associates took care of that.	Да.\nМои коллеги позаботились об этом.	Да. Этим занимались мои коллеги.
+886	en/auth.bin	a01_110:cinema_telop/#13:#5	Correct. I never inspected it.	Верно. Я не осматривал ее.	Верно. Сам я её не осматривал.
+887	en/auth.bin	a01_110:cinema_telop/#14:#4	Nonetheless, the defense's video is far too blurry\nto clearly identify either participant.	Тем не менее, видео защиты слишком размыто,\nчтобы четко идентифицировать любого из участников.	На записи защиты изображение настолько\nнечёткое, что опознать обоих невозможно.
+888	en/auth.bin	a01_110:cinema_telop/#14:#5	Regardless, the defense's footage\nis far too blurry to be definitive.	Тем не менее, запись защиты\nслишком размыта, чтобы быть однозначной.	В любом случае запись защиты слишком\nнечёткая для однозначных выводов.
+889	en/auth.bin	a01_110:cinema_telop/#15:#4	There's no way to tell whether the man in the footage\nwas the defendant or just a random pedestrian.	Невозможно сказать, был ли человек на записи\nобвиняемым или просто случайным прохожим.	Как тут понять, кто на записи —\nподсудимый или случайный прохожий?
+890	en/auth.bin	a01_110:cinema_telop/#15:#5	I cannot agree with their assertion\nthat the defendant is clearly visible.	Я не могу согласиться с их утверждением,\nчто обвиняемый четко виден.	Не могу согласиться с защитой,\nчто подсудимого на записи хорошо видно.
+893	en/auth.bin	a01_110:cinema_telop/#17:#4	In that case, the defense would\nlike to call a witness to the stand.	В таком случае, защита хотела бы\nвызвать свидетеля на место для дачи показаний.	В таком случае защита просит\nвызвать свидетеля для дачи показаний.
+894	en/auth.bin	a01_110:cinema_telop/#17:#5	In that case,\nthe defense would like to call a witness.	В таком случае,\nзащита хотела бы вызвать свидетеля.	В таком случае защита просит\nвызвать свидетеля.
+895	en/auth.bin	a01_110:cinema_telop/#18:#4	Seiya-san. Do you claim you're\nthe person in this video?	Сея-сан. Вы утверждаете, что вы\nтот человек на этом видео?	Сея-сан, вы утверждаете,\nчто на записи именно вы?
+896	en/auth.bin	a01_110:cinema_telop/#18:#5	This is the man who was assaulted in the footage.	Это человек, на которого было совершено\nнападение на видео.	Перед вами тот самый прохожий,\nна которого напали на записи.
+897	en/auth.bin	a01_110:cinema_telop/#19:#4	That someone assaulted you\nthat night. Is that accurate?	Что на вас напали\nтой ночью. Это верно?	В ту ночь на вас напали, верно?
+898	en/auth.bin	a01_110:cinema_telop/#19:#5	That was you in the footage, yes?\nCan you attest to that?	Это были вы на записи, да?\nМожете подтвердить это?	Можете подтвердить,\nчто на записи именно вы?
+903	en/auth.bin	a01_110:cinema_telop/#22:#4	Now tell us.\nThis person who assaulted you...	Теперь скажите нам.\nЭтот человек, который напал на вас...	Скажите, тот, кто на вас напал...
+904	en/auth.bin	a01_110:cinema_telop/#22:#5	And the person who assaulted you...	И человек, который напал на вас...	А тот, кто на вас напал...
+906	en/auth.bin	a01_110:cinema_telop/#23:#5	...Is here in this courtroom, yes?	...Находится здесь, в зале суда, да?	...Сейчас в этом зале, верно?
+909	en/auth.bin	a01_110:cinema_telop/#25:#4	Witness. Is there a problem?	Свидетель. В чем проблема?	Свидетель, что-то не так?
+910	en/auth.bin	a01_110:cinema_telop/#25:#5	Witness? Everything okay?	Свидетель? Все в порядке?	Свидетель, всё в порядке?
+917	en/auth.bin	a01_110:cinema_telop/#29:#4	I am the one getting\nhit in the video.	Это я получаю\nудары на видео.	На записи бьют именно меня.
+918	en/auth.bin	a01_110:cinema_telop/#29:#5	That's definitely me getting punched...	Это определенно я получаю удар...	Это точно меня тогда ударили...
+919	en/auth.bin	a01_110:cinema_telop/#30:#4	But as to who the\nother guy was...	Но кто был\nтем другим парнем...	А вот кто меня ударил...
+920	en/auth.bin	a01_110:cinema_telop/#30:#5	But as for who did it...	Но что касается того, кто это\nсделал...	Но кто это сделал...
+923	en/auth.bin	a01_110:cinema_telop/#32:#4	Excuse me, Your Honor.\nA recess, if you don't mind.	Прошу прощения, ваша честь.\nПерерыв, если вы не возражаете.	Ваша честь, с вашего позволения\nпрошу объявить перерыв.
+924	en/auth.bin	a01_110:cinema_telop/#32:#5	Your Honor, my apologies.\nI'd like to request a recess.	Ваша честь, прошу прощения.\nЯ хотел бы попросить перерыв.	Прошу прощения, ваша честь.\nПрошу объявить перерыв.
+927	en/auth.bin	a01_120:cinema_telop/#2:#4	Hamura was holed up\nin Sauna Goten 'til morning.	"Хамура отсиживался\nв сауне ""Готен"" до утра."	Хамура до утра отсиживался в сауне «Готен».
+928	en/auth.bin	a01_120:cinema_telop/#2:#5	...Hamura was at Sauna Goten\nuntil morning.	"...Хамура был в сауне ""Готен""\nдо утра."	...Хамура до утра был в сауне «Готен».
+929	en/auth.bin	a01_120:cinema_telop/#3:#4	The footage from the security camera,\nHamura's alibi, Seiya's testimony; it all lined up.	Запись с камеры наблюдения,\nалиби Хамуры, показания сеи; все совпало.	Запись с камеры, алиби Хамуры,\nпоказания Сеи — всё сходилось.
+930	en/auth.bin	a01_120:cinema_telop/#3:#5	The security camera footage and Hamura's own\ntestimony lined up perfectly with what Seiya said.	Запись с камеры наблюдения и показания самого Хамуры\nполностью совпали со словами сеи.	И запись с камеры, и показания Хамуры\nв точности совпадали с рассказом Сеи.
+931	en/auth.bin	a01_120:cinema_telop/#4:#4	With a story that airtight,\nthere's no chance he could've killed Kume.	С такой безупречной историей\nнет ни единого шанса, что он мог убить Куме.	Всё сходилось до мелочей.\nХамура никак не мог убить Куме.
+932	en/auth.bin	a01_120:cinema_telop/#4:#5	With an airtight alibi, there was no way\nHamura could have killed Kume.	С железным алиби Хамура никак не мог\nубить Куме.	У Хамуры было железное алиби.\nОн никак не мог убить Куме.
+933	en/auth.bin	a01_120:cinema_telop/#5:#4	We find... the defendant,\nKyohei Hamura...	Мы признаем... обвиняемого,\nкёхэя Хамуру...	Суд признаёт... подсудимого\nКёхэя Хамуру...
+934	en/auth.bin	a01_120:cinema_telop/#5:#5	We hereby find the defendant,\nKyohei Hamura...	Настоящим мы признаем обвиняемого,\nкёхэя Хамуру...	Суд признаёт подсудимого\nКёхэя Хамуру...
+937	en/auth.bin	a01_120:cinema_telop/#7:#4	I will now clarify the reasoning behind\nthis decision. Defendant, please be seated.	Сейчас я объясню основания\nдля этого решения. Подсудимый, пожалуйста, присаживайтесь.	Сейчас я изложу основания решения суда.\nПодсудимый, садитесь.
+938	en/auth.bin	a01_120:cinema_telop/#7:#5	Let's proceed to the court's rationale.\nThe defendant may be seated.	Перейдем к обоснованию решения суда.\nПодсудимый может сесть.	Перейдём к обоснованию решения суда.\nПодсудимый может сесть.
+942	en/auth.bin	a01_120:cinema_telop/#9:#5	Hamura definitely wasn't\nthe one who killed Kume.	Хамура точно не был\nтем, кто убил Куме.	Куме убил точно не Хамура.
+943	en/auth.bin	a01_120:cinema_telop/#10:#4	But he had to have been involved.	Но он должен был быть причастен.	Но он наверняка к этому причастен.
+944	en/auth.bin	a01_120:cinema_telop/#10:#5	But... he had to have been an accomplice.	Но... он должен был быть соучастником.	Но... он наверняка был соучастником.
+945	en/auth.bin	a01_120:cinema_telop/#11:#4	Meanwhile, the real killer is still\nout there, hiding in the shadows of Kamurocho.	Тем временем настоящий убийца все еще\nна свободе, скрываясь в тени Камурочо.	А настоящий убийца всё ещё на свободе.\nПрячется где-то в тенях Камурочо.
+947	en/auth.bin	a01_120:cinema_telop/#12:#4	Murdering yakuza. Gouging their eyes out.\nRetreating into his den.	Убивает якудза. Выкалывает им глаза.\nОтступает в свою нору.	Убивает якудза. Выкалывает им глаза.\nИ снова прячется в норе.
+948	en/auth.bin	a01_120:cinema_telop/#12:#5	A blind creature using its claws to gouge\nits victim's eyes, only to burrow again.	Слепое существо, использующее свои когти, чтобы выколоть\nглаза своей жертве, а затем снова зарыться.	Слепой зверёк. Выколет жертве глаза\nкогтями — и снова под землю.
+949	en/auth.bin	a01_120:cinema_telop/#13:#4	So, I've given him a name.	Итак, я дал ему имя.	Вот я и дал ему кличку.
+952	en/auth.bin	a01_120:cinema_telop/#14:#5	Somewhere under Kamurocho,\nhe's still out there.	Где-то под Камурочо\nон все еще там.	Он до сих пор где-то здесь,\nпод улицами Камурочо.
+953	en/auth.bin	a01_120:cinema_telop/#15:#4	A lawyer's job is done once he\nproves the defendant innocent.	Работа адвоката заканчивается, как только он\nдоказывает невиновность подсудимого.	Доказал невиновность подзащитного —\nна этом работа адвоката заканчивается.
+954	en/auth.bin	a01_120:cinema_telop/#15:#5	For a lawyer, the job ends when he's\nproven his client innocent of all crimes.	Для адвоката работа заканчивается, когда он\nдоказал невиновность своего клиента по всем пунктам обвинения.	Доказал, что твой клиент невиновен\nпо всем пунктам, — и работа адвоката сделана.
+955	en/auth.bin	a01_120:cinema_telop/#16:#4	But me? I'm not a lawyer.\nNot anymore.	Но я? Я не адвокат.\nБольше нет.	А я? Я уже не адвокат.
+956	en/auth.bin	a01_120:cinema_telop/#16:#5	That said...\nI'm not a lawyer anymore.	Тем не менее...\nя больше не адвокат.	Вот только...\nЯ больше не адвокат.
+957	en/auth.bin	a01_120:cinema_telop/#17:#4	Meaning my search for the truth\nonly ends when I say it does.	Это значит, что мой поиск правды\nзакончится только тогда, когда я сам этого захочу.	Значит, мне и решать,\nкогда перестать искать правду.
+958	en/auth.bin	a01_120:cinema_telop/#17:#5	It's totally up to me if I decide to pursue\nthis case and bring the truth to light.	Только от меня зависит, решу ли я продолжить\nэто дело и раскрыть правду.	И только мне решать, продолжать ли\nрасследование, чтобы докопаться до правды.
+959	en/auth.bin	a01_120:cinema_telop/#18:#4	My office might be small, but that doesn't\nmean I don't have a reputation to uphold.	Мой офис может быть и маленьким, но это не\nзначит, что у меня нет репутации, которую нужно поддерживать.	Пусть контора у меня маленькая,\nрепутацией я всё равно дорожу.
+960	en/auth.bin	a01_120:cinema_telop/#18:#5	In a city this small, in a tiny office like mine...\nI have to work for my reputation.	В таком маленьком городе, в таком крошечном офисе, как мой...\nя должен работать на свою репутацию.	В таком тесном городе с моей крохотной\nконторой доброе имя ещё надо заслужить.
+963	en/auth.bin	a01_120:cinema_telop/#20:#4	I'll do whatever it takes to\nbring Hamura and the Mole down.	Я сделаю все возможное, чтобы\nпосадить Хамуру и Крота.	Чего бы мне это ни стоило,\nя добьюсь, чтобы Хамура и Крот ответили за всё.
+964	en/auth.bin	a01_120:cinema_telop/#20:#5	Hamura and the Mole\naren't going to get the best of me.	Хамура и Крот\nмне не помеха.	Хамуре и Кроту меня не переиграть.
+968	en/auth.bin	a01_120:cinema_telop/#22:#5	You're doing well, huh?	Ты неплохо выглядишь, да?	Неплохо живёшь, а?
+969	en/auth.bin	a01_120:cinema_telop/#23:#4	How's the detective business\nbeen treating you lately?	Как тебе работа детектива\nв последнее время?	Ну как у тебя дела\nна детективном поприще?
+970	en/auth.bin	a01_120:cinema_telop/#23:#5	How's the Kamurocho detective thing going?	Как продвигаются дела детектива в Камурочо?	Ну как дела у детектива из Камурочо?
+971	en/auth.bin	a01_120:cinema_telop/#24:#4	Yeah, I knew you'd show up here, Hattori.	Да, я знал, что ты появишься\nздесь, Хаттори.	Так и знал, что ты здесь объявишься, Хаттори.
+972	en/auth.bin	a01_120:cinema_telop/#24:#5	I knew you'd be watching this.	Я знал, что ты будешь за\nэтим наблюдать.	Я знал, что ты такое не пропустишь.
+973	en/auth.bin	a01_120:cinema_telop/#25:#4	Listen. I'm not in the mood\nfor your shit today.	Слушай. Я не в настроении\nдля твоей херни сегодня.	Слушай, мне сегодня совсем не до твоей херни.
+975	en/auth.bin	a01_120:cinema_telop/#26:#4	Ah, but it's my journalistic duty\nto hear what you have to say.	Ах, но мой журналистский долг\nуслышать, что ты хочешь сказать.	А мой журналистский долг —\nвыслушать твою версию.
+976	en/auth.bin	a01_120:cinema_telop/#26:#5	I'm just a journalist hoping you\nmight have a comment for me.	Я всего лишь журналист, надеющийся, что у тебя\nнайдется для меня комментарий.	Я всего лишь журналист.\nДумал, может, дашь комментарий.
+977	en/auth.bin	a01_120:cinema_telop/#27:#4	It's not personal,\njust trying to do my job, okay?	Ничего личного,\nпросто пытаюсь делать свою работу, ладно?	Ничего личного.\nЯ просто делаю свою работу, ясно?
+978	en/auth.bin	a01_120:cinema_telop/#27:#5	It's not like I have a grudge\nagainst you personally.	Это не значит, что у меня есть личная\nнеприязнь к тебе.	Лично я против тебя ничего не имею.
+979	en/auth.bin	a01_120:cinema_telop/#28:#4	"Well I've already seen what your\nso-called ""job"" produces."	"Ну, я уже видел, что производит твоя\nтак называемая ""работа""."	Да уж, видел я плоды твоей «работы».
+980	en/auth.bin	a01_120:cinema_telop/#28:#5	"""The Fraud Who Let a Murderer Run Free"""	"""Мошенник, отпустивший убийцу на свободу"""	«Аферист, выпустивший убийцу на свободу»
+981	en/auth.bin	a01_120:cinema_telop/#29:#4	"""Fraudulent lawyer lets a murderer walk.\nHelpless girl suffers the consequences."""	"""Мошенник-адвокат отпустил убийцу на свободу.\nБеззащитная девушка страдает от последствий."""	«Адвокат-аферист выпускает убийцу на волю.\nРасплачивается беззащитная девушка»
+982	en/auth.bin	a01_120:cinema_telop/#29:#5	Your articles don't change no matter\nhow I answer your questions.	Твои статьи не меняются, независимо от того,\nкак я отвечаю на твои вопросы.	Что бы я тебе ни ответил,\nты всё равно напишешь одно и то же.
+983	en/auth.bin	a01_120:cinema_telop/#30:#4	You and I both know.	Мы оба знаем.	Мы оба это знаем.
+985	en/auth.bin	a01_120:cinema_telop/#31:#4	You're the only reason the girl died. You just had\nto go and set that killer free, didn't you?	Ты единственная причина, по которой девушка умерла. Тебе просто нужно было\nпойти и освободить этого убийцу, не так ли?	Девушка погибла только из-за тебя.\nНадо же было тебе выпустить убийцу на волю!
+986	en/auth.bin	a01_120:cinema_telop/#31:#5	The family of that girl murdered\nby the killer you set loose...	Семья той девушки, убитой\nубийцей, которого ты освободил...	Ты выпустил убийцу на волю.\nА родные девушки, которую он убил...
+987	en/auth.bin	a01_120:cinema_telop/#32:#4	And the good people who\nraised her still suffer for it.	И добрые люди, которые\nвоспитали ее, до сих пор страдают из-за этого.	А люди, которые её вырастили,\nдо сих пор из-за этого страдают.
+988	en/auth.bin	a01_120:cinema_telop/#32:#5	They're still suffering to this day.	Они страдают по сей день.	...До сих пор страдают.
+989	en/auth.bin	a01_120:cinema_telop/#33:#4	You can't be coming back now. What would her\npoor family have to say to that? Huh, Yagami-san?	Ты не можешь возвращаться сейчас. Что бы сказала ее\nбедная семья на это? А, Ягами-сан?	И ты ещё хочешь вернуться? Что скажут\nеё несчастные родные, а, Ягами-сан?
+990	en/auth.bin	a01_120:cinema_telop/#33:#5	Don't tell me you're staging a\ncomeback despite that, Yagami-san.	Не говори мне, что ты устраиваешь\nвозвращение, несмотря на это, Ягами-сан.	Неужели после всего этого ты собрался\nвернуться в адвокатуру, Ягами-сан?
+991	en/auth.bin	a01_120:cinema_telop/#34:#4	No need to worry about that.	Не стоит об этом беспокоиться.	Можешь не волноваться.
+993	en/auth.bin	a01_120:cinema_telop/#35:#4	If you say so.	Если ты так говоришь.	Ну, раз ты так говоришь.
+1001	en/auth.bin	a02_010:cinema_telop/#3:#4	What— Get back here!	Что — вернись!	Что за... А ну вернись!
+1003	en/auth.bin	a02_010:cinema_telop/#4:#4	Hold it! Stooop!	Стой! Стоой!	Стой! Сто-о-ой!
+1004	en/auth.bin	a02_010:cinema_telop/#4:#5	Don't you run!	Не беги!	А ну стой!
+1005	en/auth.bin	a02_010:cinema_telop/#5:#4	Wait, wrong guy!	Подождите, не тот парень!	Погодите, вы не за тем гонитесь!
+1009	en/auth.bin	a02_013:cinema_telop/#1:#4	You're not...\ngetting any thanks for that.	Ты не...\nполучишь за это никакой благодарности.	Спасибо я тебе за это...\nне скажу.
+1010	en/auth.bin	a02_013:cinema_telop/#1:#5	Hope you're not...\nexpecting thanks...	Надеюсь, ты не...\nждешь благодарности...	Надеюсь, ты не ждёшь...\nчто я тебя поблагодарю...
+1011	en/auth.bin	a02_013:cinema_telop/#2:#4	Here. You earned this back.	Вот. Ты заработал это обратно.	Держи, возвращаю. Заслужил.
+1012	en/auth.bin	a02_013:cinema_telop/#2:#5	Here! You've earned it.	Вот! Ты заслужил это.	Держи! Заслужил!
+1013	en/auth.bin	a02_013:cinema_telop/#3:#4	I <font_kind=yakuza_italic>own</font_kind> it!	Я владею им!	Да это и так моё!
+1014	en/auth.bin	a02_013:cinema_telop/#3:#5	I <font_kind=yakuza_italic>own</font_kind> it!	Я владею им!	Да это и так моё!
+1015	en/auth.bin	a02_013:cinema_telop/#4:#4	Look, it wasn't a perfect plan,\nbut it worked out in the end, didn't it?	Слушай, это был не идеальный план,\nно в конце концов все получилось, не так ли?	Ну да, план был так себе.\nНо ведь всё получилось, а?
+1016	en/auth.bin	a02_013:cinema_telop/#4:#5	This wasn't really the plan,\nbut you ended up helping me out.	Это не совсем входило в план,\nно в итоге ты мне помог.	Вообще-то я не так всё задумал,\nно ты меня здорово выручил.
+1019	en/auth.bin	a02_013:cinema_telop/#6:#4	Is that what you call that?	Это ты так это называешь?	И это, по-твоему, план?
+1020	en/auth.bin	a02_013:cinema_telop/#6:#5	What plan, exactly?	Какой план?	Какой ещё план?
+1021	en/auth.bin	a02_013:cinema_telop/#7:#4	And I don't want your thanks, asshole.	И мне не нужна твоя благодарность,\nмудак.	И не надо меня благодарить, мудак.
+1022	en/auth.bin	a02_013:cinema_telop/#7:#5	"And don't give me that ""thank you"" crap!"	"И не надо мне этого ""спасибо""!"	Да засунь ты своё «спасибо» знаешь куда!
+1025	en/auth.bin	a02_013:cinema_telop/#9:#4	And that's the Kamurocho burglary ring...\nNo wonder the cops can't catch 'em.	А это та самая банда грабителей из Камурочо...\nнеудивительно, что копы их поймать не могут.	Вот она, шайка воров из Камурочо...\nНеудивительно, что копы их поймать не могут.
+1026	en/auth.bin	a02_013:cinema_telop/#9:#5	Was he in that Kamurocho burglary ring?	Он был в той банде грабителей\nиз Камурочо?	Он что, из той шайки воров из Камурочо?
+1027	en/auth.bin	a02_017:cinema_telop/#1:#4	Stand still and fight me like a man!	Стой спокойно и сражайся со мной\nкак мужчина!	Не бегай от меня! Дерись как мужик!
+1028	en/auth.bin	a02_017:cinema_telop/#1:#5	Stand still and get wrecked!	Стой спокойно и получи по заслугам!	А ну стой! Сейчас я тебе врежу!
+1033	en/auth.bin	a02_020:cinema_telop/#3:#4	Pretty expensive tastes.\nSorta outta your price range, huh?	Довольно дорогие вкусы.\nВроде как не по карману тебе, да?	Губа у тебя не дура.\nТебе тут, поди, не по карману?
+1034	en/auth.bin	a02_020:cinema_telop/#3:#5	For a broke guy,\nyou sure pick some classy spots.	Для бедняка\nты выбираешь довольно шикарные места.	Денег у тебя ни гроша,\nа места выбираешь шикарные.
+1039	en/auth.bin	a02_020:cinema_telop/#6:#4	Maybe I should be asking\nyou the same question, yeah?	Может, мне стоит задать\nтебе тот же вопрос, а?	А я бы у тебя то же самое спросил.
+1040	en/auth.bin	a02_020:cinema_telop/#6:#5	The question is, why are <font_kind=yakuza_italic>you</font_kind> here? Huh?	Вопрос в том, почему ты здесь?\nА?	Это ты мне скажи, что ты тут делаешь. А?
+1041	en/auth.bin	a02_020:cinema_telop/#7:#4	Not that I need to.	Не то чтобы мне нужно было.	Хотя чего тут спрашивать.
+1043	en/auth.bin	a02_020:cinema_telop/#8:#4	Why are you still looking\ninto the Kyorei murders, Tak?	Почему ты все еще расследуешь\nубийства Кёрея, Так?	Так, ты чего всё ещё копаешься\nв деле об убийствах людей из Кёрей?
+1044	en/auth.bin	a02_020:cinema_telop/#8:#5	You been sniffing around the Kyorei murders?	Ты что, роешься в убийствах Кёрея?	Опять вынюхиваешь, кто убил людей из Кёрей?
+1045	en/auth.bin	a02_020:cinema_telop/#9:#4	Keep your eyes to yourself unless\nyou wanna lose 'em. Are we clear?	Следи за собой, если не хочешь их\nлишиться. Ясно?	Не глазей по сторонам,\nесли глаза дороги. Усек?
+1046	en/auth.bin	a02_020:cinema_telop/#9:#5	This doesn't concern you anymore.\nWhat's your problem?	Это тебя больше не касается.\nВ чем твоя проблема?	Тебя это больше не касается.\nЧего тебе неймётся?
+1048	en/auth.bin	a02_020:cinema_telop/#10:#5	I'll decide when it concerns me.	Я сам решу, когда это меня\nкасается.	Я сам решу, касается меня это или нет.
+1050	en/auth.bin	a02_020:cinema_telop/#11:#5	Don't go digging up dirt on old cases.	Не раскапывай старые дела.	Не вороши старые дела.
+1051	en/auth.bin	a02_020:cinema_telop/#12:#4	Shintani went through a lot of\nwork making those charges go away.	Синтани проделал большую работу,\nчтобы эти обвинения были сняты.	Синтани немало потрудился,\nчтобы с меня сняли обвинения.
+1052	en/auth.bin	a02_020:cinema_telop/#12:#5	Shintani-sensei busted his ass\nto get that acquittal.	Синтани-сенсей вкалывал как лошадь,\nчтобы добиться оправдательного приговора.	Синтани-сенсей жопу рвал,\nчтобы меня оправдали.
+1053	en/auth.bin	a02_020:cinema_telop/#13:#4	You wanna keep playing detective,\nyou oughta work out more.	Хочешь продолжать играть в детектива,\nтебе следует больше тренироваться.	Хочешь и дальше играть в сыщика —\nподкачайся для начала.
+1054	en/auth.bin	a02_020:cinema_telop/#13:#5	If you wanna play hard-boiled detective,\nyou should work out more.	Если хочешь играть в крутого детектива,\nтебе стоит больше тренироваться.	Хочешь строить из себя крутого сыщика —\nдля начала подкачайся.
+1055	en/auth.bin	a02_020:cinema_telop/#14:#4	Well I...	Ну я...	Дело в том, что...
+1057	en/auth.bin	a02_020:cinema_telop/#15:#4	Got jumped earlier.	На меня напали ранее.	На меня тут недавно напали.
+1058	en/auth.bin	a02_020:cinema_telop/#15:#5	I got attacked earlier, too.	Меня тоже атаковали ранее.	На меня ведь тоже недавно напали.
+1061	en/auth.bin	a02_020:cinema_telop/#17:#4	Yeah? And why should I care?	Да? И почему меня это должно\nволновать?	Да ну? А мне-то что?
+1063	en/auth.bin	a02_020:cinema_telop/#18:#4	Well I think...\nMaybe you had something to do with it.	Ну, я думаю...\nможет быть, ты как-то с этим связан.	А я вот думаю...\nУж не ты ли за этим стоишь?
+1066	en/auth.bin	a02_020:cinema_telop/#19:#5	It was probably the four guys behind you.	Вероятно, это те четверо парней позади\nтебя.	Похоже, это те четверо у тебя за спиной.
+1067	en/auth.bin	a02_020:cinema_telop/#20:#4	I think you must have\nmy boys confused.	Думаю, ты что-то\nпутаешь, парень.	Ты, видать, моих ребят с кем-то спутал.
+1068	en/auth.bin	a02_020:cinema_telop/#20:#5	No idea what you're talking about.	Без понятия, о чем ты говоришь.	Без понятия, о чём ты.
+1069	en/auth.bin	a02_020:cinema_telop/#21:#4	Right, Kengo?	Верно, кэнго?	Я прав, Кэнго?
+1070	en/auth.bin	a02_020:cinema_telop/#21:#5	Right, Kengo?	Верно, кэнго?	Я прав, Кэнго?
+1074	en/auth.bin	a02_020:cinema_telop/#23:#5	So don't gimme that bullshit!	Так что не неси мне эту\nхуйню!	Так что не гони мне эту хуйню!
+1075	en/auth.bin	a02_020:cinema_telop/#24:#4	Kanae-chan quit. Packed her bags and\nwent back home. So stop looking for her.	Канаэ-тян уволилась. Собрала вещи и\nвернулась домой. Так что прекрати ее искать.	Канаэ-тян уволилась. Собрала вещи\nи уехала домой. Так что хватит её искать.
+1076	en/auth.bin	a02_020:cinema_telop/#24:#5	Kanae-chan quit, you know.\nShe's gone back home.	Канаэ-тян уволилась, знаешь ли.\nОна вернулась домой.	Канаэ-тян вообще-то уволилась.\nУехала домой.
+1079	en/auth.bin	a02_020:cinema_telop/#26:#4	I'm gonna let you off with\na yellow card this time. 	В этот раз я отделаюсь\nжелтой карточкой.	На этот раз отделаешься жёлтой карточкой.
+1080	en/auth.bin	a02_020:cinema_telop/#26:#5	I'll let you off with a yellow card this time.	В этот раз я тебя прощаю.	На этот раз отделаешься жёлтой карточкой.
+1087	en/auth.bin	a02_020:cinema_telop/#30:#4	You don't sound too good.	Ты звучишь не очень хорошо.	Что-то голос у тебя неважный.
+1089	en/auth.bin	a02_020:cinema_telop/#31:#4	I could use a hand with\nthe family captain.	Мне нужна помощь с\nкапитаном семьи.	Мне бы с капитаном твоей семьи разобраться.\nПоможешь?
+1090	en/auth.bin	a02_020:cinema_telop/#31:#5	Just your captain giving me a hard time.	Просто ваш капитан доставляет мне неприятности.	Да это твой капитан мне покоя не даёт.
+1091	en/auth.bin	a02_020:cinema_telop/#32:#4	I'd really appreciate it if you\ncould get him off my case.	Я был бы очень признателен, если бы ты\nмог снять его с меня.	Буду очень признателен,\nесли попросишь его от меня отстать.
+1092	en/auth.bin	a02_020:cinema_telop/#32:#5	I'd appreciate a little assistance with him.	Я был бы признателен за небольшую\nпомощь с ним.	Не поможешь мне с ним разобраться?
+1093	en/auth.bin	a02_020:cinema_telop/#33:#4	I see. Well, I'm just killing time at the office\nright now. Why don't you come on by? We'll talk.	Понятно. Ну, я сейчас просто убиваю время в офисе.\nПочему бы тебе не зайти? Поговорим.	Ясно. Я тут как раз без дела в офисе сижу.\nЗаглядывай, поговорим.
+1094	en/auth.bin	a02_020:cinema_telop/#33:#5	Ah, well, I'm down at the office.\nI'll wait for you here.	А, ну, я внизу, в офисе.\nЯ буду ждать тебя здесь.	А, ну я сейчас в офисе.\nБуду ждать тебя здесь.
+1097	en/auth.bin	a02_030:cinema_telop/#1:#4	I didn't think you'd try to pull that.\nRunning off and telling an adult. 	Я не думал, что ты попытаешься это сделать.\nУбежать и пожаловаться взрослому.	Не ожидал от тебя такого.\nВзял и побежал жаловаться взрослым.
+1098	en/auth.bin	a02_030:cinema_telop/#1:#5	Didn't think you'd do that.\nRun crying to the boss like a baby.	Не думал, что ты так поступишь.\nПобежишь жаловаться боссу, как ребенок.	Не думал, что ты, как мелкий,\nпобежишь реветь боссу в жилетку.
+1099	en/auth.bin	a02_030:cinema_telop/#2:#4	Like a fucking child.	Как гребаный ребенок.	Как пацан малолетний, блядь.
+1101	en/auth.bin	a02_030:cinema_telop/#3:#4	Oh I just thought that...	О, я просто подумал, что...	Да я просто подумал...
+1103	en/auth.bin	a02_030:cinema_telop/#4:#4	The guy who actually runs the show would want\nto be able to keep tabs on his captain.	Человек, который на самом деле всем управляет, захочет\nбыть в курсе дел своего капитана.	Тому, кто здесь заправляет, наверняка\nинтересно, чем занят его капитан.
+1104	en/auth.bin	a02_030:cinema_telop/#4:#5	...I probably oughta let the boss\nknow about this little spat of ours.	...Я, наверное, должен был сообщить боссу\nоб этой нашей небольшой стычке.	...Стоит рассказать боссу\nо нашей маленькой размолвке.
+1105	en/auth.bin	a02_030:cinema_telop/#5:#4	He doesn't need to. So you keep your\ngoddamn nose out of this shit.	Ему не нужно. Так что держи свой\nчертов нос подальше от этого дерьма.	Да ни хрена ему не интересно.\nА ты свой нос в это дерьмо не суй.
+1106	en/auth.bin	a02_030:cinema_telop/#5:#5	You shouldn't have.\nAll you've gotta do is keep your head down.	Тебе не следовало.\nВсе, что тебе нужно делать, это не высовываться.	Зря. От тебя только и требуется,\nчто не высовываться.
+1107	en/auth.bin	a02_030:cinema_telop/#6:#4	Understand?\nOr do I need to spell it out?	Понял?\nИли мне нужно разжевывать?	Понял? Или тебе разжевать?
+1108	en/auth.bin	a02_030:cinema_telop/#6:#5	Or is hearing it from me not good enough?	Или услышать это от меня недостаточно?	Или моего слова тебе мало?
+1109	en/auth.bin	a02_030:cinema_telop/#7:#4	Yeah. I'm hearing you\nloud and clear. So...	Да. Я тебя прекрасно\nслышу. Так что...	Да, я тебя прекрасно понял. Ну...
+1110	en/auth.bin	a02_030:cinema_telop/#7:#5	No. I think I'm getting the picture.\nSooo...	Нет. Думаю, я понял.\nТааак...	Да нет, кажется, до меня дошло.\nНу что...
+1111	en/auth.bin	a02_030:cinema_telop/#8:#4	I guess we're done here.	Полагаю, на этом все.	На этом, пожалуй, всё.
+1113	en/auth.bin	a02_030:cinema_telop/#9:#4	We're not done until I say so.	Мы не закончили, пока я так\nне скажу.	Когда я скажу, тогда и закончим.
+1114	en/auth.bin	a02_030:cinema_telop/#9:#5	I'm not finished yet!	Я еще не закончил!	Я ещё не закончил!
+1115	en/auth.bin	a02_030:cinema_telop/#10:#4	Words don't really work\non you, do they Tak?	Слова на тебя не действуют,\nне так ли, Так?	Ты по-хорошему не понимаешь, да, Так?
+1116	en/auth.bin	a02_030:cinema_telop/#10:#5	It takes more than a lecture\nto get through to you, Tak.	Нужна не просто лекция,\nчтобы до тебя достучаться, Так.	С тобой, Так, одними разговорами\nне обойдёшься.
+1117	en/auth.bin	a02_030:cinema_telop/#11:#4	Well, I guess you always\nhave been a fighter.	Ну, полагаю, ты всегда\nбыл бойцом.	Впрочем, ты всегда был бойцом.
+1119	en/auth.bin	a02_030:cinema_telop/#12:#4	None of us thought you'd last a day in law school.\nBut you sure showed us. Went to night classes, passed the bar... 	Никто из нас не думал, что ты продержишься и дня в юридической школе.\nНо ты показал нам всем. Ходил на вечерние занятия, сдал экзамен в коллегию адвокатов...	Мы думали, на юрфаке ты и дня не протянешь.\nА ты всем нос утёр. На вечернем отучился, сдал на адвоката...
+1120	en/auth.bin	a02_030:cinema_telop/#12:#5	No matter how much everyone laughed,\nyou stuck with night classes until you passed the bar.	Несмотря на то, что все смеялись,\nты упорно посещал вечерние занятия, пока не сдал экзамен в коллегию адвокатов.	Над тобой все смеялись, а ты упорно\nучился по вечерам, пока не сдал на адвоката.
+1121	en/auth.bin	a02_030:cinema_telop/#13:#4	You say you're done, but a guy\nwith balls like you doesn't give up.	Ты говоришь, что закончил, но парень\nс такими яйцами, как у тебя, не сдается.	Говоришь, завязал? Да с такими яйцами,\nкак у тебя, не сдаются.
+1122	en/auth.bin	a02_030:cinema_telop/#13:#5	I bet that even now,\nyou don't wanna give up, right?	Готов поспорить, что даже сейчас\nты не хочешь сдаваться, верно?	Спорим, ты и сейчас сдаваться не хочешь?
+1123	en/auth.bin	a02_030:cinema_telop/#14:#4	You fought for your lawyer's badge,\nbut trash with a badge is still trash. 	Ты боролся за свой адвокатский значок,\nно мусор со значком - все равно мусор.	С боем добыл себе адвокатский значок.\nТолько мусор и со значком — мусор.
+1124	en/auth.bin	a02_030:cinema_telop/#14:#5	Ex-lawyer or not,\nyou grew up like the punk you are.	Бывший адвокат или нет,\nты вырос таким же отморозком, каким и был.	Ну и что, что был адвокатом?\nКем рос, тем и остался. Шпаной.
+1125	en/auth.bin	a02_030:cinema_telop/#15:#4	And it's about time to take you out.	И пора тебя прикончить.	Пора выносить мусор.
+1126	en/auth.bin	a02_030:cinema_telop/#15:#5	Pain's the only way you'll ever learn.	Боль - единственный способ, которым ты\nкогда-либо чему-то научишься.	До тебя только через боль доходит.
+1129	en/auth.bin	a02_030:cinema_telop/#17:#4	You should savor\nyour last sight.	Тебе следует насладиться\nсвоим последним зрелищем.	Любуйся, пока ещё есть чем.
+1130	en/auth.bin	a02_030:cinema_telop/#17:#5	Here's how you lose your eyes.	Вот как ты лишишься глаз.	Сейчас ты останешься без глаз.
+1135	en/auth.bin	a02_030:cinema_telop/#20:#4	Hey, man! What the fuck do you\nthink you're doing?	Эй, мужик! Какого хуя ты\nвообще делаешь?	Эй! Ты какого хуя творишь?!
+1136	en/auth.bin	a02_030:cinema_telop/#20:#5	The fuck are you doing, dumbass!?	Какого хуя ты творишь, тупица!?	Ты какого хуя творишь, придурок?!
+1137	en/auth.bin	a02_030:cinema_telop/#21:#4	Your ass ready to die? Huh?	Твоя задница готова умереть? А?	Ну что, сдохнуть готов? А?
+1138	en/auth.bin	a02_030:cinema_telop/#21:#5	You wanna die now? Huh!?	Ты хочешь умереть сейчас? А!?	Тебе жить надоело, а?!
+1139	en/auth.bin	a02_030:cinema_telop/#22:#4	Enough of this...\nYou're dead!	Хватит этого...\nты труп!	Всё, хватит... Ты труп!
+1141	en/auth.bin	a02_030:cinema_telop/#23:#4	This is some bullshit.\nYou already went.	Это какая-то херня.\nВы уже ходили.	Что за херня? Вы уже походили.
+1142	en/auth.bin	a02_030:cinema_telop/#23:#5	This is bullshit.\nYou guys had your turn.	Это хуйня.\nВы, ребята, уже ходили.	Да хуйня какая-то.\nВаша очередь уже была.
+1145	en/auth.bin	a02_030:cinema_telop/#25:#4	It's only fair I take my turn!	Справедливо, что я тоже схожу!	Теперь по справедливости мой ход!
+1147	en/auth.bin	a02_035:cinema_telop/#1:#4	Steady now, Kengo.	Не промахнись, кэнго.	Спокойно, Кэнго.
+1148	en/auth.bin	a02_035:cinema_telop/#1:#5	Don't miss now, Kengo.	Не промахнись, кэнго.	Смотри не промахнись, Кэнго.
+1153	en/auth.bin	a02_035:cinema_telop/#4:#4	If you're gonna shoot me,\nyou better do it yourself.	Если ты собираешься меня застрелить,\nто лучше сделай это сам.	Хочешь меня пристрелить —\nтак сделай это сам.
+1154	en/auth.bin	a02_035:cinema_telop/#4:#5	You should pull the trigger yourself.	Ты должен сам нажать на курок.	Сам и жми на спуск.
+1155	en/auth.bin	a02_035:cinema_telop/#5:#4	Wait, how about the eyes?	Подожди, как насчет глаз?	Постой, а если в глаза?
+1156	en/auth.bin	a02_035:cinema_telop/#5:#5	Actually, go between the eyes.	Вообще, целься между глаз.	Хотя нет, целься в переносицу.
+1158	en/auth.bin	a02_035:cinema_telop/#6:#5	Take 'em both out.	Выбей их оба.	Выбей ему оба глаза.
+1159	en/auth.bin	a02_035:cinema_telop/#7:#4	Man the fuck up, Kengo!	Соберись, блядь, кэнго!	Соберись, блядь, Кэнго!
+1160	en/auth.bin	a02_035:cinema_telop/#7:#5	Man the fuck up, Kengo!	Соберись, блядь, кэнго!	Соберись, блядь, Кэнго!
+1161	en/auth.bin	a02_035:cinema_telop/#8:#4	Who the hell?	Кто, черт возьми?	Это ещё кто такой?
+1164	en/auth.bin	a02_035:cinema_telop/#9:#5	Aren't you!?	Разве ты не!?	Да ты же...?!
+1167	en/auth.bin	a02_035:cinema_telop/#11:#4	Get them both!\nLet's go!	Схватите их обоих!\nВперед!	Взять обоих! Живо!
+1168	en/auth.bin	a02_035:cinema_telop/#11:#5	Where you going!? Catch them!	Куда вы!? Ловите их!	Куда вы?! Ловите их!
+1173	en/auth.bin	a02_040:cinema_telop/#2:#4	"I'd appreciate\na ""thank you"" first."	"Я был бы признателен\nза ""спасибо"" сначала."	Для начала мог бы и спасибо сказать.
+1174	en/auth.bin	a02_040:cinema_telop/#2:#5	Aren't you going to\nthank me this time?	Ты не собираешься\nпоблагодарить меня на этот раз?	А в этот раз спасибо не скажешь?
+1175	en/auth.bin	a02_040:cinema_telop/#3:#4	Why should I?\nAfter what you did to me this afternoon?	С чего бы?\nПосле того, что ты сделал со мной сегодня днем?	С чего бы? После того,\nчто ты днём со мной устроил?
+1176	en/auth.bin	a02_040:cinema_telop/#3:#5	After you stole my phone?	После того, как ты украл мой\nтелефон?	После того как ты стащил мой телефон?
+1177	en/auth.bin	a02_040:cinema_telop/#4:#4	I gave your phone back,\ndidn't I?	Я вернул твой телефон,\nне так ли?	Я же вернул тебе телефон.
+1178	en/auth.bin	a02_040:cinema_telop/#4:#5	But I gave it back.	Но я вернул его.	Так я же его вернул.
+1179	en/auth.bin	a02_040:cinema_telop/#5:#4	Then why even take it?\nWhat was the point of it?	Тогда зачем вообще его брать?\nВ чем смысл?	А брал-то тогда зачем?\nВ чём был смысл?
+1180	en/auth.bin	a02_040:cinema_telop/#5:#5	Why steal it, then?\nWhy give it back?	Зачем красть его тогда?\nЗачем возвращать?	Зачем тогда украл?\nИ зачем вернул?
+1181	en/auth.bin	a02_040:cinema_telop/#6:#4	I was trying to get away from a cop.\nAsshole just wouldn't get off my case.	Я пытался уйти от копа.\nМудак просто не отставал от меня.	Я от копа удирал.\nНикак не мог от этого мудака оторваться.
+1182	en/auth.bin	a02_040:cinema_telop/#6:#5	Those cops chasing me\nweren't giving up.	Эти копы, преследующие меня,\nне сдавались.	Копы гнались за мной и никак не отставали.
+1183	en/auth.bin	a02_040:cinema_telop/#7:#4	But when I saw you on the phone,\nI had the greatest idea.	Но когда я увидел тебя с телефоном,\nмне пришла в голову гениальная идея.	А тут вижу, ты по телефону говоришь.\nИ меня осенило!
+1184	en/auth.bin	a02_040:cinema_telop/#7:#5	Then I saw you on the phone,\nand a plan hit me.	Тогда я увидел тебя с телефоном,\nи мне в голову пришел план.	А тут ты по телефону говоришь.\nВот у меня и созрел план.
+1189	en/auth.bin	a02_040:cinema_telop/#10:#4	I guess the first step\nwas taking your phone.	Полагаю, первым шагом\nбыло забрать твой телефон.	Ну, для начала надо было\nстащить твой телефон.
+1190	en/auth.bin	a02_040:cinema_telop/#10:#5	First I saw your phone, right?	Сначала я увидел твой телефон, верно?	Ну, вижу я у тебя телефон, да?
+1191	en/auth.bin	a02_040:cinema_telop/#11:#4	I knew you'd end up\nfollowing me after that.	Я знал, что ты в конечном итоге\nпоследуешь за мной.	Я же знал, что ты за мной бросишься.
+1192	en/auth.bin	a02_040:cinema_telop/#11:#5	I figured you'd chase me\nif I snatched it.	Я подумал, что ты погонишься за мной,\nесли я его выхвачу.	Думаю, выхвачу его —\nты за мной и побежишь.
+1193	en/auth.bin	a02_040:cinema_telop/#12:#4	Then seeing you n' me running in the same\ndirection, the cop would think you were my buddy.	Затем, увидев, что мы с тобой бежим в одном\nнаправлении, коп подумает, что ты мой приятель.	Коп увидит, что мы оба бежим в одну сторону,\nи решит, что мы заодно.
+1194	en/auth.bin	a02_040:cinema_telop/#12:#5	If the cops saw you running the same way\nas me, they'd think you were one of us.	Если копы увидят, что ты бежишь в ту же сторону,\nчто и я, они подумают, что ты один из нас.	Копы увидят, что мы бежим в одну сторону,\nи решат, что ты один из нас.
+1195	en/auth.bin	a02_040:cinema_telop/#13:#4	And while he took his sweet time\narresting you, I was gonna escape.	И пока он тратил свое драгоценное время\nна твой арест, я собирался сбежать.	А пока он будет возиться с твоим арестом,\nя и смоюсь.
+1196	en/auth.bin	a02_040:cinema_telop/#13:#5	Then I'd have a clean getaway\nwhile you got arrested.	Тогда у меня был бы чистый побег,\nпока тебя арестовывали.	Пока тебя будут вязать,\nя спокойно улизну.
+1197	en/auth.bin	a02_040:cinema_telop/#14:#4	I have to say, never thought you'd\nactually get away from him too, though.	Должен сказать, никогда не думал, что ты\nдействительно тоже от него уйдешь.	Правда, я и представить не мог,\nчто ты тоже от него оторвёшься.
+1198	en/auth.bin	a02_040:cinema_telop/#14:#5	I didn't think you'd actually\nkeep up with me though...	Я не думал, что ты действительно\nсможешь угнаться за мной...	Только я не думал, что ты за мной угонишься...
+1199	en/auth.bin	a02_040:cinema_telop/#15:#4	Eh, guess all's well that ends well.\nYeah?	Эх, все хорошо, что хорошо кончается.\nДа?	Ну, всё хорошо, что хорошо кончается. А?
+1200	en/auth.bin	a02_040:cinema_telop/#15:#5	But all's well that ends well, right?	Но все хорошо, что хорошо кончается,\nверно?	Но всё хорошо, что хорошо кончается, да?
+1201	en/auth.bin	a02_040:cinema_telop/#16:#4	And just now?\nWhy'd you come save me?	А сейчас?\nЗачем ты пришел спасать меня?	А теперь-то ты зачем меня спасать пришёл?
+1205	en/auth.bin	a02_040:cinema_telop/#18:#4	Why did I do it...?\nEh, beats me.	Зачем я это сделал...?\nпонятия не имею.	И правда, зачем?.. А чёрт его знает.
+1206	en/auth.bin	a02_040:cinema_telop/#18:#5	Wait... Why <font_kind=yakuza_italic>did</font_kind> I do it?	Подожди... зачем я это сделал?	Хотя погоди... И правда, зачем?
+1208	en/auth.bin	a02_040:cinema_telop/#19:#5	You're a weird dude.	Ты странный чувак.	Ну и чудной ты тип.
+1209	en/auth.bin	a02_040:cinema_telop/#20:#4	Hm. Let's just say I wanted to\napologize for stealing your phone.	Хм. Скажем так, я хотел\nизвиниться за то, что украл твой телефон.	Ну, скажем так... Хотел извиниться\nза то, что стащил твой телефон.
+1210	en/auth.bin	a02_040:cinema_telop/#20:#5	Guess I'm making up\nfor stealing your phone.	Думаю, я компенсирую\nкражу твоего телефона.	Считай, загладил вину за тот телефон.
+1211	en/auth.bin	a02_040:cinema_telop/#21:#4	Lucky break, huh? You'd have got your brains\nblown out if it wasn't for me.	Повезло тебе. Тебе бы мозги\nвышибли, если бы не я.	Повезло тебе, а?\nЕсли бы не я, тебе бы мозги вышибли.
+1212	en/auth.bin	a02_040:cinema_telop/#21:#5	But I ended up saving your life,\nso you're pretty lucky, huh?	Но я в итоге спас тебе жизнь,\nтак что тебе очень повезло, да?	Ну, я тебе жизнь спас.\nСчитай, повезло тебе, а?
+1213	en/auth.bin	a02_040:cinema_telop/#22:#4	You're telling me.	Ты прав.	И не говори.
+1215	en/auth.bin	a02_040:cinema_telop/#23:#4	Guess I owe you.	Думаю, я твой должник.	Выходит, я у тебя в долгу.
+1221	en/auth.bin	a02_040:cinema_telop/#26:#4	Why're you so dead set\non this burglary ring?	Почему ты так одержим\nэтой бандой грабителей?	И что ты так вцепился в эту шайку воров?
+1222	en/auth.bin	a02_040:cinema_telop/#26:#5	Why run around committing theft?	Зачем заниматься воровством?	И зачем тебе воровать?
+1223	en/auth.bin	a02_040:cinema_telop/#27:#4	There's gotta be something better.	Должно быть что-то получше.	Неужели нет занятия получше?
+1224	en/auth.bin	a02_040:cinema_telop/#27:#5	You're wasting your youth on that crap.	Ты тратишь свою молодость на эту\nерунду.	Зря ты молодость на эту хрень тратишь.
+1227	en/auth.bin	a02_040:cinema_telop/#29:#4	If you're looking for work...\nMaybe you could join us instead.	Если ты ищешь работу...\nможет, ты мог бы присоединиться к нам.	Если тебе работа нужна...\nМожет, лучше к нам?
+1229	en/auth.bin	a02_040:cinema_telop/#30:#4	And have the yakuza out\nfor my head? Fat chance.	И чтобы якудза охотились\nза моей головой? Ни за что.	Чтобы и за мной якудза охотились?\nНу уж нет.
+1230	en/auth.bin	a02_040:cinema_telop/#30:#5	Work that makes the yakuza\nwant you dead? Yeah right.	Работа, из-за которой якудза\nзахотят тебя убить? Да ну.	Хочешь, чтобы меня тоже якудза прикончили?\nСпасибо за такую работу.
+1231	en/auth.bin	a02_040:cinema_telop/#31:#4	Those guys from before\nwere Matsugane Family.	Те парни ранее\nбыли из семьи Мацугане.	Те типы, от которых мы сбежали,\nиз семьи Мацугане.
+1232	en/auth.bin	a02_040:cinema_telop/#31:#5	Those guys were with the\nTojo Clan's Matsugane Family.	Те парни были из\nклана тоджо, семья Мацугане.	Те парни из семьи Мацугане.\nЭто клан Тодзё.
+1233	en/auth.bin	a02_040:cinema_telop/#32:#4	But, uh...\nThe Kyorei's also looking for me.	Но, э...\nклан Кёрей тоже меня ищет.	Правда, меня ещё и клан Кёрей ищет.
+1234	en/auth.bin	a02_040:cinema_telop/#32:#5	I'm butting heads with the\nKyorei Clan too, for that matter.	Я тоже конфликтую с\nкланом Кёрей, если уж на то пошло.	Я, кстати, и с кланом Кёрей не в ладах.
+1235	en/auth.bin	a02_040:cinema_telop/#33:#4	You sure know how to sell it.	Ты точно знаешь, как себя подать.	Ну ты и умеешь уговаривать.
+1236	en/auth.bin	a02_040:cinema_telop/#33:#5	You really do know how to sell it.	Ты действительно знаешь, как себя подать.	Ну ты и умеешь уговаривать.
+1237	en/auth.bin	a02_040:cinema_telop/#34:#4	But I don't think we can\ntrust each other just yet.	Но я не думаю, что мы можем\nдоверять друг другу пока что.	Только нам с тобой пока рано\nдруг другу доверять.
+1238	en/auth.bin	a02_040:cinema_telop/#34:#5	I don't think we can trust\neach other quite yet, though.	Я не думаю, что мы можем доверять\nдруг другу пока что.	Только нам с тобой пока рано\nдруг другу доверять.
+1241	en/auth.bin	a02_040:cinema_telop/#36:#4	What'd you say?\nHow do you know my name?	Что ты сказал?\nОткуда ты знаешь мое имя?	Что ты сказал? Откуда ты знаешь моё имя?
+1242	en/auth.bin	a02_040:cinema_telop/#36:#5	Wait...\nHow do you know my name?	Подожди...\nоткуда ты знаешь мое имя?	Погоди... Откуда ты знаешь моё имя?
+30855	en/mission_mission_kind.bin	judge_m_M07_00900:mission_info	Ayabe's substitute should be at L'Amant. Guess I'll have to hope he finds me.	Замена айабе должна быть в L'аmant. Думаю, мне остается надеяться, что он найдет меня.	Тот, кто заменяет Аябе, должен быть в l'amant. Остаётся надеяться, что он сам меня найдёт.
+41652	en/sound_auth.bin	speech_list_judge_main_c02:table/#156:#4	C'mon, don't be like that.\nYou're here for Ayabe, right?	Да ладно тебе.\nВы ведь тут ради Аябе, верно?	Да ладно тебе. Вы же Аябе ждёте?
+41653	en/sound_auth.bin	speech_list_judge_main_c02:table/#156:#6	C'mon, don't be like that.\nYou two are here for Ayabe, right?	Да ладно тебе.\nВы двое здесь ради Аябе, верно?	Да ладно тебе. Вы двое ведь Аябе ждёте?
+41655	en/sound_auth.bin	speech_list_judge_main_c02:table/#157:#6	Sorry, who?	Извините, кто?	Чего? Кого?
+41660	en/sound_auth.bin	speech_list_judge_main_c02:table/#160:#4	Right. We ain't your boys.	Верно. Мы не те, кто тебе нужен.	Ага, ты не тех нашёл.
+41661	en/sound_auth.bin	speech_list_judge_main_c02:table/#160:#6	Damn right.\nWe ain't your marks.	Ещё чего.\nМы тебе не лохи.	Вот именно. Ты не за теми охотишься.
+41662	en/sound_auth.bin	speech_list_judge_main_c02:table/#161:#4	We look like the type\nto hang out with cops?	Мы похожи на тех,\nкто тусуется с копами?	Мы что, похожи на тех,\nкто с копами водится?
+41663	en/sound_auth.bin	speech_list_judge_main_c02:table/#161:#6	Do we really look like we\nhang around cops?	Мы правда похожи на тех, кто\nтусуется с копами?	Мы что, по-твоему, с копами водимся?
+41665	en/sound_auth.bin	speech_list_judge_main_c02:table/#162:#6	I didn't say a word about Ayabe\nbeing a cop, buddy.	Я ни слова не сказал о том, что Аябе\nкоп, приятель.	А я тебе разве говорил, приятель,\nчто Аябе — коп?
+41666	en/sound_auth.bin	speech_list_judge_main_c02:table/#163:#4	Oh well... Aw fuck.	Ну... твою мать.	Ну так... Бля, вот же я...
+41668	en/sound_auth.bin	speech_list_judge_main_c02:table/#164:#4	So you do know him!\nI fuckin' called it!	Так ты всё-таки его знаешь!\nЯ, блин, так и знал!	Значит, всё-таки знаешь!\nЯ ж, блядь, так и знал!
+41669	en/sound_auth.bin	speech_list_judge_main_c02:table/#164:#6	So you <font_kind=yakuza_italic>do</font_kind> know him!\nI fuckin' called it!	Так ты всё-таки его знаешь!\nЯ, блин, так и знал!	Значит, всё-таки знаешь!\nЯ ж, блядь, так и знал!
+41679	en/sound_auth.bin	speech_list_judge_main_c02:table/#169:#6	I'm shakin' in my boots here.	Я тут весь дрожу от страха.	Аж поджилки трясутся.
+41684	en/sound_auth.bin	speech_list_judge_main_c02:table/#172:#4	You all done?\nOr do ya want some more!?	Всё?\nИли хочешь ещё!?	Ну что, с вас хватит или ещё хотите?!
+41692	en/sound_auth.bin	speech_list_judge_main_c02:table/#178:#4	Ayabe-san's careful dealing\nwith new people.	Аябе-сан осторожен в делах\nс новыми людьми.	Аябе-сан с незнакомцами осторожничает.
+41693	en/sound_auth.bin	speech_list_judge_main_c02:table/#178:#6	Ayabe-san's careful dealing with\nnew people.	Аябе-сан осторожен в делах\nс новыми людьми.	Аябе-сан с незнакомцами осторожничает.
+41694	en/sound_auth.bin	speech_list_judge_main_c02:table/#179:#4	He's selling police info, after all. Gotta make\nsure his partners can keep a secret.	В конце концов, он продаёт полицейскую информацию. Нужно\nубедиться, что его партнёры умеют хранить секреты.	Он ведь торгует сведениями из полиции.\nНадо знать, что вы умеете держать язык за зубами.
+41695	en/sound_auth.bin	speech_list_judge_main_c02:table/#179:#6	He's selling police info, after all.\nGotta make sure his partners can keep a secret.	В конце концов, он продаёт полицейскую информацию.\nНужно убедиться, что его партнёры умеют хранить секреты.	Он ведь торгует сведениями из полиции.\nНадо знать, что вы умеете держать язык за зубами.
+41698	en/sound_auth.bin	speech_list_judge_main_c02:table/#181:#4	Working for Ayabe-san.	Работают на Аябе-Сана.	Работают на Аябе-сана.
+41699	en/sound_auth.bin	speech_list_judge_main_c02:table/#181:#6	Working for Ayabe-san.	Работают на Аябе-Сана.	Работают на Аябе-сана.
+41700	en/sound_auth.bin	speech_list_judge_main_c02:table/#182:#4	Ayabe knows me though, doesn't he?	Но Аябе же меня\nзнает?	Так Аябе же меня знает?
+41708	en/sound_auth.bin	speech_list_judge_main_c02:table/#186:#4	Not now, Kaito.\nAs for you... where's Ayabe?	Не сейчас, Кайто.\nА что до тебя... где Аябе?	Не сейчас, Кайто.\nА ты скажи, где Аябе.
+41709	en/sound_auth.bin	speech_list_judge_main_c02:table/#186:#6	Okay, okay, relax. So...\nWhere do we find Ayabe?	Ладно, ладно, расслабься. Так...\nгде нам найти Аябе?	Ладно, ладно, остынь.\nТак где нам найти Аябе?
+41714	en/sound_auth.bin	speech_list_judge_main_c02:table/#189:#4	You're looking at the entrance to L'Amant,\nthe best-kept casino in all of Kamurocho.	Перед тобой вход в l'amant,\nсамое тайное казино во всём Камурочо.	Перед вами вход в l'amant. Это казино —\nсамая охраняемая тайна Камурочо.
+41715	en/sound_auth.bin	speech_list_judge_main_c02:table/#189:#6	You're looking at the entrance to one of\nKamurocho's finest casinos... L'Amant.	Перед тобой вход в одно из\nсамых изысканных казино Камурочо... l'amant.	Перед вами вход в одно из лучших\nказино Камурочо... l'amant.
+41718	en/sound_auth.bin	speech_list_judge_main_c02:table/#191:#4	"French for ""lover."""	"По-французски значит ""любовник""."	По-французски — «любовник».
+41719	en/sound_auth.bin	speech_list_judge_main_c02:table/#191:#6	"French for ""lover."""	"По-французски значит ""любовник""."	По-французски — «любовник».
+107542	en/talk.bin	judge_friend_g02:0432	I'm glad to hear that.	Я рада это слышать.	Рад это слышать.
+108592	en/talk.bin	judge_friend_g03:0199	I'm glad you think so.	Я рада, что ты так думаешь.	Рад, что ты так думаешь.
