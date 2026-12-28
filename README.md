@@ -1,17 +1,19 @@
 # Judgment — русский перевод для ПК и Steam Deck
 
-**[Скачать Reading 03 целиком](https://github.com/pandafiiiifs/judgment_rus/releases/download/Reading03/Judgment-Reading03-Full.zip)** · [Только обновление для Case10 и Reading 01–02](https://github.com/pandafiiiifs/judgment_rus/releases/download/Reading03/Case10-Reading-03.zip) · [Все выпуски](https://github.com/pandafiiiifs/judgment_rus/releases)
+**[Скачать Reading 07 целиком](https://github.com/pandafiiiifs/judgment_rus/releases/download/Reading07/Judgment-Reading07-Full.zip)** · [Только обновление для Case10 и Reading 01–06](https://github.com/pandafiiiifs/judgment_rus/releases/download/Reading07/Case10-Reading-07.zip) · [Все выпуски](https://github.com/pandafiiiifs/judgment_rus/releases)
 
-## Что нового в Reading 03
+## Что нового в Reading 07
 
-В сборке 648 правок относительно Case10, включая 183 новые после Reading 02. Вычитаны обе дорожки субтитров сюжетных роликов первых двух глав и часть диалогов второй главы. Исправлены ошибки смысла, обращения и род персонажей. В грубых репликах сохранён мат. Вычитка продолжается.
+В этой версии 2 723 правки относительно Case10. Вычитаны субтитры роликов всех 13 глав и пересказы глав. Исправлены ошибки смысла, обращения и род персонажей. В грубых репликах сохранён мат.
 
-[Список изменений с английскими репликами и вариантами до и после](edits/Reading03.tsv) содержит спойлеры. [Контрольные суммы ZIP](docs/Reading03.sha256). Архивы проверены повторным чтением. Reading 03 пока не тестировалась в игре.
+Повторную литературную вычитку прошли 5 772 из 62 860 записей (9,2%). Это доля повторно проверенного текста. Остальные записи уже имеют русский перевод. Вычитка диалогов вне роликов продолжается.
+
+[Список изменений с английскими репликами и вариантами до и после](edits/Reading07.tsv) содержит спойлеры. [Контрольные суммы ZIP](docs/Reading07.sha256). Архивы проверены повторным чтением. Reading 07 пока не тестировалась в игре.
 
 ## Установка
 
 1. Закройте игру. В Steam откройте **Judgment → Свойства → Установленные файлы → Обзор**. На Steam Deck перейдите в режим рабочего стола.
-2. Если ставите впервые, обновляетесь с Mini05 или не уверены в версии, скачайте **Judgment-Reading03-Full.zip**. Если уже стоит Case10 или Reading 01–02, достаточно **Case10-Reading-03.zip**.
+2. Если ставите впервые, обновляетесь с Mini05 или не уверены в версии, скачайте **Judgment-Reading07-Full.zip**. Если уже стоит Case10 или Reading 01–06, достаточно **Case10-Reading-07.zip**.
 3. Откройте **runtime/media/data**. Перед заменой сохраните вне игры копии файлов из списка ниже. Малое обновление заменяет только первый файл.
 
    - `db.judge.en.par`
